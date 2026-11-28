@@ -6,7 +6,7 @@ date: "2026-10-13"
 updated: "2026-11-26"
 category: "careers"
 cover: "/images/blog/tech-skills-employers-want-egypt.jpg"
-coverAlt: "Two learners at the electronics bench in Fab Lab Egypt, Maadi, testing an ESP32 sensor prototype in a laser-cut enclosure while one records results on a laptop"
+coverAlt: "Two smiling young women try out a blue prototype box fitted with push buttons and a small display at an outdoor maker project exhibition"
 keywords: ["in-demand tech skills Egypt", "employability skills", "engineering jobs Egypt", "upskilling courses Cairo", "hands-on tech skills", "prototyping skills", "IoT skills for jobs"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"
@@ -23,18 +23,18 @@ faq:
     a: "Look for a course that is project-based, gives you real time on machines and electronics, ends with a capstone you can show, and expects you to document your work. Those are the ingredients that turn learning into proof for employers."
 ---
 
-You've done the courses. You have a folder of certificates and a CV that lists "Arduino," "AutoCAD" and "teamwork" just like everyone else's. Then the interview starts, and the question that matters is simple: *"Show me something you built."* If that question makes your stomach drop, you're not alone. The gap between what graduates study and the **in-demand tech skills in Egypt** that employers actually test for is real, and it's mostly a gap of proof, not knowledge. This guide breaks down the hands-on skills hiring teams look for and how to build evidence you can put on the table.
+You've done the courses. You have a folder of certificates and a CV that lists "Arduino", "AutoCAD" and "teamwork" just like everyone else's. Then the interview starts, and the question that matters is simple: *"Show me something you built."* If that question makes your stomach drop, you're not alone. The gap between what graduates study and the **in-demand tech skills in Egypt** that employers actually test for is real, and it's mostly a gap of proof, not knowledge. This guide breaks down the hands-on skills hiring teams look for and how to build evidence you can put on the table.
 
 ## What's changing in engineering jobs in Egypt
 
-Read through engineering, hardware and product job ads in Egypt and you'll notice a pattern. Fewer of them stop at "Bachelor's degree in Engineering." More of them add phrases like "hands-on experience," "ability to prototype," "familiar with microcontrollers" or "portfolio is a plus."
+Read through engineering, hardware and product job ads in Egypt and you'll notice a pattern. Many still ask for a "Bachelor's degree in Engineering", but a growing number also add phrases like "hands-on experience", "ability to prototype", "familiar with microcontrollers" or "portfolio is a plus".
 
 There are good reasons for that shift:
 
 - **Startups and small teams can't afford long ramp-up times.** Everyone has to contribute from the first week.
 - **Factories and engineering firms are adding sensors, automation and connectivity** to their processes, so they need people who understand both the physical and digital side.
 - **Schools and training organisations need practitioners,** not just theorists, to run labs, STEM programs and makerspaces.
-- **The tools have become accessible.** With boards like the ESP32 and desktop 3D printers within a student's reach, employers expect candidates to have used them.
+- **The tools have become accessible.** With boards like the ESP32 and desktop 3D printers within a student's reach, more employers expect candidates to have tried them.
 
 Put simply: a certificate tells an employer you were exposed to a topic. A working project tells them you can *do* it.
 
@@ -88,7 +88,7 @@ Proof-of-skill works differently:
 
 1. **It's specific.** "Built an ESP32 soil-moisture monitor that sends readings to my phone" says far more than "Completed an IoT course."
 2. **It's discussable.** An interviewer can ask why you chose that sensor and what you'd change. Those conversations are where candidates stand out.
-3. **It shows judgement.** Trade-offs, iterations and honest mistakes reveal how you think, exactly what employers want to assess.
+3. **It shows judgement.** Trade-offs, iterations and honest mistakes reveal how you think, which is exactly what employers want to assess.
 4. **It compounds.** Every project you document becomes a reusable asset for applications, interviews and freelance work.
 
 The strongest candidates combine both: a credible credential *and* documented projects that back it up.
