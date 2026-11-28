@@ -715,18 +715,17 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 .hero-partners:hover .hp-track, .hp-track:focus-within { animation-play-state: paused; }
 @keyframes hpScroll { to { transform: translateX(-50%); } }
 @keyframes hpScrollRtl { to { transform: translateX(50%); } }
-.hp-item { flex: none; padding-inline-end: 52px; }
+.hp-item { flex: none; padding-inline-end: 56px; }
 .hp-item a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
 .plogo { display: block; width: auto; object-fit: contain; }
-.plogo--sm { height: 34px; max-width: 150px; filter: grayscale(1); opacity: .72; transition: filter .3s, opacity .3s, transform .3s; }
-.hp-item a:hover .plogo, .hp-item a:focus-visible .plogo { filter: none; opacity: 1; transform: scale(1.05); }
+.plogo--sm { max-width: none; transition: transform .3s; }
+.hp-item a:hover .plogo, .hp-item a:focus-visible .plogo { transform: scale(1.06); }
 .pname { font-family: var(--f-display); font-weight: 800; white-space: nowrap; color: var(--ink-3); }
 .pname--sm { font-size: .92rem; letter-spacing: .02em; transition: color .3s; }
 .hp-item a:hover .pname { color: var(--red); }
 @media (max-width: 760px) {
   .hp-inner { flex-direction: column; align-items: stretch; gap: 10px; }
   .hp-label { max-width: none; }
-  .plogo--sm { height: 28px; }
   .hp-item { padding-inline-end: 36px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -739,6 +738,6 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 .logo-wall--tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
 .logo-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 150px; padding: 20px 16px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); transition: box-shadow .2s, transform .2s; }
 .logo-tile:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-.logo-tile .plogo--md { height: 58px; max-width: 170px; }
+.logo-tile .plogo--md { max-width: 100%; height: auto !important; }
 .logo-tile .pname--md { font-size: 1.02rem; color: var(--ink); white-space: normal; }
 .logo-tile small { color: var(--ink-3); font-size: .8rem; line-height: 1.4; }

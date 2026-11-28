@@ -1,9 +1,17 @@
 ---
 // A partner's logo (or its name, until a logo file is added in partners.json → list[].logo).
+// Logos are sized by visual area, not one fixed height, so wide wordmarks and square seals
+// carry similar weight: height = sqrt(area / aspect ratio), clamped.
 import { url } from '../lib/url.js';
-interface Props { partner: { name: string; logo?: string; logoW?: number; logoH?: number }; size?: 'sm' | 'md' }
+interface Props { partner: { name: string; logo?: string; logoW?: number; logoH?: number; minW?: number }; size?: 'sm' | 'md' }
 const { partner: p, size = 'sm' } = Astro.props;
+const ratio = p.logoW && p.logoH ? p.logoW / p.logoH : 2.5;
+const [area, minH, maxH] = size === 'md' ? [8200, 34, 64] : [4600, 26, 46];
+let h = Math.round(Math.min(maxH, Math.max(minH, Math.sqrt(area / ratio))));
+let w = Math.round(h * ratio);
+// some partners' brand rules set a minimum display width (e.g. CFLI: 2 inches)
+if (p.minW && w < p.minW) { w = p.minW; h = Math.round(w / ratio); }
 ---
 {p.logo
-  ? <img class={`plogo plogo--${size}`} src={url(p.logo)} alt={p.name} loading="lazy" decoding="async" width={p.logoW || 320} height={p.logoH || 160} />
+  ? <img class={`plogo plogo--${size}`} src={url(p.logo)} alt={p.name} loading="lazy" decoding="async" width={w} height={h} style={`height:${h}px;width:${w}px`} />
   : <span class={`pname pname--${size}`}>{p.name}</span>}
