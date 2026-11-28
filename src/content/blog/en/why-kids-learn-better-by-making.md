@@ -1,12 +1,12 @@
 ---
 title: "Why Kids Learn Better by Making: A Parent's Guide to STEAM"
-description: "STEAM education for kids works best when children build things they care about. Learn why making beats memorising, what to look for and easy home projects."
+description: "STEAM education for kids works best when children build what they care about. See why making beats memorising, how to pick a program and what to try at home."
 slug: "why-kids-learn-better-by-making"
 date: "2026-11-21"
-updated: "2026-11-26"
+updated: "2026-11-28"
 category: "kids"
 cover: "/images/blog/why-kids-learn-better-by-making.jpg"
-coverAlt: "Two children testing a cardboard flood alarm with a buzzer and wire sensor dipped in a cup of water during a small-group Learning Studio in Maadi, Cairo"
+coverAlt: "Children learning hands-on with small electronic parts at a makerspace workbench, with laptops in front of them and shelves of parts boxes behind"
 keywords: ["STEAM education for kids", "learning by making", "project-based learning kids Cairo", "constructionism for parents", "STEAM activities at home", "hands-on learning for children", "kids maker classes Maadi"]
 author: "San3a Academy Education Team"
 program: "learning-studios"
@@ -25,11 +25,11 @@ faq:
 
 Your child memorises the parts of a plant cell for Thursday's quiz and has forgotten them by Sunday. Yet the same child can explain, in detail, every rule of a game they invented with their cousins last summer. That gap has nothing to do with intelligence. It has everything to do with *how* learning happens. **STEAM education for kids** (science, technology, engineering, arts and maths) works best when children are not just told how the world works, but get to build a small piece of it themselves.
 
-Below, we explain why learning by making sticks, what it builds beyond tech, how to judge a program, and easy activities to try at home.
+Below, we explain why learning by making sticks, what it builds beyond tech and how to judge a program, then share easy activities to try at home.
 
 ## What is STEAM education for kids, and where does making fit?
 
-The "A" for arts in STEAM is not decoration. Design, colour, storytelling and form are what turn a working circuit into something a child is proud to show the whole family.
+STEAM adds an "A" for arts to the familiar STEM subjects, and that "A" is not decoration. Design, colour, storytelling and form are what turn a working circuit into something a child is proud to show the whole family.
 
 But STEAM is not a checklist of subjects. A worksheet about electricity is science content. A child wiring an LED into a cardboard lighthouse they designed themselves is STEAM learning. The difference is **making**. When children make, the subjects stop being separate boxes and become tools they reach for because their project needs them.
 
@@ -107,7 +107,7 @@ To match tools and activities to your child's age, read our [coding for kids gui
 
 ## How San3a Academy's Learning Studios help
 
-San3a Academy is built on constructionist learning: purposeful, real-world problems, maker technology, and learning by building something you care about. Our **Learning Studios** bring that approach to children in Grades 1–6:
+San3a Academy's method combines three things: purposeful projects that solve real problems, maker technology and constructionist learning, which means learning by building something you care about. Our **Learning Studios** bring that approach to children in Grades 1–6:
 
 - **Project-based and in person** in Maadi, Cairo.
 - **Small groups,** with a maximum of six learners per studio, so every child gets real attention.

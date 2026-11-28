@@ -6,8 +6,8 @@ date: "2026-11-07"
 updated: "2026-11-26"
 category: "educators"
 cover: "/images/blog/design-thinking-in-the-classroom.jpg"
-coverAlt: "Teachers at a San3a Academy workshop in Maadi, Cairo, building cardboard prototypes and grouping sticky notes on a wall during a design thinking session"
-keywords: ["design thinking for teachers", "design thinking classroom activities", "teacher training Egypt", "design thinking lesson plan", "design thinking assessment", "STEAM teacher training", "project-based learning for teachers"]
+coverAlt: "A group of women laughing and smiling together in the audience of an auditorium with rows of red seats"
+keywords: ["design thinking for teachers", "design thinking in the classroom", "design thinking classroom activities", "teacher training Egypt", "design thinking lesson plan", "design thinking assessment", "STEAM teacher training", "project-based learning for teachers"]
 author: "San3a Academy Education Team"
 program: "design-thinking-bootcamp"
 related: ["school-makerspace-on-a-budget", "why-kids-learn-better-by-making"]
@@ -37,11 +37,11 @@ Design thinking is a human-centred way to solve problems. Instead of starting wi
 
 For teachers, the value is not the vocabulary but the shift in the room. Students stop asking "Is this the right answer?" and start asking "Does this work for the person we're helping?" They practise listening, teamwork, creativity and resilience, and they use science, maths and language because their project needs them. If you want the learning theory behind this, our post on [why kids learn better by making](../why-kids-learn-better-by-making/) explains constructionism in plain language.
 
-One honest note: the stages are not a straight line, and real designers loop back whenever a test fails. A 45-minute lesson runs one fast loop. That is enough to build the habit; deeper projects can come later.
+One honest note: the stages are not a straight line, and real designers loop back whenever a test fails. A 45-minute lesson runs one fast loop, which is enough to build the habit.
 
 ## The five stages, adapted to a 45-minute class
 
-The secret to fitting design thinking into one period is strict timing and a small, concrete challenge. Here is a plan that works for most age groups from upper primary upwards:
+The secret to fitting design thinking into one period is strict timing and a small, concrete challenge. This plan suits most age groups from upper primary upwards:
 
 | Stage | Time | What students do | Your move as teacher |
 |---|---|---|---|
@@ -57,7 +57,7 @@ That adds up to exactly 45 minutes. Put a large, visible timer on the board and 
 
 ## A ready lesson: the heavy schoolbag challenge
 
-Heavy schoolbags are a daily complaint in many Egyptian schools, making them an ideal first challenge. This lesson suits Grades 4–9 and connects naturally to science (forces and weight), maths (measuring and estimating) and language (interviewing and writing).
+Heavy schoolbags are a familiar complaint in many Egyptian schools, which makes them an ideal first challenge. This lesson suits Grades 4–9 and connects naturally to science (forces and weight), maths (measuring and estimating) and language (interviewing and writing).
 
 **The challenge:** *Help a classmate carry what they need to school more comfortably.*
 
@@ -95,7 +95,7 @@ Forty or more students can make hands-on work feel impossible. These habits keep
 - **Agree on an attention signal.** A clap pattern or raised hand, practised once, beats raising your voice over forty excited builders.
 - **Swap presentations for a gallery walk.** Teams leave prototypes on their desks and rotate to leave feedback notes. Everyone shares in five minutes instead of forty.
 - **Use the space you have.** Push two desks together, or take the prototyping stage to the corridor or playground.
-- **Support mixed abilities.** Sentence starters, picture prompts and well-chosen roles help quieter or struggling students contribute meaningfully.
+- **Support mixed abilities.** Sentence starters, picture prompts and well-chosen roles help quieter or struggling students contribute.
 
 ## How to assess design thinking without killing creativity
 
@@ -117,12 +117,12 @@ Share the rubric before the lesson, so students know that listening and improvin
 
 ## How San3a Academy supports design thinking for teachers
 
-San3a Academy is the education arm of San3a Tech, a social enterprise founded in 2012. Our method combines real problems, maker technology and constructionist learning: people learn best by building something they care about. Design thinking fits naturally inside that method, and it is already part of the curriculum in programs such as Girls Make.
+San3a Academy is the education arm of San3a Tech, a social enterprise founded in 2012. Our method combines real problems, maker technology and constructionist learning: people learn best by building something they care about. Design thinking fits naturally inside that method, and it is already part of the curriculum in programs such as [Girls Make](../../programs/girls-make/).
 
 For educators, there are two paths:
 
 - **[Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/):** a practical, project-based bootcamp for STEAM educators and facilitators, relaunching in a hybrid format. You practise the method yourself before taking it to your students.
-- **[EduMakers Diploma](../../programs/edumakers/):** a program of about 13 weeks for teachers in Cairo and Aswan, part of Nur Tech and funded by the Drosos Foundation. Its first cohort of 51 teachers graduated in October 2026 after more than 166 learning hours, 32 interactive labs, over 130 classroom experiments and two integrated projects.
+- **[EduMakers Diploma](../../programs/edumakers/):** a roughly 13-week intensive diploma plus a six-month applied fellowship for teachers and educators in Cairo and Aswan, part of Nur Tech, a three-year initiative supported by the Drosos Foundation. Its first cohort of 51 teachers graduated in October 2026 after more than 166 learning hours, 32 interactive labs, over 130 classroom experiments and two integrated projects.
 
 See everything we offer on our [educators page](../../educators/).
 
@@ -130,4 +130,4 @@ See everything we offer on our [educators page](../../educators/).
 
 Design thinking in the classroom does not need a new building, a new budget or a new timetable. It needs one real user, one clear challenge, a box of cardboard and a timer. Run the schoolbag challenge once, watch your students design for someone they know, and adjust. Like their prototypes, your first lesson only has to be good enough to learn from.
 
-**Want to go deeper alongside other educators? [Register your interest in the Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/)** through our short form, and the San3a team will follow up on WhatsApp with dates, fees and details.
+**Want to go deeper alongside other educators? [Register your interest in the Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/)** through our short form, and the San3a Academy team will follow up on WhatsApp with dates, fees and details.

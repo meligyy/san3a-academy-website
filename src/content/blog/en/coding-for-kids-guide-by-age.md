@@ -3,10 +3,10 @@ title: "Coding for Kids: What to Learn at Every Age (Grades 1–6)"
 description: "Coding for kids by age: what to learn in Grades 1–6, from unplugged games and Scratch to micro:bit robots, plus screen-time tips and signs of a good class."
 slug: "coding-for-kids-guide-by-age"
 date: "2026-11-14"
-updated: "2026-11-26"
+updated: "2026-11-28"
 category: "kids"
 cover: "/images/blog/coding-for-kids-guide-by-age.jpg"
-coverAlt: "A small group of primary-school children around a workbench in San3a Academy's Maadi studio: one presses a button on a micro:bit to start a cardboard robot, another tests a Scratch game on a laptop, while a facilitator kneels beside them"
+coverAlt: "A boy holds crocodile-clip wires connected to a Makey Makey-style board to play an on-screen piano on a laptop, while a facilitator stands behind him at a table of laptops and jumper wires"
 keywords: ["coding for kids by age", "coding for kids", "Scratch for kids", "kids programming classes Cairo", "robotics for kids Egypt", "micro:bit for kids", "unplugged coding activities"]
 author: "San3a Academy Education Team"
 program: "learning-studios"
@@ -23,7 +23,7 @@ faq:
     a: "San3a Academy runs Learning Studios for children in Grades 1–6 in Maadi, Cairo, with small groups of no more than six learners exploring coding, electronics and digital fabrication. No prior experience is needed."
 ---
 
-Your seven-year-old unlocks the tablet faster than you do, a cousin's son is apparently "learning Python," and every other ad promises your child will build an app by summer. So where should your child start? Is first grade too early? Is sixth grade too late? The honest answer is that **coding for kids** works best when it matches the child's age, not the hype. A six-year-old and an eleven-year-old can both learn to think like programmers, but they need very different tools, activities and amounts of screen time to get there.
+Your seven-year-old unlocks the tablet faster than you do, a cousin's son is apparently "learning Python", and every other ad promises your child will build an app by summer. So where should your child start? Is first grade too early? Is sixth grade too late? The honest answer is that **coding for kids** works best when it matches the child's age, not the hype. A six-year-old and an eleven-year-old can both learn to think like programmers, but they need very different tools, activities and amounts of screen time to get there.
 
 This guide breaks down coding for kids by age, Grades 1–6: what to learn at each stage, projects that fit, healthy screen time and the signs of a good class.
 
@@ -37,7 +37,7 @@ The core ideas of programming don't change with age. Coding comes down to a hand
 - **Variables:** remembering a value, like a score.
 - **Debugging:** finding out why something doesn't work, then fixing it.
 
-What changes is *how* a child reaches those ideas. Young children are still learning to read and understand the world mostly through their bodies and the objects around them. Older children can follow written instructions, hold several steps in their heads and handle more abstract ideas. Good teaching meets each child where they are.
+What changes is *how* a child reaches those ideas. Young children are still learning to read, and they understand the world mostly through their bodies and the objects around them. Older children can follow written instructions, hold several steps in their heads and handle more abstract ideas. Good teaching meets each child where they are.
 
 Here is a quick map:
 

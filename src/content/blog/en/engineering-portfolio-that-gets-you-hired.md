@@ -1,12 +1,12 @@
 ---
-title: "How to Build a Hardware Portfolio That Gets You Hired"
+title: "How to Build an Engineering Portfolio That Gets You Hired"
 description: "Build an engineering portfolio that gets you hired: what to show for every hardware project, where to host it, and how to talk about it in your interviews."
 slug: "engineering-portfolio-that-gets-you-hired"
 date: "2026-10-06"
-updated: "2026-11-26"
+updated: "2026-11-28"
 category: "careers"
 cover: "/images/blog/engineering-portfolio-that-gets-you-hired.jpg"
-coverAlt: "A young maker at the electronics bench in Fab Lab Egypt, Maadi, filming a laser-cut ESP32 prototype with a phone, next to a sketchbook and a laptop showing CAD"
+coverAlt: "Eight makers smiling in a classroom as they hold up the prototypes they built, including laser-cut wooden enclosures and wired electronics"
 keywords: ["engineering portfolio", "hardware portfolio", "maker portfolio", "portfolio for fresh graduates", "engineering projects for CV", "GitHub portfolio for engineers", "capstone project portfolio"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"
@@ -23,9 +23,9 @@ faq:
     a: "Yes. A portfolio is built from projects, not degrees. Programs like San3a Academy's Maker Diploma need no prior technical experience and end with a capstone project you can document and show."
 ---
 
-You've sent out application after application. Your CV lists Arduino, CAD, C++ and "strong problem-solving skills," just like every other CV in the pile, and the replies aren't coming. The problem usually isn't that you lack skills. It's that nobody can *see* them. A **hardware portfolio** fixes that. It turns "I know Arduino" into "here's the water-tank alarm I designed, wired, coded and enclosed, and here's what broke along the way." This guide shows you what to include for each project, where to host your engineering portfolio, and how to talk about it in an interview so it actually gets you hired.
+You've sent out application after application. Your CV lists Arduino, CAD, C++ and "strong problem-solving skills", just like every other CV in the pile, and the replies aren't coming. The problem usually isn't that you lack skills. It's that nobody can *see* them. An **engineering portfolio** fixes that. It turns "I know Arduino" into "here's the water-tank alarm I designed, wired, coded and enclosed, and here's what broke along the way." This guide shows you what to include for each hardware project, where to host your portfolio, and how to talk about it in an interview so it actually gets you hired.
 
-## Why a hardware portfolio beats a longer CV
+## Why an engineering portfolio beats a longer CV
 
 A CV makes claims. A portfolio provides evidence. For hardware, embedded and product roles, hiring managers want to know whether you can take a vague idea to a working object, and explain your decisions along the way. A bullet point can't show that. A documented project can.
 
@@ -35,7 +35,7 @@ This matters even more if you're just starting out. You may not have years of ex
 - **It gives the interviewer something to ask about,** and on your own work you're the expert in the room.
 - **It shows how you think.** Iterations, trade-offs and honest failures reveal judgement, which is what employers are really trying to assess.
 
-Software developers have long shown their work on GitHub. Hardware people need the same habit, with one twist: the work is physical, so you have to capture it on purpose.
+Software developers have long shown their work on GitHub. Hardware engineers and makers need the same habit, with one twist: the work is physical, so you have to capture it on purpose.
 
 ## What to include for each project in your hardware portfolio
 
@@ -68,22 +68,22 @@ The golden rule: **document while you build.** The small details that make a pro
 Not every project deserves equal space. Your portfolio should be led by one or two **anchor projects**: substantial builds that bring several skills together. For many learners, the natural anchor is a capstone project, because it typically combines:
 
 1. A real problem with a real user.
-2. A designed and fabricated body, laser-cut, 3D-printed or both.
+2. A body you designed and fabricated: laser-cut, 3D-printed or both.
 3. Electronics and sensors you wired yourself.
 4. Firmware you wrote, often with some form of connectivity.
 5. Testing, iteration and a working demo.
 
 Put your anchor project first with the most detailed write-up. Smaller projects, like a sensor experiment or a quick IoT test, still earn a place if they show a specific skill, but keep them brief.
 
-Capstones are often team efforts, so state your role clearly: "I designed the enclosure and wrote the sensor code; my teammate built the dashboard." Interviewers will probe it anyway.
+Capstones are often team efforts, so state your role clearly: "I designed the enclosure and wrote the sensor code; my teammate built the dashboard." Interviewers will ask about it anyway.
 
 ## Where to host your hardware portfolio: GitHub, a simple site and a PDF
 
-You don't need a flashy website, just something easy to open, scan and share. Most makers combine three formats:
+You don't need a flashy website, just something easy to open, scan and share. A practical setup combines three formats:
 
 - **GitHub.** One repository per project containing the code, CAD files, wiring diagram and photos, plus a README that follows the seven elements above. Pin your best projects to your profile.
 - **A simple portfolio site.** A single page, for example on GitHub Pages or a free site builder, with a card for each project: photo, one-line problem, skills used and a link to the full write-up. Make sure it works well on a phone, because many recruiters will open it there.
-- **A one-page PDF.** Handy for email applications and printed interviews. Feature your top three projects, each with a photo and a link.
+- **A one-page PDF.** Handy for email applications, and easy to print for in-person interviews. Feature your top three projects, each with a photo and a link.
 
 Then link your portfolio from your CV, LinkedIn profile and email signature, using the same project names everywhere.
 
@@ -111,11 +111,11 @@ If you can, bring the physical prototype. Few things make an interview as memora
 
 ## How San3a Academy helps you build a portfolio that gets you hired
 
-San3a Academy, the education arm of San3a Tech, counts Employability & Upskilling among its five pillars, and its programs are 100% practical and project-based, so you leave with real builds to document, not notes to memorise.
+San3a Academy is the education arm of San3a Tech, and Employability & Upskilling is one of its five pillars. Its programs are 100% practical and project-based, so you leave with real builds to document, not notes to memorise.
 
-The flagship [Maker Diploma](../../programs/maker-diploma/) takes you from an idea to a working prototype in about 11 weeks, combining in-person practical Saturdays at San3a HQ and Fab Lab Egypt in Maadi with online lectures and weekly assignments. Its modules map neatly onto a strong hardware portfolio: CAD, Laser & 3D Printing; Electricity & Circuits; Microcontroller Programming; Device Communication; and a **Capstone Project** that becomes your natural anchor. Materials and documentation are in English, so you practise writing up work the way engineering teams do. No prior technical experience is needed, and you graduate with a certificate that can be verified online.
+The flagship [Maker Diploma](../../programs/maker-diploma/) takes you from an idea to a working prototype in about 11 weeks, combining in-person practical sessions on Saturdays at San3a HQ and Fab Lab Egypt in Maadi with online lectures and weekly assignments. Its modules map neatly onto a strong hardware portfolio: CAD, Laser & 3D Printing; Electricity & Circuits; Microcontroller Programming; Device Communication; and a **Capstone Project** that becomes your natural anchor. Materials and documentation are in English, so you practise writing up work the way engineering teams do. No prior technical experience is needed, and you graduate with a certificate that can be verified online.
 
-In San3a's graduate survey, 91% of Maker Diploma graduates said they gained new technical skills and 42% found a better job. Want a shorter first step? [ESP32 for Beginners](../../programs/esp32-for-beginners/) helps you build your own smart device in 10 weeks, which makes an excellent first portfolio project.
+In San3a's graduate survey, 91% of Maker Diploma graduates said they gained new technical skills and 42% found a better job. Prefer a more focused first step? [ESP32 for Beginners](../../programs/esp32-for-beginners/) helps you build your own smart device in 10 weeks, which makes an excellent first portfolio project.
 
 To choose which skills to showcase, read our guide to the [hands-on tech skills employers in Egypt are looking for](../tech-skills-employers-want-egypt/) and our [embedded systems career roadmap](../embedded-systems-career-roadmap/).
 

@@ -3,7 +3,7 @@ title: "Girls in STEM in Egypt: Closing the Gap by Making"
 description: "Girls in STEM in Egypt face barriers: confidence, role models and family trust. See how hands-on making closes the gap, with tips for parents and teachers."
 slug: "girls-in-stem-egypt"
 date: "2026-10-23"
-updated: "2026-11-26"
+updated: "2026-11-28"
 category: "community"
 cover: "/images/blog/girls-in-stem-egypt.jpg"
 coverAlt: "A team of teenage girls testing an Arduino-powered prototype in a laser-cut wooden enclosure at a Girls Make maker hub, with a 3D printer working in the background"
@@ -14,22 +14,22 @@ related: ["why-kids-learn-better-by-making", "what-is-a-maker-diploma"]
 featured: false
 faq:
   - q: "Who can join Girls Make?"
-    a: "Girls Make is a summer program for girls aged 14–18 in Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut and Aswan."
+    a: "Girls Make is for girls from Grade 8 to Grade 11 (2nd preparatory to 2nd secondary) at government schools who live in Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut or Aswan. For the 2027 cycle, the grade is the one she will be in during the school year starting September 2027. Private, international, STEM and applied-technology schools are not included."
   - q: "Is Girls Make free?"
-    a: "Yes. Girls Make is free for participants because it is funded by Chevron."
+    a: "Yes. Girls Make is free for participants, sponsored by Chevron in collaboration with the Ministry of Petroleum. Girls who receive final acceptance pay a commitment deposit, which is refunded in full when they graduate."
   - q: "What will my daughter learn in Girls Make?"
-    a: "She will learn 3D design in TinkerCAD, laser cutting and 3D printing, electronics with Arduino, programming and logic with mBlock, and design thinking. The program also builds soft skills such as teamwork, communication and presenting her work."
+    a: "Through more than 100 hands-on activities over 11 weeks, she will learn 3D design in TinkerCAD, laser cutting and 3D printing, electronics with Arduino, programming and logic with mBlock, and design thinking. The program also builds teamwork, communication and the confidence to present her work."
   - q: "How can I encourage my daughter's interest in STEM at home?"
     a: "Give her real tools and small fixing jobs, praise her effort and strategy rather than \"talent\", and help her meet women who work in science and technology. Being there when she presents her projects also shows her that her work matters."
 ---
 
 Your daughter solves maths problems faster than anyone in her class and fixes the TV remote when nobody else can. Yet when relatives ask what she wants to study, "engineering" never comes up, and when the teacher asks for a volunteer to wire the circuit, her hand stays down. If you are a parent or a teacher, you have probably seen this moment. The challenge for **girls in STEM in Egypt** is rarely ability. It is confidence, visibility and opportunity, and all three are things we can change.
 
-Below: the real barriers, why hands-on making breaks them down, what we have learned from Girls Make, and practical tips for parents and teachers.
+This guide covers the real barriers, why hands-on making breaks them down, what we have learned from Girls Make, and practical tips for parents and teachers.
 
 ## Why girls in STEM in Egypt still face a gap
 
-Egyptian girls study science and maths, and many excel. International reports, including work by UNESCO, have long pointed to a puzzle across the Arab region: young women often study science in large numbers, yet noticeably fewer go on to build careers in engineering and technology.
+Egyptian girls study science and maths, and many excel. International reports, including work by UNESCO, have pointed to a striking pattern across the Arab region: young women often study science in large numbers, yet noticeably fewer go on to build careers in engineering and technology.
 
 So the gap rarely opens in the classroom. It opens at the transitions: choosing a secondary-school track, picking a university faculty, applying for a first technical job. At each step, a few more girls quietly decide that tech "isn't for someone like me". That is why any serious conversation about women in engineering in Egypt has to start long before graduation day, with the experiences girls have at 14, 15 and 16.
 
@@ -62,13 +62,15 @@ Making means designing and building real things: modelling an object in CAD, cut
 - **Mistakes become normal.** A print fails, a circuit stays dark, you try again. That is resilience, learned safely.
 - **Families can see the results.** A working prototype at a showcase speaks louder than a report card. When parents see what their daughter built, trust and support grow.
 
-This is the idea behind constructionist learning, the heart of San3a Academy's method: people learn best by building something they care about. For the thinking behind it, read [why kids learn better by making](../why-kids-learn-better-by-making/).
+This is the idea behind constructionist learning, the heart of San3a Academy's method: people learn best by building something they care about. For more, read [why kids learn better by making](../why-kids-learn-better-by-making/).
 
-## Girls Make: one of the STEM programs for girls built around making
+## Girls Make: a free STEM program for girls built around making
 
-Girls Make is San3a Academy's free summer program for girls aged 14–18, funded by Chevron. It runs in seven governorates: Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut and Aswan, because a talented girl in Aswan should not have to live in the capital to get her hands on a 3D printer.
+Girls Make is San3a Academy's free summer program for girls in Grades 8–11 (2nd preparatory to 2nd secondary) at government schools. It is sponsored by Chevron in collaboration with the Ministry of Petroleum and runs in seven governorates: Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut and Aswan. A talented girl in Aswan should not have to move to the capital to get her hands on a 3D printer.
 
-The curriculum weaves together five strands:
+The format also answers the questions families tend to ask. The 2027 cycle runs for 11 weeks, from June to September, three days a week from 11 am to 4 pm, at a hub in each girl's own governorate. Selection follows four clear steps: an online application, an interview, a bootcamp and final acceptance.
+
+Across more than 100 hands-on activities, the curriculum weaves together five strands:
 
 1. **Digital fabrication and 3D design** with TinkerCAD, laser cutting and 3D printing.
 2. **Electronics and physical computing** with Arduino.
@@ -76,17 +78,17 @@ The curriculum weaves together five strands:
 4. **Design thinking**, to understand a real problem before trying to solve it.
 5. **Maker mindset and soft skills**, including teamwork, communication and presenting your work.
 
-Here is what the results look like so far:
+The results so far:
 
 | Girls Make indicator | Result |
 |---|---|
 | Graduates | 289 out of 300 participants, in seven cities |
 | More confident with CAD and 3D printing | 89% |
-| Teamwork and communication skills | 90% |
+| Stronger teamwork and communication skills | 90% |
 | More interested in STEM careers | 70% |
 | Applications in 2026 | 927 |
 
-Almost every girl who started finished, and 70% left more interested in STEM careers. The 927 applications in 2026 show something just as important: when girls and families are offered a trusted, hands-on opportunity, they show up.
+Almost every girl who started finished. The 927 applications in 2026 show something just as important: when girls and families are offered a trusted, hands-on opportunity, they show up.
 
 ## Tips for parents: supporting your daughter in STEM
 
@@ -95,7 +97,7 @@ You don't need to be an engineer to raise one. Start here:
 - **Praise effort and strategy, not "talent".** "You kept testing until it worked" builds more resilience than "you're so clever".
 - **Hand her the tools.** Let her assemble the new shelf, replace the batteries or tighten the loose cupboard door. Small fixes build big confidence.
 - **Watch the language at home.** Avoid labelling subjects or jobs as "for boys". Children absorb more than we think.
-- **Find role models together.** Ask a relative who works in engineering or software to talk about their day, or visit Maker Faire Cairo, San3a's yearly family festival of making.
+- **Find role models together.** Ask a relative who works in engineering or software to talk about their day, or take her to Maker Faire Cairo, San3a's yearly family festival of making.
 - **Ask programs the right questions.** Where are sessions held? Who supervises? What will she build? Good programs welcome these questions.
 - **Show up for the showcase.** When she presents her project, be in the room. Your presence tells her this matters.
 
@@ -109,18 +111,18 @@ Teachers shape how girls see themselves in STEM, often in small, everyday moment
 4. **Normalise failure.** Celebrate the third version of a prototype, not just the first one that worked.
 5. **Bring women into the room.** A video call with a woman engineer can change a girl's picture of her future.
 
-For structured ways to bring this hands-on approach into your school, browse our [programs for educators](../../educators/).
+To bring this approach into your school, browse our [programs for educators](../../educators/).
 
 ## How San3a Academy helps girls in STEM in Egypt
 
 San3a Academy is the education arm of San3a Tech, a social enterprise founded in 2012. Access and inclusion is one of our five pillars, and our method is simple: real problems, maker technology and learning by building something you care about.
 
-- **[Girls Make](../../programs/girls-make/)** is free for girls aged 14–18 in seven governorates, funded by Chevron.
-- **A next step for young women:** our flagship [Maker Diploma](../../programs/maker-diploma/) takes learners from an idea to a working prototype, with no prior technical experience needed. Of its 509 graduates since 2015, 44% are women. Find out more in [what is a Maker Diploma](../what-is-a-maker-diploma/).
-- **For teachers:** EduMakers and the Design Thinking Bootcamp help educators bring maker-centred learning into their classrooms.
+- **[Girls Make](../../programs/girls-make/)** is free for girls in Grades 8–11 at government schools in seven governorates.
+- **A next step for young women:** our flagship [Maker Diploma](../../programs/maker-diploma/) takes learners from an idea to a working prototype, with no prior technical experience needed. Of its 509 graduates since 2015, 44% are women. Read [what is a Maker Diploma](../what-is-a-maker-diploma/) to learn more.
+- **For teachers:** the [EduMakers Diploma](../../programs/edumakers/) and the [Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/) help educators bring maker-centred learning into their classrooms.
 
 ## Conclusion: build the evidence, one project at a time
 
 Closing the gap for girls in STEM in Egypt is not about convincing girls they are capable. They already are. It is about real tools, real problems, visible role models and a space families trust, and then letting the projects speak. Every prototype a girl builds is evidence that she belongs. As we say at San3a: "We exist to turn potential into possibility."
 
-**Know a curious girl aged 14–18? [Explore Girls Make](../../programs/girls-make/)** and share it with her family. Fill in the short form on the program page, and our team will follow up on WhatsApp with dates and details.
+**Know a curious girl in Grades 8–11 at a government school? [Explore Girls Make](../../programs/girls-make/)** and share it with her family. Her application starts online, on the program page.

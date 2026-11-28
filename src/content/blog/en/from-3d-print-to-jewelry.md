@@ -3,7 +3,7 @@ title: "From 3D Print to Jewelry: How Digital Fabrication Is Changing Craft"
 description: "How 3D printed jewelry is made: sketch, jewelry design CAD, resin or wax printing, lost wax casting and hand finishing, and why craft and tech work together."
 slug: "from-3d-print-to-jewelry"
 date: "2026-09-22"
-updated: "2026-11-26"
+updated: "2026-11-28"
 category: "fabrication"
 cover: "/images/blog/from-3d-print-to-jewelry.jpg"
 coverAlt: "A jewelry maker at Fab Lab Egypt in Maadi holding a 3D-printed resin ring model beside a freshly polished cast metal ring, with pencil sketches and a laptop showing the ring in CAD on the workbench"
@@ -20,12 +20,12 @@ faq:
   - q: "Will 3D printing replace traditional jewelers?"
     a: "No. It speeds up the slow, risky step of carving and re-carving a model, but casting, cleaning, stone setting and polishing still depend on skilled hands and a trained eye."
   - q: "How do I join the From 3D Print to Jewelry workshop in Cairo?"
-    a: "It is a 2-day workshop run by San3a Academy with Fab Lab Egypt and jewelry designer Zaid Dabbas in Maadi. Register through the short form on the program page, and the team follows up on WhatsApp with dates, fees and details."
+    a: "It is a 2-day workshop run by San3a Academy with Fab Lab Egypt and jewelry designer Zaid De3bs, held in Maadi, Cairo. Register through the short form on the program page, and the team follows up on WhatsApp with dates, fees and details."
 ---
 
 You have a piece of jewelry in your head: a ring carrying your grandmother's initials in Arabic calligraphy, a pendant shaped like a lotus, a cuff that echoes a mashrabiya screen. The hard part is getting it out. Carving it in wax by hand takes years of practice, describing it to a jeweler means hoping they see what you see, and every mistake made in metal costs real money.
 
-This is where **3D printed jewelry** changes the game. You design the piece on a computer, print a precise model and turn it into metal with a casting technique that is thousands of years old. This guide follows the full workflow, from sketch to CAD, 3D print, casting and finishing, and shows why digital fabrication is giving craft a new beginning rather than an ending.
+This is where **3D printed jewelry** comes in. You design the piece on a computer, print a precise model and turn it into metal with a casting technique that is thousands of years old. This guide follows the full workflow, from sketch to CAD, 3D print, casting and finishing, and shows why digital fabrication is giving craft a new beginning rather than an ending.
 
 ## What 3D Printed Jewelry Really Means
 
@@ -51,13 +51,13 @@ Rings, pendants, earrings and cufflinks all pass through the same five stages:
 | 4. Casting | Replace the model with metal by lost wax casting | Flask, investment, kiln | Rushing the burnout |
 | 5. Finishing | Remove the sprue, file, polish, set stones | Files, sandpaper, polishing motor | Polishing away fine detail |
 
-In practice you loop: print a cheap test, try it on, adjust the CAD file, print again. That fast, low-cost loop is digital fabrication's real superpower.
+In practice you loop: print a cheap test, try it on, adjust the CAD file, print again. That fast, low-cost loop is the real advantage of digital fabrication.
 
 ## From Sketch to Jewelry Design in CAD
 
 Start on paper. Sketch front and side views, rough proportions and where any stone sits. Then measure what the piece must fit, such as a ring size (the inside diameter, not the outside) or the exact dimensions of a stone.
 
-Next, rebuild the idea in **jewelry design CAD**. Beginners can block out simple forms in a free browser tool such as TinkerCAD. Parametric programs such as Fusion let you change a ring size by editing one number. Many professional jewelers work in Rhino, while sculpted, organic pieces are often modelled in Blender or ZBrush. New to CAD? Our [CAD for beginners guide](../cad-for-beginners-sketch-to-laser-cut/) walks you through the basics with a real project.
+Next, rebuild the idea in **jewelry design CAD**. Beginners can block out simple forms in a free browser tool such as TinkerCAD. Parametric programs such as Fusion let you change a ring size by editing one number. Many professional jewelers work in Rhino, while sculpted, organic pieces are often modeled in Blender or ZBrush. New to CAD? Our [CAD for beginners guide](../cad-for-beginners-sketch-to-laser-cut/) walks you through the basics with a real project.
 
 Whatever software you choose, design for casting from the first click:
 
@@ -89,7 +89,7 @@ Lost wax casting, also called investment casting, is where the model becomes met
 4. **Cast.** Molten metal fills the cavity, usually helped by vacuum or centrifugal force.
 5. **Break out.** Once cooled, the investment is washed away to reveal a rough metal piece on its sprue.
 
-Then the jeweler's hands take over. The sprue is cut off, the surface is filed and sanded through finer grits, and the piece is polished to a mirror shine or given a matte or textured finish. Stones are set, and some pieces are plated or oxidised for contrast. No printer does this part for you.
+Then the jeweler's hands take over. The sprue is cut off, the surface is filed and sanded through finer grits, and the piece is polished to a mirror shine or given a matte or textured finish. Stones are set, and some pieces are plated or oxidized for contrast. No printer does this part for you.
 
 ## Craft Meets Code: Egypt Has Always Been a Nation of Makers
 
@@ -98,7 +98,7 @@ It's tempting to see 3D printing as the end of handcraft. We see it the other wa
 Digital fabrication doesn't erase that heritage; it hands it new tools:
 
 - **Less risk:** test ideas in inexpensive resin before committing silver or gold.
-- **More personalisation:** names, dates and calligraphy are easy to adjust for each customer.
+- **More personalization:** names, dates and calligraphy are easy to adjust for each customer.
 - **Repeatability:** once a design works, you can cast it again with consistent quality.
 - **New voices:** designers who never trained as carvers can bring ideas to life, and traditional jewelers can add CAD to the skills they already have.
 
@@ -108,14 +108,14 @@ The best work happens where both worlds meet: the precision of a CAD file and th
 
 San3a Academy is the education arm of San3a Tech, a social enterprise founded in 2012. Our learners build at Fab Lab Egypt in Maadi, Cairo, an open makerspace since 2012 and part of the global Fab Lab network, with 3D printers, laser cutters and CNC milling under one roof.
 
-Our **[From 3D Print to Jewelry](../../programs/3d-print-to-jewelry/)** workshop is a 2-day, hands-on experience run with Fab Lab Egypt and jewelry designer Zaid Dabbas. It follows the path in this article: from a 3D-printed model to casting a jewelry piece.
+Our **[From 3D Print to Jewelry](../../programs/3d-print-to-jewelry/)** workshop is a hands-on, 2-day course run with Fab Lab Egypt and jewelry designer Zaid De3bs. It takes you from a 3D-printed model to casting a jewelry piece of your own.
 
 Who is this jewelry workshop in Cairo for?
 
 - **Jewelry designers and artisans** adding CAD and 3D printing to their craft.
 - **Makers and 3D printing hobbyists** looking for a wearable use for their skills.
 - **Design, architecture and art students** who want a hands-on portfolio piece.
-- **Small brand owners** who want to prototype and personalise pieces.
+- **Small brand owners** who want to prototype and personalize pieces.
 
 Want to strengthen the design side first? [CAD & Digital Fabrication](../../programs/cad-digital-fabrication/) teaches you to design in CAD and make with laser cutters and 3D printers. All our courses are practical and project-based. Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details.
 
