@@ -21,11 +21,11 @@
   ],
   "en": {
     "title": "Physical AI Bootcamp",
-    "short": "Explore AI beyond the screen: in six hands-on sessions, train AI models and run them on an ESP32-S3 to build devices that sense, think and act.",
+    "short": "Explore AI beyond the screen: in six hands-on sessions, train AI models, connect them to hardware and run one on an ESP32-S3 to build devices that sense, think and act.",
     "seoTitle": "Physical AI Bootcamp — hands-on AI, TinyML & ESP32 course in Cairo",
-    "seoDescription": "Beginner Physical AI bootcamp in Maadi, Cairo: 24 in-person hours training image, sound and sensor models and running them offline on an ESP32-S3.",
+    "seoDescription": "Beginner Physical AI bootcamp in Maadi, Cairo: 24 in-person hours training image, sound and sensor models, then running one offline on an ESP32-S3.",
     "tagline": "When artificial intelligence leaves the screen.",
-    "summary": "Most AI lives in apps. Physical AI lives in things. In 24 hands-on hours you train image, sound and sensor models, connect their predictions to lights, motors and sound, and deploy them on an ESP32-S3 so they run on the device itself — ending with an autonomous, AI-powered prototype you built.",
+    "summary": "Most AI lives in apps. Physical AI lives in things. In 24 hands-on hours you train image, sound and sensor models, connect their predictions to lights, motors and sound, and deploy a model on an ESP32-S3 so it runs on the device itself — ending with an autonomous, AI-powered prototype you built.",
     "imageAlt": "Young makers testing interactive prototypes at a San3a Academy showcase",
     "duration": "6 sessions · 24 hours",
     "level": "Beginner-friendly — no AI experience needed",
@@ -170,7 +170,7 @@
       },
       {
         "q": "Does the AI run in the cloud?",
-        "a": "You train your first models in Google Teachable Machine, then deploy them on the ESP32-S3 itself with TinyML, so your final device runs offline. Along the way you learn when cloud AI or edge AI makes more sense."
+        "a": "You train your first models in Google Teachable Machine and connect their predictions to hardware. Then you deploy a model on the ESP32-S3 itself with TinyML, so your final device runs offline. Along the way you learn when cloud AI or edge AI makes more sense."
       },
       {
         "q": "Do I need to buy hardware?",
@@ -182,7 +182,7 @@
       },
       {
         "q": "Physical AI or IoT Explorers?",
-        "a": "Both start from zero with the ESP32. Physical AI is about devices that run AI models on the board to recognise images, sounds and motion; the <a href=\"../iot-explorers-bootcamp/\">IoT Explorers Bootcamp</a> is about connecting devices to the cloud and working with live data."
+        "a": "Both are beginner-friendly and built on the ESP32. Physical AI is about training AI models on images, sounds and sensor data, connecting them to hardware and running a model on the board itself; the <a href=\"../iot-explorers-bootcamp/\">IoT Explorers Bootcamp</a> is about connecting devices to the cloud and working with live data."
       },
       {
         "q": "I don’t live in Cairo — can I join?",
@@ -196,18 +196,18 @@
   },
   "ar": {
     "title": "معسكر الذكاء الاصطناعي التطبيقي (Physical AI)",
-    "short": "استكشف الذكاء الاصطناعي خارج الشاشة: في ٦ سيشنز عملية هتدرّب نماذج ذكاء اصطناعي وتشغّلها على ESP32-S3 علشان تبني أجهزة بتحس وبتفكر وبتتصرف.",
+    "short": "استكشف الذكاء الاصطناعي خارج الشاشة: في ٦ سيشنز عملية هتدرّب نماذج ذكاء اصطناعي وتربطها بالهاردوير وتشغّل نموذج منها على ESP32-S3 علشان تبني أجهزة بتحس وبتفكر وبتتصرف.",
     "seoTitle": "معسكر الذكاء الاصطناعي التطبيقي Physical AI — كورس ذكاء اصطناعي وTinyML وESP32 في القاهرة",
-    "seoDescription": "معسكر Physical AI للمبتدئين في المعادي: ٢٤ ساعة حضوري تدرّب فيها نماذج للصور والصوت والحساسات وتشغّلها أوفلاين على ESP32-S3.",
+    "seoDescription": "معسكر Physical AI للمبتدئين في المعادي: ٢٤ ساعة حضوري تدرّب فيها نماذج للصور والصوت والحساسات، وبعدها تشغّل نموذج منها أوفلاين على ESP32-S3.",
     "tagline": "لما الذكاء الاصطناعي يخرج من الشاشة.",
-    "summary": "أغلب الذكاء الاصطناعي عايش في تطبيقات. الذكاء الاصطناعي التطبيقي عايش في الأجهزة. في ٢٤ ساعة عملية هتدرّب نماذج للصور والصوت وبيانات الحساسات، وتربط توقعاتها بإضاءة وموتورات وصوت، وتنزّلها على ESP32-S3 علشان تشتغل على الجهاز نفسه — وتخلص بنموذج ذكي بيشتغل لوحده من صنع إيدك.",
+    "summary": "أغلب الذكاء الاصطناعي عايش في تطبيقات. الذكاء الاصطناعي التطبيقي عايش في الأجهزة. في ٢٤ ساعة عملية هتدرّب نماذج للصور والصوت وبيانات الحساسات، وتربط توقعاتها بإضاءة وموتورات وصوت، وتنزّل نموذج على ESP32-S3 علشان يشتغل على الجهاز نفسه — وتخلص بنموذج ذكي بيشتغل لوحده من صنع إيدك.",
     "imageAlt": "شباب بيجرّبوا نماذج تفاعلية في معرض صنعة أكاديمي",
-    "duration": "٦ سيشنز (٢٤ ساعة)",
+    "duration": "٦ سيشنز · ٢٤ ساعة",
     "level": "مناسب للمبتدئين — مش محتاج خبرة في الذكاء الاصطناعي",
     "location": "فاب لاب إيچيبت، المعادي، القاهرة",
     "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
     "overviewTitle": "تحس ← تفكر ← تتصرف",
-    "overview": "<p>الذكاء الاصطناعي التطبيقي (Physical AI) هو ذكاء اصطناعي بيحس بالعالم الحقيقي وبيتصرف فيه. في المعسكر ده هتتعلمه بنفس طريقة المهندسين: تحس ← تفكر ← تتصرف. هتجمع بياناتك بنفسك، وتدرّب نماذج على Google Teachable Machine، وتختبر إيه اللي بيشتغل وإيه اللي لأ (لو دخّلت بيانات وحشة، هتطلع نتايج وحشة)، وتربط النتايج بهاردوير حقيقي.</p><p>وبعدها تنقل الذكاء الاصطناعي من اللابتوب للبوردة: بتقنية TinyML جهازك بيشغّل النموذج أوفلاين على ميكروكنترولر ESP32-S3، فقراءة الحساس بتتحول على طول لقرار وفعل. وبتخلص بمشروع تخرج: جهاز ذكي بيشتغل لوحده على الحافة (edge).</p>",
+    "overview": "<p>الذكاء الاصطناعي التطبيقي (Physical AI) هو ذكاء اصطناعي بيحس بالعالم الحقيقي وبيتصرف فيه. في المعسكر ده هتتعلمه بنفس طريقة المهندسين: تحس ← تفكر ← تتصرف. هتجمع بياناتك بنفسك، وتدرّب نماذج على Google Teachable Machine، وتختبر إيه اللي بيشتغل وإيه اللي لأ (لو دخّلت بيانات وحشة، هتطلع نتايج وحشة)، وتربط النتايج بهاردوير حقيقي.</p><p>وبعدها تنقل الذكاء الاصطناعي من اللابتوب للبوردة: بتقنية TinyML جهازك بيشغّل النموذج أوفلاين على ميكروكنترولر ESP32-S3، فقراءة الحساس بتتحول على طول لقرار وفعل. وبتخلص بمشروع التخرج: جهاز ذكي مستقل (edge device) بيحس ويقرر ويتصرف لوحده.</p>",
     "learn": [
       "يعني إيه Physical AI، وامتى تستخدم الذكاء الاصطناعي على السحابة وامتى على الجهاز نفسه (edge)",
       "تبرمج ESP32-S3 بلغة C++‎ على VS Code وPlatformIO، وتتحكم في إضاءة NeoPixel وسيرفو وبازر وريليه",
@@ -258,7 +258,7 @@
         "n": 5,
         "title": "مشروع التخرج",
         "meta": "السيشن ٦",
-        "summary": "تبني وتعرض جهاز ذكي بيشتغل لوحده على الحافة (edge)."
+        "summary": "تبني وتعرض جهاز ذكي مستقل (edge device) بيحس ويقرر ويتصرف لوحده."
       }
     ],
     "projectsTitle": "أمثلة على اللي هتبنيه",
@@ -345,7 +345,7 @@
       },
       {
         "q": "الذكاء الاصطناعي بيشتغل على السحابة؟",
-        "a": "بتدرّب أول نماذجك على Google Teachable Machine، وبعدها تنزّلها على ESP32-S3 نفسها بتقنية TinyML، فجهازك النهائي بيشتغل أوفلاين. وفي السكة بتتعلم امتى الذكاء الاصطناعي على السحابة أنسب وامتى على الجهاز نفسه."
+        "a": "بتدرّب أول نماذجك على Google Teachable Machine وتربط توقعاتها بالهاردوير. وبعدها تنزّل نموذج على ESP32-S3 نفسها بتقنية TinyML، فجهازك النهائي بيشتغل أوفلاين. وفي السكة بتتعلم امتى الذكاء الاصطناعي على السحابة أنسب وامتى على الجهاز نفسه."
       },
       {
         "q": "لازم أشتري هاردوير؟",
@@ -357,7 +357,7 @@
       },
       {
         "q": "Physical AI ولا IoT Explorers؟",
-        "a": "الاتنين بيبدأوا من الصفر بـESP32. الـPhysical AI عن أجهزة بتشغّل نماذج ذكاء اصطناعي على البوردة نفسها علشان تتعرف على الصور والأصوات والحركة؛ و<a href=\"../iot-explorers-bootcamp/\">معسكر إنترنت الأشياء</a> عن توصيل الأجهزة بالسحابة والتعامل مع البيانات اللايف."
+        "a": "الاتنين مناسبين للمبتدئين ومبنيين على ESP32. الـPhysical AI عن تدريب نماذج ذكاء اصطناعي على الصور والأصوات وبيانات الحساسات، وربطها بالهاردوير، وتشغيل نموذج على البوردة نفسها؛ و<a href=\"../iot-explorers-bootcamp/\">معسكر إنترنت الأشياء</a> عن توصيل الأجهزة بالسحابة والتعامل مع البيانات اللايف."
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
