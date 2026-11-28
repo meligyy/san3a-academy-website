@@ -8,9 +8,10 @@ import StatsBand from '../components/StatsBand.astro';
 import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
+import StoryCard from '../components/StoryCard.astro';
 import { url, lp, t, fmtDate, pctOf } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { featuredPrograms, programsFor, posts, news } from '../lib/content.js';
+import { featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
 
@@ -18,9 +19,17 @@ interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const H = home;
-const featured = featuredPrograms().slice(0, 6);
+const featured = featuredPrograms().slice(0, 3);
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 3);
+// Home stories: up to three, preferring stories that have their own photo, one per program where possible.
+const homeStories = (() => {
+  const pool = [...stories.filter((x) => x.image && (x.quote || x.story)), ...stories.filter((x) => !x.image && x.quote)];
+  const out = [];
+  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.program === x.program)) out.push(x); }
+  for (const x of pool) { if (out.length < 3 && !out.includes(x)) out.push(x); }
+  return out;
+})();
 const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], educators: ['مدرسين', 'EDUCATORS'] };
 const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice(0, 12);
 ---
@@ -126,35 +135,8 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
     </div>
   </section>
 
-  <StatsBand lang={lang} />
 
-  <section class="section">
-    <div class="container split">
-      <div>
-        <span class="eyebrow"><span class="diamond"></span>{t(H.how.eyebrow, lang)}</span>
-        <h2 class="h-xl">{t(H.how.title, lang)}</h2>
-        <p class="lead">{t(H.how.lead, lang)}</p>
-        <div class="grid grid-2 mt-3">
-          {H.how.items.map((i) => (
-            <div class="reveal">
-              <span class="ltr" style="font-family:Montserrat,var(--f-display);font-weight:800;color:var(--red)">{i.k}</span>
-              <h3 class="h-sm mt-1" style="margin-bottom:4px">{lang === 'ar' ? i.ar : i.en}</h3>
-              <p class="muted mb-0" style="font-size:.96rem">{lang === 'ar' ? i.dar : i.den}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-      <div class="mosaic" aria-hidden="true">
-        <img class="a" src={url('/images/photos/gen-family-circuit-workshop.jpg')} alt="" loading="lazy" style="object-position:50% 50%" />
-        <img src={url('/images/photos/kids-girl-3d-pen.jpg')} alt="" loading="lazy" style="object-position:45% 40%" />
-        <img src={url('/images/photos/md-rfid-project-demo.jpg')} alt="" loading="lazy" style="object-position:55% 50%" />
-        <img src={url('/images/photos/gm-painting-pharaonic-panel.jpg')} alt="" loading="lazy" style="object-position:50% 50%" />
-        <img src={url('/images/photos/bc-iot-block-coding-sensors.jpg')} alt="" loading="lazy" style="object-position:50% 55%" />
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--night">
+  <section class="section section--night home-stories">
     <div class="container">
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{t(H.proof.eyebrow, lang)}</span>
@@ -162,19 +144,19 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
       </div>
         <a class="btn btn-outline" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
       </div>
-      <div class="grid grid-4">
-        {H.proof.stats.map((st) => (
-          <div style="border-top:3px solid var(--red);padding-top:16px">
-            <div class="ltr" data-count style="font-family:Montserrat,var(--f-display);font-weight:800;font-size:clamp(2.4rem,4vw,3.2rem);color:#fff;line-height:1">{st.n}</div>
+      <ul class="home-outcomes">
+        {H.proof.stats.map((st, k) => (
+          <li>
+            <span class="n ltr" data-count data-count-delay={k * 140}>{st.n}</span>
             {pctOf(st.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(st.n)}`}><i></i></span>}
-            <p class="mt-1" style="color:#E7D5DA">{st[lang]}</p>
-          </div>
+            <span class="l">{st[lang]}</span>
+          </li>
         ))}
-      </div>
-      <p class="mt-2" style="font-size:.85rem;color:#BFA9AF">{t(H.proof.source, lang)}</p>
+      </ul>
+      <div class="stories-grid stories-grid--home">{homeStories.map((x) => <StoryCard story={x} lang={lang} compact />)}</div>
+      <p class="mt-2 mb-0" style="font-size:.85rem;color:#BFA9AF">{t(H.proof.source, lang)}</p>
     </div>
   </section>
-
 
   <section class="section section--tight">
     <div class="container">
@@ -185,36 +167,29 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
     </div>
   </section>
 
-  {latestPosts.length > 0 && (
+  {(latestPosts.length > 0 || latestNews.length > 0) && (
     <section class="section section--alt">
       <div class="container">
         <div class="section-head">
-          <div><span class="eyebrow"><span class="diamond"></span>{L.nav_blog}</span><h2 class="h-xl">{L.blog_latest}</h2></div>
-          <a class="btn btn-outline" href={lp(lang, '/blog/')}>{L.nav_blog} <Icon name="arrow" class="arrow" /></a>
-        </div>
-        <div class="grid grid-3">{latestPosts.map((p) => <div class="reveal"><PostCard post={p} lang={lang} /></div>)}</div>
-      </div>
-    </section>
-  )}
-
-  {latestNews.length > 0 && (
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow"><span class="diamond"></span>{L.nav_news}</span><h2 class="h-lg">{lang === 'ar' ? 'آخر الأخبار والفعاليات' : 'Latest news & events'}</h2></div>
-          <a class="link-arrow" href={lp(lang, '/news/')}>{L.all_news} <Icon name="arrow" class="arrow" /></a>
+          <div><span class="eyebrow"><span class="diamond"></span>{lang === 'ar' ? 'الجديد' : 'Latest'}</span><h2 class="h-xl">{lang === 'ar' ? 'آخر الأخبار والمقالات' : 'News & articles'}</h2></div>
+          <div class="flex gap-2" style="flex-wrap:wrap">
+            <a class="btn btn-outline" href={lp(lang, '/news/')}>{L.nav_news}</a>
+            <a class="btn btn-outline" href={lp(lang, '/blog/')}>{L.nav_blog} <Icon name="arrow" class="arrow" /></a>
+          </div>
         </div>
         <div class="grid grid-3">
-          {latestNews.map((n) => (
-            <a class="ncard" href={lp(lang, `/news/${n.slug}/`)}>
+          {latestNews.slice(0, 1).map((n) => (
+            <a class="ncard reveal" href={lp(lang, `/news/${n.slug}/`)}>
               <img src={url(n.image || '/images/photos/gen-rc-plane-workshop-group.jpg')} alt="" loading="lazy" width="640" height="360" />
               <div class="nb">
-                <time datetime={n.date}>{fmtDate(n.date, lang)}</time>
+                <span class="pcard-kicker" style="color:var(--red)">{L.nav_news}</span>
                 <h3>{t(n.title, lang)}</h3>
                 <p>{t(n.summary, lang)}</p>
+                <time datetime={n.date}>{fmtDate(n.date, lang)}</time>
               </div>
             </a>
           ))}
+          {latestPosts.slice(0, latestNews.length ? 2 : 3).map((p) => <div class="reveal"><PostCard post={p} lang={lang} /></div>)}
         </div>
       </div>
     </section>

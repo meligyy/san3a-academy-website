@@ -221,6 +221,23 @@
     }
   }
 
+  // ---- stories filter (by program) ----
+  var storyGrid = d.querySelector('[data-stories]');
+  if (storyGrid) {
+    var storyBtns = d.querySelectorAll('[data-story-filter]');
+    storyBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.getAttribute('data-story-filter');
+        storyBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        storyGrid.querySelectorAll('.story').forEach(function (card) {
+          var show = f === 'all' || card.getAttribute('data-program') === f;
+          card.hidden = !show;
+          if (show) card.classList.add('is-in');
+        });
+      });
+    });
+  }
+
   // ---- program sub-nav scroll spy + mobile apply bar ----
   var subLinks = Array.prototype.slice.call(d.querySelectorAll('[data-subnav] a[href^="#"]'));
   if (subLinks.length && 'IntersectionObserver' in window) {

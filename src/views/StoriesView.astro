@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
+import StoryCard from '../components/StoryCard.astro';
 import { url, lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { stories, getProgram } from '../lib/content.js';
@@ -10,6 +11,13 @@ interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
+// Featured: the first story (by order) that has its own photo and a quote; otherwise the first with a quote.
+const featured = stories.find((x) => x.image && x.quote) || stories.find((x) => x.quote) || stories[0];
+const rest = stories.filter((x) => x !== featured);
+const filters = [...new Set(rest.map((x) => x.program).filter(Boolean))].map((slug) => {
+  const pr = getProgram(slug);
+  return { slug, title: pr ? (pr[lang] || pr.en).title : slug, count: rest.filter((x) => x.program === slug).length };
+});
 ---
 <Base lang={lang} title={L.nav_stories} description={ar ? 'قصص متعلمي صنعة أكاديمي من خريجي دبلومة الميكر وGirls Make والمدرسين: بنوا إيه بإيديهم، وراحوا فين بعدها.' : 'Stories from San3a Academy learners: Maker Diploma and Girls Make alumni and educators on what they built and where they went next.'} path="/stories/" image="/images/photos/gen-makeathon-team-projects.jpg">
   <section class="page-hero" style={`--hero-img:url(${url('/images/photos/gen-makeathon-team-projects.jpg')})`}>
@@ -20,27 +28,39 @@ const ar = lang === 'ar';
     </div>
     <div class="stripe-edge" aria-hidden="true"></div>
   </section>
-  <section class="section">
+  <section class="section section--tight stories-stats">
+    <div class="container">
+      <ul class="sstats">
+        {[
+          { n: '509', en: 'Maker Diploma graduates since 2015', ar: 'خريج من دبلومة الميكر من ٢٠١٥' },
+          { n: '42%', en: 'of Maker Diploma graduates found a better job', ar: 'من خريجي دبلومة الميكر لقوا شغل أحسن' },
+          { n: '372', en: 'Girls Make graduates, 2022–2026', ar: 'خريجة من Girls Make من ٢٠٢٢ لـ٢٠٢٦' },
+          { n: '51', en: 'educators in the first EduMakers cohort', ar: 'مدرّس ومدرّسة في أول دفعة EduMakers' },
+        ].map((st, k) => (
+          <li><span class="n ltr" data-count data-count-delay={k * 140}>{st.n}</span><span class="l">{ar ? st.ar : st.en}</span></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(24px,4vw,48px)">
     <div class="container">
       {stories.length === 0 && <p class="empty">{ar ? 'القصص قريبًا.' : 'Stories coming soon.'}</p>}
-      <div class="grid grid-2">
-        {stories.map((x) => {
-          const pr = x.program ? getProgram(x.program) : null;
-          return (
-            <figure class="quote reveal" style="margin:0" data-audience={x.audience}>
-              <span class="bar-mark" aria-hidden="true" style="background:var(--accent)"></span>
-              {x.quote && <blockquote>“{t(x.quote, lang)}”</blockquote>}
-              {x.story && <p class={x.quote ? "muted" : "h-sm"} style={x.quote ? "" : "font-weight:700;color:var(--night)"}>{t(x.story, lang)}</p>}
-              <figcaption class="who-q">
-                <div><b>{t(x.name, lang)}</b><small>{t(x.role, lang)}</small></div>
-              </figcaption>
-              {pr && <a class="link-arrow mt-2" href={lp(lang, `/programs/${pr.slug}/`)}>{(pr[lang] || pr.en).title} <Icon name="arrow" class="arrow" /></a>}
-            </figure>
-          );
-        })}
+      {featured && <StoryCard story={featured} lang={lang} featured headingLevel="h2" />}
+
+      <div class="story-filters" role="group" aria-label={ar ? 'فلتر القصص حسب البرنامج' : 'Filter stories by program'}>
+        <button type="button" class="chip" data-story-filter="all" aria-pressed="true">{ar ? 'كل القصص' : 'All stories'} <span class="ltr">{rest.length}</span></button>
+        {filters.map((f) => (
+          <button type="button" class="chip" data-story-filter={f.slug} aria-pressed="false">{f.title} <span class="ltr">{f.count}</span></button>
+        ))}
+      </div>
+
+      <div class="stories-grid" data-stories>
+        {rest.map((x) => <StoryCard story={x} lang={lang} />)}
       </div>
     </div>
   </section>
+
   <section class="section section--tight">
     <div class="container">
       <CtaBand title={ar ? 'قصتك ممكن تبقى الجاية' : 'Your story could be next'}>

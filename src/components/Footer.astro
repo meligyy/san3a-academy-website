@@ -57,7 +57,6 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
         {site.whatsapp && <li><a href={`https://wa.me/${site.whatsapp}`} rel="noopener" target="_blank">WhatsApp</a></li>}
         <li><a href={site.mapUrl} rel="noopener" target="_blank">{site.address[lang]}</a></li>
         <li><a href={lp(lang, '/contact/')}>{L.nav_contact}</a></li>
-        <li><a href={site.verifyCertificateUrl} rel="noopener" target="_blank">{L.verify_certificate}</a></li>
       </ul>
     </div>
   </div>
