@@ -5,7 +5,7 @@
   "featured": true,
   "audience": "youth",
   "type": "bootcamp",
-  "format": "hybrid",
+  "format": "inperson",
   "status": "open",
   "commercial": true,
   "liveKey": "iot-explorers-bootcamp",
@@ -21,101 +21,339 @@
   ],
   "en": {
     "title": "IoT Explorers Bootcamp",
-    "short": "A hands-on Internet of Things bootcamp: connect sensors to the cloud and build a smart, connected prototype.",
-    "seoTitle": "IoT Explorers Bootcamp — Internet of Things course in Cairo",
-    "seoDescription": "Hands-on Internet of Things bootcamp in Cairo: sensors, microcontrollers, Wi-Fi and dashboards. Build a connected smart prototype. No experience needed.",
-    "tagline": "Make everyday things smart — and connected.",
-    "summary": "Learn how connected devices work by building one. You wire sensors to a microcontroller, send their data over Wi-Fi, and display and control it from a dashboard or your phone — ending with an IoT prototype that solves a real problem.",
+    "short": "Build, connect, create: a 4-session, hands-on Internet of Things bootcamp — wire sensors to an ESP32, send their data to the cloud and build live dashboards.",
+    "seoTitle": "IoT Explorers Bootcamp — hands-on Internet of Things with ESP32 in Cairo",
+    "seoDescription": "Beginner IoT bootcamp in Maadi, Cairo: 4 hands-on sessions with ESP32, sensors, ThingSpeak cloud dashboards and a team project. No experience needed.",
+    "tagline": "Discover the world of IoT and build your first smart system.",
+    "summary": "Learn how connected devices work by building them. In four 4-hour sessions you program an ESP32, read sensors and drive outputs, send data over Wi-Fi to the cloud and turn it into live dashboards — then team up to build and present an IoT prototype of your own.",
     "imageAlt": "A smart greenhouse prototype with an early-warning system built by San3a learners",
+    "duration": "4 sessions · 16 hours",
     "level": "Beginner-friendly",
     "location": "Fab Lab Egypt, Maadi, Cairo",
+    "priceNote": "Our team shares the current fees and payment options with you after you register.",
+    "overviewTitle": "Build, connect, create",
+    "overview": "<p>IoT Explorers is an introduction to the Internet of Things with the ESP32. Every session is built around a real system — a smart garage, a farm monitor, a food-storage monitor — so you learn the concepts by wiring, coding and testing them yourself.</p><p>The goal isn’t to make you an IoT expert in four sessions; it’s to give you a solid foundation and the confidence to keep building. You’ll leave with practical experience, not just theoretical knowledge.</p><p>The bootcamp first ran in 2023 as a free bootcamp with Creativa Innovation Hubs; today it runs in small rounds at Fab Lab Egypt in Maadi.</p>",
     "learn": [
-      "How IoT systems work: sensors, microcontrollers, networks and the cloud",
-      "Read sensors and control outputs with a microcontroller",
-      "Send data over Wi-Fi and visualise it on a dashboard",
-      "Control devices remotely from your phone",
-      "Design and present a connected prototype"
+      "How IoT systems fit together: sensors, a microcontroller, Wi-Fi and the cloud",
+      "Program the ESP32 with MicroBlocks, a beginner-friendly block-based language",
+      "Read sensors (IR, temperature & humidity, soil moisture) and drive outputs such as an LCD, a relay and a water pump",
+      "Send sensor data to the cloud over Wi-Fi with ThingSpeak and MQTT",
+      "Build live dashboards with gauges, charts and indicators, and summarise your data (average, median, sum)",
+      "Troubleshoot like an engineer and turn an idea into a team prototype"
     ],
     "skills": [
       "IoT",
       "ESP32",
-      "Sensors",
+      "MicroBlocks",
+      "Sensors & actuators",
+      "ThingSpeak",
+      "MQTT",
       "Wi-Fi",
-      "Dashboards",
-      "Prototyping"
+      "Live dashboards",
+      "Problem solving"
+    ],
+    "syllabusTitle": "4 sessions, from your first sensor to a cloud dashboard",
+    "syllabusLead": "Four 4-hour, hands-on sessions. Each one builds a working system, and the last one is all about your team project.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "IoT foundations",
+        "meta": "Session 1 · smart garage system",
+        "summary": "Meet the ESP32, the breadboard and MicroBlocks, wire an IR sensor, and build a Smart Garage System that sends its data to ThingSpeak over Wi-Fi using MQTT."
+      },
+      {
+        "n": 2,
+        "title": "Smart agriculture",
+        "meta": "Session 2 · farm monitoring system",
+        "summary": "Read a DHT11 temperature-and-humidity sensor and a soil-moisture sensor, show the readings on an LCD, and switch a water pump through a relay using threshold logic — with hands-on troubleshooting along the way."
+      },
+      {
+        "n": 3,
+        "title": "Dashboards & data",
+        "meta": "Session 3 · food storage monitoring system",
+        "summary": "Design ThingSpeak dashboards with gauge, numeric and lamp widgets, choose the right chart, aggregate your data (average, median, sum), and use an ideation framework to choose your final project."
+      },
+      {
+        "n": 4,
+        "title": "Final project",
+        "meta": "Session 4 · build, test, present",
+        "summary": "Build, test and present your team’s IoT prototype."
+      }
+    ],
+    "projectsTitle": "What you’ll build",
+    "projects": [
+      {
+        "title": "Smart Garage System",
+        "body": "An IR sensor on an ESP32 that reports to a ThingSpeak cloud channel over Wi-Fi."
+      },
+      {
+        "title": "Farm Monitoring System",
+        "body": "Temperature, humidity and soil-moisture readings on an LCD, and a relay-driven water pump that switches on at your threshold."
+      },
+      {
+        "title": "Food Storage Monitoring System",
+        "body": "A monitoring system whose readings feed a live cloud dashboard you design."
+      },
+      {
+        "title": "Your team’s final project",
+        "body": "Choose a direction — smart home automation, smart plant irrigation, food storage monitoring, smart parking or an indoor environmental monitoring station — or bring your own idea."
+      }
     ],
     "whoFor": [
-      "Students and fresh graduates exploring IoT careers",
-      "Engineers and technicians who want hands-on IoT skills",
-      "Makers and entrepreneurs prototyping smart products"
+      "Students and early-career professionals who want hands-on IoT skills",
+      "Professionals looking to advance their careers with practical IoT skills",
+      "Designers, educators, entrepreneurs and hobbyists with ideas for smart products",
+      "ESP32 for Beginners graduates ready for the next step"
     ],
+    "requirements": [
+      "Adults 20+",
+      "No prior programming, electronics or IoT experience",
+      "Basic computer skills",
+      "Able to attend four in-person sessions at Fab Lab Egypt in Maadi"
+    ],
+    "fees": {
+      "title": "Fees & what’s included",
+      "body": "Your seat is confirmed once payment is received.",
+      "items": [
+        "4 hands-on sessions (16 hours) in the lab with experienced instructors",
+        "An IoT kit on loan for the bootcamp — ESP32 board, sensors, relay, water pump and LCD — returned at the end",
+        "San3a Academy certificate of completion",
+        "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer"
+      ]
+    },
     "applyTitle": "Register for the IoT Explorers Bootcamp",
+    "applyLead": "The form takes two minutes. An advisor calls you within 24 hours to answer your questions and help you pick a round — you only pay once you’ve decided.",
+    "applySteps": [
+      {
+        "title": "Fill in the form",
+        "body": "Your name, WhatsApp number, field of study or work, and the course you’re interested in."
+      },
+      {
+        "title": "Talk to an advisor",
+        "body": "We call you within 24 hours to answer your questions and make sure the course fits your goals."
+      },
+      {
+        "title": "Get the details on WhatsApp",
+        "body": "Round dates, schedule, fees and payment options."
+      },
+      {
+        "title": "Confirm your seat",
+        "body": "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer and send us the confirmation."
+      },
+      {
+        "title": "Get ready",
+        "body": "You receive a welcome message with your schedule and a short pre-course survey before the first session."
+      }
+    ],
     "faq": [
       {
-        "q": "Do I need experience?",
-        "a": "No prior experience is needed for most of our bootcamps — just curiosity and the will to build. Our team will confirm the right level when they contact you."
+        "q": "Is it for beginners or advanced learners?",
+        "a": "It’s beginner-friendly. You don’t need any previous experience in programming, electronics or IoT — basic computer skills are enough."
+      },
+      {
+        "q": "Will four sessions be enough?",
+        "a": "The goal of this bootcamp isn’t to make you an IoT expert in four sessions; it’s to give you a solid foundation and the confidence to keep building."
+      },
+      {
+        "q": "When and where does it happen?",
+        "a": "In person at Fab Lab Egypt in Maadi, Cairo: one 4-hour session a week, usually on Saturday evenings. Your advisor confirms the dates of the next round."
+      },
+      {
+        "q": "Do I need to buy components?",
+        "a": "No. We lend you an IoT kit for the bootcamp — ESP32 board, sensors, relay, water pump and LCD — and you return it at the end."
+      },
+      {
+        "q": "Will I work alone or in a team?",
+        "a": "You build each session’s system hands-on, and the final project is a team project that you build, test and present together."
+      },
+      {
+        "q": "Is it certified?",
+        "a": "Yes. Participants who complete the bootcamp and the final project receive a certificate of completion from San3a Academy."
+      },
+      {
+        "q": "Who teaches it?",
+        "a": "Experienced engineering and technology educators with hands-on expertise in IoT, embedded systems, electronics and physical computing."
+      },
+      {
+        "q": "IoT Explorers or Physical AI?",
+        "a": "Both start from zero with the ESP32. IoT Explorers is about connecting devices to the cloud and working with live data; the <a href=\"../physical-ai-bootcamp/\">Physical AI Bootcamp</a> is about devices that run AI models on the board to recognise images, sounds and motion."
+      },
+      {
+        "q": "I don’t live in Cairo — can I join?",
+        "a": "Rounds are currently held at Fab Lab Egypt in Maadi, Cairo. Tell us your governorate in the form — we use it to plan rounds in other governorates."
       },
       {
         "q": "How do I register and pay?",
-        "a": "Fill in the short form on this page. Our team contacts you on WhatsApp within hours with the next round’s dates, fees and payment options."
-      },
-      {
-        "q": "Where does it take place?",
-        "a": "At Fab Lab Egypt / San3a HQ in Maadi, Cairo, with some content online depending on the round."
-      },
-      {
-        "q": "Will I get a certificate?",
-        "a": "Yes, you receive a San3a Academy certificate of completion when you finish the program and its project."
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
       }
     ]
   },
   "ar": {
     "title": "معسكر إنترنت الأشياء (IoT Explorers)",
-    "short": "معسكر عملي في إنترنت الأشياء: وصّل الحساسات بالسحابة وابني نموذج ذكي متصل.",
-    "seoTitle": "معسكر إنترنت الأشياء IoT Explorers — كورس انترنت الأشياء في القاهرة",
-    "seoDescription": "معسكر عملي في إنترنت الأشياء في القاهرة: حساسات وميكروكنترولر وواي فاي ولوحات متابعة. ابني نموذج ذكي متصل. مش محتاج خبرة.",
-    "tagline": "خلّي الحاجات اللي حواليك ذكية — ومتصلة.",
-    "summary": "اتعلم الأجهزة المتصلة بتشتغل إزاي وانت بتبني واحد. هتوصّل حساسات بميكروكنترولر، وتبعت بياناتها على الواي فاي، وتعرضها وتتحكم فيها من لوحة متابعة أو من موبايلك — وتخلص بنموذج إنترنت أشياء بيحل مشكلة حقيقية.",
+    "short": "ابني، وصّل، اصنع: معسكر عملي في إنترنت الأشياء من ٤ سيشنز — هتوصّل حساسات بـESP32 وتبعت بياناتها للسحابة وتعمل لوحات متابعة لايف.",
+    "seoTitle": "معسكر إنترنت الأشياء IoT Explorers — كورس IoT عملي بـESP32 في القاهرة",
+    "seoDescription": "معسكر إنترنت أشياء للمبتدئين في المعادي: ٤ سيشنز عملية بـESP32 والحساسات ولوحات متابعة سحابية على ThingSpeak ومشروع جماعي. مش محتاج خبرة.",
+    "tagline": "تعالى واكتشف عالم الـIoT، وابني أول Smart System ليك.",
+    "summary": "اتعلم الأجهزة المتصلة بتشتغل إزاي وانت بتبنيها. في ٤ سيشنز، كل سيشن ٤ ساعات، هتبرمج ESP32، وتقرا الحساسات وتتحكم في المخرجات، وتبعت البيانات على الواي فاي للسحابة وتحوّلها للوحات متابعة لايف — وبعدها تشتغل مع فريقك على نموذج إنترنت أشياء من فكرتكم وتعرضوه.",
     "imageAlt": "نموذج صوبة ذكية بنظام إنذار مبكر من تصميم متعلمي صنعة",
+    "duration": "٤ سيشنز (١٦ ساعة)",
     "level": "مناسب للمبتدئين",
     "location": "فاب لاب إيچيبت، المعادي، القاهرة",
+    "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
+    "overviewTitle": "ابني، وصّل، اصنع",
+    "overview": "<p>IoT Explorers مقدمة لإنترنت الأشياء باستخدام ESP32. كل سيشن مبني حوالين نظام حقيقي — جراج ذكي، ومتابعة مزرعة، ومتابعة تخزين أكل — فبتتعلم المفاهيم وانت بتوصّل وتبرمج وتجرّب بإيدك.</p><p>هدف المعسكر مش إنه يخليك خبير IoT في ٤ سيشنز؛ هدفه يديك أساس قوي والثقة إنك تكمّل تبني. هتخرج بخبرة عملية، مش معلومات نظرية وبس.</p><p>المعسكر اتعمل أول مرة سنة ٢٠٢٣ كمعسكر مجاني بالتعاون مع Creativa Innovation Hubs، ودلوقتي بيتعمل في دفعات صغيرة في فاب لاب إيچيبت بالمعادي.</p>",
     "learn": [
-      "إزاي أنظمة إنترنت الأشياء بتشتغل: حساسات وميكروكنترولر وشبكات وسحابة",
-      "تقرا الحساسات وتتحكم في المخرجات بالميكروكنترولر",
-      "تبعت البيانات على الواي فاي وتعرضها على لوحة متابعة",
-      "تتحكم في الأجهزة عن بُعد من موبايلك",
-      "تصمم وتعرض نموذج متصل"
+      "أنظمة إنترنت الأشياء بتتركّب إزاي: حساسات وميكروكنترولر وواي فاي وسحابة",
+      "تبرمج ESP32 بـMicroBlocks، لغة برمجة بالبلوكات سهلة للمبتدئين",
+      "تقرا حساسات (IR، والحرارة والرطوبة، ورطوبة التربة) وتتحكم في مخرجات زي شاشة LCD وريليه ومضخة مية",
+      "تبعت بيانات الحساسات للسحابة على الواي فاي باستخدام ThingSpeak وMQTT",
+      "تعمل لوحات متابعة لايف بعدّادات ورسوم بيانية ومؤشرات، وتلخّص بياناتك (المتوسط والوسيط والمجموع)",
+      "تحل المشاكل بطريقة المهندسين وتحوّل فكرة لنموذج مع فريقك"
     ],
     "skills": [
       "إنترنت الأشياء",
       "ESP32",
-      "الحساسات",
+      "MicroBlocks",
+      "الحساسات والمشغّلات",
+      "ThingSpeak",
+      "MQTT",
       "Wi-Fi",
-      "لوحات المتابعة",
-      "النماذج الأولية"
+      "لوحات المتابعة اللايف",
+      "حل المشكلات"
+    ],
+    "syllabusTitle": "٤ سيشنز، من أول حساس للوحة متابعة على السحابة",
+    "syllabusLead": "٤ سيشنز عملية، كل واحدة ٤ ساعات. في كل سيشن بتبني نظام شغّال، والأخيرة كلها لمشروع فريقك.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "أساسيات إنترنت الأشياء",
+        "meta": "السيشن ١ · نظام جراج ذكي",
+        "summary": "تتعرف على ESP32 والبريدبورد وMicroBlocks، وتوصّل حساس IR، وتبني نظام جراج ذكي بيبعت بياناته لـThingSpeak على الواي فاي باستخدام MQTT."
+      },
+      {
+        "n": 2,
+        "title": "الزراعة الذكية",
+        "meta": "السيشن ٢ · نظام متابعة مزرعة",
+        "summary": "تقرا حساس الحرارة والرطوبة DHT11 وحساس رطوبة التربة، وتعرض القراءات على شاشة LCD، وتشغّل مضخة مية عن طريق ريليه بمنطق الحدود (threshold) — مع تدريب عملي على اكتشاف الأعطال."
+      },
+      {
+        "n": 3,
+        "title": "لوحات المتابعة والبيانات",
+        "meta": "السيشن ٣ · نظام متابعة تخزين الأكل",
+        "summary": "تصمم لوحات متابعة على ThingSpeak بعدّادات وأرقام ولمبات مؤشرات، وتختار الرسم البياني المناسب، وتلخّص البيانات (المتوسط والوسيط والمجموع)، وتستخدم طريقة منظمة لتوليد الأفكار علشان تختار مشروعك النهائي."
+      },
+      {
+        "n": 4,
+        "title": "المشروع النهائي",
+        "meta": "السيشن ٤ · بناء واختبار وعرض",
+        "summary": "تبني وتختبر وتعرض نموذج إنترنت الأشياء بتاع فريقك."
+      }
+    ],
+    "projectsTitle": "هتبني إيه",
+    "projects": [
+      {
+        "title": "نظام الجراج الذكي",
+        "body": "حساس IR على ESP32 بيبعت قراءاته لقناة على ThingSpeak في السحابة عن طريق الواي فاي."
+      },
+      {
+        "title": "نظام متابعة المزرعة",
+        "body": "قراءات الحرارة والرطوبة ورطوبة التربة على شاشة LCD، ومضخة مية بتشتغل بريليه لما القراءة توصل للحد اللي حددته."
+      },
+      {
+        "title": "نظام متابعة تخزين الأكل",
+        "body": "نظام متابعة قراءاته بتظهر على لوحة متابعة لايف في السحابة من تصميمك."
+      },
+      {
+        "title": "مشروع فريقك النهائي",
+        "body": "اختاروا اتجاه — بيت ذكي، أو ري ذكي للنباتات، أو متابعة تخزين الأكل، أو جراج ذكي، أو محطة لمتابعة البيئة الداخلية — أو هاتوا فكرتكم الخاصة."
+      }
     ],
     "whoFor": [
-      "طلبة وخريجين بيستكشفوا وظائف إنترنت الأشياء",
-      "مهندسين وفنيين عايزين مهارات IoT عملية",
-      "صُنّاع ورواد أعمال بيعملوا نماذج لمنتجات ذكية"
+      "طلبة وخريجين في أول مشوارهم المهني عايزين مهارات IoT عملية",
+      "مهنيين عايزين يطوّروا مسارهم بمهارات عملية في إنترنت الأشياء",
+      "مصممين ومعلمين ورواد أعمال وهواة عندهم أفكار لمنتجات ذكية",
+      "خريجي كورس أساسيات ESP32 الجاهزين للخطوة الجاية"
     ],
+    "requirements": [
+      "سن ٢٠ سنة فأكتر",
+      "مش محتاج خبرة سابقة في البرمجة أو الإلكترونيات أو إنترنت الأشياء",
+      "مهارات كمبيوتر أساسية",
+      "تقدر تحضر ٤ سيشنز حضوري في فاب لاب إيچيبت بالمعادي"
+    ],
+    "fees": {
+      "title": "الرسوم وبتاخد إيه",
+      "body": "مكانك بيتأكد أول ما الدفع يوصل.",
+      "items": [
+        "٤ سيشنز عملية (١٦ ساعة) في المعمل مع مدربين عندهم خبرة",
+        "كيت IoT معاك طول المعسكر على سبيل الاستعارة — بوردة ESP32 وحساسات وريليه ومضخة مية وشاشة LCD — وبترجّعه في الآخر",
+        "شهادة إتمام من صنعة أكاديمي",
+        "الدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي"
+      ]
+    },
     "applyTitle": "سجّل في معسكر إنترنت الأشياء",
+    "applyLead": "الاستمارة بتاخد دقيقتين. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة يجاوب على أسئلتك ويساعدك تختار الدفعة المناسبة — ومش هتدفع غير لما تقرر.",
+    "applySteps": [
+      {
+        "title": "املأ الاستمارة",
+        "body": "اسمك ورقم الواتساب ومجال دراستك أو شغلك والكورس اللي مهتم بيه."
+      },
+      {
+        "title": "اتكلم مع مستشار",
+        "body": "هنكلمك خلال ٢٤ ساعة نجاوب على أسئلتك ونتأكد إن الكورس مناسب لأهدافك."
+      },
+      {
+        "title": "التفاصيل على واتساب",
+        "body": "مواعيد الدفعة والجدول والرسوم وطرق الدفع."
+      },
+      {
+        "title": "أكّد مكانك",
+        "body": "ادفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي وابعتلنا صورة التأكيد."
+      },
+      {
+        "title": "استعد",
+        "body": "هيوصلك رسالة ترحيب فيها الجدول واستبيان قصير قبل أول سيشن."
+      }
+    ],
     "faq": [
       {
-        "q": "محتاج خبرة قبل كده؟",
-        "a": "أغلب معسكراتنا مش محتاجة خبرة مسبقة — محتاج بس فضول ورغبة إنك تبني. فريقنا هيأكد معاك المستوى المناسب لما يتواصل معاك."
+        "q": "المعسكر للمبتدئين ولا للمتقدمين؟",
+        "a": "الكورس مناسب جدًا للمبتدئين، ومش محتاج أي خبرة سابقة في البرمجة، أو الإلكترونيات، أو إنترنت الأشياء — كفاية مهارات كمبيوتر أساسية."
+      },
+      {
+        "q": "هل ٤ سيشنز كفاية؟",
+        "a": "هدف المعسكر مش إنه يخليك خبير IoT في ٤ سيشنز؛ هدفه يديك أساس قوي والثقة إنك تكمّل تبني بنفسك."
+      },
+      {
+        "q": "المعسكر امتى وفين؟",
+        "a": "حضوري في فاب لاب إيچيبت بالمعادي، القاهرة: سيشن واحدة ٤ ساعات كل أسبوع، غالبًا يوم السبت بالليل. المستشار بيأكدلك مواعيد الدفعة الجاية."
+      },
+      {
+        "q": "لازم أشتري مكونات؟",
+        "a": "لأ. بنوفرلك كيت IoT تستخدمه طول المعسكر — بوردة ESP32 وحساسات وريليه ومضخة مية وشاشة LCD — وبترجّعه في الآخر."
+      },
+      {
+        "q": "هشتغل لوحدي ولا في فريق؟",
+        "a": "بتبني نظام كل سيشن بإيدك، والمشروع النهائي مشروع جماعي بتبنوه وتختبروه وتعرضوه مع بعض."
+      },
+      {
+        "q": "المعسكر عليه شهادة؟",
+        "a": "أيوه. اللي بيخلّص المعسكر والمشروع النهائي بياخد شهادة إتمام من صنعة أكاديمي."
+      },
+      {
+        "q": "مين اللي بيدرّس؟",
+        "a": "مدربين في الهندسة والتكنولوجيا عندهم خبرة عملية في إنترنت الأشياء والأنظمة المدمجة والإلكترونيات والحوسبة الفيزيائية."
+      },
+      {
+        "q": "IoT Explorers ولا Physical AI؟",
+        "a": "الاتنين بيبدأوا من الصفر بـESP32. IoT Explorers عن توصيل الأجهزة بالسحابة والتعامل مع البيانات اللايف؛ و<a href=\"../physical-ai-bootcamp/\">معسكر الذكاء الاصطناعي التطبيقي</a> عن أجهزة بتشغّل نماذج ذكاء اصطناعي على البوردة نفسها علشان تتعرف على الصور والأصوات والحركة."
+      },
+      {
+        "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
+        "a": "الدفعات حاليًا بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
-        "a": "املأ الاستمارة القصيرة في الصفحة دي. فريقنا هيتواصل معاك على واتساب خلال ساعات بمواعيد الدفعة الجاية والرسوم وطرق الدفع."
-      },
-      {
-        "q": "البرنامج بيتعمل فين؟",
-        "a": "في فاب لاب إيچيبت / مقر صنعة بالمعادي، القاهرة، وجزء من المحتوى أونلاين حسب الدفعة."
-      },
-      {
-        "q": "هاخد شهادة؟",
-        "a": "أيوه، بتاخد شهادة إتمام من صنعة أكاديمي لما تخلّص البرنامج ومشروعه."
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
       }
     ]
   }

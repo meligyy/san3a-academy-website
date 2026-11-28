@@ -5,7 +5,7 @@
   "featured": false,
   "audience": "youth",
   "type": "course",
-  "format": "inperson",
+  "format": "hybrid",
   "status": "open",
   "commercial": true,
   "liveKey": "cad-digital-fabrication",
@@ -21,101 +21,419 @@
   ],
   "en": {
     "title": "CAD & Digital Fabrication",
-    "short": "Learn computer-aided design and turn your designs into real objects with laser cutters and 3D printers.",
-    "seoTitle": "CAD & Digital Fabrication course — 3D design, laser cutting & 3D printing in Cairo",
-    "seoDescription": "Beginner CAD course in Cairo: design in 2D and 3D, then make it real with laser cutters and 3D printers at Fab Lab Egypt. No experience needed.",
+    "short": "Learn computer-aided design in Fusion 360 and turn your designs into real objects with laser cutters and 3D printers.",
+    "seoTitle": "CAD & Digital Fabrication course — Fusion 360, laser cutting & 3D printing in Cairo",
+    "seoDescription": "Beginner hybrid CAD course in Cairo: design in Fusion 360, laser-cut and 3D-print your parts at Fab Lab Egypt and build your own gadget. No experience needed.",
     "tagline": "From a sketch on paper to a product in your hands.",
-    "summary": "A beginner course in computer-aided design and digital fabrication. You learn to model in 2D and 3D, prepare files for the machines, and fabricate your own parts and products with the laser cutters and 3D printers at Fab Lab Egypt.",
-    "imageAlt": "A laser-cut smart-city model built by San3a learners",
-    "level": "Beginners",
-    "location": "Fab Lab Egypt, Maadi, Cairo",
+    "summary": "A hybrid course for beginners in computer-aided design and digital fabrication. You learn to design in Autodesk Fusion 360, prepare files for the laser cutter and the 3D printer, and fabricate your own parts in wood and plastic at Fab Lab Egypt — ending with a mixed-media gadget you design and make yourself.",
+    "imageAlt": "A smart-city model with laser-cut wooden houses and a windmill, built by San3a learners",
+    "duration": "About 7 weeks · 12–13 sessions",
+    "formatLabel": "Hybrid · online + in the lab",
+    "level": "Beginner — no experience needed",
+    "location": "Fab Lab Egypt, Maadi, Cairo + online",
+    "schedule": "Two sessions a week, in the evening (for example, Saturdays from 5 PM and Tuesdays from 6 PM) — confirmed for each round",
+    "priceNote": "Our team shares the current fees and payment options with you after you register.",
+    "overviewTitle": "Design it on screen, then make it for real",
+    "overview": "<p>In this course you learn to design in Autodesk Fusion 360 and to make what you design on the laser cutters and 3D printers at Fab Lab Egypt. You start by getting to know the machines and prototyping in cardboard, then learn to prepare 2D files for laser cutting and slice 3D models for printing, design single parts and multi-part enclosures, and finish with a capstone: a modular gadget in wood and plastic that you design and fabricate yourself.</p><p>It runs in a hybrid format: short self-practice videos before each session, then sessions with your instructors — online, and in person in Maadi where you work on the machines. Videos and materials live on a private student portal. Our Fab Lab is our classroom: you don’t just learn the software, you leave with real objects you made and projects for your portfolio.</p><p>CAD and digital fabrication are the making side of our Smart Product Engineer pathway. Pair this course with <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a> to add electronics and code.</p>",
     "learn": [
-      "2D and 3D design fundamentals in CAD",
-      "Design for laser cutting: joints, kerf and tolerances",
-      "Design for 3D printing: supports, infill and orientation",
-      "Prepare and run files on the machines safely",
-      "Fabricate and assemble your own product"
+      "Design 2D and 3D parts in Autodesk Fusion 360 — extrude, revolve and sweep",
+      "Prepare 2D files for laser cutting and slice 3D models for 3D printing",
+      "Get to know the laser cutter and the 3D printer and use them for your own parts",
+      "Prototype ideas quickly in cardboard before you fabricate",
+      "Design multi-part objects and enclosures with X-slots, T-slots and 3D-printed corners",
+      "Combine wood and plastic in mixed-media designs, then joint and finish them",
+      "Design and fabricate a capstone gadget and build up your portfolio"
     ],
     "skills": [
-      "CAD",
-      "2D design",
-      "3D modelling",
+      "Fusion 360",
+      "2D & 3D CAD",
       "Laser cutting",
       "3D printing",
-      "Digital fabrication"
+      "Slicing",
+      "Cardboard prototyping",
+      "Enclosure design",
+      "Joints & finishing",
+      "Wood, plastic & fiberglass",
+      "Digital fabrication",
+      "Portfolio"
     ],
-    "whoFor": [
-      "Designers, architects and engineers who want to make what they design",
-      "Students preparing graduation or portfolio projects",
-      "Makers, crafters and small-business owners"
-    ],
-    "applyTitle": "Register for CAD & Digital Fabrication",
-    "faq": [
+    "syllabusTitle": "5 modules, from cardboard to a finished product",
+    "syllabusLead": "12–13 sessions of 2–4 hours over about 7 weeks. Short self-practice videos prepare you for each session, the sessions themselves are hands-on — online and in the lab — and the course ends with a one-week capstone.",
+    "modules": [
       {
-        "q": "Do I need experience?",
-        "a": "No prior experience is needed for most of our bootcamps — just curiosity and the will to build. Our team will confirm the right level when they contact you."
+        "n": 1,
+        "title": "Student Boot Camp",
+        "meta": "The machines & cardboard prototyping",
+        "summary": "Meet the machines you will use and learn to test ideas fast with low-fidelity models.",
+        "topics": [
+          "Laser cutter basics",
+          "3D printer basics",
+          "Low-fidelity prototyping with cardboard"
+        ]
       },
       {
-        "q": "How do I register and pay?",
-        "a": "Fill in the short form on this page. Our team contacts you on WhatsApp within hours with the next round’s dates, fees and payment options."
+        "n": 2,
+        "title": "Making Things from Materials",
+        "meta": "From file to machine",
+        "summary": "Learn how a design file becomes a real part on each machine.",
+        "topics": [
+          "Preparing 2D files for laser cutting",
+          "Slicing 3D models for 3D printing"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Single-Part Objects in Fusion 360",
+        "meta": "2D & 3D CAD",
+        "summary": "Design your first objects in Fusion 360 and fabricate them.",
+        "topics": [
+          "Extrude, revolve and sweep",
+          "Mixed media: combining wood and plastic"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Multi-Part Objects",
+        "meta": "Enclosures & joints",
+        "summary": "Design objects made of several parts that fit together.",
+        "topics": [
+          "Enclosure design",
+          "X-slot and T-slot joints",
+          "3D-printed corners"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Capstone Project",
+        "meta": "1 week · final project",
+        "summary": "Design and fabricate a modular mixed-media device or gadget in wood and plastic, then present it.",
+        "topics": [
+          "Laser-cut wood and 3D-printed plastic parts in one design",
+          "Jointing and finishing",
+          "Your final demo"
+        ]
+      }
+    ],
+    "projectsTitle": "What you’ll make",
+    "projects": [
+      {
+        "title": "A desk lamp, from cardboard to laser-cut",
+        "body": "Prototype a desk lamp in cardboard first, then design it in CAD and laser-cut the real thing."
+      },
+      {
+        "title": "A 3D-printed bookmark",
+        "body": "A bookmark modelled in Fusion 360, sliced and printed on the 3D printer."
+      },
+      {
+        "title": "Wooden glasses",
+        "body": "A pair of glasses designed in CAD and fabricated in wood."
+      },
+      {
+        "title": "A mixed-media pegboard",
+        "body": "A pegboard that brings wood and plastic parts together in one design."
+      },
+      {
+        "title": "Your capstone gadget",
+        "body": "A modular device or gadget in wood and plastic that you design in Fusion 360 and make with the laser cutter and 3D printer."
+      }
+    ],
+    "whoFor": [
+      "Engineering students — especially mechanical and mechatronics — who want to design and make real parts",
+      "Product and industrial design students and designers",
+      "Architects, furniture designers and jewelry makers who want to fabricate what they design",
+      "Makers, hobbyists and curious explorers"
+    ],
+    "requirements": [
+      "No prior CAD or fabrication experience — the course is built for adult beginners",
+      "A laptop for Fusion 360 practice and the online sessions",
+      "Time to watch the short self-practice videos before each session",
+      "Able to attend the in-person sessions in Maadi, Cairo"
+    ],
+    "fees": {
+      "title": "Fees & what’s included",
+      "body": "Our team shares the current fees and payment options with you after you register. Your seat is confirmed once payment is received.",
+      "items": [
+        "12–13 sessions with instructors over about 7 weeks — online and in person — plus self-practice videos",
+        "Hands-on work on the laser cutters and 3D printers at Fab Lab Egypt",
+        "Small groups, with one instructor for every six learners",
+        "A private student portal with the course videos and materials",
+        "San3a Academy certificate of completion when you finish your capstone",
+        "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer"
+      ]
+    },
+    "applyTitle": "Register for CAD & Digital Fabrication",
+    "applyLead": "The form takes two minutes. An advisor calls you within 24 hours to answer your questions and help you pick a round — you only pay once you’ve decided.",
+    "applySteps": [
+      {
+        "title": "Fill in the form",
+        "body": "Tell us a little about you and how to reach you — CAD & Digital Fabrication is already selected for you."
+      },
+      {
+        "title": "Talk to an advisor",
+        "body": "We call you within 24 hours to answer your questions and make sure the course fits your goals."
+      },
+      {
+        "title": "Get the details on WhatsApp",
+        "body": "Round dates, schedule, fees and payment options."
+      },
+      {
+        "title": "Confirm your seat",
+        "body": "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer, send us the confirmation and sign the learner agreement."
+      },
+      {
+        "title": "Get ready",
+        "body": "You receive a welcome email with your schedule, a short pre-course survey and access to the private student portal."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need any experience?",
+        "a": "No. The course is built for adult beginners. You start with the basics of the laser cutter and the 3D printer and quick cardboard prototypes, then move step by step into Fusion 360."
+      },
+      {
+        "q": "Which software will I learn?",
+        "a": "Autodesk Fusion 360, for 2D and 3D design. You also learn to prepare 2D files for the laser cutter and to slice 3D models for the 3D printer."
+      },
+      {
+        "q": "How does the hybrid format work?",
+        "a": "Before each session you watch short self-practice videos — learners who skip them tend to fall behind. Sessions with your instructors are partly online and partly in person in Maadi, where you work on the machines. Videos and materials live on a private student portal."
+      },
+      {
+        "q": "When are the sessions?",
+        "a": "Two sessions a week over about 7 weeks, in the evening — for example, Saturdays from 5 PM and Tuesdays from 6 PM. Days can change from round to round, so your advisor sends you the next round’s dates and confirms the schedule before you pay."
+      },
+      {
+        "q": "What will I make?",
+        "a": "Small projects that build up your skills — a desk lamp you prototype in cardboard and then laser-cut, a 3D-printed bookmark, wooden glasses and a mixed-media pegboard — and, in the final week, a modular gadget in wood and plastic that you design and fabricate yourself."
+      },
+      {
+        "q": "How big are the groups?",
+        "a": "Small. We plan one instructor for every six learners, so everyone gets hands-on time on the machines."
       },
       {
         "q": "Where does it take place?",
-        "a": "At Fab Lab Egypt / San3a HQ in Maadi, Cairo, with some content online depending on the round."
+        "a": "In-person sessions are at San3a HQ / Fab Lab Egypt, Villa 35, 100 St., Maadi, Cairo; the rest is online. If you live outside Cairo, tell us your governorate in the form — we use it to plan rounds in other governorates."
       },
       {
         "q": "Will I get a certificate?",
-        "a": "Yes, you receive a San3a Academy certificate of completion when you finish the program and its project."
+        "a": "Yes. You receive a San3a Academy certificate of completion when you finish the course and its capstone project."
+      },
+      {
+        "q": "How do I register and pay?",
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
+      },
+      {
+        "q": "What can I take next?",
+        "a": "CAD and <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a> are the two foundations of our Smart Product Engineer pathway — making on one side, electronics and code on the other. Want both in one program? The <a href=\"../maker-diploma/\">Maker Diploma</a> covers CAD, laser cutting, 3D printing, electronics and ESP32 programming in about 3 months."
       }
     ]
   },
   "ar": {
     "title": "أساسيات التصميم والتصنيع الرقمي (CAD)",
-    "short": "اتعلم التصميم بالكمبيوتر وحوّل تصميماتك لحاجات حقيقية بالقص بالليزر والطابعات ثلاثية الأبعاد.",
-    "seoTitle": "كورس CAD والتصنيع الرقمي — تصميم ثلاثي الأبعاد وقص بالليزر وطباعة ثلاثية الأبعاد في القاهرة",
-    "seoDescription": "كورس CAD للمبتدئين في القاهرة: صمم ٢D و٣D وحوّل تصميمك لحقيقة بالليزر والطابعات ثلاثية الأبعاد في فاب لاب إيچيبت. مش محتاج خبرة.",
+    "short": "اتعلم التصميم بالكمبيوتر على Fusion 360 وحوّل تصميماتك لحاجات حقيقية بالقص بالليزر والطباعة ثلاثية الأبعاد.",
+    "seoTitle": "كورس CAD والتصنيع الرقمي — Fusion 360 والقص بالليزر والطباعة ثلاثية الأبعاد في القاهرة",
+    "seoDescription": "كورس CAD هجين للمبتدئين في القاهرة: صمّم على Fusion 360، واقطع واطبع قطعك في فاب لاب إيچيبت، واعمل الجادجت بتاعك بنفسك. مش محتاج خبرة.",
     "tagline": "من اسكتش على ورقة لمنتج في إيدك.",
-    "summary": "كورس للمبتدئين في التصميم بمساعدة الكمبيوتر والتصنيع الرقمي. هتتعلم تصمم ثنائي وثلاثي الأبعاد، وتجهّز الملفات للماكينات، وتصنّع قطعك ومنتجاتك بنفسك على ليزر كاتر وطابعات فاب لاب إيچيبت.",
-    "imageAlt": "مجسم مدينة ذكية مقصوص بالليزر من تصميم متعلمي صنعة",
-    "level": "مبتدئين",
-    "location": "فاب لاب إيچيبت، المعادي، القاهرة",
+    "summary": "كورس هجين للمبتدئين في التصميم بمساعدة الكمبيوتر والتصنيع الرقمي. هتتعلم تصمم على Autodesk Fusion 360، وتجهّز ملفاتك لماكينة الليزر والطابعة ثلاثية الأبعاد، وتصنّع قطعك بنفسك من الخشب والبلاستيك في فاب لاب إيچيبت — وتختم بجادجت بيجمع بين الخامتين تصممه وتصنعه بإيدك.",
+    "imageAlt": "مجسم مدينة ذكية فيه بيوت وطاحونة هوا من الخشب مقصوصة بالليزر، من تصميم متعلمي صنعة",
+    "duration": "حوالي ٧ أسابيع · ١٢–١٣ سيشن",
+    "formatLabel": "هجين · أونلاين + في المعمل",
+    "level": "مبتدئ — مش محتاج خبرة",
+    "location": "فاب لاب إيچيبت، المعادي + أونلاين",
+    "schedule": "سيشنين في الأسبوع بالليل (مثلًا السبت من ٥ م والتلات من ٦ م) — والمواعيد بتتأكد مع كل دفعة",
+    "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
+    "overviewTitle": "صمّمها على الشاشة، وبعدين اعملها بجد",
+    "overview": "<p>في الكورس ده هتتعلم تصمم على Autodesk Fusion 360، وتصنّع اللي صممته على ماكينات القص بالليزر والطابعات ثلاثية الأبعاد في فاب لاب إيچيبت. هتبدأ بإنك تتعرف على الماكينات وتعمل نماذج سريعة من الكرتون، وبعدها تتعلم تجهّز ملفات ثنائية الأبعاد للقص بالليزر وتعمل Slicing للموديلات ثلاثية الأبعاد علشان تتطبع، وتصمم قطع لوحدها وبعدها علب وأجسام من كذا قطعة، وتختم بمشروع نهائي: جادجت من الخشب والبلاستيك تصممه وتصنعه بنفسك.</p><p>الكورس بنظام هجين: فيديوهات تدريب ذاتي قصيرة قبل كل سيشن، وبعدها سيشنز مع المدربين — أونلاين، وحضوري في المعادي وانت شغال على الماكينات. الفيديوهات والماتريال موجودين على بوابة طلاب خاصة. معملنا هو الفصل بتاعنا: مش بس هتتعلم البرنامج، هتخرج بحاجات حقيقية عملتها بإيدك ومشاريع تحطها في البورتفوليو.</p><p>الـCAD والتصنيع الرقمي هما جانب «الصنعة» في مسار Smart Product Engineer عندنا. لو ضفت عليه كورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a> هتكمّل الصورة بالإلكترونيات والبرمجة.</p>",
     "learn": [
-      "أساسيات التصميم ثنائي وثلاثي الأبعاد بالـCAD",
-      "التصميم للقص بالليزر: الوصلات والسماحيات",
-      "التصميم للطباعة ثلاثية الأبعاد: الدعامات والحشو والاتجاه",
-      "تجهيز وتشغيل الملفات على الماكينات بأمان",
-      "تصنيع وتجميع منتجك بنفسك"
+      "تصمم قطع ثنائية وثلاثية الأبعاد على Autodesk Fusion 360 — Extrude وRevolve وSweep",
+      "تجهّز ملفات ثنائية الأبعاد للقص بالليزر وتعمل Slicing للموديلات علشان تتطبع",
+      "تتعرف على ماكينة الليزر والطابعة ثلاثية الأبعاد وتستخدمهم في قطعك انت",
+      "تجرّب أفكارك بسرعة بنماذج من الكرتون قبل ما تصنّع",
+      "تصمم أجسام من كذا قطعة وعلب (Enclosures) بوصلات X-slot وT-slot وأركان مطبوعة ثلاثية الأبعاد",
+      "تجمع بين الخشب والبلاستيك في تصميم واحد، وتركّبه وتشطّبه",
+      "تصمم وتصنّع جادجت كمشروع نهائي وتبني البورتفوليو بتاعك"
     ],
     "skills": [
-      "CAD",
-      "التصميم ثنائي الأبعاد",
-      "النمذجة ثلاثية الأبعاد",
+      "Fusion 360",
+      "CAD ثنائي وثلاثي الأبعاد",
       "القص بالليزر",
       "الطباعة ثلاثية الأبعاد",
-      "التصنيع الرقمي"
+      "Slicing",
+      "النماذج الكرتونية",
+      "تصميم العلب (Enclosures)",
+      "الوصلات والتشطيب",
+      "الخشب والبلاستيك والفايبر جلاس",
+      "التصنيع الرقمي",
+      "البورتفوليو"
+    ],
+    "syllabusTitle": "٥ وحدات، من الكرتون لمنتج كامل",
+    "syllabusLead": "من ١٢ لـ١٣ سيشن، كل واحدة من ساعتين لـ٤ ساعات، على مدار حوالي ٧ أسابيع. فيديوهات تدريب ذاتي قصيرة بتجهّزك لكل سيشن، والسيشنز نفسها عملية — أونلاين وفي المعمل — والكورس بيخلص بأسبوع للمشروع النهائي.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "معسكر البداية",
+        "meta": "الماكينات والنماذج الكرتونية",
+        "summary": "اتعرّف على الماكينات اللي هتشتغل عليها، واتعلم تجرّب أفكارك بسرعة بنماذج بسيطة.",
+        "topics": [
+          "أساسيات ماكينة القص بالليزر",
+          "أساسيات الطابعة ثلاثية الأبعاد",
+          "نماذج أولية سريعة من الكرتون"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "نصنع حاجات من الخامات",
+        "meta": "من الملف للماكينة",
+        "summary": "اعرف إزاي ملف التصميم بيتحوّل لقطعة حقيقية على كل ماكينة.",
+        "topics": [
+          "تجهيز ملفات ثنائية الأبعاد للقص بالليزر",
+          "Slicing للموديلات ثلاثية الأبعاد قبل الطباعة"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "أجسام من قطعة واحدة على Fusion 360",
+        "meta": "CAD ثنائي وثلاثي الأبعاد",
+        "summary": "صمّم أول أجسامك على Fusion 360 وصنّعها.",
+        "topics": [
+          "Extrude وRevolve وSweep",
+          "الدمج بين الخشب والبلاستيك"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "أجسام من كذا قطعة",
+        "meta": "العلب والوصلات",
+        "summary": "صمّم أجسام متكوّنة من كذا قطعة بتتركّب على بعض.",
+        "topics": [
+          "تصميم العلب (Enclosures)",
+          "وصلات X-slot وT-slot",
+          "أركان مطبوعة ثلاثية الأبعاد"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "المشروع النهائي",
+        "meta": "أسبوع · المشروع النهائي",
+        "summary": "صمّم وصنّع جهاز أو جادجت معياري (Modular) من الخشب والبلاستيك، واعرضه.",
+        "topics": [
+          "قطع خشب مقصوصة بالليزر وقطع بلاستيك مطبوعة في تصميم واحد",
+          "التركيب والتشطيب",
+          "العرض النهائي لمشروعك"
+        ]
+      }
+    ],
+    "projectsTitle": "هتعمل إيه",
+    "projects": [
+      {
+        "title": "أباجورة مكتب، من الكرتون لليزر",
+        "body": "اعمل نموذج للأباجورة من الكرتون الأول، وبعدها صمّمها بالـCAD واقطع النسخة الحقيقية بالليزر."
+      },
+      {
+        "title": "فاصل كتب مطبوع ثلاثي الأبعاد",
+        "body": "فاصل كتب تصممه على Fusion 360، وتعمله Slicing وتطبعه على الطابعة ثلاثية الأبعاد."
+      },
+      {
+        "title": "نضارة خشب",
+        "body": "نضارة تصممها بالـCAD وتصنّعها من الخشب."
+      },
+      {
+        "title": "بيجبورد من خامات مختلفة",
+        "body": "لوح تعليق (Pegboard) بيجمع بين قطع خشب وقطع بلاستيك في تصميم واحد."
+      },
+      {
+        "title": "الجادجت بتاعك (المشروع النهائي)",
+        "body": "جهاز أو جادجت معياري من الخشب والبلاستيك تصممه على Fusion 360 وتصنّعه بماكينة الليزر والطابعة ثلاثية الأبعاد."
+      }
     ],
     "whoFor": [
-      "مصممين ومعماريين ومهندسين عايزين يصنعوا اللي بيصمموه",
-      "طلبة بيجهزوا مشاريع تخرج أو بورتفوليو",
-      "صُنّاع وحرفيين وأصحاب مشاريع صغيرة"
+      "طلبة الهندسة — خصوصًا الميكانيكا والميكاترونكس — اللي عايزين يصمموا ويصنّعوا قطع حقيقية",
+      "طلبة ومصممين المنتجات والتصميم الصناعي",
+      "معماريين ومصممين أثاث وصُنّاع مجوهرات عايزين يصنّعوا اللي بيصمموه",
+      "صُنّاع وهواة وناس عندها فضول تجرّب"
     ],
+    "requirements": [
+      "مش محتاج خبرة سابقة في الـCAD أو التصنيع — الكورس معمول للكبار المبتدئين",
+      "لابتوب تتمرن عليه على Fusion 360 وتحضر بيه السيشنز الأونلاين",
+      "وقت تتفرج فيه على فيديوهات التدريب الذاتي القصيرة قبل كل سيشن",
+      "تقدر تحضر السيشنز الحضورية في المعادي، القاهرة"
+    ],
+    "fees": {
+      "title": "الرسوم وبتاخد إيه",
+      "body": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل. ومكانك بيتأكد أول ما الدفع يوصل.",
+      "items": [
+        "من ١٢ لـ١٣ سيشن مع المدربين على مدار حوالي ٧ أسابيع — أونلاين وحضوري — غير فيديوهات التدريب الذاتي",
+        "شغل عملي على ماكينات القص بالليزر والطابعات ثلاثية الأبعاد في فاب لاب إيچيبت",
+        "مجموعات صغيرة: مدرب لكل ٦ متعلمين",
+        "بوابة طلاب خاصة فيها فيديوهات الكورس والماتريال",
+        "شهادة إتمام من صنعة أكاديمي لما تخلّص مشروعك النهائي",
+        "الدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي"
+      ]
+    },
     "applyTitle": "سجّل في كورس CAD والتصنيع الرقمي",
+    "applyLead": "الاستمارة بتاخد دقيقتين. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة يجاوب على أسئلتك ويساعدك تختار الدفعة المناسبة — ومش هتدفع غير لما تقرر.",
+    "applySteps": [
+      {
+        "title": "املأ الاستمارة",
+        "body": "قولنا عنك شوية وإزاي نوصلك — وكورس CAD والتصنيع الرقمي متحدد لك جاهز."
+      },
+      {
+        "title": "اتكلم مع مستشار",
+        "body": "هنكلمك خلال ٢٤ ساعة نجاوب على أسئلتك ونتأكد إن الكورس مناسب لأهدافك."
+      },
+      {
+        "title": "التفاصيل على واتساب",
+        "body": "مواعيد الدفعة والجدول والرسوم وطرق الدفع."
+      },
+      {
+        "title": "أكّد مكانك",
+        "body": "ادفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي، وابعتلنا صورة التأكيد، ووقّع اتفاقية المتعلم."
+      },
+      {
+        "title": "استعد",
+        "body": "هيوصلك إيميل ترحيب فيه جدولك، واستبيان قصير قبل الكورس، وصلاحية دخول بوابة الطلاب الخاصة."
+      }
+    ],
     "faq": [
       {
         "q": "محتاج خبرة قبل كده؟",
-        "a": "أغلب معسكراتنا مش محتاجة خبرة مسبقة — محتاج بس فضول ورغبة إنك تبني. فريقنا هيأكد معاك المستوى المناسب لما يتواصل معاك."
+        "a": "لأ. الكورس معمول للكبار المبتدئين. هتبدأ بأساسيات ماكينة الليزر والطابعة ثلاثية الأبعاد ونماذج سريعة من الكرتون، وبعدها تدخل Fusion 360 خطوة بخطوة."
       },
       {
-        "q": "أسجّل وأدفع إزاي؟",
-        "a": "املأ الاستمارة القصيرة في الصفحة دي. فريقنا هيتواصل معاك على واتساب خلال ساعات بمواعيد الدفعة الجاية والرسوم وطرق الدفع."
+        "q": "هتعلم أنهي برنامج؟",
+        "a": "Autodesk Fusion 360 للتصميم ثنائي وثلاثي الأبعاد. وكمان هتتعلم تجهّز ملفات ثنائية الأبعاد لماكينة الليزر، وتعمل Slicing للموديلات ثلاثية الأبعاد علشان تتطبع."
+      },
+      {
+        "q": "النظام الهجين بيمشي إزاي؟",
+        "a": "قبل كل سيشن بتتفرج على فيديوهات تدريب ذاتي قصيرة — واللي بيفوّتها بيتأخر عن الباقيين. السيشنز مع المدربين جزء منها أونلاين وجزء حضوري في المعادي وانت شغال على الماكينات. الفيديوهات والماتريال موجودين على بوابة طلاب خاصة."
+      },
+      {
+        "q": "السيشنز امتى؟",
+        "a": "سيشنين في الأسبوع بالليل على مدار حوالي ٧ أسابيع — مثلًا السبت من الساعة ٥ م والتلات من الساعة ٦ م. الأيام ممكن تتغير من دفعة للتانية، علشان كده المستشار بيبعتلك مواعيد الدفعة الجاية ويأكدلك الجدول قبل ما تدفع."
+      },
+      {
+        "q": "هعمل إيه في الكورس؟",
+        "a": "مشاريع صغيرة بتبني مهاراتك خطوة بخطوة — أباجورة مكتب تعمل نموذجها من الكرتون وبعدين تقصها بالليزر، وفاصل كتب مطبوع ثلاثي الأبعاد، ونضارة خشب، وبيجبورد بيجمع بين الخشب والبلاستيك — وفي آخر أسبوع جادجت معياري من الخشب والبلاستيك تصممه وتصنّعه بنفسك."
+      },
+      {
+        "q": "المجموعات بتبقى كام واحد؟",
+        "a": "صغيرة. بنخطط لمدرب لكل ٦ متعلمين، علشان كل واحد ياخد وقته على الماكينات."
       },
       {
         "q": "البرنامج بيتعمل فين؟",
-        "a": "في فاب لاب إيچيبت / مقر صنعة بالمعادي، القاهرة، وجزء من المحتوى أونلاين حسب الدفعة."
+        "a": "السيشنز الحضورية في مقر صنعة / فاب لاب إيچيبت، فيلا ٣٥، شارع ١٠٠، المعادي، القاهرة، والباقي أونلاين. لو ساكن برّه القاهرة، اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
       },
       {
         "q": "هاخد شهادة؟",
-        "a": "أيوه، بتاخد شهادة إتمام من صنعة أكاديمي لما تخلّص البرنامج ومشروعه."
+        "a": "أيوه. بتاخد شهادة إتمام من صنعة أكاديمي لما تخلّص الكورس ومشروعه النهائي."
+      },
+      {
+        "q": "أسجّل وأدفع إزاي؟",
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
+      },
+      {
+        "q": "أتعلم إيه بعد كده؟",
+        "a": "كورس الـCAD وكورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a> هما الأساسين بتوع مسار Smart Product Engineer عندنا — الصنعة والتصميم في ناحية، والإلكترونيات والبرمجة في الناحية التانية. عايز الاتنين في برنامج واحد؟ <a href=\"../maker-diploma/\">دبلومة الميكر</a> بتغطي الـCAD والقص بالليزر والطباعة ثلاثية الأبعاد والإلكترونيات وبرمجة ESP32 في حوالي ٣ شهور."
       }
     ]
   }

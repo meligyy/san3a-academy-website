@@ -5,7 +5,7 @@
   "featured": true,
   "audience": "youth",
   "type": "bootcamp",
-  "format": "hybrid",
+  "format": "inperson",
   "status": "open",
   "commercial": true,
   "liveKey": "physical-ai-bootcamp",
@@ -21,101 +21,351 @@
   ],
   "en": {
     "title": "Physical AI Bootcamp",
-    "short": "Explore AI beyond the screen: build devices that sense, decide and act in the physical world.",
-    "seoTitle": "Physical AI Bootcamp — applied AI & robotics course in Cairo",
-    "seoDescription": "Explore physical AI in Cairo: combine sensors, cameras, machine-learning models and microcontrollers to build devices that see, decide and act. Hands-on bootcamp.",
+    "short": "Explore AI beyond the screen: in six hands-on sessions, train AI models and run them on an ESP32-S3 to build devices that sense, think and act.",
+    "seoTitle": "Physical AI Bootcamp — hands-on AI, TinyML & ESP32 course in Cairo",
+    "seoDescription": "Beginner Physical AI bootcamp in Maadi, Cairo: 24 in-person hours training image, sound and sensor models and running them offline on an ESP32-S3.",
     "tagline": "When artificial intelligence leaves the screen.",
-    "summary": "Most AI lives in apps. Physical AI lives in things. In this hands-on bootcamp you combine sensors, cameras, machine-learning models and microcontrollers to build devices that recognise, decide and respond — and you leave with a working applied-AI prototype.",
+    "summary": "Most AI lives in apps. Physical AI lives in things. In 24 hands-on hours you train image, sound and sensor models, connect their predictions to lights, motors and sound, and deploy them on an ESP32-S3 so they run on the device itself — ending with an autonomous, AI-powered prototype you built.",
     "imageAlt": "Young makers testing interactive prototypes at a San3a Academy showcase",
-    "level": "Beginner-friendly",
+    "duration": "6 sessions · 24 hours",
+    "level": "Beginner-friendly — no AI experience needed",
     "location": "Fab Lab Egypt, Maadi, Cairo",
+    "priceNote": "Our team shares the current fees and payment options with you after you register.",
+    "overviewTitle": "Sense → Think → Act",
+    "overview": "<p>Physical AI is artificial intelligence that senses the real world and acts in it. In this bootcamp you learn it the way engineers build it: Sense → Think → Act. You collect your own data, train models in Google Teachable Machine, test what works and what doesn’t (trash in, trash out), and connect the results to real hardware.</p><p>Then you take AI off the laptop and onto the board: with TinyML your device runs its model offline on an ESP32-S3 microcontroller, so a sensor reading turns straight into a decision and an action. You finish with a capstone: an autonomous, intelligent edge device.</p>",
     "learn": [
-      "What physical (embodied) AI is and where it is used",
-      "Collect data from sensors and cameras",
-      "Train and use simple machine-learning models",
-      "Run AI on small devices and trigger real-world actions",
-      "Prototype an applied-AI solution and present it"
+      "What Physical AI is, and when to use cloud AI versus on-device (edge) AI",
+      "Program an ESP32-S3 in C++ with VS Code and PlatformIO, driving NeoPixel lights, a servo, a buzzer and a relay",
+      "Train image and sound classifiers in Google Teachable Machine and export them as TensorFlow Lite models",
+      "Collect sensor data — motion, distance, temperature — into datasets and judge their quality",
+      "Deploy a model on the ESP32-S3 with TinyML so it runs offline: sensor → model → actuator",
+      "Build and present an autonomous, AI-powered prototype"
     ],
     "skills": [
-      "Applied AI",
+      "Physical AI",
       "Machine learning",
-      "Computer vision",
-      "Sensors",
-      "Microcontrollers",
-      "Prototyping"
+      "TinyML",
+      "Google Teachable Machine",
+      "TensorFlow Lite",
+      "ESP32-S3",
+      "Embedded C++",
+      "PlatformIO",
+      "Sensors & actuators"
+    ],
+    "syllabusTitle": "6 sessions, from your first lights to on-device AI",
+    "syllabusLead": "Six 4-hour, in-person sessions, two a week. You work with real hardware from the first session, and every step builds toward your capstone.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "The Spark of Intelligence",
+        "meta": "Session 1",
+        "summary": "Set up VS Code and PlatformIO, write C++ for the ESP32-S3, and bring outputs to life: NeoPixel lights, a servo, a buzzer and a relay."
+      },
+      {
+        "n": 2,
+        "title": "Visual & Sonic Intelligence",
+        "meta": "Sessions 2–3",
+        "summary": "Train image and sound classifiers in Google Teachable Machine, export them as TensorFlow Lite models and connect their predictions to hardware — and see why dataset quality decides everything: trash in, trash out."
+      },
+      {
+        "n": 3,
+        "title": "Building the Body",
+        "meta": "Session 4",
+        "summary": "Give your device senses: an MPU6050 motion sensor, an ultrasonic distance sensor and a DHT11 temperature-and-humidity sensor. Record CSV datasets and write threshold logic."
+      },
+      {
+        "n": 4,
+        "title": "On-Device AI (TinyML)",
+        "meta": "Session 5",
+        "summary": "Deploy a model on the ESP32-S3 and close the loop offline: sensor → model → actuator, with no internet connection needed."
+      },
+      {
+        "n": 5,
+        "title": "Capstone",
+        "meta": "Session 6",
+        "summary": "Build and present an autonomous, intelligent edge device."
+      }
+    ],
+    "projectsTitle": "Examples of what you’ll build",
+    "projects": [
+      {
+        "title": "Voice-controlled lights",
+        "body": "Train a sound model and switch NeoPixel lights with your voice."
+      },
+      {
+        "title": "Rock-paper-scissors classifier",
+        "body": "An image model that recognises hand gestures."
+      },
+      {
+        "title": "Trash classifier",
+        "body": "An image model that sorts waste into categories."
+      },
+      {
+        "title": "Banknote classifier",
+        "body": "An image model that recognises banknotes."
+      },
+      {
+        "title": "Motion-based model",
+        "body": "Train a model on MPU6050 motion data so your device recognises movement."
+      },
+      {
+        "title": "Your autonomous edge device",
+        "body": "The capstone: a device that senses, decides with its on-board model and acts — offline."
+      }
     ],
     "whoFor": [
-      "Students and graduates curious about AI beyond coding",
-      "Engineers who want to connect AI to hardware",
-      "Designers and innovators prototyping smart products"
+      "Engineers, makers and product designers who want to connect AI to hardware",
+      "Creative technologists and designers prototyping smart products",
+      "Final-year students looking for a graduation-project direction",
+      "Career shifters from business, education, design or tech who want hands-on AI skills"
     ],
+    "requirements": [
+      "Adults 20+",
+      "No prior machine-learning experience",
+      "Basic computer skills and a laptop",
+      "Able to attend six in-person evening sessions in Maadi"
+    ],
+    "fees": {
+      "title": "Fees & what’s included",
+      "body": "Your seat is confirmed once payment is received.",
+      "items": [
+        "6 in-person sessions (24 hours) with instructors",
+        "A hardware kit on loan for the bootcamp — ESP32-S3 board, sensors and actuators — returned at the end",
+        "San3a Academy certificate for 24 in-person training hours",
+        "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer"
+      ]
+    },
     "applyTitle": "Register for the Physical AI Bootcamp",
+    "applyLead": "The form takes two minutes. An advisor calls you within 24 hours to answer your questions and help you pick a round — you only pay once you’ve decided.",
+    "applySteps": [
+      {
+        "title": "Fill in the form",
+        "body": "Your name, WhatsApp number, field of study or work, and the course you’re interested in."
+      },
+      {
+        "title": "Talk to an advisor",
+        "body": "We call you within 24 hours to answer your questions and make sure the course fits your goals."
+      },
+      {
+        "title": "Get the details on WhatsApp",
+        "body": "Round dates, schedule, fees and payment options."
+      },
+      {
+        "title": "Confirm your seat",
+        "body": "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer and send us the confirmation."
+      },
+      {
+        "title": "Get ready",
+        "body": "You receive a welcome message with your schedule and a short pre-course survey before the first session."
+      }
+    ],
     "faq": [
       {
-        "q": "Do I need experience?",
-        "a": "No prior experience is needed for most of our bootcamps — just curiosity and the will to build. Our team will confirm the right level when they contact you."
+        "q": "Do I need AI or programming experience?",
+        "a": "No prior machine-learning experience is needed. You should be comfortable using a computer and bring a laptop. If you’ve never worked with code or electronics before, our team may suggest starting with <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a>."
       },
       {
-        "q": "How do I register and pay?",
-        "a": "Fill in the short form on this page. Our team contacts you on WhatsApp within hours with the next round’s dates, fees and payment options."
+        "q": "How long is it, and when are the sessions?",
+        "a": "Six 4-hour sessions — 24 in-person hours — on two evenings a week, so a round takes about three weeks. Sessions usually start at 6 PM; your advisor confirms the days of the next round."
       },
       {
-        "q": "Where does it take place?",
-        "a": "At Fab Lab Egypt / San3a HQ in Maadi, Cairo, with some content online depending on the round."
+        "q": "Does the AI run in the cloud?",
+        "a": "You train your first models in Google Teachable Machine, then deploy them on the ESP32-S3 itself with TinyML, so your final device runs offline. Along the way you learn when cloud AI or edge AI makes more sense."
+      },
+      {
+        "q": "Do I need to buy hardware?",
+        "a": "No. We lend you an ESP32-S3 kit with sensors and actuators for the bootcamp, and you return it at the end."
       },
       {
         "q": "Will I get a certificate?",
-        "a": "Yes, you receive a San3a Academy certificate of completion when you finish the program and its project."
+        "a": "Yes. You receive a San3a Academy certificate confirming that you completed the Introduction to Physical AI course and its 24 in-person training hours."
+      },
+      {
+        "q": "Physical AI or IoT Explorers?",
+        "a": "Both start from zero with the ESP32. Physical AI is about devices that run AI models on the board to recognise images, sounds and motion; the <a href=\"../iot-explorers-bootcamp/\">IoT Explorers Bootcamp</a> is about connecting devices to the cloud and working with live data."
+      },
+      {
+        "q": "I don’t live in Cairo — can I join?",
+        "a": "Rounds are currently held at Fab Lab Egypt in Maadi, Cairo. Tell us your governorate in the form — we use it to plan rounds in other governorates."
+      },
+      {
+        "q": "How do I register and pay?",
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
       }
     ]
   },
   "ar": {
     "title": "معسكر الذكاء الاصطناعي التطبيقي (Physical AI)",
-    "short": "استكشف الذكاء الاصطناعي خارج الشاشة: ابني أجهزة بتحس وبتقرر وبتتحرك في العالم الحقيقي.",
-    "seoTitle": "معسكر الذكاء الاصطناعي التطبيقي Physical AI — كورس ذكاء اصطناعي وروبوتات في القاهرة",
-    "seoDescription": "استكشف الذكاء الاصطناعي التطبيقي في القاهرة: حساسات وكاميرات ونماذج تعلم آلي وميكروكنترولر علشان تبني أجهزة بتشوف وتقرر وتتصرف.",
+    "short": "استكشف الذكاء الاصطناعي خارج الشاشة: في ٦ سيشنز عملية هتدرّب نماذج ذكاء اصطناعي وتشغّلها على ESP32-S3 علشان تبني أجهزة بتحس وبتفكر وبتتصرف.",
+    "seoTitle": "معسكر الذكاء الاصطناعي التطبيقي Physical AI — كورس ذكاء اصطناعي وTinyML وESP32 في القاهرة",
+    "seoDescription": "معسكر Physical AI للمبتدئين في المعادي: ٢٤ ساعة حضوري تدرّب فيها نماذج للصور والصوت والحساسات وتشغّلها أوفلاين على ESP32-S3.",
     "tagline": "لما الذكاء الاصطناعي يخرج من الشاشة.",
-    "summary": "أغلب الذكاء الاصطناعي عايش في تطبيقات. الذكاء الاصطناعي التطبيقي عايش في الأجهزة. في المعسكر العملي ده هتجمع بين الحساسات والكاميرات ونماذج التعلم الآلي والميكروكنترولر علشان تبني أجهزة بتتعرف وبتقرر وبتستجيب — وتخرج بنموذج ذكاء اصطناعي تطبيقي شغّال.",
+    "summary": "أغلب الذكاء الاصطناعي عايش في تطبيقات. الذكاء الاصطناعي التطبيقي عايش في الأجهزة. في ٢٤ ساعة عملية هتدرّب نماذج للصور والصوت وبيانات الحساسات، وتربط توقعاتها بإضاءة وموتورات وصوت، وتنزّلها على ESP32-S3 علشان تشتغل على الجهاز نفسه — وتخلص بنموذج ذكي بيشتغل لوحده من صنع إيدك.",
     "imageAlt": "شباب بيجرّبوا نماذج تفاعلية في معرض صنعة أكاديمي",
-    "level": "مناسب للمبتدئين",
+    "duration": "٦ سيشنز (٢٤ ساعة)",
+    "level": "مناسب للمبتدئين — مش محتاج خبرة في الذكاء الاصطناعي",
     "location": "فاب لاب إيچيبت، المعادي، القاهرة",
+    "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
+    "overviewTitle": "تحس ← تفكر ← تتصرف",
+    "overview": "<p>الذكاء الاصطناعي التطبيقي (Physical AI) هو ذكاء اصطناعي بيحس بالعالم الحقيقي وبيتصرف فيه. في المعسكر ده هتتعلمه بنفس طريقة المهندسين: تحس ← تفكر ← تتصرف. هتجمع بياناتك بنفسك، وتدرّب نماذج على Google Teachable Machine، وتختبر إيه اللي بيشتغل وإيه اللي لأ (لو دخّلت بيانات وحشة، هتطلع نتايج وحشة)، وتربط النتايج بهاردوير حقيقي.</p><p>وبعدها تنقل الذكاء الاصطناعي من اللابتوب للبوردة: بتقنية TinyML جهازك بيشغّل النموذج أوفلاين على ميكروكنترولر ESP32-S3، فقراءة الحساس بتتحول على طول لقرار وفعل. وبتخلص بمشروع تخرج: جهاز ذكي بيشتغل لوحده على الحافة (edge).</p>",
     "learn": [
-      "يعني إيه ذكاء اصطناعي تطبيقي (Physical AI) وبيتستخدم فين",
-      "تجمع بيانات من الحساسات والكاميرات",
-      "تدرّب وتستخدم نماذج تعلم آلي بسيطة",
-      "تشغّل الذكاء الاصطناعي على أجهزة صغيرة وتتحكم في أفعال حقيقية",
-      "تعمل نموذج لحل بالذكاء الاصطناعي وتعرضه"
+      "يعني إيه Physical AI، وامتى تستخدم الذكاء الاصطناعي على السحابة وامتى على الجهاز نفسه (edge)",
+      "تبرمج ESP32-S3 بلغة C++‎ على VS Code وPlatformIO، وتتحكم في إضاءة NeoPixel وسيرفو وبازر وريليه",
+      "تدرّب نماذج تصنيف للصور والأصوات على Google Teachable Machine وتصدّرها كنماذج TensorFlow Lite",
+      "تجمع بيانات الحساسات — الحركة والمسافة والحرارة — في datasets وتقيّم جودتها",
+      "تنزّل نموذج على ESP32-S3 بتقنية TinyML علشان يشتغل أوفلاين: حساس ← نموذج ← فعل",
+      "تبني وتعرض نموذج ذكي بيشتغل لوحده بالذكاء الاصطناعي"
     ],
     "skills": [
       "الذكاء الاصطناعي التطبيقي",
       "التعلم الآلي",
-      "الرؤية بالكمبيوتر",
-      "الحساسات",
-      "الميكروكنترولر",
-      "النماذج الأولية"
+      "TinyML",
+      "Google Teachable Machine",
+      "TensorFlow Lite",
+      "ESP32-S3",
+      "C++‎ للأنظمة المدمجة",
+      "PlatformIO",
+      "الحساسات والمشغّلات"
+    ],
+    "syllabusTitle": "٦ سيشنز، من أول إضاءة لذكاء اصطناعي على الجهاز",
+    "syllabusLead": "٦ سيشنز حضوري، كل واحدة ٤ ساعات، اتنين في الأسبوع. بتشتغل على هاردوير حقيقي من أول سيشن، وكل خطوة بتقرّبك من مشروع التخرج.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "شرارة الذكاء",
+        "meta": "السيشن ١",
+        "summary": "تجهّز VS Code وPlatformIO، وتكتب C++‎ لبوردة ESP32-S3، وتشغّل المخرجات: إضاءة NeoPixel وسيرفو وبازر وريليه."
+      },
+      {
+        "n": 2,
+        "title": "ذكاء الصورة والصوت",
+        "meta": "السيشن ٢–٣",
+        "summary": "تدرّب نماذج تصنيف للصور والأصوات على Google Teachable Machine، وتصدّرها كنماذج TensorFlow Lite، وتربط توقعاتها بالهاردوير — وتشوف بنفسك ليه جودة البيانات بتحدد كل حاجة: لو دخّلت بيانات وحشة، هتطلع نتايج وحشة."
+      },
+      {
+        "n": 3,
+        "title": "بناء الجسم",
+        "meta": "السيشن ٤",
+        "summary": "تدّي جهازك حواس: حساس حركة MPU6050، وحساس مسافة بالموجات فوق الصوتية، وحساس حرارة ورطوبة DHT11. تسجّل datasets بصيغة CSV وتكتب منطق الحدود (threshold)."
+      },
+      {
+        "n": 4,
+        "title": "ذكاء اصطناعي على الجهاز (TinyML)",
+        "meta": "السيشن ٥",
+        "summary": "تنزّل نموذج على ESP32-S3 وتقفل الدايرة أوفلاين: حساس ← نموذج ← فعل، من غير ما تحتاج إنترنت."
+      },
+      {
+        "n": 5,
+        "title": "مشروع التخرج",
+        "meta": "السيشن ٦",
+        "summary": "تبني وتعرض جهاز ذكي بيشتغل لوحده على الحافة (edge)."
+      }
+    ],
+    "projectsTitle": "أمثلة على اللي هتبنيه",
+    "projects": [
+      {
+        "title": "إضاءة بتتحكم فيها بصوتك",
+        "body": "تدرّب نموذج صوت وتشغّل إضاءة NeoPixel بصوتك."
+      },
+      {
+        "title": "مصنّف حجرة ورقة مقص",
+        "body": "نموذج صور بيتعرف على إشارات الإيد."
+      },
+      {
+        "title": "مصنّف المخلفات",
+        "body": "نموذج صور بيفرز المخلفات لأنواع."
+      },
+      {
+        "title": "مصنّف العملات الورقية",
+        "body": "نموذج صور بيتعرف على العملات الورقية."
+      },
+      {
+        "title": "نموذج بيفهم الحركة",
+        "body": "تدرّب نموذج على بيانات حساس الحركة MPU6050 علشان جهازك يتعرف على الحركات."
+      },
+      {
+        "title": "جهازك الذكي المستقل",
+        "body": "مشروع التخرج: جهاز بيحس، ويقرر بالنموذج اللي عليه، ويتصرف — أوفلاين."
+      }
     ],
     "whoFor": [
-      "طلبة وخريجين عندهم فضول للذكاء الاصطناعي أبعد من البرمجة",
-      "مهندسين عايزين يربطوا الذكاء الاصطناعي بالهاردوير",
-      "مصممين ومبتكرين بيعملوا نماذج لمنتجات ذكية"
+      "مهندسين وصُنّاع ومصممي منتجات عايزين يربطوا الذكاء الاصطناعي بالهاردوير",
+      "تقنيين مبدعين ومصممين بيعملوا نماذج لمنتجات ذكية",
+      "طلبة سنة أخيرة بيدوّروا على اتجاه لمشروع التخرج",
+      "ناس جاية من البيزنس أو التعليم أو التصميم أو التكنولوجيا وعايزة مهارات ذكاء اصطناعي عملية"
     ],
+    "requirements": [
+      "سن ٢٠ سنة فأكتر",
+      "مش محتاج خبرة سابقة في التعلم الآلي",
+      "مهارات كمبيوتر أساسية ولابتوب",
+      "تقدر تحضر ٦ سيشنز حضوري بالليل في المعادي"
+    ],
+    "fees": {
+      "title": "الرسوم وبتاخد إيه",
+      "body": "مكانك بيتأكد أول ما الدفع يوصل.",
+      "items": [
+        "٦ سيشنز حضوري (٢٤ ساعة) مع المدربين",
+        "كيت هاردوير معاك طول المعسكر على سبيل الاستعارة — بوردة ESP32-S3 وحساسات ومشغّلات — وبترجّعه في الآخر",
+        "شهادة من صنعة أكاديمي بـ٢٤ ساعة تدريب حضوري",
+        "الدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي"
+      ]
+    },
     "applyTitle": "سجّل في معسكر الذكاء الاصطناعي التطبيقي",
+    "applyLead": "الاستمارة بتاخد دقيقتين. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة يجاوب على أسئلتك ويساعدك تختار الدفعة المناسبة — ومش هتدفع غير لما تقرر.",
+    "applySteps": [
+      {
+        "title": "املأ الاستمارة",
+        "body": "اسمك ورقم الواتساب ومجال دراستك أو شغلك والكورس اللي مهتم بيه."
+      },
+      {
+        "title": "اتكلم مع مستشار",
+        "body": "هنكلمك خلال ٢٤ ساعة نجاوب على أسئلتك ونتأكد إن الكورس مناسب لأهدافك."
+      },
+      {
+        "title": "التفاصيل على واتساب",
+        "body": "مواعيد الدفعة والجدول والرسوم وطرق الدفع."
+      },
+      {
+        "title": "أكّد مكانك",
+        "body": "ادفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي وابعتلنا صورة التأكيد."
+      },
+      {
+        "title": "استعد",
+        "body": "هيوصلك رسالة ترحيب فيها الجدول واستبيان قصير قبل أول سيشن."
+      }
+    ],
     "faq": [
       {
-        "q": "محتاج خبرة قبل كده؟",
-        "a": "أغلب معسكراتنا مش محتاجة خبرة مسبقة — محتاج بس فضول ورغبة إنك تبني. فريقنا هيأكد معاك المستوى المناسب لما يتواصل معاك."
+        "q": "محتاج خبرة في الذكاء الاصطناعي أو البرمجة؟",
+        "a": "مش محتاج أي خبرة سابقة في التعلم الآلي. المهم تكون متعود تستخدم الكمبيوتر وتجيب لابتوب. ولو عمرك ما اشتغلت على كود أو إلكترونيات، فريقنا ممكن يقترح عليك تبدأ بكورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a>."
       },
       {
-        "q": "أسجّل وأدفع إزاي؟",
-        "a": "املأ الاستمارة القصيرة في الصفحة دي. فريقنا هيتواصل معاك على واتساب خلال ساعات بمواعيد الدفعة الجاية والرسوم وطرق الدفع."
+        "q": "المعسكر مدته قد إيه والسيشنز امتى؟",
+        "a": "٦ سيشنز كل واحدة ٤ ساعات — ٢٤ ساعة حضوري — يومين في الأسبوع بالليل، يعني الدفعة بتاخد حوالي ٣ أسابيع. السيشنز غالبًا بتبدأ الساعة ٦ م، والمستشار بيأكدلك أيام الدفعة الجاية."
       },
       {
-        "q": "البرنامج بيتعمل فين؟",
-        "a": "في فاب لاب إيچيبت / مقر صنعة بالمعادي، القاهرة، وجزء من المحتوى أونلاين حسب الدفعة."
+        "q": "الذكاء الاصطناعي بيشتغل على السحابة؟",
+        "a": "بتدرّب أول نماذجك على Google Teachable Machine، وبعدها تنزّلها على ESP32-S3 نفسها بتقنية TinyML، فجهازك النهائي بيشتغل أوفلاين. وفي السكة بتتعلم امتى الذكاء الاصطناعي على السحابة أنسب وامتى على الجهاز نفسه."
+      },
+      {
+        "q": "لازم أشتري هاردوير؟",
+        "a": "لأ. بنوفرلك كيت ESP32-S3 بالحساسات والمشغّلات تستخدمه طول المعسكر، وبترجّعه في الآخر."
       },
       {
         "q": "هاخد شهادة؟",
-        "a": "أيوه، بتاخد شهادة إتمام من صنعة أكاديمي لما تخلّص البرنامج ومشروعه."
+        "a": "أيوه. بتاخد شهادة من صنعة أكاديمي بتأكد إنك خلّصت كورس مقدمة في الذكاء الاصطناعي التطبيقي (Introduction to Physical AI) و٢٤ ساعة تدريب حضوري."
+      },
+      {
+        "q": "Physical AI ولا IoT Explorers؟",
+        "a": "الاتنين بيبدأوا من الصفر بـESP32. الـPhysical AI عن أجهزة بتشغّل نماذج ذكاء اصطناعي على البوردة نفسها علشان تتعرف على الصور والأصوات والحركة؛ و<a href=\"../iot-explorers-bootcamp/\">معسكر إنترنت الأشياء</a> عن توصيل الأجهزة بالسحابة والتعامل مع البيانات اللايف."
+      },
+      {
+        "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
+        "a": "الدفعات حاليًا بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
+      },
+      {
+        "q": "أسجّل وأدفع إزاي؟",
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
       }
     ]
   }

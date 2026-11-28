@@ -25,51 +25,67 @@
     "title": "Maker Diploma",
     "short": "Our flagship hybrid diploma: go from an idea to a working smart prototype in 3 months — no engineering degree needed.",
     "seoTitle": "Maker Diploma — digital fabrication & electronics diploma in Cairo",
-    "seoDescription": "A 3-month hybrid diploma in CAD, laser cutting, 3D printing, electronics and ESP32 programming. Build a working smart prototype. Winter 2027 cohort starts 14 Dec.",
-    "tagline": "You don’t need to be an engineer to build things. Just bring your passion.",
+    "seoDescription": "A 3-month hybrid diploma in CAD, laser cutting, 3D printing, electronics and ESP32. Build a working smart prototype. Winter 2027 cohort starts 14 Dec.",
+    "tagline": "You don’t need to be an engineer to build or fix things — just bring your passion.",
     "summary": "A professional development program that takes you from concept to working prototype. In 200+ hours across seven modules you learn to design in CAD, laser-cut and 3D-print parts, wire circuits and program a smart device — then build your own capstone that solves a local or personal need.",
     "imageAlt": "A Maker Diploma learner presenting her project",
-    "duration": "3 months · 200+ hours",
-    "level": "No prior technical skills needed",
+    "duration": "3 months · 200+ hours · 7 modules",
+    "level": "Beginner · no prior technical skills needed · ages 20+",
     "nextStart": "14 Dec 2026 · Winter 2027 cohort",
     "location": "Fab Lab Egypt, Maadi, Cairo + online",
-    "schedule": "Mon 6 PM online lecture · Wed 6 PM session · Sat 12 PM in the lab",
+    "schedule": "Mon 6–9 PM online lecture · Wed 6–9 PM session (mostly online) · Sat 12–4 PM in the lab · open lab Sun–Thu 10 AM–6 PM",
+    "language": "Sessions in Arabic · materials and documentation in English",
     "price": "From 18,000 EGP",
-    "priceNote": "Current offer: students from 18,000 EGP, professionals from 21,500 EGP. Pay in installments and choose to own or rent your kit; final fees are confirmed after your interview.",
+    "priceNote": "Current offer on the application form: students’ seats from 18,000 EGP and professionals’ seats from 21,500 EGP. Pay in installments and choose to own or rent your kit; your seat option and fees are reviewed with you in the interview.",
     "ctaLabel": "Apply to the Maker Diploma",
     "overviewTitle": "From an idea in your head to a device in your hands",
-    "overview": "<p>Real learning isn’t about memorising textbooks — it’s hands-on, a little messy and fuelled by curiosity. The Maker Diploma bridges theory and real-world building, alongside a community of people who share the same drive.</p><p>Each week combines an online lecture, a guided session and a Saturday lab day on the machines at Fab Lab Egypt. You document everything in your own Maker Journal — a public portfolio of what you designed, built and learned.</p>",
+    "overview": "<p>Real learning isn’t about memorising textbooks — it’s hands-on, a little messy and fuelled by curiosity. The Maker Diploma bridges theory and real-world building, alongside a community of people who share the same drive. We designed it to make building hardware from scratch an exciting, hands-on adventure — without the overwhelming jargon or the intimidation of stepping into a workshop for the first time.</p><p>Each week combines an online lecture, a mid-week session and a Saturday lab day on the machines at Fab Lab Egypt in Maadi, plus open lab time for your assignments and recorded tutorials you can revisit anytime. You document everything in your own Maker Journal — a public portfolio of what you designed, built and learned — while makeathons and project reviews keep you moving toward your final project.</p><p>The diploma has been running since 2015, starting with scholarship cohorts supported by the American Center Cairo (U.S. Embassy), and is inspired by the global Fab Academy model. By the end, you’ll be able to take an idea from concept to a working prototype of a smart device that meets a personal need or solves a local challenge.</p>",
     "learn": [
-      "Design parts in CAD (Fusion 360) for laser cutting and 3D printing",
-      "Fabricate enclosures in wood and acrylic, with joints and fasteners",
-      "Build and troubleshoot circuits with sensors, switches and a multimeter",
-      "Program the ESP32 in Arduino C — variables, loops, libraries, serial",
-      "Control your device wirelessly from a phone app over Bluetooth",
-      "Plan, build and present a capstone prototype with mentors"
+      "Design parts in Fusion 360 (2D and 3D CAD) for laser cutting and 3D printing",
+      "Fabricate parts and enclosures in wood and acrylic, with joints, brackets and fasteners",
+      "Wire circuits with sensors and switches, and troubleshoot them with a multimeter",
+      "Program the ESP32 — from block code to Arduino C with libraries and the serial monitor",
+      "Control your device wirelessly from a phone interface over Bluetooth",
+      "Plan, build and present a working capstone prototype with mentors",
+      "Document your process in a public Maker Journal that becomes your portfolio",
+      "Work like a maker: explore, persevere, reflect, team up and learn from failure"
     ],
     "skills": [
       "Fusion 360",
+      "2D & 3D CAD",
       "Laser cutting",
       "3D printing",
       "Electronics",
+      "Multimeter troubleshooting",
       "ESP32",
       "Arduino C",
+      "Sensors & actuators",
       "Bluetooth",
       "Prototyping",
-      "Documentation"
+      "Project planning",
+      "Documentation",
+      "Teamwork"
     ],
     "outcomes": [
       {
         "n": "509",
-        "label": "graduates since 2015 — 44% women"
+        "label": "graduates since 2015, out of 628 participants — 44% women"
       },
       {
         "n": "91%",
         "label": "gained new technical skills"
       },
       {
+        "n": "87%",
+        "label": "developed a maker mindset"
+      },
+      {
         "n": "42%",
         "label": "found a better job"
+      },
+      {
+        "n": "32%",
+        "label": "earned extra income or a promotion"
       },
       {
         "n": "13%",
@@ -78,142 +94,232 @@
     ],
     "outcomesSource": "Maker Diploma graduate survey · San3a Academy Profile, July 2026",
     "syllabusTitle": "7 modules, from cardboard to a smart device",
-    "syllabusLead": "A bootcamp week, eleven teaching weeks and a final showcase. Every module ends with something you made.",
+    "syllabusLead": "A bootcamp week, then 11 teaching weeks with a mid-program review in week 4 and a final evaluation and showcase at the end. Every module ends with something you made and documented.",
     "modules": [
       {
         "n": 0,
         "title": "Boot Camp",
-        "meta": "Week 0",
-        "summary": "Program rules and toolchains for 3D printing and laser cutting, the building blocks of a smart device, and your first low-fidelity cardboard model with hand tools and recycled materials."
+        "meta": "Week 0 · introduction to making",
+        "summary": "Get to know the program, the lab and your cohort — and make your first prototype by hand.",
+        "topics": [
+          "Program rules and how the diploma works",
+          "Toolchains for 3D printing and laser cutting",
+          "The building blocks of a smart device",
+          "A low-fidelity cardboard model with hand tools and recycled materials"
+        ]
       },
       {
         "n": 1,
         "title": "Smart Device Fundamentals",
         "meta": "Week 1 · design sourcing & planning",
-        "summary": "Open-source CAD libraries, the digital fabrication workflow, and choosing and evaluating your final project idea in a project proposal."
+        "summary": "Learn how a digital fabrication project moves from idea to object, and choose what you’ll build.",
+        "topics": [
+          "Open-source CAD libraries and design sourcing",
+          "The digital fabrication workflow",
+          "Selecting and evaluating your final project idea",
+          "Writing your project proposal"
+        ]
       },
       {
         "n": 2,
         "title": "CAD, Laser & 3D Printing",
         "meta": "Weeks 2–3 · CAD for fabrication, assembly & enclosures",
-        "summary": "Fusion 360 sketches and extrusions for laser cutting, 3D features for printing, then joints, T-slots, brackets with M3 hardware, and boxy or free-form enclosures."
+        "summary": "Design in Fusion 360 and make real parts on the lab’s laser cutters and 3D printers.",
+        "topics": [
+          "2D sketches and 2.5D extrusions for laser cutting",
+          "3D features for 3D printing",
+          "Fabricating your own laser-cut and 3D-printed parts",
+          "Joints, T-slots and brackets with M3 hardware",
+          "Boxy and free-form enclosures"
+        ]
       },
       {
         "n": 3,
         "title": "Electricity & Circuits",
         "meta": "Week 5 · circuit fundamentals",
-        "summary": "Single and multi-component circuits on breadboards, ESP32 control with code blocks, inputs such as sensors, switches and potentiometers, and troubleshooting with a multimeter."
+        "summary": "Power your first circuits and make them respond to the world around them.",
+        "topics": [
+          "Single- and multi-component circuits on a breadboard",
+          "Controlling the ESP32 with block code",
+          "Inputs: sensors, switches and potentiometers",
+          "Troubleshooting with a multimeter"
+        ]
       },
       {
         "n": 4,
         "title": "Microcontroller Programming",
         "meta": "Weeks 6–7 · Arduino C & embedded systems",
-        "summary": "Arduino C on the ESP32: analog sensors, variables, loops, libraries for advanced hardware, the serial monitor and multi-system projects with mode switching."
+        "summary": "Move from blocks to code and build smarter systems with several parts working together.",
+        "topics": [
+          "Arduino C on the ESP32: variables and loops",
+          "Reading analog sensors",
+          "Libraries for advanced hardware",
+          "Debugging with the serial monitor",
+          "Multi-system projects with mode switching"
+        ]
       },
       {
         "n": 5,
         "title": "Device Communication",
         "meta": "Week 8 · wireless communication & GUI",
-        "summary": "USB serial and Bluetooth communication, and a phone interface to control your smart circuit wirelessly."
+        "summary": "Make your device talk to your computer and your phone.",
+        "topics": [
+          "Serial communication over USB",
+          "Bluetooth communication",
+          "A phone interface to control your smart circuit wirelessly"
+        ]
       },
       {
         "n": 6,
         "title": "Capstone Project",
         "meta": "Weeks 9–11 · final project",
-        "summary": "Plan tasks in a project tracker with mentors, source and test components, build through makeathons, and finish your Maker Journal and showcase."
+        "summary": "Bring every skill together into a working prototype of your own idea.",
+        "topics": [
+          "Planning tasks in a project tracker with your mentors",
+          "Sourcing and testing your components",
+          "Building through makeathons",
+          "Completing your Maker Journal and presenting at the final showcase"
+        ]
       }
     ],
     "projectsTitle": "What you’ll build",
     "projects": [
       {
-        "title": "A laser-cut and 3D-printed enclosure",
-        "body": "Design it in Fusion 360, fabricate it on Fab Lab Egypt’s machines and assemble it with real fasteners."
+        "title": "A cardboard prototype in week 0",
+        "body": "Your first low-fidelity model of a smart device, built with hand tools and recycled materials during bootcamp week."
+      },
+      {
+        "title": "A laser-cut and 3D-printed build",
+        "body": "Design parts in Fusion 360, fabricate them on Fab Lab Egypt’s laser cutters and 3D printers, and assemble an enclosure with real joints and fasteners."
       },
       {
         "title": "A smart, sensing circuit",
-        "body": "Read sensors and drive outputs with the ESP32, then control it from your phone over Bluetooth."
+        "body": "Read sensors and drive outputs with the ESP32 — first with block code, then in Arduino C."
+      },
+      {
+        "title": "A phone-controlled device",
+        "body": "Connect your circuit over Bluetooth and control it wirelessly from an interface on your phone."
+      },
+      {
+        "title": "Makeathons",
+        "body": "Hands-on build challenges with your cohort that pull everything together and push your final project forward."
       },
       {
         "title": "Your capstone prototype",
-        "body": "A working smart device that meets a personal need or a local challenge — from assistive tools to products for small crafts businesses."
+        "body": "A working smart device that meets a personal need or a local challenge. Past capstones include a smart mashrabiya with moving sun-breakers, a gas-leak detector, an air-quality monitor with alerts, a measuring tool for visually impaired students and a smart planter that waters itself."
       }
     ],
     "whoFor": [
       "University students and fresh graduates who want practical, portfolio-ready skills",
       "Working professionals and career shifters — engineers, architects, product and industrial designers",
       "Educators and STEM teachers who want to bring making into their classrooms",
-      "Artists, crafters, researchers and entrepreneurs who need to prototype ideas"
+      "Artists, crafters and entrepreneurs who want to turn ideas into products",
+      "Researchers who need to prototype tools for their work — and hobbyists who simply love to make"
     ],
     "requirements": [
       "Age 20+ with basic computer and internet skills",
-      "Around 20–25 hours a week, including Saturday lab sessions in Maadi",
-      "A laptop; lectures in Arabic, materials and documentation in English",
+      "About 20–25 hours a week for the full 3 months, including in-person Saturday lab sessions in Maadi",
+      "A laptop or PC — online sessions are joined from a computer, not a phone",
+      "Comfortable reading and writing in English: sessions are in Arabic, materials and your weekly documentation are in English",
       "No engineering degree or technical experience required"
     ],
     "fees": {
       "title": "Fees & ways to pay",
-      "body": "Your seat is confirmed with a down payment after you are accepted.",
+      "body": "Your seat is confirmed with a down payment after you are accepted — first come, first served, then a waitlist. Each seat includes live instruction and mentoring, lab and machine access for your assignments, online learning materials, an electronics kit to own or rent, and your certificate.",
       "items": [
-        "Students’ seat from 18,000 EGP · professionals’ seat from 21,500 EGP (current offer)",
-        "Early-bird pricing for early applicants",
-        "Installments: down payment plus monthly payments, or via Sympl",
+        "Students’ seat from 18,000 EGP · professionals’ seat from 21,500 EGP (current offer on the application form)",
+        "The earlier you book, the lower your price",
+        "Installments: a down payment, then monthly payments — directly with San3a Academy or through Sympl",
         "Own or rent your electronics kit",
-        "Referral codes from alumni",
-        "Occasional partner-funded and partial scholarship seats"
+        "Referred by an alumnus? Add their referral code in the application",
+        "Partner-funded seats have been offered in past rounds — ask us what’s available for yours"
       ]
+    },
+    "testimonial": {
+      "quote": "Enjoy the journey while it lasts, and trust the process — you will not only graduate with a cool project, but you will know people that would affect your life on the long term.",
+      "name": "Nayera Samy",
+      "role": "Science teacher · Maker Diploma, Summer 2023 (Lumos Lamp)"
     },
     "applyTitle": "How to join the Maker Diploma",
     "applyLead": "Admission is selective because seats are limited. The application isn’t a test — it’s the start of a conversation.",
     "applySteps": [
       {
         "title": "Apply online",
-        "body": "Tell us about your background, motivation and a first idea for your final project."
+        "body": "Tell us about your background, rate your current skills, and share your motivation and a first idea for your final project. Write in your own words — no technical experience is required."
       },
       {
         "title": "Screening",
-        "body": "We review every application for fit and weekly availability."
+        "body": "We review every application for fit, motivation and weekly availability."
       },
       {
         "title": "Interview",
-        "body": "A 45-minute conversation, online or on site, with a short live research task."
+        "body": "A 45-minute conversation, online or on site, with a short live research task and a review of the schedule and seat options."
       },
       {
         "title": "Take-home task",
-        "body": "A small research and documentation task, sent within 24 hours."
+        "body": "A small research and documentation task, sent within 24 hours of your interview."
       },
       {
         "title": "Acceptance",
-        "body": "You receive your acceptance email with the schedule and fees."
+        "body": "Accepted applicants receive an acceptance email with the next steps."
       },
       {
         "title": "Secure your seat",
-        "body": "Seats are confirmed by down payment, first come first served — then a waitlist."
+        "body": "Seats are confirmed by down payment, first come, first served — then a waitlist."
       }
     ],
     "faq": [
       {
         "q": "Do I need to be an engineer?",
-        "a": "No. The Maker Diploma is designed for people from every background — designers, teachers, artists, researchers and career shifters. Many graduates had no technical experience."
+        "a": "No. The Maker Diploma is designed for people from every background — designers, teachers, artists, researchers and career shifters. Prior technical skills are not required for acceptance, and many of our graduates started with nothing more than curiosity."
       },
       {
         "q": "How much time does it take each week?",
-        "a": "Seats currently start from 18,000 EGP for students and 21,500 EGP for professionals. Final fees are confirmed after your interview, and you can pay in installments or through Sympl, and choose to own or rent your kit."
+        "a": "Plan for about 20–25 hours a week: live sessions, studying the materials shared with you, and building and documenting your weekly assignments. It’s an intensive program, so make sure your schedule lets you finish the full journey."
+      },
+      {
+        "q": "What does a typical week look like?",
+        "a": "For the Winter 2027 cohort: an online lecture on Monday, 6–9 PM; a mid-week session on Wednesday, 6–9 PM (mostly online, in the lab in weeks 10–11); and a lab day on Saturday, 12–4 PM, at Fab Lab Egypt (Villa 35, 100 St., Maadi, Cairo). Between sessions you can book machine time for your assignments, usually Sunday to Thursday, 10 AM–6 PM. From week 8, during Ramadan, evening sessions start at 7:30 PM. The schedule is initial and may change slightly."
       },
       {
         "q": "When does the next cohort start?",
-        "a": "The Winter 2027 cohort runs from 14 December 2026 to mid-March 2027. The Summer 2027 cohort opens applications in spring 2027 — you can request an early seat in the application form."
+        "a": "The Winter 2027 cohort starts with bootcamp week on 14 December 2026. Teaching weeks run from 21 December 2026 to early March 2027, followed by the Eid al-Fitr break and the final evaluation on 17 March 2027. The Summer 2027 cohort runs from late June to September 2027 (applications open in spring) — you can already ask for an early Summer 2027 seat in the application form."
       },
       {
         "q": "How much does it cost? Can I pay in installments?",
-        "a": "Seats currently start from 18,000 EGP for students and 21,500 EGP for professionals. Final fees are confirmed after your interview, and you can pay in installments or through Sympl, and choose to own or rent your kit."
+        "a": "The current offer on the application form starts from 18,000 EGP for a students’ seat and 21,500 EGP for a professionals’ seat. The earlier you book, the lower the price; you can choose to own or rent your electronics kit; and you can pay in installments directly with San3a Academy or through Sympl. Your seat option and fees are reviewed with you in the interview."
       },
       {
-        "q": "Will I get a certificate?",
-        "a": "Yes. Graduates receive a San3a Academy Maker Diploma certificate of completion, which can be verified online."
+        "q": "Are there scholarships or discounts?",
+        "a": "In past rounds, partners such as the American Center Cairo (U.S. Embassy), Orange and the French University in Egypt (UFE) funded seats for selected applicants. Funded seats depend on partners each round, so ask us what’s available for yours. If an alumnus referred you, add their referral code in the application form."
       },
       {
         "q": "What language is the program in?",
-        "a": "Sessions are in Arabic; slides, materials and your project documentation are in English."
+        "a": "Sessions are in Arabic; slides, materials and your project documentation are in English, so you should be comfortable reading and writing in English."
+      },
+      {
+        "q": "What do I need to bring?",
+        "a": "A laptop or PC — online sessions are joined from a computer, not a phone. Electronics come in the Maker Diploma kit, which you can own or rent, and you fabricate your parts on Fab Lab Egypt’s machines."
+      },
+      {
+        "q": "Do I need a final project idea when I apply?",
+        "a": "Just a first idea. It often changes once you start learning — in week 1 you choose and evaluate your final project idea in a project proposal."
+      },
+      {
+        "q": "Can I use AI tools?",
+        "a": "Yes, as an assistant — for debugging, explaining concepts, learning syntax and polishing your writing. Not to generate whole programs, solve assignments or replace real photos of your work, and you declare how you used it in your documentation."
+      },
+      {
+        "q": "Will I get a certificate?",
+        "a": "Yes. Graduation is pass/fail: attend the sessions, complete and document your weekly assignments on time, and finish a working, documented final project. Graduates receive the San3a Academy Maker Diploma certificate, which can be verified online."
+      },
+      {
+        "q": "Who owns my project?",
+        "a": "You do. You keep the intellectual property of the prototypes you build; San3a Academy may use photos and videos of projects to showcase the program."
+      },
+      {
+        "q": "What happens after graduation?",
+        "a": "You keep your Maker Journal as a public portfolio and join the alumni community. Graduates have gone on to work in Fab Labs and universities and to start their own studios and businesses — and graduates can apply to become Maker Diploma instructors themselves."
       }
     ]
   },
@@ -222,50 +328,66 @@
     "short": "الدبلومة الرئيسية بتاعتنا: من فكرة لنموذج ذكي شغّال في ٣ شهور — من غير ما تكون مهندس.",
     "seoTitle": "دبلومة الميكر — دبلومة التصنيع الرقمي والإلكترونيات في القاهرة",
     "seoDescription": "دبلومة هجينة ٣ شهور في الـCAD والقص بالليزر والطباعة ثلاثية الأبعاد والإلكترونيات وبرمجة ESP32. هتبني نموذج ذكي شغّال. دفعة شتاء ٢٠٢٧ تبدأ ١٤ ديسمبر.",
-    "tagline": "مش محتاج تبقى مهندس علشان تصنع. محتاج بس شغفك.",
+    "tagline": "مش محتاج تبقى مهندس علشان تصنع أو تصلّح حاجة — محتاج بس شغفك.",
     "summary": "برنامج تطوير مهني بياخدك من الفكرة للنموذج الشغّال. في أكتر من ٢٠٠ ساعة و٧ وحدات هتتعلم التصميم بالـCAD، والقص بالليزر، والطباعة ثلاثية الأبعاد، وتوصيل الدوائر وبرمجة جهاز ذكي — وبعدها تبني مشروع تخرجك اللي بيحل احتياج شخصي أو مشكلة محلية.",
     "imageAlt": "متعلمة في دبلومة الميكر بتعرض مشروعها",
-    "duration": "٣ شهور · أكتر من ٢٠٠ ساعة",
-    "level": "مش محتاج خبرة تقنية مسبقة",
+    "duration": "٣ شهور · أكتر من ٢٠٠ ساعة · ٧ وحدات",
+    "level": "مبتدئ · مش محتاج خبرة تقنية مسبقة · من سن ٢٠ سنة",
     "nextStart": "١٤ ديسمبر ٢٠٢٦ · دفعة شتاء ٢٠٢٧",
     "location": "فاب لاب إيچيبت، المعادي + أونلاين",
-    "schedule": "الإتنين ٦ م محاضرة أونلاين · الأربع ٦ م سيشن · السبت ١٢ ظ في المعمل",
+    "schedule": "الإتنين ٦–٩ م محاضرة أونلاين · الأربع ٦–٩ م سيشن (أغلبه أونلاين) · السبت ١٢–٤ ظ في المعمل · المعمل مفتوح من الأحد للخميس ١٠ ص–٦ م",
+    "language": "السيشنز بالعربي · الماتريال والتوثيق بالإنجليزي",
     "price": "يبدأ من ١٨٬٠٠٠ جنيه",
-    "priceNote": "العرض الحالي: الطلاب من ١٨٬٠٠٠ جنيه، والمهنيين من ٢١٬٥٠٠ جنيه. تقدر تقسّط وتختار تشتري أو تأجّر الكيت، والرسوم النهائية بتتأكد بعد المقابلة.",
+    "priceNote": "العرض الحالي في استمارة التقديم: مقعد الطلاب من ١٨٬٠٠٠ جنيه، ومقعد المهنيين من ٢١٬٥٠٠ جنيه. تقدر تقسّط وتختار تشتري أو تأجّر الكيت، ونوع مقعدك ورسومه بنراجعهم معاك في المقابلة.",
     "ctaLabel": "قدّم في دبلومة الميكر",
     "overviewTitle": "من فكرة في دماغك لجهاز في إيدك",
-    "overview": "<p>التعلّم الحقيقي مش حفظ كتب — هو تجربة عملية، فيها شوية فوضى، ووقودها الفضول. دبلومة الميكر بتوصّل النظري بالتصنيع الحقيقي، وسط مجتمع ناس عندها نفس الشغف.</p><p>كل أسبوع فيه محاضرة أونلاين، وسيشن موجّه، ويوم سبت في المعمل على ماكينات فاب لاب إيچيبت. وبتوثّق كل حاجة في «جورنال الميكر» بتاعك — بورتفوليو عام باللي صممته وبنيته واتعلمته.</p>",
+    "overview": "<p>التعلّم الحقيقي مش حفظ كتب — هو تجربة عملية، فيها شوية فوضى، ووقودها الفضول. دبلومة الميكر بتوصّل النظري بالتصنيع الحقيقي، وسط مجتمع ناس عندها نفس الشغف. صممناها علشان تخلّي تصنيع وبناء الأجهزة من الصفر تجربة ممتعة ومتاحة لأي حد عنده شغف، بعيدًا عن لخبطة المصطلحات أو رهبة أول مرة تدخل فيها ورشة.</p><p>كل أسبوع فيه محاضرة أونلاين، وسيشن في نص الأسبوع، ويوم سبت في المعمل على ماكينات فاب لاب إيچيبت في المعادي، غير وقت المعمل المفتوح لواجباتك، وفيديوهات تعليمية مسجّلة ترجعلها في أي وقت. وبتوثّق كل حاجة في «جورنال الميكر» بتاعك — بورتفوليو عام باللي صممته وبنيته واتعلمته — والميكاثونات ومراجعات المشاريع بتفضل تقرّبك خطوة بخطوة من مشروعك النهائي.</p><p>الدبلومة شغّالة من ٢٠١٥، وبدأت بدفعات بمنح من المركز الأمريكي بالقاهرة (السفارة الأمريكية)، ومستوحاة من نموذج «فاب أكاديمي» العالمي. وفي آخرها هتكون قادر تاخد فكرة من مرحلة المفهوم لنموذج شغّال لجهاز ذكي بيلبّي احتياج شخصي أو بيحل مشكلة محلية.</p>",
     "learn": [
-      "تصمم قطع بالـCAD (Fusion 360) للقص بالليزر والطباعة ثلاثية الأبعاد",
-      "تصنّع علب وهياكل من الخشب والأكريليك بوصلات ومسامير",
-      "تبني دوائر بحساسات ومفاتيح وتكتشف الأعطال بالملتيميتر",
-      "تبرمج ESP32 بلغة Arduino C — متغيرات وحلقات ومكتبات وسيريال",
-      "تتحكم في جهازك من الموبايل لاسلكيًا عن طريق البلوتوث",
-      "تخطط وتبني وتعرض نموذج مشروع التخرج مع المنتورز"
+      "تصمم قطع على Fusion 360 (تصميم ثنائي وثلاثي الأبعاد) للقص بالليزر والطباعة ثلاثية الأبعاد",
+      "تصنّع قطع وهياكل من الخشب والأكريليك بوصلات وزوايا ومسامير",
+      "توصّل دوائر بحساسات ومفاتيح، وتكتشف أعطالها بالملتيميتر",
+      "تبرمج ESP32 — من البرمجة بالبلوكات لحد Arduino C بالمكتبات والسيريال مونيتور",
+      "تتحكم في جهازك لاسلكيًا من واجهة على الموبايل عن طريق البلوتوث",
+      "تخطط وتبني وتعرض نموذج مشروع تخرج شغّال مع المنتورز",
+      "توثّق رحلتك في «جورنال الميكر» العام اللي بيبقى البورتفوليو بتاعك",
+      "تشتغل بعقلية الميكر: تستكشف، وتكمّل رغم الصعوبات، وتراجع نفسك، وتشتغل في فريق، وتتعلم من الغلط"
     ],
     "skills": [
       "Fusion 360",
+      "التصميم ثنائي وثلاثي الأبعاد (CAD)",
       "القص بالليزر",
       "الطباعة ثلاثية الأبعاد",
       "الإلكترونيات",
+      "القياس واكتشاف الأعطال بالملتيميتر",
       "ESP32",
       "Arduino C",
+      "الحساسات والمحركات",
       "البلوتوث",
       "النماذج الأولية",
-      "التوثيق"
+      "تخطيط المشاريع",
+      "التوثيق",
+      "العمل في فريق"
     ],
     "outcomes": [
       {
         "n": "509",
-        "label": "خريج منذ ٢٠١٥ — ٤٤٪ سيدات"
+        "label": "خريج منذ ٢٠١٥ من أصل ٦٢٨ مشارك — ٤٤٪ منهم سيدات"
       },
       {
         "n": "91%",
         "label": "اكتسبوا مهارات تقنية جديدة"
       },
       {
+        "n": "87%",
+        "label": "اكتسبوا عقلية الميكر"
+      },
+      {
         "n": "42%",
         "label": "لقوا شغل أفضل"
+      },
+      {
+        "n": "32%",
+        "label": "زوّدوا دخلهم أو اترقّوا"
       },
       {
         "n": "13%",
@@ -274,112 +396,174 @@
     ],
     "outcomesSource": "استبيان خريجي دبلومة الميكر · ملف صنعة أكاديمي، يوليو ٢٠٢٦",
     "syllabusTitle": "٧ وحدات، من الكرتون لجهاز ذكي",
-    "syllabusLead": "أسبوع بوت كامب، و١١ أسبوع دراسة، وعرض نهائي. كل وحدة بتخلص بحاجة إنت عملتها.",
+    "syllabusLead": "أسبوع بوت كامب، وبعده ١١ أسبوع دراسة فيهم تقييم نص البرنامج في الأسبوع الرابع، وفي الآخر تقييم نهائي وعرض لمشروعك. كل وحدة بتخلص بحاجة إنت عملتها ووثّقتها.",
     "modules": [
       {
         "n": 0,
         "title": "البوت كامب",
-        "meta": "الأسبوع ٠",
-        "summary": "قواعد البرنامج وأدوات الطباعة ثلاثية الأبعاد والقص بالليزر، ومكونات أي جهاز ذكي، وأول نموذج كرتون بأدوات يدوية وخامات معاد تدويرها."
+        "meta": "الأسبوع ٠ · مقدمة في التصنيع",
+        "summary": "تتعرف على البرنامج والمعمل ودفعتك — وتعمل أول نموذج بإيدك.",
+        "topics": [
+          "قواعد البرنامج والدبلومة ماشية إزاي",
+          "خطوات الشغل على الطباعة ثلاثية الأبعاد والقص بالليزر",
+          "مكونات أي جهاز ذكي",
+          "نموذج مبدئي من الكرتون بأدوات يدوية وخامات معاد تدويرها"
+        ]
       },
       {
         "n": 1,
         "title": "أساسيات الأجهزة الذكية",
         "meta": "الأسبوع ١ · البحث والتخطيط للتصميم",
-        "summary": "مكتبات CAD مفتوحة المصدر، ومراحل التصنيع الرقمي، واختيار فكرة مشروعك النهائي وتقييمها في مقترح مشروع."
+        "summary": "تفهم مشروع التصنيع الرقمي بيتنقل إزاي من فكرة لمنتج، وتختار هتبني إيه.",
+        "topics": [
+          "مكتبات CAD مفتوحة المصدر والبحث عن تصميمات جاهزة",
+          "مراحل التصنيع الرقمي",
+          "اختيار فكرة مشروعك النهائي وتقييمها",
+          "كتابة مقترح مشروعك"
+        ]
       },
       {
         "n": 2,
         "title": "الـCAD والقص بالليزر والطباعة ثلاثية الأبعاد",
         "meta": "الأسبوع ٢–٣ · CAD للتصنيع والتجميع والهياكل",
-        "summary": "رسومات وبثق في Fusion 360 للقص بالليزر، وتصميمات ثلاثية الأبعاد للطباعة، وبعدها الوصلات والـT-slot والزوايا بمسامير M3، وهياكل بأشكال مختلفة."
+        "summary": "تصمم على Fusion 360 وتصنّع قطع حقيقية على ماكينات الليزر والطابعات ثلاثية الأبعاد في المعمل.",
+        "topics": [
+          "رسومات ثنائية الأبعاد وبثق (2.5D) للقص بالليزر",
+          "تصميمات ثلاثية الأبعاد للطباعة",
+          "تصنيع قطعك بالليزر والطباعة ثلاثية الأبعاد",
+          "الوصلات والـT-slot والزوايا بمسامير M3",
+          "هياكل على شكل صناديق وأشكال حرة"
+        ]
       },
       {
         "n": 3,
         "title": "الكهرباء والدوائر",
         "meta": "الأسبوع ٥ · أساسيات الدوائر",
-        "summary": "دوائر بمكون واحد وأكتر على البريدبورد، والتحكم بـESP32 بالبرمجة بالبلوكات، ومدخلات زي الحساسات والمفاتيح، واكتشاف الأعطال بالملتيميتر."
+        "summary": "تشغّل أول دوائرك وتخليها تتفاعل مع اللي حواليها.",
+        "topics": [
+          "دوائر بمكون واحد وأكتر على البريدبورد",
+          "التحكم في ESP32 بالبرمجة بالبلوكات",
+          "المدخلات: حساسات ومفاتيح ومقاومات متغيرة",
+          "اكتشاف الأعطال بالملتيميتر"
+        ]
       },
       {
         "n": 4,
         "title": "برمجة الميكروكنترولر",
         "meta": "الأسبوع ٦–٧ · Arduino C والأنظمة المدمجة",
-        "summary": "Arduino C على ESP32: الحساسات التناظرية، والمتغيرات، والحلقات، والمكتبات، والسيريال مونيتور، ومشاريع متعددة الأنظمة بأوضاع تشغيل مختلفة."
+        "summary": "تنتقل من البلوكات للكود وتبني أنظمة أذكى فيها أكتر من جزء شغّالين مع بعض.",
+        "topics": [
+          "Arduino C على ESP32: المتغيرات والحلقات",
+          "قراءة الحساسات التناظرية",
+          "مكتبات للهاردوير المتقدم",
+          "تتبّع الأخطاء بالسيريال مونيتور",
+          "مشاريع متعددة الأنظمة بأوضاع تشغيل مختلفة"
+        ]
       },
       {
         "n": 5,
         "title": "اتصال الأجهزة",
         "meta": "الأسبوع ٨ · الاتصال اللاسلكي والواجهات",
-        "summary": "الاتصال عبر USB والبلوتوث، وواجهة على الموبايل تتحكم بيها في الدائرة الذكية لاسلكيًا."
+        "summary": "تخلّي جهازك يكلّم الكمبيوتر والموبايل.",
+        "topics": [
+          "الاتصال التسلسلي عن طريق USB",
+          "الاتصال بالبلوتوث",
+          "واجهة على الموبايل تتحكم بيها في دايرتك الذكية لاسلكيًا"
+        ]
       },
       {
         "n": 6,
         "title": "مشروع التخرج",
         "meta": "الأسبوع ٩–١١ · المشروع النهائي",
-        "summary": "تخطيط المهام مع المنتورز، وتجهيز واختبار المكونات، والبناء في الميكاثونات، وإنهاء الجورنال والعرض النهائي."
+        "summary": "تجمع كل مهاراتك في نموذج شغّال لفكرتك إنت.",
+        "topics": [
+          "تخطيط المهام في متتبّع المشروع مع المنتورز",
+          "تجهيز مكوناتك واختبارها",
+          "البناء في الميكاثونات",
+          "إنهاء جورنال الميكر وعرض مشروعك في العرض النهائي"
+        ]
       }
     ],
     "projectsTitle": "هتبني إيه",
     "projects": [
       {
-        "title": "هيكل مقصوص بالليزر ومطبوع ثلاثي الأبعاد",
-        "body": "تصممه على Fusion 360، وتصنّعه على ماكينات فاب لاب إيچيبت، وتجمّعه بمسامير حقيقية."
+        "title": "نموذج كرتون في الأسبوع ٠",
+        "body": "أول نموذج مبدئي لجهازك الذكي، بتبنيه بأدوات يدوية وخامات معاد تدويرها في أسبوع البوت كامب."
+      },
+      {
+        "title": "قطع مقصوصة بالليزر ومطبوعة ثلاثي الأبعاد",
+        "body": "تصمم القطع على Fusion 360، وتصنّعها على ماكينات الليزر والطابعات ثلاثية الأبعاد في فاب لاب إيچيبت، وتجمّع هيكل بوصلات ومسامير حقيقية."
       },
       {
         "title": "دائرة ذكية بتحس",
-        "body": "تقرا الحساسات وتشغّل المخرجات بـESP32، وتتحكم فيها من موبايلك بالبلوتوث."
+        "body": "تقرا الحساسات وتشغّل المخرجات بـESP32 — الأول بالبلوكات وبعدها بـArduino C."
+      },
+      {
+        "title": "جهاز بتتحكم فيه من الموبايل",
+        "body": "توصّل دايرتك بالبلوتوث وتتحكم فيها لاسلكيًا من واجهة على موبايلك."
+      },
+      {
+        "title": "الميكاثونات",
+        "body": "تحديات بناء عملية مع دفعتك بتجمّع كل اللي اتعلمته وبتقرّبك من مشروعك النهائي."
       },
       {
         "title": "نموذج مشروع تخرجك",
-        "body": "جهاز ذكي شغّال بيلبي احتياج شخصي أو بيحل مشكلة محلية — من أدوات مساعدة لمنتجات لمشاريع الحِرف الصغيرة."
+        "body": "جهاز ذكي شغّال بيلبّي احتياج شخصي أو بيحل مشكلة محلية. من مشاريع الخريجين: مشربية ذكية بكاسرات شمس بتتحرك، وكاشف لتسريب الغاز، وجهاز لمراقبة جودة الهوا بتنبيهات، وأداة قياس لطلاب من ذوي الإعاقة البصرية، وأصيص زرع ذكي بيسقي نفسه."
       }
     ],
     "whoFor": [
       "طلبة الجامعة والخريجين الجداد اللي عايزين مهارات عملية وبورتفوليو",
-      "الموظفين واللي عايزين يغيّروا مسارهم — مهندسين ومعماريين ومصممين منتجات",
+      "الموظفين واللي عايزين يغيّروا مسارهم — مهندسين ومعماريين ومصممين منتجات ومصممين صناعيين",
       "المدرسين ومعلمي STEM اللي عايزين يدخّلوا التصنيع في فصولهم",
-      "الفنانين والحرفيين والباحثين ورواد الأعمال اللي محتاجين يعملوا نماذج لأفكارهم"
+      "الفنانين والحرفيين ورواد الأعمال اللي عايزين يحوّلوا أفكارهم لمنتجات",
+      "الباحثين اللي محتاجين يعملوا نماذج لأدوات تخدم شغلهم — وهواة التصنيع اللي بيحبوا يعملوا حاجات بإيديهم"
     ],
     "requirements": [
       "سن ٢٠ سنة فأكتر ومهارات كمبيوتر وإنترنت أساسية",
-      "حوالي ٢٠–٢٥ ساعة في الأسبوع، منها سيشنز السبت في معمل المعادي",
-      "لابتوب؛ المحاضرات بالعربي والماتريال والتوثيق بالإنجليزي",
+      "حوالي ٢٠–٢٥ ساعة في الأسبوع طول الـ٣ شهور، منها سيشنز السبت حضوري في معمل المعادي",
+      "لابتوب أو كمبيوتر — السيشنز الأونلاين بتتحضر من كمبيوتر مش من الموبايل",
+      "تكون مرتاح في القراية والكتابة بالإنجليزي: السيشنز بالعربي، والماتريال والتوثيق الأسبوعي بالإنجليزي",
       "مش محتاج شهادة هندسة أو خبرة تقنية"
     ],
     "fees": {
       "title": "الرسوم وطرق الدفع",
-      "body": "مكانك بيتأكد بمقدّم بعد القبول.",
+      "body": "مكانك بيتأكد بمقدّم بعد القبول — بأسبقية الدفع، وبعدها قائمة انتظار. كل مقعد بيشمل الشرح والمتابعة مع المنتورز، واستخدام المعمل والماكينات لواجباتك، والماتريال الأونلاين، وكيت إلكترونيات تشتريه أو تأجّره، وشهادتك.",
       "items": [
-        "مقعد الطلاب من ١٨٬٠٠٠ جنيه · مقعد المهنيين من ٢١٬٥٠٠ جنيه (العرض الحالي)",
-        "أسعار حجز مبكر للمتقدمين بدري",
-        "تقسيط: مقدّم وأقساط شهرية، أو عن طريق Sympl",
+        "مقعد الطلاب من ١٨٬٠٠٠ جنيه · مقعد المهنيين من ٢١٬٥٠٠ جنيه (العرض الحالي في استمارة التقديم)",
+        "كل ما تحجز بدري، السعر بيقل",
+        "تقسيط: مقدّم وبعده أقساط شهرية — مع صنعة أكاديمي مباشرة أو عن طريق Sympl",
         "تشتري أو تأجّر كيت الإلكترونيات",
-        "أكواد ترشيح من الخريجين",
-        "أحيانًا مقاعد ممولة أو منح جزئية من شركائنا"
+        "حد من الخريجين رشّحك؟ اكتب كود الترشيح بتاعه في الاستمارة",
+        "في دفعات سابقة اتقدّمت مقاعد ممولة من شركاء — اسألنا عن المتاح في دفعتك"
       ]
+    },
+    "testimonial": {
+      "quote": "استمتع بالرحلة طول ما هي مستمرة، وثق في المشوار — مش بس هتتخرج بمشروع حلو، لكن كمان هتعرف ناس هيأثّروا في حياتك على المدى الطويل.",
+      "name": "نيرة سامي",
+      "role": "معلمة علوم · دبلومة الميكر، صيف ٢٠٢٣ (مشروع Lumos Lamp)"
     },
     "applyTitle": "إزاي تنضم لدبلومة الميكر",
     "applyLead": "القبول انتقائي لأن الأماكن محدودة. الاستمارة مش امتحان — هي بداية تعارف بينا.",
     "applySteps": [
       {
         "title": "قدّم أونلاين",
-        "body": "احكيلنا عن خلفيتك ودوافعك وأول فكرة لمشروعك النهائي."
+        "body": "احكيلنا عن خلفيتك، وقيّم مهاراتك الحالية، وشاركنا دوافعك وأول فكرة لمشروعك النهائي. اكتب بكلامك إنت — ومش محتاج خبرة تقنية."
       },
       {
         "title": "الفرز",
-        "body": "بنراجع كل استمارة علشان نتأكد إن البرنامج مناسب ليك ووقتك يسمح."
+        "body": "بنراجع كل استمارة علشان نتأكد إن البرنامج مناسب ليك، ودوافعك واضحة، ووقتك يسمح."
       },
       {
         "title": "المقابلة",
-        "body": "مقابلة ٤٥ دقيقة أونلاين أو في المقر، فيها مهمة بحث قصيرة."
+        "body": "مقابلة ٤٥ دقيقة أونلاين أو في المقر، فيها مهمة بحث قصيرة على الهوا، وبنراجع معاك المواعيد واختيارات المقعد."
       },
       {
         "title": "مهمة منزلية",
-        "body": "مهمة بحث وتوثيق صغيرة بتوصلك خلال ٢٤ ساعة."
+        "body": "مهمة بحث وتوثيق صغيرة بتوصلك خلال ٢٤ ساعة من المقابلة."
       },
       {
         "title": "القبول",
-        "body": "بتوصلك رسالة القبول بالمواعيد والرسوم."
+        "body": "المقبولين بتوصلهم رسالة قبول فيها الخطوات الجاية."
       },
       {
         "title": "احجز مكانك",
@@ -389,27 +573,55 @@
     "faq": [
       {
         "q": "لازم أكون مهندس؟",
-        "a": "لأ. دبلومة الميكر متصممة لناس من كل الخلفيات — مصممين ومدرسين وفنانين وباحثين وناس بتغيّر مسارها. كتير من الخريجين ماكانش عندهم أي خبرة تقنية."
+        "a": "لأ. دبلومة الميكر متصممة لناس من كل الخلفيات — مصممين ومدرسين وفنانين وباحثين وناس بتغيّر مسارها. خبرتك التقنية السابقة مش شرط خالص للقبول، وكتير من خريجينا بدأوا وكل اللي معاهم فضولهم."
       },
       {
         "q": "محتاج وقت قد إيه كل أسبوع؟",
-        "a": "خطط لحوالي ٢٠–٢٥ ساعة في الأسبوع: محاضرة أونلاين يوم الإتنين، وسيشن يوم الأربع، ويوم السبت في معمل المعادي، غير الواجبات الأسبوعية. وكمان المعمل متاح من الأحد للخميس لمشاريعك."
+        "a": "خطط لحوالي ٢٠–٢٥ ساعة في الأسبوع ما بين السيشنز، ومذاكرة الماتريال اللي بتتشارك معاك، وتنفيذ وتوثيق الواجبات الأسبوعية. البرنامج مكثف، فاتأكد إن وقتك يسمح تكمّل الرحلة لآخرها."
+      },
+      {
+        "q": "شكل الأسبوع عامل إزاي؟",
+        "a": "في دفعة شتاء ٢٠٢٧: محاضرة أونلاين يوم الإتنين من ٦ لـ٩ مساءً، وسيشن نص الأسبوع يوم الأربع من ٦ لـ٩ مساءً (أغلبه أونلاين، وفي المعمل في الأسبوعين ١٠ و١١)، ويوم في المعمل السبت من ١٢ الظهر لـ٤ العصر في فاب لاب إيچيبت (فيلا ٣٥، شارع ١٠٠، المعادي، القاهرة). وبين السيشنز تقدر تحجز وقت على الماكينات لواجباتك، عادةً من الأحد للخميس من ١٠ الصبح لـ٦ المسا. ومن الأسبوع الثامن، مع رمضان، سيشنز المسا بتبدأ الساعة ٧:٣٠. المواعيد مبدئية وممكن تتغير شوية."
       },
       {
         "q": "الدفعة الجاية بتبدأ امتى؟",
-        "a": "دفعة شتاء ٢٠٢٧ من ١٤ ديسمبر ٢٠٢٦ لحد منتصف مارس ٢٠٢٧. ودفعة صيف ٢٠٢٧ بتفتح التقديم في الربيع — وتقدر تطلب مكان مبكر من استمارة التقديم."
+        "a": "دفعة شتاء ٢٠٢٧ بتبدأ بأسبوع البوت كامب يوم ١٤ ديسمبر ٢٠٢٦، وأسابيع الدراسة من ٢١ ديسمبر ٢٠٢٦ لأوائل مارس ٢٠٢٧، وبعدها إجازة عيد الفطر، والتقييم النهائي يوم ١٧ مارس ٢٠٢٧. ودفعة صيف ٢٠٢٧ من آخر يونيو لسبتمبر ٢٠٢٧ (التقديم بيفتح في الربيع) — وتقدر من دلوقتي تطلب مكان مبكر فيها من استمارة التقديم."
       },
       {
         "q": "التكلفة كام؟ ينفع أقسّط؟",
-        "a": "المقاعد حاليًا بتبدأ من ١٨٬٠٠٠ جنيه للطلاب و٢١٬٥٠٠ جنيه للمهنيين. الرسوم النهائية بتتأكد بعد المقابلة، وتقدر تقسّط أو تدفع عن طريق Sympl، وتختار تشتري أو تأجّر الكيت."
+        "a": "العرض الحالي في استمارة التقديم: مقعد الطلاب من ١٨٬٠٠٠ جنيه، ومقعد المهنيين من ٢١٬٥٠٠ جنيه. وكل ما تحجز بدري السعر بيقل، وتقدر تختار تشتري أو تأجّر كيت الإلكترونيات، وتقسّط مع صنعة أكاديمي مباشرة أو عن طريق Sympl. ونوع مقعدك ورسومه بنراجعهم معاك في المقابلة."
       },
       {
-        "q": "هاخد شهادة؟",
-        "a": "أيوه. الخريجين بياخدوا شهادة إتمام دبلومة الميكر من صنعة أكاديمي، وممكن التحقق منها أونلاين."
+        "q": "فيه منح أو خصومات؟",
+        "a": "في دفعات سابقة، شركاء زي المركز الأمريكي بالقاهرة (السفارة الأمريكية) وأورنج والجامعة الفرنسية في مصر (UFE) موّلوا مقاعد لمتقدمين مختارين. المقاعد الممولة بتعتمد على الشركاء في كل دفعة — فاسألنا عن المتاح في دفعتك. ولو حد من الخريجين رشّحك، اكتب كود الترشيح بتاعه في استمارة التقديم."
       },
       {
         "q": "البرنامج بأي لغة؟",
-        "a": "السيشنز بالعربي، والسلايدات والماتريال وتوثيق مشروعك بالإنجليزي."
+        "a": "السيشنز بالعربي، والسلايدات والماتريال وتوثيق مشروعك بالإنجليزي — فلازم تكون مرتاح في القراية والكتابة بالإنجليزي."
+      },
+      {
+        "q": "محتاج أجيب معايا إيه؟",
+        "a": "لابتوب أو كمبيوتر — السيشنز الأونلاين بتتحضر من كمبيوتر مش من الموبايل. مكونات الإلكترونيات بتيجي في كيت دبلومة الميكر اللي تقدر تشتريه أو تأجّره، وبتصنّع قطعك على ماكينات فاب لاب إيچيبت."
+      },
+      {
+        "q": "لازم يكون عندي فكرة مشروع وأنا بقدّم؟",
+        "a": "كفاية فكرة مبدئية. غالبًا بتتغير لما تبدأ تتعلم — وفي الأسبوع الأول بتختار فكرة مشروعك النهائي وتقيّمها في مقترح مشروع."
+      },
+      {
+        "q": "ينفع أستخدم أدوات الذكاء الاصطناعي؟",
+        "a": "أيوه، كمساعد — في تتبّع الأخطاء، وشرح المفاهيم، وتعلّم قواعد الكود، وتظبيط صياغة كتابتك. لكن مش علشان يكتبلك برامج كاملة، أو يحل الواجبات، أو ياخد مكان صور شغلك الحقيقية — وبتوضّح في توثيقك استخدمته إزاي."
+      },
+      {
+        "q": "هاخد شهادة؟",
+        "a": "أيوه. التقييم ناجح أو راسب: تحضر السيشنز، وتخلّص واجباتك الأسبوعية وتوثّقها في مواعيدها، وتسلّم مشروع نهائي شغّال وموثّق. والخريجين بياخدوا شهادة دبلومة الميكر من صنعة أكاديمي، وممكن التحقق منها أونلاين."
+      },
+      {
+        "q": "مين يملك مشروعي؟",
+        "a": "إنت. الملكية الفكرية للنماذج اللي بتبنيها بتفضل ليك، وصنعة أكاديمي ممكن تستخدم صور وفيديوهات المشاريع علشان تعرّف الناس بالبرنامج."
+      },
+      {
+        "q": "إيه اللي بيحصل بعد التخرج؟",
+        "a": "بيفضل معاك جورنال الميكر كبورتفوليو عام، وبتنضم لمجتمع الخريجين. خريجين مننا اشتغلوا في معامل فاب لاب وجامعات، وناس بدأت مشاريعها وستوديوهاتها الخاصة — والخريجين كمان يقدروا يقدّموا علشان يبقوا مدربين في دبلومة الميكر."
       }
     ]
   }

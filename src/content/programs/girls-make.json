@@ -22,26 +22,29 @@
   "en": {
     "title": "Girls Make",
     "short": "A free 11-week summer program for girls in Grades 8–11 at government schools in seven governorates: design, build and code real solutions with your team.",
-    "seoTitle": "Girls Make — free STEM & making program for girls 14–18 in Egypt",
-    "seoDescription": "Girls Make is a fully funded 11-week summer program for girls in Grades 8–11 in 7 governorates: 3D design, laser cutting, Arduino, coding and design thinking.",
+    "seoTitle": "Girls Make — free summer STEM & making program for girls in Grades 8–11, Egypt",
+    "seoDescription": "Girls Make is a free 11-week summer program, sponsored by Chevron, for girls in Grades 8–11 in 7 governorates: TinkerCAD, laser cutting, 3D printing, Arduino.",
     "tagline": "Any curious girl can apply — no coding or engineering experience needed.",
-    "summary": "A fully funded program where teenage girls learn digital fabrication, electronics, programming and design thinking, then work in teams to build solutions to real challenges in their communities. 289 young women have graduated across seven cities.",
-    "imageAlt": "A Girls Make participant presenting her project",
+    "summary": "A free summer program, sponsored by Chevron with the Ministry of Petroleum, where girls learn digital fabrication, electronics, coding and design thinking — then team up to build working solutions to real challenges in their communities. Since 2022, 372 girls have graduated across seven governorates.",
+    "imageAlt": "A young maker presenting her cardboard prototype in the lab",
     "duration": "11 weeks · June–September 2027",
-    "level": "Girls aged 14–18 (Grades 8–11)",
+    "formatLabel": "In person, at a hub in your governorate",
+    "level": "Girls in Grades 8–11 (2nd preparatory – 2nd secondary)",
     "location": "Cairo, Alexandria, Zagazig, Mansoura, Ismailia, Assiut & Aswan",
-    "nextStart": "Summer 2027 · applications open",
+    "schedule": "3 days a week, 11 am–4 pm · June–September 2027",
+    "nextStart": "June 2027 · applications open",
     "price": "Fully funded",
-    "priceNote": "Free for every participant, sponsored by Chevron with the Ministry of Petroleum. Girls who are finally accepted pay a 1,000 EGP commitment deposit, refunded in full when they graduate.",
+    "priceNote": "Free for every participant: sponsored by Chevron in collaboration with the Ministry of Petroleum and San3a Academy. Girls who are finally accepted pay a 1,000 EGP commitment deposit, refunded in full when they graduate.",
     "ctaLabel": "Apply for Girls Make",
     "overviewTitle": "Build your confidence by building real things",
-    "overview": "<p>Girls Make is for curious girls — not only future coders. Over a summer you learn the tools makers use, then team up with other girls to explore a real problem in your community and build a working solution you are proud of.</p><p>It is designed with families in mind: trusted local hubs, female mentors and a safe, supportive environment from the first session to the final showcase.</p>",
+    "overview": "<p>Girls Make is for curious girls — not only future coders. Over one summer you learn the tools makers use: TinkerCAD, laser cutters, 3D printers, electronics and code. Then you team up with other girls to explore a real challenge in your community and build a working solution you are proud of.</p><p>The program has run every summer since 2022, sponsored by Chevron in collaboration with the Ministry of Petroleum and Mineral Resources. It is designed as a safe space for girls, with dedicated coordinators and parents kept in the loop from the orientation to the graduation ceremony.</p>",
     "learn": [
-      "3D design in TinkerCAD and fabrication with laser cutters and 3D printers",
-      "Electronics and physical computing with Arduino",
-      "Programming and logic with mBlock",
-      "Design thinking: from a community problem to a tested prototype",
-      "Teamwork, presentation and the maker mindset"
+      "Use makerspace tools — laser cutters, 3D printers and TinkerCAD — to turn ideas into physical prototypes",
+      "Build smart, interactive circuits with Arduino, sensors and actuators",
+      "Code your hardware with mBlock to make interactive systems",
+      "Apply design thinking, from interviewing real users to testing a prototype",
+      "Lead, work in a team, solve problems and think critically",
+      "Document your work, give feedback and present your project"
     ],
     "skills": [
       "TinkerCAD",
@@ -49,71 +52,137 @@
       "Laser cutting",
       "Arduino",
       "mBlock",
+      "Electronics",
       "Design thinking",
       "Teamwork",
-      "Public speaking"
+      "Leadership",
+      "Problem solving",
+      "Critical thinking",
+      "Presentation"
     ],
     "outcomes": [
       {
-        "n": "289",
-        "label": "graduates out of 300 participants — 96% completion"
+        "n": "372",
+        "label": "graduates across five summers, 2022–2026"
       },
       {
-        "n": "89%",
-        "label": "more confident using CAD and 3D printing"
+        "n": "126",
+        "label": "team projects built since 2022"
       },
       {
-        "n": "90%",
-        "label": "built teamwork and communication skills"
+        "n": "83/84",
+        "label": "girls in the 2026 cohort graduated"
       },
       {
-        "n": "70%",
-        "label": "more interested in STEM careers"
+        "n": "94%",
+        "label": "felt confident with Arduino by the end — 86% had never used it before"
+      },
+      {
+        "n": "85%",
+        "label": "felt confident with CAD — 90% started with no background"
+      },
+      {
+        "n": "94%",
+        "label": "said Girls Make encouraged them toward STEM"
       }
     ],
-    "outcomesSource": "San3a Academy Profile, July 2026",
-    "syllabusTitle": "Five strands, one team project",
-    "syllabusLead": "100+ hands-on activities over 11 weeks at your local hub, ending with a team showcase.",
+    "outcomesSource": "Girls Make 2026 graduation ceremony, September 2026 · the last four figures are for the 2026 cohort",
+    "syllabusTitle": "Two sprints, six stages, one team project",
+    "syllabusLead": "11 weeks and 100+ hands-on activities at the hub in your governorate. This is the learning journey from recent cycles; the exact weekly plan is confirmed for each round.",
     "modules": [
       {
         "n": 1,
-        "title": "Digital fabrication & 3D design",
-        "summary": "Model objects in TinkerCAD, then make them real with laser cutters and 3D printers."
+        "title": "Intro to Making",
+        "meta": "Week 1",
+        "summary": "Meet your team and your makerspace, and make your first prototypes by hand.",
+        "topics": [
+          "A first look at the laser cutter and the 3D printer",
+          "Hand tools and cardboard prototyping techniques"
+        ]
       },
       {
         "n": 2,
-        "title": "Electronics & physical computing",
-        "summary": "Circuits, sensors and Arduino — make your designs light up, move and sense."
+        "title": "Arduino & physical computing",
+        "meta": "Weeks 2–3",
+        "summary": "Make your ideas light up, move and sense.",
+        "topics": [
+          "Circuits, sensors and actuators",
+          "Coding with mBlock",
+          "Bluetooth control",
+          "Small smart projects"
+        ]
       },
       {
         "n": 3,
-        "title": "Programming & logic",
-        "summary": "Think like a programmer with mBlock: sequences, conditions, loops and events."
+        "title": "Smart City Hackathon",
+        "meta": "Weeks 4–5 · end of sprint 1",
+        "summary": "Your team designs and builds a model for a smarter city, then presents it.",
+        "topics": [
+          "Team smart-city models",
+          "Presenting your idea",
+          "Documenting your project on video"
+        ]
       },
       {
         "n": 4,
-        "title": "Design thinking & innovation",
-        "summary": "Interview your community, define a real problem, ideate, prototype and test."
+        "title": "Design & fabricate",
+        "meta": "Weeks 6–7",
+        "summary": "Go from 2D and 3D designs to precise, machine-made parts.",
+        "topics": [
+          "2D and 3D design in TinkerCAD",
+          "Laser-cut joints",
+          "3D printing",
+          "Fitting electronics into your designs"
+        ]
       },
       {
         "n": 5,
-        "title": "Maker mindset & professional skills",
-        "summary": "Teamwork, communication, presenting your project and believing in your ideas."
+        "title": "Design thinking",
+        "meta": "Week 8",
+        "summary": "Meet real community partners and find a problem worth solving.",
+        "topics": [
+          "Empathy interviews with community partners",
+          "Empathize, define, ideate, prototype, test",
+          "Challenge tracks: education, disabilities, environment, art & heritage, wellbeing"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Final projects",
+        "meta": "Weeks 9–11 · end of sprint 2",
+        "summary": "Your team builds a working prototype that combines code, electronics and digital fabrication.",
+        "topics": [
+          "Team capstone project",
+          "Documentation and peer feedback",
+          "Final demo and graduation"
+        ]
       }
     ],
-    "projectsTitle": "What you’ll build",
+    "projectsTitle": "What past teams built",
     "projects": [
       {
-        "title": "Your first 3D-printed design",
-        "body": "From a sketch to an object you can hold — designed by you in TinkerCAD."
+        "title": "Breathing Flower",
+        "body": "A model that shows how photosynthesis works, in a simplified way. Cairo, 2025 · Education track."
       },
       {
-        "title": "A smart, interactive gadget",
-        "body": "Sensors, lights and code on an Arduino, inside a laser-cut enclosure."
+        "title": "Eclipse",
+        "body": "A wheelchair designed for children. Aswan, 2025 · Disabilities track."
       },
       {
-        "title": "A team solution for your community",
-        "body": "A working prototype that tackles a real challenge, presented at the final showcase."
+        "title": "Voices of Heritage",
+        "body": "An interactive theatre that introduces the Nubian tribes. Aswan, 2025 · Art & Heritage track."
+      },
+      {
+        "title": "Grandpa Ali’s Farm",
+        "body": "Smart irrigation and a fire alarm for a farm. Assiut, 2025 · Environment track."
+      },
+      {
+        "title": "Zeko the Panda",
+        "body": "A parenting aid that helps toddlers become more independent. Zagazig, 2025 · Wellbeing track."
+      },
+      {
+        "title": "Shepsut",
+        "body": "An interactive device that raises awareness of traditional Egyptian crafts. Alexandria, 2025 · Art & Heritage track."
       }
     ],
     "whoFor": [
@@ -123,93 +192,114 @@
       "No coding, engineering or art experience needed"
     ],
     "requirements": [
-      "Full attendance: 3 days a week, 11 am–4 pm, June to September 2027",
-      "A refundable 1,000 EGP commitment deposit after final acceptance",
+      "Full attendance: 3 days a week, 11 am–4 pm, for 11 weeks (June to September 2027) at the hub in your governorate",
+      "Write your application answers yourself — no AI",
+      "A 1,000 EGP commitment deposit after final acceptance, refunded in full at graduation",
       "Signed parental consent",
       "Curiosity and willingness to work in a team"
     ],
     "fees": {
-      "title": "Fully funded by Chevron",
-      "body": "Girls Make is free for every accepted participant. Materials, machines and mentors are covered.",
+      "title": "Free — sponsored by Chevron",
+      "body": "Girls Make is a fully funded scholarship, sponsored by Chevron in collaboration with the Ministry of Petroleum and San3a Academy. There are no tuition fees — only a refundable commitment deposit that confirms your place.",
       "items": [
         "No tuition fees",
-        "Materials and fabrication included",
-        "Female mentors and trusted local hubs",
-        "Refundable 1,000 EGP commitment deposit",
-        "Certificate at the final showcase"
+        "100+ hands-on activities over 11 weeks",
+        "Laser cutting, 3D printing and electronics in fab labs",
+        "1,000 EGP commitment deposit, paid only after final acceptance and refunded in full at graduation",
+        "The deposit is not refunded if a girl withdraws after the program starts",
+        "Certificate at the graduation ceremony"
       ]
     },
     "testimonial": {
-      "quote": "It was honestly one of the best journeys I’ve ever been part of — full of creativity, teamwork and new challenges. I gained new skills, built confidence, and learned how to turn ideas into real solutions.",
+      "quote": "It was honestly one of the best journeys I’ve ever been part of — full of creativity, teamwork and new challenges that helped me grow and learn so much about technology and innovation. Through this program, I gained new skills, built confidence, and learned how to turn ideas into real solutions.",
       "name": "Malak I.",
       "role": "Girls Make 2025 participant"
     },
     "applyTitle": "Apply for Girls Make",
-    "applyLead": "The application takes a few minutes. Our team reviews every application and contacts shortlisted girls and their families.",
+    "applyLead": "Fill in the application yourself, in your own words. Applications are reviewed after the deadline, and shortlisted girls are contacted for an interview.",
     "applySteps": [
       {
         "title": "Apply online",
-        "body": "Fill in the form yourself — we want to hear your ideas in your own words."
+        "body": "Answer the questions yourself, without AI — we want to hear your ideas in your own words."
       },
       {
         "title": "Interview",
-        "body": "We meet shortlisted girls and their families after the deadline."
+        "body": "After the deadline, the team reviews every application and invites shortlisted girls to a one-to-one interview."
       },
       {
-        "title": "Bootcamp",
-        "body": "A short hands-on bootcamp before the final selection."
+        "title": "Selection bootcamp",
+        "body": "A short, hands-on bootcamp at the hub before the final selection."
       },
       {
-        "title": "Join your hub",
-        "body": "Accepted girls confirm their seat with a refundable deposit and start in June."
+        "title": "Final acceptance",
+        "body": "Accepted girls confirm their place with the refundable 1,000 EGP deposit, and parents sign the participation agreement."
+      },
+      {
+        "title": "Start in June",
+        "body": "An orientation for girls and parents, then the program begins at your hub."
       }
     ],
     "faq": [
       {
         "q": "Do I need to know coding or engineering?",
-        "a": "No. Any curious girl in Grades 8–11 at a government school in the seven governorates can apply. We teach everything from the basics."
+        "a": "No. You start from the basics with your team — no coding, engineering or art experience is needed. What matters is curiosity and commitment."
+      },
+      {
+        "q": "Who can apply?",
+        "a": "Girls from 2nd preparatory to 2nd secondary (Grades 8–11 in the school year starting September 2027) at government schools in Cairo, Alexandria, Sharqia, Dakahlia, Ismailia, Assiut or Aswan. Private, international, STEM and applied-technology schools are not included."
       },
       {
         "q": "How much does it cost?",
-        "a": "Nothing — Girls Make is fully funded by Chevron. Girls who are finally accepted (after the application, interview and bootcamp) pay a 1,000 EGP commitment deposit that is refunded in full when they graduate."
+        "a": "Nothing — Girls Make is fully funded by Chevron. Girls who are finally accepted (after the application, interview and bootcamp) pay a 1,000 EGP commitment deposit that is refunded in full when they graduate. It is not refunded if a girl withdraws after the program starts."
       },
       {
-        "q": "Where does it take place?",
-        "a": "At partner hubs in Cairo, Alexandria, Zagazig, Mansoura, Ismailia, Assiut and Aswan. Locations are confirmed with each new round."
+        "q": "Where and when does it take place?",
+        "a": "At a hub in your governorate — Cairo, Alexandria, Zagazig, Mansoura, Ismailia, Assiut or Aswan — 3 days a week from 11 am to 4 pm, from June to September 2027. Exact venues are confirmed with each round."
+      },
+      {
+        "q": "Do I need a laptop?",
+        "a": "The application asks whether you have your own laptop, can borrow one, or don’t have one. In past cycles, girls without a laptop could use one at the hub; the team confirms the arrangements for each round."
+      },
+      {
+        "q": "What if I miss a session?",
+        "a": "Full attendance is part of the commitment. In recent cycles, girls could miss no more than two days, had to tell the team at least 48 hours ahead, and arriving more than 15 minutes late counted as an absence. Accepted girls and their parents receive the rules for 2027 before the start."
       },
       {
         "q": "Is it safe for my daughter?",
-        "a": "Yes. Sessions run at trusted partner hubs with trained female mentors, and we ask for signed parental consent for every participant."
+        "a": "Girls Make is a dedicated safe space for girls. Each hub has coordinators, parents join an orientation and a WhatsApp group with the team, families can opt out of photos, and there is a clear channel for concerns or complaints."
       },
       {
         "q": "What happens at the end?",
-        "a": "Teams present their projects at a final showcase and graduates receive a certificate."
+        "a": "Teams present their final projects, and graduates receive a certificate at the graduation ceremony. Many stay involved as alumnae: in 2026, 14 graduates from earlier cycles came back as volunteers to support the new cohort."
       }
     ]
   },
   "ar": {
     "title": "Girls Make",
     "short": "برنامج صيفي مجاني ١١ أسبوع لبنات المدارس الحكومية من تانية إعدادي لتانية ثانوي في ٧ محافظات: صممي وابني وبرمجي حلول حقيقية مع فريقك.",
-    "seoTitle": "Girls Make — برنامج STEM وتصنيع مجاني للبنات من ١٤ لـ ١٨ سنة في مصر",
-    "seoDescription": "Girls Make برنامج صيفي ممول بالكامل ١٢ أسبوع للبنات من ١٤ لـ ١٨ سنة في ٧ محافظات: تصميم ثلاثي الأبعاد، قص بالليزر، Arduino، برمجة وتفكير تصميمي.",
+    "seoTitle": "Girls Make — برنامج صيفي مجاني في STEM والتصنيع للبنات من تانية إعدادي لتانية ثانوي",
+    "seoDescription": "Girls Make برنامج صيفي مجاني ١١ أسبوع برعاية شيفرون لبنات المدارس الحكومية من تانية إعدادي لتانية ثانوي في ٧ محافظات: تصميم ثلاثي الأبعاد وليزر وArduino.",
     "tagline": "أي بنت عندها فضول تقدر تقدّم — مش محتاجة خبرة في البرمجة أو الهندسة.",
-    "summary": "برنامج ممول بالكامل بتتعلم فيه البنات التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي، وبعدها بيشتغلوا في فرق علشان يبنوا حلول لتحديات حقيقية في مجتمعاتهم. اتخرّج منه ٢٨٩ بنت في ٧ مدن.",
-    "imageAlt": "مشاركة في Girls Make بتعرض مشروعها",
+    "summary": "برنامج صيفي مجاني برعاية شيفرون وبالتعاون مع وزارة البترول، بتتعلم فيه البنات التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي، وبعدها بيشتغلوا في فرق علشان يبنوا حلول شغّالة لتحديات حقيقية في مجتمعاتهم. من ٢٠٢٢ لحد النهارده اتخرّج منه ٣٧٢ بنت في ٧ محافظات.",
+    "imageAlt": "شابة بتعرض نموذجها الكرتوني في المعمل",
     "duration": "١١ أسبوع · يونيو–سبتمبر ٢٠٢٧",
-    "level": "بنات من ١٤ لـ ١٨ سنة (من تانية إعدادي لتانية ثانوي)",
+    "formatLabel": "حضوري في مركز في محافظتك",
+    "level": "بنات من تانية إعدادي لتانية ثانوي",
     "location": "القاهرة، الإسكندرية، الزقازيق، المنصورة، الإسماعيلية، أسيوط وأسوان",
-    "nextStart": "صيف ٢٠٢٧ · التقديم مفتوح",
+    "schedule": "٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر · يونيو–سبتمبر ٢٠٢٧",
+    "nextStart": "يونيو ٢٠٢٧ · التقديم مفتوح",
     "price": "ممول بالكامل",
-    "priceNote": "مجاني لكل المشاركات برعاية شيفرون وبالتعاون مع وزارة البترول. البنات المقبولات نهائيًا بيدفعوا مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل مع التخرج.",
+    "priceNote": "مجاني لكل المشاركات، برعاية شيفرون وبالتعاون مع وزارة البترول وصنعة أكاديمي. البنات المقبولات نهائيًا بيدفعوا مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل مع التخرج.",
     "ctaLabel": "قدّمي في Girls Make",
     "overviewTitle": "ابني ثقتك وانتي بتبني حاجات حقيقية",
-    "overview": "<p>Girls Make لكل بنت عندها فضول — مش بس اللي عايزة تبقى مبرمجة. في الصيف هتتعلمي الأدوات اللي الصُّنّاع بيستخدموها، وبعدها هتشتغلي مع بنات تانيين على مشكلة حقيقية في مجتمعك وتبنوا حل شغّال تفتخري بيه.</p><p>البرنامج متصمم وفي باله الأسرة: مراكز محلية موثوقة، ومنتورز بنات، وبيئة آمنة وداعمة من أول سيشن لحد العرض النهائي.</p>",
+    "overview": "<p>Girls Make لكل بنت عندها فضول — مش بس اللي عايزة تبقى مبرمجة. في صيف واحد هتتعلمي الأدوات اللي الصُّنّاع بيستخدموها: TinkerCAD، وماكينات القص بالليزر، والطابعات ثلاثية الأبعاد، والإلكترونيات والبرمجة. وبعدها هتشتغلي مع بنات تانيين على تحدي حقيقي في مجتمعك وتبنوا حل شغّال تفتخري بيه.</p><p>البرنامج شغّال كل صيف من ٢٠٢٢، برعاية شيفرون وبالتعاون مع وزارة البترول والثروة المعدنية. ومتصمم علشان يكون مساحة آمنة للبنات، فيها منسقين متابعين معاكي، والأهل على اطلاع من أول لقاء تعريفي لحد حفل التخرج.</p>",
     "learn": [
-      "التصميم ثلاثي الأبعاد على TinkerCAD والتصنيع بالليزر والطابعات ثلاثية الأبعاد",
-      "الإلكترونيات والحوسبة الفيزيائية بـArduino",
-      "البرمجة والمنطق بـmBlock",
-      "التفكير التصميمي: من مشكلة في المجتمع لنموذج متجرّب",
-      "العمل الجماعي والعرض وعقلية الصانع"
+      "تستخدمي أدوات معمل التصنيع — الليزر والطابعات ثلاثية الأبعاد وTinkerCAD — علشان تحوّلي أفكارك لنماذج حقيقية",
+      "تبني دوائر ذكية وتفاعلية بـArduino والحساسات والمحركات",
+      "تبرمجي القطع الإلكترونية بـmBlock وتعملي أنظمة تفاعلية",
+      "تطبّقي التفكير التصميمي، من مقابلة المستخدمين الحقيقيين لحد تجربة النموذج",
+      "تقودي وتشتغلي في فريق وتحلي المشكلات وتفكري بشكل نقدي",
+      "توثّقي شغلك وتدي ملاحظات لزمايلك وتعرضي مشروعك"
     ],
     "skills": [
       "TinkerCAD",
@@ -217,71 +307,137 @@
       "القص بالليزر",
       "Arduino",
       "mBlock",
+      "الإلكترونيات",
       "التفكير التصميمي",
       "العمل الجماعي",
+      "القيادة",
+      "حل المشكلات",
+      "التفكير النقدي",
       "العرض والتقديم"
     ],
     "outcomes": [
       {
-        "n": "289",
-        "label": "خريجة من ٣٠٠ مشاركة — نسبة إتمام ٩٦٪"
+        "n": "372",
+        "label": "خريجة على مدار ٥ مواسم صيفية، من ٢٠٢٢ لـ ٢٠٢٦"
       },
       {
-        "n": "89%",
-        "label": "بقوا أكثر ثقة في الـCAD والطباعة ثلاثية الأبعاد"
+        "n": "126",
+        "label": "مشروع جماعي اتبنى من ٢٠٢٢"
       },
       {
-        "n": "90%",
-        "label": "طوّروا مهارات العمل الجماعي والتواصل"
+        "n": "83/84",
+        "label": "بنت من دفعة ٢٠٢٦ اتخرّجوا"
       },
       {
-        "n": "70%",
-        "label": "زاد اهتمامهم بمجالات STEM"
+        "n": "94%",
+        "label": "بقوا واثقين في شغلهم على Arduino في الآخر — و٨٦٪ عمرهم ما استخدموه قبل كده"
+      },
+      {
+        "n": "85%",
+        "label": "بقوا واثقين في الـCAD — و٩٠٪ بدأوا من غير أي خلفية"
+      },
+      {
+        "n": "94%",
+        "label": "قالوا إن Girls Make شجعهم يكمّلوا في مجالات STEM"
       }
     ],
-    "outcomesSource": "ملف صنعة أكاديمي، يوليو ٢٠٢٦",
-    "syllabusTitle": "٥ محاور ومشروع فريق واحد",
-    "syllabusLead": "أكتر من ١٠٠ نشاط عملي على مدار ١١ أسبوع في مركزك المحلي، وفي الآخر عرض نهائي لمشروع الفريق.",
+    "outcomesSource": "حفل تخرج Girls Make ٢٠٢٦، سبتمبر ٢٠٢٦ · آخر ٤ أرقام خاصة بدفعة ٢٠٢٦",
+    "syllabusTitle": "مرحلتين، و٦ محطات، ومشروع فريق واحد",
+    "syllabusLead": "١١ أسبوع وأكتر من ١٠٠ نشاط عملي في مركز محافظتك. دي رحلة التعلم زي ما اتنفذت في الدورات الأخيرة، والخطة الأسبوعية بالظبط بتتأكد مع كل دورة.",
     "modules": [
       {
         "n": 1,
-        "title": "التصنيع الرقمي والتصميم ثلاثي الأبعاد",
-        "summary": "صممي مجسمات على TinkerCAD، وحوّليها لحقيقة بالليزر والطابعات ثلاثية الأبعاد."
+        "title": "مقدمة في التصنيع",
+        "meta": "الأسبوع ١",
+        "summary": "اتعرّفي على فريقك ومعمل التصنيع، واعملي أول نماذجك بإيدك.",
+        "topics": [
+          "أول تعارف على ماكينة القص بالليزر والطابعة ثلاثية الأبعاد",
+          "العدد اليدوية وتقنيات عمل النماذج من الكرتون"
+        ]
       },
       {
         "n": 2,
-        "title": "الإلكترونيات والحوسبة الفيزيائية",
-        "summary": "دوائر وحساسات وArduino — خلّي تصميماتك تنوّر وتتحرك وتحس."
+        "title": "Arduino والحوسبة الفيزيائية",
+        "meta": "الأسبوعين ٢–٣",
+        "summary": "خلّي أفكارك تنوّر وتتحرك وتحس.",
+        "topics": [
+          "الدوائر والحساسات والمحركات",
+          "البرمجة بـmBlock",
+          "التحكم عن طريق Bluetooth",
+          "مشاريع ذكية صغيرة"
+        ]
       },
       {
         "n": 3,
-        "title": "البرمجة والمنطق",
-        "summary": "فكّري زي المبرمجين بـmBlock: تسلسل وشروط وتكرار وأحداث."
+        "title": "هاكاثون المدينة الذكية",
+        "meta": "الأسبوعين ٤–٥ · نهاية المرحلة الأولى",
+        "summary": "فريقك بيصمم ويبني نموذج لمدينة أذكى، وبعدها تعرضوه.",
+        "topics": [
+          "نماذج مدينة ذكية بالفرق",
+          "عرض فكرتك",
+          "توثيق مشروعك بالفيديو"
+        ]
       },
       {
         "n": 4,
-        "title": "التفكير التصميمي والابتكار",
-        "summary": "اسألي مجتمعك، وحددي مشكلة حقيقية، وطلّعي أفكار، واعملي نموذج وجرّبيه."
+        "title": "صممي واصنعي",
+        "meta": "الأسبوعين ٦–٧",
+        "summary": "من تصميمات ثنائية وثلاثية الأبعاد لقطع دقيقة مصنوعة بالماكينات.",
+        "topics": [
+          "التصميم ثنائي وثلاثي الأبعاد على TinkerCAD",
+          "وصلات القص بالليزر",
+          "الطباعة ثلاثية الأبعاد",
+          "تركيب الإلكترونيات جوه تصميماتك"
+        ]
       },
       {
         "n": 5,
-        "title": "عقلية الصانع والمهارات المهنية",
-        "summary": "العمل الجماعي والتواصل وعرض مشروعك والثقة في أفكارك."
+        "title": "التفكير التصميمي",
+        "meta": "الأسبوع ٨",
+        "summary": "قابلي شركاء حقيقيين من المجتمع ولاقي مشكلة تستاهل تتحل.",
+        "topics": [
+          "مقابلات تعاطف مع شركاء من المجتمع",
+          "التعاطف، وتحديد المشكلة، وتوليد الأفكار، وعمل النموذج، والتجربة",
+          "مسارات التحدي: التعليم، والإعاقة، والبيئة، والفن والتراث، والرفاهية"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "المشاريع النهائية",
+        "meta": "الأسابيع ٩–١١ · نهاية المرحلة التانية",
+        "summary": "فريقك بيبني نموذج شغّال بيجمع البرمجة والإلكترونيات والتصنيع الرقمي.",
+        "topics": [
+          "مشروع التخرج الجماعي",
+          "التوثيق والملاحظات بين الزملاء",
+          "العرض النهائي والتخرج"
+        ]
       }
     ],
-    "projectsTitle": "هتبني إيه",
+    "projectsTitle": "فرق سابقة بنت إيه",
     "projects": [
       {
-        "title": "أول تصميم ليكي مطبوع ثلاثي الأبعاد",
-        "body": "من اسكتش لمجسم تمسكيه بإيدك — من تصميمك على TinkerCAD."
+        "title": "Breathing Flower — الزهرة اللي بتتنفس",
+        "body": "نموذج بيوضح البناء الضوئي بشكل مبسّط. القاهرة، ٢٠٢٥ · مسار التعليم."
       },
       {
-        "title": "جهاز ذكي تفاعلي",
-        "body": "حساسات وإضاءة وبرمجة على Arduino، جوه علبة مقصوصة بالليزر."
+        "title": "Eclipse",
+        "body": "كرسي متحرك مصمم للأطفال. أسوان، ٢٠٢٥ · مسار الإعاقة."
       },
       {
-        "title": "حل جماعي لمجتمعك",
-        "body": "نموذج شغّال بيتعامل مع تحدي حقيقي، بتعرضوه في العرض النهائي."
+        "title": "أصوات من التراث",
+        "body": "مسرح تفاعلي بيعرّف بقبائل النوبة. أسوان، ٢٠٢٥ · مسار الفن والتراث."
+      },
+      {
+        "title": "مزرعة جدو علي",
+        "body": "ري ذكي وإنذار حريق للمزرعة. أسيوط، ٢٠٢٥ · مسار البيئة."
+      },
+      {
+        "title": "Zeko the Panda",
+        "body": "أداة بتساعد الأهل يخلّوا أطفالهم الصغيرين يعتمدوا على نفسهم أكتر. الزقازيق، ٢٠٢٥ · مسار الرفاهية."
+      },
+      {
+        "title": "Shepsut",
+        "body": "جهاز تفاعلي بيعرّف الناس بالحرف المصرية التقليدية. الإسكندرية، ٢٠٢٥ · مسار الفن والتراث."
       }
     ],
     "whoFor": [
@@ -291,67 +447,85 @@
       "مش محتاجة خبرة في البرمجة أو الهندسة أو الفن"
     ],
     "requirements": [
-      "حضور كامل: ٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر، من يونيو لسبتمبر ٢٠٢٧",
-      "مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل، بيتدفع بعد القبول النهائي",
+      "حضور كامل: ٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر، لمدة ١١ أسبوع (من يونيو لسبتمبر ٢٠٢٧) في مركز محافظتك",
+      "تكتبي إجابات الاستمارة بنفسك — من غير ذكاء اصطناعي",
+      "مبلغ التزام ١٠٠٠ جنيه بعد القبول النهائي، بيترد بالكامل مع التخرج",
       "موافقة موقّعة من ولي الأمر",
       "فضول واستعداد للشغل في فريق"
     ],
     "fees": {
-      "title": "ممول بالكامل من شيفرون",
-      "body": "Girls Make مجاني لكل مشاركة مقبولة. الخامات والماكينات والمنتورز كلها متغطية.",
+      "title": "مجاني — برعاية شيفرون",
+      "body": "Girls Make منحة ممولة بالكامل، برعاية شيفرون وبالتعاون مع وزارة البترول وصنعة أكاديمي. مفيش مصاريف دراسية — بس مبلغ التزام بيترد بيأكد مكانك.",
       "items": [
         "من غير مصاريف دراسية",
-        "الخامات والتصنيع مشمولين",
-        "منتورز بنات ومراكز محلية موثوقة",
-        "مبلغ التزام ١٠٠٠ جنيه بيترد",
-        "شهادة في العرض النهائي"
+        "أكتر من ١٠٠ نشاط عملي على مدار ١١ أسبوع",
+        "قص بالليزر وطباعة ثلاثية الأبعاد وإلكترونيات في معامل التصنيع",
+        "مبلغ التزام ١٠٠٠ جنيه، بيتدفع بعد القبول النهائي بس وبيترد بالكامل مع التخرج",
+        "المبلغ مش بيترد لو البنت انسحبت بعد بداية البرنامج",
+        "شهادة في حفل التخرج"
       ]
     },
     "testimonial": {
-      "quote": "بصراحة كانت من أحلى الرحلات اللي شاركت فيها — مليانة إبداع وشغل جماعي وتحديات جديدة. اكتسبت مهارات جديدة، وبنيت ثقتي، واتعلمت أحوّل الأفكار لحلول حقيقية.",
+      "quote": "بصراحة كانت من أحلى الرحلات اللي شاركت فيها — مليانة إبداع وشغل جماعي وتحديات جديدة خلّتني أكبر وأتعلم حاجات كتير عن التكنولوجيا والابتكار. من خلال البرنامج اكتسبت مهارات جديدة، وبنيت ثقتي في نفسي، واتعلمت أحوّل الأفكار لحلول حقيقية.",
       "name": "ملك إ.",
       "role": "مشاركة في Girls Make ٢٠٢٥"
     },
     "applyTitle": "قدّمي في Girls Make",
-    "applyLead": "الاستمارة بتاخد دقايق. فريقنا بيراجع كل طلب وبيتواصل مع البنات اللي اتقبلوا مبدئيًا وأسرهم.",
+    "applyLead": "املي الاستمارة بنفسك وبكلامك انتي. الطلبات بتتراجع بعد آخر ميعاد للتقديم، والبنات اللي بيتم ترشيحهم بيتم التواصل معاهم لمقابلة.",
     "applySteps": [
       {
         "title": "قدّمي أونلاين",
-        "body": "املي الاستمارة بنفسك — عايزين نسمع أفكارك بكلامك انتي."
+        "body": "جاوبي على الأسئلة بنفسك من غير ذكاء اصطناعي — عايزين نسمع أفكارك بكلامك انتي."
       },
       {
         "title": "المقابلة",
-        "body": "بنقابل المرشحات وأسرهم بعد آخر ميعاد للتقديم."
+        "body": "بعد آخر ميعاد، الفريق بيراجع كل الطلبات وبيعزم البنات المرشحات على مقابلة فردية."
       },
       {
-        "title": "المعسكر",
-        "body": "معسكر عملي قصير قبل الاختيار النهائي."
+        "title": "معسكر الاختيار",
+        "body": "معسكر عملي قصير في المركز قبل الاختيار النهائي."
       },
       {
-        "title": "انضمي لمركزك",
-        "body": "المقبولات بيأكدوا مكانهم بمبلغ التزام بيترد ويبدأوا في يونيو."
+        "title": "القبول النهائي",
+        "body": "المقبولات بيأكدوا مكانهم بمبلغ الالتزام ١٠٠٠ جنيه اللي بيترد، وولي الأمر بيوقّع اتفاقية المشاركة."
+      },
+      {
+        "title": "البداية في يونيو",
+        "body": "لقاء تعريفي للبنات والأهل، وبعدها البرنامج بيبدأ في مركزك."
       }
     ],
     "faq": [
       {
         "q": "لازم أعرف برمجة أو هندسة؟",
-        "a": "لأ. أي بنت عندها فضول من تانية إعدادي لتانية ثانوي في مدرسة حكومية في المحافظات السبعة تقدر تقدّم. بنعلّم كل حاجة من الأساسيات."
+        "a": "لأ. هتبدأي من الأساسيات مع فريقك — مش محتاجة خبرة في البرمجة أو الهندسة أو الفن. المهم الفضول والالتزام."
+      },
+      {
+        "q": "مين تقدر تقدّم؟",
+        "a": "البنات من تانية إعدادي لتانية ثانوي (في العام الدراسي اللي بيبدأ سبتمبر ٢٠٢٧) في المدارس الحكومية في القاهرة أو الإسكندرية أو الشرقية أو الدقهلية أو الإسماعيلية أو أسيوط أو أسوان. المدارس الخاصة والدولية ومدارس STEM والتطبيقية مش مشمولة."
       },
       {
         "q": "التكلفة كام؟",
-        "a": "ولا حاجة — Girls Make ممول بالكامل من شيفرون. البنات المقبولات نهائيًا (بعد الاستمارة والمقابلة والمعسكر) بيدفعوا مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل مع التخرج."
+        "a": "ولا حاجة — Girls Make ممول بالكامل من شيفرون. البنات المقبولات نهائيًا (بعد الاستمارة والمقابلة والمعسكر) بيدفعوا مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل مع التخرج. المبلغ مش بيترد لو البنت انسحبت بعد ما البرنامج يبدأ."
       },
       {
-        "q": "البرنامج بيتعمل فين؟",
-        "a": "في مراكز شريكة في القاهرة والإسكندرية والزقازيق والمنصورة والإسماعيلية وأسيوط وأسوان. الأماكن بتتأكد مع كل دورة جديدة."
+        "q": "البرنامج بيتعمل فين وإمتى؟",
+        "a": "في مركز في محافظتك — القاهرة أو الإسكندرية أو الزقازيق أو المنصورة أو الإسماعيلية أو أسيوط أو أسوان — ٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر، من يونيو لسبتمبر ٢٠٢٧. الأماكن بالظبط بتتأكد مع كل دورة."
+      },
+      {
+        "q": "محتاجة لابتوب؟",
+        "a": "الاستمارة بتسألك إذا كان عندك لابتوب، أو تقدري تستلفي واحد، أو مش عندك. في الدورات اللي فاتت البنات اللي ماعندهمش لابتوب كانوا بيستخدموا واحد في المركز، والفريق بيأكد الترتيبات مع كل دورة."
+      },
+      {
+        "q": "لو غبت عن سيشن؟",
+        "a": "الحضور الكامل جزء من الالتزام. في الدورات الأخيرة كان مسموح بغيابين بالكتير، ولازم تبلّغي الفريق قبلها بـ٤٨ ساعة على الأقل، والتأخير أكتر من ١٥ دقيقة كان بيتحسب غياب. البنات المقبولات وأهلهم بيستلموا قواعد ٢٠٢٧ قبل البداية."
       },
       {
         "q": "البرنامج آمن لبنتي؟",
-        "a": "أيوه. السيشنز في مراكز شريكة موثوقة مع منتورز بنات مدرّبين، وبنطلب موافقة موقّعة من ولي الأمر لكل مشاركة."
+        "a": "Girls Make مساحة آمنة مخصصة للبنات. في كل مركز منسقين، والأهل بيحضروا لقاء تعريفي وبيكونوا في جروب واتساب مع الفريق، والأسرة تقدر ترفض تصوير بنتها، وفي قناة واضحة لأي ملاحظة أو شكوى."
       },
       {
         "q": "إيه اللي بيحصل في الآخر؟",
-        "a": "الفرق بتعرض مشاريعها في عرض نهائي، والخريجات بياخدوا شهادة."
+        "a": "الفرق بتعرض مشاريعها النهائية، والخريجات بياخدوا شهادة في حفل التخرج. وبنات كتير بيفضلوا جزء من مجتمع الخريجات: في ٢٠٢٦ رجعت ١٤ خريجة من دفعات سابقة كمتطوعات علشان يساعدوا الدفعة الجديدة."
       }
     ]
   }

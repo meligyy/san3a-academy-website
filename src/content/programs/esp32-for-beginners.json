@@ -10,27 +10,351 @@
   "commercial": true,
   "liveKey": "esp32-for-beginners",
   "image": "/images/photos/youth-robot.jpg",
-  "tally": { "form": "bootcamps", "product": "تعلم اساسيات بوردة ESP32 واصنع جهازك الذكي في ١٠ اسابيع (ESP32 for Beginners)" },
+  "tally": {
+    "form": "bootcamps",
+    "product": "تعلم اساسيات بوردة ESP32 واصنع جهازك الذكي في ١٠ اسابيع (ESP32 for Beginners)"
+  },
+  "related": [
+    "iot-explorers-bootcamp",
+    "physical-ai-bootcamp",
+    "maker-diploma"
+  ],
   "en": {
     "title": "ESP32 for Beginners",
-    "short": "Learn the ESP32 board and build your own smart device in 10 weeks.",
-    "tagline": "From your first blinking LED to a connected smart device.",
-    "summary": "A hands-on hybrid course for beginners. You learn electronics and microcontroller programming on the ESP32 and finish with a smart device you designed and built yourself.",
-    "duration": "10 weeks",
+    "short": "Learn the ESP32 board from scratch and build your own smart device — from your first circuit to a working project.",
+    "seoTitle": "ESP32 for Beginners — hybrid embedded systems course in Cairo",
+    "seoDescription": "Beginner ESP32 course in Cairo: 13 hybrid sessions on circuits, MicroBlocks, Arduino C, sensors and Bluetooth. Build and demo your own smart device.",
+    "tagline": "From an idea to a smart device.",
+    "summary": "A hands-on hybrid course for complete beginners. You learn electronics and microcontroller programming on the ESP32 — from block coding to Arduino C, sensors and Bluetooth — and finish with a smart device you designed, built and documented yourself.",
+    "imageAlt": "A learner testing a motor and wheel wired to a microcontroller board, with block code on the laptop",
+    "duration": "13 sessions · ~44 hours",
+    "formatLabel": "Hybrid · online + in the lab",
     "level": "Beginner — no experience needed",
     "location": "Fab Lab Egypt, Maadi, Cairo + online",
-    "learn": ["Read and build simple electronic circuits", "Program the ESP32 microcontroller", "Connect sensors and actuators", "Send data over Wi-Fi to your phone or the cloud"],
-    "skills": ["ESP32", "Arduino IDE", "C/C++ basics", "Sensors", "Wi-Fi", "Prototyping"]
+    "priceNote": "Our team shares the current fees and payment options with you after you register.",
+    "overviewTitle": "From your first circuit to a smart device you built",
+    "overview": "<p>The ESP32 is a low-cost microcontroller with built-in Wi-Fi and Bluetooth, widely used in smart devices. This course takes you from your very first circuit to a smart device you designed, programmed and built yourself — no prior experience needed.</p><p>It grows out of the electronics and programming modules of our Maker Diploma and runs in a hybrid format: short self-practice videos before each session, one online session and one in-lab session each week, and the final sessions in the lab at Fab Lab Egypt in Maadi. Between sessions you have a private student portal and a Discord learner community.</p><p>It is also the foundation for more advanced topics such as IoT systems, Physical AI and ESP32-based PCB design.</p>",
+    "learn": [
+      "Build breadboard circuits and troubleshoot them by measuring voltage and current with a multimeter",
+      "Program the ESP32 with blocks in MicroBlocks, then move to text code in Arduino C",
+      "Read digital and analog sensors and control actuators",
+      "Use libraries and the Serial Monitor to add sensors and screens and debug your code",
+      "Make devices talk — over wires and wirelessly with the ESP32’s built-in Bluetooth",
+      "Document your project as an online portfolio piece"
+    ],
+    "skills": [
+      "ESP32",
+      "MicroBlocks",
+      "Arduino C",
+      "Arduino IDE",
+      "Sensors & actuators",
+      "Multimeter troubleshooting",
+      "Bluetooth",
+      "Prototyping",
+      "Documentation"
+    ],
+    "syllabusTitle": "5 modules, from your first circuit to a smart device",
+    "syllabusLead": "13 sessions of 2–4 hours each — about 44 hours in all: roughly 10 hours of concepts, 24–26 hours of hands-on practice and 8 hours on your final project.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Making Smart Things, Powered by Electrons",
+        "meta": "Circuits & your first program",
+        "summary": "How circuits work, building on a breadboard, and your first ESP32 program with block coding in MicroBlocks."
+      },
+      {
+        "n": 2,
+        "title": "Making Things Get Smart",
+        "meta": "Sensors & your first Arduino C",
+        "summary": "Read analog sensors and write your first text-based code in Arduino C, with variables, loops and conditions."
+      },
+      {
+        "n": 3,
+        "title": "Making Things Get Smart(er)",
+        "meta": "Libraries & debugging",
+        "summary": "Use libraries to add hardware such as a DHT temperature-and-humidity sensor and an I2C LCD screen, and use the Arduino IDE Serial Monitor to display data and debug."
+      },
+      {
+        "n": 4,
+        "title": "Making Things Talk to Things",
+        "meta": "Wired & wireless communication",
+        "summary": "Connect devices over wires and wirelessly using the ESP32’s built-in Bluetooth."
+      },
+      {
+        "n": 5,
+        "title": "Capstone Project",
+        "meta": "2 weeks · demo day",
+        "summary": "Plan and build a smart device with a specific function, document it clearly enough for someone else to rebuild it, and present it on demo day."
+      }
+    ],
+    "projectsTitle": "What you’ll build",
+    "projects": [
+      {
+        "title": "Mid-program assignment",
+        "body": "A working circuit with its code and documented slides, reviewed against a clear rubric halfway through the course."
+      },
+      {
+        "title": "Your smart device",
+        "body": "A device with a specific function that you design and build in the final two weeks, then present on demo day."
+      },
+      {
+        "title": "A portfolio-ready write-up",
+        "body": "Documentation clear enough for a stranger to rebuild your project — an online portfolio piece you can share."
+      }
+    ],
+    "whoFor": [
+      "Final-year engineering and computer-science students getting ready for their graduation project",
+      "Mechatronics, electrical and computer engineers who want hands-on embedded skills",
+      "Programmers curious about hardware, and researchers who need to build devices",
+      "Complete beginners — and graduates who tried before and want to go further"
+    ],
+    "requirements": [
+      "No prior electronics or programming experience",
+      "A laptop",
+      "Time to watch the short self-practice videos before each session",
+      "Able to attend the in-lab sessions at Fab Lab Egypt in Maadi"
+    ],
+    "fees": {
+      "title": "Fees & what’s included",
+      "body": "Your seat is confirmed once payment is received.",
+      "items": [
+        "13 sessions with instructors — online and in the lab — plus self-practice videos",
+        "An ESP32 hardware kit on loan for the whole course, returned at the end",
+        "A private student portal and a Discord learner community",
+        "San3a Academy certificate of completion",
+        "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer"
+      ]
+    },
+    "applyTitle": "Register for ESP32 for Beginners",
+    "applyLead": "The form takes two minutes. An advisor calls you within 24 hours to answer your questions and help you pick a round — you only pay once you’ve decided.",
+    "applySteps": [
+      {
+        "title": "Fill in the form",
+        "body": "Your name, WhatsApp number, field of study or work, and the course you’re interested in."
+      },
+      {
+        "title": "Talk to an advisor",
+        "body": "We call you within 24 hours to answer your questions and make sure the course fits your goals."
+      },
+      {
+        "title": "Get the details on WhatsApp",
+        "body": "Round dates, schedule, fees and payment options."
+      },
+      {
+        "title": "Confirm your seat",
+        "body": "Pay by online payment link, InstaPay, Vodafone Cash or bank transfer and send us the confirmation."
+      },
+      {
+        "title": "Get ready",
+        "body": "You receive your round invitation, a short pre-course survey and access to the student portal and Discord."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need any experience?",
+        "a": "No. The course starts at level zero: your first circuit and block-based programming, then step by step to Arduino C. You only need a laptop and the will to build."
+      },
+      {
+        "q": "How does the hybrid format work?",
+        "a": "Before each session you watch short self-practice videos — learners who skip them tend to fall behind. Each week has one online session and one in-lab session, and the last three sessions are all in the lab at Fab Lab Egypt in Maadi. Videos and materials live on a private student portal, and you can ask questions in the course’s Discord community."
+      },
+      {
+        "q": "When are the sessions?",
+        "a": "Twice a week in the evening — for example, a 4-hour lab session on Saturday at 5 PM and a 2-hour online session on Tuesday at 6 PM. Days can change from round to round, so your advisor confirms the schedule before you pay."
+      },
+      {
+        "q": "Why ESP32 and not Arduino?",
+        "a": "You still use the Arduino language and tools. The ESP32 is an affordable step up with built-in Wi-Fi and Bluetooth — which is why it is also the board behind our IoT and Physical AI bootcamps."
+      },
+      {
+        "q": "Do I need to buy a kit?",
+        "a": "No. We lend you an ESP32 kit for the whole course, and you return it at the end of the round."
+      },
+      {
+        "q": "Will I get a certificate?",
+        "a": "Yes. You receive a San3a Academy certificate of completion when you finish the course, including the mid-program assignment and your final project."
+      },
+      {
+        "q": "What can I take next?",
+        "a": "Many topics build on this course. After it you can go straight on to the <a href=\"../iot-explorers-bootcamp/\">IoT Explorers Bootcamp</a> or the <a href=\"../physical-ai-bootcamp/\">Physical AI Bootcamp</a>."
+      },
+      {
+        "q": "I don’t live in Cairo — can I join?",
+        "a": "Rounds are currently held at Fab Lab Egypt in Maadi, Cairo, and part of this course is online. Tell us your governorate in the form — we use it to plan rounds in other governorates."
+      },
+      {
+        "q": "How do I register and pay?",
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
+      }
+    ]
   },
   "ar": {
     "title": "أساسيات ESP32",
-    "short": "اتعلم أساسيات بوردة ESP32 واصنع جهازك الذكي في ١٠ أسابيع.",
-    "tagline": "من أول لمبة بتنور لحد جهاز ذكي متوصل بالإنترنت.",
-    "summary": "كورس عملي هجين للمبتدئين. هتتعلم الإلكترونيات وبرمجة الميكروكنترولر على بوردة ESP32 وهتخلص بجهاز ذكي صممته وبنيته بإيدك.",
-    "duration": "١٠ أسابيع",
+    "short": "اتعلم بوردة ESP32 من الصفر واصنع جهازك الذكي بإيدك — من أول دائرة لحد مشروع شغّال.",
+    "seoTitle": "أساسيات ESP32 — كورس هجين لبرمجة الأنظمة المدمجة في القاهرة",
+    "seoDescription": "كورس ESP32 للمبتدئين في القاهرة: ١٣ سيشن هجين في الدوائر وMicroBlocks وArduino C والحساسات والبلوتوث. ابني جهازك الذكي واعرضه.",
+    "tagline": "من فكرة لجهاز ذكي.",
+    "summary": "كورس عملي هجين للمبتدئين من الصفر. هتتعلم الإلكترونيات وبرمجة الميكروكنترولر على بوردة ESP32 — من البرمجة بالبلوكات لحد Arduino C والحساسات والبلوتوث — وهتخلص بجهاز ذكي صممته وبنيته ووثّقته بنفسك.",
+    "imageAlt": "متعلم بيجرّب موتور وعجلة متوصلين ببوردة ميكروكنترولر، وكود بلوكات على اللابتوب",
+    "duration": "١٣ سيشن · حوالي ٤٤ ساعة",
+    "formatLabel": "هجين · أونلاين + في المعمل",
     "level": "مبتدئ — مش محتاج خبرة",
     "location": "فاب لاب إيچيبت، المعادي + أونلاين",
-    "learn": ["تقرا وتبني دوائر إلكترونية بسيطة", "تبرمج الميكروكنترولر ESP32", "توصّل حساسات ومحركات", "تبعت بيانات على الواي فاي لموبايلك أو للسحابة"],
-    "skills": ["ESP32", "Arduino IDE", "أساسيات C/C++", "الحساسات", "Wi-Fi", "النماذج الأولية"]
+    "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
+    "overviewTitle": "من أول دائرة لجهاز ذكي من صنع إيدك",
+    "overview": "<p>ESP32 ميكروكنترولر سعره معقول وفيه واي فاي وبلوتوث جاهزين، ومستخدم في أجهزة ذكية كتير. الكورس ده بياخدك من أول دائرة تعملها لحد جهاز ذكي صممته وبرمجته وبنيته بنفسك — ومش محتاج أي خبرة قبل كده.</p><p>الكورس طالع من وحدات الإلكترونيات والبرمجة في دبلومة الميكر، وبيمشي بنظام هجين: فيديوهات تدريب ذاتي قصيرة قبل كل سيشن، وسيشن أونلاين وسيشن في المعمل كل أسبوع، وآخر السيشنز في معمل فاب لاب إيچيبت بالمعادي. وبين السيشنز عندك بوابة طلاب خاصة ومجتمع للمتعلمين على Discord.</p><p>وهو كمان الأساس لموضوعات متقدمة زي أنظمة إنترنت الأشياء، والذكاء الاصطناعي التطبيقي (Physical AI)، وتصميم بوردات PCB مبنية على ESP32.</p>",
+    "learn": [
+      "تبني دوائر على البريدبورد وتكتشف أعطالها بقياس الجهد والتيار بالملتيميتر",
+      "تبرمج ESP32 بالبلوكات على MicroBlocks، وبعدها تنتقل للكود المكتوب بلغة Arduino C",
+      "تقرا الحساسات الرقمية والتناظرية وتتحكم في المشغّلات",
+      "تستخدم المكتبات والسيريال مونيتور علشان تضيف حساسات وشاشات وتتتبّع أخطاء الكود",
+      "تخلّي الأجهزة تكلّم بعض — بالسلك ولاسلكيًا بالبلوتوث المدمج في ESP32",
+      "توثّق مشروعك كقطعة في البورتفوليو بتاعك أونلاين"
+    ],
+    "skills": [
+      "ESP32",
+      "MicroBlocks",
+      "Arduino C",
+      "Arduino IDE",
+      "الحساسات والمشغّلات",
+      "اكتشاف الأعطال بالملتيميتر",
+      "البلوتوث",
+      "النماذج الأولية",
+      "التوثيق"
+    ],
+    "syllabusTitle": "٥ وحدات، من أول دائرة لجهاز ذكي",
+    "syllabusLead": "١٣ سيشن، كل سيشن من ساعتين لـ٤ ساعات — حوالي ٤٤ ساعة إجمالًا: تقريبًا ١٠ ساعات مفاهيم، و٢٤–٢٦ ساعة تطبيق عملي، و٨ ساعات لمشروعك النهائي.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "أشياء ذكية بتشتغل بالإلكترونات",
+        "meta": "الدوائر وأول برنامج ليك",
+        "summary": "الدوائر بتشتغل إزاي، والتركيب على البريدبورد، وأول برنامج ليك على ESP32 بالبرمجة بالبلوكات على MicroBlocks."
+      },
+      {
+        "n": 2,
+        "title": "خلّي الأشياء تبقى ذكية",
+        "meta": "الحساسات وأول كود Arduino C",
+        "summary": "تقرا الحساسات التناظرية وتكتب أول كود مكتوب ليك بلغة Arduino C بالمتغيرات والحلقات والشروط."
+      },
+      {
+        "n": 3,
+        "title": "خلّي الأشياء أذكى",
+        "meta": "المكتبات وتتبّع الأخطاء",
+        "summary": "تستخدم المكتبات علشان تضيف مكونات زي حساس الحرارة والرطوبة DHT وشاشة LCD بـI2C، وتستخدم السيريال مونيتور في Arduino IDE لعرض البيانات وتتبّع الأخطاء."
+      },
+      {
+        "n": 4,
+        "title": "خلّي الأشياء تكلّم بعض",
+        "meta": "الاتصال السلكي واللاسلكي",
+        "summary": "توصّل الأجهزة ببعض بالسلك ولاسلكيًا باستخدام البلوتوث المدمج في ESP32."
+      },
+      {
+        "n": 5,
+        "title": "مشروع التخرج",
+        "meta": "أسبوعين · يوم العرض",
+        "summary": "تخطط وتبني جهاز ذكي ليه وظيفة محددة، وتوثّقه بوضوح لدرجة إن أي حد يقدر يعيد تنفيذه، وتعرضه في يوم العرض النهائي."
+      }
+    ],
+    "projectsTitle": "هتبني إيه",
+    "projects": [
+      {
+        "title": "مهمة منتصف الكورس",
+        "body": "دائرة شغّالة بالكود بتاعها وسلايدات موثّقة، بتتقيّم بمعايير واضحة في نص الكورس."
+      },
+      {
+        "title": "جهازك الذكي",
+        "body": "جهاز ليه وظيفة محددة بتصممه وتبنيه في آخر أسبوعين، وتعرضه في يوم العرض."
+      },
+      {
+        "title": "توثيق جاهز للبورتفوليو",
+        "body": "توثيق واضح لدرجة إن أي حد غريب يقدر يعيد بناء مشروعك — قطعة في البورتفوليو بتاعك أونلاين تقدر تشاركها."
+      }
+    ],
+    "whoFor": [
+      "طلبة سنة أخيرة هندسة وحاسبات بيجهّزوا لمشروع التخرج",
+      "مهندسين ميكاترونكس وكهرباء وكمبيوتر عايزين مهارات عملية في الأنظمة المدمجة",
+      "مبرمجين عندهم فضول للهاردوير، وباحثين محتاجين يبنوا أجهزة",
+      "مبتدئين من الصفر — وخريجين جرّبوا قبل كده وعايزين يكمّلوا"
+    ],
+    "requirements": [
+      "مش محتاج خبرة سابقة في الإلكترونيات أو البرمجة",
+      "لابتوب",
+      "وقت تتفرج فيه على فيديوهات التدريب الذاتي القصيرة قبل كل سيشن",
+      "تقدر تحضر سيشنز المعمل في فاب لاب إيچيبت بالمعادي"
+    ],
+    "fees": {
+      "title": "الرسوم وبتاخد إيه",
+      "body": "مكانك بيتأكد أول ما الدفع يوصل.",
+      "items": [
+        "١٣ سيشن مع المدربين — أونلاين وفي المعمل — غير فيديوهات التدريب الذاتي",
+        "كيت ESP32 معاك طول الكورس على سبيل الاستعارة، وبترجّعه في الآخر",
+        "بوابة طلاب خاصة ومجتمع للمتعلمين على Discord",
+        "شهادة إتمام من صنعة أكاديمي",
+        "الدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي"
+      ]
+    },
+    "applyTitle": "سجّل في كورس أساسيات ESP32",
+    "applyLead": "الاستمارة بتاخد دقيقتين. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة يجاوب على أسئلتك ويساعدك تختار الدفعة المناسبة — ومش هتدفع غير لما تقرر.",
+    "applySteps": [
+      {
+        "title": "املأ الاستمارة",
+        "body": "اسمك ورقم الواتساب ومجال دراستك أو شغلك والكورس اللي مهتم بيه."
+      },
+      {
+        "title": "اتكلم مع مستشار",
+        "body": "هنكلمك خلال ٢٤ ساعة نجاوب على أسئلتك ونتأكد إن الكورس مناسب لأهدافك."
+      },
+      {
+        "title": "التفاصيل على واتساب",
+        "body": "مواعيد الدفعة والجدول والرسوم وطرق الدفع."
+      },
+      {
+        "title": "أكّد مكانك",
+        "body": "ادفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي وابعتلنا صورة التأكيد."
+      },
+      {
+        "title": "استعد",
+        "body": "هتوصلك دعوة الدفعة واستبيان قصير قبل الكورس، وصلاحية دخول بوابة الطلاب وDiscord."
+      }
+    ],
+    "faq": [
+      {
+        "q": "محتاج خبرة قبل كده؟",
+        "a": "لأ. الكورس بيبدأ من الصفر: أول دائرة ليك والبرمجة بالبلوكات، وبعدها خطوة بخطوة لحد Arduino C. محتاج بس لابتوب ورغبة إنك تبني."
+      },
+      {
+        "q": "النظام الهجين بيمشي إزاي؟",
+        "a": "قبل كل سيشن بتتفرج على فيديوهات تدريب ذاتي قصيرة — واللي بيفوّتها بيتأخر عن الباقيين. كل أسبوع فيه سيشن أونلاين وسيشن في المعمل، وآخر ٣ سيشنز كلها في معمل فاب لاب إيچيبت بالمعادي. الفيديوهات والماتريال موجودين على بوابة طلاب خاصة، وتقدر تسأل في مجتمع الكورس على Discord."
+      },
+      {
+        "q": "السيشنز امتى؟",
+        "a": "مرتين في الأسبوع بالليل — مثلًا سيشن ٤ ساعات في المعمل يوم السبت الساعة ٥ م، وسيشن ساعتين أونلاين يوم التلات الساعة ٦ م. الأيام ممكن تتغير من دفعة للتانية، علشان كده المستشار بيأكدلك الجدول قبل ما تدفع."
+      },
+      {
+        "q": "ليه ESP32 مش Arduino؟",
+        "a": "هتفضل تستخدم لغة وأدوات Arduino. الـESP32 خطوة أعلى وسعرها معقول، وفيها واي فاي وبلوتوث جاهزين — وعلشان كده هي كمان البوردة اللي بنستخدمها في معسكرات إنترنت الأشياء والذكاء الاصطناعي التطبيقي."
+      },
+      {
+        "q": "لازم أشتري كيت؟",
+        "a": "لأ. بنوفرلك كيت ESP32 تستخدمه طول الكورس، وبترجّعه في آخر الدفعة."
+      },
+      {
+        "q": "هاخد شهادة؟",
+        "a": "أيوه. بتاخد شهادة إتمام من صنعة أكاديمي لما تخلّص الكورس، بما فيه مهمة منتصف الكورس ومشروعك النهائي."
+      },
+      {
+        "q": "أتعلم إيه بعد كده؟",
+        "a": "موضوعات كتير مبنية على الكورس ده. بعده تقدر تكمّل على طول في <a href=\"../iot-explorers-bootcamp/\">معسكر إنترنت الأشياء</a> أو <a href=\"../physical-ai-bootcamp/\">معسكر الذكاء الاصطناعي التطبيقي</a>."
+      },
+      {
+        "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
+        "a": "الدفعات حاليًا بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة، وجزء من الكورس ده أونلاين. اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
+      },
+      {
+        "q": "أسجّل وأدفع إزاي؟",
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
+      }
+    ]
   }
 }
