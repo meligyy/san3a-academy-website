@@ -3,6 +3,108 @@
   'use strict';
   var d = document;
 
+  // ---- number counters ----------------------------------------------------------
+  // [data-count] elements count up from 0 when they scroll into view, keeping their
+  // original formatting (1,000+ / 42% / Arabic digits). Screen readers get the final
+  // value; prefers-reduced-motion shows it straight away. window.San3aCount.to() lets
+  // other scripts (live stats, catalog) roll a number from its current value to a new one.
+  var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var AR_D = '٠١٢٣٤٥٦٧٨٩';
+  var toLatin = function (t) { return t.replace(/[٠-٩]/g, function (c) { return String(AR_D.indexOf(c)); }); };
+  var parseNum = function (text) {
+    var m = String(text).match(/^(\D{0,6}?)([\d٠-٩][\d٠-٩,٬.]*)(\D{0,12})$/);
+    if (!m) return null;
+    var raw = m[2], latin = toLatin(raw).replace(/[,٬]/g, '');
+    var v = parseFloat(latin);
+    if (!isFinite(v)) return null;
+    return {
+      pre: m[1], suf: m[3], v: v,
+      dec: latin.indexOf('.') > -1 ? latin.split('.')[1].length : 0,
+      arabic: /[٠-٩]/.test(raw), sep: raw.indexOf('٬') > -1 ? '٬' : (raw.indexOf(',') > -1 ? ',' : '')
+    };
+  };
+  var renderNum = function (p, x) {
+    if (p.fmt) return p.fmt(Math.round(x));
+    var parts = x.toFixed(p.dec).split('.');
+    if (p.sep) parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, p.sep);
+    var str = parts.join(p.arabic ? '٫' : '.');
+    if (p.arabic) str = str.replace(/\d/g, function (g) { return AR_D[+g]; });
+    return p.pre + str + p.suf;
+  };
+  var easeOut = function (t) { return t >= 1 ? 1 : 1 - Math.pow(2, -10 * t); };
+  var runCount = function (el, p, from) {
+    var dist = Math.abs(p.v - from);
+    var dur = Math.min(2200, 800 + Math.log(Math.max(1, dist)) / Math.LN10 * 420);
+    var bar = el.parentNode ? el.parentNode.querySelector('.count-bar > i') : null;
+    var t0 = 0, delay = +(el.getAttribute('data-count-delay') || 0);
+    if (el._raf) cancelAnimationFrame(el._raf);
+    if (!el._held) { // measure the final width once, while visible
+      el._held = true;
+      var keep = el.textContent;
+      el.textContent = p.final || renderNum(p, p.v);
+      holdWidth(el);
+      el.textContent = keep;
+    }
+    el.classList.remove('count-done');
+    el.classList.add('is-counting');
+    var step = function (ts) {
+      if (!t0) t0 = ts + delay;
+      var k = Math.max(0, Math.min(1, (ts - t0) / dur)), x = from + (p.v - from) * easeOut(k);
+      el.textContent = k >= 1 && p.final ? p.final : renderNum(p, x);
+      if (bar) bar.style.transform = 'scaleX(' + Math.max(0, Math.min(1, x / 100)) + ')';
+      if (k < 1) { el._raf = requestAnimationFrame(step); return; }
+      el._raf = 0;
+      el.classList.remove('is-counting');
+      void el.offsetWidth; el.classList.add('count-done');
+    };
+    el._raf = requestAnimationFrame(step);
+  };
+  var countIO = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      countIO.unobserve(e.target);
+      var el = e.target, job = el._job; el._job = null;
+      if (job) runCount(el, job.p, job.from);
+    });
+  }, { threshold: 0.35, rootMargin: '0px 0px -6% 0px' }) : null;
+  var queueCount = function (el, p, from) {
+    if (reduceMotion || !countIO) { el.textContent = p.final || renderNum(p, p.v); return; }
+    el._job = { p: p, from: from };
+    countIO.observe(el);
+  };
+  // Inline numbers sitting inside a sentence keep their final width while counting,
+  // so the words after them don't jump.
+  var holdWidth = function (el) {
+    if (getComputedStyle(el).display !== 'inline') return;
+    var w = el.getBoundingClientRect().width;
+    if (w) { el.style.display = 'inline-block'; el.style.minWidth = Math.ceil(w) + 'px'; el.style.textAlign = 'end'; }
+  };
+  d.querySelectorAll('[data-count]').forEach(function (el) {
+    var text = el.textContent.trim(), p = parseNum(text);
+    if (!p) return;
+    p.final = text;
+    var sr = d.createElement('span');
+    sr.className = 'sr-only'; sr.textContent = text;
+    el.parentNode.insertBefore(sr, el);
+    el.setAttribute('aria-hidden', 'true');
+    if (reduceMotion || !countIO) return;
+    el.textContent = renderNum(p, 0);
+    var bar = el.parentNode.querySelector('.count-bar > i');
+    if (bar) bar.style.transform = 'scaleX(0)';
+    queueCount(el, p, 0);
+  });
+  window.San3aCount = {
+    // Roll el from the number it shows now (or 0 the first time) to v; fmt formats integers.
+    to: function (el, v, fmt) {
+      var from = typeof el._val === 'number' ? el._val : 0;
+      el._val = v;
+      var p = { v: v, fmt: fmt || function (n) { return String(n); } };
+      if (reduceMotion || from === v) { el.textContent = p.fmt(v); return; }
+      el.textContent = p.fmt(from);
+      queueCount(el, p, from);
+    }
+  };
+
   // ---- mega menu ----
   var megaBtn = d.querySelector('[data-mega-toggle]');
   var mega = d.querySelector('[data-mega]');
@@ -137,7 +239,7 @@
     var params = new URLSearchParams(location.search);
     ['audience', 'type', 'format', 'cost'].forEach(function (k) { if (params.get(k)) state[k] = params.get(k); });
     if (params.get('q')) state.q = params.get('q');
-    var countEl = d.querySelector('[data-count]');
+    var countEl = d.querySelector('[data-results-count]');
     var emptyEl = d.querySelector('[data-empty]');
     var input = d.querySelector('[data-search]');
     if (input) input.value = state.q;
@@ -151,7 +253,7 @@
                  (!q || (c.dataset.search || '').indexOf(q) !== -1);
         c.parentElement.hidden = !ok; if (ok) n++;
       });
-      if (countEl) countEl.textContent = n;
+      if (countEl) { if (countEl._val === undefined) countEl._val = cards.length; window.San3aCount.to(countEl, n); }
       if (emptyEl) emptyEl.hidden = n !== 0;
       d.querySelectorAll('[data-filter]').forEach(function (b) {
         b.setAttribute('aria-pressed', String(state[b.dataset.filter] === b.dataset.value));

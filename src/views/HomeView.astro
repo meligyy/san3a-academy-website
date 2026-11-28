@@ -7,7 +7,8 @@ import LiveTicker from '../components/LiveTicker.astro';
 import StatsBand from '../components/StatsBand.astro';
 import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
-import { url, lp, t, fmtDate } from '../lib/url.js';
+import PartnerLogo from '../components/PartnerLogo.astro';
+import { url, lp, t, fmtDate, pctOf } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { featuredPrograms, programsFor, posts, news } from '../lib/content.js';
 import home from '../content/pages/home.json';
@@ -66,6 +67,22 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
         </div>
       </div>
     </div>
+    {logoPartners.length > 0 && (
+      <div class="hero-partners">
+        <div class="container hp-inner">
+          <p class="hp-label">{t(H.partners.eyebrow, lang)}</p>
+          <div class="hp-marquee">
+            <ul class="hp-track" aria-label={t(H.partners.eyebrow, lang)}>
+              {[0, 1].map((copy) => logoPartners.map((p) => (
+                <li class="hp-item" aria-hidden={copy === 1 ? 'true' : undefined}>
+                  <a href={lp(lang, '/partners/')} tabindex={copy === 1 ? '-1' : undefined}><PartnerLogo partner={p} /></a>
+                </li>
+              )))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    )}
     <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
   </section>
 
@@ -147,7 +164,8 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
       <div class="grid grid-4">
         {H.proof.stats.map((st) => (
           <div style="border-top:3px solid var(--red);padding-top:16px">
-            <div class="ltr" style="font-family:Montserrat,var(--f-display);font-weight:800;font-size:clamp(2.4rem,4vw,3.2rem);color:#fff;line-height:1">{st.n}</div>
+            <div class="ltr" data-count style="font-family:Montserrat,var(--f-display);font-weight:800;font-size:clamp(2.4rem,4vw,3.2rem);color:#fff;line-height:1">{st.n}</div>
+            {pctOf(st.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(st.n)}`}><i></i></span>}
             <p class="mt-1" style="color:#E7D5DA">{st[lang]}</p>
           </div>
         ))}
@@ -156,19 +174,6 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
     </div>
   </section>
 
-  {logoPartners.length > 0 && (
-    <section class="section section--tight">
-      <div class="container">
-        <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{t(H.partners.eyebrow, lang)}</span>
-          <h2 class="h-lg">{t(H.partners.title, lang)}</h2>
-        </div></div>
-        <div class="logo-wall">
-          {logoPartners.map((p) => <span class="partner">{p.name}<small>{t(p.role, lang)}</small></span>)}
-        </div>
-      </div>
-    </section>
-  )}
 
   <section class="section section--tight">
     <div class="container">

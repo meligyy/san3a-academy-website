@@ -54,7 +54,7 @@ const itemList = {
           <input type="search" placeholder={L.search_placeholder} data-search autocomplete="off" />
         </label>
       </div>
-      <p class="results-meta" aria-live="polite"><b data-count>{programs.length}</b> {L.results}</p>
+      <p class="results-meta" aria-live="polite"><b data-results-count>{programs.length}</b> {L.results}</p>
       <div class="grid grid-3" data-catalog>
         {programs.map((p) => <div><ProgramCard program={p} lang={lang} /></div>)}
       </div>

@@ -29,12 +29,17 @@
     return new Date(t).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'short' });
   }
   function show(el, on) { if (el) el.hidden = !on; }
+  // Numbers roll up (first time from 0, later from the previous value) via site.js's counter engine.
+  function setNum(el, v) {
+    if (!el) return;
+    if (window.San3aCount) window.San3aCount.to(el, v, fmt); else el.textContent = fmt(v);
+  }
   function spark(svg, arr) {
     if (!svg || !arr || arr.length < 2) return false;
     var max = Math.max.apply(null, arr) || 1, w = 96, h = 28, step = w / (arr.length - 1);
     var pts = arr.map(function (v, i) { return (i * step).toFixed(1) + ',' + (h - 2 - (v / max) * (h - 6)).toFixed(1); });
-    svg.innerHTML = '<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="' + pts.join(' ') + '"/>' +
-      '<polygon fill="currentColor" opacity=".12" points="0,' + h + ' ' + pts.join(' ') + ' ' + w + ',' + h + '"/>';
+    svg.innerHTML = '<polyline pathLength="100" class="spark-line" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="' + pts.join(' ') + '"/>' +
+      '<polygon class="spark-fill" fill="currentColor" opacity=".12" points="0,' + h + ' ' + pts.join(' ') + ' ' + w + ',' + h + '"/>';
     svg.style.color = 'var(--red)';
     return true;
   }
@@ -45,16 +50,16 @@
 
     d.querySelectorAll('[data-live-strip]').forEach(function (strip) {
       var p = P[strip.dataset.liveKey] || {}, any = false;
-      var setNum = function (f, v) {
+      var setField = function (f, v) {
         var el = strip.querySelector('[data-f="' + f + '"]'); if (!el) return;
         var ok = typeof v === 'number' && v >= MIN;
-        if (ok) { el.querySelector('[data-v]').textContent = fmt(v); any = true; }
+        if (ok) { setNum(el.querySelector('[data-v]'), v); any = true; }
         show(el, ok);
       };
-      setNum('d7', p.d7); setNum('d30', p.d30);
+      setField('d7', p.d7); setField('d30', p.d30);
       var lastEl = strip.querySelector('[data-f="last"]');
       if (lastEl && p.lastSignupAt && (p.d30 || 0) >= MIN) { lastEl.querySelector('[data-v]').textContent = ago(p.lastSignupAt); show(lastEl, true); any = true; } else show(lastEl, false);
-      setNum('govs', p.governorates30);
+      setField('govs', p.governorates30);
       var sp = strip.querySelector('[data-f="spark"]');
       if (sp) { var okS = (p.d30 || 0) >= MIN && spark(sp, p.daily); show(sp, okS); }
       // next round + seats: live data first, then the page's own content (data-next)
@@ -66,7 +71,7 @@
         if (left !== null && left <= 0) { show(seatsEl, false); show(fullEl, true); any = true; }
         else if (left !== null) {
           seatsEl.querySelector('[data-v-date]').textContent = day(nr.start);
-          seatsEl.querySelector('[data-v]').textContent = fmt(left);
+          setNum(seatsEl.querySelector('[data-v]'), left);
           show(seatsEl, true); show(fullEl, false); any = true;
         } else { show(seatsEl, false); show(fullEl, false); }
       } else { show(seatsEl, false); show(fullEl, false); }
@@ -75,16 +80,16 @@
 
     d.querySelectorAll('[data-live-badge]').forEach(function (b) {
       var p = P[b.dataset.liveKey] || {}; var v = p[b.dataset.f || 'd30'];
-      if (typeof v === 'number' && v >= MIN) { b.querySelector('[data-v]').textContent = fmt(v); b.hidden = false; } else b.hidden = true;
+      if (typeof v === 'number' && v >= MIN) { setNum(b.querySelector('[data-v]'), v); b.hidden = false; } else b.hidden = true;
     });
 
     var T = data.totals || {};
     d.querySelectorAll('[data-live-ticker]').forEach(function (t) {
       var ok = typeof T.d30 === 'number' && T.d30 >= MIN;
       if (ok) {
-        t.querySelector('[data-v="d30"]').textContent = fmt(T.d30);
+        setNum(t.querySelector('[data-v="d30"]'), T.d30);
         var w = t.querySelector('[data-wrap="d7"]');
-        if (w) { if (typeof T.d7 === 'number' && T.d7 >= MIN) { w.querySelector('[data-v="d7"]').textContent = fmt(T.d7); w.hidden = false; } else w.hidden = true; }
+        if (w) { if (typeof T.d7 === 'number' && T.d7 >= MIN) { setNum(w.querySelector('[data-v="d7"]'), T.d7); w.hidden = false; } else w.hidden = true; }
       }
       t.hidden = !ok;
     });

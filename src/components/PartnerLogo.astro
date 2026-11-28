@@ -1,0 +1,9 @@
+---
+// A partner's logo (or its name, until a logo file is added in partners.json → list[].logo).
+import { url } from '../lib/url.js';
+interface Props { partner: { name: string; logo?: string; logoW?: number; logoH?: number }; size?: 'sm' | 'md' }
+const { partner: p, size = 'sm' } = Astro.props;
+---
+{p.logo
+  ? <img class={`plogo plogo--${size}`} src={url(p.logo)} alt={p.name} loading="lazy" decoding="async" width={p.logoW || 320} height={p.logoH || 160} />
+  : <span class={`pname pname--${size}`}>{p.name}</span>}

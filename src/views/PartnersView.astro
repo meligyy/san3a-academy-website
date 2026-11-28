@@ -1,4 +1,5 @@
 ---
+import PartnerLogo from '../components/PartnerLogo.astro';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
@@ -84,7 +85,7 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section section--alt section--tight">
       <div class="container">
         <h2 class="h-lg">{ar ? 'شركاء وداعمين' : 'Partners & funders'}</h2>
-        <div class="logo-wall mt-2">{P.list.map((p) => <span class="partner">{p.name}<small>{t(p.role, lang)}</small></span>)}</div>
+        <div class="logo-wall logo-wall--tiles mt-2">{P.list.map((p) => <div class="logo-tile reveal"><PartnerLogo partner={p} size="md" /><small>{t(p.role, lang)}</small></div>)}</div>
       </div>
     </section>
   )}

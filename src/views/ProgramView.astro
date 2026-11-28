@@ -7,7 +7,7 @@ import TallyEmbed from '../components/TallyEmbed.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import Faq from '../components/Faq.astro';
 import Lockup from '../components/Lockup.astro';
-import { url, lp } from '../lib/url.js';
+import { url, lp, pctOf } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
 import { programs, stories } from '../lib/content.js';
@@ -128,7 +128,8 @@ const courseSchema = {
           <div class="grid grid-2 mt-3">
             {c.outcomes.map((o) => (
               <div class="card card-pad">
-                <div class="price ltr" style="color:var(--red)">{o.n}</div>
+                <div class="price ltr" data-count style="color:var(--red)">{o.n}</div>
+                {pctOf(o.n) !== null && <span class="count-bar" aria-hidden="true" style={`--pct:${pctOf(o.n)}`}><i></i></span>}
                 <p class="mb-0 muted">{o.label}</p>
               </div>
             ))}

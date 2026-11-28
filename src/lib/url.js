@@ -41,3 +41,11 @@ export const fmtDate = (d, lang) => {
   const monthOnly = /^\d{4}-\d{2}$/.test(s);
   return new Date(monthOnly ? s + '-01' : s).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', monthOnly ? { month: 'long', year: 'numeric' } : { day: 'numeric', month: 'long', year: 'numeric' });
 };
+
+// Counters: is this stat a percentage, and its fill fraction (0–1) for the progress bar.
+const PCT_AR = '٠١٢٣٤٥٦٧٨٩';
+export const pctOf = (text) => {
+  const latin = String(text || '').replace(/[٠-٩]/g, (c) => String(PCT_AR.indexOf(c))).replace(/[,٬]/g, '');
+  const m = latin.match(/^\D{0,3}(\d+(?:\.\d+)?)\s*[%٪]\s*$/);
+  return m ? Math.min(1, parseFloat(m[1]) / 100) : null;
+};
