@@ -6,6 +6,7 @@ import PostCard from '../components/PostCard.astro';
 import LiveBadge from '../components/LiveBadge.astro';
 import Faq from '../components/Faq.astro';
 import { url, lp } from '../lib/url.js';
+import { coverSet } from '../lib/images.js';
 import { s } from '../i18n/ui.js';
 import { posts, getProgram, BLOG_CATEGORIES, readingTime } from '../lib/content.js';
 
@@ -52,7 +53,7 @@ const cat = BLOG_CATEGORIES[post.category];
         </p>
       </div>
       <div class="container mt-3" style="max-width:1160px">
-        <img class="rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:var(--shadow)" src={url(post.cover)} alt={post.coverAlt || ''} width="1600" height="900" fetchpriority="high" />
+        <img class="rounded post-cover" src={url(post.cover)} srcset={coverSet(post.cover)} sizes="(max-width: 1200px) 100vw, 1160px" alt={post.coverAlt || ''} width="1600" height="900" fetchpriority="high" />
       </div>
     </header>
 

@@ -765,3 +765,7 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 .tally-card--solid iframe { background: var(--form-bg); }
 .tally-card--solid .tally-fallback { color: rgba(255,255,255,.75); }
 .tally-card--solid .tally-fallback a { color: #fff; }
+
+/* blog post cover: 16:9 on wide screens, a little taller on phones so the photo isn't a thin strip */
+.post-cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; box-shadow: var(--shadow); }
+@media (max-width: 640px) { .post-cover { aspect-ratio: 4 / 3; border-radius: var(--radius); } }

@@ -106,7 +106,9 @@ const ar = lang === 'ar';
       <div class="grid grid-4">
         {A.team.map((m) => (
           <div class="card card-pad">
-            <span class="avatar" aria-hidden="true">{m.name.split(' ').map((w) => w[0]).slice(0, 2).join('')}</span>
+            {m.photo
+              ? <img class="avatar avatar--photo" src={url(m.photo)} alt="" width="112" height="112" loading="lazy" />
+              : <span class="avatar" aria-hidden="true">{m.name.split(' ').map((w) => w[0]).slice(0, 2).join('')}</span>}
             <h3 class="h-sm mt-2" style="margin-bottom:4px" lang="en">{m.name}</h3>
             <p class="muted mb-0" style="font-size:.95rem">{t(m.role, lang)}</p>
           </div>
@@ -140,13 +142,28 @@ const ar = lang === 'ar';
   </section>
 </Base>
 <style>
-  .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 3px solid var(--night); }
-  .timeline li { position: relative; padding: 22px 18px 6px 0; }
-  :global(html[dir="rtl"]) .timeline li { padding: 22px 0 6px 18px; }
-  .timeline li::before { content: ""; position: absolute; top: -9px; inset-inline-start: 0; width: 14px; height: 14px; background: var(--red); transform: rotate(45deg); }
-  .timeline .y { font-family: Montserrat, var(--f-display); font-weight: 800; font-size: 1.6rem; color: var(--red); }
-  .timeline p { margin: 6px 0 0; color: var(--ink-2); font-size: .97rem; }
-  @media (max-width: 900px) { .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 520px) { .timeline { grid-template-columns: minmax(0, 1fr); } }
-  .avatar { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: var(--blush); color: var(--wine); font-family: Montserrat, sans-serif; font-weight: 800; }
+  /* Timeline: every entry carries its own line segment + marker, so each row has a line and markers never
+     overlap the row above. Phones get a vertical timeline. The line draws in when the entry is revealed. */
+  .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; row-gap: 44px; }
+  .timeline li { position: relative; padding: 28px 22px 0 0; }
+  :global(html[dir="rtl"]) .timeline li { padding: 28px 0 0 22px; }
+  .timeline li::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--night); transform-origin: left center; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  :global(html[dir="rtl"]) .timeline li::after { transform-origin: right center; }
+  :global(html:not(.no-js)) .timeline li.reveal:not(.is-in)::after { transform: scaleX(0); }
+  .timeline li::before { content: ""; position: absolute; z-index: 1; top: -6px; inset-inline-start: 0; width: 15px; height: 15px; background: var(--red); transform: rotate(45deg); box-shadow: 0 0 0 4px var(--paper); transition: transform .3s; }
+  .timeline li:hover::before { transform: rotate(45deg) scale(1.25); }
+  .timeline .y { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: 1.6rem; line-height: 1.1; color: var(--red); }
+  .timeline p { margin: 8px 0 0; color: var(--ink-2); font-size: .97rem; line-height: 1.6; }
+  @media (max-width: 1000px) { .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .timeline { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+    .timeline li, :global(html[dir="rtl"]) .timeline li { padding: 0 0 28px; padding-inline-start: 34px; }
+    .timeline li::after { top: 6px; bottom: 0; left: auto; right: auto; inset-inline-start: 6px; width: 3px; height: auto; transform-origin: center top; }
+    :global(html[dir="rtl"]) .timeline li::after { transform-origin: center top; }
+    :global(html:not(.no-js)) .timeline li.reveal:not(.is-in)::after { transform: scaleY(0); }
+    .timeline li:last-child::after { display: none; }
+    .timeline li::before { top: 6px; inset-inline-start: 0; }
+  }
+  .avatar { width: 96px; height: 96px; display: grid; place-items: center; border-radius: 50%; background: var(--blush); color: var(--wine); font-family: Montserrat, sans-serif; font-weight: 800; font-size: 1.6rem; }
+  .avatar--photo { display: block; width: 112px; height: 112px; object-fit: cover; object-position: 50% 30%; box-shadow: 0 0 0 4px #fff, 0 0 0 6px var(--accent, var(--red)); }
 </style>
