@@ -96,7 +96,7 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
       <div class="grid grid-3">
         {H.paths.items.map((a) => (
           <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
-            <div class="acard-media"><img src={url(a.image)} alt="" loading="lazy" width="800" height="500" /></div>
+            <div class="acard-media"><img src={url(a.image)} alt="" loading="lazy" width="800" height="500" style={a.focus ? `object-position:${a.focus}` : undefined} /></div>
             <div class="acard-bar"></div>
             <div class="acard-body">
               <div class="acard-label">{lang === 'ar' ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
@@ -144,11 +144,11 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
         </div>
       </div>
       <div class="mosaic" aria-hidden="true">
-        <img class="a" src={url('/images/photos/instructor-demo.jpg')} alt="" loading="lazy" />
-        <img src={url('/images/photos/kid-coding-piano.jpg')} alt="" loading="lazy" />
-        <img src={url('/images/photos/output-greenhouse.jpg')} alt="" loading="lazy" />
-        <img src={url('/images/photos/learner-presenting.jpg')} alt="" loading="lazy" />
-        <img src={url('/images/photos/output-smart-city.jpg')} alt="" loading="lazy" />
+        <img class="a" src={url('/images/photos/gen-family-circuit-workshop.jpg')} alt="" loading="lazy" style="object-position:50% 50%" />
+        <img src={url('/images/photos/kids-girl-3d-pen.jpg')} alt="" loading="lazy" style="object-position:45% 40%" />
+        <img src={url('/images/photos/md-rfid-project-demo.jpg')} alt="" loading="lazy" style="object-position:55% 50%" />
+        <img src={url('/images/photos/gm-painting-pharaonic-panel.jpg')} alt="" loading="lazy" style="object-position:50% 50%" />
+        <img src={url('/images/photos/bc-iot-block-coding-sensors.jpg')} alt="" loading="lazy" style="object-position:50% 55%" />
       </div>
     </div>
   </section>
@@ -206,7 +206,7 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
         <div class="grid grid-3">
           {latestNews.map((n) => (
             <a class="ncard" href={lp(lang, `/news/${n.slug}/`)}>
-              <img src={url(n.image || '/images/photos/cohort-group.jpg')} alt="" loading="lazy" width="640" height="360" />
+              <img src={url(n.image || '/images/photos/gen-rc-plane-workshop-group.jpg')} alt="" loading="lazy" width="640" height="360" />
               <div class="nb">
                 <time datetime={n.date}>{fmtDate(n.date, lang)}</time>
                 <h3>{t(n.title, lang)}</h3>

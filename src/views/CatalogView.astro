@@ -25,8 +25,8 @@ const itemList = {
   itemListElement: programs.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: (p[lang] || p.en).title, url: lp(lang, `/programs/${p.slug}/`) })),
 };
 ---
-<Base lang={lang} title={L.catalog_title} description={L.catalog_lead} path="/programs/" image="/images/photos/showcase-day.jpg" schema={itemList}>
-  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/showcase-day.jpg')})`}>
+<Base lang={lang} title={L.catalog_title} description={L.catalog_lead} path="/programs/" image="/images/photos/bc-lab-wide-iot-session.jpg" schema={itemList}>
+  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/bc-lab-wide-iot-session.jpg')})`}>
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span><span>{L.nav_programs}</span></nav>
       <h1 class="display" style="max-width:16ch">{L.catalog_title}</h1>

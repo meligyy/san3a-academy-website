@@ -72,7 +72,7 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
     <section class="section section--tight">
       <div class="container">
         <div class="grid grid-3">
-          {A.gallery.map((g) => <img class="rounded img-cover reveal" style="aspect-ratio:4/3" src={url(g)} alt="" loading="lazy" />)}
+          {A.gallery.map((g, i) => <img class="rounded img-cover reveal" style={`aspect-ratio:4/3;object-position:${(A.galleryFocus || [])[i] || '50% 50%'}`} src={url(g)} alt="" loading="lazy" />)}
         </div>
       </div>
     </section>

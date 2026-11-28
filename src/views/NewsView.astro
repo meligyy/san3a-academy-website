@@ -22,7 +22,7 @@ const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
       <div class="grid grid-3">
         {news.map((n) => (
           <a class="ncard" href={lp(lang, `/news/${n.slug}/`)}>
-            <img src={url(n.image || '/images/photos/cohort-group.jpg')} alt="" loading="lazy" width="640" height="360" />
+            <img src={url(n.image || '/images/photos/gen-rc-plane-workshop-group.jpg')} alt="" loading="lazy" width="640" height="360" />
             <div class="nb">
               <span class="pcard-kicker" style="color:var(--red)">{n.kind === 'event' ? (ar ? 'فعالية' : 'Event') : (ar ? 'خبر' : 'News')}</span>
               <h3>{t(n.title, lang)}</h3>

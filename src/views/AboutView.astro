@@ -14,8 +14,8 @@ const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
 ---
-<Base lang={lang} title={t(A.hero.eyebrow, lang)} description={t(A.hero.lead, lang)} path="/about/" image="/images/photos/cohort-group.jpg">
-  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/cohort-group.jpg')})`}>
+<Base lang={lang} title={t(A.hero.eyebrow, lang)} description={t(A.hero.lead, lang)} path="/about/" image="/images/photos/gen-family-makerspace-session.jpg">
+  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/gen-family-makerspace-session.jpg')})`}>
     <div class="container">
       <span class="eyebrow">{t(A.hero.eyebrow, lang)}</span>
       <h1 class="display" style="max-width:17ch">{t(A.hero.title, lang)}</h1>
@@ -126,7 +126,7 @@ const ar = lang === 'ar';
           <li class="info-item"><Icon name="mail" diamond /><div><b>{L.email_us}</b><a class="ltr" href={`mailto:${site.email}`}>{site.email}</a></div></li>
         </ul>
       </div>
-      <img class="rounded" style="width:100%;aspect-ratio:4/3;object-fit:cover" src={url('/images/photos/instructor-learner.jpg')} alt={ar ? 'مدرب ومتعلمة في ستوديو صنعة أكاديمي' : 'An instructor and a learner at a San3a Academy studio'} loading="lazy" />
+      <img class="rounded" style="width:100%;aspect-ratio:4/3;object-fit:cover" src={url('/images/photos/kids-girls-with-instructor.jpg')} alt={ar ? 'طفلتان مبتسمتان تقفان مع مدربتهما بجانب طاولة العمل' : 'Two smiling girls stand with their instructor at the workbench'} loading="lazy" />
     </div>
   </section>
 

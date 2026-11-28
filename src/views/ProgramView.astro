@@ -59,7 +59,7 @@ const courseSchema = {
 ---
 <Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={p.audience} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={p.audience}>
-    <div class="ph-bg"><img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt="" fetchpriority="high" /></div>
+    <div class="ph-bg"><img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt="" fetchpriority="high" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} /></div>
     <div class="container">
       <div class="ph-grid">
         <div>

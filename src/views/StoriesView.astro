@@ -11,8 +11,8 @@ const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
 ---
-<Base lang={lang} title={L.nav_stories} description={ar ? 'قصص خريجين ومتعلمين من صنعة أكاديمي.' : 'Stories from San3a Academy learners and alumni.'} path="/stories/" image="/images/photos/learner-presenting.jpg">
-  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/learner-presenting.jpg')})`}>
+<Base lang={lang} title={L.nav_stories} description={ar ? 'قصص خريجين ومتعلمين من صنعة أكاديمي.' : 'Stories from San3a Academy learners and alumni.'} path="/stories/" image="/images/photos/gen-makeathon-team-projects.jpg">
+  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/gen-makeathon-team-projects.jpg')})`}>
     <div class="container">
       <span class="eyebrow">{L.nav_stories}</span>
       <h1 class="display" style="max-width:18ch">{ar ? 'المتعلمين بنوا إيه — وراحوا فين' : 'What they built — and where they went next'}</h1>

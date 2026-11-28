@@ -15,7 +15,7 @@ const search = (lang === 'ar' ? [p.en?.title, p.ar?.title, p.en?.short, p.ar?.sh
 ---
 <a class="pcard" href={lp(lang, `/programs/${p.slug}/`)} data-audience={p.audience} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
   <div class="pcard-media">
-    <img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt={c.imageAlt || ''} loading="lazy" width="800" height="500" />
+    <img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt={c.imageAlt || ''} loading="lazy" width="800" height="500" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
     <div class="badges">
       <span class={`badge ${badgeClass}`}>{L[statusKey] || L.status_open}</span>
       {p.funded && <span class="badge badge--red">{lang === 'ar' ? 'ممول بالكامل' : 'Fully funded'}</span>}

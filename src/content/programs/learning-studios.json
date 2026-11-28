@@ -9,9 +9,14 @@
   "status": "open",
   "commercial": true,
   "liveKey": "learning-studios",
-  "image": "/images/photos/studios-group.jpg",
-  "tally": { "form": "studios" },
-  "related": ["girls-make", "maker-diploma"],
+  "image": "/images/photos/kids-girl-hot-glue-build.jpg",
+  "tally": {
+    "form": "studios"
+  },
+  "related": [
+    "girls-make",
+    "maker-diploma"
+  ],
   "en": {
     "title": "Learning Studios",
     "short": "Project-based studios for kids in Grades 1–6 in Maadi: coding, electronics and digital fabrication in small groups — every child builds something real.",
@@ -19,7 +24,7 @@
     "seoDescription": "Hands-on studios for kids in Grades 1–6 in Maadi, Cairo: 9 in-person sessions of coding, electronics and digital fabrication in groups of up to 6.",
     "tagline": "We don’t hand kids the answer. We hand them the tools to figure it out.",
     "summary": "In our studios, children don’t follow memorised steps. A child says “I want to build a flood alarm — what do I need to learn to make it happen?” and the studio helps them learn exactly that. Small groups of up to six, real tools and a project every child is proud to show.",
-    "imageAlt": "Kids holding the interactive projects they built, with their facilitators",
+    "imageAlt": "A girl uses a hot glue gun to assemble a cardboard model",
     "duration": "9 in-person sessions · 3–4 hours each",
     "level": "Grades 1–6 · two studios: Grades 1–3 and Grades 4–6",
     "location": "San3a HQ / Fab Lab Egypt, Maadi, Cairo",
@@ -38,12 +43,41 @@
       "Choose and combine the right tools for a challenge — not just learn how to use them",
       "Explain what they built, how it evolved and what they learned at the final showcase"
     ],
-    "skills": ["Problem-solving", "Scratch", "Makey Makey", "micro:bit", "Arduino", "mBlock", "MakeCode", "Circuits & sensors", "TinkerCAD", "3D printing", "Laser cutting", "3D pens", "Cardboard prototyping", "E-textiles", "Creativity", "Presenting with confidence"],
+    "skills": [
+      "Problem-solving",
+      "Scratch",
+      "Makey Makey",
+      "micro:bit",
+      "Arduino",
+      "mBlock",
+      "MakeCode",
+      "Circuits & sensors",
+      "TinkerCAD",
+      "3D printing",
+      "Laser cutting",
+      "3D pens",
+      "Cardboard prototyping",
+      "E-textiles",
+      "Creativity",
+      "Presenting with confidence"
+    ],
     "outcomes": [
-      { "n": "6", "label": "learners at most in each studio, so every child gets the space to create" },
-      { "n": "9", "label": "in-person sessions of 3–4 hours in Maadi" },
-      { "n": "6", "label": "phases, from a first idea to a final showcase" },
-      { "n": "2", "label": "studios: Grades 1–3, and Grades 4–6 (ages 10–12)" }
+      {
+        "n": "6",
+        "label": "learners at most in each studio, so every child gets the space to create"
+      },
+      {
+        "n": "9",
+        "label": "in-person sessions of 3–4 hours in Maadi"
+      },
+      {
+        "n": "6",
+        "label": "phases, from a first idea to a final showcase"
+      },
+      {
+        "n": "2",
+        "label": "studios: Grades 1–3, and Grades 4–6 (ages 10–12)"
+      }
     ],
     "syllabusTitle": "Six phases, from a first idea to a working project",
     "syllabusLead": "Every studio follows the same journey over nine sessions, and each phase ends with a milestone in the child’s own words. Session numbers are for the Grades 1–3 studio; in the Grades 4–6 studio, prototyping and improving run across sessions 3–8 before the showcase in session 9.",
@@ -78,8 +112,8 @@
         "topics": [
           "Circuits with LEDs, buzzers, motors and switches",
           "Makey Makey and Scratch for interactive games and stories",
-          "micro:bit with sensors, coded in MakeCode",
-          "Grades 4–6: Arduino with mBlock — push buttons, ultrasonic sensors, LEDs and servo motors",
+          "micro:bit with sensors",
+          "Grades 4–6: Arduino with mBlock — push buttons, ultrasonic sensors, LEDs and servo motors — and micro:bit with MakeCode",
           "Designing in TinkerCAD and preparing parts for 3D printing and laser cutting",
           "Milestone: “I discovered what works and what doesn’t.”"
         ]
@@ -114,19 +148,37 @@
         "summary": "Children present their working project and the story of how it evolved.",
         "topics": [
           "A showcase where each child demonstrates their project and explains their design choices",
-          "Feedback in a demo circle: “I like… / I wonder… / Have you thought about…?”",
+          "In the Grades 4–6 studio, feedback comes in a demo circle: “I like… / I wonder… / Have you thought about…?”",
           "Milestone: “I can explain what I created, how it evolved and what I learned.”"
         ]
       }
     ],
-    "projectsTitle": "What children build",
+    "projectsTitle": "What children can build",
     "projects": [
-      { "title": "A game you play with your hands", "body": "A Super Mario-style game made with Makey Makey, micro:bit and Scratch — one of the projects from our autumn 2026 Grades 1–3 studio." },
-      { "title": "Socks that help rescue a cat", "body": "Socks with copper-tape circuits that detect a cat’s movement, made for a “rescue a cat owner” mission." },
-      { "title": "A smart house", "body": "A model house that brings together electric circuits and crafting." },
-      { "title": "Warning and rescue inventions", "body": "An alarm that lets people know when there’s a fire, rescue vehicles, shelters and escape-route models — the kind of projects the Grades 1–3 rescue and safety missions lead to." },
-      { "title": "Stories that light up and move", "body": "Interactive games and storytelling projects: dioramas, stop-motion videos and an e-textile puppet theatre." },
-      { "title": "Inventions for extreme worlds", "body": "In the Grades 4–6 studio: smart underwater explorers, disaster-rescue systems, warehouse automation, smart transport and space exploration — built with Arduino, micro:bit, and laser-cut and 3D-printed parts." }
+      {
+        "title": "A game you play with your hands",
+        "body": "A Super Mario-style game made with Makey Makey, micro:bit and Scratch — one of the projects from our Grades 1–3 studio."
+      },
+      {
+        "title": "Socks that help a cat owner",
+        "body": "Socks with copper-tape circuits that detect a cat’s movement, made for a “rescue a cat owner” mission."
+      },
+      {
+        "title": "A smart house",
+        "body": "A model house that brings together electric circuits and crafting."
+      },
+      {
+        "title": "Warning and rescue inventions",
+        "body": "An alarm that lets people know when there’s a fire, rescue vehicles, shelters and escape-route models — the kind of projects the Grades 1–3 rescue and safety missions lead to."
+      },
+      {
+        "title": "Stories that light up and move",
+        "body": "Interactive games and storytelling projects in the Grades 1–3 studio — for example a diorama, a stop-motion video or an e-textile puppet theatre."
+      },
+      {
+        "title": "Inventions for extreme worlds",
+        "body": "Project directions in the Grades 4–6 studio include smart underwater explorers, disaster-rescue systems, warehouse automation, smart transport and space exploration — built with Arduino, micro:bit, and laser-cut and 3D-printed parts."
+      }
     ],
     "whoTitle": "Who the studios are for",
     "whoFor": [
@@ -134,7 +186,7 @@
       "Grades 1–3: first projects with circuits, Makey Makey, Scratch, micro:bit, crafts and 3D pens",
       "Grades 4–6 (ages 10–12): the Inventing with Electronics Studio, with Arduino, micro:bit, CAD, laser cutting and 3D printing",
       "Kids whose heads are full of “How does this work?” and “What happens if we try this?”",
-      "Families who can join weekend sessions in person in Maadi"
+      "Families who can bring their child to weekend sessions in person in Maadi"
     ],
     "requirements": [
       "No experience needed — studios start from zero",
@@ -143,39 +195,92 @@
     ],
     "fees": {
       "title": "Fees & booking",
-      "body": "After you register, our team contacts you within hours to recommend the right studio for your child and share the schedule and fees for the next round.",
+      "body": "A down payment reserves your child’s seat. Places go first come, first served, and once a studio’s six places are taken, families join a waitlist.",
       "items": [
         "Small groups of up to 6 children per studio",
         "9 in-person sessions of 3–4 hours at San3a HQ / Fab Lab Egypt in Maadi",
         "Children build with the studio’s tools and machines — from circuits and micro:bit to 3D printers and laser cutters",
         "A final showcase where your child presents their project",
-        "Places are limited: a down payment reserves your child’s seat — first come, first served, then a waitlist",
         "Installment plans have been available — ask our team on your call"
       ]
     },
     "applyTitle": "Book a place for your child",
     "applyLead": "Leave your details in the short form. Our team will contact you within hours to recommend the right studio and share the schedule and fees.",
     "applySteps": [
-      { "title": "Register", "body": "Leave your details in the short form below. No experience is needed." },
-      { "title": "Talk to our team", "body": "We contact you within hours to recommend the right studio for your child’s grade and interests, and share the schedule and fees." },
-      { "title": "Reserve the seat", "body": "Each studio has up to six places. A down payment reserves your child’s seat — first come, first served, then a waitlist." },
-      { "title": "Start making", "body": "Your child joins a small group in Maadi for nine sessions, ending with a showcase of the project they built." }
+      {
+        "title": "Register",
+        "body": "Leave your details in the short form on this page. No experience is needed."
+      },
+      {
+        "title": "Talk to our team",
+        "body": "We contact you within hours to recommend the right studio for your child’s grade and interests, and share the schedule and fees."
+      },
+      {
+        "title": "Reserve the seat",
+        "body": "Each studio has up to six places. A down payment reserves your child’s seat — first come, first served, then a waitlist."
+      },
+      {
+        "title": "Start making",
+        "body": "Your child joins a small group in Maadi for nine sessions, ending with a showcase of the project they built."
+      }
     ],
     "faq": [
-      { "q": "What’s the difference between a studio and a course?", "a": "In a course, everyone follows the same predefined steps to build the same project, and success means “I learned how.” In a studio, each child chooses a challenge and follows their own path, with a facilitator as their coach — and success means “I built something that works.” Children don’t just learn how to use tools; they learn to choose and combine them to solve a real challenge." },
-      { "q": "What ages are the studios for?", "a": "Grades 1 to 6, in two studios: one for Grades 1–3, and the Inventing with Electronics Studio for Grades 4–6 (ages 10–12). Our team recommends the right one for your child." },
-      { "q": "Does my child need experience?", "a": "No. Studios start from zero, and each child learns the skills their own project needs." },
-      { "q": "How many children are in a studio?", "a": "Up to six, so every child gets attention and the space to create." },
-      { "q": "How long is a studio, and when does it meet?", "a": "Nine in-person sessions of 3–4 hours each, on weekends. Our autumn 2026 studios met on Saturdays; our team confirms the day and time of the next round when you register." },
-      { "q": "Where do the studios take place?", "a": "In person at San3a HQ / Fab Lab Egypt, Villa 35, 100 St., Maadi, Cairo — the makerspace where our learners use 3D printers, laser cutters and the electronics bench. Studios are not offered online." },
-      { "q": "What will my child build with?", "a": "In the Grades 1–3 studio: LEDs, buzzers, motors and switches, Makey Makey with Scratch, micro:bit with sensors, conductive materials, cardboard and crafts, TinkerCAD and 3D pens. In the Grades 4–6 studio: Arduino with mBlock, micro:bit with MakeCode, TinkerCAD and Inkscape for 3D printing and laser cutting, and cardboard prototyping." },
-      { "q": "Who teaches the studios?", "a": "Our facilitators work as coaches. They sit beside the children, ask good questions and help them figure things out — instead of lecturing or solving the task for them." },
-      { "q": "Is it safe for young children to use the machines?", "a": "Safety comes first. Children only use a machine after a safety orientation from our team, machines are never left unattended, protective equipment is used, and at least two adults from our team are always present with the children." },
-      { "q": "How will I know what my child is learning?", "a": "Parents receive photos of their child’s work during the studio, and every studio ends with a showcase where your child presents what they built and how it evolved." },
-      { "q": "How much does a studio cost?", "a": "Our team shares the current fees on your call after you register. A down payment reserves your child’s seat, and installment plans have been available — ask us about the next round." },
-      { "q": "Can we visit before booking?", "a": "From time to time we host free demo days and lab tours where children try hands-on stations and parents meet our team. Ask us about the next one when we contact you." },
-      { "q": "Will photos of my child be shared publicly?", "a": "We ask parents or guardians for their consent before using photos or videos of children." },
-      { "q": "Are there Summer Studios?", "a": "Summer Studios are planned for summer 2027. Register through the form, tell our team you’re interested in summer, and we’ll let you know when places open." }
+      {
+        "q": "What’s the difference between a studio and a course?",
+        "a": "In a course, everyone follows the same predefined steps to build the same project, and success means “I learned how.” In a studio, each child chooses a challenge and follows their own path, with a facilitator as their coach — and success means “I built something that works.” Children don’t just learn how to use tools; they learn to choose and combine them to solve a real challenge."
+      },
+      {
+        "q": "What ages are the studios for?",
+        "a": "Grades 1 to 6, in two studios: one for Grades 1–3, and the Inventing with Electronics Studio for Grades 4–6 (ages 10–12). Our team recommends the right one for your child."
+      },
+      {
+        "q": "Does my child need experience?",
+        "a": "No. Studios start from zero, and each child learns the skills their own project needs."
+      },
+      {
+        "q": "How many children are in a studio?",
+        "a": "Up to six, so every child gets attention and the space to create."
+      },
+      {
+        "q": "How long is a studio, and when does it meet?",
+        "a": "Nine in-person sessions of 3–4 hours each, on weekends. Our autumn 2026 studios met on Saturdays; our team confirms the day and time of the next round when you register."
+      },
+      {
+        "q": "Where do the studios take place?",
+        "a": "In person at San3a HQ / Fab Lab Egypt, Villa 35, 100 St., Maadi, Cairo — the makerspace where our learners use 3D printers, laser cutters and the electronics bench. Studios are not offered online."
+      },
+      {
+        "q": "What will my child build with?",
+        "a": "In the Grades 1–3 studio: LEDs, buzzers, motors and switches, Makey Makey with Scratch, micro:bit with sensors, conductive materials, cardboard and crafts, TinkerCAD and 3D pens. In the Grades 4–6 studio: Arduino with mBlock, micro:bit with MakeCode, TinkerCAD and Inkscape for 3D printing and laser cutting, and cardboard prototyping."
+      },
+      {
+        "q": "Who teaches the studios?",
+        "a": "Our facilitators work as coaches. They sit beside the children, ask good questions and help them figure things out — instead of lecturing or solving the task for them."
+      },
+      {
+        "q": "Is it safe for young children to use the machines?",
+        "a": "Safety comes first. Children only use a machine after a safety orientation from our team, machines are never left unattended, protective equipment is used, and at least two authorised adults are always present with the children."
+      },
+      {
+        "q": "How will I know what my child is learning?",
+        "a": "Parents receive photos of their child’s work during the studio, and every studio ends with a showcase where your child presents what they built and how it evolved."
+      },
+      {
+        "q": "How much does a studio cost?",
+        "a": "Our team shares the current fees on your call after you register. A down payment reserves your child’s seat, and installment plans have been available — ask us about the next round."
+      },
+      {
+        "q": "Can we visit before booking?",
+        "a": "From time to time we host free demo days and lab tours where children try hands-on stations and parents meet our team. Ask us about the next one when we contact you."
+      },
+      {
+        "q": "Will photos of my child be shared publicly?",
+        "a": "We ask parents or guardians for their consent before using photos or videos of children."
+      },
+      {
+        "q": "Are there Summer Studios?",
+        "a": "Summer Studios are planned for summer 2027. Register through the form, tell our team you’re interested in summer, and we’ll let you know when places open."
+      }
     ]
   },
   "ar": {
@@ -185,15 +290,15 @@
     "seoDescription": "ستوديوهات عملية للأطفال من أولى لستة ابتدائي في المعادي: ٩ سيشنز حضوري في البرمجة والإلكترونيات والتصنيع الرقمي، في مجموعات لحد ٦ أطفال.",
     "tagline": "إحنا مش بندّي الطفل الإجابة. بندّيله الأدوات اللي يوصل بيها لوحده.",
     "summary": "في ستوديوهاتنا الأطفال مش بيمشوا على خطوات محفوظة. الطفل بيقول «عايز أعمل جهاز إنذار للفيضان — محتاج أتعلم إيه علشان أعمله؟» والستوديو بيساعده يتعلم ده بالظبط. مجموعات صغيرة لحد ٦ أطفال، وأدوات حقيقية، ومشروع كل طفل بيفتخر يعرضه.",
-    "imageAlt": "أطفال ماسكين مشاريعهم التفاعلية مع الميسّرين",
+    "imageAlt": "طفلة تستخدم مسدس الغراء الساخن لتجميع نموذج من الكرتون",
     "duration": "٩ سيشنز حضوري · من ٣ لـ ٤ ساعات للسيشن",
-    "level": "من أولى لستة ابتدائي · ستوديو لأولى–تالتة وستوديو لرابعة–ستة",
+    "level": "من أولى لستة ابتدائي · ستوديوهين: أولى لتالتة، ورابعة لستة",
     "location": "مقر صنعة / فاب لاب إيچيبت، المعادي، القاهرة",
     "schedule": "سيشنز حضوري في الويك إند بالمعادي. بنأكد يوم وميعاد كل دورة لما تسجّل (ستوديوهات خريف ٢٠٢٦ كانت أيام السبت).",
     "priceNote": "فريقنا بيبلّغك بالرسوم والمواعيد والستوديو المناسب لطفلك في مكالمة بعد التسجيل.",
     "ctaLabel": "احجز مكان لطفلك",
     "overviewTitle": "النجاح هو إن طفل يقول «أنا بنيت حاجة بتشتغل».",
-    "overview": "<p>أغلب كورسات التكنولوجيا للأطفال ماشية زي الوصفة: امشي على الخطوات من ١ لـ ١٠، وفي الآخر كل الأطفال يروّحوا بنفس المشروع بالظبط. الستوديو بيشتغل بالعكس: كل طفل بيختار تحدي يهمّه، ويتعلّم اللي محتاجه علشان يحلّه، ويبني مشروعه هو اللي بيشتغل — فكل طفل بيمشي في طريق مختلف.</p><p>الميسّرين عندنا مش بيقفوا قدام السبورة يشرحوا. بيقعدوا جنب الأطفال كمدرّبين، يسألوهم الأسئلة الصح ويتعلموا معاهم. كل ستوديو مجموعة صغيرة لحد ٦ أطفال، بتتقابل حضوري في مقر صنعة / فاب لاب إيچيبت في المعادي على مدار ٩ سيشنز، بأدوات حقيقية: دوائر وحساسات، وmicro:bit وArduino، وطابعات ثلاثية الأبعاد وماكينات قص بالليزر.</p><p>عندنا ستوديوهين. في ستوديو أولى لتالتة ابتدائي، الأطفال بيخوضوا مهمات إنقاذ وأمان بالدوائر الكهربية وMakey Makey وScratch وmicro:bit والكرتون والأشغال اليدوية وأقلام الـ3D. وفي ستوديو الابتكار بالإلكترونيات لرابعة لستة ابتدائي (من ١٠ لـ ١٢ سنة)، كل طفل بيختار عالم يخترع له — تحت المية، أو منطقة كوارث، أو مصنع، أو محطة فضاء — ويبني بـArduino وmicro:bit والتصميم بالكمبيوتر (CAD) والقص بالليزر والطباعة ثلاثية الأبعاد. ومش محتاج خبرة: فريقنا بيرشّح الستوديو المناسب لسنة طفلك الدراسية واهتماماته.</p>",
+    "overview": "<p>أغلب كورسات التكنولوجيا للأطفال ماشية زي الوصفة: امشي على الخطوات من ١ لـ ١٠، وفي الآخر كل الأطفال يروّحوا بنفس المشروع بالظبط. الستوديو بيشتغل بالعكس: كل طفل بيختار تحدي يهمّه، ويتعلّم اللي محتاجه علشان يحلّه، ويبني مشروعه الخاص لحد ما يشتغل — فكل طفل بيمشي في طريق مختلف.</p><p>الميسّرين عندنا مش بيقفوا قدام السبورة يشرحوا. بيقعدوا جنب الأطفال كمدرّبين، يسألوهم الأسئلة الصح ويتعلموا معاهم. كل ستوديو مجموعة صغيرة لحد ٦ أطفال، بتتقابل حضوري في مقر صنعة / فاب لاب إيچيبت في المعادي على مدار ٩ سيشنز، بأدوات حقيقية: دوائر وحساسات، وmicro:bit وArduino، وطابعات ثلاثية الأبعاد وماكينات قص بالليزر.</p><p>عندنا ستوديوهين. في ستوديو أولى لتالتة ابتدائي، الأطفال بيخوضوا مهمات إنقاذ وأمان بالدوائر الكهربية وMakey Makey وScratch وmicro:bit والكرتون والأشغال اليدوية وأقلام الـ3D. وفي ستوديو الابتكار بالإلكترونيات لرابعة لستة ابتدائي (من ١٠ لـ ١٢ سنة)، كل طفل بيختار عالم يخترع له — تحت المية، أو منطقة كوارث، أو مصنع، أو محطة فضاء — ويبني بـArduino وmicro:bit والتصميم بالكمبيوتر (CAD) والقص بالليزر والطباعة ثلاثية الأبعاد. ومش محتاج خبرة: فريقنا بيرشّح الستوديو المناسب لسنة طفلك الدراسية واهتماماته.</p>",
     "learn": [
       "يلاقوا مشكلة أو فكرة تستاهل يشتغلوا عليها — ويحوّلوها لخطة",
       "يبنوا دوائر بسيطة بلمبات LED وبازر وموتورات ومفاتيح وحساسات",
@@ -204,12 +309,41 @@
       "يختاروا الأدوات المناسبة للتحدي ويجمعوا بينها — مش بس يتعلموا يستخدموها",
       "يشرحوا عملوا إيه، ومشروعهم اتطوّر إزاي، واتعلموا إيه، في العرض النهائي"
     ],
-    "skills": ["حل المشكلات", "Scratch", "Makey Makey", "micro:bit", "Arduino", "mBlock", "MakeCode", "الدوائر والحساسات", "TinkerCAD", "الطباعة ثلاثية الأبعاد", "القص بالليزر", "أقلام الـ3D", "النماذج الكرتونية", "E-textiles", "الإبداع", "العرض بثقة"],
+    "skills": [
+      "حل المشكلات",
+      "Scratch",
+      "Makey Makey",
+      "micro:bit",
+      "Arduino",
+      "mBlock",
+      "MakeCode",
+      "الدوائر والحساسات",
+      "TinkerCAD",
+      "الطباعة ثلاثية الأبعاد",
+      "القص بالليزر",
+      "أقلام الـ3D",
+      "النماذج الكرتونية",
+      "الإلكترونيات على القماش (E-textiles)",
+      "الإبداع",
+      "العرض بثقة"
+    ],
     "outcomes": [
-      { "n": "6", "label": "أطفال بالكتير في كل ستوديو، علشان كل طفل ياخد مساحته في الإبداع" },
-      { "n": "9", "label": "سيشنز حضوري من ٣ لـ ٤ ساعات في المعادي" },
-      { "n": "6", "label": "مراحل، من أول فكرة لحد العرض النهائي" },
-      { "n": "2", "label": "ستوديو: أولى لتالتة، ورابعة لستة (من ١٠ لـ ١٢ سنة)" }
+      {
+        "n": "6",
+        "label": "أطفال بالكتير في كل ستوديو، علشان كل طفل ياخد مساحته في الإبداع"
+      },
+      {
+        "n": "9",
+        "label": "سيشنز حضوري من ٣ لـ ٤ ساعات في المعادي"
+      },
+      {
+        "n": "6",
+        "label": "مراحل، من أول فكرة لحد العرض النهائي"
+      },
+      {
+        "n": "2",
+        "label": "ستوديو: أولى لتالتة، ورابعة لستة (من ١٠ لـ ١٢ سنة)"
+      }
     ],
     "syllabusTitle": "٦ مراحل، من أول فكرة لحد مشروع بيشتغل",
     "syllabusLead": "كل ستوديو ماشي على نفس الرحلة على مدار ٩ سيشنز، وكل مرحلة بتخلص بمحطة بكلام الطفل نفسه. أرقام السيشنز هنا لستوديو أولى لتالتة؛ في ستوديو رابعة لستة، عمل النموذج وتطويره بيمتدوا من السيشن ٣ لحد السيشن ٨، وبعدها العرض في السيشن ٩.",
@@ -232,7 +366,7 @@
         "summary": "كل طفل بيقرر هيعمل إيه وليه — والتحدي بيتحوّل لخطة.",
         "topics": [
           "تحديد التحدي اللي مشروعه هيحلّه",
-          "رسم الفكرة وتخطيط هيبني إيه",
+          "رسم الفكرة والتخطيط للي هيبنيه",
           "المحطة: «عارف أنا عايز أعمل إيه وليه.»"
         ]
       },
@@ -244,8 +378,8 @@
         "topics": [
           "دوائر بلمبات LED وبازر وموتورات ومفاتيح",
           "Makey Makey وScratch لألعاب وحكايات تفاعلية",
-          "micro:bit مع الحساسات، والبرمجة بـMakeCode",
-          "رابعة لستة: Arduino مع mBlock — زراير وحساسات موجات فوق صوتية ولمبات LED وموتورات سيرفو",
+          "micro:bit مع الحساسات",
+          "رابعة لستة: Arduino مع mBlock — زراير وحساسات موجات فوق صوتية ولمبات LED وموتورات سيرفو — وmicro:bit مع MakeCode",
           "التصميم على TinkerCAD وتجهيز القطع للطباعة ثلاثية الأبعاد والقص بالليزر",
           "المحطة: «اكتشفت إيه اللي بيشتغل وإيه اللي لأ.»"
         ]
@@ -280,19 +414,37 @@
         "summary": "الأطفال بيعرضوا مشروعهم الشغّال وحكاية تطوّره.",
         "topics": [
           "عرض نهائي كل طفل بيشغّل فيه مشروعه ويشرح قرارات التصميم بتاعته",
-          "آراء وملاحظات في دايرة العرض: «عجبني… / بسأل نفسي… / فكّرت في…؟»",
+          "في ستوديو رابعة لستة، الآراء والملاحظات بتبقى في دايرة العرض: «عجبني… / بسأل نفسي… / فكّرت في…؟»",
           "المحطة: «أقدر أشرح عملت إيه، واتطوّر إزاي، واتعلمت إيه.»"
         ]
       }
     ],
-    "projectsTitle": "الأطفال بيبنوا إيه",
+    "projectsTitle": "الأطفال ممكن يبنوا إيه",
     "projects": [
-      { "title": "لعبة بتلعبها بإيدك", "body": "لعبة على طريقة سوبر ماريو معمولة بـMakey Makey وmicro:bit وScratch — من مشاريع ستوديو أولى لتالتة في خريف ٢٠٢٦." },
-      { "title": "شرابات بتنقذ قطة", "body": "شرابات فيها دوائر من شريط النحاس بتحس بحركة القطة، اتعملت لمهمة «إنقاذ صاحب قطة»." },
-      { "title": "بيت ذكي", "body": "ماكيت بيت بيجمع بين الدوائر الكهربية والأشغال اليدوية." },
-      { "title": "اختراعات للتحذير والإنقاذ", "body": "جهاز إنذار بيبلّغ الناس لو فيه حريقة، وعربيات إنقاذ، ومخابئ، ونماذج لطرق الهروب — نوع المشاريع اللي بتطلع من مهمات الإنقاذ والأمان في ستوديو أولى لتالتة." },
-      { "title": "حكايات بتنوّر وبتتحرك", "body": "ألعاب وحكايات تفاعلية: ماكيتات (ديوراما)، وفيديوهات ستوب موشن، ومسرح عرايس بدوائر مخيّطة في القماش (E-textiles)." },
-      { "title": "اختراعات لعوالم صعبة", "body": "في ستوديو رابعة لستة: مستكشفات ذكية تحت المية، وأنظمة إنقاذ في الكوارث، وأتمتة المخازن، ومواصلات ذكية، واستكشاف الفضاء — مبنية بـArduino وmicro:bit وقطع مقصوصة بالليزر ومطبوعة 3D." }
+      {
+        "title": "لعبة بتلعبها بإيدك",
+        "body": "لعبة على طريقة سوبر ماريو معمولة بـMakey Makey وmicro:bit وScratch — من مشاريع ستوديو أولى لتالتة."
+      },
+      {
+        "title": "شرابات بتساعد صاحب قطة",
+        "body": "شرابات فيها دوائر من شريط النحاس بتحس بحركة القطة، اتعملت لمهمة «إنقاذ صاحب قطة»."
+      },
+      {
+        "title": "بيت ذكي",
+        "body": "ماكيت بيت بيجمع بين الدوائر الكهربية والأشغال اليدوية."
+      },
+      {
+        "title": "اختراعات للتحذير والإنقاذ",
+        "body": "جهاز إنذار بيبلّغ الناس لو فيه حريقة، وعربيات إنقاذ، ومخابئ، ونماذج لطرق الهروب — نوع المشاريع اللي بتطلع من مهمات الإنقاذ والأمان في ستوديو أولى لتالتة."
+      },
+      {
+        "title": "حكايات بتنوّر وبتتحرك",
+        "body": "ألعاب وحكايات تفاعلية في ستوديو أولى لتالتة — زي ماكيت (ديوراما)، أو فيديو ستوب موشن، أو مسرح عرايس بدوائر مخيّطة في القماش (E-textiles)."
+      },
+      {
+        "title": "اختراعات لعوالم صعبة",
+        "body": "من اتجاهات المشاريع في ستوديو رابعة لستة: مستكشفات ذكية تحت المية، وأنظمة إنقاذ في الكوارث، وأتمتة المخازن، ومواصلات ذكية، واستكشاف الفضاء — مبنية بـArduino وmicro:bit وقطع مقصوصة بالليزر ومطبوعة 3D."
+      }
     ],
     "whoTitle": "الستوديوهات مناسبة لمين",
     "whoFor": [
@@ -300,7 +452,7 @@
       "أولى لتالتة: أول مشاريع بالدوائر وMakey Makey وScratch وmicro:bit والأشغال اليدوية وأقلام الـ3D",
       "رابعة لستة (من ١٠ لـ ١٢ سنة): ستوديو الابتكار بالإلكترونيات، بـArduino وmicro:bit والـCAD والقص بالليزر والطباعة ثلاثية الأبعاد",
       "الأطفال اللي دماغهم شغّالة طول الوقت بأسئلة زي «طب ده بيشتغل إزاي؟» و«طب لو عملنا كذا إيه اللي هيحصل؟»",
-      "العائلات اللي تقدر تحضر سيشنز الويك إند حضوري في المعادي"
+      "العائلات اللي تقدر تجيب طفلها لسيشنز الويك إند حضوري في المعادي"
     ],
     "requirements": [
       "مش محتاج خبرة — الستوديوهات بتبدأ من الصفر",
@@ -309,39 +461,93 @@
     ],
     "fees": {
       "title": "الرسوم والحجز",
-      "body": "بعد ما تسجّل، فريقنا بيتواصل معاك خلال ساعات علشان يرشّح الستوديو المناسب لطفلك ويبلّغك بمواعيد ورسوم الدورة الجاية.",
+      "body": "المقدّم بيحجز مكان طفلك. الأولوية لمين يأكّد الأول، ولما الـ٦ أماكن في الستوديو يتملوا، العائلات بتدخل قائمة انتظار.",
       "items": [
         "مجموعات صغيرة لحد ٦ أطفال في كل ستوديو",
         "٩ سيشنز حضوري من ٣ لـ ٤ ساعات في مقر صنعة / فاب لاب إيچيبت بالمعادي",
         "الأطفال بيبنوا بأدوات الستوديو وماكيناته — من الدوائر والـmicro:bit لحد الطابعات ثلاثية الأبعاد وماكينات الليزر",
         "عرض نهائي طفلك بيقدّم فيه مشروعه",
-        "الأماكن محدودة: المقدّم بيحجز مكان طفلك — الأولوية لمين يأكّد الأول، وبعدها قائمة انتظار",
         "كان فيه إمكانية للتقسيط — اسأل فريقنا في المكالمة"
       ]
     },
     "applyTitle": "احجز مكان لطفلك",
     "applyLead": "سيب بياناتك في الاستمارة القصيرة، وفريقنا هيتواصل معاك خلال ساعات علشان يرشّح الستوديو المناسب ويبلّغك بالمواعيد والرسوم.",
     "applySteps": [
-      { "title": "سجّل", "body": "سيب بياناتك في الاستمارة القصيرة اللي تحت. مش محتاج خبرة." },
-      { "title": "اتكلم مع فريقنا", "body": "هنتواصل معاك خلال ساعات علشان نرشّح الستوديو المناسب لسنة طفلك الدراسية واهتماماته، ونبلّغك بالمواعيد والرسوم." },
-      { "title": "احجز المكان", "body": "كل ستوديو فيه لحد ٦ أماكن. المقدّم بيحجز مكان طفلك — الأولوية لمين يأكّد الأول، وبعدها قائمة انتظار." },
-      { "title": "يلا نبني", "body": "طفلك بينضم لمجموعة صغيرة في المعادي لمدة ٩ سيشنز، وفي الآخر بيعرض المشروع اللي بناه." }
+      {
+        "title": "سجّل",
+        "body": "سيب بياناتك في الاستمارة القصيرة اللي في الصفحة دي. مش محتاج خبرة."
+      },
+      {
+        "title": "اتكلم مع فريقنا",
+        "body": "هنتواصل معاك خلال ساعات علشان نرشّح الستوديو المناسب لسنة طفلك الدراسية واهتماماته، ونبلّغك بالمواعيد والرسوم."
+      },
+      {
+        "title": "احجز المكان",
+        "body": "كل ستوديو فيه لحد ٦ أماكن. المقدّم بيحجز مكان طفلك — الأولوية لمين يأكّد الأول، وبعدها قائمة انتظار."
+      },
+      {
+        "title": "يلا نبني",
+        "body": "طفلك بينضم لمجموعة صغيرة في المعادي لمدة ٩ سيشنز، وفي الآخر بيعرض المشروع اللي بناه."
+      }
     ],
     "faq": [
-      { "q": "إيه الفرق بين الستوديو والكورس؟", "a": "في الكورس، كل الناس بتمشي على نفس الخطوات المحددة علشان يبنوا نفس المشروع، والنجاح معناه «اتعلمت إزاي». في الستوديو، كل طفل بيختار تحدي ويمشي في طريقه هو، والميسّر معاه كمدرّب — والنجاح معناه «بنيت حاجة بتشتغل». الأطفال مش بس بيتعلموا يستخدموا الأدوات؛ بيتعلموا يختاروها ويجمعوا بينها علشان يحلّوا تحدي حقيقي." },
-      { "q": "الستوديوهات لأي سن؟", "a": "من أولى لستة ابتدائي، في ستوديوهين: واحد لأولى لتالتة، وستوديو الابتكار بالإلكترونيات لرابعة لستة (من ١٠ لـ ١٢ سنة). فريقنا بيرشّحلك المناسب لطفلك." },
-      { "q": "طفلي محتاج خبرة؟", "a": "لأ. الستوديوهات بتبدأ من الصفر، وكل طفل بيتعلّم المهارات اللي مشروعه هو محتاجها." },
-      { "q": "عدد الأطفال في الستوديو كام؟", "a": "لحد ٦ أطفال، علشان كل طفل ياخد اهتمام ومساحة للإبداع." },
-      { "q": "الستوديو مدته قد إيه وبيتقابل إمتى؟", "a": "٩ سيشنز حضوري، كل سيشن من ٣ لـ ٤ ساعات، في الويك إند. ستوديوهات خريف ٢٠٢٦ كانت أيام السبت، وفريقنا بيأكد يوم وميعاد الدورة الجاية لما تسجّل." },
-      { "q": "الستوديوهات فين؟", "a": "حضوري في مقر صنعة / فاب لاب إيچيبت، فيلا ٣٥، شارع ١٠٠، المعادي، القاهرة — مساحة التصنيع اللي متعلمينا بيستخدموا فيها الطابعات ثلاثية الأبعاد وماكينات الليزر وبنش الإلكترونيات. الستوديوهات مش متاحة أونلاين." },
-      { "q": "طفلي هيبني بإيه؟", "a": "في ستوديو أولى لتالتة: لمبات LED وبازر وموتورات ومفاتيح، وMakey Makey مع Scratch، وmicro:bit مع الحساسات، وخامات موصّلة للكهربا، وكرتون وأشغال يدوية، وTinkerCAD وأقلام الـ3D. وفي ستوديو رابعة لستة: Arduino مع mBlock، وmicro:bit مع MakeCode، وTinkerCAD وInkscape للطباعة ثلاثية الأبعاد والقص بالليزر، ونماذج من الكرتون." },
-      { "q": "مين اللي بيدرّس في الستوديوهات؟", "a": "الميسّرين عندنا بيشتغلوا كمدرّبين: بيقعدوا جنب الأطفال، ويسألوهم الأسئلة الصح، ويساعدوهم يوصلوا للحل بنفسهم — من غير محاضرات ومن غير ما يحلّوا المهمة بدالهم." },
-      { "q": "استخدام الماكينات آمن للأطفال الصغيرين؟", "a": "الأمان أولًا. الطفل مش بيستخدم أي ماكينة غير بعد توجيه أمان من فريقنا، والماكينات عمرها ما بتتساب من غير متابعة، وبنستخدم أدوات الحماية، ودايمًا فيه على الأقل اتنين كبار من فريقنا موجودين مع الأطفال." },
-      { "q": "هعرف إزاي طفلي بيتعلم إيه؟", "a": "الأهل بيوصلهم صور لشغل أطفالهم خلال الستوديو، وكل ستوديو بيخلص بعرض نهائي طفلك بيقدّم فيه اللي بناه وإزاي اتطوّر." },
-      { "q": "الستوديو بكام؟", "a": "فريقنا بيبلّغك بالرسوم الحالية في المكالمة بعد التسجيل. المقدّم بيحجز مكان طفلك، وكان فيه إمكانية للتقسيط — اسألنا عن الدورة الجاية." },
-      { "q": "ينفع نزور قبل ما نحجز؟", "a": "من وقت للتاني بنعمل أيام تجريبية وجولات في المعمل ببلاش، الأطفال بيجرّبوا فيها أنشطة عملية والأهل بيقابلوا فريقنا. اسألنا عن المرة الجاية لما نتواصل معاك." },
-      { "q": "صور طفلي هتتنشر؟", "a": "بنطلب موافقة ولي الأمر قبل ما نستخدم أي صور أو فيديوهات للأطفال." },
-      { "q": "فيه ستوديوهات صيفية؟", "a": "الستوديوهات الصيفية مخطط لها في صيف ٢٠٢٧. سجّل من الاستمارة وقول لفريقنا إنك مهتم بالصيف، وهنبلّغك أول ما الأماكن تفتح." }
+      {
+        "q": "إيه الفرق بين الستوديو والكورس؟",
+        "a": "في الكورس، كل الناس بتمشي على نفس الخطوات المحددة علشان يبنوا نفس المشروع، والنجاح معناه «اتعلمت إزاي». في الستوديو، كل طفل بيختار تحدي ويمشي في طريقه هو، والميسّر معاه كمدرّب — والنجاح معناه «بنيت حاجة بتشتغل». الأطفال مش بس بيتعلموا يستخدموا الأدوات؛ بيتعلموا يختاروها ويجمعوا بينها علشان يحلّوا تحدي حقيقي."
+      },
+      {
+        "q": "الستوديوهات لأي سن؟",
+        "a": "من أولى لستة ابتدائي، في ستوديوهين: واحد لأولى لتالتة، وستوديو الابتكار بالإلكترونيات لرابعة لستة (من ١٠ لـ ١٢ سنة). فريقنا بيرشّحلك المناسب لطفلك."
+      },
+      {
+        "q": "طفلي محتاج خبرة؟",
+        "a": "لأ. الستوديوهات بتبدأ من الصفر، وكل طفل بيتعلّم المهارات اللي مشروعه هو محتاجها."
+      },
+      {
+        "q": "عدد الأطفال في الستوديو كام؟",
+        "a": "لحد ٦ أطفال، علشان كل طفل ياخد اهتمام ومساحة للإبداع."
+      },
+      {
+        "q": "الستوديو مدته قد إيه وبيتقابل إمتى؟",
+        "a": "٩ سيشنز حضوري، كل سيشن من ٣ لـ ٤ ساعات، في الويك إند. ستوديوهات خريف ٢٠٢٦ كانت أيام السبت، وفريقنا بيأكد يوم وميعاد الدورة الجاية لما تسجّل."
+      },
+      {
+        "q": "الستوديوهات فين؟",
+        "a": "حضوري في مقر صنعة / فاب لاب إيچيبت، فيلا ٣٥، شارع ١٠٠، المعادي، القاهرة — مساحة التصنيع اللي متعلمينا بيستخدموا فيها الطابعات ثلاثية الأبعاد وماكينات الليزر وبنش الإلكترونيات. الستوديوهات مش متاحة أونلاين."
+      },
+      {
+        "q": "طفلي هيبني بإيه؟",
+        "a": "في ستوديو أولى لتالتة: لمبات LED وبازر وموتورات ومفاتيح، وMakey Makey مع Scratch، وmicro:bit مع الحساسات، وخامات موصّلة للكهربا، وكرتون وأشغال يدوية، وTinkerCAD وأقلام الـ3D. وفي ستوديو رابعة لستة: Arduino مع mBlock، وmicro:bit مع MakeCode، وTinkerCAD وInkscape للطباعة ثلاثية الأبعاد والقص بالليزر، ونماذج من الكرتون."
+      },
+      {
+        "q": "مين اللي بيدرّس في الستوديوهات؟",
+        "a": "الميسّرين عندنا بيشتغلوا كمدرّبين: بيقعدوا جنب الأطفال، ويسألوهم الأسئلة الصح، ويساعدوهم يوصلوا للحل بنفسهم — من غير محاضرات ومن غير ما يحلّوا المهمة بدالهم."
+      },
+      {
+        "q": "استخدام الماكينات آمن للأطفال الصغيرين؟",
+        "a": "الأمان أولًا. الطفل مش بيستخدم أي ماكينة غير بعد توجيه أمان من فريقنا، والماكينات عمرها ما بتتساب من غير متابعة، وبنستخدم أدوات الحماية، ودايمًا فيه على الأقل اتنين كبار مسؤولين موجودين مع الأطفال."
+      },
+      {
+        "q": "هعرف إزاي طفلي بيتعلم إيه؟",
+        "a": "الأهل بيوصلهم صور لشغل أطفالهم خلال الستوديو، وكل ستوديو بيخلص بعرض نهائي طفلك بيقدّم فيه اللي بناه وإزاي اتطوّر."
+      },
+      {
+        "q": "الستوديو بكام؟",
+        "a": "فريقنا بيبلّغك بالرسوم الحالية في المكالمة بعد التسجيل. المقدّم بيحجز مكان طفلك، وكان فيه إمكانية للتقسيط — اسألنا عن الدورة الجاية."
+      },
+      {
+        "q": "ينفع نزور قبل ما نحجز؟",
+        "a": "من وقت للتاني بنعمل أيام تجريبية وجولات في المعمل ببلاش، الأطفال بيجرّبوا فيها أنشطة عملية والأهل بيقابلوا فريقنا. اسألنا عن المرة الجاية لما نتواصل معاك."
+      },
+      {
+        "q": "صور طفلي هتتنشر؟",
+        "a": "بنطلب موافقة ولي الأمر قبل ما نستخدم أي صور أو فيديوهات للأطفال."
+      },
+      {
+        "q": "فيه ستوديوهات صيفية؟",
+        "a": "الستوديوهات الصيفية مخطط لها في صيف ٢٠٢٧. سجّل من الاستمارة وقول لفريقنا إنك مهتم بالصيف، وهنبلّغك أول ما الأماكن تفتح."
+      }
     ]
-  }
+  },
+  "imageFocus": "70% 35%"
 }
