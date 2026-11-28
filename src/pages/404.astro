@@ -8,12 +8,27 @@ import { lp } from '../lib/url.js';
     <div class="container center" style="max-width:720px">
       <Shapes variant="cluster" style="font-size:44px;color:var(--red)" />
       <h1 class="display mt-3">404</h1>
-      <p class="lead" style="margin-inline:auto">The page you were looking for has moved or never existed. Let’s get you back to making.</p>
-      <p class="lead" lang="ar" dir="rtl" style="margin-inline:auto;font-family:var(--f-ar)">الصفحة اللي بتدور عليها اتنقلت أو مش موجودة. يلا نرجع للتصنيع.</p>
-      <div class="hero-cta" style="justify-content:center">
-        <a class="btn btn-primary btn-lg" href={lp('en', '/')}>Back to home</a>
-        <a class="btn btn-outline btn-lg" href={lp('ar', '/')} lang="ar">الرئيسية</a>
+      <div data-nf="en">
+        <p class="lead" style="margin-inline:auto">The page you were looking for has moved or never existed. Let’s get you back to making.</p>
+        <div class="hero-cta" style="justify-content:center">
+          <a class="btn btn-primary btn-lg" href={lp('en', '/')}>Back to home</a>
+          <a class="btn btn-outline btn-lg" href={lp('en', '/programs/')}>Explore programs</a>
+        </div>
+      </div>
+      <div data-nf="ar" lang="ar" dir="rtl" hidden>
+        <p class="lead" style="margin-inline:auto;font-family:var(--f-ar)">الصفحة اللي بتدور عليها اتنقلت أو مش موجودة. يلا نرجع للتصنيع.</p>
+        <div class="hero-cta" style="justify-content:center">
+          <a class="btn btn-primary btn-lg" href={lp('ar', '/')}>ارجع للرئيسية</a>
+          <a class="btn btn-outline btn-lg" href={lp('ar', '/programs/')}>استكشف البرامج</a>
+        </div>
       </div>
     </div>
   </section>
+  <script is:inline>
+    (function () {
+      if (!/\/ar(\/|$)/.test(location.pathname)) return;
+      var en = document.querySelector('[data-nf="en"]'), ar = document.querySelector('[data-nf="ar"]');
+      if (en && ar) { en.hidden = true; ar.hidden = false; document.title = 'الصفحة مش موجودة'; }
+    })();
+  </script>
 </Base>

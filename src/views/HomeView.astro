@@ -60,7 +60,7 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
             <div class="acard-media"><img src={url(a.image)} alt="" loading="lazy" width="800" height="500" /></div>
             <div class="acard-bar"></div>
             <div class="acard-body">
-              <div class="acard-label"><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></div>
+              <div class="acard-label">{lang === 'ar' ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
               <p class="mb-0">{a[lang]}</p>
               <p class="progs">{programsFor(a.key).map((p) => (p[lang] || p.en).title).join(' · ')}</p>
               <span class="link-arrow">{L.learn_more} <Icon name="arrow" class="arrow" /></span>

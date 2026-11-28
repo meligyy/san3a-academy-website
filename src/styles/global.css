@@ -334,6 +334,7 @@ html[lang="ar"] .pcard-kicker { letter-spacing: 0; font-size: .85rem; }
 .acard-label { display: flex; align-items: baseline; gap: 10px; }
 .acard-label .ar { font-family: var(--f-ar); font-weight: 700; font-size: 1.5rem; }
 .acard-label .en { font-weight: 800; letter-spacing: .14em; font-size: .8rem; text-transform: uppercase; color: var(--ink-3); }
+.acard-label .en-big { font-family: var(--f-display); font-weight: 800; font-size: 1.3rem; text-transform: uppercase; letter-spacing: .02em; }
 .acard .progs { font-size: .93rem; color: var(--ink-2); margin-top: auto; }
 
 /* ---------- stats band ---------- */
@@ -366,6 +367,7 @@ html[lang="ar"] .live-tag { letter-spacing: 0; font-size: .85rem; }
 .live-strip.on-dark .sep { background: rgba(255,255,255,.2); }
 .live-badge { display: inline-flex; align-items: center; gap: 6px; font-size: .84rem; font-weight: 700; color: #A3171D; }
 .live-badge[hidden] { display: none; }
+.on-dark .live-badge, .page-hero .live-badge { color: #fff; }
 .live-badge .live-dot { width: 8px; height: 8px; }
 .live-badge .live-dot::after { inset: -4px; }
 .live-ticker { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 1rem; }
@@ -550,6 +552,7 @@ html[dir="rtl"] .search input { padding: 0 40px 0 14px; }
 .lockup .lbl { display: flex; flex-direction: column; line-height: 1.05; }
 .lockup .lbl .ar { font-family: var(--f-ar); font-weight: 700; font-size: 1.25rem; }
 .lockup .lbl .en { font-family: "Source Sans 3", system-ui, sans-serif; font-weight: 700; font-size: .7rem; letter-spacing: .12em; }
+.lockup .lbl .en-big { font-family: var(--f-display); font-weight: 800; font-size: 1.05rem; letter-spacing: .08em; }
 
 /* ---------- footer ---------- */
 .site-footer { background: var(--night); color: #E2D0D5; padding-top: 64px; }
@@ -581,3 +584,29 @@ html[lang="ar"] .footer-grid h3 { letter-spacing: 0; font-size: .95rem; }
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.is-in { opacity: 1; transform: none; }
 .no-js .reveal { opacity: 1; transform: none; }
+
+/* ---- Arabic type scale ----
+   Alexandria is much wider and heavier than Montserrat / Arvo at the same size,
+   so Arabic pages use a smaller root size and their own heading scale. */
+html[lang="ar"] { font-size: 15px; }
+html[lang="ar"] body { font-size: 15.5px; line-height: 1.8; }
+html[lang="ar"] .display, html[lang="ar"] h1.display { font-size: clamp(1.8rem, 3.8vw, 3.2rem); font-weight: 700; line-height: 1.35; }
+html[lang="ar"] .h-xl { font-size: clamp(1.5rem, 2.6vw, 2.15rem); font-weight: 700; line-height: 1.4; }
+html[lang="ar"] .h-lg { font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.5; }
+html[lang="ar"] .h-md { font-size: 1.15rem; }
+html[lang="ar"] .h-sm { font-size: 1.02rem; }
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.45; }
+html[lang="ar"] .lead { font-size: clamp(1rem, 1.3vw, 1.1rem); line-height: 1.85; }
+html[lang="ar"] .ph h1 { font-size: clamp(1.7rem, 3.4vw, 2.7rem); font-weight: 700; line-height: 1.35; }
+html[lang="ar"] .ph .tagline { font-size: clamp(1rem, 1.4vw, 1.15rem); font-weight: 600; }
+html[lang="ar"] .title-box .t { font-size: clamp(1.15rem, 1.9vw, 1.5rem); font-weight: 700; }
+html[lang="ar"] .title-box .s { font-size: .95rem; }
+html[lang="ar"] .pcard h3 { font-size: 1.08rem; line-height: 1.5; }
+html[lang="ar"] .module .mt { font-size: 1rem; }
+html[lang="ar"] .prose h2 { font-size: 1.3rem; line-height: 1.5; }
+html[lang="ar"] .prose h3 { font-size: 1.1rem; line-height: 1.5; }
+html[lang="ar"] .btn { font-size: .95rem; font-weight: 600; }
+html[lang="ar"] .btn-lg { font-size: 1rem; }
+html[lang="ar"] .acard-label .ar { font-size: 1.3rem; }
+html[lang="ar"] .lockup .lbl .ar { font-size: 1.1rem; }
+html[lang="ar"] .drawer a { font-size: .98rem; }

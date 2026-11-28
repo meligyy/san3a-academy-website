@@ -87,7 +87,7 @@ const ar = lang === 'ar';
         {A.ecosystem.map((e) => (
           <div class="card card-pad" style={e.self ? 'border-top:5px solid var(--red)' : 'border-top:5px solid var(--night)'}>
             <h3 class="h-md" style="margin-bottom:2px">{e.name}</h3>
-            <p class="muted" lang="ar" style="font-family:var(--f-ar);margin-bottom:10px">{e.ar}</p>
+            {ar && <p class="muted" lang="ar" style="margin-bottom:10px">{e.ar}</p>}
             <p class="mb-0">{ar ? e.dar : e.en}</p>
             {e.url && <a class="link-arrow mt-2" href={e.url} target="_blank" rel="noopener">{e.url.replace('https://', '')} <Icon name="arrow" class="arrow" /></a>}
           </div>

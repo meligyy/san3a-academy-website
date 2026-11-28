@@ -15,7 +15,7 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <img src={url('/images/brand/logo-white.png')} alt="San3a Academy صنعة" width="200" height="112" loading="lazy" />
+      <img src={url('/images/brand/logo-white.png')} alt={lang === 'ar' ? 'صنعة أكاديمي' : 'San3a Academy'} width="200" height="112" loading="lazy" />
       <p>{L.footer_tag}</p>
       <p style="font-size:.9rem;color:#BFA9AF">{L.part_of}</p>
       <div class="socials">

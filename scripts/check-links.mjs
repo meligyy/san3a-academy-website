@@ -1,7 +1,7 @@
 // Checks every internal href/src in dist/ resolves to a built file. Usage: BASE_PATH=/repo npm run build && npm run check:links
 import { readdirSync, readFileSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
-const DIST = resolve('dist');
+const DIST = resolve(process.env.OUT_DIR || 'dist');
 const BASE = (process.env.BASE_PATH || '/').replace(/\/$/, '');
 const files = [];
 (function walk(d) { for (const f of readdirSync(d)) { const p = join(d, f); statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') && files.push(p); } })(DIST);

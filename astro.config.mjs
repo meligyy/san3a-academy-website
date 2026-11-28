@@ -9,6 +9,8 @@ const site = process.env.SITE_ORIGIN || 'https://meligyy.github.io';
 export default defineConfig({
   site,
   base,
+  // OUT_DIR lets a preview build go somewhere other than ./dist (CI uses the default).
+  outDir: process.env.OUT_DIR || './dist',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
   compressHTML: true,
