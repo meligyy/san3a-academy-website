@@ -759,3 +759,9 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 /* live stats older than a few hours: labelled "Updated <date>" and the dot stops pulsing */
 .is-stale .live-dot { animation: none; opacity: .55; }
 .is-stale .live-dot::after { display: none; }
+
+/* Tally forms with their own dark background (white text) are embedded on that background */
+.tally-card--solid { background: var(--form-bg); border-color: transparent; }
+.tally-card--solid iframe { background: var(--form-bg); }
+.tally-card--solid .tally-fallback { color: rgba(255,255,255,.75); }
+.tally-card--solid .tally-fallback a { color: #fff; }
