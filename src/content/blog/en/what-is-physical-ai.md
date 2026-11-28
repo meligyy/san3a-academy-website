@@ -20,7 +20,7 @@ faq:
   - q: "Do I need advanced math or coding to start learning physical AI?"
     a: "No. You can start with basic electronics, simple Arduino-style code and no-code training tools, then add Python and machine learning theory as your projects grow."
   - q: "Where can I learn physical AI in Egypt?"
-    a: "San3a Academy, based at Fab Lab Egypt in Maadi, Cairo, runs a Physical AI Bootcamp that explores tangible AI applications beyond the screen. Like all its courses it is practical and project-based, and registration starts with a short form."
+    a: "San3a Academy, based at Fab Lab Egypt in Maadi, Cairo, runs a Physical AI Bootcamp that explores tangible AI applications beyond the screen. Like all its courses, it is practical and project-based, and registration starts with a short form."
 ---
 
 You've used ChatGPT to draft an email, and maybe you followed a tutorial to train an image classifier in a Python notebook. But the AI you know still lives inside a screen. It can describe a wilting plant in perfect English; it can't notice the soil is dry and switch on the pump. That gap, between AI that talks and AI that acts, is exactly what **physical AI** is about, and it is one of the most exciting places for a student, engineer or maker to start building today.
@@ -49,7 +49,7 @@ Sensors turn the world into numbers. A camera produces pixels, a microphone prod
 
 ### 2. Think
 
-A model interprets the data. Sometimes it's a simple rule: "if the obstacle is closer than 20 cm, stop." In physical AI it's usually a machine learning model trained on examples: "this is a wave gesture", "this is a ripe tomato" or "this sound is a door knock". Training normally happens on a laptop or in the cloud. The trained model is then shrunk and deployed to the device, where it makes predictions, called *inference*, in real time.
+A model interprets the data. Sometimes it's a simple rule: "if the obstacle is closer than 20 cm, stop". In physical AI it's usually a machine learning model trained on examples: "this is a wave gesture", "this is a ripe tomato" or "this sound is a door knock". Training normally happens on a laptop or in the cloud. The trained model is then often shrunk and deployed to the device, where it makes predictions, called *inference*, in real time.
 
 ### 3. Act
 
@@ -98,7 +98,7 @@ Here's a realistic progression. Each step ends with something that works.
 4. **Train your first model without code.** Use Teachable Machine to classify images or sounds in your browser, and learn what classes, samples and confidence scores mean.
 5. **Deploy a tiny model to a microcontroller.** Try a gesture classifier with an IMU or a keyword spotter with a microphone using a TinyML platform.
 6. **Close the loop.** Let the prediction drive an actuator: a gesture moves a servo, a detected object triggers a sorting arm.
-7. **Give it a body and connect it.** Design an enclosure in CAD (our [CAD for beginners guide](../cad-for-beginners-sketch-to-laser-cut/) shows how), 3D-print or laser-cut it, and add Wi-Fi reporting. Our [IoT project ideas for beginners](../iot-project-ideas-beginners/) make great add-ons.
+7. **Give it a body and connect it.** Design an enclosure in CAD (our [CAD for beginners guide](../cad-for-beginners-sketch-to-laser-cut/) shows how), 3D-print or laser-cut it, and add Wi-Fi reporting. For add-on ideas, see our [IoT project ideas for beginners](../iot-project-ideas-beginners/).
 
 ### Mistakes to avoid
 

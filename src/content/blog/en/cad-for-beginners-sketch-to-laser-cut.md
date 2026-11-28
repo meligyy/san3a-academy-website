@@ -14,11 +14,11 @@ related: ["3d-printing-vs-laser-cutting", "engineering-portfolio-that-gets-you-h
 featured: false
 faq:
   - q: "Which CAD software should a complete beginner start with?"
-    a: "Start with a free, browser-based block modeller such as TinkerCAD for 3D, and a free vector editor such as Inkscape for laser-cutting files. Move to a parametric tool such as Fusion when you want designs you can resize by changing a few numbers."
+    a: "Start with a free, browser-based block modeller such as TinkerCAD for 3D, and a free vector editor such as Inkscape for laser-cutting files. Move to a parametric tool such as Autodesk Fusion when you want designs you can resize by changing a few numbers."
   - q: "Do I need to be good at drawing or maths to learn CAD?"
     a: "No. If you can use a ruler and do basic arithmetic, you can learn CAD. The key skill is thinking in measurements, not drawing beautifully."
   - q: "What is kerf in laser cutting?"
-    a: "Kerf is the width of material the laser burns away as it cuts, usually a fraction of a millimetre depending on the machine, settings and material. It makes slots slightly wider than drawn, so you compensate by cutting a quick test piece before your real parts."
+    a: "Kerf is the width of material the laser burns away as it cuts, usually a fraction of a millimetre depending on the machine, settings and material. It makes slots slightly wider than drawn, so cut a quick test piece first and adjust your slot widths to match before cutting your real parts."
   - q: "Do I need experience to join San3a Academy's CAD & Digital Fabrication course?"
     a: "Most San3a Academy courses need no prior experience, and all of them are 100% practical and project-based. Fill in the short registration form and our team will follow up on WhatsApp with dates, fees and details."
 ---
@@ -31,7 +31,7 @@ This guide to **CAD for beginners** closes that gap: 2D vs 3D CAD, which free to
 
 CAD stands for computer-aided design: drawing objects on a computer with exact dimensions instead of approximate pencil lines. That precision is the point. A laser cutter or 3D printer does exactly what your file says, so the file has to be right.
 
-Learning CAD gives you three superpowers:
+Learning CAD gives you three practical advantages:
 
 - **Precision.** A slot is 3.0 mm wide because you typed 3.0, not because your hand was steady.
 - **Repeatability.** Cut one part or fifty; every copy is identical.
@@ -62,7 +62,7 @@ The skills overlap: in parametric CAD, most 3D models start life as 2D sketches.
 You don't need expensive software. If you want to learn 3D design and prepare laser files, three types of tool cover almost everything:
 
 1. **A browser-based block modeller, such as TinkerCAD.** You build objects by combining simple shapes (boxes, cylinders and "holes") with drag and drop. It's free, runs in a web browser and is a classroom favourite, because you can make something printable in your first hour. It exports STL files for 3D printing and flat outlines for laser cutting.
-2. **A parametric CAD tool, such as Fusion.** You draw dimensioned sketches, turn them into solids, and can make any dimension a named parameter: set `thickness = 3 mm` once, and every slot updates when your material changes. It's steeper to learn, but it's the kind of tool used in professional product design. Fusion offers a free personal-use licence with some limits; check the current terms before you start.
+2. **A parametric CAD tool, such as Autodesk Fusion.** You draw dimensioned sketches, turn them into solids, and can make any dimension a named parameter: set `thickness = 3 mm` once, and every slot updates when your material changes. It's steeper to learn, but it's the kind of tool used in professional product design. Fusion offers a free personal-use licence with some limits; check the current terms before you start.
 3. **A 2D vector editor, such as Inkscape.** This free, open-source vector drawing program is great for preparing laser-cutting files: precise shapes, text converted to outlines, and SVG or DXF export.
 
 A sensible path: make your first object quickly with a block modeller or vector editor, then move to parametric CAD when you want designs you can resize and reuse. Online box generators exist too, but drawing your first stand yourself teaches you far more.
@@ -101,7 +101,7 @@ Before your real parts, cut a small "comb": a strip of slots that grow in small 
 
 ### More fabrication tips
 
-- **Choose the right fit.** Use a press fit (slightly tight) for joints that should stay put, and a clearance fit (slightly loose) for parts that must slide, like the phone lip.
+- **Choose the right fit.** Use a press fit (slightly tight) for joints that should stay put, and a clearance fit (slightly loose) wherever something must slide in and out easily, like your phone in the lip.
 - **Keep features chunky.** Very thin bridges and tiny holes can burn through or snap.
 - **Nest your parts.** Place parts close together, sharing straight edges where possible, to save material and time.
 - **Check what's safe to cut.** Some plastics, especially PVC, release harmful fumes when laser-cut. Always ask before cutting an unfamiliar material.
