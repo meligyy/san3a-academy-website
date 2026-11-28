@@ -149,7 +149,7 @@ You don't need a huge kit. For almost every project on this list, start with:
 
 ## Build Real IoT Projects at San3a Academy
 
-Lists like this help you choose. Building with guidance, real tools and other makers around you is how you actually finish. San3a Academy is the education arm of San3a Tech, based at Fab Lab Egypt in Maadi, where learners work at an electronics bench and give their devices a real body with laser cutters and 3D printers. We teach Arduino, ESP32 and micro:bit, and every course is 100% practical and project-based.
+Lists like this help you choose. Building with guidance, real tools and other makers around you is how you actually finish. San3a Academy, the education arm of San3a Tech, is based at Fab Lab Egypt in Maadi, where learners work at an electronics bench and give their devices a real body with laser cutters and 3D printers. We teach Arduino, ESP32 and micro:bit, and every course is 100% practical and project-based.
 
 If you're searching for an IoT course in Cairo, start here:
 

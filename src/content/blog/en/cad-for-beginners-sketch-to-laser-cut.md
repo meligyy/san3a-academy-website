@@ -6,7 +6,7 @@ date: "2026-10-27"
 updated: "2026-11-26"
 category: "fabrication"
 cover: "/images/blog/cad-for-beginners-sketch-to-laser-cut.jpg"
-coverAlt: "A learner at Fab Lab Egypt in Maadi holding a pencil sketch of a phone stand beside a laptop showing the same design in CAD, with freshly laser-cut plywood parts on the workbench"
+coverAlt: "A laser-cut wooden model town with houses, trees and a windmill, set in a cardboard tray and wired to a micro:bit board with crocodile clips"
 keywords: ["CAD for beginners", "learn 3D design", "laser cutting design", "CAD course Cairo", "2D vs 3D CAD", "laser cutting kerf", "free CAD software for beginners"]
 author: "San3a Academy Education Team"
 program: "cad-digital-fabrication"
@@ -14,13 +14,13 @@ related: ["3d-printing-vs-laser-cutting", "engineering-portfolio-that-gets-you-h
 featured: false
 faq:
   - q: "Which CAD software should a complete beginner start with?"
-    a: "Start with a free, browser-based block modeler such as TinkerCAD for 3D, and a free vector editor such as Inkscape for laser-cutting files. Move to a parametric tool such as Fusion when you want designs you can resize by changing a few numbers."
-  - q: "Do I need to be good at drawing or math to learn CAD?"
+    a: "Start with a free, browser-based block modeller such as TinkerCAD for 3D, and a free vector editor such as Inkscape for laser-cutting files. Move to a parametric tool such as Fusion when you want designs you can resize by changing a few numbers."
+  - q: "Do I need to be good at drawing or maths to learn CAD?"
     a: "No. If you can use a ruler and do basic arithmetic, you can learn CAD. The key skill is thinking in measurements, not drawing beautifully."
   - q: "What is kerf in laser cutting?"
     a: "Kerf is the width of material the laser burns away as it cuts, usually a fraction of a millimetre depending on the machine, settings and material. It makes slots slightly wider than drawn, so you compensate by cutting a quick test piece before your real parts."
   - q: "Do I need experience to join San3a Academy's CAD & Digital Fabrication course?"
-    a: "All San3a Academy courses are 100% practical and project-based, and most need no prior experience. Fill in the short registration form and our team will follow up on WhatsApp with dates, fees and details."
+    a: "Most San3a Academy courses need no prior experience, and all of them are 100% practical and project-based. Fill in the short registration form and our team will follow up on WhatsApp with dates, fees and details."
 ---
 
 There's a notebook somewhere with your idea in it: a phone stand at exactly the angle you like, a box for your electronics project, a desk organiser nobody sells. The problem? A laser cutter can't read pencil lines, and the jump from "drawing on paper" to "object in my hand" is where most beginners stall.
@@ -37,7 +37,7 @@ Learning CAD gives you three superpowers:
 - **Repeatability.** Cut one part or fifty; every copy is identical.
 - **Easy iteration.** If your stand wobbles, change a number and cut again.
 
-You don't need drawing talent or advanced math. If you can use a ruler and do basic arithmetic, you can learn CAD; what matters is thinking in measurements.
+You don't need drawing talent or advanced maths. If you can use a ruler and do basic arithmetic, you can learn CAD.
 
 ## 2D vs 3D CAD: Which Do You Need First?
 
@@ -51,21 +51,21 @@ Many beginners assume CAD means spinning 3D models on a screen. For laser cuttin
 |---|---|---|
 | What you draw | Flat outlines and shapes | Solid objects with volume |
 | Common file types | SVG, DXF, PDF | STL, 3MF, STEP |
-| Typical machines | Laser cutter, vinyl cutter, CNC router | 3D printer, CNC milling |
+| Typical machines | Laser cutter, vinyl cutter, CNC router | 3D printer, CNC mill |
 | Good first projects | Boxes, stands, signs, stencils | Enclosures, brackets, knobs, figurines |
 | Learning curve | Gentle | Gentle (block-based) to steeper (parametric) |
 
-The skills overlap: every 3D model starts from 2D sketches. For a deeper look at which machine suits which job, read our guide to [3D printing vs laser cutting](../3d-printing-vs-laser-cutting/).
+The skills overlap: in parametric CAD, most 3D models start life as 2D sketches. For a deeper look at which machine suits which job, read our guide to [3D printing vs laser cutting](../3d-printing-vs-laser-cutting/).
 
 ## Free Beginner-Friendly CAD Tools to Start With
 
 You don't need expensive software. If you want to learn 3D design and prepare laser files, three types of tool cover almost everything:
 
-1. **A browser-based block modeler, such as TinkerCAD.** You build objects by combining simple shapes (boxes, cylinders and "holes") with drag and drop. It's free, runs in a web browser and is a classroom favourite, because you can make something printable in your first hour. It exports STL files for 3D printing and flat outlines for laser cutting.
+1. **A browser-based block modeller, such as TinkerCAD.** You build objects by combining simple shapes (boxes, cylinders and "holes") with drag and drop. It's free, runs in a web browser and is a classroom favourite, because you can make something printable in your first hour. It exports STL files for 3D printing and flat outlines for laser cutting.
 2. **A parametric CAD tool, such as Fusion.** You draw dimensioned sketches, turn them into solids, and can make any dimension a named parameter: set `thickness = 3 mm` once, and every slot updates when your material changes. It's steeper to learn, but it's the kind of tool used in professional product design. Fusion offers a free personal-use licence with some limits; check the current terms before you start.
 3. **A 2D vector editor, such as Inkscape.** This free, open-source vector drawing program is great for preparing laser-cutting files: precise shapes, text converted to outlines, and SVG or DXF export.
 
-A sensible path: make your first object quickly with a block modeler or vector editor, then move to parametric CAD when you want designs you can resize and reuse. Online box generators exist too, but drawing your first stand yourself teaches you far more.
+A sensible path: make your first object quickly with a block modeller or vector editor, then move to parametric CAD when you want designs you can resize and reuse. Online box generators exist too, but drawing your first stand yourself teaches you far more.
 
 ## CAD for Beginners, Step by Step: A Laser-Cut Phone Stand
 
@@ -73,7 +73,7 @@ Our project is a slot-together phone stand: two identical side pieces joined by 
 
 **Step 1: Sketch with real numbers.** Draw the stand from the side. Measure your phone's thickness *with its case*, choose a viewing angle (around 60–70° from the desk suits video calls) and write every dimension down.
 
-**Step 2: Choose and measure your material.** 3 mm plywood or MDF is a classic first material. Measure it with calipers in a few places: sheets sold as "3 mm" are often slightly off, and that difference decides whether your joints fit.
+**Step 2: Choose and measure your material.** 3 mm plywood or MDF is a classic first material. Measure it with callipers in a few places: sheets sold as "3 mm" are often slightly off, and that difference decides whether your joints fit.
 
 **Step 3: Draw the side profile.** Set your CAD units to millimetres and draw the side outline: a sloped back, a flat base and a small lip to hold the phone, with a gap a couple of millimetres wider than your phone.
 
@@ -108,7 +108,7 @@ Before your real parts, cut a small "comb": a strip of slots that grow in small 
 
 ## Learn CAD and Digital Fabrication at San3a Academy
 
-Reading about kerf helps; watching your first part press-fit perfectly is when it clicks. That's how we teach at San3a Academy, the education arm of San3a Tech, based at Fab Lab Egypt in Maadi, Cairo: an open makerspace since 2012 and part of the global Fab Lab network. Learners design on screen, then walk over to real laser cutters, 3D printers, vinyl cutters and CNC milling machines.
+Reading about kerf helps; watching your first part press-fit perfectly is when it clicks. That's how we teach at San3a Academy, the education arm of San3a Tech, based at Fab Lab Egypt in Maadi, Cairo: an open makerspace since 2012 and part of the global Fab Lab network. The lab is equipped for laser cutting, 3D printing, vinyl cutting and CNC milling, so you design on screen and make the real thing a few steps away.
 
 If you're looking for a CAD course in Cairo, here are two ways in:
 

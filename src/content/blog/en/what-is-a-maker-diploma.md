@@ -23,7 +23,7 @@ faq:
     a: "You apply through a short form, go through screening and an interview, and then pay once accepted. Installment and early-bird options exist, and the Winter 2027 cohort is enrolling now."
 ---
 
-You have an idea for a device. Maybe it's a sensor that warns your family when the water tank is nearly empty, a smarter display for a shop, or a small tool that would make your daily work easier. You've watched the tutorials. You may even have bought an Arduino kit that is now gathering dust. And you're still stuck in the gap between "I have an idea" and "I built something that works." A **maker diploma** is designed to close exactly that gap. In this guide, we explain what a maker diploma in Egypt actually involves, how San3a Academy's 11-week program is structured, who it suits, and what graduates say happened next.
+You have an idea for a device. Maybe it's a sensor that warns your family when the water tank is nearly empty, a smarter display for a shop or a small tool that would make your daily work easier. You've watched the tutorials. You may even have bought an Arduino kit that is now gathering dust. And you're still stuck in the gap between "I have an idea" and "I built something that works." A **maker diploma** is designed to close exactly that gap. In this guide, we explain what a maker diploma in Egypt actually involves, how San3a Academy's 11-week program is structured, who it suits and what graduates report happened next.
 
 ## What is a maker diploma, really?
 
@@ -31,7 +31,7 @@ A maker diploma is an intensive, hands-on program that takes you through the ful
 
 That last point is the heart of it. Traditional courses tend to say, "Today we learn circuits; next month we'll apply them." A maker program flips the order. You start with something you want to build, then learn whatever it demands. Educators call this **constructionist learning**: people learn best when they are building something they care about.
 
-At San3a Academy, it is paired with real-world problems and maker technology such as 3D printers, laser cutters and microcontrollers. The result is less "I attended a course" and more "Here is the working thing I made, and here is how I made it."
+At San3a Academy, this approach is paired with real-world problems and maker technology such as 3D printers, laser cutters and microcontrollers. The result is less "I attended a course" and more "Here is the working thing I made, and here is how I made it."
 
 ## Inside the Maker Diploma: 7 modules from boot camp to capstone
 
@@ -97,10 +97,10 @@ San3a Academy is the education arm of San3a Tech, a social enterprise founded in
 
 Here is what that gives you:
 
-- **Real machines:** 3D printers, laser cutters, vinyl cutting, CNC milling, an electronics bench, and sewing and embroidery equipment.
+- **Real machines:** 3D printing, laser cutting, vinyl cutting and CNC milling, plus an electronics bench and sewing and embroidery equipment.
 - **A purpose-first method:** you learn by tackling a real problem with a project you care about.
 - **A verifiable certificate:** your certificate can be verified online, which helps when you share it with employers.
-- **A wider community:** San3a Academy has more than 1,000 alumni and has helped create 100+ job opportunities for its learners and alumni. In 2026, the diploma also ran as a dedicated edition at the French University in Egypt (UFE).
+- **A wider community:** San3a Academy has more than 1,000 alumni and has helped create 100+ job opportunities for its learners and alumni. In 2026, an edition of the diploma also ran at the French University in Egypt (UFE).
 
 You can see the full curriculum on the [Maker Diploma program page](../../programs/maker-diploma/). If you'd prefer a smaller first step focused on design and making, look at [CAD & Digital Fabrication](../../programs/cad-digital-fabrication/). And to turn your capstone into career proof, read our guides on building an [engineering portfolio that gets you hired](../engineering-portfolio-that-gets-you-hired/) and the [tech skills employers want in Egypt](../tech-skills-employers-want-egypt/).
 
@@ -113,7 +113,7 @@ Admission takes four simple steps:
 3. **Acceptance,** after which the team shares your next steps.
 4. **Payment,** with installment and early-bird options available.
 
-Cohorts run in Summer and Winter, and the **Winter 2027 cohort is enrolling now**. Because early-bird options exist, it pays to apply early. Before you do, jot down one or two problems you'd love to solve. You don't need a finished idea; you need curiosity and a starting point.
+Cohorts run in summer and winter, and the **Winter 2027 cohort is enrolling now**. Because early-bird options exist, it pays to apply early. Before you do, jot down one or two problems you'd love to solve. You don't need a finished idea; you need curiosity and a starting point.
 
 ## From idea to working prototype: your next step
 

@@ -6,7 +6,7 @@ date: "2026-11-18"
 updated: "2026-11-26"
 category: "electronics"
 cover: "/images/blog/esp32-vs-arduino-beginners.jpg"
-coverAlt: "A learner at the electronics bench in Fab Lab Egypt, Maadi, wiring an ESP32 board and an Arduino Uno side by side on a breadboard with jumper wires and a small sensor"
+coverAlt: "A young maker in safety glasses holds a yellow DC gear motor and wheel next to a laptop showing block-based code, with more motors and jumper wires on the workbench"
 keywords: ["ESP32 vs Arduino", "ESP32 for beginners", "best microcontroller for beginners", "ESP32 course Egypt", "Arduino Uno vs ESP32", "Arduino course Egypt", "IoT for beginners"]
 author: "San3a Academy Education Team"
 program: "esp32-for-beginners"
@@ -43,7 +43,7 @@ So the real question is: **should my first board be a classic Arduino Uno or an 
 
 ### Wi-Fi and Bluetooth
 
-The biggest difference: the Arduino Uno R3 has no wireless connectivity, so getting it online means adding a separate module, with extra wiring, libraries and things to go wrong.
+The biggest difference: the Arduino Uno R3 has no wireless connectivity, so getting it online means adding a separate module, with extra wiring, libraries and things to go wrong. (The newer Uno R4 WiFi adds Wi-Fi through an onboard ESP32-S3 module.)
 
 The ESP32 has 2.4 GHz Wi-Fi and Bluetooth built in. The classic ESP32 supports Bluetooth Classic and Bluetooth Low Energy (BLE); some newer variants are BLE-only. Out of the box, it can host a web page, send readings to a cloud dashboard or talk to your phone.
 
@@ -127,14 +127,14 @@ Pair a capacitive soil-moisture sensor with a small 5 V pump switched through a 
 
 ## Learning ESP32 for Beginners at San3a Academy
 
-The fastest way to learn is to wire, upload, fail, fix and finally watch your own device work. That's how we teach at San3a Academy, the education arm of San3a Tech, at Fab Lab Egypt in Maadi, where learners work at a real electronics bench and design enclosures with 3D printers and laser cutters. We teach Arduino, ESP32 and micro:bit, and every course is practical and project-based.
+The fastest way to learn is to wire, upload, fail, fix and finally watch your own device work. That's how we teach at San3a Academy, the education arm of San3a Tech, based at Fab Lab Egypt in Maadi, home to a real electronics bench, 3D printers and laser cutters. We teach Arduino, ESP32 and micro:bit, and every course is practical and project-based.
 
 If you're looking for an ESP32 course in Egypt, there are two ways in:
 
 - **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: a hybrid program for beginners where you learn the ESP32 board and build your own smart device in 10 weeks.
 - **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program (about 11 weeks) that takes you from idea to working prototype, with modules including Electricity & Circuits, Microcontroller Programming and Device Communication. No prior technical experience is needed, and the Winter 2027 cohort is enrolling now.
 
-Registration starts with a short form; our team follows up on WhatsApp with dates, fees and details. Thinking further ahead? Our [embedded systems career roadmap](../embedded-systems-career-roadmap/) shows where these skills lead.
+Signing up for ESP32 for Beginners starts with a short form, and our team follows up on WhatsApp with dates, fees and details; the Maker Diploma has its own application and interview. Thinking further ahead? Our [embedded systems career roadmap](../embedded-systems-career-roadmap/) shows where these skills lead.
 
 ## The Verdict
 

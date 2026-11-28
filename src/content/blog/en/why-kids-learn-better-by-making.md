@@ -25,7 +25,7 @@ faq:
 
 Your child memorises the parts of a plant cell for Thursday's quiz and has forgotten them by Sunday. Yet the same child can explain, in detail, every rule of a game they invented with their cousins last summer. That gap has nothing to do with intelligence. It has everything to do with *how* learning happens. **STEAM education for kids** (science, technology, engineering, arts and maths) works best when children are not just told how the world works, but get to build a small piece of it themselves.
 
-Below, we explain why learning by making sticks, what it builds beyond tech, how to judge a program, and easy activities to try at home this weekend.
+Below, we explain why learning by making sticks, what it builds beyond tech, how to judge a program, and easy activities to try at home.
 
 ## What is STEAM education for kids, and where does making fit?
 
@@ -48,9 +48,9 @@ Papert also championed what he called **"hard fun"**: the deep satisfaction of w
 
 ## Start with a question, not a chapter: the flood alarm example
 
-A typical lesson plan says: "Today we learn about circuits. Next week we build an alarm." The child is asked to care about circuits first, with a promise that they will be useful later.
+A typical lesson plan says: "Today we learn about circuits. Next week we build an alarm." The child must care about circuits first and trust that they will be useful later.
 
-San3a Academy's Learning Studios flip that order. Instead, a child says: *"I want to build a flood alarm. What do I need to learn?"*
+San3a Academy's Learning Studios flip that order. A child says: *"I want to build a flood alarm. What do I need to learn?"*
 
 Suddenly, every concept has a job:
 
@@ -65,7 +65,7 @@ The child never sat through a chapter on conductivity hoping it would matter som
 
 ## Skills beyond tech: what children really gain from making
 
-Parents often ask us, "Will this make my child an engineer?" Maybe! But the most valuable outcomes of learning by making show up in every subject and every future path.
+Parents often ask, "Will this make my child an engineer?" Maybe! But the most valuable outcomes of learning by making show up in every subject and every future path.
 
 | Skill | What it looks like at the workbench | Where it shows up later |
 |---|---|---|
@@ -76,7 +76,7 @@ Parents often ask us, "Will this make my child an engineer?" Maybe! But the most
 | Communication | Explaining to a parent how the project works | Presentations, writing and, one day, interviews |
 | Creativity | Deciding how the project should look and feel | Seeing that a problem can have more than one right answer |
 
-Confidence deserves a special mention. A child who has fixed their own circuit learns something no report card can teach: *when something doesn't work, I can figure out why.* That belief travels far beyond the workshop.
+Confidence deserves a special mention. A child who has fixed their own circuit learns something no report card can teach: *when something doesn't work, I can figure out why.*
 
 ## What to look for in a STEAM education program for kids
 
@@ -95,7 +95,7 @@ Before you register anywhere, ask four questions: *What will my child actually b
 
 You don't need a lab to start. These low-cost activities bring the maker mindset to your kitchen table:
 
-1. **Cardboard marble run.** Tape tubes, boxes and paper cups to a wall or a large sheet of cardboard. The challenge: make the marble take as long as possible to reach the bottom. (Physics, engineering and patience in one.)
+1. **Cardboard marble run.** Tape tubes, boxes and paper cups to a wall or a large sheet of cardboard. The challenge: make the marble take as long as possible to reach the bottom.
 2. **Light-up paper circuit card.** With copper tape, a coin-cell battery and an LED, children can make a greeting card that glows. Supervise closely and keep coin-cell batteries away from young children, as they are dangerous if swallowed.
 3. **The "robot parent" game.** Your child writes step-by-step instructions for making a sandwich, and you follow them *exactly* as written. It is a hilarious first lesson in how programming works.
 4. **Take-apart day.** Unscrew an old broken toy or keyboard (batteries removed, and never anything that plugs into the wall) and talk about what each part does.
@@ -107,17 +107,17 @@ To match tools and activities to your child's age, read our [coding for kids gui
 
 ## How San3a Academy's Learning Studios help
 
-San3a Academy (صنعة أكاديمي), the education arm of the social enterprise San3a Tech, is built on constructionist learning: purposeful, real-world problems, maker technology, and learning by building something you care about. Our **Learning Studios** bring that approach to children in Grades 1–6:
+San3a Academy is built on constructionist learning: purposeful, real-world problems, maker technology, and learning by building something you care about. Our **Learning Studios** bring that approach to children in Grades 1–6:
 
 - **Project-based and in person** in Maadi, Cairo.
 - **Small groups,** with a maximum of six learners per studio, so every child gets real attention.
 - **Coding, electronics and digital fabrication,** explored through projects, for example in the "Inventing with Electronics" studio for ages 10–12.
 - **No experience needed.** Curiosity is the only prerequisite.
 
-You can explore the studios on the [Learning Studios program page](../../programs/learning-studios/) or browse everything we offer young learners on our [kids page](../../kids/). If you have a daughter who loves to build, you may also enjoy our article on [girls in STEM in Egypt](../girls-in-stem-egypt/). And for a family day out, look out for Maker Faire Cairo, San3a's yearly family festival of making since 2015.
+Explore the studios on the [Learning Studios program page](../../programs/learning-studios/) or browse all our [programs for kids](../../kids/). If you have a daughter who loves to build, you may also enjoy our article on [girls in STEM in Egypt](../girls-in-stem-egypt/). And for a family day out, look out for Maker Faire Cairo, San3a's yearly family festival of making since 2015.
 
 ## Conclusion: let them build
 
-Children don't need more facts pushed at them; they need reasons to go looking for those facts. When a child builds a flood alarm, a catapult or a glowing card, science, maths and art stop being school subjects and become tools in their hands. Along the way, they gain the confidence that they can solve problems on their own. As we put it at San3a: "We exist to turn potential into possibility."
+Children don't need more facts pushed at them; they need reasons to go looking for those facts. When a child builds a flood alarm, a catapult or a glowing card, science, maths and art stop being school subjects and become tools in their hands. Along the way, they learn that they can solve problems on their own. As we put it at San3a: "We exist to turn potential into possibility."
 
 **Ready to see your child build something they're proud of? [Register for a Learning Studio](../../programs/learning-studios/)** through our short form, and our team will follow up on WhatsApp with dates, fees and all the details.
