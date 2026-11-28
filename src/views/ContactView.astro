@@ -16,7 +16,7 @@ const routes = [
   { k: 'educators', t: ar ? 'مدرس أو ميسّر؟' : 'A teacher or facilitator?' },
 ];
 ---
-<Base lang={lang} title={L.contact_us} description={ar ? 'تواصل مع فريق صنعة أكاديمي.' : 'Get in touch with the San3a Academy team.'} path="/contact/">
+<Base lang={lang} title={L.contact_us} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للأطفال أو الشباب أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for kids, youth or educators.`} path="/contact/">
   <section class="section" style="padding-bottom:24px">
     <div class="container">
       <span class="eyebrow"><span class="diamond"></span>{L.contact_us}</span>
@@ -47,7 +47,7 @@ const routes = [
           <div class="card card-pad" data-audience={r.k} style="border-top:5px solid var(--accent)">
             <h3 class="h-sm">{r.t}</h3>
             <ul style="padding-inline-start:1.1em;margin:10px 0 0">
-              {programsFor(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/#apply`)}>{(p[lang] || p.en).title}</a></li>)}
+              {programsFor(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`) + (p.tally ? '#apply' : '')}>{(p[lang] || p.en).title}</a></li>)}
             </ul>
           </div>
         ))}

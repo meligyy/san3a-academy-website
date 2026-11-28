@@ -41,14 +41,14 @@ const facts = [
 ].filter((f) => f[2]);
 const statusKey = `status_${p.status || 'open'}`;
 const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent((lang === 'ar' ? 'مرحبًا، عايز أعرف أكتر عن ' : 'Hi! I would like to know more about ') + c.title)}` : null;
+const origin = Astro.site ? Astro.site.origin : 'https://meligyy.github.io';
 const courseSchema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   name: c.title,
   description: c.summary || c.short,
-  inLanguage: lang === 'ar' ? 'ar' : 'en',
-  provider: { '@type': 'EducationalOrganization', name: 'San3a Academy', sameAs: 'https://san3aacademy.com' },
-  ...(c.duration ? { timeRequired: c.duration } : {}),
+  url: origin + lp(lang, path),
+  provider: { '@type': 'EducationalOrganization', '@id': origin + url('/') + '#org', name: 'San3a Academy', sameAs: 'https://san3aacademy.com' },
   hasCourseInstance: {
     '@type': 'CourseInstance',
     courseMode: p.format === 'online' ? 'online' : p.format === 'hybrid' ? 'blended' : 'onsite',
@@ -63,7 +63,7 @@ const courseSchema = {
     <div class="container">
       <div class="ph-grid">
         <div>
-          <nav class="breadcrumb" aria-label="Breadcrumb">
+          <nav class="breadcrumb" aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}>
             <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
             <a href={lp(lang, '/programs/')}>{L.nav_programs}</a><span aria-hidden="true">/</span>
             <a href={lp(lang, `/${p.audience}/`)}>{L[`audience_${p.audience}`]}</a>

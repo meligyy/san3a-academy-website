@@ -60,7 +60,7 @@ const links = [
             {c.items.map((p) => (
               <li><a href={lp(lang, `/programs/${p.slug}/`)}><strong>{t(p[lang]?.title ?? p.en.title, lang)}</strong><span>{p[lang]?.short ?? p.en.short}</span></a></li>
             ))}
-            <li><a href={c.href}><strong class="red">{lang === 'ar' ? `كل برامج ${c.title}` : `All ${c.title.toLowerCase()} programs`} →</strong></a></li>
+            <li><a href={c.href}><strong class="red">{lang === 'ar' ? `كل برامج ${c.title}` : `All ${c.title.toLowerCase()} programs`}{lang === 'ar' ? ' ←' : ' →'}</strong></a></li>
           </ul>
         </div>
       ))}
@@ -86,7 +86,7 @@ const links = [
         {c.items.map((p) => <a href={lp(lang, `/programs/${p.slug}/`)}>{p[lang]?.title ?? p.en.title}</a>)}
       </>
     ))}
-    <h3>San3a Academy</h3>
+    <h3>{site.name[lang]}</h3>
     <a href={lp(lang, '/impact/')}>{L.nav_impact}</a>
     <a href={lp(lang, '/stories/')}>{L.nav_stories}</a>
     <a href={lp(lang, '/partners/')}>{L.nav_partners}</a>

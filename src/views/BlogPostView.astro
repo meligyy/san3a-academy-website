@@ -39,7 +39,7 @@ const cat = BLOG_CATEGORIES[post.category];
   <article>
     <header class="section" style="padding-bottom:28px">
       <div class="container" style="max-width:980px">
-        <nav class="breadcrumb" style="color:var(--ink-3)" aria-label="Breadcrumb">
+        <nav class="breadcrumb" style="color:var(--ink-3)" aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}>
           <a style="color:var(--ink-2)" href={lp(lang, '/blog/')}>{L.nav_blog}</a><span aria-hidden="true">/</span>
           <a style="color:var(--ink-2)" href={lp(lang, `/blog/?topic=${post.category}`)}>{cat?.[lang]}</a>
         </nav>

@@ -18,6 +18,8 @@ concurrency:
 
 jobs:
   build:
+    # the hourly run only matters once the Live API exists; otherwise it would redeploy an unchanged snapshot
+    if: ${{ github.event_name != 'schedule' || vars.LIVE_API_URL != '' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,7 +42,7 @@ jobs:
           LIVE_API_URL: ${{ vars.LIVE_API_URL }}
         run: |
           if curl -fsSL --max-time 60 "$LIVE_API_URL" -o /tmp/live.json \
-             && node -e "const j=require('/tmp/live.json'); if(!j.ok||!j.products) process.exit(1)"; then
+             && node -e "const j=require('/tmp/live.json'); const need=['bootcamps-all']; if(!j.ok||!j.products||!j.generatedAt||need.some(k=>!(k in j.products))) process.exit(1)"; then
             cp /tmp/live.json public/live/snapshot.json
             echo "Live snapshot refreshed."
           else
@@ -48,6 +50,7 @@ jobs:
           fi
 
       - name: Build
+        shell: bash # -eo pipefail: a failed build must fail this step even though it is piped through tee
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           SITE_ORIGIN: ${{ steps.pages.outputs.origin }}

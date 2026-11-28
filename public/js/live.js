@@ -1,5 +1,6 @@
-/* San3a Academy — live stats. Reads the public Live API (aggregates only: counts, dates, seats).
-   Falls back to /live/snapshot.json (refreshed hourly by GitHub Actions). Never handles personal data. */
+/* San3a Academy — live stats. Reads the public Live API (aggregates only: counts, round dates and status).
+   Falls back to /live/snapshot.json (refreshed hourly by GitHub Actions). Never handles personal data.
+   Rolling counts older than maxAgeHours (or with no generatedAt) are not shown. */
 (function () {
   'use strict';
   var C = window.SAN3A_LIVE || {};
@@ -26,9 +27,11 @@
   }
   function day(iso) {
     var t = Date.parse(iso); if (isNaN(t)) return iso || '';
-    return new Date(t).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'short' });
+    // a YYYY-MM-DD date parses as UTC midnight, so format it in UTC to keep the same calendar day everywhere
+    return new Date(t).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   }
   function show(el, on) { if (el) el.hidden = !on; }
+  var plural = (function () { try { var pr = new Intl.PluralRules(lang); return function (n) { return pr.select(n); }; } catch (e) { return function () { return 'other'; }; } })();
   // Numbers roll up (first time from 0, later from the previous value) via site.js's counter engine.
   function setNum(el, v) {
     if (!el) return;
@@ -46,7 +49,20 @@
 
   function apply(data) {
     if (!data || !data.products) return;
-    var P = data.products || {};
+    var maxAge = (typeof C.maxAgeHours === 'number' ? C.maxAgeHours : 6) * 36e5;
+    var gen = Date.parse(data.generatedAt || '');
+    var maxStale = (typeof C.maxStaleDays === 'number' ? C.maxStaleDays : 7) * 864e5;
+    var age = Date.now() - gen;
+    var fresh = !isNaN(gen) && age < maxAge;      // shown as LIVE
+    var usable = !isNaN(gen) && age < maxStale;   // older: shown as "Updated <date>", not as live
+    // too old (or undated): hide every period count; a page's own data-next round can still show
+    var P = usable ? (data.products || {}) : {};
+    d.querySelectorAll('.live-tag').forEach(function (tag) {
+      var txt = tag.lastChild; if (!txt || txt.nodeType !== 3) return;
+      if (!tag.dataset.liveLabel) tag.dataset.liveLabel = txt.textContent;
+      txt.textContent = fresh ? tag.dataset.liveLabel : (C.updatedLabel || 'Updated') + ' ' + day(data.generatedAt);
+    });
+    d.querySelectorAll('[data-live-strip],[data-live-ticker],[data-live-badge]').forEach(function (el) { el.classList.toggle('is-stale', !fresh); });
 
     d.querySelectorAll('[data-live-strip]').forEach(function (strip) {
       var p = P[strip.dataset.liveKey] || {}, any = false;
@@ -60,20 +76,23 @@
       var lastEl = strip.querySelector('[data-f="last"]');
       if (lastEl && p.lastSignupAt && (p.d30 || 0) >= MIN) { lastEl.querySelector('[data-v]').textContent = ago(p.lastSignupAt); show(lastEl, true); any = true; } else show(lastEl, false);
       setField('govs', p.governorates30);
+      var gEl = strip.querySelector('[data-f="govs"]'), gLab = gEl && gEl.querySelector('[data-l]');
+      if (gLab && gEl.dataset.few && typeof p.governorates30 === 'number') {
+        if (!gLab.dataset.other) gLab.dataset.other = gLab.textContent;
+        gLab.textContent = plural(p.governorates30) === 'few' ? gEl.dataset.few : gLab.dataset.other;
+      }
       var sp = strip.querySelector('[data-f="spark"]');
       if (sp) { var okS = (p.d30 || 0) >= MIN && spark(sp, p.daily); show(sp, okS); }
-      // next round + seats: live data first, then the page's own content (data-next)
+      // next round: live data first, then the page's own content (data-next).
+      // Only a status is public (open / few / full), never seat numbers.
       var nr = p.nextRound || null;
       if (!nr && strip.dataset.next) { try { nr = JSON.parse(strip.dataset.next); } catch (e) { nr = null; } }
       var seatsEl = strip.querySelector('[data-f="seats"]'), fullEl = strip.querySelector('[data-f="full"]');
-      if (nr && nr.start && Date.parse(nr.start) > Date.now() - 864e5) {
-        var left = typeof nr.seatsLeft === 'number' ? nr.seatsLeft : (typeof nr.capacity === 'number' && typeof nr.enrolled === 'number' ? nr.capacity - nr.enrolled : null);
-        if (left !== null && left <= 0) { show(seatsEl, false); show(fullEl, true); any = true; }
-        else if (left !== null) {
-          seatsEl.querySelector('[data-v-date]').textContent = day(nr.start);
-          setNum(seatsEl.querySelector('[data-v]'), left);
-          show(seatsEl, true); show(fullEl, false); any = true;
-        } else { show(seatsEl, false); show(fullEl, false); }
+      var st = nr && nr.start && Date.parse(nr.start) > Date.now() - 864e5 ? nr.status : null;
+      if (st === 'full' || st === 'waitlist') { show(seatsEl, false); show(fullEl, true); any = true; }
+      else if (st === 'few' && seatsEl) {
+        seatsEl.querySelector('[data-v-date]').textContent = day(nr.start);
+        show(seatsEl, true); show(fullEl, false); any = true;
       } else { show(seatsEl, false); show(fullEl, false); }
       strip.hidden = !any;
     });
@@ -81,9 +100,10 @@
     d.querySelectorAll('[data-live-badge]').forEach(function (b) {
       var p = P[b.dataset.liveKey] || {}; var v = p[b.dataset.f || 'd30'];
       if (typeof v === 'number' && v >= MIN) { setNum(b.querySelector('[data-v]'), v); b.hidden = false; } else b.hidden = true;
+      var wrap = b.closest('[data-live-wrap]'); if (wrap) wrap.hidden = b.hidden;
     });
 
-    var T = data.totals || {};
+    var T = usable ? (data.totals || {}) : {};
     d.querySelectorAll('[data-live-ticker]').forEach(function (t) {
       var ok = typeof T.d30 === 'number' && T.d30 >= MIN;
       if (ok) {

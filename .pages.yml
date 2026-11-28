@@ -738,7 +738,7 @@ content:
   path: src/content/pages/partners.json
   format: json
 - name: live-snapshot
-  label: Live stats snapshot (auto-updated hourly — edit only if the API is down)
+  label: Live stats snapshot (written hourly by CI from the Live API — counts older than 6 hours are hidden)
   type: file
   path: public/live/snapshot.json
   format: json

@@ -3,21 +3,37 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import { url, lp, t, fmtDate } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
+import { altFor } from '../lib/content.js';
 interface Props { lang: 'en' | 'ar'; item: any }
 const { lang, item: n } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
 const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
-const schema = { '@context': 'https://schema.org', '@type': n.kind === 'event' ? 'Event' : 'NewsArticle', headline: t(n.title, lang), name: t(n.title, lang), datePublished: n.date, startDate: n.kind === 'event' ? (n.eventDate || n.date) : undefined, description: t(n.summary, lang) };
+const origin = Astro.site ? Astro.site.origin : 'https://meligyy.github.io';
+const orgRef = { '@type': 'EducationalOrganization', '@id': origin + url('/') + '#org', name: ar ? 'صنعة أكاديمي' : 'San3a Academy', url: origin + url('/') };
+// Only full YYYY-MM-DD dates are published; month-only dates are never padded with a guessed day.
+const fullDate = /^\d{4}-\d{2}-\d{2}$/.test(String(n.date)) ? n.date : undefined;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: t(n.title, lang),
+  description: t(n.summary, lang),
+  inLanguage: lang,
+  mainEntityOfPage: origin + lp(lang, `/news/${n.slug}/`),
+  ...(n.image ? { image: [origin + url(n.image)] } : {}),
+  ...(fullDate ? { datePublished: fullDate } : {}),
+  author: orgRef,
+  publisher: orgRef,
+};
 ---
 <Base lang={lang} title={t(n.title, lang)} description={t(n.summary, lang)} path={`/news/${n.slug}/`} image={n.image} type="article" schema={schema}>
   <article class="section">
     <div class="container" style="max-width:860px">
-      <nav class="breadcrumb" style="color:var(--ink-3)"><a style="color:var(--ink-2)" href={lp(lang, '/news/')}>{L.nav_news}</a></nav>
+      <nav class="breadcrumb" style="color:var(--ink-3)" aria-label={ar ? 'مسار التنقل' : 'Breadcrumb'}><a style="color:var(--ink-2)" href={lp(lang, '/news/')}>{L.nav_news}</a></nav>
       <time class="muted" datetime={n.date}>{fmt(n.date)}</time>
       <h1 class="h-xl mt-1">{t(n.title, lang)}</h1>
       <p class="lead">{t(n.summary, lang)}</p>
-      {n.image && <img class="rounded mt-3" style="width:100%;aspect-ratio:16/9;object-fit:cover" src={url(n.image)} alt="" />}
+      {n.image && <img class="rounded mt-3" style="width:100%;aspect-ratio:16/9;object-fit:cover" src={url(n.image)} alt={altFor(n.image, lang)} />}
       <div class="prose mt-3" set:html={t(n.body, lang)} />
       {n.link && <a class="btn btn-primary mt-3" href={n.link.startsWith('/') ? lp(lang, n.link) : n.link}>{t(n.linkLabel, lang) || L.learn_more} <Icon name="arrow" class="arrow" /></a>}
     </div>

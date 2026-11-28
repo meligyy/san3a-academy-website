@@ -32,6 +32,8 @@ export const site = {
   liveApi: '',
   liveRefreshSeconds: 180,
   liveMinCount: 3, // hide a live number below this (avoids weak "1 person" social proof)
+  liveMaxAgeHours: 6, // newer than this: shown as LIVE (pulsing dot)
+  liveMaxStaleDays: 7, // older than LIVE but newer than this: shown as "Updated <date>"; older: hidden
 
   // Tally forms (application flow). Embedded on program pages.
   tally: {
@@ -46,7 +48,7 @@ export const site = {
     { n: '1,000+', en: 'alumni from our programs', ar: 'خريج وخريجة من برامجنا' },
     { n: '5,000+', en: 'people reached, directly and indirectly', ar: 'شخص وصلنا لهم بشكل مباشر وغير مباشر' },
     { n: '509', en: 'Maker Diploma graduates since 2015 — 44% women', ar: 'خريج من دبلومة الميكر منذ ٢٠١٥ — ٤٤٪ سيدات' },
-    { n: '289', en: 'Girls Make graduates in seven cities', ar: 'خريجة من برنامج Girls Make في سبع مدن' },
+    { n: '289', en: 'Girls Make graduates in seven cities, 2022–2025', ar: 'خريجة من برنامج Girls Make في سبع مدن (٢٠٢٢–٢٠٢٥)' },
   ],
   impactSource: { en: 'Source: San3a Academy Profile, July 2026.', ar: 'المصدر: ملف صنعة أكاديمي، يوليو ٢٠٢٦.' },
   jobStat: { n: '42%', en: 'of graduates said the Maker Diploma helped them find a better job.', ar: 'من الخريجين قالوا إن دبلومة الميكر ساعدتهم يلاقوا شغل أفضل.', source: { en: 'San3a Academy graduate survey', ar: 'استبيان خريجي صنعة أكاديمي' } },

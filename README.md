@@ -57,20 +57,19 @@ Commercial product pages show a **LIVE** strip with these figures:
 - a 14-day trend
 - time of the last sign-up
 - governorates reached
-- next round and seats left
+- next round, with "few seats left" or "round full" (never seat numbers)
 
 The **catalog cards** show a live badge, and the **home page** shows a live ticker.
 
 Setup is in [`apps-script/README.md`](apps-script/README.md). In short: deploy `apps-script/LiveApi.gs` as a public web app, then put its URL in `src/data/site.js → liveApi` and in the repository variable **`LIVE_API_URL`**, which the hourly snapshot uses. The API never returns names, phones, e-mails or prices, and it suppresses counts below 3.
-
-> ⚠️ The existing *San3a Academy Dashboard* Apps Script is deployed with **"Anyone"** access, and its functions return named leads and payments. Restrict it to *Anyone within san3atech.com*. See `apps-script/README.md`.
+Counts older than `liveMaxAgeHours` (6 hours) are hidden, so a stale snapshot never shows as live.
 
 ## 5. Analytics
 
 Set `ga4Id` and/or `metaPixelId` in `src/data/site.js`. The site then sends these funnel events, with no personal data:
 - `apply_click`
 - `form_view` (Tally embed loaded)
-- `form_start` (first form page)
+- `form_start` (the visitor focuses the form or moves past its first page)
 - `generate_lead` (Tally submitted). This event also fires a Meta `Lead`.
 
 ## 6. Brand & design system

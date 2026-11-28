@@ -1,12 +1,20 @@
 // Content loaders. Files are plain JSON / Markdown so the team can edit them in Pages CMS (/.pages.yml)
 // or directly on GitHub; every commit triggers a cloud build.
 
+import photoAlts from '../data/photo-alts.json';
+
 const programModules = import.meta.glob('../content/programs/*.json', { eager: true });
 const newsModules = import.meta.glob('../content/news/*.json', { eager: true });
 const storyModules = import.meta.glob('../content/stories/*.json', { eager: true });
 const postModules = import.meta.glob('../content/blog/*/*.md', { eager: true });
 
 const unwrap = (m) => (m && m.default ? m.default : m);
+
+/** Approved alt text for a photo path ({en, ar} from the photo manifests); '' when none is on file. */
+export const altFor = (path, lang) => {
+  const a = path ? photoAlts[path] : null;
+  return a ? a[lang] || a.en || '' : '';
+};
 
 export const AUDIENCES = ['kids', 'youth', 'educators'];
 

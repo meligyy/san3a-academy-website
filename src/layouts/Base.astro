@@ -34,6 +34,7 @@ const ogImage = abs(url(image || '/images/og-default.jpg'));
 const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOrganization',
+  '@id': abs(url('/')) + '#org',
   name: 'San3a Academy',
   alternateName: 'صنعة أكاديمي',
   url: abs(url('/')),
@@ -49,6 +50,9 @@ const liveConfig = {
   snapshot: url('/live/snapshot.json'),
   refresh: site.liveRefreshSeconds,
   min: site.liveMinCount,
+  maxAgeHours: site.liveMaxAgeHours,
+  maxStaleDays: site.liveMaxStaleDays,
+  updatedLabel: lang === 'ar' ? 'آخر تحديث' : 'Updated',
   lang,
 };
 ---

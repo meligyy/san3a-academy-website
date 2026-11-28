@@ -9,7 +9,7 @@ const L = s(lang);
 const ar = lang === 'ar';
 const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
 ---
-<Base lang={lang} title={L.nav_news} description={ar ? 'آخر أخبار وفعاليات صنعة أكاديمي.' : 'The latest news and events from San3a Academy.'} path="/news/">
+<Base lang={lang} title={L.nav_news} description={ar ? 'أخبار وفعاليات صنعة أكاديمي: دفعات جديدة، وتقديم مفتوح، وحفلات تخرج، وأخبار شركائنا في دبلومة الميكر وGirls Make وEduMakers.' : 'News and events from San3a Academy: new cohorts, open applications, graduations and partner news from the Maker Diploma, Girls Make and EduMakers.'} path="/news/">
   <section class="section" style="padding-bottom:24px">
     <div class="container">
       <span class="eyebrow"><span class="diamond"></span>{L.nav_news}</span>
@@ -19,6 +19,7 @@ const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
   <section class="section section--alt">
     <div class="container">
       {news.length === 0 && <p class="empty">{ar ? 'الأخبار قريبًا.' : 'News coming soon.'}</p>}
+      <h2 class="sr-only">{ar ? 'آخر الأخبار' : 'Latest news'}</h2>
       <div class="grid grid-3">
         {news.map((n) => (
           <a class="ncard" href={lp(lang, `/news/${n.slug}/`)}>

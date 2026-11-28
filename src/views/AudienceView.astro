@@ -9,7 +9,7 @@ import Lockup from '../components/Lockup.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { url, lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { programsFor, stories } from '../lib/content.js';
+import { programsFor, stories, altFor } from '../lib/content.js';
 import audiences from '../content/pages/audiences.json';
 
 interface Props { lang: 'en' | 'ar'; audience: 'kids' | 'youth' | 'educators' }
@@ -23,13 +23,13 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
 <Base lang={lang} title={c.seoTitle || c.title} description={c.lead} path={`/${audience}/`} image={A.image} audience={audience}>
   <section class="page-hero" data-audience={audience} style={`--hero-img:url(${url(A.image)})`}>
     <div class="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span><span>{L[`audience_${audience}`]}</span></nav>
+      <nav class="breadcrumb" aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}><a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span><span>{L[`audience_${audience}`]}</span></nav>
       <div class="mb-0" style="margin-bottom:18px"><Lockup audience={audience} dark lang={lang} /></div>
       <h1 class="display" style="max-width:18ch">{c.title}</h1>
       <p class="lead">{c.lead}</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#programs">{c.cta || L.explore_programs} <Icon name="arrow" class="arrow" /></a>
-        {A.liveKey && <span class="live-strip on-dark" style="padding:10px 14px"><LiveBadge slug={A.liveKey} lang={lang} /></span>}
+        {A.liveKey && <span class="live-strip on-dark" style="padding:10px 14px" data-live-wrap hidden><LiveBadge slug={A.liveKey} lang={lang} /></span>}
       </div>
     </div>
     <div style="position:absolute;bottom:0;left:0;right:0;height:8px;background:var(--accent);z-index:1"></div>
@@ -72,7 +72,7 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
     <section class="section section--tight">
       <div class="container">
         <div class="grid grid-3">
-          {A.gallery.map((g, i) => <img class="rounded img-cover reveal" style={`aspect-ratio:4/3;object-position:${(A.galleryFocus || [])[i] || '50% 50%'}`} src={url(g)} alt="" loading="lazy" />)}
+          {A.gallery.map((g, i) => <img class="rounded img-cover reveal" style={`aspect-ratio:4/3;object-position:${(A.galleryFocus || [])[i] || '50% 50%'}`} src={url(g)} alt={altFor(g, lang)} loading="lazy" />)}
         </div>
       </div>
     </section>

@@ -12,7 +12,7 @@ const L = s(lang);
   {!compact && <span class="li" data-f="d30" hidden><b data-v></b> {L.live_month}</span>}
   {!compact && <svg class="spark" data-f="spark" viewBox="0 0 96 28" preserveAspectRatio="none" hidden aria-hidden="true"></svg>}
   <span class="li" data-f="last" hidden>{L.live_last} <b data-v></b></span>
-  {!compact && <span class="li" data-f="govs" hidden><b data-v></b> {L.live_govs}</span>}
-  <span class="li seats" data-f="seats" hidden>{L.live_next} <b data-v-date></b> · <b data-v></b> {L.live_seats}</span>
+  {!compact && <span class="li" data-f="govs" data-few={L.live_govs_few} hidden><b data-v></b> <span data-l>{L.live_govs}</span></span>}
+  <span class="li seats" data-f="seats" hidden>{L.live_next} <b data-v-date></b> · {L.live_few}</span>
   <span class="li seats" data-f="full" hidden><b>{L.live_full}</b></span>
 </div>

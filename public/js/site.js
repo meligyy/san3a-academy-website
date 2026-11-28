@@ -117,7 +117,7 @@
       megaBtn.setAttribute('aria-expanded', String(open));
     });
     d.addEventListener('click', function (e) { if (!mega.contains(e.target)) closeMega(); });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeMega(); megaBtn.focus(); } });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && mega.classList.contains('is-open')) { closeMega(); megaBtn.focus(); } });
   }
 
   // ---- mobile drawer ----
@@ -129,6 +129,14 @@
       drawer.classList.toggle('is-open', open);
       drawerBtn.setAttribute('aria-expanded', String(open));
       d.body.classList.toggle('no-scroll', open);
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+        drawer.classList.remove('is-open');
+        drawerBtn.setAttribute('aria-expanded', 'false');
+        d.body.classList.remove('no-scroll');
+        drawerBtn.focus();
+      }
     });
   }
 
@@ -144,8 +152,9 @@
 
   // ---- home hero: audience carousel ----
   // The active tab's progress-bar animation drives autoplay: when it ends we advance.
-  // Pausing that animation (hover, focus, hidden tab, hero off-screen) pauses the carousel,
-  // and with prefers-reduced-motion there is no animation, so nothing auto-advances.
+  // Pausing that animation (hover, focus, hidden tab, hero off-screen, the pause button) pauses
+  // the carousel, and with prefers-reduced-motion there is no animation, so nothing auto-advances.
+  // The pause button also stops the partner marquee; picking a tab turns autoplay off.
   var hero = d.querySelector('[data-hero]');
   if (hero) {
     var hSlides = hero.querySelectorAll('.hero-slide');
@@ -183,8 +192,14 @@
       restartFill();
       hero.classList.remove('bump'); void hero.offsetWidth; hero.classList.add('bump');
     };
+    var hPause = hero.querySelector('[data-hero-pause]');
+    var setPaused = function (on) {
+      hero.classList.toggle('is-paused', on);
+      if (hPause) hPause.setAttribute('aria-pressed', on ? 'true' : 'false');
+    };
+    if (hPause) hPause.addEventListener('click', function () { setPaused(!hero.classList.contains('is-paused')); });
     hTabs.forEach(function (t, k) {
-      t.addEventListener('click', function () { heroGo(k); });
+      t.addEventListener('click', function () { heroGo(k); setPaused(true); });
       var f = t.querySelector('.fill');
       if (f) f.addEventListener('animationend', function () { if (k === hCur) heroGo(hCur + 1); });
     });
@@ -224,11 +239,16 @@
   var mobileApply = d.querySelector('[data-mobile-apply]');
   var heroEnd = d.querySelector('[data-hero-end]');
   var applySec = d.getElementById('apply');
-  if (mobileApply && heroEnd && 'IntersectionObserver' in window) {
-    var pastHero = false, atApply = false;
+  if (mobileApply && heroEnd) {
+    // pastHero comes from the scroll position (an observer on the zero-height marker misses instant jumps)
+    var pastHero = false, atApply = false, raf = 0;
     var upd = function () { mobileApply.classList.toggle('is-visible', pastHero && !atApply); };
-    new IntersectionObserver(function (e) { pastHero = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; upd(); }).observe(heroEnd);
-    if (applySec) new IntersectionObserver(function (e) { atApply = e[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -30% 0px' }).observe(applySec);
+    var check = function () { raf = 0; pastHero = heroEnd.getBoundingClientRect().top < 0; upd(); };
+    var sched = function () { if (!raf) raf = requestAnimationFrame(check); };
+    window.addEventListener('scroll', sched, { passive: true });
+    window.addEventListener('resize', sched);
+    check();
+    if (applySec && 'IntersectionObserver' in window) new IntersectionObserver(function (e) { atApply = e[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -30% 0px' }).observe(applySec);
   }
 
   // ---- catalog filters ----
@@ -258,11 +278,13 @@
       d.querySelectorAll('[data-filter]').forEach(function (b) {
         b.setAttribute('aria-pressed', String(state[b.dataset.filter] === b.dataset.value));
       });
-      var p = new URLSearchParams();
-      ['audience', 'type', 'format', 'cost'].forEach(function (k) { if (state[k] !== 'all') p.set(k, state[k]); });
-      if (state.q) p.set('q', state.q);
+      // keep every other query param (utm_*, gclid, fbclid…) and the hash
+      var p = new URLSearchParams(location.search);
+      ['audience', 'type', 'format', 'cost'].forEach(function (k) { if (state[k] !== 'all') p.set(k, state[k]); else p.delete(k); });
+      if (state.q) p.set('q', state.q); else p.delete('q');
       var qs = p.toString();
-      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+      var next = location.pathname + (qs ? '?' + qs : '') + location.hash;
+      if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next);
     }
     d.querySelectorAll('[data-filter]').forEach(function (b) {
       b.addEventListener('click', function () { state[b.dataset.filter] = b.dataset.value; render(); });
@@ -285,7 +307,10 @@
     d.querySelectorAll('[data-topic]').forEach(function (b) {
       b.addEventListener('click', function () {
         cat = b.dataset.topic; renderBlog();
-        history.replaceState(null, '', location.pathname + (cat === 'all' ? '' : '?topic=' + cat));
+        var bp = new URLSearchParams(location.search);
+        if (cat === 'all') bp.delete('topic'); else bp.set('topic', cat);
+        var bqs = bp.toString();
+        history.replaceState(null, '', location.pathname + (bqs ? '?' + bqs : '') + location.hash);
       });
     });
     renderBlog();
@@ -329,12 +354,22 @@
   });
   var seen = {};
   window.addEventListener('message', function (e) {
-    if (typeof e.data !== 'string' || e.origin.indexOf('tally.so') === -1) return;
+    if (typeof e.data !== 'string' || e.origin !== 'https://tally.so') return;
     var m; try { m = JSON.parse(e.data); } catch (err) { return; }
     if (!m || !m.event) return;
     var formId = m.payload && m.payload.formId; // only the form id — answers are never read
     if (m.event === 'Tally.FormLoaded' && !seen.load) { seen.load = 1; track('form_view', { form_id: formId }); }
-    if (m.event === 'Tally.FormPageView' && !seen.start) { seen.start = 1; track('form_start', { form_id: formId }); }
+    // Tally sends FormPageView page 1 together with FormLoaded, so only a later page counts as a start
+    if (m.event === 'Tally.FormPageView' && m.payload && m.payload.page > 1 && !seen.start) { seen.start = 1; track('form_start', { form_id: formId }); }
     if (m.event === 'Tally.FormSubmitted') track('generate_lead', { form_id: formId });
+  });
+  // Single-page forms never reach page 2: the first focus into the form iframe counts as a start.
+  window.addEventListener('blur', function () {
+    var a = d.activeElement;
+    if (!seen.start && a && a.matches && a.matches('iframe[data-tally-src]')) {
+      seen.start = 1;
+      var fid = ((a.getAttribute('data-tally-src') || '').split('/embed/')[1] || '').split('?')[0];
+      track('form_start', { form_id: fid || undefined });
+    }
   });
 })();

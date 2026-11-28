@@ -14,7 +14,7 @@ const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
 ---
-<Base lang={lang} title={t(A.hero.eyebrow, lang)} description={t(A.hero.lead, lang)} path="/about/" image="/images/photos/gen-family-makerspace-session.jpg">
+<Base lang={lang} title={t(A.hero.eyebrow, lang)} description={t(A.seoDescription || A.hero.lead, lang)} path="/about/" image="/images/photos/gen-family-makerspace-session.jpg">
   <section class="page-hero" style={`--hero-img:url(${url('/images/photos/gen-family-makerspace-session.jpg')})`}>
     <div class="container">
       <span class="eyebrow">{t(A.hero.eyebrow, lang)}</span>
@@ -132,7 +132,7 @@ const ar = lang === 'ar';
 
   <section class="section section--tight">
     <div class="container">
-      <CtaBand title={ar ? 'المستقبل مش حاجة نستعد لها وبس. ده حاجة لازم نتعلّم نصنعها.' : 'The future is not something to prepare for. It is something to learn to make.'}>
+      <CtaBand title={ar ? 'المستقبل مش حاجة نستعد لها وبس. ده حاجة لازم نتعلّم نصنعها.' : 'The future is not something we should only prepare for. It is something we should learn to make.'}>
         <a class="btn btn-white btn-lg" href={lp(lang, '/programs/')}>{L.explore_programs} <Icon name="arrow" class="arrow" /></a>
         <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/partners/')}>{L.nav_partners}</a>
       </CtaBand>

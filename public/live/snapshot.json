@@ -1,14 +1,124 @@
 {
   "ok": true,
-  "source": "seed: Tally form analytics (aggregate counts only). Replaced hourly by GitHub Actions once LIVE_API_URL is set.",
-  "generatedAt": "2026-11-26T13:40:00.000Z",
-  "totals": { "d7": 139, "d30": 861, "lastSignupAt": null, "governorates30": null, "daily": null },
+  "source": "Tally form analytics (aggregate completed submissions per form, no personal data), fetched 2026-11-28. Replaced hourly by GitHub Actions once LIVE_API_URL is set.",
+  "generatedAt": "2026-11-28T20:14:54.000Z",
+  "totals": {
+    "d7": 177,
+    "d30": 851,
+    "lastSignupAt": null,
+    "governorates30": null,
+    "daily": null
+  },
   "products": {
-    "bootcamps-all": { "d7": 131, "d30": 603, "lastSignupAt": null, "governorates30": null,
-      "daily": [18, 28, 28, 28, 19, 20, 14, 18, 12, 22, 17, 15, 30, 16] },
-    "learning-studios": { "d7": null, "d30": 210, "lastSignupAt": null, "governorates30": null,
-      "daily": [12, 11, 3, 6, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0] },
-    "maker-diploma": { "d7": null, "d30": 23, "lastSignupAt": null, "governorates30": null, "daily": null },
-    "girls-make": { "d7": 6, "d30": 25, "lastSignupAt": null, "governorates30": null, "daily": null }
+    "bootcamps-all": {
+      "d7": 164,
+      "d30": 625,
+      "lastSignupAt": null,
+      "governorates30": null,
+      "daily": [
+        28,
+        28,
+        19,
+        20,
+        14,
+        18,
+        12,
+        22,
+        17,
+        15,
+        30,
+        28,
+        29,
+        23
+      ]
+    },
+    "learning-studios": {
+      "d7": 3,
+      "d30": 184,
+      "lastSignupAt": null,
+      "governorates30": null,
+      "daily": [
+        3,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "maker-diploma": {
+      "d7": 1,
+      "d30": 17,
+      "lastSignupAt": null,
+      "governorates30": null,
+      "daily": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "girls-make": {
+      "d7": 5,
+      "d30": 21,
+      "lastSignupAt": null,
+      "governorates30": null,
+      "daily": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "edumakers": {
+      "d7": 4,
+      "d30": 4,
+      "lastSignupAt": null,
+      "governorates30": null,
+      "daily": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
   }
 }

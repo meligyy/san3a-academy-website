@@ -25,14 +25,14 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
       </div>
     </div>
     <div>
-      <h3>{L.nav_programs}</h3>
+      <h2>{L.nav_programs}</h2>
       <ul>
         {top.map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`)}>{p[lang]?.title ?? p.en.title}</a></li>)}
-        <li><a href={lp(lang, '/programs/')}>{L.view_all_programs} →</a></li>
+        <li><a href={lp(lang, '/programs/')}>{L.view_all_programs} {lang === 'ar' ? '←' : '→'}</a></li>
       </ul>
     </div>
     <div>
-      <h3>{lang === 'ar' ? 'لمين' : 'Who it’s for'}</h3>
+      <h2>{lang === 'ar' ? 'لمين' : 'Who it’s for'}</h2>
       <ul>
         <li><a href={lp(lang, '/kids/')}>{L.nav_kids}</a></li>
         <li><a href={lp(lang, '/youth/')}>{L.nav_youth}</a></li>
@@ -41,7 +41,7 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
       </ul>
     </div>
     <div>
-      <h3>San3a Academy</h3>
+      <h2>{site.name[lang]}</h2>
       <ul>
         <li><a href={lp(lang, '/about/')}>{L.nav_about}</a></li>
         <li><a href={lp(lang, '/impact/')}>{L.nav_impact}</a></li>
@@ -51,7 +51,7 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
       </ul>
     </div>
     <div>
-      <h3>{L.contact_us}</h3>
+      <h2>{L.contact_us}</h2>
       <ul>
         <li><a href={`mailto:${site.email}`} class="ltr">{site.email}</a></li>
         {site.whatsapp && <li><a href={`https://wa.me/${site.whatsapp}`} rel="noopener" target="_blank">WhatsApp</a></li>}
@@ -63,7 +63,7 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
   </div>
   <div class="stripe-edge" aria-hidden="true"></div>
   <div class="container footer-bottom">
-    <span>© {year} San3a Academy · {L.rights}</span>
+    <span>© {year} {site.name[lang]} · {L.rights}</span>
     <span class="ltr">san3aacademy.com</span>
   </div>
 </footer>

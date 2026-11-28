@@ -64,6 +64,7 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
               <span class="lbl">{t(sl.label, lang)}</span>
             </button>
           ))}
+          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={lang === 'ar' ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
         </div>
       </div>
     </div>
