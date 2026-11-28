@@ -24,30 +24,52 @@ const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], e
 const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice(0, 12);
 ---
 <Base lang={lang} title={lang === 'ar' ? 'صنعة أكاديمي — اتعلّم بإيدك' : 'San3a Academy — Learn by making'} description={t(H.hero.lead, lang)} path="/" image={H.hero.image}>
-  <section class="hero">
+  <section class="hero hero--anim" data-hero>
     <div class="container hero-grid">
-      <div>
+      <div class="hero-copy">
         <span class="eyebrow"><span class="diamond"></span>{t(H.hero.eyebrow, lang)}</span>
-        <h1 class="display">{t(H.hero.titleA, lang)} <span class="red">{t(H.hero.titleB, lang)}</span></h1>
+        <h1 class="display hero-title">
+          <span class="l1">{t(H.hero.titleA, lang)}</span>
+          <span class="rot" aria-hidden="true">
+            {H.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i}>{t(sl.word, lang)}</span>)}
+          </span>
+          <span class="sr-only">{t(H.hero.srTail, lang)}</span>
+        </h1>
         <p class="lead">{t(H.hero.lead, lang)}</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
-          <a class="btn btn-outline btn-lg" href={lp(lang, '/programs/maker-diploma/')}>{t(H.hero.ctaSecondary, lang)}</a>
+          <a class="btn btn-outline btn-lg" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
         </div>
         <div class="mt-3"><LiveTicker lang={lang} /></div>
       </div>
       <div class="hero-media">
-        <img class="photo" src={url(H.hero.image)} alt={t(H.hero.imageAlt, lang)} width="800" height="880" fetchpriority="high" />
-        <Shapes variant="cluster" />
-        <div class="title-box">
-          <p class="t">{t(H.hero.boxTitle, lang)}</p>
-          <p class="s">{t(H.hero.boxLine, lang)}</p>
+        <div class="hero-slides">
+          {H.hero.slides.map((sl, i) => (
+            <figure class:list={['hero-slide', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-hidden={i === 0 ? undefined : 'true'}>
+              <div class="frame"><img class="photo" src={url(sl.image)} alt={t(sl.alt, lang)} width="800" height="880" style={`object-position:${sl.focus || '50% 50%'}`}
+                loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'low'} decoding="async" /></div>
+              <a class="title-box hero-box" href={lp(lang, sl.href)} tabindex={i === 0 ? undefined : '-1'}>
+                <span class="t">{t(sl.label, lang)}</span>
+                <span class="s">{t(sl.line, lang)} <Icon name="arrow" class="arrow" /></span>
+              </a>
+            </figure>
+          ))}
+          <Shapes variant="cluster" />
+        </div>
+        <div class="hero-tabs" aria-label={lang === 'ar' ? 'اختار الفئة' : 'Choose an audience'}>
+          {H.hero.slides.map((sl, i) => (
+            <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-pressed={i === 0 ? 'true' : 'false'}>
+              <span class="track" aria-hidden="true"><span class="fill"></span></span>
+              <span class="lbl">{t(sl.label, lang)}</span>
+            </button>
+          ))}
         </div>
       </div>
     </div>
+    <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
   </section>
 
-  <section class="section section--alt">
+  <section id="paths" class="section section--alt">
     <div class="container">
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{t(H.paths.eyebrow, lang)}</span>

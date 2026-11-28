@@ -40,6 +40,70 @@
     d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  // ---- home hero: audience carousel ----
+  // The active tab's progress-bar animation drives autoplay: when it ends we advance.
+  // Pausing that animation (hover, focus, hidden tab, hero off-screen) pauses the carousel,
+  // and with prefers-reduced-motion there is no animation, so nothing auto-advances.
+  var hero = d.querySelector('[data-hero]');
+  if (hero) {
+    var hSlides = hero.querySelectorAll('.hero-slide');
+    var hWords = hero.querySelectorAll('.rot-w');
+    var hTabs = hero.querySelectorAll('.hero-tab');
+    var hCur = 0, hN = hSlides.length;
+    var restartFill = function () {
+      var f = hTabs[hCur] && hTabs[hCur].querySelector('.fill');
+      if (!f) return;
+      f.style.animation = 'none'; void f.offsetWidth; f.style.animation = '';
+    };
+    var heroGo = function (i) {
+      i = (i + hN) % hN;
+      if (i === hCur) { restartFill(); return; }
+      var prev = hCur; hCur = i;
+      hSlides.forEach(function (s, k) {
+        var on = k === hCur;
+        s.classList.toggle('is-on', on);
+        if (on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true');
+        var a = s.querySelector('a');
+        if (a) { if (on) a.removeAttribute('tabindex'); else a.setAttribute('tabindex', '-1'); }
+      });
+      hWords.forEach(function (w, k) {
+        if (k === hCur) {
+          // reset below the line without animating, then slide up into place
+          w.style.transition = 'none'; w.classList.remove('is-out'); void w.offsetWidth; w.style.transition = '';
+          w.classList.add('is-on');
+        } else if (k === prev) { w.classList.remove('is-on'); w.classList.add('is-out'); }
+        else { w.classList.remove('is-on', 'is-out'); }
+      });
+      hTabs.forEach(function (t, k) {
+        t.classList.toggle('is-on', k === hCur);
+        t.setAttribute('aria-pressed', k === hCur ? 'true' : 'false');
+      });
+      restartFill();
+      hero.classList.remove('bump'); void hero.offsetWidth; hero.classList.add('bump');
+    };
+    hTabs.forEach(function (t, k) {
+      t.addEventListener('click', function () { heroGo(k); });
+      var f = t.querySelector('.fill');
+      if (f) f.addEventListener('animationend', function () { if (k === hCur) heroGo(hCur + 1); });
+    });
+    var hMedia = hero.querySelector('.hero-media');
+    if (hMedia && window.matchMedia && window.matchMedia('(hover: hover)').matches) {
+      hMedia.addEventListener('mouseenter', function () { hero.classList.add('is-hover'); });
+      hMedia.addEventListener('mouseleave', function () { hero.classList.remove('is-hover'); });
+    }
+    hero.addEventListener('focusin', function (e) {
+      var kb = true; try { kb = e.target.matches(':focus-visible'); } catch (err) {}
+      if (kb) hero.classList.add('is-focus');
+    });
+    hero.addEventListener('focusout', function (e) { if (!hero.contains(e.relatedTarget)) hero.classList.remove('is-focus'); });
+    d.addEventListener('visibilitychange', function () { hero.classList.toggle('is-hidden', d.hidden); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { hero.classList.toggle('is-offscreen', !e.isIntersecting); });
+      }).observe(hero);
+    }
+  }
+
   // ---- program sub-nav scroll spy + mobile apply bar ----
   var subLinks = Array.prototype.slice.call(d.querySelectorAll('[data-subnav] a[href^="#"]'));
   if (subLinks.length && 'IntersectionObserver' in window) {
