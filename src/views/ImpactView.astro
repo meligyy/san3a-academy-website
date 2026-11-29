@@ -6,7 +6,7 @@ import CtaBand from '../components/CtaBand.astro';
 import { url, lp, t, pctOf } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
-import { stories } from '../lib/content.js';
+import { stories, cases } from '../lib/content.js';
 import I from '../content/pages/impact.json';
 
 interface Props { lang: 'en' | 'ar' }
@@ -14,6 +14,7 @@ const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
 const quotes = stories.filter((x) => x.quote).slice(0, 3);
+const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'community' ? cases.find((x) => /manshia/.test(x.slug)) : null);
 ---
 <Base lang={lang} title={t(I.hero.title, lang)} description={t(I.hero.lead, lang)} path="/impact/" image="/images/photos/md-class-of-2026-group.jpg">
   <section class="page-hero" style={`--hero-img:url(${url('/images/photos/md-class-of-2026-group.jpg')})`}>
@@ -48,7 +49,10 @@ const quotes = stories.filter((x) => x.quote).slice(0, 3);
             <span class="eyebrow"><span class="diamond"></span>{t(pr.line, lang)}</span>
             <h2 class="h-xl">{t(pr.title, lang)}</h2>
           </div>
-          {pr.slug && !['community', 'edumakers'].includes(pr.slug) && <a class="link-arrow" href={lp(lang, `/programs/${pr.slug}/`)}>{L.see_program} <Icon name="arrow" class="arrow" /></a>}
+          <div class="impact-links">
+            {caseFor(pr.slug) && <a class="btn btn-outline" href={lp(lang, `/partners/cases/${caseFor(pr.slug).slug}/`)}>{ar ? 'اقرأ قصة الشراكة' : 'Read the case study'} <Icon name="arrow" class="arrow" /></a>}
+            {pr.slug && !['community'].includes(pr.slug) && <a class="link-arrow" href={lp(lang, `/programs/${pr.slug}/`)}>{L.see_program} <Icon name="arrow" class="arrow" /></a>}
+          </div>
         </div>
         <div class={`grid ${pr.stats.length > 4 ? 'grid-3' : 'grid-4'}`}>
           {pr.stats.map((st) => (

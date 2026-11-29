@@ -884,3 +884,4 @@ html[lang="ar"] .cc-kicker { letter-spacing: 0; font-size: .85rem; text-transfor
 .case-card--featured .cc-body { padding: clamp(22px, 3.5vw, 40px); justify-content: center; }
 .case-card--featured .cc-title { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
 @media (max-width: 860px) { .case-card--featured { display: flex; } .case-card--featured .cc-media > img { aspect-ratio: 16 / 9; min-height: 0; height: auto; } }
+.impact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }

@@ -7,10 +7,11 @@ import TallyEmbed from '../components/TallyEmbed.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import Faq from '../components/Faq.astro';
 import Lockup from '../components/Lockup.astro';
+import CaseCard from '../components/CaseCard.astro';
 import { url, lp, pctOf } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
-import { programs, stories } from '../lib/content.js';
+import { programs, stories, cases } from '../lib/content.js';
 
 interface Props { lang: 'en' | 'ar'; program: any }
 const { lang, program: p } = Astro.props;
@@ -56,6 +57,7 @@ const courseSchema = {
     ...(p.nextRound && p.nextRound.start ? { startDate: p.nextRound.start } : {}),
   },
 };
+const progCase = cases.find((x) => x.program === p.slug);
 ---
 <Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={p.audience} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={p.audience}>
@@ -231,6 +233,18 @@ const courseSchema = {
             </figure>
           ))}
         </div>
+      </div>
+    </section>
+  )}
+
+  {progCase && (
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{lang === 'ar' ? 'قصة شراكة' : 'Case study'}</span>
+          <h2 class="h-xl">{lang === 'ar' ? 'البرنامج على أرض الواقع' : 'This program in practice'}</h2>
+        </div></div>
+        <div class="case-grid"><CaseCard cs={progCase} lang={lang} featured /></div>
       </div>
     </section>
   )}
