@@ -532,6 +532,10 @@ html[dir="rtl"] .hero-tab .fill { transform-origin: right center; }
 .hero-pause:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 50%; }
 .hero-pause span { display: block; width: 10px; height: 12px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; }
 .hero-pause[aria-pressed="true"] span { width: 0; height: 0; margin-left: 3px; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid currentColor; border-right: 0; }
+/* Hidden from view: tapping a tab, hovering the photo or tabbing into the hero already pause the
+   rotation. It stays for keyboard and screen-reader users and shows up only when it has keyboard focus. */
+.hero-pause:not(:focus-visible) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.hero-pause:focus-visible { position: absolute; inset-inline-end: 0; top: 50%; translate: 0 -50%; background: #fff; }
 
 /* brand stripes sweep in along the bottom edge */
 .hero-stripes { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; display: flex; }
