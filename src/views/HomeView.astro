@@ -31,6 +31,9 @@ const homeStories = (() => {
   return out;
 })();
 const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], educators: ['مدرسين', 'EDUCATORS'] };
+// the lead's second sentence is dropped on short phone screens so the whole hero fits one screen
+const [leadA, ...leadRest] = String(t(H.hero.lead, lang)).split(/(?<=\.)\s+/);
+const leadB = leadRest.join(' ');
 const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice(0, 12);
 ---
 <Base lang={lang} title={lang === 'ar' ? 'صنعة أكاديمي — اتعلّم بإيدك' : 'San3a Academy — Learn by making'} description={t(H.hero.lead, lang)} path="/" image={H.hero.image}>
@@ -45,12 +48,12 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
           </span>
           <span class="sr-only">{t(H.hero.srTail, lang)}</span>
         </h1>
-        <p class="lead">{t(H.hero.lead, lang)}</p>
+        <p class="lead hero-lead">{leadA}{leadB && <span class="lead-more"> {leadB}</span>}</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
           <a class="btn btn-outline btn-lg" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
         </div>
-        <div class="mt-3"><LiveTicker lang={lang} /></div>
+        <div class="hero-live"><LiveTicker lang={lang} /></div>
       </div>
       <div class="hero-media">
         <div class="hero-slides">
@@ -60,7 +63,7 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
                 loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'low'} decoding="async" /></div>
               <a class="title-box hero-box" href={lp(lang, sl.href)} tabindex={i === 0 ? undefined : '-1'}>
                 <span class="t">{t(sl.label, lang)}</span>
-                <span class="s">{t(sl.line, lang)} <Icon name="arrow" class="arrow" /></span>
+                <span class="s"><span class="s-txt">{t(sl.line, lang)}</span> <Icon name="arrow" class="arrow" /></span>
               </a>
             </figure>
           ))}

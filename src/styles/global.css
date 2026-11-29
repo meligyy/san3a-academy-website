@@ -277,8 +277,21 @@ html[lang="ar"] .mega-col h3 { letter-spacing: 0; font-size: .95rem; }
 
 /* ---------- hero (home): animated audience carousel ---------- */
 .hero { position: relative; overflow: hidden; background: var(--paper); }
-.hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; gap: clamp(24px, 5vw, 64px); align-items: center; padding-block: clamp(28px, 3.6vw, 52px) clamp(24px, 3vw, 40px); }
-.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+/* The whole hero (copy, photo, tabs and the partner bar) fills exactly one screen below the header:
+   row 1 takes what the partner bar leaves, the photo absorbs the spare height (see .hero-slides),
+   and type and spacing scale with the screen's height (svh) as well as its width. When the copy
+   can't fit (very short windows, landscape phones) the hero simply grows and the page scrolls. */
+/* (the header is --header-h plus its 1px bottom border) */
+.hero { --hero-h: calc(100vh - var(--header-h) - 1px); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; min-height: var(--hero-h); }
+@supports (height: 100svh) { .hero { --hero-h: calc(100svh - var(--header-h) - 1px); } }
+.hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; gap: clamp(24px, 5vw, 64px); align-items: center; padding-block: clamp(16px, 4.6svh, 56px) clamp(14px, 3.4svh, 40px); }
+.hero .eyebrow { margin-bottom: clamp(.35rem, 1.8svh, .9rem); }
+.hero-lead { margin-bottom: 0; }
+.hero .lead { font-size: clamp(1rem, min(1.6vw, 3svh), 1.25rem); line-height: 1.55; }
+html[lang="ar"] .hero .lead { font-size: clamp(.95rem, min(1.3vw, 2.7svh), 1.1rem); line-height: 1.8; }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: clamp(14px, 3.8svh, 30px); }
+.hero-cta .btn-lg { min-height: clamp(46px, 7.4svh, 56px); }
+.hero-live { margin-top: clamp(10px, 2.8svh, 24px); }
 .hero h1 .red { color: var(--red); }
 
 /* copy: staggered entrance (base state is visible, so reduced motion shows everything) */
@@ -290,7 +303,8 @@ html[lang="ar"] .mega-col h3 { letter-spacing: 0; font-size: .95rem; }
 @keyframes heroUp { from { opacity: 0; transform: translateY(18px); } }
 
 /* headline with a rotating, audience-synced ending */
-h1.hero-title { font-size: clamp(2rem, 4.1vw, 3.5rem); }
+h1.hero-title { font-size: clamp(2rem, min(4.1vw, 7.6svh), 3.5rem); margin-bottom: clamp(8px, 2.4svh, 26px); }
+html[lang="ar"] h1.hero-title { font-size: clamp(1.7rem, min(3.8vw, 6.9svh), 3.2rem); }
 @media (min-width: 380px) { .hero-title .rot-w { white-space: nowrap; } }
 .hero-title .l1 { display: block; }
 .hero-title .rot { display: grid; color: var(--red); }
@@ -301,7 +315,9 @@ h1.hero-title { font-size: clamp(2rem, 4.1vw, 3.5rem); }
 /* media: crossfading slides with a slow zoom */
 .hero-media { position: relative; animation: heroIn 1s .15s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes heroIn { from { opacity: 0; transform: translateY(24px) scale(.985); } }
-.hero-slides { position: relative; aspect-ratio: 4 / 3.7; }
+/* the photo stretches to the row's height (minus the tabs), never taller than its own width */
+.hero-media { align-self: stretch; display: flex; flex-direction: column; justify-content: center; min-height: 0; container-type: inline-size; }
+.hero-slides { position: relative; flex: 1 1 0; min-height: 220px; max-height: 620px; max-height: 100cqw; }
 .hero-slide { position: absolute; inset: 0; margin: 0; opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility 0s .9s; }
 .hero-slide.is-on { opacity: 1; visibility: visible; z-index: 1; transition: opacity .9s ease, visibility 0s; }
 .hero-slide .frame { position: absolute; inset: 0; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); background: var(--line-2); }
@@ -332,7 +348,7 @@ html[dir="rtl"] .hero-box:hover .arrow { transform: scaleX(-1) translateX(3px); 
 @keyframes dBob { 40% { transform: translateY(-6px); } }
 
 /* tabs with progress bars: the active bar's animation drives autoplay (see site.js) */
-.hero-tabs { display: flex; gap: 12px; margin-top: 18px; position: relative; z-index: 2; }
+.hero-tabs { flex: none; display: flex; gap: 12px; margin-top: clamp(8px, 2svh, 18px); position: relative; z-index: 2; }
 .hero-tab { flex: 1; min-height: 44px; padding: 6px 0; background: none; border: 0; cursor: pointer; text-align: start; font: inherit; font-weight: 700; font-size: .92rem; color: var(--ink-3); }
 .hero-tab .track { display: block; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; margin-bottom: 8px; }
 .hero-tab .fill { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left center; }
@@ -359,14 +375,70 @@ html[dir="rtl"] .hero-tab .fill { transform-origin: right center; }
 .hero-stripes span:nth-child(7) { background: var(--s7); } .hero-stripes span:nth-child(8) { background: var(--s8); }
 @keyframes stripeUp { from { transform: scaleY(0); } }
 
-@media (max-width: 900px) {
-  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+/* stacked: phones, small tablets and portrait tablets — photo on top, its height flexes with the screen */
+@media (max-width: 900px), (max-width: 1100px) and (orientation: portrait) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; align-items: start; gap: clamp(12px, 2.6svh, 32px); padding-block: clamp(10px, 2.2svh, 40px) clamp(12px, 2.6svh, 40px); }
   .hero-media { order: -1; }
-  .hero-slides { aspect-ratio: 16 / 11; }
+  .hero-slides { min-height: clamp(128px, 24svh, 240px); max-height: 75cqw; }
+  .hero-tabs { margin-top: clamp(6px, 1.2svh, 14px); }
+}
+@media (max-width: 900px) {
   .hero-box { inset-inline-start: 12px; bottom: 12px; max-width: calc(100% - 24px); padding: 12px 16px 11px; }
   .hero-box::after { display: none; }
   .hero-box .t { font-size: 1.25rem; }
   .hero-box .s { font-size: .9rem; }
+}
+@media (max-width: 600px) {
+  h1.hero-title { font-size: clamp(1.6rem, min(7.8vw, 5.2svh), 2.3rem); }
+  html[lang="ar"] h1.hero-title { font-size: clamp(1.5rem, min(7.2vw, 4.6svh), 2.1rem); }
+  .hero .lead { font-size: 1rem; line-height: 1.5; }
+  html[lang="ar"] .hero .lead { font-size: .95rem; line-height: 1.7; }
+  .hero-cta { gap: 10px; }
+  .hero-cta .btn-lg { flex: 1 1 auto; min-height: 48px; padding: .55em 1em; font-size: 1rem; }
+  html[lang="ar"] .hero-cta .btn-lg { font-size: .95rem; }
+  .hero-box { padding: 9px 13px 8px; }
+  .hero-box .t { font-size: 1.12rem; }
+  .hero-box .s { font-size: .82rem; }
+  .hero-tab { min-height: 40px; font-size: .88rem; }
+  .hero-tab .track { margin-bottom: 6px; }
+  .hero-pause { width: 40px; height: 40px; }
+  .hero .live-ticker { font-size: .92rem; gap: 4px 10px; }
+  .hero .live-ticker .lt-full { display: none; }
+  .hero .live-ticker .lt-short { display: inline; }
+  /* phones: tighter rhythm so photo + copy + partner bar share one screen */
+  .hero-grid { gap: 12px; padding-block: clamp(8px, 1.6svh, 16px) clamp(8px, 1.4svh, 16px); }
+  .hero-slides { min-height: clamp(104px, 19svh, 220px); }
+  html[lang="ar"] h1.hero-title { line-height: 1.3; }
+  .hero .eyebrow { margin-bottom: 6px; }
+  h1.hero-title { margin-bottom: clamp(6px, 1.2svh, 12px); }
+  .hero-cta { margin-top: clamp(12px, 2svh, 18px); }
+  .hero-live { margin-top: clamp(8px, 1.6svh, 14px); }
+  .hero-partners { padding-block: 8px 16px; }
+  .hp-marquee { zoom: .8; }
+}
+@media (max-width: 380px) {
+  .hero .live-ticker [data-wrap="d7"] { display: none; }
+  .hero-cta { gap: 8px; }
+  .hero-cta .btn-lg { padding-inline: .8em; font-size: .94rem; }
+}
+/* short screens: the live ticker uses its short label so it stays on one or two lines */
+@media (max-height: 760px) {
+  .hero .live-ticker { gap: 4px 12px; line-height: 1.45; }
+  .hero .live-ticker .lt-full { display: none; }
+  .hero .live-ticker .lt-short { display: inline; }
+}
+/* short phones: keep the lead's first sentence only, then drop the lead altogether;
+   the audience label on the (now short) photo becomes a slim one-line tag */
+@media (max-width: 600px) and (max-height: 760px) {
+  .hero-lead .lead-more { display: none; }
+  .hero-box { display: flex; align-items: baseline; gap: 10px; padding: 7px 12px 6px; }
+  .hero-box .t { flex: none; margin: 0; font-size: 1.02rem; }
+  .hero-box .s { min-width: 0; font-size: .78rem; }
+  .hero-box .s-txt { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (max-width: 600px) and (max-height: 620px) {
+  .hero-lead { display: none; }
+  .hero .live-ticker [data-wrap="d7"] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-tab.is-on .fill { transform: scaleX(1); }
@@ -458,6 +530,7 @@ html[lang="ar"] .live-tag { letter-spacing: 0; font-size: .85rem; }
 .live-badge .live-dot { width: 8px; height: 8px; }
 .live-badge .live-dot::after { inset: -4px; }
 .live-ticker { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 1rem; }
+.live-ticker .lt-short { display: none; }
 .live-ticker b { font-family: "Montserrat", var(--f-display); font-weight: 800; }
 .on-dark .muted { color: #D9C6CB; }
 
@@ -718,7 +791,7 @@ html[dir="rtl"] .count-bar > i { transform-origin: right center; }
 @keyframes sparkFill { from { opacity: 0; } }
 
 /* ---------- hero partner bar ---------- */
-.hero-partners { position: relative; z-index: 1; border-top: 1px solid var(--line-2); padding-block: 18px 30px; animation: heroUp .8s .6s cubic-bezier(.2,.7,.2,1) both; }
+.hero-partners { position: relative; z-index: 1; border-top: 1px solid var(--line-2); padding-block: clamp(8px, 2svh, 18px) clamp(16px, 3.4svh, 30px); animation: heroUp .8s .6s cubic-bezier(.2,.7,.2,1) both; }
 .hp-inner { display: flex; align-items: center; gap: 28px; }
 .hp-label { flex: none; margin: 0; max-width: 10em; font-weight: 800; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); line-height: 1.35; }
 html[lang="ar"] .hp-label { letter-spacing: 0; font-size: .85rem; text-transform: none; }
@@ -738,8 +811,9 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 .pname--sm { font-size: .92rem; letter-spacing: .02em; transition: color .3s; }
 .hp-item a:hover .pname { color: var(--red); }
 @media (max-width: 760px) {
-  .hp-inner { flex-direction: column; align-items: stretch; gap: 10px; }
-  .hp-label { max-width: none; }
+  .hp-inner { gap: 14px; }
+  .hp-label { max-width: 9em; font-size: .66rem; line-height: 1.3; }
+  html[lang="ar"] .hp-label { font-size: .8rem; max-width: 5.5em; line-height: 1.35; }
   .hp-item { padding-inline-end: 36px; }
 }
 @media (prefers-reduced-motion: reduce) {
