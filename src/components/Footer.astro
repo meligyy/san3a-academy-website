@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import Shapes from './Shapes.astro';
 import Img from './Img.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
@@ -97,6 +98,6 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
   </div>
   <div class="container footer-bottom">
     <span>© {year} {site.name[lang]} · {L.rights}</span>
-    <span class="ltr">san3aacademy.com</span>
+    <Shapes variant="cluster" class="fb-shapes" />
   </div>
 </footer>
