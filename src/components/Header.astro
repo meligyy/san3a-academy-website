@@ -42,15 +42,13 @@ const audLinks = [
   { href: '/youth/', label: L.nav_youth },
   { href: '/educators/', label: L.nav_educators },
 ];
-const orgsMenu = [
-  { href: '/partners/', label: L.nav_partners, desc: L.partners_desc, icon: 'link' },
-  { href: '/partners/cases/', label: L.nav_cases, desc: L.cases_desc, icon: 'award' },
-  { href: '/impact/', label: L.nav_our_impact, desc: L.impact_desc, icon: 'level' },
-];
+// Every page sits in exactly ONE menu (owner's rule): Case studies under Blog, Impact under About,
+// so "For organisations" is a plain link to the Partner page.
+const orgsCurrent = path === '/partners/' ? 'page' : undefined;
 const blogMenu = [
   { href: '/blog/', label: L.nav_articles, short: L.nav_blog, desc: L.blog_desc, icon: 'book' },
   { href: '/stories/', label: L.nav_stories, desc: L.stories_desc, icon: 'users' },
-  // the owner wants Case studies in the Blog menu, next to Stories and News & Events (also under For organisations)
+  // the owner wants Case studies here, next to Stories and News & Events
   { href: '/partners/cases/', label: L.nav_cases, desc: L.cases_desc, icon: 'award' },
   { href: '/news/', label: L.nav_news, desc: L.news_desc, icon: 'calendar' },
 ];
@@ -61,8 +59,6 @@ const aboutMenu = [
 ];
 const cur = (href, list = []) => currentFor(path, href, list.map((m) => m.href));
 const dropdowns = [
-  // /impact/ is listed for organisations too, but its "you are here" home is About
-  { id: 'orgs', label: L.nav_orgs, items: orgsMenu, active: path.startsWith('/partners/') && !path.startsWith('/partners/cases/') },
   { id: 'blog', label: L.nav_blog, items: blogMenu, active: blogMenu.some((m) => cur(m.href, blogMenu)), latest: true },
   { id: 'about', label: L.nav_about, items: aboutMenu, active: aboutMenu.some((m) => cur(m.href, aboutMenu)), end: true },
 ];
@@ -108,6 +104,7 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       {audLinks.map((l) => (
         <a href={lp(lang, l.href)} aria-current={cur(l.href)}>{l.label}</a>
       ))}
+      <a href={lp(lang, '/partners/')} aria-current={orgsCurrent}>{L.nav_orgs}</a>
       {dropdowns.map((dd) => (
         <div class:list={['nav-dd', dd.end && 'nav-dd--end']}>
           <button class:list={['nav-trigger', dd.active && 'is-active']} type="button" aria-expanded="false" aria-controls={`dd-${dd.id}`} data-menu-toggle>
@@ -161,13 +158,7 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
           </li>
         ))}
         <li class="dg dg--orgs">
-          <a class="dg-link" href={lp(lang, '/partners/')} aria-current={cur('/partners/', orgsMenu)}>{L.nav_orgs}</a>
-          <details class="dg-more" open={path.startsWith('/partners/cases/') || undefined}>
-            <summary><span class="sr-only">{L.nav_orgs}: </span>{L.nav_more}<Icon name="chevron" /></summary>
-            <ul>
-              {orgsMenu.slice(1).map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, orgsMenu)}>{m.label}</a></li>)}
-            </ul>
-          </details>
+          <a class="dg-link" href={lp(lang, '/partners/')} aria-current={orgsCurrent}>{L.nav_orgs}</a>
         </li>
       </ul>
       <a class="drawer-all link-arrow" href={catalog} aria-current={path === '/programs/' ? 'page' : undefined}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
