@@ -460,6 +460,8 @@ html[dir="rtl"] .page-hero::after { background: linear-gradient(-90deg, rgba(36,
 .breadcrumb { font-size: .9rem; color: #D6C2C8; margin-bottom: 18px; display: flex; gap: 8px; flex-wrap: wrap; }
 .breadcrumb a { color: #fff; text-decoration: none; }
 .breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb--light { color: var(--ink-3); }
+.breadcrumb--light a { color: var(--ink-2); }
 
 /* ---------- cards ---------- */
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); }
@@ -876,6 +878,8 @@ html[lang="ar"] .story-art .p { text-transform: none; letter-spacing: 0; }
 .story-text--lead { font-family: var(--f-sub); font-weight: 700; color: var(--night); font-size: 1.02rem; line-height: 1.55; }
 .story-who { margin-top: auto; padding-top: 6px; border-top: 1px solid var(--line-2); }
 .story-name { margin: 8px 0 2px; font-size: 1.02rem; font-family: var(--f-body); font-weight: 700; }
+/* white cards keep dark text even inside a .section--night band (whose h3s are white) */
+.story .story-name { color: var(--ink); }
 .story-role { margin: 0; font-size: .88rem; color: var(--ink-3); line-height: 1.45; }
 .story-link { font-size: .92rem; }
 /* featured story: photo and words side by side */

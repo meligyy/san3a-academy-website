@@ -1,0 +1,20 @@
+---
+// Visible breadcrumb trail + matching BreadcrumbList JSON-LD (one source for both).
+// items: [{ label, href? }] — hrefs are language-neutral ('/programs/'); the last item is the
+// current page and is not linked. `light` is for pale backgrounds (default: dark page heroes).
+import { lp } from '../lib/url.js';
+import { seo } from '../lib/seo.js';
+interface Props { lang: 'en' | 'ar'; items: { label: string; href?: string }[]; light?: boolean; class?: string }
+const { lang, items, light = false, class: cls } = Astro.props;
+const ld = seo(Astro.site).breadcrumbLd(lang, items);
+const last = items.length - 1;
+---
+<nav class:list={['breadcrumb', light && 'breadcrumb--light', cls]} aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}>
+  {items.map((it, i) => (
+    <>
+      {i > 0 && <span class="bc-sep" aria-hidden="true">/</span>}
+      {it.href && i < last ? <a href={lp(lang, it.href)}>{it.label}</a> : <span aria-current={i === last ? 'page' : undefined}>{it.label}</span>}
+    </>
+  ))}
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
