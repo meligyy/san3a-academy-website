@@ -121,11 +121,38 @@
     var panel = d.getElementById(btn.getAttribute('aria-controls'));
     if (panel) menus.push({ btn: btn, panel: panel, dd: btn.hasAttribute('data-menu-toggle') });
   });
-  function setMenu(m, open) { m.panel.classList.toggle('is-open', open); m.btn.setAttribute('aria-expanded', String(open)); }
+  function setMenu(m, open) {
+    clearTimeout(m.hoverT); m.hoverT = 0;
+    if (!open) m.byHover = false;
+    m.panel.classList.toggle('is-open', open); m.btn.setAttribute('aria-expanded', String(open));
+  }
+  // with a mouse, menus also open on hover (a short delay so passing over the bar doesn't flash them)
+  // and close a moment after the pointer leaves both the trigger and its panel
+  var canHover = !!(window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
   function menuLinks(m) { return Array.prototype.slice.call(m.panel.querySelectorAll('a[href]')); }
   menus.forEach(function (m) {
+    if (canHover) {
+      var wrap = m.btn.parentNode;
+      wrap.addEventListener('pointerenter', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        clearTimeout(m.hoverT);
+        if (m.panel.classList.contains('is-open')) return;
+        m.hoverT = setTimeout(function () {
+          menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
+          setMenu(m, true); m.byHover = true;
+        }, 90);
+      });
+      wrap.addEventListener('pointerleave', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        clearTimeout(m.hoverT);
+        if (!m.panel.classList.contains('is-open')) return;
+        m.hoverT = setTimeout(function () { setMenu(m, false); }, 260);
+      });
+    }
     m.btn.addEventListener('click', function (e) {
       e.stopPropagation();
+      // a click on a trigger whose menu the hover just opened keeps it open instead of closing it
+      if (m.byHover && m.panel.classList.contains('is-open')) { m.byHover = false; return; }
       var open = !m.panel.classList.contains('is-open');
       menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
       setMenu(m, open);
