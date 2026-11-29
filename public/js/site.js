@@ -805,6 +805,30 @@
     }
   });
 
+  // ---- Tally forms as popups: a[data-tally-popup="<formId>"] opens the form over the page; without JS, or
+  // while Tally's script can't load, the link itself opens the form in a new tab. Submits are reported by
+  // the Tally message listener above. ----
+  d.querySelectorAll('a[data-tally-popup]').forEach(function (a) {
+    var fid = a.getAttribute('data-tally-popup');
+    var warm = function () { loadTallyJs(); };
+    a.addEventListener('pointerenter', warm, { once: true });
+    a.addEventListener('focus', warm, { once: true });
+    if ('IntersectionObserver' in window) {
+      var tio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { warm(); tio.disconnect(); } }, { rootMargin: '300px 0px' });
+      tio.observe(a);
+    }
+    a.addEventListener('click', function (e) {
+      if (!window.Tally || typeof window.Tally.openPopup !== 'function') return; // falls back to the new-tab link
+      e.preventDefault();
+      var q = new URLSearchParams(location.search), hf = { lang: d.documentElement.lang || 'en', source: a.getAttribute('data-source') || 'site', originPage: location.pathname };
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hf[k] = q.get(k); });
+      window.Tally.openPopup(fid, {
+        layout: 'modal', width: 680, overlay: true, hiddenFields: hf,
+        onClose: function () { try { a.focus({ preventScroll: true }); } catch (err) {} },
+      });
+    });
+  });
+
   // ---- floating WhatsApp button: slides in 30 s after the page opens and leaves after a minute; a swipe
   // (or the ×, or Escape) dismisses it for the rest of the visit (sessionStorage). It never vanishes
   // while it's hovered or focused. ----

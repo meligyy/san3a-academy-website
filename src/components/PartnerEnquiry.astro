@@ -1,17 +1,18 @@
 ---
 // The on-page path for organisations (/partners/#enquire). Every partner CTA on the site points here.
-// With site.tally.partner set, the Tally form is embedded; until then a pre-filled email (subject plus the
-// questions we need answered) with the address shown in full and a copy button, so nobody depends on a
-// desktop mail client.
+// The main action opens the Tally partnership form as a popup on the page (site.js, [data-tally-popup]);
+// without JS the same link opens the form in a new tab. WhatsApp and email stay as quick alternatives,
+// and without a form id the pre-filled email takes the main slot.
 import Icon from './Icon.astro';
-import TallyEmbed from './TallyEmbed.astro';
 import CopyText from './CopyText.astro';
 import { lp } from '../lib/url.js';
 import { site } from '../data/site.js';
+import { waHref } from '../lib/wa.js';
 interface Props { lang: 'en' | 'ar'; id?: string }
 const { lang, id = 'enquire' } = Astro.props;
 const ar = lang === 'ar';
-const formId = site.tally && site.tally.partner;
+const pf = site.tally && site.tally.partner;
+const formId = pf ? (typeof pf === 'string' ? pf : pf[lang] || pf.en) : null;
 const asks = ar
   ? ['مؤسستك ودورك فيها', 'مين المتعلمين: السن والعدد والمكان', 'عايزين تعملوا إيه: برنامج أو تدريب مدرسين أو معمل تصنيع أو مناهج', 'المدة اللي في دماغك والميزانية التقريبية']
   : ['Your organisation and your role', 'Who your learners are: age, number and location', 'What you would like to build: a program, educator training, a makerspace or curricula', 'Your timeline and a rough budget'];
@@ -25,19 +26,23 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=$
       <div class="enquire-copy">
         <span class="eyebrow"><span class="diamond"></span>{ar ? 'للمؤسسات والجهات المانحة' : 'For organisations and funders'}</span>
         <h2 class="h-xl" id={`${id}-title`}>{ar ? 'احكيلنا عايزين تبنوا إيه' : 'Tell us what you’d like to build'}</h2>
-        <p class="lead">{ar ? 'ابعت لفريق الشراكات نبذة قصيرة، وهنرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Send our partnerships team a short note. We reply within two working days with next steps.'}</p>
-        <p class="enquire-asks-t">{ar ? 'يساعدنا لو كتبت:' : 'It helps to include:'}</p>
+        <p class="lead">{formId ? (ar ? 'املأ استمارة قصيرة عن مؤسستك واللي عايزين تبنوه، وفريق الشراكات هيرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Fill in a short form about your organisation and what you’d like to build. Our partnerships team replies within two working days with next steps.') : (ar ? 'ابعت لفريق الشراكات نبذة قصيرة، وهنرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Send our partnerships team a short note. We reply within two working days with next steps.')}</p>
+        <p class="enquire-asks-t">{formId ? (ar ? 'الاستمارة بتسأل عن:' : 'The form asks about:') : (ar ? 'يساعدنا لو كتبت:' : 'It helps to include:')}</p>
         <ul class="enquire-asks">{asks.map((a) => <li>{a}</li>)}</ul>
       </div>
       <div class="enquire-card">
         {formId ? (
-          <TallyEmbed formId={formId} lang={lang} title={ar ? 'استمارة الشراكة' : 'Partnership enquiry form'} height={560} />
+          <>
+            <a class="btn btn-primary btn-lg enquire-btn" href={`https://tally.so/r/${formId}?lang=${lang}&source=partners`} target="_blank" rel="noopener" data-tally-popup={formId} data-source="partner_enquiry" data-track="partner_click">{ar ? 'املأ استمارة الشراكة' : 'Fill in the partnership form'} <Icon name="arrow" class="arrow" /></a>
+            <p class="enquire-note">{ar ? 'حوالي دقيقتين، وبتتفتح هنا في الصفحة.' : 'About two minutes. It opens right here on the page.'}</p>
+          </>
         ) : (
           <>
             <a class="btn btn-primary btn-lg enquire-btn" href={mail} data-track="partner_click"><Icon name="mail" style="width:20px;height:20px" />{ar ? 'ابعت لفريق الشراكات' : 'Email the partnerships team'}</a>
             <p class="enquire-note">{ar ? 'بيفتح رسالة جاهزة فيها الأسئلة دي في برنامج الإيميل عندك.' : 'Opens a ready-made email with these questions in your mail app.'}</p>
           </>
         )}
+        {site.whatsapp && <a class="btn btn-wa enquire-wa" href={waHref(lang, ar ? 'شراكة مع صنعة أكاديمي' : 'a partnership with San3a Academy')} target="_blank" rel="noopener" data-track="partner_whatsapp"><Icon name="whatsapp" />{ar ? 'أو كلّمنا على واتساب' : 'Or chat with us on WhatsApp'}<span class="sr-only"> ({ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})</span></a>}
         <div class="enquire-direct">
           <span class="enquire-label">{ar ? 'أو ابعت من أي إيميل على:' : 'Or write from any inbox to:'}</span>
           <div class="enquire-mail">
@@ -45,7 +50,6 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=$
             <CopyText text={site.email} lang={lang} track="partner_copy_email" />
           </div>
         </div>
-        {site.whatsapp && <a class="btn btn-outline enquire-wa" href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(subject)}`} target="_blank" rel="noopener" data-track="partner_whatsapp"><Icon name="whatsapp" style="width:18px;height:18px" />WhatsApp<span class="sr-only"> ({ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})</span></a>}
         <p class="enquire-learner">{ar ? 'عايز تشترك في برنامج بنفسك؟' : 'Looking to join a program yourself?'} <a href={lp(lang, '/programs/')}>{ar ? 'شوف البرامج' : 'See our programs'}</a></p>
       </div>
     </div>
@@ -70,7 +74,9 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=$
   .enquire-label { font-size: .9rem; color: var(--ink-2); font-weight: 600; }
   .enquire-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
   .enquire-mail a { font-weight: 700; color: var(--red); font-size: 1.08rem; overflow-wrap: anywhere; }
-  .enquire-wa { align-self: flex-start; }
+  .enquire-wa { width: 100%; white-space: normal; text-align: center; }
+  .enquire-btn .arrow { flex: none; }
+  :global(html[dir="rtl"]) .enquire-btn .arrow { transform: scaleX(-1); }
   .enquire-learner { margin: 4px 0 0; font-size: .9rem; color: var(--ink-3); }
   .enquire-learner a { color: var(--ink-2); font-weight: 700; }
   @media (max-width: 860px) { .enquire { grid-template-columns: minmax(0, 1fr); } }

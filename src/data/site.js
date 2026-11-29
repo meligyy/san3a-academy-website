@@ -65,7 +65,7 @@ export const site = {
     girlsMake: 'VL2xLJ',      // Girls Make scholarship application
     eduMakers: '7XqaE2',      // EduMakers diploma application (teachers)
     studios: 'WObLzk',        // Learning Studios (kids, parents register)
-    partner: '',              // Partner enquiry (organisations) — when set, embedded at /partners/#enquire instead of the pre-filled email
+    partner: { en: '9NQPkQ', ar: 'BE7qyQ' }, // Partner enquiry (organisations): opens as a popup from /partners/#enquire
     newsletter: { en: 'OQGVe7', ar: 'peOZXb' }, // Newsletter sign-up (footer), one form per language; the footer email pre-fills it via the `email` hidden field
   },
 
