@@ -831,15 +831,30 @@
 
   // ---- floating WhatsApp button: slides in 30 s after the page opens and leaves after a minute; a swipe
   // (or the ×, or Escape) dismisses it for the rest of the visit (sessionStorage). It never vanishes
-  // while it's hovered or focused. ----
+  // while it's hovered, focused or its chat panel is open. A tap opens the chat panel: quick topics and
+  // a message box whose Send hands the message over to WhatsApp, pre-filled. ----
   var wa = d.querySelector('[data-wa]');
   if (wa) {
     var WA_KEY = 'san3a-wa-dismissed', WA_SHOW = 30000, WA_STAY = 60000;
     var waRtl = d.documentElement.dir === 'rtl';
     var waGone = false;
     try { waGone = sessionStorage.getItem(WA_KEY) === '1'; } catch (e) {}
-    var waShowT = 0, waHideT = 0, waHold = false;
+    var waShowT = 0, waHideT = 0, waHold = false, waOpen = false;
     var waLink = wa.querySelector('.wa-fab');
+    var waPanel = wa.querySelector('.wa-panel'), waForm = wa.querySelector('[data-wa-form]');
+    var waText = waForm && waForm.querySelector('textarea'), waLog = wa.querySelector('[data-wa-log]');
+    var waTopic = '';
+    var waFine = !!(window.matchMedia && window.matchMedia('(pointer: fine)').matches);
+    var waGrow = function () { if (!waText) return; waText.style.height = 'auto'; waText.style.height = Math.min(120, waText.scrollHeight + 2) + 'px'; };
+    var waSetOpen = function (open, refocus) {
+      if (!waPanel) return;
+      waOpen = open;
+      waPanel.hidden = !open;
+      wa.classList.toggle('is-open', open);
+      waLink.setAttribute('aria-expanded', String(open));
+      if (open) { if (waFine && waText) waText.focus(); else waPanel.focus(); }
+      else if (refocus) { try { waLink.focus({ preventScroll: true }); } catch (e) {} }
+    };
     var waReset = function () { wa.classList.remove('is-dragging'); wa.style.removeProperty('--wa-dx'); wa.style.removeProperty('--wa-dy'); };
     var waHide = function (dismiss, dirX, dirY) {
       clearTimeout(waShowT); clearTimeout(waHideT);
@@ -847,10 +862,11 @@
       wa.style.setProperty('--wa-dir-x', String(dirX == null ? (waRtl ? -1 : 1) : dirX));
       wa.style.setProperty('--wa-dir-y', String(dirY || 0));
       if (wa.contains(d.activeElement)) d.activeElement.blur();
+      if (waOpen) waSetOpen(false);
       waReset();
       wa.classList.add('is-out'); wa.classList.remove('is-in');
     };
-    var waTimeUp = function () { if (waHold) { waHideT = setTimeout(waTimeUp, 2000); return; } waHide(false); };
+    var waTimeUp = function () { if (waHold || waOpen) { waHideT = setTimeout(waTimeUp, 2000); return; } waHide(false); };
     if (!waGone) waShowT = setTimeout(function () { wa.classList.add('is-in'); waHideT = setTimeout(waTimeUp, WA_STAY); }, WA_SHOW);
     wa.addEventListener('pointerenter', function () { waHold = true; });
     wa.addEventListener('pointerleave', function () { waHold = false; });
@@ -858,7 +874,11 @@
     wa.addEventListener('focusout', function (e) { if (!wa.contains(e.relatedTarget)) waHold = false; });
     var waX = wa.querySelector('[data-wa-x]');
     if (waX) waX.addEventListener('click', function () { waHide(true); track('whatsapp_dismiss', { method: 'close' }); });
-    wa.addEventListener('keydown', function (e) { if (e.key === 'Escape' || e.key === 'Esc') { waHide(true); track('whatsapp_dismiss', { method: 'escape' }); } });
+    wa.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' && e.key !== 'Esc') return;
+      if (waOpen) { waSetOpen(false, true); return; } // Escape closes the chat first
+      waHide(true); track('whatsapp_dismiss', { method: 'escape' });
+    });
     // swipe: the button follows the finger; past 56px sideways or downwards it flies out that way
     var wsx = 0, wsy = 0, wDown = false, wMoved = false, wPid = null;
     waLink.addEventListener('pointerdown', function (e) {
@@ -888,5 +908,41 @@
     waLink.addEventListener('dragstart', function (e) { e.preventDefault(); });
     // a swipe is not a tap: swallow the click that follows a drag (before the analytics listener sees it)
     waLink.addEventListener('click', function (e) { if (wMoved) { e.preventDefault(); e.stopImmediatePropagation(); wMoved = false; } }, true);
+    // a tap opens (or closes) the chat panel instead of leaving for WhatsApp straight away
+    if (waPanel && waForm && waText) {
+      waLink.addEventListener('click', function (e) { e.preventDefault(); waSetOpen(!waOpen, false); });
+      wa.querySelector('[data-wa-close]').addEventListener('click', function () { waSetOpen(false, true); });
+      d.addEventListener('click', function (e) { if (waOpen && !wa.contains(e.target)) waSetOpen(false); });
+      wa.querySelectorAll('[data-wa-topic]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          waTopic = b.textContent.trim();
+          waText.value = b.getAttribute('data-wa-topic');
+          waGrow(); waText.focus();
+          try { waText.setSelectionRange(waText.value.length, waText.value.length); } catch (err) {}
+        });
+      });
+      waText.addEventListener('input', waGrow);
+      waText.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && !e.shiftKey && waFine) { e.preventDefault(); if (waForm.requestSubmit) waForm.requestSubmit(); else waForm.dispatchEvent(new Event('submit', { cancelable: true })); }
+      });
+      waForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var msg = waText.value.trim();
+        if (!msg) { waText.focus(); return; }
+        var about = wa.getAttribute('data-about');
+        var full = msg + (about ? '\n\n(' + waForm.getAttribute('data-from') + ': ' + about + ')' : '');
+        var url = 'https://wa.me/' + wa.getAttribute('data-num') + '?text=' + encodeURIComponent(full);
+        window.open(url, '_blank', 'noopener');
+        var out = d.createElement('p'); out.className = 'wa-msg wa-msg--out'; out.textContent = msg;
+        var note = d.createElement('p'); note.className = 'wa-msg wa-msg--note';
+        note.appendChild(d.createTextNode(waForm.getAttribute('data-sent-note') + ' '));
+        var link = d.createElement('a'); link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = waForm.getAttribute('data-sent-link');
+        note.appendChild(link);
+        waLog.appendChild(out); waLog.appendChild(note);
+        waLog.scrollTop = waLog.scrollHeight;
+        waText.value = ''; waGrow();
+        track('whatsapp_click', { method: 'chat', topic: waTopic || undefined });
+      });
+    }
   }
 })();

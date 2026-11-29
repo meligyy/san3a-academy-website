@@ -3,9 +3,12 @@
 // pre-filled with the program or page the visitor is on, so the team knows what they're asking about.
 // Timing and gestures live in public/js/site.js: it slides in 30 s after the page opens, leaves after a
 // minute, and a swipe (or the ×, or Escape) dismisses it for the rest of the visit. Without JS it just shows.
+// A tap opens a chat-style panel (greeting, quick topics, a message box); Send hands the message over to
+// WhatsApp, pre-filled, noting the page it came from. Without JS the button opens WhatsApp directly.
 // Sits in the inline-end corner (left in Arabic), lifts above a program page's mobile Apply bar, and
 // hides while the phone menu is open.
 import Icon from './Icon.astro';
+import Img from './Img.astro';
 import { site } from '../data/site.js';
 import { getProgram } from '../lib/content.js';
 import { waHref } from '../lib/wa.js';
@@ -20,11 +23,38 @@ const about = prog ? (prog[lang] || prog.en).title : (path === '/' ? '' : pageNa
 const href = waHref(lang, about);
 const label = ar ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp';
 const hours = site.whatsappHours ? site.whatsappHours[lang] : '';
+// quick topics: each fills the message box with a starter the visitor can edit
+const T = ar
+  ? [['البرامج والأسعار', 'أهلًا! عايز أعرف عن برامجكم وأسعارها.'], ['ستوديوهات الأطفال', 'أهلًا! عايز أعرف عن ستوديوهات التعلّم للأطفال.'], ['دبلومة الميكر', 'أهلًا! عندي سؤال عن دبلومة الميكر.'], ['الشراكات', 'أهلًا! عايزين نتكلم عن شراكة مع صنعة أكاديمي.']]
+  : [['Programs & fees', 'Hi! I’d like to know about your programs and fees.'], ['Kids’ studios', 'Hi! I’d like to know about the Learning Studios for kids.'], ['Maker Diploma', 'Hi! I have a question about the Maker Diploma.'], ['Partnerships', 'Hi! We’d like to talk about a partnership with San3a Academy.']];
+const progTitle = prog ? (prog[lang] || prog.en).title : '';
+const topics = progTitle
+  ? [[ar ? `عن ${progTitle}` : `About ${progTitle}`, ar ? `أهلًا! عندي سؤال عن ${progTitle}.` : `Hi! I have a question about ${progTitle}.`], ...T.filter(([, x]) => !x.includes(progTitle))].slice(0, 4)
+  : T;
 ---
 {site.whatsapp && (
-  <div class="wa" data-wa>
-    <a class="wa-fab" href={href} target="_blank" rel="noopener" data-track="whatsapp_click" draggable="false"
-       aria-label={`${label}${hours ? ` (${hours})` : ''} (${ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})`}>
+  <div class="wa" data-wa data-num={site.whatsapp} data-about={about}>
+    <div class="wa-panel" id="wa-panel" role="dialog" aria-modal="false" aria-labelledby="wa-panel-title" tabindex="-1" hidden>
+      <div class="wa-head">
+        <span class="wa-av" aria-hidden="true"><Img src="/images/brand/hand-white.png" alt="" sizes="40px" loading="lazy" decoding="async" /></span>
+        <div class="wa-who"><b id="wa-panel-title">{site.name[lang]}</b>{hours && <small><span class="wa-dot" aria-hidden="true"></span>{hours}</small>}</div>
+        <button type="button" class="wa-close" data-wa-close aria-label={ar ? 'اقفل المحادثة' : 'Close chat'}><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="wa-body" data-wa-log>
+        <p class="wa-msg wa-msg--in">{ar ? 'أهلًا! نقدر نساعدك إزاي؟ اختار موضوع أو اكتب سؤالك، وهنكمّل معاك على واتساب.' : 'Hi! How can we help you today? Pick a topic or type your question, and we’ll continue on WhatsApp.'}</p>
+        <div class="wa-chips" role="group" aria-label={ar ? 'مواضيع سريعة' : 'Quick topics'}>
+          {topics.map(([l, x]) => <button type="button" class="wa-chip" data-wa-topic={x}>{l}</button>)}
+        </div>
+      </div>
+      <form class="wa-compose" data-wa-form data-sent-note={ar ? 'بنفتحلك واتساب برسالتك. ماتفتحش؟' : 'Opening WhatsApp with your message. Didn’t open?'} data-sent-link={ar ? 'افتح واتساب' : 'Open WhatsApp'} data-from={ar ? 'من صفحة' : 'From the page'}>
+        <label class="sr-only" for="wa-text">{ar ? 'رسالتك' : 'Your message'}</label>
+        <textarea id="wa-text" rows="1" maxlength="1000" dir="auto" placeholder={ar ? 'اكتب سؤالك…' : 'Type your question…'}></textarea>
+        <button type="submit" class="wa-send" data-track="whatsapp_chat_send" aria-label={ar ? 'ابعت على واتساب' : 'Send on WhatsApp'}><Icon name="arrow" class="wa-send-ico" /></button>
+      </form>
+      <p class="wa-foot"><Icon name="whatsapp" />{ar ? 'المحادثة بتكمّل على واتساب' : 'The chat continues on WhatsApp'}</p>
+    </div>
+    <a class="wa-fab" href={href} target="_blank" rel="noopener" data-track="whatsapp_chat_open" draggable="false" aria-controls="wa-panel" aria-expanded="false"
+       aria-label={`${label}${hours ? ` (${hours})` : ''}`}>
       <Icon name="whatsapp" class="wa-fab-ico" />
       <span class="wa-fab-tip" aria-hidden="true"><b>{label}</b>{hours && <small>{hours}</small>}</span>
     </a>
