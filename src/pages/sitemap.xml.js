@@ -1,5 +1,5 @@
 import { programs, news, posts, cases } from '../lib/content.js';
-const STATIC = ['/', '/programs/', '/kids/', '/youth/', '/educators/', '/about/', '/impact/', '/partners/', '/stories/', '/news/', '/blog/', '/contact/'];
+const STATIC = ['/', '/programs/', '/kids/', '/youth/', '/educators/', '/about/', '/impact/', '/partners/', '/stories/', '/partners/cases/', '/news/', '/blog/', '/contact/'];
 export function GET({ site }) {
   const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
   const origin = (site ? site.origin : 'https://meligyy.github.io') + base;

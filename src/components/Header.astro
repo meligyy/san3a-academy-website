@@ -18,7 +18,7 @@ const cols = [
   { key: 'educators', title: L.audience_educators, ar: 'مدرسين', href: lp(lang, '/educators/'), items: programsFor('educators') },
 ];
 const feature = getProgram('maker-diploma');
-const isActive = (p) => path === p || (p !== '/' && path.startsWith(p));
+const isActive = (p) => path === p || (p !== '/' && path.startsWith(p) && !(p === '/partners/' && path.startsWith('/partners/cases/')));
 const links = [
   { href: '/kids/', label: L.nav_kids },
   { href: '/youth/', label: L.nav_youth },
@@ -29,6 +29,7 @@ const links = [
 const blogMenu = [
   { href: '/blog/', label: L.nav_blog, desc: L.blog_desc, icon: 'book' },
   { href: '/stories/', label: L.nav_stories, desc: L.stories_desc, icon: 'users' },
+  { href: '/partners/cases/', label: L.nav_cases, desc: L.cases_desc, icon: 'award' },
   { href: '/news/', label: L.nav_news, desc: L.news_desc, icon: 'calendar' },
 ];
 const blogActive = blogMenu.some((m) => isActive(m.href));

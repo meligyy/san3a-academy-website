@@ -41,7 +41,7 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
           <a href={lp(lang, '/partners/')}>{L.nav_partners}</a><span aria-hidden="true">/</span>
-          <span>{ar ? 'قصص الشراكة' : 'Case studies'}</span>
+          <a href={lp(lang, '/partners/cases/')}>{L.nav_cases}</a>
         </nav>
         <span class="eyebrow"><span class="diamond"></span>{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
         <h1 class="cs-title">{c.title}</h1>
@@ -227,7 +227,9 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
       <div class="container">
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة تانية' : 'More case studies'}</span>
-        </div></div>
+        </div>
+          <a class="btn btn-outline" href={lp(lang, '/partners/cases/')}>{ar ? 'كل قصص الشراكة' : 'All case studies'} <Icon name="arrow" class="arrow" /></a>
+        </div>
         <div class="case-grid case-grid--3">
           {related.map((r) => <CaseCard cs={r} lang={lang} />)}
         </div>

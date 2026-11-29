@@ -1,0 +1,89 @@
+---
+// Case-study index (/partners/cases/): every published partner case study, newest program first by `order`.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import CaseCard from '../components/CaseCard.astro';
+import { url, lp } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { cases } from '../lib/content.js';
+import { site } from '../data/site.js';
+
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const HERO = '/images/photos/gen-family-circuit-workshop.jpg';
+// partners named across all case studies (unique, logo ones first)
+const partners = [...new Map(cases.flatMap((c) => c.partners || []).map((p) => [p.name, p])).values()];
+const audiences = [...new Set(cases.map((c) => c.audience))];
+const schema = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: L.nav_cases,
+  hasPart: cases.map((c) => ({ '@type': 'Article', headline: (c[lang] || c.en).title })),
+};
+const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy')}`;
+---
+<Base lang={lang} title={L.nav_cases} description={L.cases_desc} path="/partners/cases/" image={HERO} schema={schema}>
+  <section class="page-hero" style={`--hero-img:url(${url(HERO)})`}>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
+        <a href={lp(lang, '/partners/')}>{L.nav_partners}</a><span aria-hidden="true">/</span>
+        <span>{L.nav_cases}</span>
+      </nav>
+      <span class="eyebrow">{L.nav_cases}</span>
+      <h1 class="display" style="max-width:18ch">{ar ? 'برامج بنيناها مع شركائنا' : 'Programs we built with partners'}</h1>
+      <p class="lead">{ar ? 'من مدارس حكومية لجامعات ومن حي منشية ناصر لأسوان: إزاي صمّمنا كل برنامج مع شريكه، وإيه اللي حققه بالأرقام.' : 'From government schools to universities, and from Manshiyat Nasser to Aswan: how each program was designed with its partner, and what it achieved in numbers.'}</p>
+      <ul class="ci-stats">
+        <li><b class="ltr" data-count>{cases.length}</b><span>{ar ? 'قصص شراكة' : 'case studies'}</span></li>
+        <li><b class="ltr" data-count data-count-delay="120">{partners.length}</b><span>{ar ? 'شريك ومموّل' : 'partners and funders'}</span></li>
+        <li><b class="ltr" data-count data-count-delay="240">{audiences.length}</b><span>{ar ? 'فئات: أطفال وشباب ومدرسين' : 'audiences: kids, youth, educators'}</span></li>
+      </ul>
+    </div>
+    <div class="stripe-edge" aria-hidden="true"></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      {cases.length > 0 ? (
+        <div class="case-grid">
+          {cases.map((cs, i) => <CaseCard cs={cs} lang={lang} featured={i === 0} headingLevel="h2" />)}
+        </div>
+      ) : (
+        <p class="lead">{ar ? 'قصص الشراكة جاية قريب.' : 'Case studies are coming soon.'}</p>
+      )}
+    </div>
+  </section>
+
+  {partners.some((p) => p.logo) && (
+    <section class="section section--alt section--tight">
+      <div class="container">
+        <p class="ci-logos-label">{ar ? 'شركاء في هذه البرامج' : 'Partners behind these programs'}</p>
+        <ul class="ci-logos">
+          {partners.filter((p) => p.logo).map((p) => <li><img src={url(p.logo)} alt={p.name} loading="lazy" /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--tight">
+    <div class="container">
+      <CtaBand title={ar ? 'نبني برنامج زي ده معاك؟' : 'Build a program like this with us'} text={ar ? 'احكيلنا عن مؤسستك ومتعلمينك، وهنرجعلك خلال يومين عمل باقتراح.' : 'Tell us about your organisation and learners — we reply within two working days with a proposal.'}>
+        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{L.nav_partners} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-outline btn-lg" style="color:#fff" href={mail}><Icon name="mail" style="width:20px;height:20px" />{site.email}</a>
+      </CtaBand>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .ci-stats { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 40px; }
+  .ci-stats li { display: flex; flex-direction: column; border-inline-start: 3px solid var(--red); padding-inline-start: 14px; }
+  .ci-stats b { font-family: Montserrat, var(--f-display); font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.4rem); line-height: 1; color: #fff; }
+  .ci-stats span { margin-top: 6px; color: #E8D9DD; font-size: .92rem; }
+  .ci-logos-label { text-align: center; font-weight: 800; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 18px; }
+  :global(html[lang="ar"]) .ci-logos-label { letter-spacing: 0; font-size: .95rem; text-transform: none; }
+  .ci-logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px 18px; }
+  .ci-logos li { background: #fff; border: 1px solid var(--line); border-radius: 12px; height: 72px; padding: 12px 20px; display: flex; align-items: center; }
+  .ci-logos img { height: 44px; width: auto; max-width: 170px; object-fit: contain; }
+</style>
