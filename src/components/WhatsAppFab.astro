@@ -1,25 +1,35 @@
 ---
 // Floating WhatsApp button for quick questions (every page, once site.whatsapp is set). The message is
 // pre-filled with the program or page the visitor is on, so the team knows what they're asking about.
+// Timing and gestures live in public/js/site.js: it slides in 30 s after the page opens, leaves after a
+// minute, and a swipe (or the ×, or Escape) dismisses it for the rest of the visit. Without JS it just shows.
 // Sits in the inline-end corner (left in Arabic), lifts above a program page's mobile Apply bar, and
 // hides while the phone menu is open.
 import Icon from './Icon.astro';
 import { site } from '../data/site.js';
 import { getProgram } from '../lib/content.js';
-interface Props { lang: 'en' | 'ar'; title: string; program?: string }
-const { lang, title, program } = Astro.props;
+interface Props { lang: 'en' | 'ar'; title: string; program?: string; path?: string }
+const { lang, title, program, path = '' } = Astro.props;
 const ar = lang === 'ar';
 const prog = program ? getProgram(program) : null;
-const about = prog ? (prog[lang] || prog.en).title : title;
-const text = ar ? `أهلًا صنعة أكاديمي! عندي سؤال عن: ${about}` : `Hi San3a Academy! I have a question about: ${about}`;
+// the page's own name, without an SEO tail; pages about the academy itself (home, about, contact) get a plain greeting
+const first = String(title).split(/\s+[|—–]\s+/)[0] || '';
+const pageName = first.includes(site.name.en) || first.includes(site.name.ar) ? '' : first;
+const about = prog ? (prog[lang] || prog.en).title : (path === '/' ? '' : pageName);
+const text = about
+  ? (ar ? `أهلًا صنعة أكاديمي! عندي سؤال عن: ${about}` : `Hi San3a Academy! I have a question about: ${about}`)
+  : (ar ? 'أهلًا صنعة أكاديمي! عندي سؤال.' : 'Hi San3a Academy! I have a question.');
 const href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 const label = ar ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp';
 const hours = site.whatsappHours ? site.whatsappHours[lang] : '';
 ---
 {site.whatsapp && (
-  <a class="wa-fab" href={href} target="_blank" rel="noopener" data-track="whatsapp_click"
-     aria-label={`${label}${hours ? ` (${hours})` : ''} (${ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})`}>
-    <Icon name="whatsapp" class="wa-fab-ico" />
-    <span class="wa-fab-tip" aria-hidden="true"><b>{label}</b>{hours && <small>{hours}</small>}</span>
-  </a>
+  <div class="wa" data-wa>
+    <a class="wa-fab" href={href} target="_blank" rel="noopener" data-track="whatsapp_click" draggable="false"
+       aria-label={`${label}${hours ? ` (${hours})` : ''} (${ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})`}>
+      <Icon name="whatsapp" class="wa-fab-ico" />
+      <span class="wa-fab-tip" aria-hidden="true"><b>{label}</b>{hours && <small>{hours}</small>}</span>
+    </a>
+    <button type="button" class="wa-x" data-wa-x aria-label={ar ? 'إخفاء زرار واتساب' : 'Hide the WhatsApp button'}><span aria-hidden="true">×</span></button>
+  </div>
 )}

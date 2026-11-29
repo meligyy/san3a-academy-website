@@ -909,9 +909,15 @@ html[lang="ar"] .proj .k { font-family: var(--f-ar); font-weight: 700; }
 .interest-addr { margin: 0; color: var(--ink-3); font-size: .95rem; }
 .interest-addr a { color: var(--red); font-weight: 600; user-select: all; }
 
-/* floating WhatsApp button (WhatsAppFab.astro): inline-end corner, above the program pages' mobile Apply bar */
-.wa-fab { position: fixed; z-index: 95; inset-inline-end: max(18px, env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #17A24A; color: #fff; text-decoration: none; box-shadow: 0 6px 18px rgba(36,13,24,.28); transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .2s; animation: waIn .5s 1.2s cubic-bezier(.2,.7,.2,1) both; }
-.wa-fab .wa-fab-ico { width: 30px; height: 30px; }
+/* floating WhatsApp button (WhatsAppFab.astro + site.js): slides in 30 s after a page opens, stays a minute;
+   a swipe (or the ×, or Escape) sends it away for the rest of the visit. Inline-end corner (left in Arabic). */
+.wa { position: fixed; z-index: 95; inset-inline-end: max(18px, env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px)); --wa-dx: 0px; --wa-dy: 0px; --wa-lift: 0px; transform: translate(var(--wa-dx), calc(var(--wa-dy) + var(--wa-lift))); transition: transform .4s cubic-bezier(.2,.7,.2,1), opacity .35s, visibility .35s; }
+.wa:not(.is-in) { opacity: 0; visibility: hidden; pointer-events: none; --wa-dy: 28px; }
+.wa.is-out { --wa-dx: calc(var(--wa-dir-x, 1) * 180%); --wa-dy: calc(var(--wa-dir-y, 0) * 180%); }
+.wa.is-dragging { transition: none; }
+html.no-js .wa { opacity: 1; visibility: visible; pointer-events: auto; --wa-dy: 0px; }
+.wa-fab { position: relative; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #17A24A; color: #fff; text-decoration: none; box-shadow: 0 6px 18px rgba(36,13,24,.28); touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; transition: background .2s, box-shadow .2s, transform .2s; } /* WhatsApp green at 3.3:1 for the white glyph (WCAG 1.4.11) */
+.wa-fab .wa-fab-ico { width: 30px; height: 30px; pointer-events: none; }
 .wa-fab:hover { background: #148F41; transform: scale(1.06); box-shadow: 0 8px 24px rgba(36,13,24,.34); }
 .wa-fab:focus-visible { outline: 3px solid var(--night); outline-offset: 3px; border-radius: 50%; }
 .wa-fab-tip { position: absolute; inset-inline-end: calc(100% + 12px); top: 50%; transform: translateY(-50%); display: grid; gap: 1px; padding: 8px 14px; border-radius: 10px; background: #fff; color: var(--ink); box-shadow: 0 6px 18px rgba(36,13,24,.18); white-space: nowrap; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, visibility .2s; }
@@ -919,13 +925,18 @@ html[lang="ar"] .proj .k { font-family: var(--f-ar); font-weight: 700; }
 .wa-fab-tip small { font-size: .8rem; color: var(--ink-3); }
 @media (hover: hover) { .wa-fab:hover .wa-fab-tip { opacity: 1; visibility: visible; } }
 .wa-fab:focus-visible .wa-fab-tip { opacity: 1; visibility: visible; }
-@keyframes waIn { from { opacity: 0; transform: translateY(16px) scale(.9); } }
-body.no-scroll .wa-fab { visibility: hidden; }
+.wa.is-dragging .wa-fab-tip { opacity: 0; visibility: hidden; }
+/* × for mouse and keyboard users (touch users swipe); it shows while the button is hovered or focused */
+.wa-x { position: absolute; top: -8px; inset-inline-start: -8px; width: 24px; height: 24px; padding: 0; border: 2px solid #fff; border-radius: 50%; display: grid; place-items: center; background: var(--night); color: #fff; font: 700 15px/1 system-ui, sans-serif; cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+.wa:hover .wa-x, .wa:focus-within .wa-x { opacity: 1; visibility: visible; }
+.wa-x:focus-visible { outline: 3px solid var(--night); outline-offset: 2px; }
+body.no-scroll .wa { visibility: hidden; }
 @media (max-width: 760px) {
-  .wa-fab { width: 52px; height: 52px; inset-inline-end: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
-  body:has(.mobile-apply.is-visible) .wa-fab { transform: translateY(-66px); }
+  .wa { inset-inline-end: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .wa-fab { width: 52px; height: 52px; }
+  body:has(.mobile-apply.is-visible) .wa { --wa-lift: -66px; }
 }
-@media print { .wa-fab { display: none; } }
+@media print { .wa { display: none; } }
 .mobile-apply { display: none; }
 @media (max-width: 760px) {
   .mobile-apply { display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 90; background: #fff; border-top: 1px solid var(--line); padding: 8px 16px calc(8px + env(safe-area-inset-bottom)); gap: 12px; align-items: center; box-shadow: 0 -8px 24px rgba(36,13,24,.08); transform: translateY(110%); transition: transform .25s; }

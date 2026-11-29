@@ -804,4 +804,65 @@
       track('form_start', { form_id: fid || undefined });
     }
   });
+
+  // ---- floating WhatsApp button: slides in 30 s after the page opens and leaves after a minute; a swipe
+  // (or the ×, or Escape) dismisses it for the rest of the visit (sessionStorage). It never vanishes
+  // while it's hovered or focused. ----
+  var wa = d.querySelector('[data-wa]');
+  if (wa) {
+    var WA_KEY = 'san3a-wa-dismissed', WA_SHOW = 30000, WA_STAY = 60000;
+    var waRtl = d.documentElement.dir === 'rtl';
+    var waGone = false;
+    try { waGone = sessionStorage.getItem(WA_KEY) === '1'; } catch (e) {}
+    var waShowT = 0, waHideT = 0, waHold = false;
+    var waLink = wa.querySelector('.wa-fab');
+    var waReset = function () { wa.classList.remove('is-dragging'); wa.style.removeProperty('--wa-dx'); wa.style.removeProperty('--wa-dy'); };
+    var waHide = function (dismiss, dirX, dirY) {
+      clearTimeout(waShowT); clearTimeout(waHideT);
+      if (dismiss) { try { sessionStorage.setItem(WA_KEY, '1'); } catch (e) {} }
+      wa.style.setProperty('--wa-dir-x', String(dirX == null ? (waRtl ? -1 : 1) : dirX));
+      wa.style.setProperty('--wa-dir-y', String(dirY || 0));
+      if (wa.contains(d.activeElement)) d.activeElement.blur();
+      waReset();
+      wa.classList.add('is-out'); wa.classList.remove('is-in');
+    };
+    var waTimeUp = function () { if (waHold) { waHideT = setTimeout(waTimeUp, 2000); return; } waHide(false); };
+    if (!waGone) waShowT = setTimeout(function () { wa.classList.add('is-in'); waHideT = setTimeout(waTimeUp, WA_STAY); }, WA_SHOW);
+    wa.addEventListener('pointerenter', function () { waHold = true; });
+    wa.addEventListener('pointerleave', function () { waHold = false; });
+    wa.addEventListener('focusin', function () { waHold = true; });
+    wa.addEventListener('focusout', function (e) { if (!wa.contains(e.relatedTarget)) waHold = false; });
+    var waX = wa.querySelector('[data-wa-x]');
+    if (waX) waX.addEventListener('click', function () { waHide(true); track('whatsapp_dismiss', { method: 'close' }); });
+    wa.addEventListener('keydown', function (e) { if (e.key === 'Escape' || e.key === 'Esc') { waHide(true); track('whatsapp_dismiss', { method: 'escape' }); } });
+    // swipe: the button follows the finger; past 56px sideways or downwards it flies out that way
+    var wsx = 0, wsy = 0, wDown = false, wMoved = false, wPid = null;
+    waLink.addEventListener('pointerdown', function (e) {
+      if (e.button) return;
+      wPid = e.pointerId; wsx = e.clientX; wsy = e.clientY; wDown = true; wMoved = false;
+    });
+    waLink.addEventListener('pointermove', function (e) {
+      if (!wDown || e.pointerId !== wPid) return;
+      var dx = e.clientX - wsx, dy = Math.max(0, e.clientY - wsy);
+      if (!wMoved && Math.abs(dx) < 8 && dy < 8) return;
+      if (!wMoved) { wMoved = true; wa.classList.add('is-dragging'); try { waLink.setPointerCapture(wPid); } catch (err) {} }
+      wa.style.setProperty('--wa-dx', dx + 'px'); wa.style.setProperty('--wa-dy', dy + 'px');
+    });
+    waLink.addEventListener('pointerup', function (e) {
+      if (!wDown || e.pointerId !== wPid) return;
+      wDown = false;
+      if (!wMoved) return;
+      var dx = e.clientX - wsx, dy = e.clientY - wsy;
+      if (Math.abs(dx) > 56 || dy > 56) {
+        var side = Math.abs(dx) >= dy;
+        waHide(true, side ? (dx > 0 ? 1 : -1) : 0, side ? 0 : 1);
+        track('whatsapp_dismiss', { method: 'swipe' });
+      } else waReset();
+    });
+    waLink.addEventListener('pointercancel', function () { if (wDown) { wDown = false; wMoved = false; waReset(); } });
+    // a mouse drag on a link would start the browser's own link drag (and cancel the swipe)
+    waLink.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    // a swipe is not a tap: swallow the click that follows a drag (before the analytics listener sees it)
+    waLink.addEventListener('click', function (e) { if (wMoved) { e.preventDefault(); e.stopImmediatePropagation(); wMoved = false; } }, true);
+  }
 })();
