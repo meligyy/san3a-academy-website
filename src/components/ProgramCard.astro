@@ -1,36 +1,65 @@
 ---
+// Program card for the catalog, audience pages and "you may also like". Carries the shortlisting
+// facts that exist in the program file (next start, price of paid programs, format, duration,
+// level/age) and, in the catalog (searchable), the search index. variant="wide": image beside
+// the facts with an apply button, for an audience page that has only one program.
 import Icon from './Icon.astro';
+import Img from './Img.astro';
 import LiveBadge from './LiveBadge.astro';
-import { url, lp } from '../lib/url.js';
+import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
+import { searchIndex, cardFacts } from '../lib/catalog.js';
+import { uid } from '../lib/uid.js';
 
-interface Props { program: any; lang: 'en' | 'ar'; headingLevel?: 'h2' | 'h3' }
-const { program: p, lang, headingLevel = 'h3' } = Astro.props;
+interface Props { program: any; lang: 'en' | 'ar'; headingLevel?: 'h2' | 'h3'; variant?: 'wide'; sizes?: string; searchable?: boolean }
+const { program: p, lang, headingLevel = 'h3', variant, sizes, searchable = false } = Astro.props;
 const L = s(lang);
 const c = p[lang] || p.en;
 const H = headingLevel;
+const wide = variant === 'wide';
+const href = lp(lang, `/programs/${p.slug}/`);
 const statusKey = `status_${p.status || 'open'}`;
 const badgeClass = { open: 'badge--open', rolling: 'badge--open', soon: 'badge--soon', closed: 'badge--closed', waitlist: 'badge--waitlist' }[p.status || 'open'] || '';
-const search = (lang === 'ar' ? [p.en?.title, p.ar?.title, p.en?.short, p.ar?.short, ...(p.en?.skills || []), ...(p.ar?.skills || []), p.audience, p.type] : [p.en?.title, p.en?.short, ...(p.en?.skills || []), p.audience, p.type]).filter(Boolean).join(' ').toLowerCase();
+const search = searchable ? searchIndex(p, lang, L, s(lang === 'ar' ? 'en' : 'ar')) : undefined; // the catalog's filter index
+const f = cardFacts(p, lang, L);
+// grid cards: one column on phones, two on tablets, three (≈ 380px) on desktop
+const imgSizes = sizes || (wide ? '(max-width: 860px) calc(100vw - 32px), 560px' : '(max-width: 680px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px');
+const Tag = wide ? 'article' : 'a';
+// the whole card is one link: name it by its title and status (not photo alt + every line of the card)
+const id = uid('pc');
+const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.funded && `${id}-f`].filter(Boolean).join(' ') };
 ---
-<a class="pcard" href={lp(lang, `/programs/${p.slug}/`)} data-audience={p.audience} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
+<Tag class:list={['pcard', wide && 'pcard--wide']} {...attrs} data-audience={p.audience} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
   <div class="pcard-media">
-    <img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt={c.imageAlt || ''} loading="lazy" width="800" height="500" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
+    <Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes={imgSizes} loading="lazy" decoding="async" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
     <div class="badges">
-      <span class={`badge ${badgeClass}`}>{L[statusKey] || L.status_open}</span>
-      {p.funded && <span class="badge badge--red">{lang === 'ar' ? 'ممول بالكامل' : 'Fully funded'}</span>}
+      <span class={`badge ${badgeClass}`} id={`${id}-s`}>{L[statusKey] || L.status_open}</span>
+      {p.funded && <span class="badge badge--red" id={`${id}-f`}>{L.cost_funded}</span>}
     </div>
   </div>
   <div class="pcard-bar" data-audience={p.audience}></div>
   <div class="pcard-body">
     <span class="pcard-kicker">{L[`audience_${p.audience}`]} · {L[`type_${p.type}`] || p.type}</span>
-    <H>{c.title}</H>
+    {wide ? <H><a href={href}>{c.title}</a></H> : <H id={`${id}-t`}>{c.title}</H>}
     <p>{c.short}</p>
     {p.commercial && <LiveBadge slug={p.liveKey || p.slug} lang={lang} />}
+    {(f.start || f.price) && (
+      <div class="pcard-when">
+        {f.start && <span><Icon name="calendar" />{f.start}</span>}
+        {f.price && <span><Icon name="money" />{f.price}</span>}
+      </div>
+    )}
     <div class="pcard-meta">
       {c.duration && <span><Icon name="clock" />{c.duration}</span>}
       {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}</span>}
-      {c.level && <span><Icon name="level" />{c.level}</span>}
+      {f.who && <span><Icon name={p.audience === 'kids' ? 'users' : 'level'} />{f.who}</span>}
+      {wide && c.location && <span><Icon name="pin" />{c.location}</span>}
     </div>
+    {wide && (
+      <div class="pcard-actions">
+        <a class="btn btn-primary" href={`${href}#apply-form`}>{c.ctaLabel || c.applyTitle || L.apply_now} <Icon name="arrow" class="arrow" /></a>
+        <a class="link-arrow" href={href}>{L.program_details} <Icon name="arrow" class="arrow" /></a>
+      </div>
+    )}
   </div>
-</a>
+</Tag>

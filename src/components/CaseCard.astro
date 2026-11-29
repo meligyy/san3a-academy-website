@@ -1,7 +1,11 @@
 ---
 // Partner case-study card, linking to /partners/cases/<slug>/. `featured` lays it out horizontally.
+// Cards use the short `teaser` and `outcomes[].short` labels; the case page carries the full text.
 import Icon from './Icon.astro';
-import { url, lp } from '../lib/url.js';
+import Img from './Img.astro';
+import { lp, statLabel } from '../lib/url.js';
+import { bidiHtml } from '../lib/bidi.js';
+import { uid } from '../lib/uid.js';
 interface Props { cs: any; lang: 'en' | 'ar'; featured?: boolean; headingLevel?: 'h2' | 'h3' }
 const { cs, lang, featured = false, headingLevel = 'h3' } = Astro.props;
 const c = cs[lang] || cs.en;
@@ -9,24 +13,25 @@ const H = headingLevel;
 const ar = lang === 'ar';
 const stats = (c.outcomes || []).slice(0, featured ? 3 : 2);
 const logos = (cs.partners || []).filter((p) => p.logo).slice(0, 3);
+const id = uid('cc'); // the card link is named by its title alone
 ---
-<a class:list={['case-card', featured && 'case-card--featured', 'reveal']} href={lp(lang, `/partners/cases/${cs.slug}/`)} data-audience={cs.audience}>
+<a class:list={['case-card', featured && 'case-card--featured', 'reveal']} href={lp(lang, `/partners/cases/${cs.slug}/`)} data-audience={cs.audience} aria-labelledby={id}>
   <div class="cc-media">
-    <img src={url(cs.image)} alt="" loading="lazy" width="960" height="640" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
+    <Img class="cc-photo" src={cs.image} alt="" sizes={featured ? '(max-width: 860px) 100vw, 52vw' : '(max-width: 760px) 100vw, (max-width: 1000px) 50vw, 33vw'} loading="lazy" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
     {logos.length > 0 && (
       <ul class="cc-logos" aria-label={ar ? 'الشركاء' : 'Partners'}>
-        {logos.map((p) => <li><img src={url(p.logo)} alt={p.name} loading="lazy" /></li>)}
+        {logos.map((p) => <li><Img src={p.logo} alt={ar && p.nameAr ? p.nameAr : p.name} sizes="100px" loading="lazy" /></li>)}
       </ul>
     )}
     <span class="cc-dmd" aria-hidden="true"></span>
   </div>
   <div class="cc-body">
     <span class="cc-kicker">{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
-    <H class="cc-title">{c.title}</H>
-    <p class="cc-sum">{c.summary}</p>
+    <H class="cc-title" id={id} set:html={bidiHtml(c.title, lang)} />
+    <p class="cc-sum">{statLabel(c.teaser || c.summary, lang)}</p>
     {stats.length > 0 && (
       <ul class="cc-stats">
-        {stats.map((o) => <li><b class="ltr">{o.n}</b><span>{o.label}</span></li>)}
+        {stats.map((o) => <li><b class="ltr">{o.n}</b><span>{statLabel(o.short || o.label, lang)}</span></li>)}
       </ul>
     )}
     <span class="link-arrow cc-more">{ar ? 'اقرأ قصة الشراكة' : 'Read the case study'} <Icon name="arrow" class="arrow" /></span>

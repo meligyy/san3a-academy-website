@@ -2,9 +2,12 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { url, lp, dir } from '../lib/url.js';
+import { url, dir } from '../lib/url.js';
 import { site } from '../data/site.js';
 import { s } from '../i18n/ui.js';
+import { seo, pageTitle, ldjson, BRAND } from '../lib/seo.js';
+import { ogImage as ogImageFor, articleDates } from '../lib/og.js';
+import { fontCss, fontPreloads } from '../lib/fonts.js';
 
 interface Props {
   lang: 'en' | 'ar';
@@ -18,37 +21,66 @@ interface Props {
   schema?: object | object[];
   altPath?: string | null; // override alternate-language path (null = no alternate)
   program?: string;        // program slug (for analytics events)
+  imageAlt?: string;       // alt text of `image` for link previews (default: the alt written for that photo)
+  published?: string;      // article pages: YYYY-MM-DD (article:published_time)
+  modified?: string;       // article pages: YYYY-MM-DD (article:modified_time)
 }
-const { lang, title, description, path, image, audience, noindex = false, type = 'website', schema, altPath, program } = Astro.props;
+const { lang, title, description, path, image, audience, noindex = false, type = 'website', schema, altPath, program, imageAlt, published, modified } = Astro.props;
 const L = s(lang);
-const other = lang === 'en' ? 'ar' : 'en';
-const siteName = site.name[lang];
-const fullTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
+const S = seo(Astro.site);
+const fullTitle = pageTitle(title, lang); // brand suffix only when it fits (see src/lib/seo.js)
 const desc = description || L.footer_tag;
-const origin = (Astro.site ? Astro.site.origin : 'https://meligyy.github.io');
-const abs = (p) => origin + p;
-const canonical = abs(lp(lang, path));
-const enUrl = abs(lp('en', path));
-const arUrl = abs(lp('ar', path));
-const ogImage = abs(url(image || '/images/og-default.jpg'));
-const orgSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'EducationalOrganization',
-  '@id': abs(url('/')) + '#org',
-  name: 'San3a Academy',
-  alternateName: 'صنعة أكاديمي',
-  url: abs(url('/')),
-  logo: abs(url('/images/brand/logo-full-colour.png')),
-  email: site.email,
-  address: { '@type': 'PostalAddress', addressLocality: 'Maadi, Cairo', addressCountry: 'EG' },
-  parentOrganization: { '@type': 'Organization', name: 'San3a Tech' },
-  sameAs: Object.values(site.socials).filter(Boolean),
+const canonical = S.page(lang, path);
+const enUrl = S.page('en', altPath || path);
+const arUrl = S.page('ar', altPath || path);
+// Link preview: a 1200×630 crop for portrait or heavy photos (scripts/og-images.mjs), with its size and alt
+const og = await ogImageFor(image, lang, imageAlt);
+const ogImage = S.abs(url(og.src));
+const isoDate = (d) => (/^\d{4}-\d{2}-\d{2}/.test(String(d || '')) ? String(d).slice(0, 10) : '');
+const art = type === 'article' ? articleDates(lang, path) : { published: '', modified: '' }; // props win; posts and news are found by path
+const pubDate = isoDate(published) || art.published;
+const modDate = isoDate(modified) || art.modified || pubDate;
+const rss = { href: url(lang === 'ar' ? '/ar/blog/rss.xml' : '/blog/rss.xml'), title: lang === 'ar' ? `مدونة ${site.name.ar}` : `${BRAND} blog` };
+
+// Structured data: one @graph per page. The organisation (#org) and website (#website) are defined
+// here only; views pass their own nodes (Course, BlogPosting, …) and refer to #org by @id. A view's
+// mention of #org is reduced to a reference with the one canonical name, so no page can give the
+// organisation a second name or a different sameAs.
+const asRef = (x) => {
+  if (Array.isArray(x)) return x.map(asRef);
+  if (!x || typeof x !== 'object') return x;
+  const o = Object.fromEntries(Object.entries(x).filter(([k]) => k !== '@context').map(([k, v]) => [k, asRef(v)]));
+  if (o['@id'] === S.orgId) { if ('name' in o) o.name = BRAND; delete o.sameAs; delete o.alternateName; }
+  return o;
 };
-const schemas = [orgSchema, ...(schema ? (Array.isArray(schema) ? schema : [schema]) : [])];
+const viewNodes = (schema ? (Array.isArray(schema) ? schema : [schema]) : []).filter(Boolean).map(asRef);
+const PAGE_TYPES = ['WebPage', 'AboutPage', 'ContactPage', 'CollectionPage', 'ProfilePage', 'ItemPage', 'FAQPage'];
+const MAIN_TYPES = ['Course', 'BlogPosting', 'NewsArticle', 'Article', 'Blog', 'ItemList', 'Event'];
+const pageId = `${canonical}#webpage`;
+const viewPage = viewNodes.find((n) => PAGE_TYPES.includes(n['@type']));
+const mainNode = viewNodes.find((n) => MAIN_TYPES.includes(n['@type']) && n['@id']);
+const webPage = viewPage
+  ? Object.assign(viewPage, { '@id': viewPage['@id'] || pageId, url: viewPage.url || canonical, inLanguage: viewPage.inLanguage || lang, isPartOf: S.websiteRef })
+  : {
+      '@type': 'WebPage',
+      '@id': pageId,
+      url: canonical,
+      name: fullTitle,
+      description: desc,
+      inLanguage: lang,
+      isPartOf: S.websiteRef,
+      primaryImageOfPage: { '@type': 'ImageObject', url: ogImage, ...(og.w ? { width: og.w, height: og.h } : {}) },
+      ...(path === '/' ? { about: S.orgRef } : {}),
+      ...(mainNode ? { mainEntity: { '@id': mainNode['@id'] } } : {}),
+    };
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [S.orgNode(), S.websiteNode(), ...(viewPage ? [] : [webPage]), ...viewNodes],
+};
 const liveConfig = {
   api: site.liveApi,
   snapshot: url('/live/snapshot.json'),
-  refresh: site.liveRefreshSeconds,
+  refresh: site.liveApi ? Math.max(600, site.liveRefreshSeconds) : 0, // the snapshot only changes when CI redeploys: no polling without the API
   min: site.liveMinCount,
   maxAgeHours: site.liveMaxAgeHours,
   maxStaleDays: site.liveMaxStaleDays,
@@ -62,47 +94,48 @@ const liveConfig = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
+    <style is:inline set:html={fontCss(lang, path)} />
+    {fontPreloads(lang).map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <meta name="description" content={desc} />
     <link rel="canonical" href={canonical} />
-    {altPath !== null && <link rel="alternate" hreflang="en" href={altPath ? abs(lp('en', altPath)) : enUrl} />}
-    {altPath !== null && <link rel="alternate" hreflang="ar" href={altPath ? abs(lp('ar', altPath)) : arUrl} />}
-    {altPath !== null && <link rel="alternate" hreflang="x-default" href={altPath ? abs(lp('en', altPath)) : enUrl} />}
-    {noindex && <meta name="robots" content="noindex" />}
+    {altPath !== null && <link rel="alternate" hreflang="en" href={enUrl} />}
+    {altPath !== null && <link rel="alternate" hreflang="ar" href={arUrl} />}
+    {altPath !== null && <link rel="alternate" hreflang="x-default" href={enUrl} />}
+    <link rel="alternate" type="application/rss+xml" title={rss.title} href={rss.href} />
+    <meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />{/* large previews in Discover / article results */}
     <meta name="theme-color" content="#CF2027" />
     <link rel="icon" href={url('/favicon.ico')} sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href={url('/favicon-32.png')} />
     <link rel="icon" type="image/png" sizes="64x64" href={url('/favicon-64.png')} />
     <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
-    <meta property="og:site_name" content={siteName} />
+    <meta property="og:site_name" content={BRAND} />{/* one site name per domain, as in the WebSite node */}
     <meta property="og:type" content={type} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    {og.w && <meta property="og:image:width" content={String(og.w)} />}
+    {og.h && <meta property="og:image:height" content={String(og.h)} />}
+    {og.alt && <meta property="og:image:alt" content={og.alt} />}
+    {type === 'article' && pubDate && <meta property="article:published_time" content={pubDate} />}
+    {type === 'article' && modDate && <meta property="article:modified_time" content={modDate} />}
     <meta property="og:locale" content={lang === 'ar' ? 'ar_EG' : 'en_US'} />
     <meta property="og:locale:alternate" content={lang === 'ar' ? 'en_US' : 'ar_EG'} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={desc} />
     <meta name="twitter:image" content={ogImage} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href={lang === 'ar'
-        ? 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Montserrat:wght@800&family=Source+Sans+3:wght@700&display=swap'
-        : `https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Montserrat:wght@700;800;900&family=Source+Sans+3:wght@400;600;700${path === '/404/' ? '&family=Alexandria:wght@400' : ''}&display=swap`}
-    />
+    {og.alt && <meta name="twitter:image:alt" content={og.alt} />}
     <script is:inline>document.documentElement.classList.remove('no-js');</script>
     <script is:inline define:vars={{ liveConfig }}>window.SAN3A_LIVE = liveConfig;</script>
-    {schemas.map((sc) => <script type="application/ld+json" set:html={JSON.stringify(sc)} />)}
+    <script type="application/ld+json" set:html={ldjson(graph)} />
     {site.ga4Id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`}></script>}
     {site.ga4Id && <script is:inline define:vars={{ id: site.ga4Id }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',id);</script>}
     {site.metaPixelId && <script is:inline define:vars={{ px: site.metaPixelId }}>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',px);fbq('track','PageView');</script>}
   </head>
   <body data-audience={audience} data-program={program}>
     <a class="skip-link" href="#main">{L.skip}</a>
-    <Header lang={lang} path={path} altPath={altPath} />
+    <Header lang={lang} path={path} altPath={altPath} program={program} audience={audience} />
     <main id="main">
       <slot />
     </main>

@@ -14,7 +14,8 @@
 
   function timeout(ms) { return new Promise(function (_, rej) { setTimeout(function () { rej(new Error('timeout')); }, ms); }); }
   function getJSON(u, ms) {
-    return Promise.race([fetch(u, { cache: 'no-store', redirect: 'follow' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), timeout(ms)]);
+    // normal HTTP caching: the snapshot changes at most hourly and the Live API sends its own no-cache headers
+    return Promise.race([fetch(u, { redirect: 'follow' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), timeout(ms)]);
   }
   function fmt(n) { return Number(n).toLocaleString(lang === 'ar' ? 'ar-EG' : 'en-US'); }
   function ago(iso) {
@@ -115,7 +116,8 @@
     });
   }
 
-  function cached() { try { var c = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return c && Date.now() - c.at < 120000 ? c.data : null; } catch (e) { return null; } }
+  var TTL = Math.max(120, C.refresh || 600) * 1000; // reuse a fetch across pages for 10 minutes (or the refresh interval)
+  function cached() { try { var c = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return c && Date.now() - c.at < TTL ? c.data : null; } catch (e) { return null; } }
   function store(data) { try { sessionStorage.setItem(KEY, JSON.stringify({ at: Date.now(), data: data })); } catch (e) {} }
 
   function load() {
@@ -130,7 +132,6 @@
     return next().then(function (data) { if (data) { store(data); apply(data); } });
   }
 
-  var c = cached(); if (c) apply(c);
-  load();
+  var c = cached(); if (c) apply(c); else load();
   if (C.refresh) setInterval(function () { if (!d.hidden) load(); }, C.refresh * 1000);
 })();

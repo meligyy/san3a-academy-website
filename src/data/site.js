@@ -1,15 +1,35 @@
 // Site-wide settings. Editable by the team (also exposed in Pages CMS as "Site settings").
 // Numbers: San3a Academy Profile, July 2026 (canonical per Brand Manual v1.2).
+
+// Where we are (name, address, phone). The footer, the contact page and the organisation's structured
+// data all read these, so write them once and keep them identical to the Google Business Profile.
+const venue = {
+  name: { en: 'San3a Tech HQ', ar: 'مقر صنعة' },
+  street: { en: 'Villa 35, 100 St.', ar: 'فيلا ٣٥، شارع ١٠٠' },
+  locality: { en: 'Maadi', ar: 'المعادي' },
+  region: { en: 'Cairo', ar: 'القاهرة' },
+  country: 'EG',
+};
+
 export const site = {
   name: { en: 'San3a Academy', ar: 'صنعة أكاديمي' },
+  // one line about the academy for search engines and link previews (structured data)
+  description: {
+    en: 'San3a Academy is a maker-centred learning academy in Maadi, Cairo: hands-on programs in digital fabrication, electronics and code for kids, youth and educators.',
+    ar: 'صنعة أكاديمي أكاديمية تعلّم بالتصنيع في المعادي بالقاهرة: برامج عملية في التصنيع الرقمي والإلكترونيات والبرمجة للأطفال والشباب والمدرسين.',
+  },
   domain: 'san3aacademy.com',
   email: 'academy@san3atech.com',
+  // Both empty until the team publishes a number. When set, WhatsApp/phone links appear automatically
+  // (footer, contact page, program pages, partner enquiry) and the number goes into the structured data.
   whatsapp: '', // e.g. '201000000000' — international format without +; leave empty to hide WhatsApp buttons
+  phone: '', // e.g. '+20 2 1234 5678' — as it should be dialled from abroad; leave empty to hide
+  venue,
   address: {
-    en: 'San3a Tech HQ · Villa 35, 100 St., Maadi, Cairo',
-    ar: 'مقر صنعة · فيلا ٣٥، شارع ١٠٠، المعادي، القاهرة',
+    en: `${venue.name.en} · ${venue.street.en}, ${venue.locality.en}, ${venue.region.en}`,
+    ar: `${venue.name.ar} · ${venue.street.ar}، ${venue.locality.ar}، ${venue.region.ar}`,
   },
-  mapUrl: 'https://maps.google.com/?q=Fab+Lab+Egypt+Villa+35+Street+100+Maadi+Cairo',
+  mapUrl: 'https://maps.google.com/?q=Fab+Lab+Egypt+Villa+35+Street+100+Maadi+Cairo', // replace with the Business Profile share link once it exists
   socials: {
     facebook: 'https://www.facebook.com/san3aacademy',
     instagram: 'https://www.instagram.com/san3aacademy',
@@ -30,7 +50,7 @@ export const site = {
   // Live stats feed (Google Apps Script web app — see /apps-script/README.md).
   // Leave empty until deployed; the site then shows the hourly snapshot written by GitHub Actions.
   liveApi: '',
-  liveRefreshSeconds: 180,
+  liveRefreshSeconds: 600, // open pages re-check the Live API this often (only when liveApi is set; 10 minutes at least)
   liveMinCount: 3, // hide a live number below this (avoids weak "1 person" social proof)
   liveMaxAgeHours: 6, // newer than this: shown as LIVE (pulsing dot)
   liveMaxStaleDays: 7, // older than LIVE but newer than this: shown as "Updated <date>"; older: hidden
@@ -42,16 +62,32 @@ export const site = {
     girlsMake: 'VL2xLJ',      // Girls Make scholarship application
     eduMakers: '7XqaE2',      // EduMakers diploma application (teachers)
     studios: 'WObLzk',        // Learning Studios (kids, parents register)
+    partner: '',              // Partner enquiry (organisations) — when set, embedded at /partners/#enquire instead of the pre-filled email
     newsletter: { en: 'OQGVe7', ar: 'peOZXb' }, // Newsletter sign-up (footer), one form per language; the footer email pre-fills it via the `email` hidden field
+  },
+
+  // Headline program figures: the ONE place to change them. StatsBand (About, Impact), the Impact page,
+  // the Stories strip, the Partners page, the Girls Make case study and program page all read these
+  // (content JSON uses {{girlsMake}}, {{girlsMakePeriod}}, {{makerDiploma}}, {{eduMakers}}; see src/lib/figures.js).
+  // Write digits in Western form; Arabic prose gets Arabic-Indic digits automatically.
+  // Girls Make, PENDING OWNER CONFIRMATION: 372 = 47 + 81 + 80 + 81 + 83 graduates of the five cycles 2022–2026
+  // (Girls Make 2026 graduation report). The San3a Academy Profile (July 2026, before the 2026 graduation)
+  // gives 289 graduates of 300 participants for 2022–2025. If the owner picks the Profile figure, set
+  // n: '289', period: '2022–2025' and review the case study's "five summers" wording.
+  figures: {
+    makerDiploma: { n: '509', since: '2015' },
+    girlsMake: { n: '372', period: '2022–2026' },
+    eduMakers: { n: '51' },
   },
 
   impact: [
     { n: '1,000+', en: 'alumni from our programs', ar: 'خريج وخريجة من برامجنا' },
     { n: '5,000+', en: 'people reached, directly and indirectly', ar: 'شخص وصلنا لهم بشكل مباشر وغير مباشر' },
-    { n: '509', en: 'Maker Diploma graduates since 2015 — 44% women', ar: 'خريج من دبلومة الميكر منذ ٢٠١٥ — ٤٤٪ سيدات' },
-    { n: '289', en: 'Girls Make graduates in seven cities, 2022–2025', ar: 'خريجة من برنامج Girls Make في سبع مدن (٢٠٢٢–٢٠٢٥)' },
+    { n: '{{makerDiploma}}', en: 'Maker Diploma graduates since 2015 — 44% women', ar: 'خريج من دبلومة الميكر منذ ٢٠١٥ — ٤٤٪ سيدات' },
+    { n: '{{girlsMake}}', en: 'Girls Make graduates in 7 governorates, {{girlsMakePeriod}}', ar: 'خريجة من Girls Make في ٧ محافظات ({{girlsMakePeriod}})' },
   ],
-  impactSource: { en: 'Source: San3a Academy Profile, July 2026.', ar: 'المصدر: ملف صنعة أكاديمي، يوليو ٢٠٢٦.' },
+  // the Girls Make total comes from the September 2026 graduation (see figures above); back to the Profile alone if 289 is chosen
+  impactSource: { en: 'Sources: San3a Academy Profile, July 2026; Girls Make graduation, September 2026.', ar: 'المصادر: ملف صنعة أكاديمي، يوليو ٢٠٢٦؛ تخرّج Girls Make، سبتمبر ٢٠٢٦.' },
   jobStat: { n: '42%', en: 'of graduates said the Maker Diploma helped them find a better job.', ar: 'من الخريجين قالوا إن دبلومة الميكر ساعدتهم يلاقوا شغل أفضل.', source: { en: 'San3a Academy graduate survey', ar: 'استبيان خريجي صنعة أكاديمي' } },
 
   pillars: [

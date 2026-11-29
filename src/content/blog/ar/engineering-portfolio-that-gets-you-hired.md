@@ -10,6 +10,7 @@ coverAlt: "نماذج أولية ملوّنة مقطوعة بالليزر مصف
 keywords: ["بورتفوليو مهندس", "بورتفوليو مشاريع", "بورتفوليو لحديثي التخرج", "بورتفوليو هاردوير", "ملف أعمال هندسي", "مشروع التخرج في البورتفوليو", "بورتفوليو على GitHub"]
 author: "فريق التعليم في صنعة أكاديمي"
 program: "maker-diploma"
+story: "hassan-khaled"
 related: ["tech-skills-employers-want-egypt", "embedded-systems-career-roadmap"]
 featured: false
 faq:

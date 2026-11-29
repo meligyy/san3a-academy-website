@@ -1,5 +1,6 @@
+import { seo } from '../lib/seo.js';
+// Crawlers only read /robots.txt at the domain root, so this file takes effect once the site is served
+// from san3aacademy.com (on meligyy.github.io/<repo>/ it is ignored; the sitemap is submitted directly).
 export function GET({ site }) {
-  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
-  const origin = (site ? site.origin : '') + base;
-  return new Response(`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`, { headers: { 'Content-Type': 'text/plain' } });
+  return new Response(`User-agent: *\nAllow: /\n\nSitemap: ${seo(site).home}sitemap.xml\n`, { headers: { 'Content-Type': 'text/plain' } });
 }

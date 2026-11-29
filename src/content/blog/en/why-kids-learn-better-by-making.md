@@ -50,7 +50,7 @@ Papert also championed what he called **"hard fun"**: the deep satisfaction of w
 
 A typical lesson plan says: "Today we learn about circuits. Next week we build an alarm." The child must care about circuits first and trust that they will be useful later.
 
-San3a Academy's Learning Studios flip that order. A child says: *"I want to build a flood alarm. What do I need to learn?"*
+San3a Academy's [Learning Studios](../../programs/learning-studios/) flip that order. A child says: *"I want to build a flood alarm. What do I need to learn?"*
 
 Suddenly, every concept has a job:
 

@@ -10,6 +10,7 @@ coverAlt: "شابتان تركّزان على تجربة نموذج أولي م�
 keywords: ["المهارات المطلوبة في سوق العمل المصري", "تطوير المهارات", "كورسات توظيف القاهرة", "مهارات التوظيف للمهندسين", "وظائف هندسية في مصر", "مهارات عملية في التكنولوجيا", "بورتفوليو هندسي"]
 author: "فريق التعليم في صنعة أكاديمي"
 program: "maker-diploma"
+story: "ahmed-mokhtar"
 related: ["engineering-portfolio-that-gets-you-hired", "embedded-systems-career-roadmap"]
 featured: false
 faq:

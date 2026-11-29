@@ -1,20 +1,20 @@
 ---
 import { url, lp } from '../lib/url.js';
 import { coverSet } from '../lib/images.js';
-import { s } from '../i18n/ui.js';
 import { BLOG_CATEGORIES, readingTime } from '../lib/content.js';
+import { shortDate, readingLabel } from '../lib/dates.js';
+import { uid } from '../lib/uid.js';
 interface Props { post: any; lang: 'en' | 'ar'; large?: boolean }
 const { post, lang, large = false } = Astro.props;
-const L = s(lang);
 const cat = BLOG_CATEGORIES[post.category];
-const date = post.date ? new Date(post.date).toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const id = uid('nc'); // the card link is named by its title alone
 ---
-<a class={`ncard ${large ? 'ncard--large' : ''}`} href={lp(lang, `/blog/${post.slug}/`)} data-cat={post.category}>
+<a class={`ncard ${large ? 'ncard--large' : ''}`} href={lp(lang, `/blog/${post.slug}/`)} data-cat={post.category} aria-labelledby={id}>
   <img src={url(post.cover || '/images/og-default.jpg')} srcset={coverSet(post.cover)} sizes={large ? '(max-width: 860px) 100vw, 60vw' : '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 400px'} alt={post.coverAlt || ''} loading="lazy" width="800" height="450" />
   <div class="nb">
-    <span class="pcard-kicker" style="color:var(--red)">{cat ? cat[lang] : post.category}</span>
-    <h3 style={large ? 'font-size:1.5rem' : ''}>{post.title}</h3>
+    <span class="pcard-kicker pcard-kicker--accent">{cat ? cat[lang] : post.category}</span>
+    <h3 id={id}>{post.title}</h3>
     <p>{post.description}</p>
-    <time datetime={post.date}>{date} · {readingTime(post)} {L.min_read}</time>
+    <time datetime={post.date}>{shortDate(post.date, lang)} · {readingLabel(readingTime(post), lang)}</time>
   </div>
 </a>

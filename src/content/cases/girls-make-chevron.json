@@ -7,40 +7,28 @@
   "partners": [
     {
       "name": "Chevron",
-      "logo": "/images/partners/chevron.png"
+      "logo": "/images/partners/chevron.png",
+      "nameAr": "شيفرون"
     },
     {
       "name": "Ministry of Petroleum and Mineral Resources",
-      "logo": "/images/partners/ministry-petroleum.png"
+      "logo": "/images/partners/ministry-petroleum.png",
+      "nameAr": "وزارة البترول والثروة المعدنية"
     },
     {
       "name": "Creativa Innovation Hubs",
-      "logo": "/images/partners/creativa.png"
+      "logo": "/images/partners/creativa.png",
+      "nameAr": "مراكز إبداع مصر الرقمية (Creativa)"
     },
     {
       "name": "Karakeeb Makerspace",
-      "logo": null
+      "logo": null,
+      "nameAr": "مساحة كراكيب للتصنيع"
     }
   ],
   "image": "/images/photos/gm-mentor-session-sponsor-banner.jpg",
   "imageFocus": "42% 55%",
   "gallery": [
-    {
-      "src": "/images/photos/case-girls-make-chevron-tinkercad.jpg",
-      "focus": "62% 55%",
-      "alt": {
-        "en": "Two Girls Make participants design a 3D enclosure in TinkerCAD on their laptops.",
-        "ar": "مشاركتان في Girls Make تصمّمان علبة ثلاثية الأبعاد على TinkerCAD بحاسوبيهما."
-      }
-    },
-    {
-      "src": "/images/photos/case-girls-make-chevron-user-journey.jpg",
-      "focus": "35% 50%",
-      "alt": {
-        "en": "Two girls show the hand-drawn user-journey poster they made to a mentor during the design-thinking stage.",
-        "ar": "فتاتان تعرضان على مرشد ملصق رحلة المستخدم الذي رسمتاه بأيديهما خلال مرحلة التفكير التصميمي."
-      }
-    },
     {
       "src": "/images/photos/case-girls-make-chevron-laser-cut-assembly.jpg",
       "focus": "50% 60%",
@@ -56,14 +44,31 @@
         "en": "A team in Alexandria presents its laser-cut wooden project.",
         "ar": "فريق في الإسكندرية يعرض مشروعه الخشبي المقطوع بالليزر."
       }
+    },
+    {
+      "src": "/images/photos/case-girls-make-chevron-user-journey.jpg",
+      "focus": "35% 50%",
+      "alt": {
+        "en": "Two girls show the hand-drawn user-journey poster they made to a mentor during the design-thinking stage.",
+        "ar": "فتاتان تعرضان على مرشد ملصق رحلة المستخدم الذي رسمتاه بأيديهما خلال مرحلة التفكير التصميمي."
+      }
+    },
+    {
+      "src": "/images/photos/case-girls-make-chevron-tinkercad.jpg",
+      "focus": "62% 55%",
+      "alt": {
+        "en": "Two Girls Make participants design a 3D enclosure in TinkerCAD on their laptops.",
+        "ar": "مشاركتان في Girls Make تصمّمان علبة ثلاثية الأبعاد على TinkerCAD بحاسوبيهما."
+      }
     }
   ],
   "years": "2022–2026",
   "en": {
-    "title": "372 graduates in 7 governorates: five summers of Girls Make",
+    "title": "{{girlsMake}} graduates in 7 governorates: five summers of Girls Make",
     "kicker": "Case study · Girls Make",
-    "summary": "Since 2022, Chevron, in collaboration with the Ministry of Petroleum and Mineral Resources, has sponsored Girls Make: a free summer program where girls at government schools learn digital fabrication, electronics, coding and design thinking at hubs in seven governorates. Five cycles in, 372 girls have graduated and built 126 team projects, and 83 of the 84 girls in the 2026 cohort completed the program.",
-    "seoDescription": "Girls Make case study: a free summer STEM program for girls, sponsored by Chevron, with 372 graduates from 7 Egyptian governorates since 2022.",
+    "summary": "Since 2022, Chevron, in collaboration with the Ministry of Petroleum and Mineral Resources, has sponsored Girls Make: a free summer program where girls at government schools learn digital fabrication, electronics, coding and design thinking at hubs in seven governorates. Five cycles in, {{girlsMake}} girls have graduated and built 126 team projects, and 83 of the 84 girls in the 2026 cohort completed the program.",
+    "teaser": "A free summer program, sponsored by Chevron, where girls at government schools in 7 governorates learn to design, build and code real solutions.",
+    "seoDescription": "Girls Make case study: a free summer STEM program for girls, sponsored by Chevron, with {{girlsMake}} graduates from 7 Egyptian governorates since 2022.",
     "facts": [
       {
         "label": "Partners",
@@ -158,15 +163,18 @@
     ],
     "outcomes": [
       {
-        "n": "372",
-        "label": "graduates across five summers, 2022–2026 (47 · 81 · 80 · 81 · 83)"
+        "n": "{{girlsMake}}",
+        "short": "graduates, {{girlsMakePeriod}}",
+        "label": "graduates across five summers, {{girlsMakePeriod}} (47 · 81 · 80 · 81 · 83)"
       },
       {
         "n": "126",
+        "short": "team projects since 2022",
         "label": "team projects designed and built since 2022"
       },
       {
         "n": "83/84",
+        "short": "of the 2026 cohort completed",
         "label": "girls in the 2026 cohort completed the program"
       },
       {
@@ -205,7 +213,7 @@
       },
       {
         "when": "26 Sep 2026",
-        "what": "Graduation: 83 of 84 girls complete the program with 28 team projects, bringing the total to 372 graduates."
+        "what": "Graduation: 83 of 84 girls complete the program with 28 team projects, bringing the total to {{girlsMake}} graduates."
       },
       {
         "when": "Jun–Sep 2027",
@@ -223,18 +231,19 @@
     },
     "next": {
       "title": "What's next",
-      "html": "<p>The sixth cycle, <strong>Girls Make 2027 “Inspiring Change”</strong>, runs from June to September 2027: 11 weeks and 100+ hands-on activities at hubs in Cairo, Alexandria, Mansoura, Zagazig, Ismailia, Assiut and Aswan. It is open to girls in Grades 8–11 at government schools in those governorates, and applications are open now.</p><p>Plans for 2025–2027 also include a stronger alumni pathway (makerspace access, mentoring and career sessions, meetups and support for alumni-led STEM clubs) so that 372 graduates can keep making and open the way for the girls who come next. Organisations that want to bring a similar model to their community, or to support the alumni network, can reach us at academy@san3atech.com.</p>"
+      "html": "<p>The sixth cycle, <strong>Girls Make 2027 “Inspiring Change”</strong>, runs from June to September 2027: 11 weeks and 100+ hands-on activities at hubs in Cairo, Alexandria, Mansoura, Zagazig, Ismailia, Assiut and Aswan. It is open to girls in Grades 8–11 at government schools in those governorates, and applications are open now.</p><p>Plans for 2025–2027 also include a stronger alumni pathway (makerspace access, mentoring and career sessions, meetups and support for alumni-led STEM clubs) so that {{girlsMake}} graduates can keep making and open the way for the girls who come next. Organisations that want to bring a similar model to their community, or to support the alumni network, can reach us at academy@san3atech.com.</p>"
     }
   },
   "ar": {
-    "title": "٣٧٢ خريجة في ٧ محافظات: خمسة مواسم صيفية من Girls Make",
+    "title": "{{girlsMake}} خريجة في 7 محافظات: خمسة مواسم صيفية من Girls Make",
     "kicker": "دراسة حالة · Girls Make",
-    "summary": "منذ عام ٢٠٢٢ ترعى Chevron، بالتعاون مع وزارة البترول والثروة المعدنية، برنامج Girls Make: برنامج صيفي مجاني تتعلّم فيه طالبات المدارس الحكومية التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي في مراكز بسبع محافظات. وبعد خمس دورات، تخرّجت ٣٧٢ فتاة وأنجزن ١٢٦ مشروعًا جماعيًا، وأتمّت البرنامجَ ٨٣ مشاركة من أصل ٨٤ في دفعة ٢٠٢٦.",
-    "seoDescription": "دراسة حالة Girls Make: برنامج صيفي مجاني برعاية Chevron يعلّم الفتيات التصنيع الرقمي والإلكترونيات والبرمجة، وتخرّجت فيه ٣٧٢ فتاة من ٧ محافظات منذ ٢٠٢٢.",
+    "summary": "منذ عام ٢٠٢٢ ترعى شيفرون، بالتعاون مع وزارة البترول والثروة المعدنية، برنامج Girls Make: برنامج صيفي مجاني تتعلّم فيه طالبات المدارس الحكومية التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي في مراكز بسبع محافظات. وبعد خمس دورات، تخرّجت {{girlsMake}} فتاة وأنجزن ١٢٦ مشروعًا جماعيًا، وأتمّت البرنامجَ ٨٣ مشاركة من أصل ٨٤ في دفعة ٢٠٢٦.",
+    "teaser": "برنامج صيفي مجاني برعاية شيفرون، تتعلّم فيه طالبات المدارس الحكومية في ٧ محافظات تصميم حلول حقيقية وبناءها وبرمجتها.",
+    "seoDescription": "دراسة حالة Girls Make: برنامج صيفي مجاني برعاية شيفرون يعلّم الفتيات التصنيع الرقمي والإلكترونيات والبرمجة، وتخرّجت فيه {{girlsMake}} فتاة من ٧ محافظات منذ ٢٠٢٢.",
     "facts": [
       {
         "label": "الشركاء",
-        "value": "Chevron بالتعاون مع وزارة البترول والثروة المعدنية"
+        "value": "شيفرون بالتعاون مع وزارة البترول والثروة المعدنية"
       },
       {
         "label": "أين",
@@ -295,12 +304,12 @@
       {
         "icon": "pin",
         "title": "سبعة مراكز قريبة من البيت",
-        "body": "تتعلّم كل فتاة في محافظتها، في مراكز بالقاهرة والإسكندرية والمنصورة والزقازيق والإسماعيلية وأسيوط وأسوان، تُدار مع شركاء محليين مثل مراكز إبداع مصر الرقمية (Creativa) وKarakeeb Makerspace وEME. وقد اختيرت المحافظات لتمثّل الأقاليم الاقتصادية السبعة في مصر."
+        "body": "تتعلّم كل فتاة في محافظتها، في مراكز بالقاهرة والإسكندرية والمنصورة والزقازيق والإسماعيلية وأسيوط وأسوان، تُدار مع شركاء محليين مثل مراكز إبداع مصر الرقمية (Creativa) ومساحة كراكيب للتصنيع وEME. وقد اختيرت المحافظات لتمثّل الأقاليم الاقتصادية السبعة في مصر."
       },
       {
         "icon": "money",
         "title": "مجاني مع مبلغ التزام مُسترَد",
-        "body": "رعاية Chevron تجعل البرنامج مجانيًا بالكامل. وتدفع الفتيات المقبولات نهائيًا مبلغ التزام يُردّ كاملًا عند التخرج (١٠٠٠ جنيه في دورة ٢٠٢٧)."
+        "body": "رعاية شيفرون تجعل البرنامج مجانيًا بالكامل. وتدفع الفتيات المقبولات نهائيًا مبلغ التزام يُردّ كاملًا عند التخرج (١٠٠٠ جنيه في دورة ٢٠٢٧)."
       },
       {
         "icon": "laptop",
@@ -325,15 +334,18 @@
     ],
     "outcomes": [
       {
-        "n": "372",
-        "label": "خريجة على مدار خمسة مواسم صيفية، ٢٠٢٢–٢٠٢٦ (٤٧ · ٨١ · ٨٠ · ٨١ · ٨٣)"
+        "n": "{{girlsMake}}",
+        "short": "خريجة، {{girlsMakePeriod}}",
+        "label": "خريجة على مدار خمسة مواسم صيفية، {{girlsMakePeriod}} (٤٧ · ٨١ · ٨٠ · ٨١ · ٨٣)"
       },
       {
         "n": "126",
+        "short": "مشروعًا جماعيًا منذ ٢٠٢٢",
         "label": "مشروعًا جماعيًا صمّمته الفرق ونفّذته منذ ٢٠٢٢"
       },
       {
         "n": "83/84",
+        "short": "من دفعة ٢٠٢٦ أتممن البرنامج",
         "label": "من مشاركات دفعة ٢٠٢٦ أتممن البرنامج"
       },
       {
@@ -352,7 +364,7 @@
     "timeline": [
       {
         "when": "ديسمبر ٢٠٢١",
-        "what": "توقيع اتفاقية الشراكة بين Chevron وصنعة تك، وهي الاتفاقية التي يقوم عليها برنامج Girls Make."
+        "what": "توقيع اتفاقية الشراكة بين شيفرون وصنعة تك، وهي الاتفاقية التي يقوم عليها برنامج Girls Make."
       },
       {
         "when": "صيف ٢٠٢٢",
@@ -364,7 +376,7 @@
       },
       {
         "when": "٢٠٢٥",
-        "what": "اتفاقية ممتدة مع Chevron تغطي دورات ٢٠٢٥–٢٠٢٧، والدورة الرابعة «تعزيز المسؤولية» تخرّج ٨١ فتاة."
+        "what": "اتفاقية ممتدة مع شيفرون تغطي دورات ٢٠٢٥–٢٠٢٧، والدورة الرابعة «تعزيز المسؤولية» تخرّج ٨١ فتاة."
       },
       {
         "when": "يونيو–سبتمبر ٢٠٢٦",
@@ -372,7 +384,7 @@
       },
       {
         "when": "٢٦ سبتمبر ٢٠٢٦",
-        "what": "حفل التخرج: أتمّت ٨٣ من ٨٤ فتاة البرنامج بـ٢٨ مشروعًا جماعيًا، ليصل إجمالي الخريجات إلى ٣٧٢."
+        "what": "حفل التخرج: أتمّت ٨٣ من ٨٤ فتاة البرنامج بـ٢٨ مشروعًا جماعيًا، ليصل إجمالي الخريجات إلى {{girlsMake}}."
       },
       {
         "when": "يونيو–سبتمبر ٢٠٢٧",
@@ -386,11 +398,11 @@
     },
     "partnership": {
       "title": "كيف عملنا معًا",
-      "html": "<p>ترعى <strong>Chevron</strong> برنامج Girls Make بموجب اتفاقية وُقّعت لأول مرة في ديسمبر ٢٠٢١، بالتعاون مع <strong>وزارة البترول والثروة المعدنية</strong>، وقد مدّدت دعمها لدورات ٢٠٢٥–٢٠٢٧. وبفضل هذه الرعاية يبقى البرنامج مجانيًا بالكامل للمشاركات. أما <strong>صنعة أكاديمي</strong> فتصمّم المنهج وتدير البرنامج من البداية إلى النهاية: الوصول إلى الفتيات، والاختيار، والتدريس، وإشراك الأسر، والتخرج، والتقارير. وفي ٢٠٢٦ ضمّ فريق التنفيذ ٣ مشرفين تعليميين و١٤ مدرّبًا و٦ منسقين.</p><p>ويقوم نموذج المراكز السبعة على شركاء محليين: تستضيف مراكز إبداع مصر الرقمية (Creativa)، التابعة لهيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA) ووزارة الاتصالات وتكنولوجيا المعلومات، معامل التصنيع الرقمي لعدد من المراكز، ويستضيف Karakeeb Makerspace مركز الإسكندرية، وتستضيف EME مركز أسيوط، وتشارك مؤسسة التعبير الرقمي العربي (أضف) شريكًا مجتمعيًا في القاهرة. واستضافت مدارس ماونت حفل تخرج ٢٠٢٦ الذي غطّته صحف عربية منها الوفد والفجر وروز اليوسف.</p><p>وتُرفع عن كل دورة تقارير إلى الجهة الراعية تشمل مراحل الاختيار ونسب الإتمام ونتائج استبيان المشاركات وتوثيق المشروعات الجماعية.</p>"
+      "html": "<p>ترعى <strong>شيفرون</strong> برنامج Girls Make بموجب اتفاقية وُقّعت لأول مرة في ديسمبر ٢٠٢١، بالتعاون مع <strong>وزارة البترول والثروة المعدنية</strong>، وقد مدّدت دعمها لدورات ٢٠٢٥–٢٠٢٧. وبفضل هذه الرعاية يبقى البرنامج مجانيًا بالكامل للمشاركات. أما <strong>صنعة أكاديمي</strong> فتصمّم المنهج وتدير البرنامج من البداية إلى النهاية: الوصول إلى الفتيات، والاختيار، والتدريس، وإشراك الأسر، والتخرج، والتقارير. وفي ٢٠٢٦ ضمّ فريق التنفيذ ٣ مشرفين تعليميين و١٤ مدرّبًا و٦ منسقين.</p><p>ويقوم نموذج المراكز السبعة على شركاء محليين: تستضيف مراكز إبداع مصر الرقمية (Creativa)، التابعة لهيئة تنمية صناعة تكنولوجيا المعلومات (ITIDA) ووزارة الاتصالات وتكنولوجيا المعلومات، معامل التصنيع الرقمي لعدد من المراكز، ويستضيف مساحة كراكيب للتصنيع مركز الإسكندرية، وتستضيف EME مركز أسيوط، وتشارك مؤسسة التعبير الرقمي العربي (أضف) شريكًا مجتمعيًا في القاهرة. واستضافت مدارس ماونت حفل تخرج ٢٠٢٦ الذي غطّته صحف عربية منها الوفد والفجر وروز اليوسف.</p><p>وتُرفع عن كل دورة تقارير إلى الجهة الراعية تشمل مراحل الاختيار ونسب الإتمام ونتائج استبيان المشاركات وتوثيق المشروعات الجماعية.</p>"
     },
     "next": {
       "title": "ما التالي",
-      "html": "<p>تُقام الدورة السادسة، <strong>Girls Make 2027 «صناعة التغيير»</strong>، من يونيو إلى سبتمبر ٢٠٢٧: ١١ أسبوعًا وأكثر من ١٠٠ نشاط عملي في مراكز القاهرة والإسكندرية والمنصورة والزقازيق والإسماعيلية وأسيوط وأسوان. والبرنامج متاح لطالبات المدارس الحكومية من الصف الثاني الإعدادي حتى الصف الثاني الثانوي في هذه المحافظات، والتقديم مفتوح الآن.</p><p>وتشمل خطط ٢٠٢٥–٢٠٢٧ أيضًا مسارًا أقوى للخريجات، يضم الوصول إلى معامل التصنيع وجلسات الإرشاد والتوجيه المهني واللقاءات ودعم أندية STEM التي تقودها الخريجات، حتى تواصل الخريجات الـ٣٧٢ الصناعة ويفتحن الطريق لمن يأتي بعدهن. وللمؤسسات الراغبة في نقل نموذج مشابه إلى مجتمعها أو دعم شبكة الخريجات، يسعدنا التواصل عبر academy@san3atech.com.</p>"
+      "html": "<p>تُقام الدورة السادسة، <strong>Girls Make 2027 «صناعة التغيير»</strong>، من يونيو إلى سبتمبر ٢٠٢٧: ١١ أسبوعًا وأكثر من ١٠٠ نشاط عملي في مراكز القاهرة والإسكندرية والمنصورة والزقازيق والإسماعيلية وأسيوط وأسوان. والبرنامج متاح لطالبات المدارس الحكومية من الصف الثاني الإعدادي حتى الصف الثاني الثانوي في هذه المحافظات، والتقديم مفتوح الآن.</p><p>وتشمل خطط ٢٠٢٥–٢٠٢٧ أيضًا مسارًا أقوى للخريجات، يضم الوصول إلى معامل التصنيع وجلسات الإرشاد والتوجيه المهني واللقاءات ودعم أندية STEM التي تقودها الخريجات، حتى تواصل الخريجات الـ{{girlsMake}} الصناعة ويفتحن الطريق لمن يأتي بعدهن. وللمؤسسات الراغبة في نقل نموذج مشابه إلى مجتمعها أو دعم شبكة الخريجات، يسعدنا التواصل عبر academy@san3atech.com.</p>"
     }
   },
   "sources": [

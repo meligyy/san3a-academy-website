@@ -3,10 +3,17 @@
 // (utm_*, fbclid…) into the form's hidden fields automatically; `product` pre-selects the program
 // (the form's product question uses the `product` hidden field as its default answer).
 import { s } from '../i18n/ui.js';
+import { site } from '../data/site.js';
 // `background`: forms designed with light text on a dark background (e.g. Girls Make) must keep their own
 // background; a transparent embed would put white text on the white page.
-interface Props { formId: string; lang: 'en' | 'ar'; product?: string; title: string; height?: number; background?: string }
-const { formId, lang, product, title, height = 640, background } = Astro.props;
+// `formLang`: the language the form is written in. When it differs from the page, a short note says so
+// above the form (with an email for help) and the iframe carries the right `lang`.
+interface Props { formId: string; lang: 'en' | 'ar'; product?: string; title: string; height?: number; background?: string; formLang?: 'en' | 'ar'; id?: string }
+const { formId, lang, product, title, height = 640, background, formLang, id } = Astro.props;
+// Language of each single-language form in site.tally (update when a form gets an English/Arabic version).
+const FORM_LANG: Record<string, 'en' | 'ar'> = { jaQ1O4: 'ar', WObLzk: 'ar', VL2xLJ: 'ar', '7XqaE2': 'ar', obyQ8e: 'en' };
+const fl = formLang || FORM_LANG[formId];
+const otherLang = !!fl && fl !== lang;
 const L = s(lang);
 const params = new URLSearchParams({ alignLeft: '1', hideTitle: '1', dynamicHeight: '1' });
 if (!background) params.set('transparentBackground', '1');
@@ -14,7 +21,10 @@ if (product) params.set('product', product);
 const src = `https://tally.so/embed/${formId}?${params.toString()}`;
 const direct = `https://tally.so/r/${formId}${product ? `?product=${encodeURIComponent(product)}` : ''}`;
 ---
-<div class:list={['tally-card', background && 'tally-card--solid']} style={background ? `--form-bg:${background}` : undefined}>
-  <iframe data-tally-src={src} loading="lazy" width="100%" height={height} frameborder="0" marginheight="0" marginwidth="0" title={title}></iframe>
-  <p class="tally-fallback">{L.apply_fallback} <a href={direct} target="_blank" rel="noopener" data-tally-direct>{L.apply_fallback_link}</a></p>
+<div id={id} class:list={['tally-card', background && 'tally-card--solid']} style={background ? `--form-bg:${background}` : undefined}>
+  {otherLang && (
+    <p class="tally-lang"><b>{L.form_other_lang}</b> {L.form_help} <a href={`mailto:${site.email}`}><bdi>{site.email}</bdi></a>.</p>
+  )}
+  <iframe data-tally-src={src} loading="lazy" width="100%" height={height} frameborder="0" marginheight="0" marginwidth="0" title={title} lang={fl}></iframe>
+  <p class="tally-fallback">{L.apply_fallback} <a href={direct} target="_blank" rel="noopener" data-tally-direct>{L.apply_fallback_link}<span class="sr-only"> ({L.new_tab})</span></a></p>
 </div>

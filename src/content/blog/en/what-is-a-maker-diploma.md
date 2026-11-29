@@ -10,6 +10,7 @@ coverAlt: "A Maker Diploma learner in a white hijab and gloves presents her lase
 keywords: ["maker diploma Egypt", "maker diploma", "digital fabrication diploma", "prototyping course Cairo", "hands-on engineering program", "San3a Academy Maker Diploma"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"
+story: "ebram-gadelrb"
 related: ["engineering-portfolio-that-gets-you-hired", "tech-skills-employers-want-egypt"]
 featured: true
 faq:
@@ -35,7 +36,7 @@ At San3a Academy, this approach is paired with real-world problems and maker tec
 
 ## Inside the Maker Diploma: 7 modules from boot camp to capstone
 
-The Maker Diploma is San3a Academy's flagship program. Its seven modules build on one another over about 11 weeks, so by your capstone you have touched every skill a first prototype needs.
+The [Maker Diploma](../../programs/maker-diploma/) is San3a Academy's flagship program. Its seven modules build on one another over about 11 weeks, so by your capstone you have touched every skill a first prototype needs.
 
 | # | Module | The question it helps you answer |
 |---|---|---|

@@ -77,16 +77,16 @@
     {
       "image": "/images/photos/gm-mentor-session-sponsor-banner.jpg",
       "tag": {
-        "en": "Young women · 7 cities",
-        "ar": "بنات · ٧ مدن"
+        "en": "Young women · 7 governorates",
+        "ar": "بنات · ٧ محافظات"
       },
       "title": {
         "en": "Girls Make",
         "ar": "Girls Make"
       },
       "body": {
-        "en": "A funded program for young women: 289 graduates across seven cities in 2022–2025, with 89% more confident using CAD and 3D printing.",
-        "ar": "برنامج ممول للبنات: ٢٨٩ خريجة في ٧ مدن من ٢٠٢٢ لـ٢٠٢٥، و٨٩٪ منهم بقوا أكثر ثقة في استخدام الـCAD والطباعة ثلاثية الأبعاد."
+        "en": "A funded program for young women: {{girlsMake}} graduates across 7 governorates, {{girlsMakePeriod}}, with 89% more confident using CAD and 3D printing.",
+        "ar": "برنامج ممول للبنات: {{girlsMake}} خريجة في ٧ محافظات ({{girlsMakePeriod}})، و٨٩٪ منهم بقوا أكثر ثقة في استخدام الـCAD والطباعة ثلاثية الأبعاد."
       }
     }
   ],
@@ -119,6 +119,7 @@
   "list": [
     {
       "name": "Chevron",
+      "nameAr": "شيفرون",
       "role": {
         "en": "Funder of Girls Make (since 2022) and our Manshiyat Nasser youth program",
         "ar": "ممول Girls Make (من ٢٠٢٢) وبرنامجنا للشباب في منشية ناصر"
@@ -129,6 +130,7 @@
     },
     {
       "name": "Drosos Foundation",
+      "nameAr": "مؤسسة دروسوس",
       "role": {
         "en": "Nur Tech & EduMakers, Cairo and Aswan",
         "ar": "نور تك وEduMakers، القاهرة وأسوان"
@@ -139,6 +141,7 @@
     },
     {
       "name": "Ministry of Petroleum",
+      "nameAr": "وزارة البترول والثروة المعدنية",
       "role": {
         "en": "Girls Make collaboration",
         "ar": "شريك في Girls Make"
@@ -149,6 +152,7 @@
     },
     {
       "name": "U.S. Embassy Cairo · American Center Cairo",
+      "nameAr": "السفارة الأمريكية بالقاهرة · المركز الأمريكي بالقاهرة",
       "role": {
         "en": "Maker Diploma seats & Maker Faire Cairo",
         "ar": "مقاعد دبلومة الميكر ومهرجان ميكر فير القاهرة"
@@ -159,6 +163,7 @@
     },
     {
       "name": "Orange Egypt · Orange Foundation",
+      "nameAr": "أورنج مصر · مؤسسة أورنج",
       "role": {
         "en": "Maker Diploma seats & Solidarity Fab Labs",
         "ar": "مقاعد دبلومة الميكر ومعامل التصنيع التضامنية"
@@ -169,6 +174,7 @@
     },
     {
       "name": "Université Française d'Égypte (UFE)",
+      "nameAr": "الجامعة الفرنسية في مصر (UFE)",
       "role": {
         "en": "Maker Diploma — UFE Edition 2026",
         "ar": "دبلومة الميكر — نسخة الجامعة الفرنسية ٢٠٢٦"
@@ -189,6 +195,7 @@
     },
     {
       "name": "Union for the Mediterranean",
+      "nameAr": "الاتحاد من أجل المتوسط",
       "role": {
         "en": "Maker Diploma seats, 2024",
         "ar": "مقاعد دبلومة الميكر، ٢٠٢٤"
@@ -209,6 +216,7 @@
     },
     {
       "name": "Canada Fund for Local Initiatives",
+      "nameAr": "صندوق كندا للمبادرات المحلية",
       "role": {
         "en": "Femme Innovate, 2025",
         "ar": "برنامج Femme Innovate، ٢٠٢٥"
@@ -220,6 +228,7 @@
     },
     {
       "name": "Creativa Innovation Hubs",
+      "nameAr": "مراكز إبداع مصر الرقمية (Creativa)",
       "role": {
         "en": "Regional delivery partner",
         "ar": "شريك تنفيذ في المحافظات"
@@ -230,6 +239,7 @@
     },
     {
       "name": "Fab Lab Egypt",
+      "nameAr": "فاب لاب إيچيبت",
       "role": {
         "en": "Our makerspace and fabrication studio",
         "ar": "المساحة والمعمل اللي بنصنع فيه"

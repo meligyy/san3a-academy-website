@@ -1,0 +1,37 @@
+---
+// News & Events card. An event leads with its event date (calendar block on the photo, plus an
+// Upcoming / Today / Past badge worked out at build time and refreshed against the visitor's clock
+// by site.js, since pages are static); a news item shows its own date.
+import Img from './Img.astro';
+import Icon from './Icon.astro';
+import { lp, t } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { eventState, isoCairo, shortDate, dayMonth } from '../lib/dates.js';
+import { uid } from '../lib/uid.js';
+interface Props { item: any; lang: 'en' | 'ar'; headingLevel?: 'h2' | 'h3' }
+const { item: n, lang, headingLevel = 'h3' } = Astro.props;
+const L = s(lang);
+const H = headingLevel;
+const start = n.kind === 'event' ? isoCairo(n.eventDate) : undefined;
+const state = start ? eventState(n.eventDate) : null;
+const dm = start ? dayMonth(n.eventDate, lang) : null;
+const when = start ? n.eventDate : n.date;
+// the card link is named by its title, the event state and the date (not every line of the card)
+const id = uid('nw');
+const named = [`${id}-t`, state && `${id}-s`, `${id}-d`].filter(Boolean).join(' ');
+---
+<a class="ncard" href={lp(lang, `/news/${n.slug}/`)} aria-labelledby={named}>
+  <div class="ncard-media">
+    <Img src={n.imageWide || n.image || '/images/photos/gen-rc-plane-workshop-group.jpg'} alt="" sizes="(max-width: 680px) 100vw, (max-width: 1024px) 50vw, 380px" loading="lazy" />
+    {dm && <span class="ev-cal" aria-hidden="true"><b>{dm.day}</b><span>{dm.month}</span></span>}
+  </div>
+  <div class="nb">
+    <div class="nk">
+      <span class="pcard-kicker">{n.kind === 'event' ? L.news_kind_event : L.news_kind_news}</span>
+      {state && <span class="badge ev-state" id={`${id}-s`} data-state={state} data-event-start={start} data-l-upcoming={L.event_upcoming} data-l-today={L.event_today} data-l-past={L.event_past}>{L[`event_${state}`]}</span>}
+    </div>
+    <H class="ncard-title" id={`${id}-t`}>{t(n.title, lang)}</H>
+    <p>{t(n.summary, lang)}</p>
+    <time datetime={when} id={`${id}-d`}>{start && <Icon name="calendar" />}{shortDate(when, lang)}</time>
+  </div>
+</a>

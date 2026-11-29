@@ -121,6 +121,9 @@ content:
     - name: title
       type: string
       required: true
+    - name: h1Desc
+      label: Descriptor under the title (keyword line in the H1)
+      type: string
     - name: short
       label: Card summary
       type: text
@@ -153,6 +156,8 @@ content:
     - name: schedule
       type: string
     - name: language
+      type: string
+    - name: certificate
       type: string
     - name: price
       type: string
@@ -280,6 +285,9 @@ content:
     - name: title
       type: string
       required: true
+    - name: h1Desc
+      label: Descriptor under the title (keyword line in the H1)
+      type: string
     - name: short
       label: Card summary
       type: text
@@ -312,6 +320,8 @@ content:
     - name: schedule
       type: string
     - name: language
+      type: string
+    - name: certificate
       type: string
     - name: price
       type: string
@@ -490,6 +500,9 @@ content:
   - name: program
     label: Related program slug
     type: string
+  - name: story
+    label: Alumni story slug (quote shown after the article)
+    type: string
   - name: related
     label: Related post slugs
     type: string
@@ -569,6 +582,9 @@ content:
   - name: program
     label: Related program slug
     type: string
+  - name: story
+    label: Alumni story slug (quote shown after the article)
+    type: string
   - name: related
     label: Related post slugs
     type: string
@@ -617,10 +633,27 @@ content:
   - name: eventDate
     label: Event date
     type: date
+  - name: eventPlace
+    label: Event place
+    type: object
+    fields:
+    - name: en
+      type: string
+    - name: ar
+      type: string
+  - name: publishedAt
+    label: Published on the site
+    type: date
+  - name: updatedAt
+    label: Last updated
+    type: date
   - name: published
     type: boolean
     default: true
   - name: image
+    type: image
+  - name: imageWide
+    label: 16:9 crop (when the photo is portrait)
     type: image
   - name: title
     type: object
@@ -646,6 +679,9 @@ content:
   - name: link
     label: Button link
     type: string
+  - name: apply
+    label: Button goes to the program's application form
+    type: boolean
   - name: linkLabel
     type: object
     fields:

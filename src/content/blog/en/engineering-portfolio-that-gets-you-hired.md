@@ -10,6 +10,7 @@ coverAlt: "Colourful laser-cut prototypes lined up on a wooden table, including 
 keywords: ["engineering portfolio", "hardware portfolio", "maker portfolio", "portfolio for fresh graduates", "engineering projects for CV", "GitHub portfolio for engineers", "capstone project portfolio"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"
+story: "hassan-khaled"
 related: ["tech-skills-employers-want-egypt", "embedded-systems-career-roadmap"]
 featured: false
 faq:

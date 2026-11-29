@@ -74,7 +74,7 @@ The workflow is mostly 2D:
 
 ## 3D Printing vs Laser Cutting: Side-by-Side Comparison
 
-| | 3D printing (FDM) | Laser cutting |
+| Feature | 3D printing (FDM) | Laser cutting |
 |---|---|---|
 | Process | Additive: builds layer by layer | Subtractive: cuts and engraves flat sheets |
 | Design files | 3D models (STL, 3MF) | 2D vectors (SVG, DXF, PDF) |

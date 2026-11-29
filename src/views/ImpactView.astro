@@ -3,28 +3,42 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import StatsBand from '../components/StatsBand.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { url, lp, t, pctOf } from '../lib/url.js';
+import HeroBg from '../components/HeroBg.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { lp, t, pctOf, idx } from '../lib/url.js';
+import { fillDeep } from '../lib/figures.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
 import { stories, cases } from '../lib/content.js';
-import I from '../content/pages/impact.json';
+import I0 from '../content/pages/impact.json';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
-const quotes = stories.filter((x) => x.quote).slice(0, 3);
+const I = fillDeep(I0); // {{figure}} tokens from site.figures
+const HERO = '/images/photos/md-class-of-2026-group.jpg';
+// "In their words": one quote per program, then one from an audience not yet heard, so no single program speaks for all
+const quotes = (() => {
+  const out = [];
+  for (const pr of I.programs) { const q = stories.find((x) => x.program === pr.slug && x.quote); if (q && out.length < 3) out.push(q); }
+  for (const x of stories) { if (out.length < 3 && x.quote && !out.includes(x) && !out.some((o) => o.audience === x.audience)) out.push(x); }
+  return out;
+})();
 const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'community' ? cases.find((x) => /manshia/.test(x.slug)) : null);
+const [qo, qc] = ar ? ['«', '»'] : ['“', '”'];
 ---
-<Base lang={lang} title={t(I.hero.title, lang)} description={t(I.hero.lead, lang)} path="/impact/" image="/images/photos/md-class-of-2026-group.jpg">
-  <section class="page-hero" style={`--hero-img:url(${url('/images/photos/md-class-of-2026-group.jpg')})`}>
+<Base lang={lang} title={t(I.hero.title, lang)} description={t(I.hero.lead, lang)} path="/impact/" image={HERO}>
+  <section class="page-hero">
+    <HeroBg src={HERO} />
     <div class="container">
+      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_impact }]} />
       <span class="eyebrow">{t(I.hero.eyebrow, lang)}</span>
       <h1 class="display" style="max-width:16ch">{t(I.hero.title, lang)}</h1>
       <p class="lead">{t(I.hero.lead, lang)}</p>
     </div>
   </section>
-  <StatsBand lang={lang} />
+  <StatsBand lang={lang} title={ar ? 'بالأرقام' : 'At a glance'} />
 
   <section class="section">
     <div class="container">
@@ -35,7 +49,7 @@ const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'co
       </div></div>
       <div class="pillars">
         {site.pillars.map((p, i) => (
-          <div class="pillar"><span class="k ltr">{String(i + 1).padStart(2, '0')}</span><h3>{ar ? p.ar : p.en}</h3><p>{ar ? p.dar : p.den}</p></div>
+          <div class="pillar"><span class="k ltr">{idx(i + 1, lang, 2)}</span><h3>{ar ? p.ar : p.en}</h3><p>{ar ? p.dar : p.den}</p></div>
         ))}
       </div>
     </div>
@@ -46,23 +60,25 @@ const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'co
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow"><span class="diamond"></span>{t(pr.line, lang)}</span>
+            {pr.eyebrow && <span class="eyebrow"><span class="diamond"></span>{t(pr.eyebrow, lang)}</span>}
             <h2 class="h-xl">{t(pr.title, lang)}</h2>
+            <p class="lead impact-line">{t(pr.line, lang)}</p>
           </div>
           <div class="impact-links">
             {caseFor(pr.slug) && <a class="btn btn-outline" href={lp(lang, `/partners/cases/${caseFor(pr.slug).slug}/`)}>{ar ? 'اقرأ قصة الشراكة' : 'Read the case study'} <Icon name="arrow" class="arrow" /></a>}
             {pr.slug && !['community'].includes(pr.slug) && <a class="link-arrow" href={lp(lang, `/programs/${pr.slug}/`)}>{L.see_program} <Icon name="arrow" class="arrow" /></a>}
           </div>
         </div>
-        <div class={`grid ${pr.stats.length > 4 ? 'grid-3' : 'grid-4'}`}>
+        <div class={`grid impact-stats ${pr.stats.length % 3 === 0 ? 'grid-3' : 'grid-4'}`}>
           {pr.stats.map((st) => (
-            <div class="card card-pad reveal" style="border-top:4px solid var(--red)">
-              <div class="price ltr" data-count style="color:var(--red)">{st.n}</div>
+            <div class="card card-pad reveal" style="border-top:4px solid var(--detail)">
+              <div class="price ltr num-accent" data-count>{st.n}</div>
               {pctOf(st.n) !== null && <span class="count-bar" aria-hidden="true" style={`--pct:${pctOf(st.n)}`}><i></i></span>}
               <p class="mb-0 muted">{ar ? st.ar : st.en}</p>
             </div>
           ))}
         </div>
+        {pr.method && <p class="muted impact-method">{t(pr.method, lang)}</p>}
       </div>
     </section>
   ))}
@@ -70,12 +86,15 @@ const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'co
   {quotes.length > 0 && (
     <section class="section section--night">
       <div class="container">
-        <h2 class="h-xl">{ar ? 'بكلامهم' : 'In their words'}</h2>
-        <div class="grid grid-3 mt-3">
+        <div class="impact-quotes-head">
+          <h2 class="h-xl">{ar ? 'بكلامهم' : 'In their words'}</h2>
+          <a class="link-arrow" style="color:#fff" href={lp(lang, '/stories/')}>{ar ? 'اقرأ كل القصص' : 'Read all stories'} <Icon name="arrow" class="arrow" /></a>
+        </div>
+        <div class={`grid ${quotes.length === 2 ? 'grid-2' : 'grid-3'} mt-3`}>
           {quotes.map((q) => (
-            <figure style="margin:0;border-top:3px solid var(--red);padding-top:18px">
-              <blockquote style="margin:0 0 14px;font-family:var(--f-sub);font-weight:700;font-size:1.12rem;color:#fff">“{t(q.quote, lang)}”</blockquote>
-              <figcaption style="color:#D9C6CB"><b style="color:#fff">{t(q.name, lang)}</b><br />{t(q.role, lang)}</figcaption>
+            <figure class="impact-quote">
+              <blockquote>{qo}{t(q.quoteShort || q.quote, lang)}{qc}</blockquote>
+              <figcaption><b>{t(q.name, lang)}</b><br />{t(q.role, lang)}</figcaption>
             </figure>
           ))}
         </div>
@@ -85,10 +104,29 @@ const caseFor = (slug) => cases.find((x) => x.program === slug) || (slug === 'co
 
   <section class="section section--tight">
     <div class="container">
-      <p class="muted" style="font-size:.9rem">{t(I.source, lang)}</p>
+      <p class="muted fs-meta">{t(I.source, lang)}</p>
       <CtaBand title={ar ? 'ساعدنا نوصل لناس أكتر' : 'Help us reach more makers'} text={ar ? 'شارك كجهة مانحة أو شريك تنفيذ أو جهة توظيف لخريجينا.' : 'Join us as a funder, delivery partner or hiring partner for our graduates.'}>
-        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{L.nav_partners} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/#enquire')} data-track="partner_click">{ar ? 'كلّم فريق الشراكات' : 'Talk to our partnerships team'} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/partners/')}>{L.nav_partners}</a>
       </CtaBand>
     </div>
   </section>
 </Base>
+
+<style>
+  .impact-line { margin: 10px 0 0; max-width: 56ch; color: var(--ink); }
+  .impact-method { margin: 14px 0 0; font-size: .88rem; }
+  .impact-quotes-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+  .impact-quotes-head h2 { margin: 0; }
+  .impact-quote { margin: 0; border-top: 3px solid var(--red); padding-top: 18px; }
+  .impact-quote blockquote { margin: 0 0 14px; font-family: var(--f-sub); font-weight: 700; font-size: 1.12rem; line-height: 1.5; color: #fff; }
+  .impact-quote figcaption { color: var(--on-dark-2); }
+  .impact-quote b { color: #fff; }
+  /* phones: two stat cards per row instead of one long column */
+  @media (max-width: 680px) {
+    .impact-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .impact-stats :global(.card-pad) { padding: 16px 14px; }
+    .impact-stats :global(.price) { font-size: 1.7rem; }
+    .impact-stats p { font-size: .9rem; }
+  }
+</style>

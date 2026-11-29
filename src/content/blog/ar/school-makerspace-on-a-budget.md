@@ -10,6 +10,7 @@ coverAlt: "معلّمة مبتسمة تساعد طفلًا على بناء مش�
 keywords: ["معمل تصنيع في المدرسة", "ميكرسبيس مدرسي", "معمل STEM للمدارس", "إنشاء ميكرسبيس بميزانية بسيطة", "أدوات معمل الميكر للمدارس", "قواعد السلامة في المعمل المدرسي", "تدريب المعلمين على التعلم بالمشاريع"]
 author: "فريق التعليم في صنعة أكاديمي"
 program: "edumakers"
+story: "ms-hanan"
 related: ["design-thinking-in-the-classroom", "3d-printing-vs-laser-cutting"]
 featured: false
 faq:

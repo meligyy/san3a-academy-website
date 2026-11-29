@@ -2,6 +2,7 @@
 // or directly on GitHub; every commit triggers a cloud build.
 
 import photoAlts from '../data/photo-alts.json';
+import { fillDeep } from './figures.js';
 
 const programModules = import.meta.glob('../content/programs/*.json', { eager: true });
 const newsModules = import.meta.glob('../content/news/*.json', { eager: true });
@@ -21,6 +22,7 @@ export const AUDIENCES = ['kids', 'youth', 'educators'];
 
 export const programs = Object.values(programModules)
   .map(unwrap)
+  .map((p) => fillDeep(p)) // {{figure}} tokens from site.figures
   .filter((p) => p && p.slug && p.published !== false)
   .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 
@@ -75,7 +77,7 @@ export function readingTime(post) {
 
 /** Partner case studies: src/content/cases/<slug>.json (EN + AR), shown at /partners/cases/<slug>/ */
 export const cases = Object.values(caseModules)
-  .map((m) => m.default || m)
+  .map((m) => fillDeep(m.default || m)) // {{figure}} tokens from site.figures
   .filter((c) => c && c.slug && c.published !== false)
   .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 export const getCase = (slug) => cases.find((c) => c.slug === slug);

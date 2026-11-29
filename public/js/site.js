@@ -102,13 +102,20 @@
       var from = typeof el._val === 'number' ? el._val : (shown ? shown.v : 0);
       el._val = v;
       var p = { v: v, fmt: fmt || function (n) { return String(n); } };
+      // screen readers read the final value from an sr-only copy, never the in-between frames
+      if (!el._sr && !reduceMotion && from !== v && el.parentNode) {
+        el._sr = d.createElement('span'); el._sr.className = 'sr-only';
+        el.parentNode.insertBefore(el._sr, el);
+        el.setAttribute('aria-hidden', 'true');
+      }
+      if (el._sr) el._sr.textContent = p.fmt(v);
       if (reduceMotion || from === v) { el.textContent = p.fmt(v); return; }
       el.textContent = p.fmt(from);
       queueCount(el, p, from);
     }
   };
 
-  // ---- header menus: Programs mega menu + Blog dropdown (one open at a time) ----
+  // ---- header menus: Programs mega menu + dropdowns (one open at a time, same keyboard model) ----
   var menus = [];
   d.querySelectorAll('[data-mega-toggle], [data-menu-toggle]').forEach(function (btn) {
     var panel = d.getElementById(btn.getAttribute('aria-controls'));
@@ -123,8 +130,7 @@
       menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
       setMenu(m, open);
     });
-    if (!m.dd) return;
-    // dropdown keyboard: ↓ opens and focuses the first link, ↑/↓ move, focus leaving the dropdown closes it
+    // keyboard: ↓ opens and focuses the first link, ↑/↓ move, focus leaving the menu closes it
     m.btn.addEventListener('keydown', function (e) {
       if (e.key !== 'ArrowDown') return;
       e.preventDefault();
@@ -153,25 +159,60 @@
     });
   }
 
-  // ---- mobile drawer ----
+  // ---- mobile drawer: a modal menu. Everything outside the header is inert while it is open; the
+  // toggle (an X), Escape or any link closes it; focus moves in on open and back to the toggle on close.
   var drawerBtn = d.querySelector('[data-drawer-toggle]');
   var drawer = d.querySelector('[data-drawer]');
   if (drawerBtn && drawer) {
-    drawerBtn.addEventListener('click', function () {
-      var open = !drawer.classList.contains('is-open');
+    var drawerLabel = drawerBtn.querySelector('[data-drawer-label]');
+    var drawerInert = [];
+    var setDrawer = function (open, refocus) {
+      if (open === drawer.classList.contains('is-open')) return;
       drawer.classList.toggle('is-open', open);
       drawerBtn.setAttribute('aria-expanded', String(open));
+      if (drawerLabel) drawerLabel.textContent = drawerBtn.getAttribute(open ? 'data-label-close' : 'data-label-open') || drawerLabel.textContent;
       d.body.classList.toggle('no-scroll', open);
-    });
-    d.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
-        drawer.classList.remove('is-open');
-        drawerBtn.setAttribute('aria-expanded', 'false');
-        d.body.classList.remove('no-scroll');
-        drawerBtn.focus();
+      if (open) {
+        drawerInert = [].filter.call(d.body.children, function (el) { return !el.contains(drawer) && !el.inert && el.tagName !== 'SCRIPT'; });
+        drawerInert.forEach(function (el) { el.inert = true; });
+        var first = drawer.querySelector('a[href], summary');
+        if (first) first.focus({ preventScroll: true });
+      } else {
+        drawerInert.forEach(function (el) { el.inert = false; }); drawerInert = [];
+        if (refocus) drawerBtn.focus();
       }
-    });
+    };
+    drawerBtn.addEventListener('click', function () { setDrawer(!drawer.classList.contains('is-open'), true); });
+    drawer.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href]')) setDrawer(false, false); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('is-open')) setDrawer(false, true); });
+    // the drawer only exists up to 1080px: growing past that (rotation, resize) must not leave the page inert
+    var mqDrawer = window.matchMedia && window.matchMedia('(max-width: 1080px)');
+    if (mqDrawer) {
+      var onMq = function (e) { if (!e.matches) setDrawer(false, false); };
+      if (mqDrawer.addEventListener) mqDrawer.addEventListener('change', onMq); else if (mqDrawer.addListener) mqDrawer.addListener(onMq);
+    }
   }
+
+  // ---- program pages: one Apply button at a time. The header's hides while the sub-nav, which has its
+  // own, is pinned right under it (CSS: body.subnav-stuck).
+  var subnavEl = d.querySelector('[data-subnav]');
+  var headerEl = d.querySelector('.site-header');
+  if (subnavEl && headerEl) {
+    var stuckRaf = 0;
+    var stuckCheck = function () {
+      stuckRaf = 0;
+      d.body.classList.toggle('subnav-stuck', subnavEl.getBoundingClientRect().top <= headerEl.getBoundingClientRect().bottom + 1);
+    };
+    window.addEventListener('scroll', function () { if (!stuckRaf) stuckRaf = requestAnimationFrame(stuckCheck); }, { passive: true });
+    window.addEventListener('resize', stuckCheck);
+    stuckCheck();
+  }
+
+  // ---- language switch: when it opens the same page in the other language, keep the reader's place
+  // (catalog/blog filters in ?query, the section in #hash) ----
+  d.querySelectorAll('a[data-keep-state]').forEach(function (a) {
+    a.addEventListener('click', function () { a.href = a.href.split(/[?#]/)[0] + location.search + location.hash; });
+  });
 
   // ---- reveal on scroll ----
   if ('IntersectionObserver' in window) {
@@ -194,6 +235,19 @@
     var hWords = hero.querySelectorAll('.rot-w');
     var hTabs = hero.querySelectorAll('.hero-tab');
     var hCur = 0, hN = hSlides.length;
+    // Slides 2+ ship without src (data-src / data-srcset, see Img.astro `deferred`) so they don't
+    // compete with the first photo; they load once the page has loaded, or as soon as one is picked.
+    var hLoad = function (k) {
+      var sl = hSlides[k];
+      if (!sl || sl._loaded) return;
+      sl._loaded = true;
+      sl.querySelectorAll('source[data-srcset]').forEach(function (e) { e.srcset = e.getAttribute('data-srcset'); e.removeAttribute('data-srcset'); });
+      sl.querySelectorAll('img[data-src]').forEach(function (e) { e.src = e.getAttribute('data-src'); e.removeAttribute('data-src'); });
+    };
+    var hLoadAll = function () { for (var k = 0; k < hN; k++) hLoad(k); };
+    if (d.readyState === 'complete') setTimeout(hLoadAll, 800);
+    else window.addEventListener('load', function () { setTimeout(hLoadAll, 800); });
+    setTimeout(function () { hLoad(1); }, 4500); // slow page load: still have slide 2 ready for the first rotation (6 s)
     var restartFill = function () {
       var f = hTabs[hCur] && hTabs[hCur].querySelector('.fill');
       if (!f) return;
@@ -201,6 +255,7 @@
     };
     var heroGo = function (i) {
       i = (i + hN) % hN;
+      hLoad(i);
       if (i === hCur) { restartFill(); return; }
       var prev = hCur; hCur = i;
       hSlides.forEach(function (s, k) {
@@ -271,23 +326,66 @@
     });
   }
 
-  // ---- program sub-nav scroll spy + mobile apply bar ----
-  var subLinks = Array.prototype.slice.call(d.querySelectorAll('[data-subnav] a[href^="#"]'));
-  if (subLinks.length && 'IntersectionObserver' in window) {
-    var map = {};
-    subLinks.forEach(function (a) { var id = a.getAttribute('href').slice(1); var sec = d.getElementById(id); if (sec) map[id] = a; });
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting && map[en.target.id]) {
-          subLinks.forEach(function (a) { a.classList.remove('is-active'); });
-          map[en.target.id].classList.add('is-active');
+  // ---- program sub-nav: scroll spy (keeps the active tab in view), edge fades, header tuck + mobile apply bar ----
+  var subnav = d.querySelector('[data-subnav]');
+  var subStrip = subnav && subnav.querySelector('.container');
+  var heroEnd = d.querySelector('[data-hero-end]');
+  if (subnav && subStrip) {
+    var spyItems = Array.prototype.slice.call(subStrip.querySelectorAll('a[href^="#"]:not(.btn)'))
+      .map(function (a) { return { a: a, sec: d.getElementById(a.getAttribute('href').slice(1)) }; })
+      .filter(function (x) { return x.sec; });
+    var activeTab = null, spyRaf = 0;
+    // visual edges (works the same in LTR and RTL): fade the side that still has tabs hidden behind it
+    var edges = function () {
+      if (!spyItems.length) return;
+      var c = subStrip.getBoundingClientRect();
+      var a = spyItems[0].a.getBoundingClientRect(), b = spyItems[spyItems.length - 1].a.getBoundingClientRect();
+      subStrip.classList.toggle('fade-l', Math.min(a.left, b.left) < c.left - 2);
+      subStrip.classList.toggle('fade-r', Math.max(a.right, b.right) > c.right + 2);
+    };
+    var showTab = function (a) {
+      var c = subStrip.getBoundingClientRect(), r = a.getBoundingClientRect();
+      if (r.left >= c.left + 24 && r.right <= c.right - 24) return;
+      subStrip.scrollBy({ left: (r.left + r.width / 2) - (c.left + c.width / 2), behavior: reduceMotion ? 'auto' : 'smooth' });
+    };
+    // the active section is the last one whose top has passed a line a quarter of the way below the sub-nav
+    var spy = function () {
+      spyRaf = 0;
+      var line = subnav.getBoundingClientRect().bottom + window.innerHeight * 0.25, cur = null;
+      spyItems.forEach(function (x) { if (x.sec.getBoundingClientRect().top <= line) cur = x.a; });
+      if (cur === activeTab) return;
+      if (activeTab) { activeTab.classList.remove('is-active'); activeTab.removeAttribute('aria-current'); }
+      activeTab = cur;
+      if (cur) { cur.classList.add('is-active'); cur.setAttribute('aria-current', 'true'); showTab(cur); }
+    };
+    var spySched = function () { if (!spyRaf) spyRaf = requestAnimationFrame(spy); };
+    window.addEventListener('scroll', spySched, { passive: true });
+    window.addEventListener('resize', function () { spySched(); edges(); });
+    subStrip.addEventListener('scroll', edges, { passive: true });
+    spy(); edges();
+
+    // Phones: the site header slides away while scrolling down past the hero and comes back on scroll-up,
+    // so only the sub-nav (and the bottom apply bar) stay on screen. Focus in the header brings it back.
+    var header = d.querySelector('.site-header');
+    var mqTuck = window.matchMedia ? window.matchMedia('(max-width: 760px)') : null;
+    if (header && heroEnd && mqTuck) {
+      d.body.classList.add('hdr-tuck');
+      var lastY = window.scrollY, tuckRaf = 0;
+      var tuck = function () {
+        tuckRaf = 0;
+        var y = window.scrollY, dy = y - lastY;
+        if (!mqTuck.matches || heroEnd.getBoundingClientRect().top > 0 || d.body.classList.contains('no-scroll')) {
+          d.body.classList.remove('hdr-tucked'); lastY = y; return;
         }
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(map).forEach(function (id) { spy.observe(d.getElementById(id)); });
+        if (Math.abs(dy) < 8) return;
+        d.body.classList.toggle('hdr-tucked', dy > 0);
+        lastY = y;
+      };
+      window.addEventListener('scroll', function () { if (!tuckRaf) tuckRaf = requestAnimationFrame(tuck); }, { passive: true });
+      header.addEventListener('focusin', function () { d.body.classList.remove('hdr-tucked'); });
+    }
   }
   var mobileApply = d.querySelector('[data-mobile-apply]');
-  var heroEnd = d.querySelector('[data-hero-end]');
   var applySec = d.getElementById('apply');
   if (mobileApply && heroEnd) {
     // pastHero comes from the scroll position (an observer on the zero-height marker misses instant jumps)
@@ -302,59 +400,196 @@
   }
 
   // ---- catalog filters ----
+  // Each chip shows how many programs it would leave, given the other filters and the search, and
+  // is aria-disabled at 0, so no combination dead-ends. The count is a role="status" line written
+  // once per change (no rolling number, so screen readers hear the final value). Search matches
+  // word starts in each card's data-search index (src/lib/catalog.js; normQ mirrors its norm()).
   var grid = d.querySelector('[data-catalog]');
   if (grid) {
+    var KEYS = ['audience', 'type', 'format', 'cost'], MORE = ['type', 'format', 'cost'];
+    var isAr = d.documentElement.lang === 'ar';
     var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-card]'));
-    var state = { audience: 'all', type: 'all', format: 'all', cost: 'all', q: '' };
+    var chips = Array.prototype.slice.call(d.querySelectorAll('[data-filter]'));
+    var chipFor = function (k, v) { return chips.filter(function (b) { return b.dataset.filter === k && b.dataset.value === v; })[0]; };
+    var fresh = function () { return { audience: 'all', type: 'all', format: 'all', cost: 'all', q: '' }; };
+    var state = fresh();
     var params = new URLSearchParams(location.search);
-    ['audience', 'type', 'format', 'cost'].forEach(function (k) { if (params.get(k)) state[k] = params.get(k); });
+    KEYS.forEach(function (k) { var v = params.get(k); if (v && chipFor(k, v)) state[k] = v; });
     if (params.get('q')) state.q = params.get('q');
-    var countEl = d.querySelector('[data-results-count]');
+    var filtersEl = d.querySelector('[data-filters]');
+    var resultsEl = d.querySelector('[data-results]');
     var emptyEl = d.querySelector('[data-empty]');
+    var emptyActive = d.querySelector('[data-empty-active]');
+    var emptyHint = d.querySelector('[data-empty-hint]');
     var input = d.querySelector('[data-search]');
+    var moreBtn = d.querySelector('[data-more-toggle]');
+    var moreN = d.querySelector('[data-more-n]');
     if (input) input.value = state.q;
+    var forms = {};
+    try { forms = JSON.parse(resultsEl.getAttribute('data-forms')) || {}; } catch (e) { /* keep defaults */ }
+    var plural = null;
+    try { plural = new Intl.PluralRules(isAr ? 'ar-EG' : 'en'); } catch (e) { /* 'other' for all */ }
+    var digits = function (n) { return isAr ? String(n).replace(/\d/g, function (g) { return AR_D[+g]; }) : String(n); };
+    var countText = function (n) {
+      var cat = n === 0 ? 'zero' : plural ? plural.select(n) : 'other';
+      return (forms[cat] || forms.other || '{n}').replace('{n}', digits(n));
+    };
+    var normQ = function (s) {
+      return String(s || '').toLowerCase()
+        .replace(/[٠-٩]/g, function (c) { return String(AR_D.indexOf(c)); })
+        .replace(/[\u064B-\u065F\u0670\u0640]/g, '') // harakat, dagger alef, tatweel
+        .replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+        .replace(/چ/g, 'ج').replace(/گ/g, 'ك').replace(/ڤ/g, 'ف');
+    };
+    var SPLIT;
+    try { SPLIT = new RegExp('[^\\p{L}\\p{N}]+', 'u'); } catch (e) { SPLIT = /[^0-9a-z\u0621-\u064A]+/; }
+    var AL = /^(وال|بال|فال|كال|لل|ال)(?=..)/;
+    // each typed word, plus its form without an Arabic article / an English plural ending
+    var tokens = function (q) {
+      return normQ(q).split(SPLIT).filter(Boolean).map(function (t) {
+        var alt = [t], m = t.match(AL);
+        if (m) alt.push(t.slice(m[1].length));
+        if (/^[a-z]{4,}$/.test(t)) { if (/es$/.test(t)) alt.push(t.slice(0, -2)); if (/s$/.test(t)) alt.push(t.slice(0, -1)); }
+        return alt;
+      });
+    };
+    // a word start matches ("robot" → robotics); a one- or two-letter word must match whole ("ai" ≠
+    // "aided") whenever some program has it as a word, so short queries don't flash an empty grid
+    var idxOf = function (c) { return c.getAttribute('data-search') || ''; };
+    var found = function (c, toks) {
+      var idx = idxOf(c);
+      return toks.every(function (alt) { return alt.some(function (t) { return idx.indexOf(' ' + t + alt.end) !== -1; }); });
+    };
+    var shortWords = function (toks) {
+      toks.forEach(function (alt) {
+        alt.end = '';
+        if (alt[0].length > 2) return;
+        var whole = ' ' + alt[0] + ' ';
+        if (cards.some(function (c) { return idxOf(c).indexOf(whole) !== -1; })) alt.end = ' ';
+      });
+      return toks;
+    };
+    // does card c pass every chip filter except `skip`?
+    var pass = function (c, skip) {
+      return KEYS.every(function (k) { return k === skip || state[k] === 'all' || c.dataset[k] === state[k]; });
+    };
+    var setMore = function (open) {
+      if (!moreBtn) return;
+      filtersEl.classList.toggle('more-open', open);
+      moreBtn.setAttribute('aria-expanded', String(open));
+    };
+    // the empty state's buttons disappear when they work: keep focus on what's left, else the result line
+    var settle = function () {
+      var f = !emptyEl.hidden && emptyActive.querySelector('button');
+      if (f) { f.focus(); return; }
+      resultsEl.setAttribute('tabindex', '-1');
+      resultsEl.focus({ preventScroll: true });
+    };
+    var removable = function (label, onRemove) {
+      var b = d.createElement('button');
+      b.type = 'button'; b.className = 'chip-x';
+      b.setAttribute('aria-label', (emptyActive.getAttribute('data-remove') || '') + ': ' + label);
+      b.textContent = label;
+      var x = d.createElement('span'); x.setAttribute('aria-hidden', 'true'); x.textContent = '×';
+      b.appendChild(x);
+      b.addEventListener('click', function () { onRemove(); render(); settle(); });
+      emptyActive.appendChild(b);
+    };
     function render() {
-      var n = 0, q = state.q.trim().toLowerCase();
-      cards.forEach(function (c) {
-        var ok = (state.audience === 'all' || c.dataset.audience === state.audience) &&
-                 (state.type === 'all' || c.dataset.type === state.type) &&
-                 (state.format === 'all' || c.dataset.format === state.format) &&
-                 (state.cost === 'all' || c.dataset.cost === state.cost) &&
-                 (!q || (c.dataset.search || '').indexOf(q) !== -1);
-        c.parentElement.hidden = !ok; if (ok) n++;
+      var toks = shortWords(tokens(state.q)), n = 0;
+      var hit = cards.map(function (c) { return found(c, toks); });
+      cards.forEach(function (c, i) { var ok = hit[i] && pass(c); c.parentElement.hidden = !ok; if (ok) n++; });
+      chips.forEach(function (b) {
+        var k = b.dataset.filter, v = b.dataset.value, on = state[k] === v;
+        b.setAttribute('aria-pressed', String(on));
+        if (v === 'all') return;
+        var cnt = 0;
+        cards.forEach(function (c, i) { if (hit[i] && c.dataset[k] === v && pass(c, k)) cnt++; });
+        var nEl = b.querySelector('[data-n]'), sr = b.querySelector('[data-n-sr]');
+        if (nEl) nEl.textContent = digits(cnt);
+        if (sr) sr.textContent = (isAr ? '، ' : ', ') + countText(cnt);
+        if (!on && cnt === 0) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled');
       });
-      if (countEl) { if (countEl._val === undefined) countEl._val = cards.length; window.San3aCount.to(countEl, n); }
-      if (emptyEl) emptyEl.hidden = n !== 0;
-      d.querySelectorAll('[data-filter]').forEach(function (b) {
-        b.setAttribute('aria-pressed', String(state[b.dataset.filter] === b.dataset.value));
-      });
+      if (resultsEl && resultsEl._n !== n) {
+        var phrase = countText(n), num = digits(n), at = phrase.indexOf(num), bEl = d.createElement('b');
+        resultsEl.textContent = '';
+        if (at > -1) {
+          resultsEl.appendChild(d.createTextNode(phrase.slice(0, at)));
+          bEl.textContent = num; resultsEl.appendChild(bEl);
+          resultsEl.appendChild(d.createTextNode(phrase.slice(at + num.length)));
+        } else { bEl.textContent = phrase; resultsEl.appendChild(bEl); }
+        if (resultsEl._n !== undefined) bEl.className = 'count-done';
+        resultsEl.classList.toggle('is-zero', n === 0); // the empty state says it on screen; this stays for screen readers
+        resultsEl._n = n;
+      }
+      var moreOn = MORE.filter(function (k) { return state[k] !== 'all'; }).length;
+      if (moreN) { moreN.hidden = !moreOn; moreN.textContent = digits(moreOn); }
+      if (emptyEl) {
+        emptyEl.hidden = n !== 0;
+        if (emptyActive) {
+          emptyActive.textContent = '';
+          if (n === 0) {
+            KEYS.forEach(function (k) {
+              var chip = state[k] !== 'all' && chipFor(k, state[k]);
+              if (chip) removable(chip.dataset.label, function () { state[k] = 'all'; });
+            });
+            if (state.q.trim()) removable('“' + state.q.trim() + '”', function () { state.q = ''; if (input) input.value = ''; });
+          }
+          if (emptyHint) emptyHint.hidden = !emptyActive.firstChild;
+        }
+      }
       // keep every other query param (utm_*, gclid, fbclid…) and the hash
       var p = new URLSearchParams(location.search);
-      ['audience', 'type', 'format', 'cost'].forEach(function (k) { if (state[k] !== 'all') p.set(k, state[k]); else p.delete(k); });
+      KEYS.forEach(function (k) { if (state[k] !== 'all') p.set(k, state[k]); else p.delete(k); });
       if (state.q) p.set('q', state.q); else p.delete('q');
       var qs = p.toString();
       var next = location.pathname + (qs ? '?' + qs : '') + location.hash;
       if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next);
     }
-    d.querySelectorAll('[data-filter]').forEach(function (b) {
-      b.addEventListener('click', function () { state[b.dataset.filter] = b.dataset.value; render(); });
+    // phones: after a choice, bring the result line into view if it has scrolled out of sight
+    var phone = window.matchMedia ? window.matchMedia('(max-width: 680px)') : null;
+    var reveal = function () {
+      var el = emptyEl && !emptyEl.hidden ? emptyEl : resultsEl;
+      if (!phone || !phone.matches || !el) return;
+      var r = el.getBoundingClientRect();
+      if (r.top > window.innerHeight - 140 || r.bottom < 0) el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    };
+    chips.forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (b.getAttribute('aria-disabled') === 'true') return;
+        state[b.dataset.filter] = b.dataset.value;
+        render(); reveal();
+      });
     });
-    if (input) input.addEventListener('input', function () { state.q = input.value; render(); });
+    if (input) {
+      input.addEventListener('input', function () { state.q = input.value; render(); });
+      input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { input.blur(); reveal(); } });
+    }
+    if (moreBtn) moreBtn.addEventListener('click', function () { setMore(moreBtn.getAttribute('aria-expanded') !== 'true'); });
+    setMore(MORE.some(function (k) { return state[k] !== 'all'; }) || filtersEl.classList.contains('more-open'));
     var clear = d.querySelector('[data-clear]');
-    if (clear) clear.addEventListener('click', function () { state = { audience: 'all', type: 'all', format: 'all', cost: 'all', q: '' }; if (input) input.value = ''; render(); });
+    if (clear) clear.addEventListener('click', function () { state = fresh(); if (input) input.value = ''; render(); settle(); });
     render();
   }
 
   // ---- blog category filter ----
   var blog = d.querySelector('[data-blog]');
   if (blog) {
-    var posts = Array.prototype.slice.call(blog.querySelectorAll('[data-cat]'));
+    var posts = Array.prototype.slice.call(blog.querySelectorAll('[data-post]'));
+    var feat = blog.querySelector('[data-blog-featured]');
+    var topics = Array.prototype.slice.call(blog.querySelectorAll('[data-topic]'));
     var cat = new URLSearchParams(location.search).get('topic') || 'all';
+    if (!topics.some(function (b) { return b.dataset.topic === cat; })) cat = 'all';
     function renderBlog() {
-      posts.forEach(function (p) { p.hidden = !(cat === 'all' || p.dataset.cat === cat); });
-      d.querySelectorAll('[data-topic]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === cat)); });
+      // "All" shows the featured article on its own; a topic hides it and filters its grid copy with the rest
+      if (feat) feat.hidden = cat !== 'all';
+      posts.forEach(function (p) { p.hidden = cat === 'all' ? p.hasAttribute('data-featured') : p.dataset.cat !== cat; });
+      topics.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === cat)); });
     }
-    d.querySelectorAll('[data-topic]').forEach(function (b) {
+    // phones show the topics as one swipeable row: bring a topic chosen by link (?topic=) into view
+    var picked = cat !== 'all' && topics.filter(function (b) { return b.dataset.topic === cat; })[0];
+    if (picked && picked.parentNode.scrollWidth > picked.parentNode.clientWidth) picked.scrollIntoView({ block: 'nearest', inline: 'center' });
+    topics.forEach(function (b) {
       b.addEventListener('click', function () {
         cat = b.dataset.topic; renderBlog();
         var bp = new URLSearchParams(location.search);
@@ -365,6 +600,41 @@
     });
     renderBlog();
   }
+
+  // ---- sideways scrollers can be focused and scrolled from the keyboard, but only while they overflow
+  // (no empty tab stop when everything fits): article tables (a labelled region around each, see
+  // src/lib/rehype-table-scroll.mjs) and, with reduced motion, the hero's still row of partner logos ----
+  var scrollers = [].filter.call(d.querySelectorAll('.prose .table-scroll, .prose table'), function (el) {
+    return !(el.tagName === 'TABLE' && el.parentNode.classList.contains('table-scroll'));
+  });
+  var hpRow = reduceMotion && d.querySelector('[data-hp-marquee]');
+  if (hpRow) scrollers.push(hpRow);
+  var fitScrollers = function () {
+    scrollers.forEach(function (el) {
+      var over = el.scrollWidth > el.clientWidth + 1;
+      if (over) el.tabIndex = 0; else el.removeAttribute('tabindex');
+      if (el === hpRow) {
+        if (over) { el.setAttribute('role', 'region'); el.setAttribute('aria-label', el.querySelector('ul').getAttribute('aria-label') || ''); }
+        else { el.removeAttribute('role'); el.removeAttribute('aria-label'); }
+      }
+    });
+  };
+  if (scrollers.length) {
+    fitScrollers();
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitScrollers); // web fonts change the widths
+    var fitT = 0;
+    window.addEventListener('resize', function () { clearTimeout(fitT); fitT = setTimeout(fitScrollers, 150); });
+  }
+
+  // ---- News & Events: Upcoming / Today / Past against the visitor's clock (pages are static builds) ----
+  d.querySelectorAll('[data-event-start]').forEach(function (b) {
+    var start = Date.parse(b.getAttribute('data-event-start'));
+    if (isNaN(start)) return;
+    var now = Date.now(), st = now < start ? 'upcoming' : now < start + 864e5 ? 'today' : 'past';
+    if (b.getAttribute('data-state') === st) return;
+    b.setAttribute('data-state', st);
+    b.textContent = b.getAttribute('data-l-' + st) || b.textContent;
+  });
 
   // ---- Tally widget script: one shared loader (application embeds + newsletter popup) ----
   var TALLY_JS = 'https://tally.so/widgets/embed.js';
@@ -392,7 +662,19 @@
     if ('IntersectionObserver' in window) {
       var tio = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { showEmbeds(); tio.disconnect(); } }, { rootMargin: '600px 0px' });
       tallyFrames.forEach(function (f) { tio.observe(f); });
+      // warm up the connection to tally.so a little earlier, so the form appears sooner after "Apply"
+      var pio = new IntersectionObserver(function (es) {
+        if (!es.some(function (e) { return e.isIntersecting; })) return;
+        pio.disconnect();
+        var pl = d.createElement('link'); pl.rel = 'preconnect'; pl.href = 'https://tally.so'; d.head.appendChild(pl);
+      }, { rootMargin: '1800px 0px' });
+      tallyFrames.forEach(function (f) { pio.observe(f); });
     } else { showEmbeds(); }
+    // an "Apply" tap starts loading the form right away, before the scroll gets there
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href="#apply-form"]');
+      if (a) showEmbeds();
+    });
   }
 
   // ---- newsletter (footer): opens the Tally sign-up popup pre-filled with the typed email.
@@ -409,8 +691,31 @@
       var nio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { loadTallyJs(); nio.disconnect(); } }, { rootMargin: '400px 0px' });
       nio.observe(nl);
     }
-    nlInput.addEventListener('input', function () { nl.classList.remove('is-invalid'); });
-    nlInput.addEventListener('invalid', function () { nl.classList.add('is-invalid'); });
+    // Errors: a visible, localised message under the field (tied to it with aria-describedby, announced
+    // by role="alert") instead of the browser's short-lived bubble, which follows the browser's language.
+    var nlErr = nl.querySelector('[data-nl-error]');
+    var nlNote = nlInput.getAttribute('aria-describedby') || '';
+    if (nlErr) nl.noValidate = true; // without JS the browser's own check still runs
+    var nlClearError = function () {
+      nl.classList.remove('is-invalid');
+      nlInput.removeAttribute('aria-invalid');
+      if (nlNote) nlInput.setAttribute('aria-describedby', nlNote); else nlInput.removeAttribute('aria-describedby');
+      if (nlErr) nlErr.textContent = '';
+    };
+    var nlShowError = function () {
+      nl.classList.add('is-invalid');
+      nlInput.setAttribute('aria-invalid', 'true');
+      if (!nlErr) { nlInput.reportValidity(); return; }
+      nlErr.textContent = '';
+      nlErr.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>');
+      var msg = d.createElement('span');
+      msg.textContent = nlErr.getAttribute(nlInput.validity.valueMissing ? 'data-missing' : 'data-invalid');
+      nlErr.appendChild(msg);
+      nlInput.setAttribute('aria-describedby', (nlErr.id + ' ' + nlNote).trim());
+      nlInput.focus();
+    };
+    // the message stays until the address is valid (it doesn't vanish on the first keystroke)
+    nlInput.addEventListener('input', function () { if (nl.classList.contains('is-invalid') && nlInput.checkValidity()) nlClearError(); });
     nlDone = function () {
       if (nl.classList.contains('is-done')) return;
       nl.classList.add('is-done');
@@ -430,7 +735,8 @@
     }, true);
     var nlInert = [];
     nl.addEventListener('submit', function (e) {
-      if (!nlInput.checkValidity()) { e.preventDefault(); nl.classList.add('is-invalid'); nlInput.reportValidity(); return; }
+      if (!nlInput.checkValidity()) { e.preventDefault(); nlShowError(); return; }
+      nlClearError();
       if (!window.Tally || typeof window.Tally.openPopup !== 'function') return; // native submit → new tab, pre-filled
       e.preventDefault();
       var opener = d.activeElement;

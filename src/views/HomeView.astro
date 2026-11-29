@@ -1,17 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
 import Shapes from '../components/Shapes.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import LiveTicker from '../components/LiveTicker.astro';
-import StatsBand from '../components/StatsBand.astro';
 import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
+import NewsCard from '../components/NewsCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
 import StoryCard from '../components/StoryCard.astro';
-import { url, lp, t, fmtDate, pctOf } from '../lib/url.js';
+import { lp, t, pctOf, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
+import { AUDIENCES, featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
 
@@ -19,32 +20,64 @@ interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const H = home;
-const featured = featuredPrograms().slice(0, 3);
+const ar = lang === 'ar';
+// Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
+const featured = (() => {
+  const pool = featuredPrograms();
+  const out = AUDIENCES.map((a) => pool.find((p) => p.audience === a) || programsFor(a)[0]).filter(Boolean);
+  for (const p of pool) { if (out.length < 3 && !out.includes(p)) out.push(p); }
+  return out.slice(0, 3);
+})();
 const latestPosts = posts(lang).slice(0, 3);
-const latestNews = news.slice(0, 3);
-// Home stories: up to three, preferring stories that have their own photo, one per program where possible.
+const latestNews = news.slice(0, 1);
+// Home stories: the picks in home.json (one per audience, each with a short verbatim pull quote),
+// topped up with stories that have their own photo, one per program where possible.
 const homeStories = (() => {
+  const out = (H.proof.stories || [])
+    .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: e.pull } : null; })
+    .filter(Boolean);
   const pool = [...stories.filter((x) => x.image && (x.quote || x.story)), ...stories.filter((x) => !x.image && x.quote)];
-  const out = [];
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.program === x.program)) out.push(x); }
-  for (const x of pool) { if (out.length < 3 && !out.includes(x)) out.push(x); }
-  return out;
+  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x || o.x.audience === x.audience && o.x.program === x.program)) out.push({ x }); }
+  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x)) out.push({ x }); }
+  return out.slice(0, 3);
 })();
 const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], educators: ['مدرسين', 'EDUCATORS'] };
+// Path cards: "7 programs — Maker Diploma, Girls Make and 5 more" instead of every program name.
+const AR_D = '٠١٢٣٤٥٦٧٨٩';
+const arNum = (n) => String(n).replace(/[0-9]/g, (d) => AR_D[+d]);
+const progCount = (n) => ar
+  ? (n === 1 ? 'برنامج واحد' : n === 2 ? 'برنامجين' : n <= 10 ? `${arNum(n)} برامج` : `${arNum(n)} برنامج`)
+  : `${n} program${n === 1 ? '' : 's'}`;
+const progNames = (list) => {
+  const names = list.map((p) => (p[lang] || p.en).title);
+  if (names.length <= 2) return names.join(' · ');
+  const more = names.length - 2;
+  return ar ? `${names[0]} · ${names[1]} · و${arNum(more)} كمان` : `${names[0]} · ${names[1]} · +${more} more`;
+};
 // the lead's second sentence is dropped on short phone screens so the whole hero fits one screen
 const [leadA, ...leadRest] = String(t(H.hero.lead, lang)).split(/(?<=\.)\s+/);
 const leadB = leadRest.join(' ');
 const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice(0, 12);
+// the partner-bar label's arrow stays on the line of its last word (the label wraps in a narrow column)
+const hpWords = t(H.partners.eyebrow, lang).split(' ');
+const hpLast = hpWords.pop();
+// image sizes: the hero photo column is at most ~525px wide on desktop and full width when stacked
+const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientation: portrait) 100vw, 525px';
+const CARD_SIZES = '(max-width: 680px) 100vw, (max-width: 1024px) 50vw, 380px';
+// a photo reframed with zoom (home.json paths.items[].zoom) needs a proportionally larger file to stay sharp
+const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-width: 1024px) ${Math.round(50 * z)}vw, ${Math.round(380 * z)}px`;
 ---
-<Base lang={lang} title={lang === 'ar' ? 'صنعة أكاديمي — اتعلّم بإيدك' : 'San3a Academy — Learn by making'} description={t(H.hero.lead, lang)} path="/" image={H.hero.image}>
+<Base lang={lang} title={t(H.seo.title, lang)} description={t(H.seo.description, lang)} path="/" image={H.hero.image}>
   <section class="hero hero--anim" data-hero>
     <div class="container hero-grid">
       <div class="hero-copy">
         <span class="eyebrow"><span class="diamond"></span>{t(H.hero.eyebrow, lang)}</span>
         <h1 class="display hero-title">
-          <span class="l1">{t(H.hero.titleA, lang)}</span>
+          <span class="l1">{t(H.hero.titleA, lang)}</span>{' '}
+          {/* The rotating words are drawn from data-w (CSS generated content), so the heading's text is
+              "Learn by making" + the sentence below once, not every rotator word glued together. */}
           <span class="rot" aria-hidden="true">
-            {H.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i}>{t(sl.word, lang)}</span>)}
+            {H.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i} data-w={t(sl.word, lang)}></span>)}
           </span>
           <span class="sr-only">{t(H.hero.srTail, lang)}</span>
         </h1>
@@ -58,9 +91,11 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
       <div class="hero-media">
         <div class="hero-slides">
           {H.hero.slides.map((sl, i) => (
-            <figure class:list={['hero-slide', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-hidden={i === 0 ? undefined : 'true'}>
-              <div class="frame"><img class="photo" src={url(sl.image)} alt={t(sl.alt, lang)} width="800" height="880" style={`object-position:${sl.focus || '50% 50%'}`}
-                loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : 'low'} decoding="async" /></div>
+            <figure class:list={['hero-slide', i === 0 && 'is-on']} id={`hero-slide-${i}`} data-i={i} data-audience={sl.audience} data-shapes={sl.shapesPos} aria-hidden={i === 0 ? undefined : 'true'}>
+              {/* slides 2 and 3 are hidden for the first 6 s: site.js loads them after the page has loaded */}
+              <div class="frame"><Img class="photo" src={sl.image} alt={t(sl.alt, lang)} width="800" height="880" sizes={HERO_SIZES}
+                style={`object-position:${sl.focus || '50% 50%'}`} deferred={i > 0}
+                loading={i === 0 ? 'eager' : undefined} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" /></div>
               <a class="title-box hero-box" href={lp(lang, sl.href)} tabindex={i === 0 ? undefined : '-1'}>
                 <span class="t">{t(sl.label, lang)}</span>
                 <span class="s"><span class="s-txt">{t(sl.line, lang)}</span> <Icon name="arrow" class="arrow" /></span>
@@ -69,27 +104,29 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
           ))}
           <Shapes variant="cluster" />
         </div>
-        <div class="hero-tabs" aria-label={lang === 'ar' ? 'اختار الفئة' : 'Choose an audience'}>
-          {H.hero.slides.map((sl, i) => (
-            <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-pressed={i === 0 ? 'true' : 'false'}>
-              <span class="track" aria-hidden="true"><span class="fill"></span></span>
-              <span class="lbl">{t(sl.label, lang)}</span>
-            </button>
-          ))}
-          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={lang === 'ar' ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
+        <div class="hero-tabs">
+          {/* the audience switches are one named group; the pause button controls motion, so it sits outside it */}
+          <div class="hero-tabset" role="group" aria-label={ar ? 'اختار الفئة' : 'Choose an audience'}>
+            {H.hero.slides.map((sl, i) => (
+              <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`hero-slide-${i}`}>
+                <span class="track" aria-hidden="true"><span class="fill"></span></span>
+                <span class="lbl">{t(sl.label, lang)}</span>
+              </button>
+            ))}
+          </div>
+          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
         </div>
       </div>
     </div>
     {logoPartners.length > 0 && (
       <div class="hero-partners">
         <div class="container hp-inner">
-          <p class="hp-label">{t(H.partners.eyebrow, lang)}</p>
-          <div class="hp-marquee">
+          {/* one link to the full partner list; the moving logos are plain images (no off-screen tab stops) */}
+          <a class="hp-label" href={lp(lang, '/partners/')}>{hpWords.length > 0 && `${hpWords.join(' ')} `}<span class="hp-nw">{hpLast}<Icon name="arrow" class="arrow" /></span></a>
+          <div class="hp-marquee" data-hp-marquee>
             <ul class="hp-track" aria-label={t(H.partners.eyebrow, lang)}>
               {[0, 1].map((copy) => logoPartners.map((p) => (
-                <li class="hp-item" aria-hidden={copy === 1 ? 'true' : undefined}>
-                  <a href={lp(lang, '/partners/')} tabindex={copy === 1 ? '-1' : undefined}><PartnerLogo partner={p} /></a>
-                </li>
+                <li class="hp-item" aria-hidden={copy === 1 ? 'true' : undefined}><PartnerLogo partner={p} /></li>
               )))}
             </ul>
           </div>
@@ -107,18 +144,22 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
         <p class="lead">{t(H.paths.lead, lang)}</p>
       </div></div>
       <div class="grid grid-3">
-        {H.paths.items.map((a) => (
-          <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
-            <div class="acard-media"><img src={url(a.image)} alt="" loading="lazy" width="800" height="500" style={a.focus ? `object-position:${a.focus}` : undefined} /></div>
-            <div class="acard-bar"></div>
-            <div class="acard-body">
-              <div class="acard-label">{lang === 'ar' ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
-              <p class="mb-0">{a[lang]}</p>
-              <p class="progs">{programsFor(a.key).map((p) => (p[lang] || p.en).title).join(' · ')}</p>
-              <span class="link-arrow">{L.learn_more} <Icon name="arrow" class="arrow" /></span>
-            </div>
-          </a>
-        ))}
+        {H.paths.items.map((a) => {
+          const list = programsFor(a.key);
+          return (
+            <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
+              <div class="acard-media"><Img src={a.image} alt="" loading="lazy" decoding="async" sizes={a.zoom ? zoomSizes(+a.zoom) : CARD_SIZES}
+                style={[a.focus && `object-position:${a.focus}`, a.zoom && `transform:scale(${a.zoom});transform-origin:${a.zoomAt || a.focus || '50% 50%'}`].filter(Boolean).join(';') || undefined} /></div>
+              <div class="acard-bar"></div>
+              <div class="acard-body">
+                <div class="acard-label">{ar ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
+                <p class="mb-0">{a[lang]}</p>
+                {list.length > 0 && <p class="progs"><b>{progCount(list.length)}</b> <span aria-hidden="true">—</span> {progNames(list)}</p>}
+                <span class="link-arrow">{L.learn_more} <Icon name="arrow" class="arrow" /></span>
+              </div>
+            </a>
+          );
+        })}
       </div>
     </div>
   </section>
@@ -130,14 +171,13 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
           <span class="eyebrow"><span class="diamond"></span>{t(H.featured.eyebrow, lang)}</span>
           <h2 class="h-xl">{t(H.featured.title, lang)}</h2>
         </div>
-        <a class="btn btn-outline" href={lp(lang, '/programs/')}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
+        <a class="link-arrow" href={lp(lang, '/programs/')}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
       </div>
-      <div class="grid grid-3">
+      <div class="grid grid-3 home-rail">
         {featured.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} /></div>)}
       </div>
     </div>
   </section>
-
 
   <section class="section section--night home-stories">
     <div class="container">
@@ -145,28 +185,40 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
         <span class="eyebrow"><span class="diamond"></span>{t(H.proof.eyebrow, lang)}</span>
         <h2 class="h-xl">{t(H.proof.title, lang)}</h2>
       </div>
-        <a class="btn btn-outline" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
+        <a class="link-arrow" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
       </div>
       <ul class="home-outcomes">
         {H.proof.stats.map((st, k) => (
           <li>
             <span class="n ltr" data-count data-count-delay={k * 140}>{st.n}</span>
             {pctOf(st.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(st.n)}`}><i></i></span>}
-            <span class="l">{st[lang]}</span>
+            <span class="l">{statLabel(st[lang], lang)}</span>
           </li>
         ))}
       </ul>
-      <div class="stories-grid stories-grid--home">{homeStories.map((x) => <StoryCard story={x} lang={lang} compact />)}</div>
-      <p class="mt-2 mb-0" style="font-size:.85rem;color:#BFA9AF">{t(H.proof.source, lang)}</p>
+      <div class="stories-grid stories-grid--home home-rail">{homeStories.map((o) => <StoryCard story={o.x} lang={lang} pull={o.pull} compact />)}</div>
+      <p class="mt-2 mb-0 home-source">{t(H.proof.source, lang)}</p>
     </div>
   </section>
 
+  {/* Next step: learners and parents on one side, schools and organisations on the other */}
   <section class="section section--tight">
     <div class="container">
-      <CtaBand title={t(H.business.title, lang)} text={t(H.business.text, lang)}>
-        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{t(H.business.cta, lang)} <Icon name="arrow" class="arrow" /></a>
-        <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/contact/')}>{L.contact_us}</a>
-      </CtaBand>
+      <div class="cta-split">
+        <div class="cta-learn">
+          <span class="eyebrow"><span class="diamond"></span>{t(H.next.eyebrow, lang)}</span>
+          <h2 class="h-xl">{t(H.next.title, lang)}</h2>
+          <p class="lead">{t(H.next.text, lang)}</p>
+          <div class="actions">
+            <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.next.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+            <a class="btn btn-outline btn-lg" href={lp(lang, '/contact/')}>{t(H.next.ask, lang)}</a>
+          </div>
+        </div>
+        <CtaBand title={t(H.business.title, lang)} text={t(H.business.text, lang)}>
+          <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{t(H.business.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+          <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/contact/')}>{L.contact_us}</a>
+        </CtaBand>
+      </div>
     </div>
   </section>
 
@@ -174,24 +226,14 @@ const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice
     <section class="section section--alt">
       <div class="container">
         <div class="section-head">
-          <div><span class="eyebrow"><span class="diamond"></span>{lang === 'ar' ? 'الجديد' : 'Latest'}</span><h2 class="h-xl">{lang === 'ar' ? 'آخر الأخبار والمقالات' : 'News & articles'}</h2></div>
-          <div class="flex gap-2" style="flex-wrap:wrap">
-            <a class="btn btn-outline" href={lp(lang, '/news/')}>{L.nav_news}</a>
-            <a class="btn btn-outline" href={lp(lang, '/blog/')}>{L.nav_blog} <Icon name="arrow" class="arrow" /></a>
+          <div><span class="eyebrow"><span class="diamond"></span>{t(H.latest.eyebrow, lang)}</span><h2 class="h-xl">{t(H.latest.title, lang)}</h2></div>
+          <div class="head-links">
+            <a class="head-link" href={lp(lang, '/news/')}>{L.nav_news}</a>
+            <a class="link-arrow" href={lp(lang, '/blog/')}>{t(H.latest.allArticles, lang)} <Icon name="arrow" class="arrow" /></a>
           </div>
         </div>
-        <div class="grid grid-3">
-          {latestNews.slice(0, 1).map((n) => (
-            <a class="ncard reveal" href={lp(lang, `/news/${n.slug}/`)}>
-              <img src={url(n.image || '/images/photos/gen-rc-plane-workshop-group.jpg')} alt="" loading="lazy" width="640" height="360" />
-              <div class="nb">
-                <span class="pcard-kicker" style="color:var(--red)">{L.nav_news}</span>
-                <h3>{t(n.title, lang)}</h3>
-                <p>{t(n.summary, lang)}</p>
-                <time datetime={n.date}>{fmtDate(n.date, lang)}</time>
-              </div>
-            </a>
-          ))}
+        <div class="grid grid-3 home-rail">
+          {latestNews.map((n) => <div class="reveal"><NewsCard item={n} lang={lang} /></div>)}
           {latestPosts.slice(0, latestNews.length ? 2 : 3).map((p) => <div class="reveal"><PostCard post={p} lang={lang} /></div>)}
         </div>
       </div>
