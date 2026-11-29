@@ -3,7 +3,7 @@ import Icon from './Icon.astro';
 import Shapes from './Shapes.astro';
 import { url, lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { programsFor, getProgram } from '../lib/content.js';
+import { programsFor, getProgram, posts } from '../lib/content.js';
 import { site } from '../data/site.js';
 
 interface Props { lang: 'en' | 'ar'; path: string; altPath?: string | null }
@@ -24,9 +24,15 @@ const links = [
   { href: '/youth/', label: L.nav_youth },
   { href: '/educators/', label: L.nav_educators },
   { href: '/partners/', label: L.nav_partners },
-  { href: '/blog/', label: L.nav_blog },
-  { href: '/about/', label: L.nav_about },
 ];
+// "Blog" dropdown: articles, alumni stories, news & events (+ the newest article)
+const blogMenu = [
+  { href: '/blog/', label: L.nav_blog, desc: L.blog_desc, icon: 'book' },
+  { href: '/stories/', label: L.nav_stories, desc: L.stories_desc, icon: 'users' },
+  { href: '/news/', label: L.nav_news, desc: L.news_desc, icon: 'calendar' },
+];
+const blogActive = blogMenu.some((m) => isActive(m.href));
+const latest = posts(lang)[0];
 ---
 <header class="site-header">
   <div class="container header-inner">
@@ -40,6 +46,30 @@ const links = [
       {links.map((l) => (
         <a href={lp(lang, l.href)} aria-current={isActive(l.href) ? 'page' : undefined}>{l.label}</a>
       ))}
+      <div class="nav-dd">
+        <button class:list={['nav-trigger', blogActive && 'is-active']} type="button" aria-expanded="false" aria-controls="dd-blog" data-menu-toggle>
+          {L.nav_blog}<Icon name="chevron" />
+        </button>
+        <div class="dd-panel" id="dd-blog" data-menu>
+          <ul>
+            {blogMenu.map((m) => (
+              <li>
+                <a href={lp(lang, m.href)} aria-current={isActive(m.href) ? 'page' : undefined}>
+                  <span class="dd-ico" aria-hidden="true"><Icon name={m.icon} /></span>
+                  <span><strong>{m.label}</strong><small>{m.desc}</small></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          {latest && (
+            <a class="dd-latest" href={lp(lang, `/blog/${latest.slug}/`)}>
+              <span class="k">{L.latest_article}</span>
+              <span class="t">{latest.title}</span>
+            </a>
+          )}
+        </div>
+      </div>
+      <a href={lp(lang, '/about/')} aria-current={isActive('/about/') ? 'page' : undefined}>{L.nav_about}</a>
     </nav>
     <div class="header-actions">
       <a class="lang-switch" href={switchHref} lang={other} hreflang={other} title={L.lang_switch_label}>{L.lang_switch}</a>
@@ -86,13 +116,12 @@ const links = [
         {c.items.map((p) => <a href={lp(lang, `/programs/${p.slug}/`)}>{p[lang]?.title ?? p.en.title}</a>)}
       </>
     ))}
+    <h3>{L.nav_more_blog}</h3>
+    {blogMenu.map((m) => <a href={lp(lang, m.href)} aria-current={isActive(m.href) ? 'page' : undefined}>{m.label}</a>)}
     <h3>{site.name[lang]}</h3>
-    <a href={lp(lang, '/impact/')}>{L.nav_impact}</a>
-    <a href={lp(lang, '/stories/')}>{L.nav_stories}</a>
-    <a href={lp(lang, '/partners/')}>{L.nav_partners}</a>
-    <a href={lp(lang, '/blog/')}>{L.nav_blog}</a>
-    <a href={lp(lang, '/news/')}>{L.nav_news}</a>
     <a href={lp(lang, '/about/')}>{L.nav_about}</a>
+    <a href={lp(lang, '/impact/')}>{L.nav_impact}</a>
+    <a href={lp(lang, '/partners/')}>{L.nav_partners}</a>
     <a href={lp(lang, '/contact/')}>{L.nav_contact}</a>
     <a href={switchHref} lang={other}>{L.lang_switch}</a>
     <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{L.apply_now}</a>

@@ -105,19 +105,49 @@
     }
   };
 
-  // ---- mega menu ----
-  var megaBtn = d.querySelector('[data-mega-toggle]');
-  var mega = d.querySelector('[data-mega]');
-  function closeMega() { if (!mega) return; mega.classList.remove('is-open'); megaBtn && megaBtn.setAttribute('aria-expanded', 'false'); }
-  if (megaBtn && mega) {
-    megaBtn.addEventListener('click', function (e) {
+  // ---- header menus: Programs mega menu + Blog dropdown (one open at a time) ----
+  var menus = [];
+  d.querySelectorAll('[data-mega-toggle], [data-menu-toggle]').forEach(function (btn) {
+    var panel = d.getElementById(btn.getAttribute('aria-controls'));
+    if (panel) menus.push({ btn: btn, panel: panel, dd: btn.hasAttribute('data-menu-toggle') });
+  });
+  function setMenu(m, open) { m.panel.classList.toggle('is-open', open); m.btn.setAttribute('aria-expanded', String(open)); }
+  function menuLinks(m) { return Array.prototype.slice.call(m.panel.querySelectorAll('a[href]')); }
+  menus.forEach(function (m) {
+    m.btn.addEventListener('click', function (e) {
       e.stopPropagation();
-      var open = !mega.classList.contains('is-open');
-      mega.classList.toggle('is-open', open);
-      megaBtn.setAttribute('aria-expanded', String(open));
+      var open = !m.panel.classList.contains('is-open');
+      menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
+      setMenu(m, open);
     });
-    d.addEventListener('click', function (e) { if (!mega.contains(e.target)) closeMega(); });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && mega.classList.contains('is-open')) { closeMega(); megaBtn.focus(); } });
+    if (!m.dd) return;
+    // dropdown keyboard: ↓ opens and focuses the first link, ↑/↓ move, focus leaving the dropdown closes it
+    m.btn.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown') return;
+      e.preventDefault();
+      menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
+      setMenu(m, true);
+      var l = menuLinks(m); if (l[0]) l[0].focus();
+    });
+    m.panel.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      var l = menuLinks(m), i = l.indexOf(d.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      l[(i + (e.key === 'ArrowDown' ? 1 : l.length - 1)) % l.length].focus();
+    });
+    m.btn.parentNode.addEventListener('focusout', function (e) {
+      if (!e.relatedTarget || !m.btn.parentNode.contains(e.relatedTarget)) setMenu(m, false);
+    });
+  });
+  if (menus.length) {
+    d.addEventListener('click', function (e) {
+      menus.forEach(function (m) { if (!m.panel.contains(e.target) && !m.btn.contains(e.target)) setMenu(m, false); });
+    });
+    d.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      menus.forEach(function (m) { if (m.panel.classList.contains('is-open')) { setMenu(m, false); m.btn.focus(); } });
+    });
   }
 
   // ---- mobile drawer ----
@@ -352,6 +382,54 @@
     } else { loadTally(); }
   }
 
+  // ---- newsletter (footer): opens the Tally sign-up popup pre-filled with the typed email.
+  // Without the popup script the form itself opens tally.so/r/<id>?email=… in a new tab (works without JS too).
+  var nl = d.querySelector('form[data-newsletter]');
+  var NL_ID = nl ? nl.getAttribute('data-newsletter') : null;
+  var nlDone = function () {};
+  if (nl) {
+    var TALLY_JS = 'https://tally.so/widgets/embed.js';
+    var nlInput = nl.querySelector('input[type="email"]');
+    var nlStatus = nl.querySelector('[data-nl-status]');
+    var ensureTally = function () {
+      if (window.Tally || d.querySelector('script[src="' + TALLY_JS + '"]')) return;
+      var sc = d.createElement('script'); sc.src = TALLY_JS; sc.async = true; d.body.appendChild(sc);
+    };
+    // load the popup script once the visitor gets near the footer or starts typing
+    nlInput.addEventListener('focus', ensureTally);
+    if ('IntersectionObserver' in window) {
+      var nio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { ensureTally(); nio.disconnect(); } }, { rootMargin: '400px 0px' });
+      nio.observe(nl);
+    }
+    nlInput.addEventListener('input', function () { nl.classList.remove('is-invalid'); });
+    nlInput.addEventListener('invalid', function () { nl.classList.add('is-invalid'); });
+    nlDone = function () {
+      if (nl.classList.contains('is-done')) return;
+      nl.classList.add('is-done');
+      nlStatus.textContent = '';
+      var ok = d.createElement('span'); ok.className = 'nl-ok';
+      ok.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>';
+      var tx = d.createElement('span'), b = d.createElement('b');
+      b.textContent = nlStatus.getAttribute('data-done-title');
+      tx.appendChild(b); tx.appendChild(d.createTextNode(nlStatus.getAttribute('data-done-text')));
+      nlStatus.appendChild(ok); nlStatus.appendChild(tx);
+    };
+    nl.addEventListener('submit', function (e) {
+      if (!nlInput.checkValidity()) { e.preventDefault(); nl.classList.add('is-invalid'); nlInput.reportValidity(); return; }
+      if (!window.Tally || typeof window.Tally.openPopup !== 'function') return; // native submit → new tab, pre-filled
+      e.preventDefault();
+      var q = new URLSearchParams(location.search);
+      var hidden = { email: nlInput.value.trim(), lang: d.documentElement.lang, source: 'footer', originPage: location.pathname };
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hidden[k] = q.get(k); });
+      nlStatus.textContent = nlStatus.getAttribute('data-opening');
+      window.Tally.openPopup(NL_ID, {
+        layout: 'modal', width: 560, hiddenFields: hidden, autoClose: 2500,
+        onOpen: function () { if (!nl.classList.contains('is-done')) nlStatus.textContent = ''; },
+        onSubmit: function () { nlDone(); },
+      });
+    });
+  }
+
   // ---- analytics: funnel events (no personal data is ever sent) ----
   var program = d.body.getAttribute('data-program') || undefined;
   function track(name, extra) {
@@ -362,6 +440,7 @@
     if (typeof window.fbq === 'function') {
       if (name === 'generate_lead') window.fbq('track', 'Lead', { content_name: program });
       else if (name === 'form_start') window.fbq('track', 'InitiateCheckout', { content_name: program });
+      else if (name === 'sign_up') window.fbq('trackCustom', 'NewsletterSignup', data);
       else window.fbq('trackCustom', name, data);
     }
   }
@@ -375,6 +454,8 @@
     var m; try { m = JSON.parse(e.data); } catch (err) { return; }
     if (!m || !m.event) return;
     var formId = m.payload && m.payload.formId; // only the form id — answers are never read
+    // the newsletter is a sign-up, not a program lead: report it separately
+    if (NL_ID && formId === NL_ID) { if (m.event === 'Tally.FormSubmitted') { track('sign_up', { method: 'newsletter', form_id: formId }); nlDone(); } return; }
     if (m.event === 'Tally.FormLoaded' && !seen.load) { seen.load = 1; track('form_view', { form_id: formId }); }
     // Tally sends FormPageView page 1 together with FormLoaded, so only a later page counts as a start
     if (m.event === 'Tally.FormPageView' && m.payload && m.payload.page > 1 && !seen.start) { seen.start = 1; track('form_start', { form_id: formId }); }

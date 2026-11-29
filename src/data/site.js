@@ -42,6 +42,7 @@ export const site = {
     girlsMake: 'VL2xLJ',      // Girls Make scholarship application
     eduMakers: '7XqaE2',      // EduMakers diploma application (teachers)
     studios: 'WObLzk',        // Learning Studios (kids, parents register)
+    newsletter: { en: 'OQGVe7', ar: 'peOZXb' }, // Newsletter sign-up (footer), one form per language; the footer email pre-fills it via the `email` hidden field
   },
 
   impact: [

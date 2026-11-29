@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import Shapes from './Shapes.astro';
 import { url, lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
@@ -11,8 +12,31 @@ const L = s(lang);
 const year = new Date().getFullYear();
 const top = programs.filter((p) => p.featured).slice(0, 6);
 const socials = Object.entries(site.socials).filter(([, v]) => v);
+const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
 ---
 <footer class="site-footer">
+  {nlForm && (
+    <div class="container">
+      <section class="nl-band" aria-labelledby="nl-title">
+        <div class="nl-copy">
+          <Shapes variant="cluster" class="nl-shapes" />
+          <h2 id="nl-title" class="nl-title">{L.newsletter}</h2>
+          <p>{L.nl_text}</p>
+        </div>
+        <form class="nl-form" action={`https://tally.so/r/${nlForm}`} method="get" target="_blank" data-newsletter={nlForm}>
+          <input type="hidden" name="lang" value={lang} />
+          <input type="hidden" name="source" value="footer" />
+          <div class="nl-row">
+            <label class="sr-only" for="nl-email">{L.nl_label}</label>
+            <input id="nl-email" class="nl-input" type="email" name="email" required autocomplete="email" inputmode="email" placeholder={L.nl_placeholder} dir="ltr" aria-describedby="nl-note" />
+            <button class="btn btn-primary nl-btn" type="submit">{L.nl_button} <Icon name="arrow" class="arrow" /></button>
+          </div>
+          <p class="nl-note" id="nl-note"><Icon name="check" /> {L.nl_note}</p>
+          <p class="nl-status" role="status" aria-live="polite" data-nl-status data-done-title={L.nl_success} data-done-text={L.nl_success_text} data-opening={L.nl_opening}></p>
+        </form>
+      </section>
+    </div>
+  )}
   <div class="container footer-grid">
     <div class="footer-brand">
       <img src={url('/images/brand/logo-white.png')} alt={lang === 'ar' ? 'صنعة أكاديمي' : 'San3a Academy'} width="200" height="112" loading="lazy" />
@@ -45,9 +69,9 @@ const socials = Object.entries(site.socials).filter(([, v]) => v);
       <ul>
         <li><a href={lp(lang, '/about/')}>{L.nav_about}</a></li>
         <li><a href={lp(lang, '/impact/')}>{L.nav_impact}</a></li>
+        <li><a href={lp(lang, '/blog/')}>{L.nav_blog}</a></li>
         <li><a href={lp(lang, '/stories/')}>{L.nav_stories}</a></li>
         <li><a href={lp(lang, '/news/')}>{L.nav_news}</a></li>
-        <li><a href={lp(lang, '/blog/')}>{L.nav_blog}</a></li>
       </ul>
     </div>
     <div>
