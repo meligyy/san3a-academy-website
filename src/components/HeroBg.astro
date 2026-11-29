@@ -1,0 +1,10 @@
+---
+// Photo behind a dark .page-hero, as a real <img> (found by the browser's preload scanner, served as
+// responsive WebP) instead of a CSS background-image hidden in a custom property.
+import Img from './Img.astro';
+interface Props { src: string; focus?: string }
+const { src, focus } = Astro.props;
+---
+<div class="page-hero-bg" aria-hidden="true">
+  <Img src={src} alt="" sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={focus ? `object-position:${focus}` : undefined} />
+</div>
