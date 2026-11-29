@@ -3,6 +3,8 @@ import PartnerLogo from '../components/PartnerLogo.astro';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
+import CaseCard from '../components/CaseCard.astro';
+import { cases } from '../lib/content.js';
 import { url, lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
@@ -52,18 +54,24 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
         <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة' : 'Case studies'}</span>
         <h2 class="h-xl">{ar ? 'برامج بنيناها مع شركائنا' : 'Programs we built with partners'}</h2>
       </div></div>
-      <div class="grid grid-3">
-        {P.cases.map((c) => (
-          <article class="ncard reveal">
-            <img src={url(c.image)} alt="" loading="lazy" width="640" height="360" />
-            <div class="nb">
-              <span class="pcard-kicker" style="color:var(--red)">{t(c.tag, lang)}</span>
-              <h3>{t(c.title, lang)}</h3>
-              <p>{t(c.body, lang)}</p>
-            </div>
-          </article>
-        ))}
-      </div>
+      {cases.length > 0 ? (
+        <div class="case-grid">
+          {cases.map((cs, i) => <CaseCard cs={cs} lang={lang} featured={i === 0} />)}
+        </div>
+      ) : (
+        <div class="grid grid-3">
+          {P.cases.map((c) => (
+            <article class="ncard reveal">
+              <img src={url(c.image)} alt="" loading="lazy" width="640" height="360" />
+              <div class="nb">
+                <span class="pcard-kicker" style="color:var(--red)">{t(c.tag, lang)}</span>
+                <h3>{t(c.title, lang)}</h3>
+                <p>{t(c.body, lang)}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
     </div>
   </section>
 

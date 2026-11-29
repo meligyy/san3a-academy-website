@@ -1,0 +1,34 @@
+---
+// Partner case-study card, linking to /partners/cases/<slug>/. `featured` lays it out horizontally.
+import Icon from './Icon.astro';
+import { url, lp } from '../lib/url.js';
+interface Props { cs: any; lang: 'en' | 'ar'; featured?: boolean; headingLevel?: 'h2' | 'h3' }
+const { cs, lang, featured = false, headingLevel = 'h3' } = Astro.props;
+const c = cs[lang] || cs.en;
+const H = headingLevel;
+const ar = lang === 'ar';
+const stats = (c.outcomes || []).slice(0, featured ? 3 : 2);
+const logos = (cs.partners || []).filter((p) => p.logo).slice(0, 3);
+---
+<a class:list={['case-card', featured && 'case-card--featured', 'reveal']} href={lp(lang, `/partners/cases/${cs.slug}/`)} data-audience={cs.audience}>
+  <div class="cc-media">
+    <img src={url(cs.image)} alt="" loading="lazy" width="960" height="640" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
+    {logos.length > 0 && (
+      <ul class="cc-logos" aria-label={ar ? 'الشركاء' : 'Partners'}>
+        {logos.map((p) => <li><img src={url(p.logo)} alt={p.name} loading="lazy" /></li>)}
+      </ul>
+    )}
+    <span class="cc-dmd" aria-hidden="true"></span>
+  </div>
+  <div class="cc-body">
+    <span class="cc-kicker">{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
+    <H class="cc-title">{c.title}</H>
+    <p class="cc-sum">{c.summary}</p>
+    {stats.length > 0 && (
+      <ul class="cc-stats">
+        {stats.map((o) => <li><b class="ltr">{o.n}</b><span>{o.label}</span></li>)}
+      </ul>
+    )}
+    <span class="link-arrow cc-more">{ar ? 'اقرأ قصة الشراكة' : 'Read the case study'} <Icon name="arrow" class="arrow" /></span>
+  </div>
+</a>

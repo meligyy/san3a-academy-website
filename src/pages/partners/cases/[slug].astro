@@ -1,0 +1,9 @@
+---
+import CaseStudyView from '../../../views/CaseStudyView.astro';
+import { cases } from '../../../lib/content.js';
+export function getStaticPaths() {
+  return cases.map((cs) => ({ params: { slug: cs.slug }, props: { cs } }));
+}
+const { cs } = Astro.props;
+---
+<CaseStudyView lang="en" cs={cs} />

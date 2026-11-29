@@ -6,6 +6,7 @@ import photoAlts from '../data/photo-alts.json';
 const programModules = import.meta.glob('../content/programs/*.json', { eager: true });
 const newsModules = import.meta.glob('../content/news/*.json', { eager: true });
 const storyModules = import.meta.glob('../content/stories/*.json', { eager: true });
+const caseModules = import.meta.glob('../content/cases/*.json', { eager: true });
 const postModules = import.meta.glob('../content/blog/*/*.md', { eager: true });
 
 const unwrap = (m) => (m && m.default ? m.default : m);
@@ -71,3 +72,10 @@ export function readingTime(post) {
     return 5;
   }
 }
+
+/** Partner case studies: src/content/cases/<slug>.json (EN + AR), shown at /partners/cases/<slug>/ */
+export const cases = Object.values(caseModules)
+  .map((m) => m.default || m)
+  .filter((c) => c && c.slug && c.published !== false)
+  .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+export const getCase = (slug) => cases.find((c) => c.slug === slug);

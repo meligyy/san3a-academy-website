@@ -1,0 +1,347 @@
+---
+// Partner case study article (/partners/cases/<slug>/). Content: src/content/cases/<slug>.json (EN + AR).
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Shapes from '../components/Shapes.astro';
+import CtaBand from '../components/CtaBand.astro';
+import CaseCard from '../components/CaseCard.astro';
+import { url, lp, t, pctOf } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { cases, getProgram } from '../lib/content.js';
+import { site } from '../data/site.js';
+
+interface Props { lang: 'en' | 'ar'; cs: any }
+const { lang, cs } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const c = cs[lang] || cs.en;
+const pr = cs.program ? getProgram(cs.program) : null;
+const related = cases.filter((x) => x.slug !== cs.slug).slice(0, 3);
+const iconAlias = { cap: 'award', gear: 'tool', idea: 'spark', school: 'book', team: 'users' };
+const icon = (n) => iconAlias[n] || n || 'spark';
+const has = (a) => Array.isArray(a) && a.length > 0;
+// balanced column count, so 6 items sit 3 × 2 instead of 5 + 1
+const cols = (n, max = 4) => (n <= max ? n : n % 3 === 0 ? 3 : n % 4 === 0 ? 4 : n === 5 ? 5 : 3);
+const path = `/partners/cases/${cs.slug}/`;
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: c.title, description: c.seoDescription || c.summary,
+  inLanguage: ar ? 'ar' : 'en', about: (cs.partners || []).map((p) => ({ '@type': 'Organization', name: p.name })),
+  publisher: { '@type': 'Organization', name: 'San3a Academy' },
+};
+const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy')}`;
+---
+<Base lang={lang} title={c.title} description={c.seoDescription || c.summary} path={path} image={cs.image} audience={cs.audience} type="article" schema={schema}>
+  <section class="cs-hero" data-audience={cs.audience}>
+    <div class="cs-deco" aria-hidden="true">
+      <Shapes variant="x" class="cs-x" />
+      <Shapes variant="diamonds" class="cs-d" />
+    </div>
+    <div class="container cs-hero-grid">
+      <div class="cs-hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
+          <a href={lp(lang, '/partners/')}>{L.nav_partners}</a><span aria-hidden="true">/</span>
+          <span>{ar ? 'قصص الشراكة' : 'Case studies'}</span>
+        </nav>
+        <span class="eyebrow"><span class="diamond"></span>{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
+        <h1 class="cs-title">{c.title}</h1>
+        <p class="lead">{c.summary}</p>
+        {has(cs.partners) && (
+          <div class="cs-partners">
+            <span>{ar ? 'بالشراكة مع' : 'In partnership with'}</span>
+            <ul>
+              {cs.partners.map((p) => (
+                <li>{p.logo ? <img src={url(p.logo)} alt={p.name} loading="eager" /> : <b>{p.name}</b>}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+      <figure class="cs-hero-media">
+        <img src={url(cs.image)} alt="" fetchpriority="high" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
+        <Shapes variant="cluster" class="cs-media-shapes" />
+        {has(c.outcomes) && (
+          <div class="cs-badge">
+            <span class="n ltr" data-count>{c.outcomes[0].n}</span>
+            <span class="l">{c.outcomes[0].label}</span>
+          </div>
+        )}
+        <span class="cs-media-bar" aria-hidden="true"></span>
+      </figure>
+    </div>
+    <div class="stripe-edge" aria-hidden="true"></div>
+  </section>
+
+  {has(c.facts) && (
+    <section class="cs-facts-wrap">
+      <div class="container">
+        <dl class="cs-facts" style={`--cols:${cols(c.facts.length)}`}>
+          {c.facts.map((f) => (<div><dt><span class="dmd" aria-hidden="true"></span>{f.label}</dt><dd>{f.value}</dd></div>))}
+        </dl>
+      </div>
+    </section>
+  )}
+
+  {c.challenge && (
+    <section class="section">
+      <div class="container cs-split">
+        <div class="cs-callout reveal">
+          <Shapes variant="x" class="cs-callout-x" />
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'نقطة البداية' : 'The challenge'}</span>
+          <h2 class="h-lg">{c.challenge.title}</h2>
+        </div>
+        <div class="prose reveal" set:html={c.challenge.html} />
+      </div>
+    </section>
+  )}
+
+  {c.approach && has(c.approach.steps) && (
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'إزاي اشتغلنا' : 'The approach'}</span>
+          <h2 class="h-xl">{c.approach.title}</h2>
+          {c.approach.lead && <p class="lead">{c.approach.lead}</p>}
+        </div></div>
+        <ol class="cs-flow" style={`--cols:${cols(c.approach.steps.length)}`}>
+          {c.approach.steps.map((st, i) => (
+            <li class:list={['reveal', (i + 1) % cols(c.approach.steps.length) === 0 && 'row-end']}>
+              <span class="cs-node" aria-hidden="true"><span class="ltr">{String(i + 1).padStart(2, '0')}</span></span>
+              <h3>{st.title}</h3>
+              <p>{st.body}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {has(c.components) && (
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'مكوّنات البرنامج' : 'Program design'}</span>
+          <h2 class="h-xl">{ar ? 'البرنامج مبني من إيه' : 'What the program is made of'}</h2>
+        </div></div>
+        <div class="cs-blocks" style={`--cols:${cols(c.components.length, 3)}`}>
+          {c.components.map((b) => (
+            <div class="cs-block reveal">
+              <Icon name={icon(b.icon)} diamond style="width:54px;height:54px" />
+              <h3>{b.title}</h3>
+              <p>{b.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {has(c.outcomes) && (
+    <section class="cs-outcomes stripes">
+      <div class="container">
+        <div class="cs-outcomes-head">
+          <span class="eyebrow" style="color:#fff"><span class="diamond"></span>{ar ? 'النتائج' : 'Outcomes'}</span>
+          <Shapes variant="cluster" style="font-size:24px;color:#fff" />
+        </div>
+        <ul class="cs-stats" style={`--cols:${cols(c.outcomes.length)}`}>
+          {c.outcomes.map((o, k) => (
+            <li>
+              <span class="n ltr" data-count data-count-delay={k * 120}>{o.n}</span>
+              {pctOf(o.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(o.n)}`}><i></i></span>}
+              <span class="l">{o.label}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {(has(c.timeline) || c.quote) && (
+    <section class="section">
+      <div class="container cs-tl-grid">
+        {has(c.timeline) && (
+          <div>
+            <span class="eyebrow"><span class="diamond"></span>{ar ? 'المحطات' : 'Milestones'}</span>
+            <h2 class="h-lg">{ar ? 'الحكاية على الخط الزمني' : 'How it unfolded'}</h2>
+            <ol class="cs-tl">
+              {c.timeline.map((m) => (<li class="reveal"><span class="when">{m.when}</span><p>{m.what}</p></li>))}
+            </ol>
+          </div>
+        )}
+        {c.quote && c.quote.text && (
+          <figure class="cs-quote reveal">
+            <span class="qm" aria-hidden="true">“</span>
+            <blockquote>{c.quote.text}</blockquote>
+            <figcaption><b>{c.quote.name}</b>{c.quote.role && <small>{c.quote.role}</small>}</figcaption>
+          </figure>
+        )}
+      </div>
+    </section>
+  )}
+
+  {has(cs.gallery) && (
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cs-gallery">
+          {cs.gallery.slice(0, 4).map((g) => (
+            <img class="reveal" src={url(g.src)} alt={g.alt ? t(g.alt, lang) : ''} loading="lazy" style={g.focus ? `object-position:${g.focus}` : undefined} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {(c.partnership || c.next) && (
+    <section class="section section--alt">
+      <div class="container grid grid-2">
+        {c.partnership && (
+          <div class="cs-card reveal">
+            <span class="cs-card-bar" aria-hidden="true"></span>
+            <h2 class="h-md">{c.partnership.title}</h2>
+            <div class="prose" set:html={c.partnership.html} />
+          </div>
+        )}
+        {c.next && (
+          <div class="cs-card cs-card--next reveal">
+            <span class="cs-card-bar" aria-hidden="true"></span>
+            <h2 class="h-md">{c.next.title}</h2>
+            <div class="prose" set:html={c.next.html} />
+            {pr && <a class="link-arrow mt-2" href={lp(lang, `/programs/${pr.slug}/`)}>{(pr[lang] || pr.en).title} <Icon name="arrow" class="arrow" /></a>}
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  <section class="section section--tight">
+    <div class="container">
+      <CtaBand title={ar ? 'نبني برنامج زي ده معاك؟' : 'Build a program like this with us'} text={ar ? 'احكيلنا عن مؤسستك ومتعلمينك، وهنرجعلك خلال يومين عمل باقتراح.' : 'Tell us about your organisation and learners — we reply within two working days with a proposal.'}>
+        <a class="btn btn-white btn-lg" href={mail}><Icon name="mail" style="width:20px;height:20px" />{site.email}</a>
+        <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/partners/')}>{L.nav_partners}</a>
+      </CtaBand>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة تانية' : 'More case studies'}</span>
+        </div></div>
+        <div class="case-grid case-grid--3">
+          {related.map((r) => <CaseCard cs={r} lang={lang} />)}
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .cs-hero { position: relative; overflow: hidden; background: var(--night); color: #fff; }
+  .cs-hero .eyebrow { color: var(--blush); }
+  .cs-hero .breadcrumb a, .cs-hero .breadcrumb span { color: #E8D9DD; }
+  .cs-hero .lead { color: #E8D9DD; }
+  .cs-deco :global(.cs-x) { position: absolute; width: 420px; height: 420px; inset-inline-start: -120px; top: -140px; color: rgba(255,255,255,.04); }
+  .cs-deco :global(.cs-d) { position: absolute; width: 120px; height: 220px; inset-inline-end: 6%; bottom: -40px; color: rgba(209,30,36,.18); }
+  .cs-hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(28px, 5vw, 64px); align-items: center; padding-block: clamp(36px, 5vw, 72px) clamp(48px, 6vw, 88px); }
+  .cs-title { color: #fff; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.02; margin: 10px 0 16px; }
+  :global(html[lang="ar"]) .cs-title { text-transform: none; line-height: 1.35; font-weight: 700; font-size: clamp(1.7rem, 3.2vw, 2.6rem); }
+  .cs-partners { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+  .cs-partners > span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #CDB7BE; }
+  :global(html[lang="ar"]) .cs-partners > span { letter-spacing: 0; font-size: .9rem; text-transform: none; }
+  .cs-partners ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .cs-partners li { background: #fff; border-radius: 10px; padding: 8px 14px; display: flex; align-items: center; min-height: 52px; }
+  .cs-partners li img { height: 34px; width: auto; max-width: 150px; object-fit: contain; }
+  .cs-partners li b { color: var(--night); font-size: .9rem; }
+  .cs-hero-media { position: relative; margin: 0; }
+  .cs-hero-media img { width: 100%; aspect-ratio: 4 / 3.2; object-fit: cover; border-radius: var(--radius-lg); box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
+  .cs-hero-media :global(.cs-media-shapes) { position: absolute; top: 16px; inset-inline-start: 16px; color: #fff; font-size: 24px; filter: drop-shadow(0 2px 6px rgba(36,13,24,.4)); }
+  .cs-badge { position: absolute; inset-inline-start: -22px; bottom: -22px; max-width: 220px; background: #fff; color: var(--night); border-radius: var(--radius); padding: 14px 18px 14px; box-shadow: 0 18px 40px -16px rgba(0,0,0,.45); border-top: 5px solid var(--red); animation: csBadge .9s .5s cubic-bezier(.2,.7,.2,1) both; }
+  .cs-badge .n { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: 2rem; line-height: 1; color: var(--red); }
+  .cs-badge .l { display: block; margin-top: 4px; font-size: .86rem; font-weight: 700; line-height: 1.35; }
+  @keyframes csBadge { from { opacity: 0; transform: translateY(14px) scale(.96); } }
+  @media (prefers-reduced-motion: reduce) { .cs-badge { animation: none; } }
+  .cs-media-bar { position: absolute; width: 14px; height: 38%; inset-inline-end: -14px; bottom: 28px; background: var(--accent, var(--red)); border-radius: 2px; }
+  .cs-hero .stripe-edge { position: absolute; bottom: 0; left: 0; right: 0; }
+  @media (max-width: 900px) { .cs-hero-grid { grid-template-columns: minmax(0, 1fr); } .cs-hero-media { order: -1; } .cs-media-bar { display: none; } .cs-badge { inset-inline-start: 12px; bottom: 12px; padding: 10px 14px; } .cs-badge .n { font-size: 1.5rem; } }
+
+  .cs-facts-wrap { position: relative; z-index: 2; margin-top: -34px; }
+  .cs-facts { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 1px; margin: 0; background: var(--line-2); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; }
+  .cs-facts > div { padding: 18px 22px; background: #fff; }
+  .cs-facts dt { display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  :global(html[lang="ar"]) .cs-facts dt { letter-spacing: 0; font-size: .85rem; text-transform: none; }
+  .cs-facts .dmd { width: 8px; height: 8px; background: var(--red); transform: rotate(45deg); flex: none; }
+  .cs-facts dd { margin: 6px 0 0; font-weight: 700; color: var(--night); line-height: 1.4; }
+  @media (max-width: 900px) { .cs-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 420px) { .cs-facts { grid-template-columns: minmax(0, 1fr); } }
+
+  .cs-split { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+  .cs-callout { position: relative; overflow: hidden; background: var(--paper-2, #FBF4F5); border-inline-start: 6px solid var(--red); border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 40px); }
+  .cs-callout :global(.cs-callout-x) { position: absolute; width: 180px; height: 180px; inset-inline-end: -40px; bottom: -50px; color: rgba(209,30,36,.08); }
+  .cs-callout h2 { margin: 0; position: relative; }
+  @media (max-width: 900px) { .cs-split { grid-template-columns: minmax(0, 1fr); } }
+
+  .cs-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); row-gap: 34px; }
+  .cs-flow li { position: relative; padding: 0 22px 8px 0; }
+  :global(html[dir="rtl"]) .cs-flow li { padding: 0 0 8px 22px; }
+  .cs-flow li::after { content: ""; position: absolute; top: 27px; inset-inline-start: 56px; inset-inline-end: 0; height: 3px; background: repeating-linear-gradient(90deg, var(--red) 0 10px, transparent 10px 18px); }
+  .cs-flow li:last-child::after, .cs-flow li.row-end::after { display: none; }
+  .cs-node { display: grid; place-items: center; width: 56px; height: 56px; position: relative; margin-bottom: 18px; }
+  .cs-node::before { content: ""; position: absolute; inset: 8px; background: var(--night); transform: rotate(45deg); border-radius: 4px; transition: background .3s, transform .3s; }
+  .cs-flow li:hover .cs-node::before { background: var(--red); transform: rotate(45deg) scale(1.08); }
+  .cs-node span { position: relative; color: #fff; font-family: Montserrat, sans-serif; font-weight: 800; font-size: .95rem; }
+  .cs-flow h3 { font-family: var(--f-sub); font-size: 1.12rem; margin: 0 0 6px; }
+  .cs-flow p { margin: 0; color: var(--ink-2); font-size: .96rem; line-height: 1.6; }
+  @media (max-width: 760px) {
+    .cs-flow { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+    .cs-flow li, :global(html[dir="rtl"]) .cs-flow li { padding: 0 0 26px; padding-inline-start: 74px; }
+    .cs-node { position: absolute; inset-inline-start: 0; top: 0; margin: 0; }
+    .cs-flow li.row-end::after { display: block; }
+    .cs-flow li:last-child::after { display: none; }
+    .cs-flow li::after { top: 60px; bottom: 0; inset-inline-start: 27px; inset-inline-end: auto; width: 3px; height: auto; background: repeating-linear-gradient(180deg, var(--red) 0 10px, transparent 10px 18px); }
+  }
+
+  .cs-blocks { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 18px; }
+  @media (max-width: 900px) { .cs-blocks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .cs-blocks { grid-template-columns: minmax(0, 1fr); } }
+  .cs-block { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; transition: transform .25s, box-shadow .25s; }
+  .cs-block:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .cs-block h3 { font-family: var(--f-sub); font-size: 1.08rem; margin: 14px 0 6px; }
+  .cs-block p { margin: 0; color: var(--ink-2); font-size: .95rem; line-height: 1.6; }
+
+  .cs-outcomes { color: #fff; padding-block: clamp(40px, 6vw, 72px); }
+  .cs-outcomes-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+  .cs-stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 26px 28px; }
+  @media (max-width: 900px) { .cs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 420px) { .cs-stats { grid-template-columns: minmax(0, 1fr); } }
+  .cs-stats li { border-top: 2px solid rgba(255,255,255,.35); padding-top: 14px; }
+  .cs-stats .n { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1; }
+  .cs-stats .l { display: block; margin-top: 8px; color: #F0E1E4; font-size: .96rem; line-height: 1.45; }
+
+  .cs-tl-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+  .cs-tl { list-style: none; margin: 22px 0 0; padding: 0; }
+  .cs-tl li { position: relative; padding: 0 0 22px; padding-inline-start: 30px; }
+  .cs-tl li::before { content: ""; position: absolute; top: 6px; inset-inline-start: 0; width: 12px; height: 12px; background: var(--red); transform: rotate(45deg); }
+  .cs-tl li::after { content: ""; position: absolute; top: 22px; bottom: 2px; inset-inline-start: 5px; width: 2px; background: var(--line); }
+  .cs-tl li:last-child::after { display: none; }
+  .cs-tl .when { font-family: Montserrat, var(--f-display); font-weight: 800; color: var(--red); font-size: .95rem; }
+  .cs-tl p { margin: 4px 0 0; color: var(--ink-2); }
+  .cs-quote { position: sticky; top: calc(var(--header-h, 72px) + 24px); margin: 0; background: var(--night); color: #fff; border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 40px); overflow: hidden; }
+  .cs-quote::after { content: ""; position: absolute; inset: auto 0 0 0; height: 8px; background: var(--stripes); }
+  .cs-quote .qm { display: block; font-family: Arvo, Georgia, serif; font-size: 5rem; line-height: .7; color: var(--red); height: 2.6rem; }
+  .cs-quote blockquote { margin: 0; font-family: var(--f-sub); font-weight: 700; font-size: 1.2rem; line-height: 1.55; }
+  .cs-quote figcaption { margin-top: 16px; display: flex; flex-direction: column; gap: 2px; }
+  .cs-quote small { color: #D9C6CB; }
+  @media (max-width: 900px) { .cs-tl-grid { grid-template-columns: minmax(0, 1fr); } .cs-quote { position: static; } }
+
+  .cs-gallery { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 12px; }
+  .cs-gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
+  .cs-gallery img:first-child { grid-row: span 2; }
+  .cs-gallery img:nth-child(4) { grid-column: span 2; }
+  @media (max-width: 760px) { .cs-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 200px 150px 150px; } .cs-gallery img:first-child { grid-column: span 2; grid-row: auto; } .cs-gallery img:nth-child(4) { grid-column: span 2; } }
+
+  .cs-card { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(24px, 3.5vw, 36px); overflow: hidden; }
+  .cs-card-bar { position: absolute; top: 0; inset-inline-start: 0; width: 64px; height: 6px; background: var(--red); }
+  .cs-card--next .cs-card-bar { background: var(--night); width: 100%; height: 6px; background: var(--stripes); }
+  .cs-card h2 { margin-top: 6px; }
+</style>

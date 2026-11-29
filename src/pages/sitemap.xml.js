@@ -1,11 +1,11 @@
-import { programs, news, posts } from '../lib/content.js';
+import { programs, news, posts, cases } from '../lib/content.js';
 const STATIC = ['/', '/programs/', '/kids/', '/youth/', '/educators/', '/about/', '/impact/', '/partners/', '/stories/', '/news/', '/blog/', '/contact/'];
 export function GET({ site }) {
   const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
   const origin = (site ? site.origin : 'https://meligyy.github.io') + base;
   const en = (p) => origin + p;
   const ar = (p) => origin + (p === '/' ? '/ar/' : '/ar' + p);
-  const pairs = [...STATIC, ...programs.map((p) => `/programs/${p.slug}/`), ...news.map((n) => `/news/${n.slug}/`)];
+  const pairs = [...STATIC, ...programs.map((p) => `/programs/${p.slug}/`), ...news.map((n) => `/news/${n.slug}/`), ...cases.map((c) => `/partners/cases/${c.slug}/`)];
   const arSlugs = new Set(posts('ar').map((p) => p.slug));
   const blog = posts('en').map((p) => ({ path: `/blog/${p.slug}/`, both: arSlugs.has(p.slug), date: p.updated || p.date }));
   const arOnly = posts('ar').filter((p) => !posts('en').some((e) => e.slug === p.slug)).map((p) => `/blog/${p.slug}/`);
