@@ -1278,8 +1278,8 @@ html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
 .plogo { display: block; width: auto; object-fit: contain; }
 .plogo--sm { max-width: none; transition: transform .3s; }
 /* under the red CTAs the partner logos run in grey, so the strip doesn't compete with them; colour returns on hover */
-.hp-item .plogo--sm { filter: grayscale(1); opacity: .72; transition: filter .3s, opacity .3s; }
-.hero-partners:hover .hp-item .plogo--sm { filter: none; opacity: 1; }
+/* partner logos in their own colours (owner's choice; partners' brand rules usually require it) */
+.hp-item .plogo--sm { transition: transform .3s; }
 .pname { font-family: var(--f-display); font-weight: 800; white-space: nowrap; color: var(--ink-3); }
 .pname--sm { font-size: .92rem; letter-spacing: .02em; transition: color .3s; }
 @media (max-width: 760px) {
