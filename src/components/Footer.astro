@@ -51,7 +51,7 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
       <p class="fs-meta" style="color:var(--on-dark-3)">{L.part_of}</p>
       <div class="socials">
         {site.whatsapp && (
-          <a class="socials-wa" href={waHref(lang)} rel="noopener" target="_blank" data-track="footer_whatsapp" aria-label={`${lang === 'ar' ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp'}${newTab}`}><Icon name="whatsapp" /><span aria-hidden="true">WhatsApp</span></a>
+          <a href={waHref(lang)} rel="noopener" target="_blank" data-track="footer_whatsapp" aria-label={`${lang === 'ar' ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp'}${newTab}`}><Icon name="whatsapp" /></a>
         )}
         {socials.map(([k, v]) => (
           <a href={v} rel="noopener" target="_blank" aria-label={`${lang === 'ar' ? `${site.name.ar} على` : `${site.name.en} on`} ${socialName[k] || k}${newTab}`}><Icon name={k} /></a>
