@@ -1,0 +1,25 @@
+---
+// Floating WhatsApp button for quick questions (every page, once site.whatsapp is set). The message is
+// pre-filled with the program or page the visitor is on, so the team knows what they're asking about.
+// Sits in the inline-end corner (left in Arabic), lifts above a program page's mobile Apply bar, and
+// hides while the phone menu is open.
+import Icon from './Icon.astro';
+import { site } from '../data/site.js';
+import { getProgram } from '../lib/content.js';
+interface Props { lang: 'en' | 'ar'; title: string; program?: string }
+const { lang, title, program } = Astro.props;
+const ar = lang === 'ar';
+const prog = program ? getProgram(program) : null;
+const about = prog ? (prog[lang] || prog.en).title : title;
+const text = ar ? `أهلًا صنعة أكاديمي! عندي سؤال عن: ${about}` : `Hi San3a Academy! I have a question about: ${about}`;
+const href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+const label = ar ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp';
+const hours = site.whatsappHours ? site.whatsappHours[lang] : '';
+---
+{site.whatsapp && (
+  <a class="wa-fab" href={href} target="_blank" rel="noopener" data-track="whatsapp_click"
+     aria-label={`${label}${hours ? ` (${hours})` : ''} (${ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})`}>
+    <Icon name="whatsapp" class="wa-fab-ico" />
+    <span class="wa-fab-tip" aria-hidden="true"><b>{label}</b>{hours && <small>{hours}</small>}</span>
+  </a>
+)}

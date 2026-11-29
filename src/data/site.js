@@ -20,9 +20,11 @@ export const site = {
   },
   domain: 'san3aacademy.com',
   email: 'academy@san3atech.com',
-  // Both empty until the team publishes a number. When set, WhatsApp/phone links appear automatically
-  // (footer, contact page, program pages, partner enquiry) and the number goes into the structured data.
-  whatsapp: '', // e.g. '201000000000' — international format without +; leave empty to hide WhatsApp buttons
+  // When set, WhatsApp links appear automatically (floating button, footer, contact page, program pages,
+  // partner enquiry). The academy's public number, as listed on its Linktree and the Maker Diploma admission page.
+  whatsapp: '201099198786', // international format without +; leave empty to hide every WhatsApp button
+  whatsappHours: { en: 'We reply Sun–Thu, 10am–6pm', ar: 'بنرد من الأحد للخميس، ١٠ص–٦م' },
+  // empty until the team decides to publish a call number; when set, call links and schema telephone appear
   phone: '', // e.g. '+20 2 1234 5678' — as it should be dialled from abroad; leave empty to hide
   venue,
   address: {
