@@ -363,23 +363,33 @@
     renderBlog();
   }
 
+  // ---- Tally widget script: one shared loader (application embeds + newsletter popup) ----
+  var TALLY_JS = 'https://tally.so/widgets/embed.js';
+  var tallyState = window.Tally ? 'ok' : null; // null | 'loading' | 'ok' | 'error'
+  function tallyFallback() { d.querySelectorAll('iframe[data-tally-src]').forEach(function (f) { if (!f.src) f.src = f.dataset.tallySrc; }); }
+  function loadTallyJs() {
+    if (window.Tally) { tallyState = 'ok'; return; }
+    if (tallyState) return; // already loading, or failed
+    tallyState = 'loading';
+    var sc = d.createElement('script'); sc.src = TALLY_JS; sc.async = true;
+    // embed.js loads any [data-tally-src] embeds already on the page by itself; if it fails, plain iframes take over
+    sc.onload = function () { tallyState = window.Tally ? 'ok' : 'error'; if (!window.Tally) tallyFallback(); };
+    sc.onerror = function () { tallyState = 'error'; tallyFallback(); };
+    d.body.appendChild(sc);
+  }
+
   // ---- Tally embeds (load when near the viewport) ----
   var tallyFrames = d.querySelectorAll('iframe[data-tally-src]');
   if (tallyFrames.length) {
-    var W = 'https://tally.so/widgets/embed.js';
-    var loadTally = function () {
-      if (typeof window.Tally !== 'undefined') { window.Tally.loadEmbeds(); return; }
-      if (!d.querySelector('script[src="' + W + '"]')) {
-        var sc = d.createElement('script'); sc.src = W; sc.async = true;
-        sc.onload = function () { window.Tally ? window.Tally.loadEmbeds() : fallback(); };
-        sc.onerror = fallback; d.body.appendChild(sc);
-      }
+    var showEmbeds = function () {
+      if (window.Tally) window.Tally.loadEmbeds();
+      else if (tallyState === 'error') tallyFallback();
+      else loadTallyJs();
     };
-    var fallback = function () { tallyFrames.forEach(function (f) { if (!f.src) f.src = f.dataset.tallySrc; }); };
     if ('IntersectionObserver' in window) {
-      var tio = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { loadTally(); tio.disconnect(); } }, { rootMargin: '600px 0px' });
+      var tio = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { showEmbeds(); tio.disconnect(); } }, { rootMargin: '600px 0px' });
       tallyFrames.forEach(function (f) { tio.observe(f); });
-    } else { loadTally(); }
+    } else { showEmbeds(); }
   }
 
   // ---- newsletter (footer): opens the Tally sign-up popup pre-filled with the typed email.
@@ -388,17 +398,12 @@
   var NL_ID = nl ? nl.getAttribute('data-newsletter') : null;
   var nlDone = function () {};
   if (nl) {
-    var TALLY_JS = 'https://tally.so/widgets/embed.js';
     var nlInput = nl.querySelector('input[type="email"]');
     var nlStatus = nl.querySelector('[data-nl-status]');
-    var ensureTally = function () {
-      if (window.Tally || d.querySelector('script[src="' + TALLY_JS + '"]')) return;
-      var sc = d.createElement('script'); sc.src = TALLY_JS; sc.async = true; d.body.appendChild(sc);
-    };
     // load the popup script once the visitor gets near the footer or starts typing
-    nlInput.addEventListener('focus', ensureTally);
+    nlInput.addEventListener('focus', loadTallyJs);
     if ('IntersectionObserver' in window) {
-      var nio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { ensureTally(); nio.disconnect(); } }, { rootMargin: '400px 0px' });
+      var nio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { loadTallyJs(); nio.disconnect(); } }, { rootMargin: '400px 0px' });
       nio.observe(nl);
     }
     nlInput.addEventListener('input', function () { nl.classList.remove('is-invalid'); });
@@ -414,17 +419,37 @@
       tx.appendChild(b); tx.appendChild(d.createTextNode(nlStatus.getAttribute('data-done-text')));
       nlStatus.appendChild(ok); nlStatus.appendChild(tx);
     };
+    // Tally's overlay closes the popup on any click. The 2nd click of a double click / double tap lands on it
+    // while the form is still loading, so ignore overlay clicks for a moment after opening.
+    var nlOpenedAt = -1e9;
+    window.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('.tally-overlay') && Date.now() - nlOpenedAt < 700) e.stopPropagation();
+    }, true);
+    var nlInert = [];
     nl.addEventListener('submit', function (e) {
       if (!nlInput.checkValidity()) { e.preventDefault(); nl.classList.add('is-invalid'); nlInput.reportValidity(); return; }
       if (!window.Tally || typeof window.Tally.openPopup !== 'function') return; // native submit → new tab, pre-filled
       e.preventDefault();
+      var opener = d.activeElement;
       var q = new URLSearchParams(location.search);
       var hidden = { email: nlInput.value.trim(), lang: d.documentElement.lang, source: 'footer', originPage: location.pathname };
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hidden[k] = q.get(k); });
       nlStatus.textContent = nlStatus.getAttribute('data-opening');
+      nlOpenedAt = Date.now();
       window.Tally.openPopup(NL_ID, {
         layout: 'modal', width: 560, hiddenFields: hidden, autoClose: 2500,
-        onOpen: function () { if (!nl.classList.contains('is-done')) nlStatus.textContent = ''; },
+        onOpen: function () {
+          if (!nl.classList.contains('is-done')) nlStatus.textContent = '';
+          // keep keyboard and screen-reader focus inside the popup: everything behind it becomes inert
+          nlInert = [].filter.call(d.body.children, function (el) { return !el.inert && !el.classList.contains('tally-overlay') && el.tagName !== 'SCRIPT'; });
+          nlInert.forEach(function (el) { el.inert = true; });
+        },
+        onClose: function () {
+          nlInert.forEach(function (el) { el.inert = false; }); nlInert = [];
+          if (nl.classList.contains('is-done')) { nlStatus.focus(); return; }
+          nlStatus.textContent = '';
+          (opener && nl.contains(opener) && opener.offsetParent ? opener : nlInput).focus();
+        },
         onSubmit: function () { nlDone(); },
       });
     });

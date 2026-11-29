@@ -929,7 +929,9 @@ html[lang="ar"] .nl-title { text-transform: none; font-family: var(--f-ar); font
 .nl-note { margin: 10px 0 0; font-size: .86rem; color: #BFA9AF; display: flex; align-items: center; gap: 6px; }
 .nl-note svg { width: 15px; height: 15px; color: #fff; flex: none; }
 .nl-status { margin: 8px 0 0; font-size: .92rem; color: #fff; min-height: 0; }
-.nl-status:empty { display: none; }
+.nl-status:empty { margin: 0; } /* stays rendered: a live region must exist before its text changes */
+.nl-status:focus { outline: none; }
+.nl-status:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .nl-form.is-done .nl-row, .nl-form.is-done .nl-note { display: none; }
 .nl-form.is-done .nl-status { display: flex; gap: 12px; align-items: flex-start; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 16px 18px; margin: 0; }
 .nl-status b { display: block; font-size: 1.05rem; }
@@ -937,6 +939,6 @@ html[lang="ar"] .nl-title { text-transform: none; font-family: var(--f-ar); font
 .nl-status .nl-ok svg { width: 16px; height: 16px; color: #fff; }
 .nl-form.is-invalid .nl-row { border-color: #FF9EA2; }
 @media (max-width: 860px) { .nl-band { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 420px) { .nl-row { flex-direction: column; } .nl-btn { width: 100%; justify-content: center; } }
+@media (max-width: 420px) { .nl-row { flex-direction: column; } .nl-input { flex: none; } .nl-btn { width: 100%; justify-content: center; } }
 html[lang="ar"] .dd-latest .t { line-height: 1.65; font-weight: 600; }
 html[lang="ar"] .dd-panel small { line-height: 1.6; }
