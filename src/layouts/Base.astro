@@ -9,6 +9,11 @@ import { s } from '../i18n/ui.js';
 import { seo, pageTitle, ldjson, BRAND } from '../lib/seo.js';
 import { ogImage as ogImageFor, articleDates } from '../lib/og.js';
 import { fontCss, fontPreloads } from '../lib/fonts.js';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+// The scripts in public/js keep fixed URLs, which GitHub Pages lets browsers cache for 10 minutes; a
+// version from their content makes every deploy load the scripts that match the new HTML and CSS.
+const jsv = (f) => { try { return crypto.createHash('sha1').update(fs.readFileSync(`public/js/${f}`)).digest('hex').slice(0, 10); } catch { return '1'; } };
 
 interface Props {
   lang: 'en' | 'ar';
@@ -142,7 +147,7 @@ const liveConfig = {
     </main>
     <Footer lang={lang} />
     <WhatsAppFab lang={lang} title={title} program={program} path={path} />
-    <script is:inline src={url('/js/site.js')} defer></script>
-    <script is:inline src={url('/js/live.js')} defer></script>
+    <script is:inline src={`${url('/js/site.js')}?v=${jsv('site.js')}`} defer></script>
+    <script is:inline src={`${url('/js/live.js')}?v=${jsv('live.js')}`} defer></script>
   </body>
 </html>
