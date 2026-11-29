@@ -8,6 +8,7 @@
 import Icon from './Icon.astro';
 import { site } from '../data/site.js';
 import { getProgram } from '../lib/content.js';
+import { waHref } from '../lib/wa.js';
 interface Props { lang: 'en' | 'ar'; title: string; program?: string; path?: string }
 const { lang, title, program, path = '' } = Astro.props;
 const ar = lang === 'ar';
@@ -16,10 +17,7 @@ const prog = program ? getProgram(program) : null;
 const first = String(title).split(/\s+[|—–]\s+/)[0] || '';
 const pageName = first.includes(site.name.en) || first.includes(site.name.ar) ? '' : first;
 const about = prog ? (prog[lang] || prog.en).title : (path === '/' ? '' : pageName);
-const text = about
-  ? (ar ? `أهلًا صنعة أكاديمي! عندي سؤال عن: ${about}` : `Hi San3a Academy! I have a question about: ${about}`)
-  : (ar ? 'أهلًا صنعة أكاديمي! عندي سؤال.' : 'Hi San3a Academy! I have a question.');
-const href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+const href = waHref(lang, about);
 const label = ar ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp';
 const hours = site.whatsappHours ? site.whatsappHours[lang] : '';
 ---

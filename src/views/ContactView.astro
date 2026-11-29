@@ -8,6 +8,7 @@ import { s } from '../i18n/ui.js';
 import { seo } from '../lib/seo.js';
 import { bidiHtml } from '../lib/bidi.js';
 import { site } from '../data/site.js';
+import { waHref } from '../lib/wa.js';
 import { programsFor } from '../lib/content.js';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
@@ -41,6 +42,15 @@ const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name:
 
   <section class="section">
     <div class="container ct-channels">
+      {site.whatsapp && (
+        <div class="card card-pad ct-card ct-card--wa">
+          <span class="ct-wa-ico" aria-hidden="true"><Icon name="whatsapp" /></span>
+          <h2 class="h-sm mt-2">WhatsApp</h2>
+          <p class="ct-sub">{ar ? 'أسرع طريقة لأسئلتك عن البرامج والمواعيد والأسعار.' : 'The quickest way to ask about programs, dates and fees.'}</p>
+          <p class="ct-wa-num"><span class="ltr" dir="ltr">{site.whatsappDisplay}</span>{site.whatsappHours && <small>{site.whatsappHours[lang]}</small>}</p>
+          <a class="btn btn-wa btn-lg mt-2" href={waHref(lang)} target="_blank" rel="noopener" data-track="contact_whatsapp"><Icon name="whatsapp" />{ar ? 'كلّمنا على واتساب' : 'Chat on WhatsApp'}<span class="sr-only"> ({L.new_tab})</span></a>
+        </div>
+      )}
       <div class="card card-pad ct-card">
         <Icon name="mail" diamond style="width:48px;height:48px" />
         <h2 class="h-sm mt-2">{L.email_us}</h2>
@@ -49,7 +59,6 @@ const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name:
           <a class="ltr" href={generalMail} data-track="contact_email">{site.email}</a>
           <CopyText text={site.email} lang={lang} track="contact_copy_email" />
         </div>
-        {site.whatsapp && <a class="btn btn-primary mt-2" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" data-track="contact_whatsapp"><Icon name="whatsapp" style="width:18px;height:18px" />WhatsApp<span class="sr-only"> ({L.new_tab})</span></a>}
       </div>
       <div class="card card-pad ct-card">
         <Icon name="pin" diamond style="width:48px;height:48px" />
@@ -91,7 +100,13 @@ const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name:
 </Base>
 
 <style>
-  .ct-channels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .ct-channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+  .ct-wa-ico { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #17A24A; color: #fff; }
+  .ct-wa-ico :global(svg) { width: 26px; height: 26px; }
+  .ct-wa-num { margin: 4px 0 0; display: grid; gap: 2px; }
+  .ct-wa-num .ltr { font-weight: 800; font-size: 1.2rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+  :global(html[dir="rtl"]) .ct-wa-num .ltr { text-align: right; }
+  .ct-wa-num small { color: var(--ink-3); font-size: .9rem; }
   .ct-card { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
   .ct-card h2 { margin-bottom: 0; }
   .ct-sub { margin: 0; color: var(--ink-3); font-size: .94rem; line-height: 1.55; }

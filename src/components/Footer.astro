@@ -4,6 +4,7 @@ import Img from './Img.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
+import { waHref } from '../lib/wa.js';
 import { navTitle, footerPrograms } from '../lib/nav.js';
 
 interface Props { lang: 'en' | 'ar' }
@@ -49,6 +50,9 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
       <p>{L.footer_tag}</p>
       <p class="fs-meta" style="color:var(--on-dark-3)">{L.part_of}</p>
       <div class="socials">
+        {site.whatsapp && (
+          <a class="socials-wa" href={waHref(lang)} rel="noopener" target="_blank" data-track="footer_whatsapp" aria-label={`${lang === 'ar' ? 'كلّمنا على واتساب' : 'Chat with us on WhatsApp'}${newTab}`}><Icon name="whatsapp" /><span aria-hidden="true">WhatsApp</span></a>
+        )}
         {socials.map(([k, v]) => (
           <a href={v} rel="noopener" target="_blank" aria-label={`${lang === 'ar' ? `${site.name.ar} على` : `${site.name.en} on`} ${socialName[k] || k}${newTab}`}><Icon name={k} /></a>
         ))}
@@ -86,7 +90,6 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
       <ul>
         <li><a href={`mailto:${site.email}`} class="ltr">{site.email}</a></li>
         {site.phone && <li><a href={`tel:${site.phone.replace(/[^+\d]/g, '')}`} class="ltr" dir="ltr">{site.phone}</a></li>}
-        {site.whatsapp && <li><a href={`https://wa.me/${site.whatsapp}`} rel="noopener" target="_blank">WhatsApp<span class="sr-only">{newTab}</span></a></li>}
         <li><a href={site.mapUrl} rel="noopener" target="_blank"><span class="sr-only">{L.map_prefix} </span>{site.address[lang]}<span class="sr-only">{newTab}</span></a></li>
         <li><a href={lp(lang, '/contact/')}>{L.nav_contact}</a></li>
       </ul>
