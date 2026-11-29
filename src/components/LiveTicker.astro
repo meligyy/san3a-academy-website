@@ -1,11 +1,18 @@
 ---
+// Home/catalog ticker: applications across all bootcamps. Rendered from the build-time snapshot
+// (src/lib/live.js) so it's there at first paint; live.js refreshes it in place.
 import { s } from '../i18n/ui.js';
+import { liveNow, liveOk, liveNum, liveTagText } from '../lib/live.js';
 interface Props { lang: 'en' | 'ar'; dark?: boolean }
 const { lang, dark = false } = Astro.props;
 const L = s(lang);
+const live = liveNow();
+const T = (live && live.totals) || {};
+const show = liveOk(T.d30);
+const week = show && liveOk(T.d7);
 ---
-<div class={`live-ticker ${dark ? 'on-dark' : ''}`} data-live-ticker hidden aria-live="polite">
-  <span class="live-tag"><span class="live-dot" aria-hidden="true"></span>{L.live}</span>
-  <span><b data-v="d30"></b> <span class="lt-full">{L.live_ticker}</span><span class="lt-short">{L.live_ticker_short}</span></span>
-  <span class="muted" data-wrap="d7">· <b data-v="d7"></b> {L.live_ticker_week}</span>
+<div class:list={['live-ticker', dark && 'on-dark', live && !live.fresh && 'is-stale']} data-live-ticker hidden={!show} aria-live="polite">
+  <span class="live-tag" data-live-label={L.live}><span class="live-dot" aria-hidden="true"></span>{liveTagText(live, lang, L.live)}</span>
+  <span><b data-v="d30">{show ? liveNum(T.d30, lang) : ''}</b> <span class="lt-full">{L.live_ticker}</span><span class="lt-short">{L.live_ticker_short}</span></span>
+  <span class="muted" data-wrap="d7" hidden={!week}>· <b data-v="d7">{week ? liveNum(T.d7, lang) : ''}</b> {L.live_ticker_week}</span>
 </div>

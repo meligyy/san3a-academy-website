@@ -96,7 +96,10 @@
   window.San3aCount = {
     // Roll el from the number it shows now (or 0 the first time) to v; fmt formats integers.
     to: function (el, v, fmt) {
-      var from = typeof el._val === 'number' ? el._val : 0;
+      // numbers already rendered at build time (live widgets) start from what they show, so an
+      // unchanged value doesn't roll from 0 and the line doesn't reflow
+      var shown = typeof el._val !== 'number' && el.textContent.trim() ? parseNum(el.textContent.trim()) : null;
+      var from = typeof el._val === 'number' ? el._val : (shown ? shown.v : 0);
       el._val = v;
       var p = { v: v, fmt: fmt || function (n) { return String(n); } };
       if (reduceMotion || from === v) { el.textContent = p.fmt(v); return; }

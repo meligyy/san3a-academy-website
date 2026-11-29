@@ -1,10 +1,15 @@
 ---
+// Small "N signed up" badge, rendered from the build-time snapshot; live.js refreshes it in place.
 import { s } from '../i18n/ui.js';
+import { liveNow, liveOk, liveNum } from '../lib/live.js';
 interface Props { slug: string; lang: 'en' | 'ar'; field?: 'd30' | 'd7' }
 const { slug, lang, field = 'd30' } = Astro.props;
 const L = s(lang);
+const live = liveNow();
+const v = live && (live.products[slug] || {})[field];
+const show = liveOk(v);
 ---
-<span class="live-badge" data-live-badge data-live-key={slug} data-f={field} hidden>
+<span class="live-badge" data-live-badge data-live-key={slug} data-f={field} hidden={!show}>
   <span class="live-dot" aria-hidden="true"></span>
-  <span><b data-v></b> {field === 'd7' ? L.live_week : L.live_month}</span>
+  <span><b data-v>{show ? liveNum(v, lang) : ''}</b> {field === 'd7' ? L.live_week : L.live_month}</span>
 </span>

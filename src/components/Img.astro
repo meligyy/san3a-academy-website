@@ -1,0 +1,28 @@
+---
+// A photo or logo with responsive WebP copies (scripts/images.mjs) and the original JPG/PNG as the
+// fallback, inside <picture class="pic"> (display: contents, so layout and selectors on the <img>
+// keep working). `deferred` leaves the image unloaded (data-src / data-srcset) until site.js swaps
+// it in, for carousel slides that are hidden at first.
+import { imgInfo } from '../lib/images.js';
+interface Props {
+  src: string; alt?: string; sizes?: string; class?: string; style?: string;
+  loading?: 'lazy' | 'eager'; fetchpriority?: 'high' | 'low' | 'auto'; decoding?: 'async' | 'sync' | 'auto';
+  width?: number | string; height?: number | string; deferred?: boolean; [key: string]: any;
+}
+const { src, alt = '', sizes = '100vw', width, height, deferred = false, ...rest } = Astro.props;
+const i = imgInfo(src);
+const w = width ?? i.w, h = height ?? i.h;
+const BLANK = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+---
+{i.webp ? (
+  <picture class="pic">
+    {deferred
+      ? <source type="image/webp" data-srcset={i.webp} sizes={sizes} />
+      : <source type="image/webp" srcset={i.webp} sizes={sizes} />}
+    {deferred
+      ? <img src={BLANK} data-src={i.src} alt={alt} width={w} height={h} {...rest} />
+      : <img src={i.src} alt={alt} width={w} height={h} {...rest} />}
+  </picture>
+) : deferred
+  ? <img src={BLANK} data-src={i.src} alt={alt} width={w} height={h} {...rest} />
+  : <img src={i.src} alt={alt} width={w} height={h} {...rest} />}

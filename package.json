@@ -6,12 +6,14 @@
   "description": "San3a Academy public website — multi-page, bilingual (EN/AR), built with Astro and deployed to GitHub Pages by GitHub Actions.",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/images.mjs && astro build",
+    "images": "node scripts/images.mjs",
     "preview": "astro preview",
     "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
-    "astro": "5.13.5"
+    "astro": "5.13.5",
+    "sharp": "0.33.5"
   },
   "engines": {
     "node": ">=20"

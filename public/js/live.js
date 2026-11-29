@@ -59,7 +59,7 @@
     var P = usable ? (data.products || {}) : {};
     d.querySelectorAll('.live-tag').forEach(function (tag) {
       var txt = tag.lastChild; if (!txt || txt.nodeType !== 3) return;
-      if (!tag.dataset.liveLabel) tag.dataset.liveLabel = txt.textContent;
+      if (!tag.dataset.liveLabel) tag.dataset.liveLabel = txt.textContent; // pages render data-live-label
       txt.textContent = fresh ? tag.dataset.liveLabel : (C.updatedLabel || 'Updated') + ' ' + day(data.generatedAt);
     });
     d.querySelectorAll('[data-live-strip],[data-live-ticker],[data-live-badge]').forEach(function (el) { el.classList.toggle('is-stale', !fresh); });
@@ -78,7 +78,7 @@
       setField('govs', p.governorates30);
       var gEl = strip.querySelector('[data-f="govs"]'), gLab = gEl && gEl.querySelector('[data-l]');
       if (gLab && gEl.dataset.few && typeof p.governorates30 === 'number') {
-        if (!gLab.dataset.other) gLab.dataset.other = gLab.textContent;
+        if (!gLab.dataset.other) gLab.dataset.other = gLab.textContent; // pages render data-other
         gLab.textContent = plural(p.governorates30) === 'few' ? gEl.dataset.few : gLab.dataset.other;
       }
       var sp = strip.querySelector('[data-f="spark"]');

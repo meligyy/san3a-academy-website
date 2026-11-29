@@ -1,18 +1,30 @@
 ---
-// Live stats for a commercial product. Values come from the public Live API (aggregates only);
-// each item stays hidden until it has data, and the whole strip stays hidden if nothing loads.
+// Live stats for a commercial product (aggregates only). Rendered from the build-time snapshot
+// (src/lib/live.js) so the strip is in place at first paint; live.js refreshes it in place. Each
+// item is hidden without data, and the whole strip is hidden if there's nothing to show.
 import { s } from '../i18n/ui.js';
+import { liveNow, liveOk, liveNum, liveDay, liveTagText, sparkSvg } from '../lib/live.js';
 interface Props { slug: string; lang: 'en' | 'ar'; dark?: boolean; nextRound?: any; compact?: boolean }
 const { slug, lang, dark = false, nextRound, compact = false } = Astro.props;
 const L = s(lang);
+const live = liveNow();
+const p = (live && live.products[slug]) || {};
+const d7 = liveOk(p.d7), d30 = !compact && liveOk(p.d30);
+const govs = !compact && liveOk(p.governorates30);
+const govLabel = govs && new Intl.PluralRules(lang).select(p.governorates30) === 'few' && L.live_govs_few ? L.live_govs_few : L.live_govs;
+const spark = !compact && liveOk(p.d30) ? sparkSvg(p.daily) : '';
+const nr = p.nextRound || nextRound || null;
+const st = nr && nr.start && Date.parse(nr.start) > Date.now() - 864e5 ? nr.status : null;
+const full = st === 'full' || st === 'waitlist', few = st === 'few';
+const any = d7 || d30 || govs || !!spark || full || few;
 ---
-<div class={`live-strip ${dark ? 'on-dark' : ''}`} data-live-strip data-live-key={slug} data-next={nextRound ? JSON.stringify(nextRound) : undefined} hidden aria-live="polite">
-  <span class="live-tag"><span class="live-dot" aria-hidden="true"></span>{L.live}</span>
-  <span class="li" data-f="d7" hidden><b data-v></b> {L.live_week}</span>
-  {!compact && <span class="li" data-f="d30" hidden><b data-v></b> {L.live_month}</span>}
-  {!compact && <svg class="spark" data-f="spark" viewBox="0 0 96 28" preserveAspectRatio="none" hidden aria-hidden="true"></svg>}
+<div class:list={['live-strip', dark && 'on-dark', live && !live.fresh && 'is-stale']} data-live-strip data-live-key={slug} data-next={nextRound ? JSON.stringify(nextRound) : undefined} hidden={!any} aria-live="polite">
+  <span class="live-tag" data-live-label={L.live}><span class="live-dot" aria-hidden="true"></span>{liveTagText(live, lang, L.live)}</span>
+  <span class="li" data-f="d7" hidden={!d7}><b data-v>{d7 ? liveNum(p.d7, lang) : ''}</b> {L.live_week}</span>
+  {!compact && <span class="li" data-f="d30" hidden={!d30}><b data-v>{d30 ? liveNum(p.d30, lang) : ''}</b> {L.live_month}</span>}
+  {!compact && <svg class="spark" data-f="spark" viewBox="0 0 96 28" preserveAspectRatio="none" hidden={!spark} aria-hidden="true" style={spark ? 'color:var(--red)' : undefined} set:html={spark}></svg>}
   <span class="li" data-f="last" hidden>{L.live_last} <b data-v></b></span>
-  {!compact && <span class="li" data-f="govs" data-few={L.live_govs_few} hidden><b data-v></b> <span data-l>{L.live_govs}</span></span>}
-  <span class="li seats" data-f="seats" hidden>{L.live_next} <b data-v-date></b> · {L.live_few}</span>
-  <span class="li seats" data-f="full" hidden><b>{L.live_full}</b></span>
+  {!compact && <span class="li" data-f="govs" data-few={L.live_govs_few} hidden={!govs}><b data-v>{govs ? liveNum(p.governorates30, lang) : ''}</b> <span data-l data-other={L.live_govs}>{govs ? govLabel : L.live_govs}</span></span>}
+  <span class="li seats" data-f="seats" hidden={!few}>{L.live_next} <b data-v-date>{few ? liveDay(nr.start, lang) : ''}</b> · {L.live_few}</span>
+  <span class="li seats" data-f="full" hidden={!full}><b>{L.live_full}</b></span>
 </div>

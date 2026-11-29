@@ -49,6 +49,13 @@ jobs:
             echo "::warning::Live API unavailable — keeping the committed snapshot."
           fi
 
+      - name: Restore responsive image cache (WebP copies made by scripts/images.mjs)
+        uses: actions/cache@v4
+        with:
+          path: public/images/_w
+          key: images-${{ hashFiles('scripts/images.mjs', 'public/images/**/*.jpg', 'public/images/**/*.jpeg', 'public/images/**/*.png') }}
+          restore-keys: images-
+
       - name: Build
         shell: bash # -eo pipefail: a failed build must fail this step even though it is piped through tee
         env:
