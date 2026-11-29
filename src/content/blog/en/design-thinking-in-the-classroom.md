@@ -6,7 +6,7 @@ date: "2026-11-07"
 updated: "2026-11-26"
 category: "educators"
 cover: "/images/blog/design-thinking-in-the-classroom.jpg"
-coverAlt: "A group of women laughing and smiling together in the audience of an auditorium with rows of red seats"
+coverAlt: "Teachers write their ideas on printed design thinking activity cards during an outdoor reflection session on the grass"
 keywords: ["design thinking for teachers", "design thinking in the classroom", "design thinking classroom activities", "teacher training Egypt", "design thinking lesson plan", "design thinking assessment", "STEAM teacher training", "project-based learning for teachers"]
 author: "San3a Academy Education Team"
 program: "design-thinking-bootcamp"

@@ -6,7 +6,7 @@ date: "2026-11-10"
 updated: "2026-11-26"
 category: "electronics"
 cover: "/images/blog/iot-project-ideas-beginners.jpg"
-coverAlt: "A learner-built smart greenhouse: a laser-cut plywood mini greenhouse with a potted plant, joined to a wooden control box with a small display and indicator LEDs"
+coverAlt: "A learner builds an IoT sensor circuit with an ESP32 board on a breadboard while writing block-based code in MicroBlocks on a laptop, with her handwritten project notes beside her"
 keywords: ["IoT project ideas", "Internet of Things projects for beginners", "IoT course Cairo", "ESP32 projects for beginners", "smart home projects", "IoT bootcamp Egypt"]
 author: "San3a Academy Education Team"
 program: "iot-explorers-bootcamp"

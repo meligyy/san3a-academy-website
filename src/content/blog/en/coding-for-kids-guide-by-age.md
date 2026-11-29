@@ -6,7 +6,7 @@ date: "2026-11-14"
 updated: "2026-11-28"
 category: "kids"
 cover: "/images/blog/coding-for-kids-guide-by-age.jpg"
-coverAlt: "A boy holds crocodile-clip wires connected to a Makey Makey-style board to play an on-screen piano on a laptop, while a facilitator stands behind him at a table of laptops and jumper wires"
+coverAlt: "A boy writes block-based code on a laptop to control the small robot car he built, its yellow wheels, motors and wires on the table in front of him"
 keywords: ["coding for kids by age", "coding for kids", "Scratch for kids", "kids programming classes Cairo", "robotics for kids Egypt", "micro:bit for kids", "unplugged coding activities"]
 author: "San3a Academy Education Team"
 program: "learning-studios"

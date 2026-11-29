@@ -6,7 +6,7 @@ date: "2026-10-20"
 updated: "2026-11-28"
 category: "fabrication"
 cover: "/images/blog/3d-printing-vs-laser-cutting.jpg"
-coverAlt: "A learner holds up a laser-cut device enclosure with an LCD screen and explains his project in a makerspace workshop as a classmate listens"
+coverAlt: "Plywood box parts freshly cut on the bed of a laser cutter, with the machine's control panel on the right"
 keywords: ["3D printing vs laser cutting", "digital fabrication", "rapid prototyping Egypt", "laser cutting vs 3D printing", "3D printing for beginners", "laser cutting materials", "makerspace Cairo"]
 author: "San3a Academy Education Team"
 program: "cad-digital-fabrication"

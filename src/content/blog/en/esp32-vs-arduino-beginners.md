@@ -6,7 +6,7 @@ date: "2026-11-18"
 updated: "2026-11-26"
 category: "electronics"
 cover: "/images/blog/esp32-vs-arduino-beginners.jpg"
-coverAlt: "A young maker in safety glasses holds a yellow DC gear motor and wheel next to a laptop showing block-based code, with more motors and jumper wires on the workbench"
+coverAlt: "Learners at a white workbench wire a microcontroller board and sensor modules on a breadboard, surrounded by colourful jumper wires and a box of electronic components, while one types on a laptop"
 keywords: ["ESP32 vs Arduino", "ESP32 for beginners", "best microcontroller for beginners", "ESP32 course Egypt", "Arduino Uno vs ESP32", "Arduino course Egypt", "IoT for beginners"]
 author: "San3a Academy Education Team"
 program: "esp32-for-beginners"

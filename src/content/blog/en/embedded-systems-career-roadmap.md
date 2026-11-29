@@ -6,7 +6,7 @@ date: "2026-09-29"
 updated: "2026-11-28"
 category: "careers"
 cover: "/images/blog/embedded-systems-career-roadmap.jpg"
-coverAlt: "Embedded systems roadmap illustration: a rising line of white diamond-shaped milestones ending in an upward arrow, set on dark-to-red vertical stripes in San3a Academy's brand colours"
+coverAlt: "A young engineer wires a small sensor module beside a laptop showing project instructions, with a microcontroller board and breadboard on the desk"
 keywords: ["embedded systems roadmap", "embedded systems career Egypt", "learn microcontrollers", "embedded C programming", "embedded systems engineer jobs", "RTOS for beginners", "ESP32 projects"]
 author: "San3a Academy Education Team"
 program: "esp32-for-beginners"

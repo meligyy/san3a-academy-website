@@ -6,7 +6,7 @@ date: "2026-11-24"
 updated: "2026-11-26"
 category: "careers"
 cover: "/images/blog/what-is-a-maker-diploma.jpg"
-coverAlt: "Maker Diploma learners gathered around a laser-cut prototype wired to an ESP32 board on a workbench at Fab Lab Egypt in Maadi, Cairo"
+coverAlt: "A Maker Diploma learner in a white hijab and gloves presents her laser-cut automatic sewing machine prototype, next to a laptop playing her project video, at an outdoor graduation exhibition"
 keywords: ["maker diploma Egypt", "maker diploma", "digital fabrication diploma", "prototyping course Cairo", "hands-on engineering program", "San3a Academy Maker Diploma"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"

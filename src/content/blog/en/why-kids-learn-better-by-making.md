@@ -6,7 +6,7 @@ date: "2026-11-21"
 updated: "2026-11-28"
 category: "kids"
 cover: "/images/blog/why-kids-learn-better-by-making.jpg"
-coverAlt: "Children learning hands-on with small electronic parts at a makerspace workbench, with laptops in front of them and shelves of parts boxes behind"
+coverAlt: "Children, teens and parents wire LEDs onto wooden boards side by side at a long purple workshop table"
 keywords: ["STEAM education for kids", "learning by making", "project-based learning kids Cairo", "constructionism for parents", "STEAM activities at home", "hands-on learning for children", "kids maker classes Maadi"]
 author: "San3a Academy Education Team"
 program: "learning-studios"

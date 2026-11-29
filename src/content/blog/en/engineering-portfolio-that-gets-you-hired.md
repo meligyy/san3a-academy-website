@@ -6,7 +6,7 @@ date: "2026-10-06"
 updated: "2026-11-28"
 category: "careers"
 cover: "/images/blog/engineering-portfolio-that-gets-you-hired.jpg"
-coverAlt: "Eight makers smiling in a classroom as they hold up the prototypes they built, including laser-cut wooden enclosures and wired electronics"
+coverAlt: "Colourful laser-cut prototypes lined up on a wooden table, including a smart recycling bin for organic and non-organic waste and button-operated educational game boxes"
 keywords: ["engineering portfolio", "hardware portfolio", "maker portfolio", "portfolio for fresh graduates", "engineering projects for CV", "GitHub portfolio for engineers", "capstone project portfolio"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"

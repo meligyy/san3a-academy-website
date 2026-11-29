@@ -6,7 +6,7 @@ date: "2026-09-22"
 updated: "2026-11-28"
 category: "fabrication"
 cover: "/images/blog/from-3d-print-to-jewelry.jpg"
-coverAlt: "A jewelry maker at Fab Lab Egypt in Maadi holding a 3D-printed resin ring model beside a freshly polished cast metal ring, with pencil sketches and a laptop showing the ring in CAD on the workbench"
+coverAlt: "A smiling learner holds up her hand to show the spiral brass and copper wire rings she made at a jewelry-making workshop"
 keywords: ["3D printed jewelry", "jewelry design CAD", "lost wax casting 3D printing", "jewelry workshop Cairo", "castable resin", "digital fabrication jewelry", "jewelry making Egypt"]
 author: "San3a Academy Education Team"
 program: "3d-print-to-jewelry"

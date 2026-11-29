@@ -6,7 +6,7 @@ date: "2026-10-23"
 updated: "2026-11-28"
 category: "community"
 cover: "/images/blog/girls-in-stem-egypt.jpg"
-coverAlt: "A team of teenage girls testing an Arduino-powered prototype in a laser-cut wooden enclosure at a Girls Make maker hub, with a 3D printer working in the background"
+coverAlt: "A group of smiling teenage girls give thumbs-up and peace signs in a computer lab decorated with festive bunting"
 keywords: ["girls in STEM Egypt", "women in engineering Egypt", "STEM programs for girls", "Girls Make Egypt", "free STEM program for girls Egypt", "STEM for teenage girls", "girls coding and making Egypt"]
 author: "San3a Academy Education Team"
 program: "girls-make"

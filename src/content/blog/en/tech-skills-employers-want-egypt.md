@@ -6,7 +6,7 @@ date: "2026-10-13"
 updated: "2026-11-26"
 category: "careers"
 cover: "/images/blog/tech-skills-employers-want-egypt.jpg"
-coverAlt: "Two smiling young women try out a blue prototype box fitted with push buttons and a small display at an outdoor maker project exhibition"
+coverAlt: "Two young women focus on testing a laser-cut wooden prototype as a visitor looks on at an outdoor maker project exhibition in a leafy courtyard"
 keywords: ["in-demand tech skills Egypt", "employability skills", "engineering jobs Egypt", "upskilling courses Cairo", "hands-on tech skills", "prototyping skills", "IoT skills for jobs"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"

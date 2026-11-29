@@ -6,7 +6,7 @@ date: "2026-10-30"
 updated: "2026-11-28"
 category: "educators"
 cover: "/images/blog/school-makerspace-on-a-budget.jpg"
-coverAlt: "Two smiling educators stand beside three boys who proudly hold up paper game boards wired with alligator clips to small circuit boards during a hands-on electronics activity"
+coverAlt: "A smiling educator helps a boy build a project from a cardboard box in a simple makerspace, with hand tools hanging on the wall behind them"
 keywords: ["school makerspace", "makerspace on a budget", "STEM lab for schools Egypt", "how to start a makerspace", "makerspace starter kit", "makerspace safety rules", "teacher training for makerspaces"]
 author: "San3a Academy Education Team"
 program: "edumakers"

@@ -6,7 +6,7 @@ date: "2026-10-27"
 updated: "2026-11-26"
 category: "fabrication"
 cover: "/images/blog/cad-for-beginners-sketch-to-laser-cut.jpg"
-coverAlt: "A laser-cut wooden model town with houses, trees and a windmill, set in a cardboard tray and wired to a micro:bit board with crocodile clips"
+coverAlt: "A maker fits blue servo motors into a laser-cut plywood enclosure wired to a microcontroller board and an LCD screen on a workshop table"
 keywords: ["CAD for beginners", "learn 3D design", "laser cutting design", "CAD course Cairo", "2D vs 3D CAD", "laser cutting kerf", "free CAD software for beginners"]
 author: "San3a Academy Education Team"
 program: "cad-digital-fabrication"

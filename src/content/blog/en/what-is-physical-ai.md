@@ -6,7 +6,7 @@ date: "2026-11-03"
 updated: "2026-11-26"
 category: "ai"
 cover: "/images/blog/what-is-physical-ai.jpg"
-coverAlt: "Physical AI illustration: a white microchip whose signal line rises into an upward arrow, set on dark-to-red vertical stripes in San3a Academy's brand colours"
+coverAlt: "An instructor explains the machine learning cycle beside a screen showing a robot and the Sense step, during a Physical AI session"
 keywords: ["physical AI", "what is physical AI", "embodied AI", "AI robotics course Egypt", "AI on microcontrollers", "TinyML for beginners", "edge AI"]
 author: "San3a Academy Education Team"
 program: "physical-ai-bootcamp"
