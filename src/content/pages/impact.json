@@ -1,18 +1,183 @@
 {
   "hero": {
-    "eyebrow": { "en": "Our impact", "ar": "أثرنا" },
-    "title": { "en": "Proof from our own programs", "ar": "الدليل من برامجنا" },
-    "lead": { "en": "We lead with what learners built and where they went next: real numbers, real stories, and 100+ job opportunities created for our learners and alumni.", "ar": "بنبدأ باللي المتعلمين بنوه والمكان اللي راحوا له بعدها: أرقام حقيقية، وقصص حقيقية، وأكتر من ١٠٠ فرصة عمل اتخلقت لمتعلمينا وخريجينا." }
+    "eyebrow": {
+      "en": "Our impact",
+      "ar": "أثرنا"
+    },
+    "title": {
+      "en": "Proof from our own programs",
+      "ar": "الدليل من برامجنا"
+    },
+    "lead": {
+      "en": "We lead with what learners built and where they went next: real numbers, real stories, and 100+ job opportunities created for our learners and alumni.",
+      "ar": "بنبدأ باللي المتعلمين بنوه والمكان اللي راحوا له بعدها: أرقام حقيقية، وقصص حقيقية، وأكتر من ١٠٠ فرصة عمل اتخلقت لمتعلمينا وخريجينا."
+    }
   },
   "programs": [
-    { "slug": "maker-diploma", "title": { "en": "Maker Diploma", "ar": "دبلومة الميكر" }, "line": { "en": "509 graduates out of 628 participants since 2015 · 44% women", "ar": "٥٠٩ خريج من ٦٢٨ مشارك منذ ٢٠١٥ · ٤٤٪ سيدات" },
-      "stats": [ { "n": "91%", "en": "gained new technical skills", "ar": "اكتسبوا مهارات تقنية جديدة" }, { "n": "87%", "en": "developed a maker mindset", "ar": "اكتسبوا عقلية الصانع" }, { "n": "42%", "en": "found a better job", "ar": "لقوا شغل أفضل" }, { "n": "51%", "en": "became active in the maker ecosystem", "ar": "بقوا فاعلين في مجتمع التصنيع" }, { "n": "14%", "en": "shifted career", "ar": "غيّروا مسارهم المهني" }, { "n": "13%", "en": "started a business or personal project", "ar": "بدأوا مشروع أو بيزنس خاص" } ] },
-    { "slug": "girls-make", "title": { "en": "Girls Make", "ar": "Girls Make" }, "line": { "en": "289 graduates out of 300 participants (2022–2025) in seven cities · 96% completion", "ar": "٢٨٩ خريجة من ٣٠٠ مشاركة (٢٠٢٢–٢٠٢٥) في ٧ مدن · نسبة إتمام ٩٦٪" },
-      "stats": [ { "n": "89%", "en": "more confident with CAD and 3D printing", "ar": "بقوا أكثر ثقة في الـCAD والطباعة ثلاثية الأبعاد" }, { "n": "90%", "en": "built teamwork and communication skills", "ar": "طوّروا مهارات العمل الجماعي والتواصل" }, { "n": "70%", "en": "more interested in STEM careers", "ar": "زاد اهتمامهم بمجالات STEM" }, { "n": "927", "en": "applications for the 2026 round", "ar": "طلب تقديم لدورة ٢٠٢٦" } ] },
-    { "slug": "edumakers", "title": { "en": "EduMakers", "ar": "EduMakers" }, "line": { "en": "First cohort of educators from Cairo and Aswan, 2026", "ar": "أول دفعة مدرسين من القاهرة وأسوان، ٢٠٢٦" },
-      "stats": [ { "n": "51", "en": "educators trained", "ar": "مدرس ومدرسة اتدرّبوا" }, { "n": "166+", "en": "learning hours", "ar": "ساعة تعلّم" }, { "n": "32", "en": "interactive labs", "ar": "معمل تفاعلي" }, { "n": "130+", "en": "classroom experiments", "ar": "تجربة في الفصول" } ] },
-    { "slug": "community", "title": { "en": "Community programs", "ar": "برامج مجتمعية" }, "line": { "en": "Manshiyat Nasser, Cairo — youth and kids innovation programs", "ar": "منشية ناصر، القاهرة — برامج ابتكار للشباب والأطفال" },
-      "stats": [ { "n": "500+", "en": "youth and kids reached in Manshiyat Nasser", "ar": "شاب وطفل في المنشية" }, { "n": "230+", "en": "children in the summer 2026 Youth Innovation Program", "ar": "طفل في برنامج ابتكار الشباب صيف ٢٠٢٦" }, { "n": "6", "en": "local instructors trained in Manshiyat Nasser", "ar": "مدربين محليين اتدرّبوا في منشية ناصر" } ] }
+    {
+      "slug": "maker-diploma",
+      "title": {
+        "en": "Maker Diploma",
+        "ar": "دبلومة الميكر"
+      },
+      "eyebrow": {
+        "en": "Youth · since {{makerDiplomaSince}}",
+        "ar": "شباب · من {{makerDiplomaSince}}"
+      },
+      "line": {
+        "en": "{{makerDiploma}} graduates out of 628 participants since {{makerDiplomaSince}}, and 44% of them are women.",
+        "ar": "{{makerDiploma}} خريج من ٦٢٨ مشارك من {{makerDiplomaSince}}، و٤٤٪ منهم سيدات."
+      },
+      "stats": [
+        {
+          "n": "91%",
+          "en": "gained new technical skills",
+          "ar": "اكتسبوا مهارات تقنية جديدة"
+        },
+        {
+          "n": "87%",
+          "en": "developed a maker mindset",
+          "ar": "اكتسبوا عقلية الصانع"
+        },
+        {
+          "n": "42%",
+          "en": "found a better job",
+          "ar": "لقوا شغل أفضل"
+        },
+        {
+          "n": "51%",
+          "en": "became active in the maker ecosystem",
+          "ar": "بقوا فاعلين في مجتمع التصنيع"
+        },
+        {
+          "n": "14%",
+          "en": "shifted career",
+          "ar": "غيّروا مسارهم المهني"
+        },
+        {
+          "n": "13%",
+          "en": "started a business or personal project",
+          "ar": "بدأوا مشروع أو بيزنس خاص"
+        }
+      ],
+      "method": {
+        "en": "Percentages: Maker Diploma graduate survey, as reported in the San3a Academy Profile (July 2026).",
+        "ar": "النسب: استبيان خريجي دبلومة الميكر، كما ورد في ملف صنعة أكاديمي (يوليو ٢٠٢٦)."
+      }
+    },
+    {
+      "slug": "girls-make",
+      "title": {
+        "en": "Girls Make",
+        "ar": "Girls Make"
+      },
+      "eyebrow": {
+        "en": "Girls · {{girlsMakePeriod}}",
+        "ar": "بنات · {{girlsMakePeriod}}"
+      },
+      "line": {
+        "en": "{{girlsMake}} graduates in 7 governorates, {{girlsMakePeriod}}. In 2026, 83 of the 84 girls completed the program.",
+        "ar": "{{girlsMake}} خريجة في ٧ محافظات ({{girlsMakePeriod}}). وفي ٢٠٢٦ أكملت ٨٣ بنت من ٨٤ البرنامج."
+      },
+      "stats": [
+        {
+          "n": "89%",
+          "en": "more confident with CAD and 3D printing",
+          "ar": "بقوا أكثر ثقة في الـCAD والطباعة ثلاثية الأبعاد"
+        },
+        {
+          "n": "90%",
+          "en": "built teamwork and communication skills",
+          "ar": "طوّروا مهارات العمل الجماعي والتواصل"
+        },
+        {
+          "n": "70%",
+          "en": "more interested in STEM careers",
+          "ar": "زاد اهتمامهم بمجالات STEM"
+        },
+        {
+          "n": "927",
+          "en": "applications for the 2026 round",
+          "ar": "طلب تقديم لدورة ٢٠٢٦"
+        }
+      ],
+      "method": {
+        "en": "Percentages: Girls Make participant survey, reported July 2026.",
+        "ar": "النسب: استبيان المشاركات في Girls Make، يوليو ٢٠٢٦."
+      }
+    },
+    {
+      "slug": "edumakers",
+      "title": {
+        "en": "EduMakers",
+        "ar": "EduMakers"
+      },
+      "eyebrow": {
+        "en": "Educators · Cairo & Aswan",
+        "ar": "مدرسين · القاهرة وأسوان"
+      },
+      "line": {
+        "en": "The first cohort of educators from Cairo and Aswan, 2026.",
+        "ar": "أول دفعة مدرسين من القاهرة وأسوان، ٢٠٢٦."
+      },
+      "stats": [
+        {
+          "n": "{{eduMakers}}",
+          "en": "educators trained",
+          "ar": "مدرس ومدرسة اتدرّبوا"
+        },
+        {
+          "n": "166+",
+          "en": "learning hours",
+          "ar": "ساعة تعلّم"
+        },
+        {
+          "n": "32",
+          "en": "interactive labs",
+          "ar": "معمل تفاعلي"
+        },
+        {
+          "n": "130+",
+          "en": "classroom experiments",
+          "ar": "تجربة في الفصول"
+        }
+      ]
+    },
+    {
+      "slug": "community",
+      "title": {
+        "en": "Community programs",
+        "ar": "برامج مجتمعية"
+      },
+      "eyebrow": {
+        "en": "Kids & youth · Manshiyat Nasser",
+        "ar": "أطفال وشباب · منشية ناصر"
+      },
+      "line": {
+        "en": "Youth and kids innovation programs in Manshiyat Nasser, Cairo.",
+        "ar": "برامج ابتكار للشباب والأطفال في منشية ناصر بالقاهرة."
+      },
+      "stats": [
+        {
+          "n": "500+",
+          "en": "youth and kids reached in Manshiyat Nasser",
+          "ar": "شاب وطفل في المنشية"
+        },
+        {
+          "n": "230+",
+          "en": "children in the summer 2026 Youth Innovation Program",
+          "ar": "طفل في برنامج ابتكار الشباب صيف ٢٠٢٦"
+        },
+        {
+          "n": "6",
+          "en": "local instructors trained in Manshiyat Nasser",
+          "ar": "مدربين محليين اتدرّبوا في منشية ناصر"
+        }
+      ]
+    }
   ],
-  "source": { "en": "Sources: San3a Academy Profile, July 2026; EduMakers cohort 1 announcements and Nur Tech progress report, 2026.", "ar": "المصادر: ملف صنعة أكاديمي، يوليو ٢٠٢٦؛ إعلانات الدفعة الأولى من EduMakers وتقرير متابعة نور تك، ٢٠٢٦." }
+  "source": {
+    "en": "Sources: San3a Academy Profile, July 2026; Girls Make graduation, September 2026; EduMakers cohort 1 announcements and Nur Tech progress report, 2026.",
+    "ar": "المصادر: ملف صنعة أكاديمي، يوليو ٢٠٢٦؛ تخرّج Girls Make، سبتمبر ٢٠٢٦؛ إعلانات الدفعة الأولى من EduMakers وتقرير متابعة نور تك، ٢٠٢٦."
+  }
 }

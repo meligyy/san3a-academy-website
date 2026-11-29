@@ -1,0 +1,40 @@
+---
+// "Copy" button for an email address or similar, for visitors whose mailto: links open nothing.
+// Announces the result to screen readers; falls back to execCommand where the Clipboard API is blocked.
+interface Props { text: string; lang: 'en' | 'ar'; track?: string; class?: string }
+const { text, lang, track, class: cls } = Astro.props;
+const ar = lang === 'ar';
+---
+<span class:list={['copy-text', cls]}>
+  <button type="button" class="btn btn-outline btn-sm" data-copy={text} data-copied={ar ? 'اتنسخ' : 'Copied'} data-track={track}>{ar ? 'انسخ' : 'Copy'}<span class="sr-only"> {text}</span></button>
+  <span class="sr-only" aria-live="polite" data-copy-live></span>
+</span>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.copy-text [data-copy]').forEach((btn) => {
+    const label = btn.innerHTML;
+    const live = btn.parentElement?.querySelector('[data-copy-live]');
+    const fallback = (value: string) => {
+      const ta = document.createElement('textarea');
+      ta.value = value; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch { ok = false; }
+      ta.remove();
+      return ok;
+    };
+    btn.addEventListener('click', async () => {
+      const value = btn.dataset.copy || '';
+      let ok = false;
+      try { await navigator.clipboard.writeText(value); ok = true; } catch { ok = fallback(value); }
+      if (!ok) return;
+      btn.textContent = btn.dataset.copied || '';
+      if (live) live.textContent = `${btn.dataset.copied}: ${value}`;
+      setTimeout(() => { btn.innerHTML = label; if (live) live.textContent = ''; }, 2200);
+    });
+  });
+</script>
+
+<style>
+  .copy-text { display: inline-flex; }
+  .copy-text .btn { min-height: 40px; }
+</style>

@@ -6,7 +6,7 @@
   "audience": "youth",
   "type": "bootcamp",
   "format": "inperson",
-  "status": "open",
+  "status": "rolling",
   "commercial": true,
   "liveKey": "iot-explorers-bootcamp",
   "image": "/images/photos/bc-iot-mentor-breadboard-wiring.jpg",
@@ -21,8 +21,9 @@
   ],
   "en": {
     "title": "IoT Explorers Bootcamp",
+    "h1Desc": "Hands-on Internet of Things bootcamp with ESP32 in Cairo",
     "short": "Build, connect, create: a 4-session, hands-on Internet of Things bootcamp — wire sensors to an ESP32, send their data to the cloud and build live dashboards.",
-    "seoTitle": "IoT Explorers Bootcamp — hands-on Internet of Things with ESP32 in Cairo",
+    "seoTitle": "IoT Explorers Bootcamp: ESP32 in Cairo | San3a Academy",
     "seoDescription": "Beginner IoT bootcamp in Maadi, Cairo: 4 hands-on sessions with ESP32, sensors, ThingSpeak cloud dashboards and a team project. No experience needed.",
     "tagline": "Discover the world of IoT and build your first smart system.",
     "summary": "Learn how connected devices work by building them. In four 4-hour sessions you program an ESP32, read sensors and drive outputs, send data over Wi-Fi to the cloud and turn it into live dashboards — then team up to build and present an IoT prototype of your own.",
@@ -30,6 +31,8 @@
     "duration": "4 sessions · 16 hours",
     "level": "Beginner-friendly",
     "location": "Fab Lab Egypt, Maadi, Cairo",
+    "schedule": "One 4-hour session a week, usually on Saturday evenings",
+    "certificate": "San3a Academy certificate of completion",
     "priceNote": "Our team shares the current fees and payment options with you after you register.",
     "overviewTitle": "Build, connect, create",
     "overview": "<p>IoT Explorers is an introduction to the Internet of Things with the ESP32. Each of the first three sessions is built around a real system — a smart garage, a farm monitor, a food-storage monitor — so you learn the concepts by wiring, coding and testing them yourself. The fourth is all about your team’s own project.</p><p>The goal isn’t to make you an IoT expert in four sessions; it’s to give you a solid foundation and the confidence to keep building. You’ll leave with practical experience, not just theoretical knowledge.</p><p>The bootcamp first ran in 2023 as a free bootcamp with Creativa Innovation Hubs; today it runs in small rounds at Fab Lab Egypt in Maadi.</p>",
@@ -190,15 +193,18 @@
   },
   "ar": {
     "title": "معسكر إنترنت الأشياء (IoT Explorers)",
+    "h1Desc": "معسكر عملي في إنترنت الأشياء بـESP32 في القاهرة",
     "short": "ابني، وصّل، اصنع: معسكر عملي في إنترنت الأشياء من ٤ سيشنز — هتوصّل حساسات بـESP32 وتبعت بياناتها للسحابة وتعمل لوحات متابعة لايف.",
-    "seoTitle": "معسكر إنترنت الأشياء IoT Explorers — كورس IoT عملي بـESP32 في القاهرة",
+    "seoTitle": "معسكر إنترنت الأشياء IoT بـESP32 في القاهرة | صنعة أكاديمي",
     "seoDescription": "معسكر إنترنت أشياء للمبتدئين في المعادي: ٤ سيشنز عملية بـESP32 والحساسات ولوحات متابعة سحابية على ThingSpeak ومشروع جماعي. مش محتاج خبرة.",
     "tagline": "تعالى واكتشف عالم الـIoT، وابني أول Smart System ليك.",
     "summary": "اتعلم الأجهزة المتصلة بتشتغل إزاي وانت بتبنيها. في ٤ سيشنز، كل سيشن ٤ ساعات، هتبرمج ESP32، وتقرا الحساسات وتتحكم في المخرجات، وتبعت البيانات على الواي فاي للسحابة وتحوّلها للوحات متابعة لايف — وبعدها تشتغل مع فريقك على نموذج إنترنت أشياء من فكرتكم وتعرضوه.",
     "imageAlt": "مرشدة توجّه متعلمَين أثناء توصيل الحساسات على لوحة التجارب في جلسة إنترنت الأشياء.",
-    "duration": "٤ سيشنز · ١٦ ساعة",
+    "duration": "٤ سيشنز، ١٦ ساعة",
     "level": "مناسب للمبتدئين",
     "location": "فاب لاب إيچيبت، المعادي، القاهرة",
+    "schedule": "سيشن واحدة ٤ ساعات في الأسبوع، غالبًا السبت بالليل",
+    "certificate": "شهادة إتمام من صنعة أكاديمي",
     "priceNote": "فريقنا بيبعتلك الرسوم الحالية وطرق الدفع بعد ما تسجّل.",
     "overviewTitle": "ابني، وصّل، اصنع",
     "overview": "<p>IoT Explorers مقدمة لإنترنت الأشياء باستخدام ESP32. كل سيشن من أول ٣ سيشنز مبنية حوالين نظام حقيقي — جراج ذكي، ومتابعة مزرعة، ومتابعة تخزين أكل — فبتتعلم المفاهيم وانت بتوصّل وتبرمج وتجرّب بإيدك. والسيشن الرابعة كلها لمشروع فريقك.</p><p>هدف المعسكر مش إنه يخليك خبير IoT في ٤ سيشنز؛ هدفه يديك أساس قوي والثقة إنك تكمّل تبني. هتخرج بخبرة عملية، مش معلومات نظرية وبس.</p><p>المعسكر اتعمل أول مرة سنة ٢٠٢٣ كمعسكر مجاني بالتعاون مع Creativa Innovation Hubs، ودلوقتي بيتعمل في دفعات صغيرة في فاب لاب إيچيبت بالمعادي.</p>",
@@ -227,25 +233,25 @@
       {
         "n": 1,
         "title": "أساسيات إنترنت الأشياء",
-        "meta": "السيشن ١ · نظام جراج ذكي",
+        "meta": "السيشن ١، نظام جراج ذكي",
         "summary": "تتعرف على ESP32 والبريدبورد وMicroBlocks، وتوصّل حساس IR، وتبني نظام جراج ذكي بيبعت بياناته لـThingSpeak على الواي فاي باستخدام MQTT."
       },
       {
         "n": 2,
         "title": "الزراعة الذكية",
-        "meta": "السيشن ٢ · نظام متابعة مزرعة",
+        "meta": "السيشن ٢، نظام متابعة مزرعة",
         "summary": "تقرا حساس الحرارة والرطوبة DHT11 وحساس رطوبة التربة، وتعرض القراءات على شاشة LCD، وتشغّل مضخة مية عن طريق ريليه بمنطق الحدود (threshold) — مع تدريب عملي على اكتشاف الأعطال."
       },
       {
         "n": 3,
         "title": "لوحات المتابعة والبيانات",
-        "meta": "السيشن ٣ · نظام متابعة تخزين الأكل",
+        "meta": "السيشن ٣، نظام متابعة تخزين الأكل",
         "summary": "تصمم لوحات متابعة على ThingSpeak بعدّادات وأرقام ولمبات مؤشرات، وتختار الرسم البياني المناسب، وتلخّص البيانات (المتوسط والوسيط والمجموع)، وتستخدم طريقة منظمة لتوليد الأفكار علشان تختار مشروعك النهائي."
       },
       {
         "n": 4,
         "title": "المشروع النهائي",
-        "meta": "السيشن ٤ · بناء واختبار وعرض",
+        "meta": "السيشن ٤، بناء واختبار وعرض",
         "summary": "تبني وتختبر وتعرض نموذج إنترنت الأشياء بتاع فريقك."
       }
     ],

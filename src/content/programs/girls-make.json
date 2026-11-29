@@ -8,6 +8,9 @@
   "format": "inperson",
   "status": "open",
   "funded": true,
+  "funders": [
+    "Chevron"
+  ],
   "commercial": false,
   "liveKey": "girls-make",
   "image": "/images/photos/gm-girls-assembling-engraved-arduino-box.jpg",
@@ -22,17 +25,19 @@
   ],
   "en": {
     "title": "Girls Make",
+    "h1Desc": "Free STEM summer program for girls in Grades 8–11",
     "short": "A free 11-week summer program for girls in Grades 8–11 at government schools in seven governorates: design, build and code real solutions with your team.",
-    "seoTitle": "Girls Make — free summer STEM & making program for girls in Grades 8–11, Egypt",
+    "seoTitle": "Girls Make: Free STEM Program for Girls | San3a Academy",
     "seoDescription": "Girls Make is a free 11-week summer program, sponsored by Chevron, for girls in Grades 8–11 in 7 governorates: TinkerCAD, laser cutting, 3D printing, Arduino.",
     "tagline": "No coding or engineering experience needed — just curiosity and commitment.",
-    "summary": "A free summer program, sponsored by Chevron with the Ministry of Petroleum, where girls learn digital fabrication, electronics, coding and design thinking — then team up to build working solutions to real challenges in their communities. Since 2022, 372 girls have graduated across seven governorates.",
+    "summary": "A free summer program, sponsored by Chevron with the Ministry of Petroleum, where girls learn digital fabrication, electronics, coding and design thinking — then team up to build working solutions to real challenges in their communities. Since 2022, {{girlsMake}} girls have graduated across seven governorates.",
     "imageAlt": "Two Girls Make participants assemble a laser-engraved wooden enclosure and wire its Arduino electronics.",
     "duration": "11 weeks · June–September 2027",
     "formatLabel": "In person, at a hub in your governorate",
     "level": "Girls in Grades 8–11 (2nd preparatory – 2nd secondary)",
     "location": "Cairo, Alexandria, Zagazig, Mansoura, Ismailia, Assiut & Aswan",
     "schedule": "3 days a week, 11 am–4 pm · June–September 2027",
+    "certificate": "Certificate at the graduation ceremony",
     "nextStart": "June 2027 · applications open",
     "price": "Fully funded",
     "priceNote": "Free for every participant: sponsored by Chevron in collaboration with the Ministry of Petroleum and San3a Academy. Girls who are finally accepted pay a 1,000 EGP commitment deposit, refunded in full when they graduate.",
@@ -63,8 +68,8 @@
     ],
     "outcomes": [
       {
-        "n": "372",
-        "label": "graduates across five summers, 2022–2026"
+        "n": "{{girlsMake}}",
+        "label": "graduates across five summers, {{girlsMakePeriod}}"
       },
       {
         "n": "126",
@@ -277,18 +282,20 @@
   },
   "ar": {
     "title": "Girls Make",
+    "h1Desc": "برنامج STEM صيفي مجاني للبنات من تانية إعدادي لتانية ثانوي",
     "short": "برنامج صيفي مجاني ١١ أسبوع لبنات المدارس الحكومية من تانية إعدادي لتانية ثانوي في ٧ محافظات: صممي وابني وبرمجي حلول حقيقية مع فريقك.",
-    "seoTitle": "Girls Make — برنامج صيفي مجاني في STEM والتصنيع للبنات من تانية إعدادي لتانية ثانوي",
+    "seoTitle": "Girls Make: برنامج STEM صيفي مجاني للبنات | صنعة أكاديمي",
     "seoDescription": "Girls Make برنامج صيفي مجاني ١١ أسبوع برعاية شيفرون لبنات المدارس الحكومية من تانية إعدادي لتانية ثانوي في ٧ محافظات: تصميم ثلاثي الأبعاد وليزر وArduino.",
     "tagline": "مش محتاجة خبرة في البرمجة أو الهندسة — كفاية فضولك والتزامك.",
-    "summary": "برنامج صيفي مجاني برعاية شيفرون وبالتعاون مع وزارة البترول، بتتعلم فيه البنات التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي، وبعدها بيشتغلوا في فرق علشان يبنوا حلول شغّالة لتحديات حقيقية في مجتمعاتهم. من ٢٠٢٢ لحد النهارده اتخرّج منه ٣٧٢ بنت في ٧ محافظات.",
+    "summary": "برنامج صيفي مجاني برعاية شيفرون وبالتعاون مع وزارة البترول، بتتعلم فيه البنات التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي، وبعدها بيشتغلوا في فرق علشان يبنوا حلول شغّالة لتحديات حقيقية في مجتمعاتهم. من ٢٠٢٢ لحد النهارده اتخرّج منه {{girlsMake}} بنت في ٧ محافظات.",
     "imageAlt": "مشاركتان في Girls Make تجمّعان صندوقًا خشبيًا محفورًا بالليزر وتوصّلان دوائر الأردوينو الخاصة به.",
-    "duration": "١١ أسبوع · يونيو–سبتمبر ٢٠٢٧",
+    "duration": "١١ أسبوع، يونيو–سبتمبر ٢٠٢٧",
     "formatLabel": "حضوري في مركز في محافظتك",
     "level": "بنات من تانية إعدادي لتانية ثانوي",
     "location": "القاهرة، الإسكندرية، الزقازيق، المنصورة، الإسماعيلية، أسيوط وأسوان",
-    "schedule": "٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر · يونيو–سبتمبر ٢٠٢٧",
-    "nextStart": "يونيو ٢٠٢٧ · التقديم مفتوح",
+    "schedule": "٣ أيام في الأسبوع من ١١ الصبح لـ ٤ العصر، يونيو–سبتمبر ٢٠٢٧",
+    "certificate": "شهادة في حفل التخرج",
+    "nextStart": "يونيو ٢٠٢٧، التقديم مفتوح",
     "price": "ممول بالكامل",
     "priceNote": "مجاني لكل المشاركات، برعاية شيفرون وبالتعاون مع وزارة البترول وصنعة أكاديمي. البنات المقبولات نهائيًا بيدفعوا مبلغ التزام ١٠٠٠ جنيه بيترد بالكامل مع التخرج.",
     "ctaLabel": "قدّمي في Girls Make",
@@ -318,8 +325,8 @@
     ],
     "outcomes": [
       {
-        "n": "372",
-        "label": "خريجة على مدار ٥ مواسم صيفية، من ٢٠٢٢ لـ ٢٠٢٦"
+        "n": "{{girlsMake}}",
+        "label": "خريجة على مدار ٥ مواسم صيفية، {{girlsMakePeriod}}"
       },
       {
         "n": "126",
@@ -342,7 +349,7 @@
         "label": "قالوا إن Girls Make شجعهم يكمّلوا في مجالات STEM"
       }
     ],
-    "outcomesSource": "حفل تخرج Girls Make ٢٠٢٦، سبتمبر ٢٠٢٦ · آخر ٤ أرقام خاصة بدفعة ٢٠٢٦",
+    "outcomesSource": "حفل تخرج Girls Make ٢٠٢٦، سبتمبر ٢٠٢٦، آخر ٤ أرقام خاصة بدفعة ٢٠٢٦",
     "syllabusTitle": "مرحلتين و٦ محطات: من أول نموذج لمشروع الفريق النهائي",
     "syllabusLead": "١١ أسبوع وأكتر من ١٠٠ نشاط عملي في مركز محافظتك. دي رحلة التعلم زي ما اتنفذت في الدورات الأخيرة، والخطة الأسبوعية بالظبط بتتأكد مع كل دورة.",
     "modules": [
@@ -371,7 +378,7 @@
       {
         "n": 3,
         "title": "هاكاثون المدينة الذكية",
-        "meta": "الأسبوعين ٤–٥ · نهاية المرحلة الأولى",
+        "meta": "الأسبوعين ٤–٥، نهاية المرحلة الأولى",
         "summary": "فريقك بيصمم ويبني نموذج لمدينة أذكى، وبعدها تعرضوه.",
         "topics": [
           "نماذج مدينة ذكية بالفرق",
@@ -405,7 +412,7 @@
       {
         "n": 6,
         "title": "المشاريع النهائية",
-        "meta": "الأسابيع ٩–١١ · نهاية المرحلة التانية",
+        "meta": "الأسابيع ٩–١١، نهاية المرحلة التانية",
         "summary": "فريقك بيبني نموذج شغّال بيجمع البرمجة والإلكترونيات والتصنيع الرقمي.",
         "topics": [
           "مشروع التخرج الجماعي",
@@ -418,27 +425,27 @@
     "projects": [
       {
         "title": "Breathing Flower — الزهرة اللي بتتنفس",
-        "body": "نموذج بيوضح البناء الضوئي بشكل مبسّط. القاهرة، ٢٠٢٥ · مسار التعليم."
+        "body": "نموذج بيوضح البناء الضوئي بشكل مبسّط. القاهرة، ٢٠٢٥، مسار التعليم."
       },
       {
         "title": "Eclipse",
-        "body": "كرسي متحرك مصمم للأطفال. أسوان، ٢٠٢٥ · مسار ذوي الإعاقة."
+        "body": "كرسي متحرك مصمم للأطفال. أسوان، ٢٠٢٥، مسار ذوي الإعاقة."
       },
       {
         "title": "أصوات من التراث",
-        "body": "مسرح تفاعلي بيعرّف بقبائل النوبة. أسوان، ٢٠٢٥ · مسار الفن والتراث."
+        "body": "مسرح تفاعلي بيعرّف بقبائل النوبة. أسوان، ٢٠٢٥، مسار الفن والتراث."
       },
       {
         "title": "مزرعة جدو علي",
-        "body": "ري ذكي وإنذار حريق للمزرعة. أسيوط، ٢٠٢٥ · مسار البيئة."
+        "body": "ري ذكي وإنذار حريق للمزرعة. أسيوط، ٢٠٢٥، مسار البيئة."
       },
       {
         "title": "Zeko the Panda",
-        "body": "أداة بتساعد الأهل يخلّوا أطفالهم الصغيرين يعتمدوا على نفسهم أكتر. الزقازيق، ٢٠٢٥ · مسار جودة الحياة."
+        "body": "أداة بتساعد الأهل يخلّوا أطفالهم الصغيرين يعتمدوا على نفسهم أكتر. الزقازيق، ٢٠٢٥، مسار جودة الحياة."
       },
       {
         "title": "Shepsut",
-        "body": "جهاز تفاعلي بيعرّف الناس بالحرف المصرية. الإسكندرية، ٢٠٢٥ · مسار الفن والتراث."
+        "body": "جهاز تفاعلي بيعرّف الناس بالحرف المصرية. الإسكندرية، ٢٠٢٥، مسار الفن والتراث."
       }
     ],
     "whoFor": [

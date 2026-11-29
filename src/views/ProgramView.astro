@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import Shapes from '../components/Shapes.astro';
 import LiveStrip from '../components/LiveStrip.astro';
 import TallyEmbed from '../components/TallyEmbed.astro';
@@ -8,7 +10,9 @@ import ProgramCard from '../components/ProgramCard.astro';
 import Faq from '../components/Faq.astro';
 import Lockup from '../components/Lockup.astro';
 import CaseCard from '../components/CaseCard.astro';
-import { url, lp, pctOf } from '../lib/url.js';
+import ProgramReading from '../components/ProgramReading.astro';
+import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
+import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
 import { programs, stories, cases } from '../lib/content.js';
@@ -16,85 +20,132 @@ import { programs, stories, cases } from '../lib/content.js';
 interface Props { lang: 'en' | 'ar'; program: any }
 const { lang, program: p } = Astro.props;
 const L = s(lang);
+const S = seo(Astro.site);
 const c = p[lang] || p.en;
-const formId = p.tally ? (site.tally[p.tally.form] || p.tally.form) : null;
-const interestHref = `mailto:${site.email}?subject=${encodeURIComponent((lang === 'ar' ? 'تسجيل اهتمام: ' : 'Register interest: ') + (p[lang] || p.en).title)}`;
 const path = `/programs/${p.slug}/`;
-const related = programs.filter((x) => x.slug !== p.slug && (x.audience === p.audience || (p.related || []).includes(x.slug))).slice(0, 3);
 const has = (a) => Array.isArray(a) && a.length > 0;
+const today = new Date().toISOString().slice(0, 10);
+
+// Application form. A site.tally entry is one form id, or { en, ar } once the form exists in both
+// languages; the page then embeds the form in its own language (and `product` may be { en, ar } too).
+const tallyEntry = p.tally ? (site.tally[p.tally.form] ?? p.tally.form) : null;
+const tallyIsMap = !!tallyEntry && typeof tallyEntry === 'object';
+const formId = !tallyEntry ? null : tallyIsMap ? (tallyEntry[lang] || tallyEntry.en || tallyEntry.ar) : tallyEntry;
+const formLang = tallyIsMap ? (tallyEntry[lang] ? lang : tallyEntry.en ? 'en' : 'ar') : undefined;
+const rawProduct = p.tally?.product;
+const product = rawProduct && typeof rawProduct === 'object' ? (rawProduct[formLang || lang] || rawProduct.en || rawProduct.ar) : rawProduct;
+
+// Without a form (e.g. a round still being scheduled) the page collects interest by email instead.
+const interestHref = `mailto:${site.email}?subject=${encodeURIComponent(L.interest_subject + c.title)}&body=${encodeURIComponent(L.interest_body)}`;
+const applyHref = '#apply-form';
+const applyLabel = formId ? (c.ctaLabel || L.apply_now) : (c.applyTitle || L.register_interest);
+const applyTrack = formId ? 'apply_click' : 'interest_click';
+
+// "You may also like": the editor's curated list first, in their order, then same-audience programs.
+// Scholarships have their own eligibility rules, so they only appear when an editor curates them.
+const bySlug = (sl) => programs.find((x) => x.slug === sl);
+const curated = (p.related || []).map(bySlug).filter((x) => x && x.slug !== p.slug);
+const fill = programs.filter((x) => x.slug !== p.slug && x.audience === p.audience && !x.funded && !curated.includes(x));
+const related = [...curated, ...fill].slice(0, 3);
 const progStories = stories.filter((x) => x.program === p.slug && x.quote && (!c.testimonial || (x.name?.en !== c.testimonial.name && x.name?.ar !== c.testimonial.name))).slice(0, 3);
+
+// A dated round that has already started is not "next" any more: drop the stale date (page and schema).
+const roundStart = p.nextRound?.start;
+const roundPast = !!roundStart && roundStart < today;
+const nextStart = roundPast ? '' : c.nextStart;
+const hasFees = !!(c.price || c.fees);
+
 const tabs = [
   ['overview', L.overview, true],
   ['syllabus', L.syllabus, has(c.modules)],
   ['projects', L.projects, has(c.projects)],
-  ['who', L.who_for, has(c.whoFor)],
-  ['fees', L.fees_title, !!(c.price || c.fees)],
+  ['who', L.who_tab, has(c.whoFor) || has(c.requirements)],
+  // no published amount: don't promise fees in the tab
+  ['fees', c.price ? L.fees_title : L.included_title, hasFees],
   ['faq', L.faq, has(c.faq)],
-  ['apply', L.apply, !!formId],
 ].filter((x) => x[2]);
+
+// Key facts. Dates and fees always get a row: when they aren't published, the row says how you get them.
 const facts = [
   ['clock', L.duration, c.duration],
   ['laptop', L.format, c.formatLabel || (p.format ? L[`format_${p.format}`] : '')],
   ['level', p.audience === 'kids' ? L.age : L.level, c.level],
-  ['calendar', L.next_start, c.nextStart],
+  ['calendar', L.next_start, nextStart || L.next_start_fallback],
+  ['users', L.schedule, c.schedule],
   ['pin', L.location, c.location],
-  ['money', L.fees, c.price],
-].filter((f) => f[2]);
+  ['globe', L.language, c.language],
+  ['award', L.certificate, c.certificate],
+  ['money', L.fees, c.price || L.fees_fallback],
+].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v, wide: String(v).length > 34 }));
+
+// Mobile apply bar: the deciding facts (start + cost), not the title the visitor already knows.
+const firstPart = (v) => String(v || '').split(' · ')[0].trim();
+const barLead = p.status === 'soon' ? L.status_soon : nextStart ? `${L.starts} ${firstPart(nextStart)}` : p.status === 'rolling' ? L.status_rolling : '';
+const barFacts = [barLead, c.price, firstPart(c.duration)].filter(Boolean).slice(0, 2);
+
 const statusKey = `status_${p.status || 'open'}`;
+const statusClass = { open: 'badge--open', rolling: 'badge--open', soon: 'badge--soon', closed: 'badge--closed', waitlist: 'badge--waitlist' }[p.status || 'open'] || '';
 const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent((lang === 'ar' ? 'مرحبًا، عايز أعرف أكتر عن ' : 'Hi! I would like to know more about ') + c.title)}` : null;
-const origin = Astro.site ? Astro.site.origin : 'https://meligyy.github.io';
+
+// Course structured data, built only from what the page itself says.
+const pageUrl = S.page(lang, path);
 const courseSchema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
+  '@id': `${pageUrl}#course`,
   name: c.title,
   description: c.summary || c.short,
-  url: origin + lp(lang, path),
-  provider: { '@type': 'EducationalOrganization', '@id': origin + url('/') + '#org', name: 'San3a Academy', sameAs: 'https://san3aacademy.com' },
+  url: pageUrl,
+  ...(p.image ? { image: S.abs(url(p.image)) } : {}),
+  provider: { ...S.orgRef, name: site.name.en },
+  ...(p.teachingLanguage ? { inLanguage: p.teachingLanguage } : {}),
+  ...(c.level ? { educationalLevel: c.level } : {}),
+  ...(has(c.skills) ? { teaches: c.skills } : {}),
+  ...(has(c.modules) ? { syllabusSections: c.modules.map((m) => ({ '@type': 'Syllabus', name: m.title, ...(m.summary ? { description: m.summary } : {}) })) } : {}),
+  ...(c.certificate ? { educationalCredentialAwarded: c.certificate } : {}),
+  ...(p.funded ? { isAccessibleForFree: true, offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'EGP', url: `${pageUrl}#apply` } } : {}),
+  ...(has(p.funders) ? { funder: p.funders.map((name) => ({ '@type': 'Organization', name })) } : {}),
   hasCourseInstance: {
     '@type': 'CourseInstance',
     courseMode: p.format === 'online' ? 'online' : p.format === 'hybrid' ? 'blended' : 'onsite',
     location: c.location || 'Cairo, Egypt',
-    ...(p.nextRound && p.nextRound.start ? { startDate: p.nextRound.start } : {}),
+    ...(roundStart && !roundPast ? { startDate: roundStart } : {}),
+    ...(p.teachingLanguage ? { inLanguage: p.teachingLanguage } : {}),
   },
 };
 const progCase = cases.find((x) => x.program === p.slug);
 ---
 <Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={p.audience} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={p.audience}>
-    <div class="ph-bg"><img src={url(p.image || '/images/photos/instructor-demo.jpg')} alt="" fetchpriority="high" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} /></div>
+    <div class="ph-bg"><Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={(p.heroFocus || p.imageFocus) ? `object-position:${p.heroFocus || p.imageFocus}` : undefined} /></div>
     <div class="container">
       <div class="ph-grid">
         <div>
-          <nav class="breadcrumb" aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}>
-            <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
-            <a href={lp(lang, '/programs/')}>{L.nav_programs}</a><span aria-hidden="true">/</span>
-            <a href={lp(lang, `/${p.audience}/`)}>{L[`audience_${p.audience}`]}</a>
-          </nav>
+          <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_programs, href: '/programs/' }, { label: c.title }]} />
           <div class="badges">
-            <span class="badge badge--audience">{L[`audience_${p.audience}`]}</span>
+            <a class="badge badge--audience" href={lp(lang, `/${p.audience}/`)}>{L[`audience_${p.audience}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
-            <span class="badge">{L[statusKey] || L.status_open}</span>
-            {p.funded && <span class="badge">{lang === 'ar' ? 'منحة ممولة' : 'Funded scholarship'}</span>}
+            <span class:list={['badge', statusClass]}>{L[statusKey] || L.status_open}</span>
+            {p.funded && <span class="badge">{L.funded_badge}</span>}
           </div>
-          <h1>{c.title}</h1>
+          <h1>{c.title}{c.h1Desc && <span class="h1-desc"><span class="sr-only"> — </span>{c.h1Desc}</span>}</h1>
           {c.tagline && <p class="tagline">{c.tagline}</p>}
           {c.summary && <p class="summary">{c.summary}</p>}
           <div class="ph-cta">
-            {formId && <a class="btn btn-primary btn-lg" href="#apply" data-track="apply_click">{c.ctaLabel || L.apply_now} <Icon name="arrow" class="arrow" /></a>}
-            {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}</a>}
-            {!formId && <a class="btn btn-primary btn-lg" href={interestHref} data-track="interest_click">{c.applyTitle || (lang === 'ar' ? 'سجّل اهتمامك' : 'Register your interest')} <Icon name="arrow" class="arrow" /></a>}
-            {!wa && formId && c.modules && <a class="btn btn-outline btn-lg" href="#syllabus">{L.syllabus}</a>}
+            <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
+            {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
+            {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
           {p.commercial && <LiveStrip slug={p.liveKey || p.slug} lang={lang} dark nextRound={p.nextRound} />}
         </div>
-        <aside class="facts-card" aria-label={lang === 'ar' ? 'معلومات سريعة' : 'Key facts'}>
+        <aside class="facts-card" aria-label={L.key_facts}>
           <ul class="info-list">
-            {facts.map(([ic, k, v]) => (
-              <li class="info-item"><Icon name={ic} diamond /><div><b>{k}</b><span>{v}</span></div></li>
+            {facts.map((f) => (
+              <li class:list={['info-item', f.wide && 'info-item--wide']}><Icon name={f.ic} diamond /><div><b>{f.k}</b><span>{f.v}</span></div></li>
             ))}
           </ul>
-          {c.priceNote && <p class="muted mt-2 mb-0" style="font-size:.92rem">{c.priceNote}</p>}
-          <div class="mt-3"><Lockup audience={p.audience} lang={lang} /></div>
+          {hasFees && <a class="facts-more" href="#fees">{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
+          <div class="facts-lockup"><Lockup audience={p.audience} lang={lang} /></div>
         </aside>
       </div>
     </div>
@@ -102,10 +153,10 @@ const progCase = cases.find((x) => x.program === p.slug);
   </section>
   <div data-hero-end></div>
 
-  <nav class="subnav" data-subnav aria-label={lang === 'ar' ? 'أقسام البرنامج' : 'Program sections'}>
+  <nav class="subnav" data-subnav aria-label={L.program_sections}>
     <div class="container">
       {tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
-      {formId && <a class="btn btn-primary btn-sm" href="#apply" style="border-bottom:0;color:#fff">{L.apply_now}</a>}
+      <a class="btn btn-primary btn-sm" href={applyHref} data-track={applyTrack}>{formId ? L.apply_now : L.register_interest}</a>
     </div>
   </nav>
 
@@ -113,7 +164,7 @@ const progCase = cases.find((x) => x.program === p.slug);
     <div class="container split" style="align-items:start">
       <div>
         <span class="eyebrow"><span class="diamond"></span>{L.overview}</span>
-        <h2 class="h-lg">{c.overviewTitle || L.what_youll_learn}</h2>
+        <h2 class="h-xl">{c.overviewTitle || L.what_youll_learn}</h2>
         {c.overview && <div class="prose" set:html={c.overview} />}
         {has(c.learn) && (
           <ul class="learn-list mt-3">{c.learn.map((x) => <li>{x}</li>)}</ul>
@@ -130,14 +181,14 @@ const progCase = cases.find((x) => x.program === p.slug);
           <div class="grid grid-2 mt-3">
             {c.outcomes.map((o) => (
               <div class="card card-pad">
-                <div class="price ltr" data-count style="color:var(--red)">{o.n}</div>
+                <div class="price ltr num-accent" data-count>{o.n}</div>
                 {pctOf(o.n) !== null && <span class="count-bar" aria-hidden="true" style={`--pct:${pctOf(o.n)}`}><i></i></span>}
-                <p class="mb-0 muted">{o.label}</p>
+                <p class="mb-0 muted">{statLabel(o.label, lang)}</p>
               </div>
             ))}
           </div>
         )}
-        {c.outcomesSource && <p class="muted mt-1" style="font-size:.85rem">{c.outcomesSource}</p>}
+        {c.outcomesSource && <p class="muted mt-1 fs-meta">{c.outcomesSource}</p>}
       </div>
     </div>
   </section>
@@ -154,7 +205,7 @@ const progCase = cases.find((x) => x.program === p.slug);
           {c.modules.map((m, i) => (
             <details class="module" open={i === 0}>
               <summary>
-                <span class="num ltr">{String(m.n ?? i).padStart(2, '0')}</span>
+                <span class="num ltr">{idx(m.n ?? i, lang, 2)}</span>
                 <span class="mt">{m.title}{m.meta && <small>{m.meta}</small>}</span>
                 <Icon name="chevron" class="chev" />
               </summary>
@@ -179,7 +230,7 @@ const progCase = cases.find((x) => x.program === p.slug);
         <div class="grid grid-3">
           {c.projects.map((pr, i) => (
             <div class="proj">
-              <span class="k ltr">{lang === 'ar' ? 'مشروع' : 'PROJECT'} {String(i + 1).padStart(2, '0')}</span>
+              <span class="k">{lang === 'ar' ? 'مشروع' : 'PROJECT'} <span class="ltr">{idx(i + 1, lang, 2)}</span></span>
               <h3>{pr.title}</h3>
               <p>{pr.body}</p>
             </div>
@@ -229,7 +280,7 @@ const progCase = cases.find((x) => x.program === p.slug);
           {progStories.map((x) => (
             <figure style="margin:0;border-top:3px solid var(--red);padding-top:18px">
               <blockquote style="margin:0 0 14px;font-family:var(--f-sub);font-weight:700;font-size:1.08rem;color:#fff;line-height:1.45">“{x.quote[lang] || x.quote.en}”</blockquote>
-              <figcaption style="color:#D9C6CB;font-size:.95rem"><b style="color:#fff">{x.name[lang] || x.name.en}</b><br />{x.role[lang] || x.role.en}</figcaption>
+              <figcaption style="color:var(--on-dark-2);font-size:var(--fs-sm)"><b style="color:#fff">{x.name[lang] || x.name.en}</b><br />{x.role[lang] || x.role.en}</figcaption>
             </figure>
           ))}
         </div>
@@ -249,11 +300,11 @@ const progCase = cases.find((x) => x.program === p.slug);
     </section>
   )}
 
-  {(c.price || c.fees) && (
+  {hasFees && (
     <section id="fees" class="section">
       <div class="container">
         <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{L.fees_title}</span>
+          <span class="eyebrow"><span class="diamond"></span>{c.price ? L.fees_title : L.included_title}</span>
           <h2 class="h-xl">{c.fees?.title || L.fees_title}</h2>
         </div></div>
         <div class="fees">
@@ -261,12 +312,12 @@ const progCase = cases.find((x) => x.program === p.slug);
             {c.price && <div class="price">{c.price}</div>}
             {c.priceNote && <p class="muted">{c.priceNote}</p>}
             {c.fees?.body && <p>{c.fees.body}</p>}
-            {formId && <a class="btn btn-primary mt-2" href="#apply">{c.ctaLabel || L.apply_now}</a>}
+            <a class="btn btn-primary mt-2" href={applyHref} data-track={applyTrack}>{applyLabel}</a>
           </div>
           {has(c.fees?.items) && (
             <div class="card card-pad">
               <ul class="info-list">
-                {c.fees.items.map((x) => <li class="info-item"><Icon name="check" style="width:22px;height:22px;color:var(--red);flex:none" /><span>{x}</span></li>)}
+                {c.fees.items.map((x) => <li class="info-item"><Icon name="check" style="width:22px;height:22px;color:var(--detail);flex:none" /><span>{x}</span></li>)}
               </ul>
             </div>
           )}
@@ -287,35 +338,45 @@ const progCase = cases.find((x) => x.program === p.slug);
     </section>
   )}
 
-  {formId && (
-    <section id="apply" class="section">
-      <div class="container apply-wrap">
-        <div>
-          <span class="eyebrow"><span class="diamond"></span>{L.apply}</span>
-          <h2 class="h-xl">{c.applyTitle || L.apply_title}</h2>
-          <p class="lead">{c.applyLead || L.apply_lead}</p>
-          {p.commercial && <div class="mt-3"><LiveStrip slug={p.liveKey || p.slug} lang={lang} nextRound={p.nextRound} compact /></div>}
-          {has(c.applySteps) && (
-            <ol class="steps mt-4" style="grid-template-columns:1fr;list-style:none;padding:0">
-              {c.applySteps.map((st, i) => (
-                <li class="step" style="display:flex;gap:16px;align-items:flex-start;padding:16px">
-                  <span class="k" style="margin:0;flex:none;width:32px;height:32px"><span class="ltr">{i + 1}</span></span>
-                  <div><h3 style="margin:0 0 2px">{st.title}</h3><p>{st.body}</p></div>
-                </li>
-              ))}
-            </ol>
-          )}
-          <Shapes variant="cluster" style="font-size:26px;color:var(--red);margin-top:28px" />
-        </div>
-        <TallyEmbed formId={formId} lang={lang} product={p.tally?.product} background={p.tally?.background} title={`${L.apply} — ${c.title}`} />
+  <!-- Head, then the form, then the steps: on phones "Apply" lands on the form, and the steps reassure below it. -->
+  <section id="apply" class="section">
+    <div class="container apply-wrap">
+      <div class="apply-head">
+        <span class="eyebrow"><span class="diamond"></span>{formId ? L.apply : L.register_interest}</span>
+        <h2 class="h-xl">{c.applyTitle || (formId ? L.apply_title : L.register_interest)}</h2>
+        <p class="lead mb-0">{c.applyLead || (formId ? L.apply_lead : L.interest_lead)}</p>
       </div>
-    </section>
-  )}
+      {formId ? (
+        <TallyEmbed id="apply-form" formId={formId} formLang={formLang} lang={lang} product={product} background={p.tally?.background} title={`${L.apply} — ${c.title}`} />
+      ) : (
+        <div id="apply-form" class="interest-card">
+          <p class="h-sm mb-0">{L.interest_card_title}</p>
+          <p class="muted">{L.interest_card_text}</p>
+          <a class="btn btn-primary btn-lg" href={interestHref} data-track="interest_click"><Icon name="mail" style="width:20px;height:20px" />{L.interest_email_btn}</a>
+          <p class="interest-addr">{L.interest_or} <a href={`mailto:${site.email}`} data-track="interest_click"><bdi>{site.email}</bdi></a></p>
+        </div>
+      )}
+      <div class="apply-steps">
+        {p.commercial && formId && <LiveStrip slug={p.liveKey || p.slug} lang={lang} nextRound={p.nextRound} />}
+        {has(c.applySteps) && (
+          <ol class="steps">
+            {c.applySteps.map((st, i) => (
+              <li class="step">
+                <span class="k"><span class="ltr">{idx(i + 1, lang)}</span></span>
+                <div><h3>{st.title}</h3><p>{st.body}</p></div>
+              </li>
+            ))}
+          </ol>
+        )}
+        <Shapes variant="cluster" style="font-size:26px;color:var(--red);margin-top:28px" />
+      </div>
+    </div>
+  </section>
 
   {related.length > 0 && (
     <section class="section section--alt">
       <div class="container">
-        <div class="section-head"><div><h2 class="h-lg">{L.related}</h2></div>
+        <div class="section-head"><div><h2 class="h-xl">{L.related}</h2></div>
           <a class="link-arrow" href={lp(lang, '/programs/')}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
         </div>
         <div class="grid grid-3">{related.map((r) => <div><ProgramCard program={r} lang={lang} /></div>)}</div>
@@ -323,10 +384,10 @@ const progCase = cases.find((x) => x.program === p.slug);
     </section>
   )}
 
-  {formId && (
-    <div class="mobile-apply" data-mobile-apply>
-      <span class="m-title">{c.title}</span>
-      <a class="btn btn-primary" href="#apply" data-track="apply_click">{c.ctaLabel || L.apply_now}</a>
-    </div>
-  )}
+  <ProgramReading slug={p.slug} title={c.title} lang={lang} />
+
+  <div class="mobile-apply" data-mobile-apply>
+    <span class="m-facts">{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
+    <a class="btn btn-primary" href={applyHref} data-track={applyTrack}>{formId ? L.apply_now : L.register_interest}</a>
+  </div>
 </Base>

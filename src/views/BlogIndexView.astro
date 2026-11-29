@@ -1,64 +1,89 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import PostCard from '../components/PostCard.astro';
-import { url, lp } from '../lib/url.js';
+import { url, lp, num } from '../lib/url.js';
 import { coverSet } from '../lib/images.js';
 import { s } from '../i18n/ui.js';
+import { seo } from '../lib/seo.js';
 import { posts, BLOG_CATEGORIES, readingTime } from '../lib/content.js';
+import { shortDate, readingLabel } from '../lib/dates.js';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
+const ar = lang === 'ar';
 const all = posts(lang);
 const featured = all.find((p) => p.featured) || all[0];
 const rest = all.filter((p) => p !== featured);
 const cats = Object.entries(BLOG_CATEGORIES).filter(([k]) => all.some((p) => p.category === k));
-const blogSchema = { '@context': 'https://schema.org', '@type': 'Blog', name: L.blog_title, inLanguage: lang };
+const count = (k) => all.filter((p) => p.category === k).length;
+const n = (x) => num(x, lang, true);
+const articles = (x) => (ar ? (x >= 3 && x <= 10 ? 'مقالات' : 'مقال') : (x === 1 ? 'article' : 'articles'));
+const S = seo(Astro.site);
+const blogSchema = { '@context': 'https://schema.org', '@type': 'Blog', '@id': S.page(lang, '/blog/') + '#blog', name: L.blog_title, url: S.page(lang, '/blog/'), inLanguage: lang, publisher: S.orgRef };
 ---
-<Base lang={lang} title={L.blog_title} description={L.blog_lead} path="/blog/" image={featured ? featured.cover : undefined} schema={blogSchema}>
-  <section class="section" style="padding-bottom:24px">
-    <div class="container">
-      <span class="eyebrow"><span class="diamond"></span>{L.nav_blog}</span>
-      <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.8rem);max-width:18ch">{L.blog_title}</h1>
-      <p class="lead">{L.blog_lead}</p>
-    </div>
-  </section>
-
-  {featured && (
-    <section class="section--tight" style="padding-top:0">
+<Base lang={lang} title={L.blog_seo_title} description={L.blog_lead} path="/blog/" image={featured ? featured.cover : undefined} schema={blogSchema}>
+  <div data-blog>
+    <section class="section blog-head">
       <div class="container">
-        <a class="blog-feature" href={lp(lang, `/blog/${featured.slug}/`)}>
-          <img src={url(featured.cover)} srcset={coverSet(featured.cover)} sizes="(max-width: 860px) 100vw, 58vw" alt={featured.coverAlt || ''} width="1200" height="675" fetchpriority="high" />
-          <div class="bf-body">
-            <span class="badge badge--red">{L.blog_featured}</span>
-            <span class="pcard-kicker" style="color:var(--red)">{BLOG_CATEGORIES[featured.category]?.[lang]}</span>
-            <h2 class="h-lg" style="margin:0">{featured.title}</h2>
-            <p class="muted mb-0">{featured.description}</p>
-            <span class="muted" style="font-size:.9rem">{readingTime(featured)} {L.min_read}</span>
-            <span class="link-arrow">{L.read_article} <Icon name="arrow" class="arrow" /></span>
+        <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog }]} />
+        <h1 class="display" style="max-width:18ch">{L.blog_title}</h1>
+        <p class="lead">{L.blog_lead}</p>
+        <div class="filters blog-filters">
+          <div class="seg" role="group" aria-label={ar ? 'المواضيع' : 'Topics'}>
+            <button type="button" data-topic="all" aria-pressed="true">{L.blog_all}<span class="n">{n(all.length)}<span class="sr-only"> {articles(all.length)}</span></span></button>
+            {cats.map(([k, v]) => <button type="button" data-topic={k} aria-pressed="false">{v[lang]}<span class="n">{n(count(k))}<span class="sr-only"> {articles(count(k))}</span></span></button>)}
           </div>
-        </a>
-      </div>
-    </section>
-  )}
-
-  <section class="section section--alt">
-    <div class="container" data-blog>
-      <div class="filters" style="align-items:center">
-        <div class="seg" role="group" aria-label={lang === 'ar' ? 'المواضيع' : 'Topics'}>
-          <button type="button" data-topic="all" aria-pressed="true">{L.blog_all}</button>
-          {cats.map(([k, v]) => <button type="button" data-topic={k} aria-pressed="false">{v[lang]}</button>)}
         </div>
       </div>
-      <h2 class="h-lg">{L.blog_latest}</h2>
-      <div class="grid grid-3">
-        {rest.map((p) => <div data-cat={p.category}><PostCard post={p} lang={lang} /></div>)}
+    </section>
+
+    {featured && (
+      <section class="section--tight" style="padding-top:0" data-blog-featured>
+        <div class="container">
+          <a class="blog-feature" href={lp(lang, `/blog/${featured.slug}/`)} aria-labelledby="bf-title">
+            <img src={url(featured.cover)} srcset={coverSet(featured.cover)} sizes="(max-width: 860px) 100vw, 58vw" alt={featured.coverAlt || ''} width="1200" height="675" fetchpriority="high" />
+            <div class="bf-body">
+              <span class="badge badge--red">{L.blog_featured}</span>
+              <span class="pcard-kicker pcard-kicker--accent">{BLOG_CATEGORIES[featured.category]?.[lang]}</span>
+              <h2 class="h-lg" id="bf-title" style="margin:0">{featured.title}</h2>
+              <p class="muted mb-0">{featured.description}</p>
+              <time class="muted fs-meta" datetime={featured.date}>{shortDate(featured.date, lang)}{lang === 'ar' ? '، ' : ' · '}{readingLabel(readingTime(featured), lang)}</time>
+              <span class="link-arrow">{L.read_article} <Icon name="arrow" class="arrow" /></span>
+            </div>
+          </a>
+        </div>
+      </section>
+    )}
+    {/* a topic link (?topic=…) hides the featured article before first paint; site.js does the rest */}
+    <script is:inline>if (/[?&]topic=[^&]/.test(location.search)) { var f = document.querySelector('[data-blog-featured]'); if (f) f.hidden = true; }</script>
+
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="h-xl">{L.blog_latest}</h2>
+        <div class="grid grid-3">
+          {featured && <div data-post data-featured data-cat={featured.category} hidden><PostCard post={featured} lang={lang} /></div>}
+          {rest.map((p) => <div data-post data-cat={p.category}><PostCard post={p} lang={lang} /></div>)}
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
 </Base>
 <style>
+  .blog-head { padding-bottom: 0; }
+  .blog-filters { margin-top: 24px; }
+  .blog-filters button { position: relative; } /* keeps the sr-only counts inside the swipeable row */
+  .blog-filters .n { margin-inline-start: .45em; color: var(--ink-3); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .blog-filters [aria-pressed="true"] .n { color: var(--blush); }
+  /* phones: one swipeable row of topics instead of a seven-row block above the articles */
+  @media (max-width: 640px) {
+    .blog-filters { margin-inline: calc(-1 * var(--gutter)); padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+    .blog-filters .seg { flex: 1 1 100%; min-width: 0; flex-wrap: nowrap; overflow-x: auto; padding: 4px var(--gutter) 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .blog-filters .seg::-webkit-scrollbar { display: none; }
+    .blog-filters button { flex: none; white-space: nowrap; min-height: 40px; }
+  }
   .blog-feature { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); text-decoration: none; color: inherit; background: #fff; box-shadow: var(--shadow); transition: box-shadow .2s; }
   .blog-feature:hover { box-shadow: var(--shadow-lg); }
   .blog-feature img { display: block; width: 100%; height: 100%; min-height: 320px; object-fit: cover; }

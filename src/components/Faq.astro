@@ -1,4 +1,5 @@
 ---
+import { ldjson } from '../lib/seo.js';
 interface Props { items: { q: string; a: string }[]; schema?: boolean }
 const { items = [], schema = true } = Astro.props;
 const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
@@ -11,4 +12,4 @@ const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: i
     </details>
   ))}
 </div>
-{schema && items.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+{schema && items.length > 0 && <script type="application/ld+json" set:html={ldjson(ld)} />}{/* answers may contain HTML: '<' escaped */}

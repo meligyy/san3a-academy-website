@@ -33,6 +33,12 @@ export function num(n, lang, arabicDigits = false) {
   if (lang === 'ar' && arabicDigits) return s.replace(/[0-9]/g, (d) => AR_DIGITS[+d]);
   return s;
 }
+/** The label under a (Western-digit) stat number: on Arabic pages its digits turn Western too, so one stat
+ *  never mixes the two systems ("372 · خريجة، 2022–2026"). Running prose elsewhere keeps Arabic-Indic. */
+export const statLabel = (s, lang) => (lang === 'ar' && s ? String(s).replace(/[٠-٩]/g, (d) => AR_DIGITS.indexOf(d)) : s);
+/** Index numerals (01, 02 … steps, modules, principles) follow the page's prose digits; Arabic drops the
+ *  leading zero (a zero-padded "٠١" reads as a dot before the digit). */
+export const idx = (i, lang, pad = 0) => num(pad && lang !== 'ar' ? String(i).padStart(pad, '0') : String(i), lang, true);
 
 // Date label: full date for YYYY-MM-DD, month + year for YYYY-MM (when the exact day isn't known).
 export const fmtDate = (d, lang) => {

@@ -1,37 +1,34 @@
 ---
 import Base from '../layouts/Base.astro';
-import { url, lp, t, fmtDate } from '../lib/url.js';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import NewsCard from '../components/NewsCard.astro';
 import { s } from '../i18n/ui.js';
 import { news } from '../lib/content.js';
+import { eventState } from '../lib/dates.js';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
-const ar = lang === 'ar';
-const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
+// Upcoming events first (soonest first), then everything else, newest first by event or news date.
+const upcoming = news.filter((n) => n.kind === 'event' && ['upcoming', 'today'].includes(eventState(n.eventDate)))
+  .sort((a, b) => String(a.eventDate).localeCompare(String(b.eventDate)));
+const sortDate = (n) => String(n.kind === 'event' && n.eventDate ? n.eventDate : n.date);
+const rest = news.filter((n) => !upcoming.includes(n)).sort((a, b) => sortDate(b).localeCompare(sortDate(a)));
+const items = [...upcoming, ...rest];
 ---
-<Base lang={lang} title={L.nav_news} description={ar ? 'أخبار وفعاليات صنعة أكاديمي: دفعات جديدة، وتقديم مفتوح، وحفلات تخرج، وأخبار شركائنا في دبلومة الميكر وGirls Make وEduMakers.' : 'News and events from San3a Academy: new cohorts, open applications, graduations and partner news from the Maker Diploma, Girls Make and EduMakers.'} path="/news/">
+<Base lang={lang} title={L.news_seo_title} description={L.news_desc_meta} path="/news/">
   <section class="section" style="padding-bottom:24px">
     <div class="container">
-      <span class="eyebrow"><span class="diamond"></span>{L.nav_news}</span>
-      <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.8rem)">{L.nav_news}</h1>
+      <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_news }]} />
+      <h1 class="display">{L.nav_news}</h1>
+      <p class="lead">{L.news_lead}</p>
     </div>
   </section>
   <section class="section section--alt">
     <div class="container">
-      {news.length === 0 && <p class="empty">{ar ? 'الأخبار قريبًا.' : 'News coming soon.'}</p>}
-      <h2 class="sr-only">{ar ? 'آخر الأخبار' : 'Latest news'}</h2>
+      {items.length === 0 && <p class="empty">{lang === 'ar' ? 'الأخبار قريبًا.' : 'News coming soon.'}</p>}
+      <h2 class="sr-only">{lang === 'ar' ? 'آخر الأخبار' : 'Latest news'}</h2>
       <div class="grid grid-3">
-        {news.map((n) => (
-          <a class="ncard" href={lp(lang, `/news/${n.slug}/`)}>
-            <img src={url(n.image || '/images/photos/gen-rc-plane-workshop-group.jpg')} alt="" loading="lazy" width="640" height="360" />
-            <div class="nb">
-              <span class="pcard-kicker" style="color:var(--red)">{n.kind === 'event' ? (ar ? 'فعالية' : 'Event') : (ar ? 'خبر' : 'News')}</span>
-              <h3>{t(n.title, lang)}</h3>
-              <p>{t(n.summary, lang)}</p>
-              <time datetime={n.date}>{fmt(n.date)}</time>
-            </div>
-          </a>
-        ))}
+        {items.map((n) => <NewsCard item={n} lang={lang} />)}
       </div>
     </div>
   </section>

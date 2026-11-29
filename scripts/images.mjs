@@ -30,7 +30,7 @@ function walk(dir) {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) { if (p !== OUT) out.push(...walk(p)); }
+    if (e.isDirectory()) { if (p !== OUT && p !== path.join(IMG, 'og')) out.push(...walk(p)); } // og/: link-preview crops (scripts/og-images.mjs), never shown on a page
     else if (/\.(jpe?g|png)$/i.test(e.name) && !/-(800|1200)\.(jpe?g|png)$/i.test(e.name)) out.push(p);
   }
   return out;

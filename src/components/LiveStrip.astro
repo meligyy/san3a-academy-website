@@ -18,7 +18,7 @@ const st = nr && nr.start && Date.parse(nr.start) > Date.now() - 864e5 ? nr.stat
 const full = st === 'full' || st === 'waitlist', few = st === 'few';
 const any = d7 || d30 || govs || !!spark || full || few;
 ---
-<div class:list={['live-strip', dark && 'on-dark', live && !live.fresh && 'is-stale']} data-live-strip data-live-key={slug} data-next={nextRound ? JSON.stringify(nextRound) : undefined} hidden={!any} aria-live="polite">
+<div class:list={['live-strip', dark && 'on-dark', live && !live.fresh && 'is-stale']} data-live-strip data-live-key={slug} data-next={nextRound ? JSON.stringify(nextRound) : undefined} hidden={!any}>
   <span class="live-tag" data-live-label={L.live}><span class="live-dot" aria-hidden="true"></span>{liveTagText(live, lang, L.live)}</span>
   <span class="li" data-f="d7" hidden={!d7}><b data-v>{d7 ? liveNum(p.d7, lang) : ''}</b> {L.live_week}</span>
   {!compact && <span class="li" data-f="d30" hidden={!d30}><b data-v>{d30 ? liveNum(p.d30, lang) : ''}</b> {L.live_month}</span>}

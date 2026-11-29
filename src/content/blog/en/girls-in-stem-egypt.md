@@ -10,6 +10,7 @@ coverAlt: "A group of smiling teenage girls give thumbs-up and peace signs in a 
 keywords: ["girls in STEM Egypt", "women in engineering Egypt", "STEM programs for girls", "Girls Make Egypt", "free STEM program for girls Egypt", "STEM for teenage girls", "girls coding and making Egypt"]
 author: "San3a Academy Education Team"
 program: "girls-make"
+story: "joudy-w"
 related: ["why-kids-learn-better-by-making", "what-is-a-maker-diploma"]
 featured: false
 faq:
@@ -29,7 +30,7 @@ This guide covers the real barriers, why hands-on making breaks them down, what 
 
 ## Why girls in STEM in Egypt still face a gap
 
-Egyptian girls study science and maths, and many excel. International reports, including work by UNESCO, have pointed to a striking pattern across the Arab region: young women often study science in large numbers, yet noticeably fewer go on to build careers in engineering and technology.
+Egyptian girls study science and maths, and many excel. International reports, including UNESCO's [*Cracking the code* report on girls' and women's STEM education](https://unesdoc.unesco.org/ark:/48223/pf0000253479), have pointed to a striking pattern across the Arab region: young women often study science in large numbers, yet noticeably fewer go on to build careers in engineering and technology.
 
 So the gap rarely opens in the classroom. It opens at the transitions: choosing a secondary-school track, picking a university faculty, applying for a first technical job. At each step, a few more girls quietly decide that tech "isn't for someone like me". That is why any serious conversation about women in engineering in Egypt has to start long before graduation day, with the experiences girls have at 14, 15 and 16.
 
@@ -66,7 +67,7 @@ This is the idea behind constructionist learning, the heart of San3a Academy's m
 
 ## Girls Make: a free STEM program for girls built around making
 
-Girls Make is San3a Academy's free summer program for girls in Grades 8–11 (2nd preparatory to 2nd secondary) at government schools. It is sponsored by Chevron in collaboration with the Ministry of Petroleum and runs in seven governorates: Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut and Aswan. A talented girl in Aswan should not have to move to the capital to get her hands on a 3D printer.
+[Girls Make](../../programs/girls-make/) is San3a Academy's free summer program for girls in Grades 8–11 (2nd preparatory to 2nd secondary) at government schools. It is sponsored by Chevron in collaboration with the Ministry of Petroleum and runs in seven governorates: Cairo, Alexandria, Sharqia (Zagazig), Dakahlia (Mansoura), Ismailia, Assiut and Aswan. A talented girl in Aswan should not have to move to the capital to get her hands on a 3D printer.
 
 The format also answers the questions families tend to ask. The 2027 cycle runs for 11 weeks, from June to September, three days a week from 11 am to 4 pm, at a hub in each girl's own governorate. Selection follows four clear steps: an online application, an interview, a bootcamp and final acceptance.
 

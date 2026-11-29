@@ -10,6 +10,7 @@ coverAlt: "A smiling educator helps a boy build a project from a cardboard box i
 keywords: ["school makerspace", "makerspace on a budget", "STEM lab for schools Egypt", "how to start a makerspace", "makerspace starter kit", "makerspace safety rules", "teacher training for makerspaces"]
 author: "San3a Academy Education Team"
 program: "edumakers"
+story: "ms-hanan"
 related: ["design-thinking-in-the-classroom", "3d-printing-vs-laser-cutting"]
 featured: false
 faq:

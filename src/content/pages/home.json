@@ -1,4 +1,14 @@
 {
+  "seo": {
+    "title": {
+      "en": "San3a Academy | Hands-on STEM & Maker Courses in Cairo",
+      "ar": "صنعة أكاديمي | كورسات STEM وروبوتكس وتصنيع رقمي في القاهرة"
+    },
+    "description": {
+      "en": "Hands-on robotics, coding, electronics and digital fabrication courses for kids, students and teachers in Maadi, Cairo. Learn by building real projects.",
+      "ar": "كورسات عملية في الروبوتكس والبرمجة والإلكترونيات والتصنيع الرقمي للأطفال والطلبة والمدرسين في المعادي بالقاهرة. اتعلّم بإيدك وابني مشروع حقيقي."
+    }
+  },
   "hero": {
     "eyebrow": {
       "en": "San3a Academy · Cairo",
@@ -9,8 +19,8 @@
       "ar": "اتعلّم بإيدك"
     },
     "lead": {
-      "en": "Hands-on programs in digital fabrication, electronics, code and design thinking — for kids, youth and educators. Real tools, real projects, from idea to working prototype.",
-      "ar": "برامج عملية في التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي — للأطفال والشباب والمدرسين. أدوات حقيقية ومشاريع حقيقية، من الفكرة لحد نموذج شغّال."
+      "en": "Hands-on programs in digital fabrication, electronics, code and design thinking — for kids, youth and educators. Real projects, from idea to working prototype — in Maadi, Cairo, and with partners in seven governorates.",
+      "ar": "برامج عملية في التصنيع الرقمي والإلكترونيات والبرمجة والتفكير التصميمي — للأطفال والشباب والمدرسين. مشاريع حقيقية من الفكرة لحد نموذج شغّال — في المعادي بالقاهرة ومع شركائنا في ٧ محافظات."
     },
     "ctaPrimary": {
       "en": "Explore programs",
@@ -56,6 +66,7 @@
         "audience": "youth",
         "image": "/images/photos/md-maker-wiring-breadboard.jpg",
         "focus": "50% 30%",
+        "shapesPos": "right",
         "href": "/youth/",
         "word": {
           "en": "smart devices.",
@@ -108,8 +119,8 @@
       "ar": "أكاديمية واحدة. ٣ طرق للتصنيع."
     },
     "lead": {
-      "en": "Every audience has its own programs, its own colour and the same promise: you learn by building something real.",
-      "ar": "لكل فئة برامجها ولونها، وكلهم ليهم نفس الوعد: هتتعلم وانت بتبني حاجة حقيقية."
+      "en": "Each path has its own programs and the same promise: you learn by building something real.",
+      "ar": "لكل فئة برامجها، وكلهم ليهم نفس الوعد: هتتعلم وانت بتبني حاجة حقيقية."
     },
     "items": [
       {
@@ -124,7 +135,9 @@
         "image": "/images/photos/md-graduate-presenting-project.jpg",
         "en": "Students and fresh graduates building real projects — and the skills to get hired.",
         "ar": "طلبة وخريجين جداد بيبنوا مشاريع حقيقية — والمهارات اللي بتفتح لهم سوق الشغل.",
-        "focus": "60% 40%"
+        "focus": "60% 40%",
+        "zoom": "1.5",
+        "zoomAt": "62% 85%"
       },
       {
         "key": "educators",
@@ -220,9 +233,24 @@
         "ar": "من خريجي دبلومة الميكر لقوا شغل أفضل"
       }
     ],
+    "stories": [
+      {
+        "slug": "ebram-gadelrb",
+        "pull": {
+          "en": "The Maker Diploma taught me how to turn curiosity into action, how to see every failure as a prototype for something better, and how to approach problems with creativity instead of fear.",
+          "ar": "دبلومة الميكر علّمتني أحوّل الفضول لفعل، وأشوف كل فشل كنموذج أولي لحاجة أحسن، وأواجه المشاكل بالإبداع بدل الخوف."
+        }
+      },
+      {
+        "slug": "malak-i"
+      },
+      {
+        "slug": "israa-abdulfattah"
+      }
+    ],
     "source": {
       "en": "San3a Academy Profile, July 2026 · Maker Diploma graduate survey",
-      "ar": "ملف صنعة أكاديمي، يوليو ٢٠٢٦ · استبيان خريجي دبلومة الميكر"
+      "ar": "ملف صنعة أكاديمي، يوليو ٢٠٢٦، استبيان خريجي دبلومة الميكر"
     }
   },
   "partners": {
@@ -247,6 +275,42 @@
     "cta": {
       "en": "Partner with us",
       "ar": "شاركنا"
+    }
+  },
+  "next": {
+    "eyebrow": {
+      "en": "For learners & parents",
+      "ar": "للمتعلمين وأولياء الأمور"
+    },
+    "title": {
+      "en": "Not sure which program fits?",
+      "ar": "مش عارف أنهي برنامج يناسبك؟"
+    },
+    "text": {
+      "en": "Browse every program, or tell us about yourself or your child and we’ll help you choose.",
+      "ar": "تصفّح كل البرامج، أو احكيلنا عنك أو عن طفلك وإحنا نساعدك تختار."
+    },
+    "cta": {
+      "en": "Find your program",
+      "ar": "اختار برنامجك"
+    },
+    "ask": {
+      "en": "Ask us",
+      "ar": "اسألنا"
+    }
+  },
+  "latest": {
+    "eyebrow": {
+      "en": "Latest",
+      "ar": "الجديد"
+    },
+    "title": {
+      "en": "News & articles",
+      "ar": "آخر الأخبار والمقالات"
+    },
+    "allArticles": {
+      "en": "All articles",
+      "ar": "كل المقالات"
     }
   }
 }

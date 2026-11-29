@@ -5,9 +5,13 @@ import Icon from '../components/Icon.astro';
 import Shapes from '../components/Shapes.astro';
 import CtaBand from '../components/CtaBand.astro';
 import CaseCard from '../components/CaseCard.astro';
-import { url, lp, t, pctOf } from '../lib/url.js';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Img from '../components/Img.astro';
+import { url, lp, t, pctOf, idx, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { cases, getProgram } from '../lib/content.js';
+import { seo } from '../lib/seo.js';
+import { bidiHtml } from '../lib/bidi.js';
+import { cases, getProgram, altFor } from '../lib/content.js';
 import { site } from '../data/site.js';
 
 interface Props { lang: 'en' | 'ar'; cs: any }
@@ -16,54 +20,63 @@ const L = s(lang);
 const ar = lang === 'ar';
 const c = cs[lang] || cs.en;
 const pr = cs.program ? getProgram(cs.program) : null;
-const related = cases.filter((x) => x.slug !== cs.slug).slice(0, 3);
+const prTitle = pr ? (pr[lang] || pr.en).title : '';
+const applyOpen = pr && pr.tally && (pr.status || 'open') === 'open';
+// More case studies: same program first, then same audience, then the usual order
+const score = (x) => (cs.program && x.program === cs.program ? 2 : 0) + (x.audience === cs.audience ? 1 : 0);
+const related = cases.filter((x) => x.slug !== cs.slug).sort((a, b) => score(b) - score(a) || (a.order ?? 99) - (b.order ?? 99)).slice(0, 3);
+const pName = (p) => (ar && p.nameAr ? p.nameAr : p.name);
+const heroAlt = cs.imageAlt ? t(cs.imageAlt, lang) : altFor(cs.image, lang);
+const crumb = String(c.kicker || '').split('·').pop().trim() || c.title;
 const iconAlias = { cap: 'award', gear: 'tool', idea: 'spark', school: 'book', team: 'users' };
 const icon = (n) => iconAlias[n] || n || 'spark';
 const has = (a) => Array.isArray(a) && a.length > 0;
 // balanced column count, so 6 items sit 3 × 2 instead of 5 + 1
 const cols = (n, max = 4) => (n <= max ? n : n % 3 === 0 ? 3 : n % 4 === 0 ? 4 : n === 5 ? 5 : 3);
 const path = `/partners/cases/${cs.slug}/`;
+const S = seo(Astro.site);
+const pageUrl = S.page(lang, path);
+// No datePublished/dateModified: the case JSON has no publication dates yet (never derived from `years`).
 const schema = {
-  '@context': 'https://schema.org', '@type': 'Article', headline: c.title, description: c.seoDescription || c.summary,
-  inLanguage: ar ? 'ar' : 'en', about: (cs.partners || []).map((p) => ({ '@type': 'Organization', name: p.name })),
-  publisher: { '@type': 'Organization', name: 'San3a Academy' },
+  '@context': 'https://schema.org', '@type': 'Article', '@id': `${pageUrl}#article`,
+  headline: c.title, description: c.seoDescription || c.summary, inLanguage: ar ? 'ar' : 'en',
+  url: pageUrl, mainEntityOfPage: pageUrl,
+  ...(cs.image ? { image: [S.abs(url(cs.image))] } : {}),
+  author: S.orgRef, publisher: S.orgRef,
+  about: (cs.partners || []).map((p) => ({ '@type': 'Organization', name: pName(p), ...(ar && p.nameAr ? { alternateName: p.name } : {}) })),
+  ...(pr ? { mentions: { '@id': `${S.page(lang, `/programs/${pr.slug}/`)}#course` } } : {}),
 };
 const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy')}`;
 ---
 <Base lang={lang} title={c.title} description={c.seoDescription || c.summary} path={path} image={cs.image} audience={cs.audience} type="article" schema={schema}>
   <section class="cs-hero" data-audience={cs.audience}>
+    <!-- brand shapes: the background X and the bar beside the photo (two per layout) -->
     <div class="cs-deco" aria-hidden="true">
       <Shapes variant="x" class="cs-x" />
-      <Shapes variant="diamonds" class="cs-d" />
     </div>
     <div class="container cs-hero-grid">
       <div class="cs-hero-copy">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span>
-          <a href={lp(lang, '/partners/')}>{L.nav_partners}</a><span aria-hidden="true">/</span>
-          <a href={lp(lang, '/partners/cases/')}>{L.nav_cases}</a>
-        </nav>
+        <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_partners, href: '/partners/' }, { label: L.nav_cases, href: '/partners/cases/' }, { label: crumb }]} />
         <span class="eyebrow"><span class="diamond"></span>{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
-        <h1 class="cs-title">{c.title}</h1>
-        <p class="lead">{c.summary}</p>
+        <h1 class="cs-title" set:html={bidiHtml(c.title, lang)} />
+        <p class="lead">{c.teaser || c.summary}</p>
         {has(cs.partners) && (
           <div class="cs-partners">
             <span>{ar ? 'بالشراكة مع' : 'In partnership with'}</span>
             <ul>
               {cs.partners.map((p) => (
-                <li>{p.logo ? <img src={url(p.logo)} alt={p.name} loading="eager" /> : <b>{p.name}</b>}</li>
+                <li>{p.logo ? <Img src={p.logo} alt={pName(p)} sizes="180px" loading="eager" /> : <b>{pName(p)}</b>}</li>
               ))}
             </ul>
           </div>
         )}
       </div>
       <figure class="cs-hero-media">
-        <img src={url(cs.image)} alt="" fetchpriority="high" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
-        <Shapes variant="cluster" class="cs-media-shapes" />
+        <Img src={cs.image} alt={heroAlt} sizes="(max-width: 900px) 100vw, 46vw" loading="eager" fetchpriority="high" style={cs.imageFocus ? `object-position:${cs.imageFocus}` : undefined} />
         {has(c.outcomes) && (
           <div class="cs-badge">
             <span class="n ltr" data-count>{c.outcomes[0].n}</span>
-            <span class="l">{c.outcomes[0].label}</span>
+            <span class="l">{statLabel(c.outcomes[0].short || c.outcomes[0].label, lang)}</span>
           </div>
         )}
         <span class="cs-media-bar" aria-hidden="true"></span>
@@ -86,7 +99,6 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section">
       <div class="container cs-split">
         <div class="cs-callout reveal">
-          <Shapes variant="x" class="cs-callout-x" />
           <span class="eyebrow"><span class="diamond"></span>{ar ? 'نقطة البداية' : 'The challenge'}</span>
           <h2 class="h-lg">{c.challenge.title}</h2>
         </div>
@@ -99,14 +111,14 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section section--alt">
       <div class="container">
         <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{ar ? 'إزاي اشتغلنا' : 'The approach'}</span>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'كيف عملنا' : 'The approach'}</span>
           <h2 class="h-xl">{c.approach.title}</h2>
           {c.approach.lead && <p class="lead">{c.approach.lead}</p>}
         </div></div>
         <ol class="cs-flow" style={`--cols:${cols(c.approach.steps.length)}`}>
           {c.approach.steps.map((st, i) => (
             <li class:list={['reveal', (i + 1) % cols(c.approach.steps.length) === 0 && 'row-end']}>
-              <span class="cs-node" aria-hidden="true"><span class="ltr">{String(i + 1).padStart(2, '0')}</span></span>
+              <span class="cs-node" aria-hidden="true"><span class="ltr">{idx(i + 1, lang, 2)}</span></span>
               <h3>{st.title}</h3>
               <p>{st.body}</p>
             </li>
@@ -120,8 +132,8 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section">
       <div class="container">
         <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{ar ? 'مكوّنات البرنامج' : 'Program design'}</span>
-          <h2 class="h-xl">{ar ? 'البرنامج مبني من إيه' : 'What the program is made of'}</h2>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'تصميم البرنامج' : 'Program design'}</span>
+          <h2 class="h-xl">{ar ? 'مكوّنات البرنامج' : 'What the program is made of'}</h2>
         </div></div>
         <div class="cs-blocks" style={`--cols:${cols(c.components.length, 3)}`}>
           {c.components.map((b) => (
@@ -141,14 +153,13 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
       <div class="container">
         <div class="cs-outcomes-head">
           <span class="eyebrow" style="color:#fff"><span class="diamond"></span>{ar ? 'النتائج' : 'Outcomes'}</span>
-          <Shapes variant="cluster" style="font-size:24px;color:#fff" />
         </div>
         <ul class="cs-stats" style={`--cols:${cols(c.outcomes.length)}`}>
           {c.outcomes.map((o, k) => (
             <li>
               <span class="n ltr" data-count data-count-delay={k * 120}>{o.n}</span>
               {pctOf(o.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(o.n)}`}><i></i></span>}
-              <span class="l">{o.label}</span>
+              <span class="l">{statLabel(o.label, lang)}</span>
             </li>
           ))}
         </ul>
@@ -162,7 +173,7 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
         {has(c.timeline) && (
           <div>
             <span class="eyebrow"><span class="diamond"></span>{ar ? 'المحطات' : 'Milestones'}</span>
-            <h2 class="h-lg">{ar ? 'الحكاية على الخط الزمني' : 'How it unfolded'}</h2>
+            <h2 class="h-xl">{ar ? 'كيف تطوّر البرنامج' : 'How it unfolded'}</h2>
             <ol class="cs-tl">
               {c.timeline.map((m) => (<li class="reveal"><span class="when">{m.when}</span><p>{m.what}</p></li>))}
             </ol>
@@ -183,9 +194,16 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section section--tight">
       <div class="container">
         <div class="cs-gallery">
-          {cs.gallery.slice(0, 4).map((g) => (
-            <img class="reveal" src={url(g.src)} alt={g.alt ? t(g.alt, lang) : ''} loading="lazy" style={g.focus ? `object-position:${g.focus}` : undefined} />
-          ))}
+          {cs.gallery.slice(0, 4).map((g, i) => {
+            // the caption describes the photo (the approved alt text unless a caption is given), so the img itself is alt=""
+            const cap = g.caption ? t(g.caption, lang) : g.alt ? t(g.alt, lang) : '';
+            return (
+              <figure class="reveal">
+                <Img src={g.src} alt="" sizes={`(max-width: 760px) 100vw, ${i === 0 ? 42 : i === 3 ? 46 : 23}vw`} loading="lazy" style={g.focus ? `object-position:${g.focus}` : undefined} />
+                {cap && <figcaption>{cap}</figcaption>}
+              </figure>
+            );
+          })}
         </div>
       </div>
     </section>
@@ -206,7 +224,12 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
             <span class="cs-card-bar" aria-hidden="true"></span>
             <h2 class="h-md">{c.next.title}</h2>
             <div class="prose" set:html={c.next.html} />
-            {pr && <a class="link-arrow mt-2" href={lp(lang, `/programs/${pr.slug}/`)}>{(pr[lang] || pr.en).title} <Icon name="arrow" class="arrow" /></a>}
+            {pr && (
+              <div class="cs-next-actions">
+                {applyOpen && <a class="btn btn-primary" href={lp(lang, `/programs/${pr.slug}/#apply`)} data-track="apply_click">{ar ? `التقديم في ${prTitle}` : `Apply to ${prTitle}`} <Icon name="arrow" class="arrow" /></a>}
+                <a class="link-arrow" href={lp(lang, `/programs/${pr.slug}/`)}>{ar ? `عن برنامج ${prTitle}` : `About ${prTitle}`} <Icon name="arrow" class="arrow" /></a>
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -215,9 +238,9 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
 
   <section class="section section--tight">
     <div class="container">
-      <CtaBand title={ar ? 'نبني برنامج زي ده معاك؟' : 'Build a program like this with us'} text={ar ? 'احكيلنا عن مؤسستك ومتعلمينك، وهنرجعلك خلال يومين عمل باقتراح.' : 'Tell us about your organisation and learners — we reply within two working days with a proposal.'}>
-        <a class="btn btn-white btn-lg" href={mail}><Icon name="mail" style="width:20px;height:20px" />{site.email}</a>
-        <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/partners/')}>{L.nav_partners}</a>
+      <CtaBand title={ar ? 'هل نبني برنامجًا مماثلًا معكم؟' : 'Build a program like this with us'} text={ar ? 'حدّثونا عن مؤسستكم ومتعلميكم، وسنعود إليكم باقتراح خلال يومَي عمل.' : 'Tell us about your organisation and learners — we reply within two working days with a proposal.'}>
+        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/#enquire')} data-track="partner_click">{ar ? 'تواصلوا مع فريق الشراكات' : 'Talk to our partnerships team'} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-outline btn-lg cs-cta-mail" style="color:#fff" href={mail} data-track="partner_email"><Icon name="mail" style="width:20px;height:20px" /><span class="ltr">{site.email}</span></a>
       </CtaBand>
     </div>
   </section>
@@ -226,7 +249,7 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
     <section class="section section--alt">
       <div class="container">
         <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة تانية' : 'More case studies'}</span>
+          <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة أخرى' : 'More case studies'}</span>
         </div>
           <a class="btn btn-outline" href={lp(lang, '/partners/cases/')}>{ar ? 'كل قصص الشراكة' : 'All case studies'} <Icon name="arrow" class="arrow" /></a>
         </div>
@@ -241,26 +264,24 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
 <style>
   .cs-hero { position: relative; overflow: hidden; background: var(--night); color: #fff; }
   .cs-hero .eyebrow { color: var(--blush); }
-  .cs-hero .breadcrumb a, .cs-hero .breadcrumb span { color: #E8D9DD; }
-  .cs-hero .lead { color: #E8D9DD; }
+  .cs-hero .breadcrumb a, .cs-hero .breadcrumb span { color: var(--on-dark); }
+  .cs-hero .lead { color: var(--on-dark); }
   .cs-deco :global(.cs-x) { position: absolute; width: 420px; height: 420px; inset-inline-start: -120px; top: -140px; color: rgba(255,255,255,.04); }
-  .cs-deco :global(.cs-d) { position: absolute; width: 120px; height: 220px; inset-inline-end: 6%; bottom: -40px; color: rgba(209,30,36,.18); }
   .cs-hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(28px, 5vw, 64px); align-items: center; padding-block: clamp(36px, 5vw, 72px) clamp(48px, 6vw, 88px); }
-  .cs-title { color: #fff; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.02; margin: 10px 0 16px; }
-  :global(html[lang="ar"]) .cs-title { text-transform: none; line-height: 1.35; font-weight: 700; font-size: clamp(1.7rem, 3.2vw, 2.6rem); }
+  .cs-title { color: #fff; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: var(--fs-h1-article); line-height: 1.02; margin: 10px 0 16px; }
+  :global(html[lang="ar"]) .cs-title { text-transform: none; line-height: 1.35; font-weight: 700; }
   .cs-partners { margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
-  .cs-partners > span { font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #CDB7BE; }
-  :global(html[lang="ar"]) .cs-partners > span { letter-spacing: 0; font-size: .9rem; text-transform: none; }
+  .cs-partners > span { font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--on-dark-2); }
+  :global(html[lang="ar"]) .cs-partners > span { text-transform: none; }
   .cs-partners ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .cs-partners li { background: #fff; border-radius: 10px; padding: 8px 14px; display: flex; align-items: center; min-height: 52px; }
-  .cs-partners li img { height: 34px; width: auto; max-width: 150px; object-fit: contain; }
+  .cs-partners li { background: #fff; border-radius: 10px; padding: 8px 14px; display: flex; align-items: center; min-height: 60px; }
+  .cs-partners li img { height: 44px; width: auto; max-width: 180px; object-fit: contain; }
   .cs-partners li b { color: var(--night); font-size: .9rem; }
   .cs-hero-media { position: relative; margin: 0; }
-  .cs-hero-media img { width: 100%; aspect-ratio: 4 / 3.2; object-fit: cover; border-radius: var(--radius-lg); box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
-  .cs-hero-media :global(.cs-media-shapes) { position: absolute; top: 16px; inset-inline-start: 16px; color: #fff; font-size: 24px; filter: drop-shadow(0 2px 6px rgba(36,13,24,.4)); }
+  .cs-hero-media img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3.2; object-fit: cover; border-radius: var(--radius-lg); box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
   .cs-badge { position: absolute; inset-inline-start: -22px; bottom: -22px; max-width: 220px; background: #fff; color: var(--night); border-radius: var(--radius); padding: 14px 18px 14px; box-shadow: 0 18px 40px -16px rgba(0,0,0,.45); border-top: 5px solid var(--red); animation: csBadge .9s .5s cubic-bezier(.2,.7,.2,1) both; }
-  .cs-badge .n { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: 2rem; line-height: 1; color: var(--red); }
-  .cs-badge .l { display: block; margin-top: 4px; font-size: .86rem; font-weight: 700; line-height: 1.35; }
+  .cs-badge .n { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: 2rem; line-height: 1; color: var(--detail); }
+  .cs-badge .l { display: block; margin-top: 4px; font-size: var(--fs-meta); font-weight: 700; line-height: 1.35; }
   @keyframes csBadge { from { opacity: 0; transform: translateY(14px) scale(.96); } }
   @media (prefers-reduced-motion: reduce) { .cs-badge { animation: none; } }
   .cs-media-bar { position: absolute; width: 14px; height: 38%; inset-inline-end: -14px; bottom: 28px; background: var(--accent, var(--red)); border-radius: 2px; }
@@ -270,8 +291,8 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
   .cs-facts-wrap { position: relative; z-index: 2; margin-top: -34px; }
   .cs-facts { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 1px; margin: 0; background: var(--line-2); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; }
   .cs-facts > div { padding: 18px 22px; background: #fff; }
-  .cs-facts dt { display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
-  :global(html[lang="ar"]) .cs-facts dt { letter-spacing: 0; font-size: .85rem; text-transform: none; }
+  .cs-facts dt { display: flex; align-items: center; gap: 8px; font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
+  :global(html[lang="ar"]) .cs-facts dt { text-transform: none; }
   .cs-facts .dmd { width: 8px; height: 8px; background: var(--red); transform: rotate(45deg); flex: none; }
   .cs-facts dd { margin: 6px 0 0; font-weight: 700; color: var(--night); line-height: 1.4; }
   @media (max-width: 900px) { .cs-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -317,8 +338,8 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
   @media (max-width: 900px) { .cs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 420px) { .cs-stats { grid-template-columns: minmax(0, 1fr); } }
   .cs-stats li { border-top: 2px solid rgba(255,255,255,.35); padding-top: 14px; }
-  .cs-stats .n { display: block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1; }
-  .cs-stats .l { display: block; margin-top: 8px; color: #F0E1E4; font-size: .96rem; line-height: 1.45; }
+  .cs-stats .n { display: inline-block; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1; }
+  .cs-stats .l { display: block; margin-top: 8px; color: var(--on-dark); font-size: var(--fs-sm); line-height: 1.45; }
 
   .cs-tl-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
   .cs-tl { list-style: none; margin: 22px 0 0; padding: 0; }
@@ -326,24 +347,35 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'شراكة
   .cs-tl li::before { content: ""; position: absolute; top: 6px; inset-inline-start: 0; width: 12px; height: 12px; background: var(--red); transform: rotate(45deg); }
   .cs-tl li::after { content: ""; position: absolute; top: 22px; bottom: 2px; inset-inline-start: 5px; width: 2px; background: var(--line); }
   .cs-tl li:last-child::after { display: none; }
-  .cs-tl .when { font-family: Montserrat, var(--f-display); font-weight: 800; color: var(--red); font-size: .95rem; }
+  .cs-tl .when { font-family: Montserrat, var(--f-display); font-weight: 800; color: var(--detail); font-size: .95rem; }
   .cs-tl p { margin: 4px 0 0; color: var(--ink-2); }
   .cs-quote { position: sticky; top: calc(var(--header-h, 72px) + 24px); margin: 0; background: var(--night); color: #fff; border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 40px); overflow: hidden; }
   .cs-quote::after { content: ""; position: absolute; inset: auto 0 0 0; height: 8px; background: var(--stripes); }
   .cs-quote .qm { display: block; font-family: Arvo, Georgia, serif; font-size: 5rem; line-height: .7; color: var(--red); height: 2.6rem; }
   .cs-quote blockquote { margin: 0; font-family: var(--f-sub); font-weight: 700; font-size: 1.2rem; line-height: 1.55; }
   .cs-quote figcaption { margin-top: 16px; display: flex; flex-direction: column; gap: 2px; }
-  .cs-quote small { color: #D9C6CB; }
-  @media (max-width: 900px) { .cs-tl-grid { grid-template-columns: minmax(0, 1fr); } .cs-quote { position: static; } }
+  .cs-quote small { color: var(--on-dark-2); font-size: var(--fs-meta); }
+  /* relative, not static: the quote's stripe bar (::after) is positioned against it */
+  @media (max-width: 900px) { .cs-tl-grid { grid-template-columns: minmax(0, 1fr); } .cs-quote { position: relative; top: auto; } }
 
-  .cs-gallery { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 12px; }
-  .cs-gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
-  .cs-gallery img:first-child { grid-row: span 2; }
-  .cs-gallery img:nth-child(4) { grid-column: span 2; }
-  @media (max-width: 760px) { .cs-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 200px 150px 150px; } .cs-gallery img:first-child { grid-column: span 2; grid-row: auto; } .cs-gallery img:nth-child(4) { grid-column: span 2; } }
+  /* captions sit on a gradient at the foot of each photo, so the mosaic keeps its shape */
+  .cs-gallery { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 240px 240px; gap: 12px; }
+  .cs-gallery figure { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius); background: var(--night); }
+  .cs-gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .cs-gallery figure:first-child { grid-row: span 2; }
+  .cs-gallery figure:nth-child(4) { grid-column: span 2; }
+  .cs-gallery figcaption { position: absolute; inset: auto 0 0 0; padding: 28px 14px 10px; color: #fff; font-size: var(--fs-meta); line-height: 1.4; background: linear-gradient(180deg, rgba(36,13,24,0) 0%, rgba(36,13,24,.82) 55%); }
+  @media (max-width: 760px) {
+    .cs-gallery { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+    .cs-gallery figure, .cs-gallery figure:first-child, .cs-gallery figure:nth-child(4) { grid-column: auto; grid-row: auto; }
+    .cs-gallery img { height: auto; aspect-ratio: 3 / 2; }
+  }
 
   .cs-card { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(24px, 3.5vw, 36px); overflow: hidden; }
   .cs-card-bar { position: absolute; top: 0; inset-inline-start: 0; width: 64px; height: 6px; background: var(--red); }
   .cs-card--next .cs-card-bar { background: var(--night); width: 100%; height: 6px; background: var(--stripes); }
   .cs-card h2 { margin-top: 6px; }
+  .cs-next-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 18px; }
+  .cs-next-actions .btn { white-space: normal; }
+  @media (max-width: 480px) { .cs-cta-mail { font-size: .95rem; padding-inline: 1em; } }
 </style>

@@ -1,23 +1,27 @@
 ---
 import Shapes from './Shapes.astro';
 import { site } from '../data/site.js';
+import { fillDeep } from '../lib/figures.js';
+import { statLabel } from '../lib/url.js';
 interface Props { lang: 'en' | 'ar'; title?: string }
 const { lang, title } = Astro.props;
+const label = title || (lang === 'ar' ? 'الدليل من برامجنا' : 'Proof from our own programs');
+const impact = fillDeep(site.impact); // headline figures come from site.figures
 ---
-<section class="stripes" aria-label={title || (lang === 'ar' ? 'أثرنا بالأرقام' : 'Our impact in numbers')}>
+<section class="stripes" aria-label={label}>
   <div class="container" style="padding-block:clamp(36px,5vw,56px)">
     <div class="flex items-center gap-2" style="justify-content:space-between;margin-bottom:8px;flex-wrap:wrap">
-      <span class="eyebrow" style="color:#fff;margin:0">{title || (lang === 'ar' ? 'الدليل من برامجنا' : 'Proof from our own programs')}</span>
+      <span class="eyebrow" style="color:#fff;margin:0">{label}</span>
       <Shapes variant="cluster" style="font-size:24px;color:#fff" />
     </div>
     <div class="stats">
-      {site.impact.map((i, k) => (
+      {impact.map((i, k) => (
         <div class="stat">
           <div class="n ltr" data-count data-count-delay={k * 140}>{i.n}</div>
-          <div class="l">{i[lang]}</div>
+          <div class="l">{statLabel(i[lang], lang)}</div>
         </div>
       ))}
     </div>
-    <p style="margin:14px 0 0;font-size:.85rem;color:#F1DCE0">{site.impactSource[lang]}</p>
+    <p class="fs-meta" style="margin:14px 0 0;color:var(--on-dark)">{site.impactSource[lang]}</p>
   </div>
 </section>

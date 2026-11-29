@@ -1,58 +1,117 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { url, lp } from '../lib/url.js';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CopyText from '../components/CopyText.astro';
+import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
+import { seo } from '../lib/seo.js';
+import { bidiHtml } from '../lib/bidi.js';
 import { site } from '../data/site.js';
 import { programsFor } from '../lib/content.js';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
+const S = seo(Astro.site);
+const socialName = { facebook: 'Facebook', instagram: 'Instagram', linkedin: 'LinkedIn', youtube: 'YouTube', tiktok: 'TikTok' };
+const socialAr = { facebook: 'فيسبوك', instagram: 'إنستجرام', linkedin: 'لينكدإن', youtube: 'يوتيوب', tiktok: 'تيك توك' };
 const socials = Object.entries(site.socials).filter(([, v]) => v);
 const routes = [
-  { k: 'kids', t: ar ? 'ولي أمر وعايز تسجّل لطفلك؟' : 'A parent looking for a kids program?' },
-  { k: 'youth', t: ar ? 'طالب أو خريج وعايز تتعلّم مهارة جديدة؟' : 'A student or graduate looking to upskill?' },
-  { k: 'educators', t: ar ? 'مدرس أو ميسّر؟' : 'A teacher or facilitator?' },
+  { k: 'kids', t: ar ? 'ولي أمر وعايز تسجّل لطفلك؟' : 'A parent looking for a kids program?', all: ar ? 'كل برامج الأطفال' : 'All programs for kids' },
+  { k: 'youth', t: ar ? 'طالب أو خريج وعايز تتعلّم مهارة جديدة؟' : 'A student or graduate looking to upskill?', all: ar ? 'كل برامج الشباب' : 'All programs for youth' },
+  { k: 'educators', t: ar ? 'مدرس أو ميسّر؟' : 'A teacher or facilitator?', all: ar ? 'كل برامج المدرسين' : 'All programs for educators' },
 ];
+const title = ar ? 'تواصل مع صنعة أكاديمي — المعادي، القاهرة' : 'Contact San3a Academy — Maadi, Cairo';
+const generalMail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'سؤال لصنعة أكاديمي' : 'Question for San3a Academy')}`;
+const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name: title, url: S.page(lang, '/contact/'), inLanguage: ar ? 'ar' : 'en', about: S.orgRef };
 ---
-<Base lang={lang} title={L.contact_us} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للأطفال أو الشباب أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for kids, youth or educators.`} path="/contact/">
-  <section class="section" style="padding-bottom:24px">
+<Base lang={lang} title={title} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للأطفال أو الشباب أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for kids, youth or educators.`} path="/contact/" schema={schema}>
+  <section class="page-hero">
     <div class="container">
-      <span class="eyebrow"><span class="diamond"></span>{L.contact_us}</span>
-      <h1 class="display" style="font-size:clamp(2.2rem,5vw,3.8rem)">{ar ? 'يلا نتكلم' : 'Let’s talk'}</h1>
-      <p class="lead">{ar ? 'أسرع طريقة للتسجيل هي استمارة البرنامج — فريقنا بيرد على واتساب خلال ساعات. لأي سؤال تاني، كلمنا هنا.' : 'The fastest way to join is the program’s application form — our team replies on WhatsApp within hours. For anything else, reach us here.'}</p>
+      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.contact_us }]} />
+      <span class="eyebrow">{L.contact_us}</span>
+      <h1 class="display" style="max-width:18ch">{ar ? 'زورنا في المعادي أو كلّمنا' : 'Visit us in Maadi or get in touch'}</h1>
+      <p class="lead">{ar
+        ? `أسرع طريقة تنضم بيها لبرنامج هي استمارة التقديم بتاعته: بعدها فريقنا بيكلمك على واتساب بالمواعيد والأسعار والخطوات الجاية. لأي حاجة تانية، ${site.whatsapp ? 'كلّمنا على واتساب أو ' : ''}ابعتلنا إيميل أو زورنا في مقر صنعة.`
+        : `The fastest way to join a program is its application form: our team then contacts you on WhatsApp with dates, fees and next steps. For anything else, ${site.whatsapp ? 'message us on WhatsApp, ' : ''}email us or visit San3a HQ.`}</p>
     </div>
+    <div class="stripe-edge" aria-hidden="true"></div>
   </section>
-  <section class="section section--alt">
-    <div class="container grid grid-3">
-      <a class="card card-pad" style="text-decoration:none" href={`mailto:${site.email}`}>
-        <Icon name="mail" diamond style="width:48px;height:48px" /><h2 class="h-sm mt-2">{L.email_us}</h2><p class="ltr mb-0" style="color:var(--red);font-weight:700">{site.email}</p>
-      </a>
-      <a class="card card-pad" style="text-decoration:none" href={site.mapUrl} target="_blank" rel="noopener">
-        <Icon name="pin" diamond style="width:48px;height:48px" /><h2 class="h-sm mt-2">{L.location}</h2><p class="mb-0">{site.address[lang]}</p>
-      </a>
-      <div class="card card-pad">
-        <Icon name="globe" diamond style="width:48px;height:48px" /><h2 class="h-sm mt-2">{ar ? 'تابعنا' : 'Follow us'}</h2>
-        <div class="socials" style="margin-top:8px">{socials.map(([k, v]) => <a href={v} target="_blank" rel="noopener" aria-label={k} style="background:var(--night);color:#fff"><Icon name={k} /></a>)}</div>
-        {site.whatsapp && <a class="btn btn-primary mt-2" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:18px;height:18px" />WhatsApp</a>}
+
+  <section class="section">
+    <div class="container ct-channels">
+      <div class="card card-pad ct-card">
+        <Icon name="mail" diamond style="width:48px;height:48px" />
+        <h2 class="h-sm mt-2">{L.email_us}</h2>
+        <p class="ct-sub">{ar ? 'للأسئلة العامة والصحافة والإعلام.' : 'For general questions, press and media.'}</p>
+        <div class="ct-mail">
+          <a class="ltr" href={generalMail} data-track="contact_email">{site.email}</a>
+          <CopyText text={site.email} lang={lang} track="contact_copy_email" />
+        </div>
+        {site.whatsapp && <a class="btn btn-primary mt-2" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" data-track="contact_whatsapp"><Icon name="whatsapp" style="width:18px;height:18px" />WhatsApp<span class="sr-only"> ({L.new_tab})</span></a>}
+      </div>
+      <div class="card card-pad ct-card">
+        <Icon name="pin" diamond style="width:48px;height:48px" />
+        <h2 class="h-sm mt-2">{ar ? 'مقر صنعة في المعادي' : 'San3a HQ in Maadi'}</h2>
+        <p class="ct-addr">{site.address[lang]}</p>
+        <a class="link-arrow" href={site.mapUrl} target="_blank" rel="noopener">{ar ? 'افتح الخريطة والاتجاهات' : 'Map and directions'}<span class="sr-only"> ({L.new_tab})</span> <Icon name="arrow" class="arrow" /></a>
+        <p class="ct-sub ct-beyond">{ar ? 'وبنعلّم برا القاهرة كمان: Girls Make في ٧ محافظات، وEduMakers في القاهرة وأسوان.' : 'We also teach beyond Cairo: Girls Make in 7 governorates, EduMakers in Cairo and Aswan.'} <a href={lp(lang, '/about/#where')}>{ar ? 'أماكن برامجنا' : 'Where we teach'}</a></p>
+      </div>
+      <div class="card card-pad ct-card">
+        <Icon name="globe" diamond style="width:48px;height:48px" />
+        <h2 class="h-sm mt-2">{ar ? 'تابعنا' : 'Follow us'}</h2>
+        <p class="ct-sub">{ar ? 'أخبار الدفعات الجديدة ومشاريع المتعلمين أول بأول.' : 'New cohorts and learners’ projects as they happen.'}</p>
+        <div class="socials">{socials.map(([k, v]) => <a href={v} target="_blank" rel="noopener" aria-label={`${ar ? `صنعة أكاديمي على ${socialAr[k] || k}` : `San3a Academy on ${socialName[k] || k}`} (${L.new_tab})`} style="background:var(--night);color:#fff"><Icon name={k} /></a>)}</div>
       </div>
     </div>
   </section>
-  <section class="section">
+
+  <section class="section section--alt">
     <div class="container">
-      <h2 class="h-lg">{ar ? 'عايز تقدّم؟ ابدأ من هنا' : 'Want to apply? Start here'}</h2>
-      <div class="grid grid-3 mt-3">
+      <h2 class="h-xl">{ar ? 'عايز تقدّم؟ ابدأ من هنا' : 'Want to apply? Start here'}</h2>
+      <div class="ct-routes mt-3">
         {routes.map((r) => (
-          <div class="card card-pad" data-audience={r.k} style="border-top:5px solid var(--accent)">
+          <div class="card card-pad ct-route" data-audience={r.k}>
             <h3 class="h-sm">{r.t}</h3>
-            <ul style="padding-inline-start:1.1em;margin:10px 0 0">
-              {programsFor(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`) + (p.tally ? '#apply' : '')}>{(p[lang] || p.en).title}</a></li>)}
+            <ul>
+              {programsFor(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`) + (p.tally ? '#apply' : '')}><span set:html={bidiHtml((p[lang] || p.en).title, lang)} /><Icon name="arrow" class="arrow" /></a></li>)}
             </ul>
+            <a class="link-arrow ct-all" href={lp(lang, `/${r.k}/`)}>{r.all} <Icon name="arrow" class="arrow" /></a>
           </div>
         ))}
+        <div class="card card-pad ct-route ct-route--org">
+          <h3 class="h-sm">{ar ? 'مدرسة أو جامعة أو شركة أو جهة مانحة؟' : 'A school, university, company or funder?'}</h3>
+          <p class="mb-0">{ar ? 'بنصمم معاك برامج مخصوصة وتدريب مدرسين ومعامل تصنيع ومناهج. احكيلنا عايز تبني إيه.' : 'We design custom programs, educator training, makerspaces and curricula with you. Tell us what you’d like to build.'}</p>
+          <a class="btn btn-dark ct-all" href={lp(lang, '/partners/#enquire')} data-track="partner_click">{ar ? 'كلّم فريق الشراكات' : 'Talk to our partnerships team'} <Icon name="arrow" class="arrow" /></a>
+        </div>
       </div>
-      <p class="muted mt-3">{ar ? 'للشراكات والمؤسسات:' : 'Partnerships & organisations:'} <a href={lp(lang, '/partners/')}>{L.nav_partners}</a></p>
     </div>
   </section>
 </Base>
+
+<style>
+  .ct-channels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .ct-card { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .ct-card h2 { margin-bottom: 0; }
+  .ct-sub { margin: 0; color: var(--ink-3); font-size: .94rem; line-height: 1.55; }
+  .ct-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 6px; }
+  .ct-mail > a { color: var(--red); font-weight: 700; font-size: 1.05rem; overflow-wrap: anywhere; }
+  .ct-addr { margin: 0; font-weight: 600; color: var(--ink); }
+  .ct-beyond { margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--line-2); align-self: stretch; }
+  .ct-beyond a { color: var(--ink-2); font-weight: 700; }
+  .ct-card .socials { margin-top: 8px; }
+  .ct-routes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+  .ct-route { display: flex; flex-direction: column; gap: 12px; border-top: 5px solid var(--accent, var(--night)); }
+  .ct-route h3 { margin: 0; }
+  .ct-route ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); column-gap: 18px; }
+  .ct-route li a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; padding: 8px 0; border-bottom: 1px solid var(--line-2); color: var(--ink); font-weight: 600; text-decoration: none; }
+  .ct-route li a:hover { color: var(--red); }
+  .ct-route li a :global(.arrow) { flex: none; color: var(--red); }
+  :global(html[dir="rtl"]) .ct-route li a :global(.arrow) { transform: scaleX(-1); }
+  .ct-route .ct-all { margin-top: auto; align-self: flex-start; }
+  .ct-route--org { background: #fff; border-top-color: var(--night); }
+  .ct-route--org .btn { white-space: normal; }
+  @media (max-width: 900px) { .ct-channels { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) { .ct-routes { grid-template-columns: minmax(0, 1fr); } }
+</style>

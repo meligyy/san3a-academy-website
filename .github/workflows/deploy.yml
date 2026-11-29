@@ -23,6 +23,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # full history (commits and trees only, file contents on demand): sitemap.xml dates each page by
+          # the last commit to its content file; a shallow clone would give every page the same date
+          fetch-depth: 0
+          filter: blob:none
 
       - uses: actions/setup-node@v4
         with:
@@ -62,6 +67,17 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
           SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
         run: npm run build 2>&1 | tee build.log
+
+      - name: Check links and SEO
+        # a broken internal link, a page missing from the sitemap, a wrong canonical/hreflang or invalid
+        # JSON-LD stops the deploy (the live site stays as it was); see scripts/check-seo.mjs
+        shell: bash
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
+        run: |
+          npm run check:links 2>&1 | tee -a build.log
+          npm run check:seo 2>&1 | tee -a build.log
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3

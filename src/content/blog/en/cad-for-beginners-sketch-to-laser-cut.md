@@ -47,7 +47,7 @@ Many beginners assume CAD means spinning 3D models on a screen. For laser cuttin
 
 **3D CAD** means building solid objects with width, depth and height. You need it for 3D printing, and it helps you check how flat parts fit together before cutting.
 
-| | 2D CAD | 3D CAD |
+| Feature | 2D CAD | 3D CAD |
 |---|---|---|
 | What you draw | Flat outlines and shapes | Solid objects with volume |
 | Common file types | SVG, DXF, PDF | STL, 3MF, STEP |

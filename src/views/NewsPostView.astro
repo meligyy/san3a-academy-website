@@ -1,41 +1,105 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import NewsCard from '../components/NewsCard.astro';
 import { url, lp, t, fmtDate } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { altFor } from '../lib/content.js';
+import { seo } from '../lib/seo.js';
+import { altFor, news, getProgram } from '../lib/content.js';
+import { isoCairo, eventState, longDate } from '../lib/dates.js';
 interface Props { lang: 'en' | 'ar'; item: any }
 const { lang, item: n } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
-const fmt = (d) => fmtDate(d, ar ? 'ar' : 'en');
-const origin = Astro.site ? Astro.site.origin : 'https://meligyy.github.io';
-const orgRef = { '@type': 'EducationalOrganization', '@id': origin + url('/') + '#org', name: ar ? 'صنعة أكاديمي' : 'San3a Academy', url: origin + url('/') };
-// Only full YYYY-MM-DD dates are published; month-only dates are never padded with a guessed day.
-const fullDate = /^\d{4}-\d{2}-\d{2}$/.test(String(n.date)) ? n.date : undefined;
+const S = seo(Astro.site);
+const pageUrl = S.page(lang, `/news/${n.slug}/`);
+const title = t(n.title, lang);
+
+const start = n.kind === 'event' ? isoCairo(n.eventDate) : undefined;
+const state = start ? eventState(n.eventDate) : null;
+const place = t(n.eventPlace, lang);
+
+// CTA: an application link goes straight to the program's form (#apply) when the program has one.
+const progSlug = (String(n.link || '').match(/^\/programs\/([^/#?]+)\/$/) || [])[1];
+const prog = progSlug ? getProgram(progSlug) : null;
+const toForm = !!(n.apply && prog && prog.tally);
+const href = n.link ? (n.link.startsWith('/') ? lp(lang, n.link) + (toForm ? '#apply' : '') : n.link) : null;
+const ctaLabel = t(n.linkLabel, lang) || L.learn_more;
+const ctaTrack = toForm ? 'apply_click' : undefined;
+const showJoin = href && toForm && state !== 'past';
+
+// Three more items: upcoming events first, then the newest.
+const others = news.filter((x) => x.slug !== n.slug);
+const more = [
+  ...others.filter((x) => x.kind === 'event' && ['upcoming', 'today'].includes(eventState(x.eventDate))),
+  ...others,
+].filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);
+
+// A 16:9 crop (imageWide) is used for the page, previews and schema when the photo itself is portrait.
+const photo = n.imageWide || n.image;
+// publishedAt / updatedAt are the on-site dates; month-only story dates are never padded with a guessed day.
+const published = isoCairo(n.publishedAt) || isoCairo(n.date);
+const modified = isoCairo(n.updatedAt) || published;
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'NewsArticle',
-  headline: t(n.title, lang),
+  '@id': pageUrl + '#article',
+  headline: title,
   description: t(n.summary, lang),
   inLanguage: lang,
-  mainEntityOfPage: origin + lp(lang, `/news/${n.slug}/`),
-  ...(n.image ? { image: [origin + url(n.image)] } : {}),
-  ...(fullDate ? { datePublished: fullDate } : {}),
-  author: orgRef,
-  publisher: orgRef,
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  ...(photo ? { image: [...new Set([photo, n.image])].map((p) => S.abs(url(p))) } : {}),
+  ...(published ? { datePublished: published } : {}),
+  ...(modified ? { dateModified: modified } : {}),
+  author: { ...S.orgRef, '@type': 'EducationalOrganization', name: ar ? 'صنعة أكاديمي' : 'San3a Academy', url: S.abs(url('/')) },
+  publisher: { ...S.orgRef, name: 'San3a Academy' },
 };
 ---
-<Base lang={lang} title={t(n.title, lang)} description={t(n.summary, lang)} path={`/news/${n.slug}/`} image={n.image} type="article" schema={schema}>
-  <article class="section">
-    <div class="container" style="max-width:860px">
-      <nav class="breadcrumb" style="color:var(--ink-3)" aria-label={ar ? 'مسار التنقل' : 'Breadcrumb'}><a style="color:var(--ink-2)" href={lp(lang, '/news/')}>{L.nav_news}</a></nav>
-      <time class="muted" datetime={n.date}>{fmt(n.date)}</time>
-      <h1 class="h-xl mt-1">{t(n.title, lang)}</h1>
+<Base lang={lang} title={title} description={t(n.summary, lang)} path={`/news/${n.slug}/`} image={photo} type="article" schema={schema}>
+  <article class="section news-post">
+    <div class="container news-wrap">
+      <Breadcrumb lang={lang} light class="news-bc" items={[{ label: L.home, href: '/' }, { label: L.nav_news, href: '/news/' }, { label: title }]} />
+      <div class="nk">
+        <span class="pcard-kicker">{n.kind === 'event' ? L.news_kind_event : L.news_kind_news}</span>
+        {state && <span class="badge ev-state" data-state={state} data-event-start={start} data-l-upcoming={L.event_upcoming} data-l-today={L.event_today} data-l-past={L.event_past}>{L[`event_${state}`]}</span>}
+        {!start && <time class="muted" datetime={n.date}>{fmtDate(n.date, lang)}</time>}
+      </div>
+      <h1 class="h-xl mt-1">{title}</h1>
       <p class="lead">{t(n.summary, lang)}</p>
-      {n.image && <img class="rounded mt-3" style="width:100%;aspect-ratio:16/9;object-fit:cover" src={url(n.image)} alt={altFor(n.image, lang)} />}
-      <div class="prose mt-3" set:html={t(n.body, lang)} />
-      {n.link && <a class="btn btn-primary mt-3" href={n.link.startsWith('/') ? lp(lang, n.link) : n.link}>{t(n.linkLabel, lang) || L.learn_more} <Icon name="arrow" class="arrow" /></a>}
+      {start && (
+        <ul class="info-list news-facts">
+          <li class="info-item"><Icon name="calendar" diamond /><div><b>{L.event_when}</b><time datetime={n.eventDate}>{longDate(n.eventDate, lang)}</time></div></li>
+          {place && <li class="info-item"><Icon name="pin" diamond /><div><b>{L.event_where}</b><span>{place}</span></div></li>}
+          {showJoin && <li class="info-item"><Icon name="link" diamond /><div><b>{L.event_join}</b><a href={href} data-track={ctaTrack}>{ctaLabel}</a></div></li>}
+        </ul>
+      )}
+      {photo && <Img class="rounded news-img" src={photo} alt={altFor(n.image, lang)} sizes="(max-width: 900px) 100vw, 860px" />}
+      <div class="prose news-body" set:html={t(n.body, lang)} />
+      {href && <a class="btn btn-primary mt-3" href={href} data-track={ctaTrack}>{ctaLabel} <Icon name="arrow" class="arrow" /></a>}
     </div>
   </article>
+
+  {more.length > 0 && (
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head"><div><h2 class="h-xl">{L.news_more}</h2></div>
+          <a class="link-arrow" href={lp(lang, '/news/')}>{L.all_news} <Icon name="arrow" class="arrow" /></a></div>
+        <div class="grid grid-3">{more.map((x) => <NewsCard item={x} lang={lang} />)}</div>
+      </div>
+    </section>
+  )}
 </Base>
+<style>
+  .news-wrap { max-width: 860px; }
+  .news-wrap :global(.news-bc [aria-current]) { flex: 1 1 8em; min-width: 0; max-width: 34ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .news-post .nk { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .news-post .pcard-kicker { color: var(--detail); }
+  .news-post h1.h-xl { font-size: var(--fs-h1-article); } /* one H1 scale for articles: blog posts, news posts, case studies */
+  .news-facts { margin: 22px 0 4px; padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--paper-2); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 24px; }
+  .news-facts a { color: var(--red); font-weight: 700; }
+  .news-wrap :global(.news-img) { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-top: 24px; }
+  .news-body { margin-top: 24px; }
+</style>

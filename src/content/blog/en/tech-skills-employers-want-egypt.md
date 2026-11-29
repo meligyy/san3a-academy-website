@@ -10,6 +10,7 @@ coverAlt: "Two young women focus on testing a laser-cut wooden prototype as a vi
 keywords: ["in-demand tech skills Egypt", "employability skills", "engineering jobs Egypt", "upskilling courses Cairo", "hands-on tech skills", "prototyping skills", "IoT skills for jobs"]
 author: "San3a Academy Education Team"
 program: "maker-diploma"
+story: "ahmed-mokhtar"
 related: ["engineering-portfolio-that-gets-you-hired", "embedded-systems-career-roadmap"]
 featured: false
 faq:

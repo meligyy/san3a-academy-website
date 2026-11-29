@@ -1,0 +1,35 @@
+---
+// "Read more" on a program page: the newest news item that links to the program, then the blog guides
+// written for it (a post's `program:` field), up to three cards. Posts already link to their program;
+// this links back, so the guides and intake news get links from the page they support, and an
+// undecided visitor gets a next step.
+import Icon from './Icon.astro';
+import PostCard from './PostCard.astro';
+import NewsCard from './NewsCard.astro';
+import { lp } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { posts, news } from '../lib/content.js';
+interface Props { slug: string; title: string; lang: 'en' | 'ar' }
+const { slug, title, lang } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const progNews = news.filter((n) => n.link === `/programs/${slug}/`).slice(0, 1);
+const guides = posts(lang).filter((p) => p.program === slug).slice(0, 3 - progNews.length);
+---
+{guides.length + progNews.length > 0 && (
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><span class="diamond"></span>{progNews.length ? (ar ? 'من المدونة والأخبار' : 'From the blog and news') : (ar ? 'من المدونة' : 'From the blog')}</span>
+          <h2 class="h-lg">{ar ? `اقرأ أكتر عن ${title}` : `Read more about ${title}`}</h2>
+        </div>
+        <a class="link-arrow" href={lp(lang, '/blog/')}>{L.nav_blog} <Icon name="arrow" class="arrow" /></a>
+      </div>
+      <div class="grid grid-3">
+        {progNews.map((n) => <div><NewsCard item={n} lang={lang} /></div>)}
+        {guides.map((p) => <div><PostCard post={p} lang={lang} /></div>)}
+      </div>
+    </div>
+  </section>
+)}

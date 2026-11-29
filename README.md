@@ -20,9 +20,10 @@ It is built and hosted **in the cloud**. Every push to `main` triggers GitHub Ac
 2. **Turn on Pages:** Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
 3. Re-run the workflow: Actions → *Build & deploy (GitHub Pages)* → *Run workflow*.
    The site goes live at `https://meligyy.github.io/san3a-academy-website/`.
-4. **Custom domain** (when ready): Settings → Pages → Custom domain `san3aacademy.com`, then add the DNS records GitHub shows you. The build picks up the new base path automatically.
+4. **Custom domain** (when ready): follow the runbook in [§9 Domain cutover](#9-domain-cutover-san3aacademycom). Setting the domain does not rebuild the site, so the workflow must be run by hand right after it.
 
 If a build fails, the workflow writes its log to the **`ci-logs`** branch (`build.log`).
+After the build, CI runs `npm run check:links` and `npm run check:seo`. A broken internal link, a page missing from `sitemap.xml`, a canonical or hreflang that doesn't point at the page itself, or JSON-LD that doesn't parse stops the deploy, and the live site stays as it was. Long titles and descriptions only print warnings.
 
 ## 2. Editing content (no code)
 
@@ -79,7 +80,7 @@ Every brand value is a CSS token at the top of [`src/styles/global.css`](src/sty
 - the eight-step **stripes**
 - shapes, radii and type
 
-Fonts use the brand manual's own free look-alikes (Montserrat ≈ Big John, Arvo, Source Sans 3 ≈ Myriad Pro, Alexandria ≈ GE SS Two). To switch to the licensed fonts, add the web-licensed files to `public/fonts/` and change the `--f-*` tokens. Because everything runs on tokens, the upcoming TBG rebrand only needs a token update.
+Fonts use the brand manual's own free look-alikes (Montserrat ≈ Big John, Arvo, Source Sans 3 ≈ Myriad Pro, Alexandria ≈ GE SS Two). They are self-hosted in `public/fonts/` (SIL OFL, see `OFL.txt`) and declared in `src/lib/fonts.js`, together with size-matched local fallbacks so text doesn't jump when the web font arrives. To switch to the licensed fonts, add the web-licensed files to `public/fonts/`, list them in `src/lib/fonts.js` and change the `--f-*` tokens. Because everything runs on tokens, the upcoming TBG rebrand only needs a token update.
 
 ## 7. Structure
 
@@ -101,12 +102,48 @@ public/
 apps-script/                  Live API (Google Apps Script) + setup guide
 ```
 
-## 8. Launch checklist (target: Sun 20 Dec 2026)
+## 8. Search engines and link previews
 
-- [ ] Repo public, Pages on, custom domain + HTTPS
+- **One place for the address and the organisation:** `src/data/site.js` → `venue`, `email`, `phone`, `whatsapp`, `socials`, `description`. The footer, the contact page and the structured data (Organization `#org`, WebSite `#website`) all read them. Keep them identical to the Google Business Profile. `phone` and `whatsapp` are empty until a number is published; once filled, the phone and WhatsApp links appear on their own and the number goes into the structured data.
+- **Titles:** pages get the ` | San3a Academy` suffix only when the whole title stays within 60 characters. For a long title, give the content an `seoTitle` (programs, blog posts) rather than letting search results cut it.
+- **Link previews (WhatsApp, Facebook, LinkedIn):** `scripts/og-images.mjs` (part of `npm run build`) makes a 1200×630 crop in `public/images/og/` for every page photo that is portrait, 4:3 or over 300 KB, framed by the photo's `imageFocus`. Add `ogFocus` (e.g. `"50% 40%"`) next to `image` in a program, case or news file to frame the preview differently from the page.
+- **Sitemap dates:** `sitemap.xml` dates each page from its content (`date`/`updated` on posts, `publishedAt`/`updatedAt` on news, an optional `"updated": "YYYY-MM-DD"` on a program or case file), otherwise from the last commit to its content file. Hubs take the newest date of what they list.
+- **Feeds:** `/blog/rss.xml` and `/ar/blog/rss.xml` (posts and news).
+
+## 9. Domain cutover (san3aacademy.com)
+
+`san3aacademy.com` still serves the previous site. Its four URLs (`/`, `/edumakers-diploma`, `/get-in-touch`, `/learning-experiences`) are mapped to the new pages in `astro.config.mjs` → `redirects`, so old links, bios and QR codes keep working.
+
+**Before**
+1. Check the old site's analytics (or ask whoever runs it) for any other URL that still gets visits, and add it to `redirects`.
+2. In Google Search Console, add a **Domain** property for `san3aacademy.com` (DNS TXT record).
+
+**Cutover (do steps 3–5 together)**
+
+3. At the DNS provider: apex `A` records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (optionally `AAAA` `2606:50c0:8000::153` … `8003::153`), and `www` as a `CNAME` to `meligyy.github.io`. Remove the old site's records. If the DNS is on Cloudflare, set these records to *DNS only* (grey cloud) so GitHub can issue the certificate.
+4. GitHub → Settings → Pages → Custom domain: `san3aacademy.com` → Save. When the DNS check passes, tick **Enforce HTTPS**.
+5. **Immediately** run Actions → *Build & deploy (GitHub Pages)* → *Run workflow*. Until this run finishes, the live files still have `/san3a-academy-website/` in every link and canonicals on `meligyy.github.io`. The run picks up the new origin and base path from GitHub automatically (`SITE_ORIGIN`, `BASE_PATH`); a CI build without them fails on purpose.
+
+**Check (after the run)**
+
+6. `https://san3aacademy.com/`, `/ar/` and `/programs/maker-diploma/` load with styles and fonts. In the page source, `canonical`, `hreflang`, `og:url`, `og:image` and the JSON-LD `@id`s all start with `https://san3aacademy.com/`. Quick test: `curl -s https://san3aacademy.com/ | grep -c meligyy` prints `0`.
+7. `https://san3aacademy.com/robots.txt` names `https://san3aacademy.com/sitemap.xml`, and the sitemap's URLs use the new domain.
+8. Old addresses: `https://www.san3aacademy.com/` and `http://san3aacademy.com/` redirect to `https://san3aacademy.com/`; `https://meligyy.github.io/san3a-academy-website/programs/maker-diploma/` redirects to `https://san3aacademy.com/programs/maker-diploma/`; `/edumakers-diploma`, `/get-in-touch` and `/learning-experiences` (with and without the trailing slash) end on the EduMakers, Contact and Programs pages.
+9. Search Console: submit `https://san3aacademy.com/sitemap.xml`, inspect the home page, and run the Rich Results Test on the home page, one program, one blog post and one case study.
+10. Update the website link on the Google Business Profile, Facebook, Instagram, LinkedIn and Linktree.
+11. Afterwards, in `astro.config.mjs` change the local fallback origin to `https://san3aacademy.com`.
+
+**Rollback:** remove the custom domain in Settings → Pages and run the workflow again; the site is back at `meligyy.github.io/san3a-academy-website/`.
+
+The redirects for old URLs are HTML redirects (GitHub Pages can't send server redirects). If real 301s are ever needed, put Cloudflare in front of GitHub Pages and use its Redirect Rules.
+
+## 10. Launch checklist (target: Sun 20 Dec 2026)
+
+- [ ] Repo public, Pages on, custom domain + HTTPS (runbook: §9)
 - [ ] Live API deployed; `liveApi` + `LIVE_API_URL` set; dashboard access restricted
 - [ ] Tally hidden fields `product` / `originPage` published on all embedded forms
 - [ ] GA4 / Meta Pixel ids set; conversions marked in GA4 (`generate_lead`)
-- [ ] WhatsApp number in `site.js` (enables "Ask us on WhatsApp" buttons)
+- [ ] WhatsApp number and phone in `site.js` (enables the WhatsApp and phone links and adds the number to the structured data)
+- [ ] Google Business Profile created or claimed with the same name, address and phone as `site.js`; then replace `mapUrl` with its share link
 - [ ] Confirm Maker Diploma Winter 2027 fees text and bootcamp round dates/seats
 - [ ] Submit `sitemap.xml` in Google Search Console

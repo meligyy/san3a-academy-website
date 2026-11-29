@@ -1,14 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import Shapes from '../components/Shapes.astro';
+import Img from '../components/Img.astro';
+import HeroBg from '../components/HeroBg.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import LiveBadge from '../components/LiveBadge.astro';
 import Faq from '../components/Faq.astro';
 import Lockup from '../components/Lockup.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { url, lp, t } from '../lib/url.js';
+import { lp, t, idx } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
+import { liveNow, liveOk } from '../lib/live.js';
 import { programsFor, stories, altFor } from '../lib/content.js';
 import audiences from '../content/pages/audiences.json';
 
@@ -19,17 +22,26 @@ const A = audiences[audience];
 const c = A[lang] || A.en;
 const list = programsFor(audience);
 const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3);
+// the hero's sign-up badge is in place at first paint when the build-time snapshot has a number
+const live = liveNow();
+const liveShown = !!A.liveKey && liveOk(live?.products?.[A.liveKey]?.d30);
+// one program: a wide card with its apply button; two: half the row each; more: the usual grid
+const one = list.length === 1;
+const gridClass = list.length === 2 ? 'grid grid-2' : 'grid grid-3';
+// a small list would only repeat itself in a filtered catalog, so "view all" means all programs then
+const allHref = lp(lang, list.length > 2 ? `/programs/?audience=${audience}` : '/programs/');
 ---
-<Base lang={lang} title={c.seoTitle || c.title} description={c.lead} path={`/${audience}/`} image={A.image} audience={audience}>
-  <section class="page-hero" data-audience={audience} style={`--hero-img:url(${url(A.image)})`}>
+<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.lead} path={`/${audience}/`} image={A.image} audience={audience}>
+  <section class="page-hero" data-audience={audience}>
+    <HeroBg src={A.image} focus={A.imageFocus} />
     <div class="container">
-      <nav class="breadcrumb" aria-label={lang === 'ar' ? 'مسار التنقل' : 'Breadcrumb'}><a href={lp(lang, '/')}>{L.home}</a><span aria-hidden="true">/</span><span>{L[`audience_${audience}`]}</span></nav>
-      <div class="mb-0" style="margin-bottom:18px"><Lockup audience={audience} dark lang={lang} /></div>
-      <h1 class="display" style="max-width:18ch">{c.title}</h1>
+      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L[`nav_${audience}`] }]} />
+      <div style="margin-bottom:18px"><Lockup audience={audience} dark lang={lang} /></div>
+      <h1 class="display" style="max-width:18ch">{c.title}{c.h1Desc && <span class="h1-desc"><span class="sr-only"> — </span>{c.h1Desc}</span>}</h1>
       <p class="lead">{c.lead}</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#programs">{c.cta || L.explore_programs} <Icon name="arrow" class="arrow" /></a>
-        {A.liveKey && <span class="live-strip on-dark" style="padding:10px 14px" data-live-wrap hidden><LiveBadge slug={A.liveKey} lang={lang} /></span>}
+        {A.liveKey && <span class="live-strip on-dark" style="padding:10px 14px" data-live-wrap hidden={!liveShown}><LiveBadge slug={A.liveKey} lang={lang} /></span>}
       </div>
     </div>
     <div style="position:absolute;bottom:0;left:0;right:0;height:8px;background:var(--accent);z-index:1"></div>
@@ -46,7 +58,7 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
         <div class="grid grid-4">
           {c.why.map((w, i) => (
             <div class="step reveal">
-              <div class="k" style={`background:var(--accent);color:var(--accent-ink)`}><span class="ltr">{i + 1}</span></div>
+              <div class="k"><span class="ltr">{idx(i + 1, lang)}</span></div>
               <h3>{w.t}</h3>
               <p>{w.d}</p>
             </div>
@@ -61,10 +73,13 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{L.nav_programs}</span>
         <h2 class="h-xl">{c.programsTitle || L.nav_programs}</h2>
+        {c.programsLead && <p class="lead">{c.programsLead}</p>}
       </div>
-        <a class="link-arrow" href={lp(lang, `/programs/?audience=${audience}`)}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
+        <a class="link-arrow" href={allHref}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
       </div>
-      <div class="grid grid-3">{list.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} /></div>)}</div>
+      {one
+        ? <div class="reveal"><ProgramCard program={list[0]} lang={lang} variant="wide" /></div>
+        : <div class={gridClass}>{list.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} sizes={list.length === 2 ? '(max-width: 680px) calc(100vw - 32px), 560px' : undefined} /></div>)}</div>}
     </div>
   </section>
 
@@ -72,7 +87,7 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
     <section class="section section--tight">
       <div class="container">
         <div class="grid grid-3">
-          {A.gallery.map((g, i) => <img class="rounded img-cover reveal" style={`aspect-ratio:4/3;object-position:${(A.galleryFocus || [])[i] || '50% 50%'}`} src={url(g)} alt={altFor(g, lang)} loading="lazy" />)}
+          {A.gallery.map((g, i) => <Img class="rounded img-cover reveal" style={`aspect-ratio:4/3;object-position:${(A.galleryFocus || [])[i] || '50% 50%'}`} src={g} alt={altFor(g, lang)} sizes="(max-width: 680px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px" loading="lazy" decoding="async" />)}
         </div>
       </div>
     </section>
@@ -81,7 +96,7 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
   {st.length > 0 && (
     <section class="section">
       <div class="container">
-        <div class="section-head"><div><span class="eyebrow"><span class="diamond"></span>{L.nav_stories}</span><h2 class="h-lg">{lang === 'ar' ? 'من مجتمعنا' : 'From our community'}</h2></div>
+        <div class="section-head"><div><span class="eyebrow"><span class="diamond"></span>{L.nav_stories}</span><h2 class="h-xl">{lang === 'ar' ? 'من مجتمعنا' : 'From our community'}</h2></div>
           <a class="link-arrow" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a></div>
         <div class="grid grid-3">
           {st.map((x) => (
@@ -108,7 +123,8 @@ const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3)
   <section class="section section--tight">
     <div class="container">
       <CtaBand title={c.ctaTitle || L.blog_cta_title} text={c.ctaText}>
-        <a class="btn btn-white btn-lg" href={lp(lang, `/programs/?audience=${audience}`)}>{L.explore_programs} <Icon name="arrow" class="arrow" /></a>
+        {/* the band's main button goes where the page's promise is kept: an apply form, or the programs */}
+        <a class="btn btn-white btn-lg" href={lp(lang, c.ctaHref || `/programs/?audience=${audience}`)}>{c.ctaLabel || L.explore_programs} <Icon name="arrow" class="arrow" /></a>
         <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/contact/')}>{L.contact_us}</a>
       </CtaBand>
     </div>

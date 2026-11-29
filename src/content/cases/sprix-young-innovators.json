@@ -11,15 +11,21 @@
     },
     {
       "name": "Egyptian Ministry of Education",
-      "logo": null
+      "logo": null,
+      "nameAr": "وزارة التربية والتعليم"
     },
     {
       "name": "Fab Lab Egypt",
-      "logo": "/images/partners/fab-lab-egypt.png"
+      "logo": "/images/partners/fab-lab-egypt.png",
+      "nameAr": "فاب لاب إيچيبت"
     }
   ],
   "image": "/images/photos/case-sprix-young-innovators-exhibition.jpg",
   "imageFocus": "45% 50%",
+  "imageAlt": {
+    "en": "A student presents her team's prototype to visitors at the SPRIX Young Innovators final exhibition on a rooftop terrace.",
+    "ar": "طالبة تعرض النموذج الأولي لفريقها على الزوّار في المعرض الختامي لبرنامج SPRIX Young Innovators على سطح أحد المباني."
+  },
   "gallery": [
     {
       "src": "/images/photos/case-sprix-young-innovators-microbit-project.jpg",
@@ -59,6 +65,7 @@
     "title": "43 graduates and 16 working prototypes: SPRIX Young Innovators",
     "kicker": "Case study · SPRIX Young Innovators",
     "summary": "In summer 2026, SPRIX and San3a Academy, in collaboration with the Egyptian Ministry of Education and Fab Lab Egypt, ran SPRIX Young Innovators – Code & Create: a hybrid program in coding, electronics and digital fabrication for 45 top-performing high-school students selected by SPRIX. Students went from a day at Fab Lab Egypt to in-person and online sessions programming the micro:bit in Python. The program ended with 43 graduates and 16 working team prototypes on show at the final exhibition.",
+    "teaser": "SPRIX and San3a Academy, with the Ministry of Education: 45 top high-school students learned coding, electronics and digital fabrication in one summer.",
     "seoDescription": "SPRIX Young Innovators case study: a hybrid micro:bit and Python program where 43 top high-school students graduated and built 16 working prototypes.",
     "facts": [
       {
@@ -155,14 +162,17 @@
     "outcomes": [
       {
         "n": "43",
+        "short": "graduates, out of 45 enrolled",
         "label": "students graduated, out of 45 enrolled"
       },
       {
         "n": "16",
+        "short": "working team prototypes",
         "label": "working team prototypes demonstrated at the final exhibition"
       },
       {
         "n": "2",
+        "short": "assessed builds per student",
         "label": "assessed builds per student: an individual project and a team capstone"
       },
       {
@@ -217,16 +227,17 @@
   "ar": {
     "title": "٤٣ خريجًا و١٦ نموذجًا أوليًا يعمل: SPRIX Young Innovators",
     "kicker": "دراسة حالة · SPRIX Young Innovators",
-    "summary": "في صيف ٢٠٢٦ نفّذت SPRIX وصنعة أكاديمي، بالتعاون مع وزارة التربية والتعليم المصرية وFab Lab Egypt، برنامج SPRIX Young Innovators – Code & Create: برنامج هجين في البرمجة والإلكترونيات والتصنيع الرقمي لـ٤٥ من طلاب المرحلة الثانوية المتفوقين اختارتهم SPRIX. انطلق الطلاب من يوم في Fab Lab Egypt إلى جلسات حضورية وأخرى أونلاين يبرمجون فيها لوحة micro:bit بلغة Python. واختُتم البرنامج بتخرّج ٤٣ طالبًا وطالبة وعرض ١٦ نموذجًا أوليًا يعمل صنعتها الفرق في المعرض الختامي.",
+    "summary": "في صيف ٢٠٢٦ نفّذت SPRIX وصنعة أكاديمي، بالتعاون مع وزارة التربية والتعليم المصرية وفاب لاب إيچيبت، برنامج SPRIX Young Innovators – Code & Create: برنامج هجين في البرمجة والإلكترونيات والتصنيع الرقمي لـ٤٥ من طلاب المرحلة الثانوية المتفوقين اختارتهم SPRIX. انطلق الطلاب من يوم في فاب لاب إيچيبت إلى جلسات حضورية وأخرى أونلاين يبرمجون فيها لوحة micro:bit بلغة Python. واختُتم البرنامج بتخرّج ٤٣ طالبًا وطالبة وعرض ١٦ نموذجًا أوليًا يعمل صنعتها الفرق في المعرض الختامي.",
+    "teaser": "SPRIX وصنعة أكاديمي بالتعاون مع وزارة التربية والتعليم: ٤٥ من طلاب الثانوي المتفوقين تعلّموا البرمجة والإلكترونيات والتصنيع الرقمي في صيف واحد.",
     "seoDescription": "دراسة حالة SPRIX Young Innovators: برنامج هجين لبرمجة micro:bit بلغة Python، تخرّج فيه ٤٣ من طلاب الثانوية المتفوقين بعد أن بنوا ١٦ نموذجًا أوليًا يعمل.",
     "facts": [
       {
         "label": "الشركاء",
-        "value": "SPRIX، بالتعاون مع وزارة التربية والتعليم المصرية وFab Lab Egypt"
+        "value": "SPRIX، بالتعاون مع وزارة التربية والتعليم المصرية وفاب لاب إيچيبت"
       },
       {
         "label": "أين",
-        "value": "الجلسات الحضورية في Fab Lab Egypt بمقر صنعة تك في المعادي، القاهرة، وبينها جلسات مباشرة أونلاين"
+        "value": "الجلسات الحضورية في فاب لاب إيچيبت بمقر صنعة تك في المعادي، القاهرة، وبينها جلسات مباشرة أونلاين"
       },
       {
         "label": "متى",
@@ -242,7 +253,7 @@
       },
       {
         "label": "الحجم",
-        "value": "مجموعات من ١٢ طالبًا حضوريًا · ٨ مجموعات أونلاين · مدرّب لكل ٦ طلاب"
+        "value": "مجموعات من ١٢ طالبًا حضوريًا، ٨ مجموعات أونلاين، مدرّب لكل ٦ طلاب"
       }
     ],
     "challenge": {
@@ -258,7 +269,7 @@
           "body": "اختارت SPRIX ٤٥ من طلاب الثانوية المتفوقين، وتولّت التنسيق مع المدارس والأسر ووزارة التربية والتعليم. وبنت صنعة أكاديمي البرنامج على دورتها Code & Create للمراهقين: لغة Python على لوحة micro:bit، من أول سطر برمجي حتى مشروع تخرج قائم على التفكير التصميمي."
         },
         {
-          "title": "يوم في Fab Lab Egypt",
+          "title": "يوم في فاب لاب إيچيبت",
           "body": "في ٢٣ أغسطس انطلق البرنامج بجولة إرشادية داخل معمل التصنيع، ثم تنقّل الطلاب بين محطات أنشطة عملية، مثل النسيج على أنوال صغيرة مقطوعة بالليزر، صُمّمت ليعود كل طالب إلى بيته بشيء صنعه بنفسه."
         },
         {
@@ -283,7 +294,7 @@
       {
         "icon": "pin",
         "title": "يوم في معمل تصنيع حقيقي",
-        "body": "بدأ البرنامج في Fab Lab Egypt، معمل التصنيع التابع لصنعة تك في المعادي. رأى الطلاب التصنيع الرقمي عن قرب في جولة إرشادية، وتنقّلوا بين محطات عملية، وعملوا على قطعة خاصة بهم ليأخذوها معهم."
+        "body": "بدأ البرنامج في فاب لاب إيچيبت، معمل التصنيع التابع لصنعة تك في المعادي. رأى الطلاب التصنيع الرقمي عن قرب في جولة إرشادية، وتنقّلوا بين محطات عملية، وعملوا على قطعة خاصة بهم ليأخذوها معهم."
       },
       {
         "icon": "chip",
@@ -314,14 +325,17 @@
     "outcomes": [
       {
         "n": "43",
+        "short": "خريجًا من ٤٥ مسجّلًا",
         "label": "طالبًا وطالبة تخرّجوا من أصل ٤٥ مسجّلًا"
       },
       {
         "n": "16",
+        "short": "نموذجًا أوليًا يعمل",
         "label": "نموذجًا أوليًا يعمل عرضته الفرق في المعرض الختامي"
       },
       {
         "n": "2",
+        "short": "مشروعان مُقيَّمان لكل طالب",
         "label": "مشروعان مُقيَّمان لكل طالب: مشروع فردي ومشروع تخرج جماعي"
       },
       {
@@ -340,7 +354,7 @@
       },
       {
         "when": "٢٣ أغسطس ٢٠٢٦",
-        "what": "يوم في Fab Lab: جولة في معمل التصنيع ومحطات أنشطة عملية في Fab Lab Egypt."
+        "what": "يوم في Fab Lab: جولة في معمل التصنيع ومحطات أنشطة عملية في فاب لاب إيچيبت."
       },
       {
         "when": "٢٤ أغسطس ٢٠٢٦",
@@ -366,7 +380,7 @@
     },
     "partnership": {
       "title": "كيف عملنا معًا",
-      "html": "<p>جمعت <strong>SPRIX</strong> الطلاب والأطراف المعنية: اختارت ٤٥ من طلاب الثانوية المتفوقين، ونسّقت مع المدارس والأسر و<strong>وزارة التربية والتعليم المصرية</strong>، وتولّت الترتيبات اللوجستية للطلاب القادمين إلى القاهرة، ونظّمت حفل التخرج.</p><p>أما <strong>صنعة أكاديمي</strong> فصمّمت التعلّم ونفّذته: المنهج ومواد الجلسات، ومدربون بمعدل مدرّب لكل ستة طلاب، وحقيبة micro:bit لكل طالب، ودعم أونلاين بين الجلسات، وتوجيه في مشروعات التخرج، وشهادات الإتمام. واستضاف <strong>Fab Lab Egypt</strong>، معمل التصنيع التابع لصنعة تك في المعادي، اليوم في Fab Lab والجلسات الحضورية.</p><p>وتحمل اتفاقية الشراكة بين صنعة تك وSPRIX تاريخ ٢٠ مايو ٢٠٢٦. وقبل الانطلاق اتفق الفريقان على طريقة العمل: Telegram للتواصل بين الطلاب والمدربين، والبريد الإلكتروني للإعلانات، وموافاة SPRIX بتقدّم الطلاب عند الطلب، وسُلّم تقدير مشترك للتقييم المرحلي والنهائي.</p>"
+      "html": "<p>جمعت <strong>SPRIX</strong> الطلاب والأطراف المعنية: اختارت ٤٥ من طلاب الثانوية المتفوقين، ونسّقت مع المدارس والأسر و<strong>وزارة التربية والتعليم المصرية</strong>، وتولّت الترتيبات اللوجستية للطلاب القادمين إلى القاهرة، ونظّمت حفل التخرج.</p><p>أما <strong>صنعة أكاديمي</strong> فصمّمت التعلّم ونفّذته: المنهج ومواد الجلسات، ومدربون بمعدل مدرّب لكل ستة طلاب، وحقيبة micro:bit لكل طالب، ودعم أونلاين بين الجلسات، وتوجيه في مشروعات التخرج، وشهادات الإتمام. واستضاف <strong>فاب لاب إيچيبت</strong>، معمل التصنيع التابع لصنعة تك في المعادي، اليوم في Fab Lab والجلسات الحضورية.</p><p>وتحمل اتفاقية الشراكة بين صنعة تك وSPRIX تاريخ ٢٠ مايو ٢٠٢٦. وقبل الانطلاق اتفق الفريقان على طريقة العمل: Telegram للتواصل بين الطلاب والمدربين، والبريد الإلكتروني للإعلانات، وموافاة SPRIX بتقدّم الطلاب عند الطلب، وسُلّم تقدير مشترك للتقييم المرحلي والنهائي.</p>"
     },
     "next": {
       "title": "ما التالي",

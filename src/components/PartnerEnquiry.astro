@@ -1,0 +1,77 @@
+---
+// The on-page path for organisations (/partners/#enquire). Every partner CTA on the site points here.
+// With site.tally.partner set, the Tally form is embedded; until then a pre-filled email (subject plus the
+// questions we need answered) with the address shown in full and a copy button, so nobody depends on a
+// desktop mail client.
+import Icon from './Icon.astro';
+import TallyEmbed from './TallyEmbed.astro';
+import CopyText from './CopyText.astro';
+import { lp } from '../lib/url.js';
+import { site } from '../data/site.js';
+interface Props { lang: 'en' | 'ar'; id?: string }
+const { lang, id = 'enquire' } = Astro.props;
+const ar = lang === 'ar';
+const formId = site.tally && site.tally.partner;
+const asks = ar
+  ? ['مؤسستك ودورك فيها', 'مين المتعلمين: السن والعدد والمكان', 'عايزين تعملوا إيه: برنامج أو تدريب مدرسين أو معمل تصنيع أو مناهج', 'المدة اللي في دماغك والميزانية التقريبية']
+  : ['Your organisation and your role', 'Who your learners are: age, number and location', 'What you would like to build: a program, educator training, a makerspace or curricula', 'Your timeline and a rough budget'];
+const subject = ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy';
+const body = (ar ? 'أهلًا فريق الشراكات،\n\n' : 'Hello partnerships team,\n\n') + asks.map((a) => `${a}:\n`).join('\n');
+const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+---
+<section id={id} class="section section--tight enquire-sec" aria-labelledby={`${id}-title`}>
+  <div class="container">
+    <div class="enquire">
+      <div class="enquire-copy">
+        <span class="eyebrow"><span class="diamond"></span>{ar ? 'للمؤسسات والجهات المانحة' : 'For organisations and funders'}</span>
+        <h2 class="h-xl" id={`${id}-title`}>{ar ? 'احكيلنا عايزين تبنوا إيه' : 'Tell us what you’d like to build'}</h2>
+        <p class="lead">{ar ? 'ابعت لفريق الشراكات نبذة قصيرة، وهنرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Send our partnerships team a short note. We reply within two working days with next steps.'}</p>
+        <p class="enquire-asks-t">{ar ? 'يساعدنا لو كتبت:' : 'It helps to include:'}</p>
+        <ul class="enquire-asks">{asks.map((a) => <li>{a}</li>)}</ul>
+      </div>
+      <div class="enquire-card">
+        {formId ? (
+          <TallyEmbed formId={formId} lang={lang} title={ar ? 'استمارة الشراكة' : 'Partnership enquiry form'} height={560} />
+        ) : (
+          <>
+            <a class="btn btn-primary btn-lg enquire-btn" href={mail} data-track="partner_click"><Icon name="mail" style="width:20px;height:20px" />{ar ? 'ابعت لفريق الشراكات' : 'Email the partnerships team'}</a>
+            <p class="enquire-note">{ar ? 'بيفتح رسالة جاهزة فيها الأسئلة دي في برنامج الإيميل عندك.' : 'Opens a ready-made email with these questions in your mail app.'}</p>
+          </>
+        )}
+        <div class="enquire-direct">
+          <span class="enquire-label">{ar ? 'أو ابعت من أي إيميل على:' : 'Or write from any inbox to:'}</span>
+          <div class="enquire-mail">
+            <a class="ltr" href={`mailto:${site.email}?subject=${encodeURIComponent(subject)}`} data-track="partner_email">{site.email}</a>
+            <CopyText text={site.email} lang={lang} track="partner_copy_email" />
+          </div>
+        </div>
+        {site.whatsapp && <a class="btn btn-outline enquire-wa" href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(subject)}`} target="_blank" rel="noopener" data-track="partner_whatsapp"><Icon name="whatsapp" style="width:18px;height:18px" />WhatsApp<span class="sr-only"> ({ar ? 'بيفتح في تبويب جديد' : 'opens in a new tab'})</span></a>}
+        <p class="enquire-learner">{ar ? 'عايز تشترك في برنامج بنفسك؟' : 'Looking to join a program yourself?'} <a href={lp(lang, '/programs/')}>{ar ? 'شوف البرامج' : 'See our programs'}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .enquire { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(20px, 3vw, 40px); align-items: center; border-radius: var(--radius-lg); padding: clamp(24px, 4.5vw, 56px); color: #fff; background: var(--stripes); }
+  /* RTL: the stripes run the other way, so the copy always sits on the dark end (as in .cta-band) */
+  :global(html[dir="rtl"]) .enquire { background: linear-gradient(-90deg, var(--s1) 0 12.5%, var(--s2) 12.5% 25%, var(--s3) 25% 37.5%, var(--s4) 37.5% 50%, var(--s5) 50% 62.5%, var(--s6) 62.5% 75%, var(--s7) 75% 87.5%, var(--s8) 87.5% 100%); }
+  .enquire .eyebrow { color: #fff; }
+  .enquire h2 { color: #fff; margin: 0 0 12px; }
+  .enquire .lead { color: var(--on-dark); }
+  .enquire-asks-t { margin: 18px 0 8px; font-weight: 700; color: #fff; }
+  .enquire-asks { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .enquire-asks li { position: relative; padding-inline-start: 22px; color: var(--on-dark); line-height: 1.5; }
+  .enquire-asks li::before { content: ""; position: absolute; inset-inline-start: 2px; top: .55em; width: 8px; height: 8px; background: #fff; transform: rotate(45deg); }
+  .enquire-card { background: #fff; color: var(--ink); border-radius: var(--radius-lg); padding: clamp(20px, 3vw, 32px); box-shadow: 0 24px 50px -24px rgba(0,0,0,.45); display: flex; flex-direction: column; gap: 12px; }
+  .enquire-btn { width: 100%; white-space: normal; text-align: center; }
+  .enquire-note { margin: 0; font-size: .88rem; color: var(--ink-3); }
+  .enquire-direct { border-top: 1px solid var(--line-2); padding-top: 14px; display: grid; gap: 8px; }
+  .enquire-label { font-size: .9rem; color: var(--ink-2); font-weight: 600; }
+  .enquire-mail { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+  .enquire-mail a { font-weight: 700; color: var(--red); font-size: 1.08rem; overflow-wrap: anywhere; }
+  .enquire-wa { align-self: flex-start; }
+  .enquire-learner { margin: 4px 0 0; font-size: .9rem; color: var(--ink-3); }
+  .enquire-learner a { color: var(--ink-2); font-weight: 700; }
+  @media (max-width: 860px) { .enquire { grid-template-columns: minmax(0, 1fr); } }
+</style>
