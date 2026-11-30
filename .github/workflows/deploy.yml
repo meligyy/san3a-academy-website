@@ -17,9 +17,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # The hourly run only matters once a live source exists (the TALLY_API_KEY secret, or the LIVE_API_URL
+  # variable); otherwise it would redeploy an unchanged snapshot. Secrets can't be read in a job's `if`,
+  # so this tiny job checks and the build job reads its answer.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      live: ${{ steps.check.outputs.live }}
+    steps:
+      - id: check
+        env:
+          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
+          LIVE_API_URL: ${{ vars.LIVE_API_URL }}
+        run: |
+          if [ -n "$TALLY_API_KEY" ] || [ -n "$LIVE_API_URL" ]; then echo "live=true" >> "$GITHUB_OUTPUT"; else echo "live=false" >> "$GITHUB_OUTPUT"; fi
+
   build:
-    # the hourly run only matters once the Live API exists; otherwise it would redeploy an unchanged snapshot
-    if: ${{ github.event_name != 'schedule' || vars.LIVE_API_URL != '' }}
+    needs: gate
+    if: ${{ github.event_name != 'schedule' || needs.gate.outputs.live == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -40,6 +55,14 @@ jobs:
 
       - name: Install
         run: npm ci --no-audit --no-fund
+
+      - name: Refresh live counts from Tally (aggregate counts only, nothing is committed)
+        # needs the repository secret TALLY_API_KEY; without it this step does nothing
+        env:
+          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
+        run: |
+          if [ -z "$TALLY_API_KEY" ]; then echo "No TALLY_API_KEY secret: keeping the committed snapshot."; exit 0; fi
+          node scripts/live-tally.mjs || echo "::warning::Tally unavailable — keeping the committed snapshot."
 
       - name: Refresh live snapshot (aggregate counts only)
         if: ${{ vars.LIVE_API_URL != '' }}

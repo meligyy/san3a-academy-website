@@ -62,7 +62,9 @@ Commercial product pages show a **LIVE** strip with these figures:
 
 The **catalog cards** show a live badge, and the **home page** shows a live ticker.
 
-Setup is in [`apps-script/README.md`](apps-script/README.md). In short: deploy `apps-script/LiveApi.gs` as a public web app, then put its URL in `src/data/site.js → liveApi` and in the repository variable **`LIVE_API_URL`**, which the hourly snapshot uses. The API never returns names, phones, e-mails or prices, and it suppresses counts below 3.
+**Quickest way (no Google setup):** create a Tally API key (Tally → Settings → API keys) and save it as the repository secret **`TALLY_API_KEY`** (GitHub → Settings → Secrets and variables → Actions). The hourly job then runs `scripts/live-tally.mjs`, which reads only the timestamps of completed submissions and writes the counts into the build. Nothing is committed, and no names, phones, e-mails or answers are stored or printed.
+
+The fuller option (next-round dates, seat status, governorates) is the Apps Script Live API. Setup is in [`apps-script/README.md`](apps-script/README.md). In short: deploy `apps-script/LiveApi.gs` as a public web app, then put its URL in `src/data/site.js → liveApi` and in the repository variable **`LIVE_API_URL`**, which the hourly snapshot uses. The API never returns names, phones, e-mails or prices, and it suppresses counts below 3.
 Counts older than `liveMaxAgeHours` (6 hours) are hidden, so a stale snapshot never shows as live.
 
 ## 5. Analytics
