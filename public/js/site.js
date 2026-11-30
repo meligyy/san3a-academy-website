@@ -151,8 +151,10 @@
     }
     m.btn.addEventListener('click', function (e) {
       e.stopPropagation();
-      // a click on a trigger whose menu the hover just opened keeps it open instead of closing it
-      if (m.byHover && m.panel.classList.contains('is-open')) { m.byHover = false; return; }
+      // a mouse click on the trigger goes to its page (Programs, Blog, About); touch and keyboard still
+      // toggle the menu, whose panel has the same page as its "view all" link
+      var href = m.btn.getAttribute('data-href');
+      if (href && e.detail > 0 && e.pointerType !== 'touch' && e.pointerType !== 'pen') { window.location.href = href; return; }
       var open = !m.panel.classList.contains('is-open');
       menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
       setMenu(m, open);
