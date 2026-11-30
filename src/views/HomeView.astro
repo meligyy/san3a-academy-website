@@ -103,6 +103,13 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
             </figure>
           ))}
           <Shapes variant="cluster" />
+          {/* organisations: a box that stays on the slider while the learner slides rotate */}
+          {H.hero.org && (
+            <a class="hero-org" href={lp(lang, H.hero.org.href || '/partners/')} data-track="partner_click">
+              <span class="ho-k">{t(H.hero.org.label, lang)}</span><span class="sr-only">: </span>
+              <span class="ho-s"><span class="ho-txt">{t(H.hero.org.line, lang)}</span><Icon name="arrow" class="arrow" /></span>
+            </a>
+          )}
         </div>
         <div class="hero-tabs">
           {/* the audience switches are one named group; the pause button controls motion, so it sits outside it */}
