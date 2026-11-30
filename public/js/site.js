@@ -222,21 +222,6 @@
     }
   }
 
-  // ---- program pages: one Apply button at a time. The header's hides while the sub-nav, which has its
-  // own, is pinned right under it (CSS: body.subnav-stuck).
-  var subnavEl = d.querySelector('[data-subnav]');
-  var headerEl = d.querySelector('.site-header');
-  if (subnavEl && headerEl) {
-    var stuckRaf = 0;
-    var stuckCheck = function () {
-      stuckRaf = 0;
-      var sr = subnavEl.getBoundingClientRect(), hb = headerEl.getBoundingClientRect().bottom; d.body.classList.toggle('subnav-stuck', sr.top <= hb + 1 && sr.bottom > hb);
-    };
-    window.addEventListener('scroll', function () { if (!stuckRaf) stuckRaf = requestAnimationFrame(stuckCheck); }, { passive: true });
-    window.addEventListener('resize', stuckCheck);
-    stuckCheck();
-  }
-
   // ---- language switch: when it opens the same page in the other language, keep the reader's place
   // (catalog/blog filters in ?query, the section in #hash) ----
   d.querySelectorAll('a[data-keep-state]').forEach(function (a) {
