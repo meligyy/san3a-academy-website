@@ -28,10 +28,10 @@ const id = uid('cc'); // the card link is named by its title alone
   <div class="cc-body">
     <span class="cc-kicker">{c.kicker}{cs.years && <> · <span class="ltr">{cs.years}</span></>}</span>
     <H class="cc-title" id={id} set:html={bidiHtml(c.title, lang)} />
-    <p class="cc-sum">{statLabel(c.teaser || c.summary, lang)}</p>
+    <p class="cc-sum">{c.teaser || c.summary}</p>
     {stats.length > 0 && (
       <ul class="cc-stats">
-        {stats.map((o) => <li><b class="ltr">{o.n}</b><span>{statLabel(o.short || o.label, lang)}</span></li>)}
+        {stats.map((o) => <li><b class="ltr">{o.n}</b><span set:html={bidiHtml(statLabel(o.short || o.label, lang), lang)} /></li>)}
       </ul>
     )}
     <span class="link-arrow cc-more">{ar ? 'اقرأ قصة الشراكة' : 'Read the case study'} <Icon name="arrow" class="arrow" /></span>

@@ -422,8 +422,11 @@
     if (items.length < 2 || items.length > 8) { dots.hidden = true; return; } // long rails (logos): the peek is enough
     var spans = items.map(function (it) {
       var s = d.createElement('span');
-      // scrollIntoView handles RTL rails too (hand-computed scrollLeft would not)
-      s.addEventListener('click', function () { it.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest', inline: 'start' }); });
+      // scroll the row sideways only (scrollIntoView would also move the page); the relative delta works in RTL too
+      s.addEventListener('click', function () {
+        var cs = getComputedStyle(rail), rr = rail.getBoundingClientRect(), r = it.getBoundingClientRect(), pad = parseFloat(cs.scrollPaddingInlineStart) || 0;
+        rail.scrollBy({ left: cs.direction === 'rtl' ? r.right - (rr.right - pad) : r.left - (rr.left + pad), behavior: reduceMotion ? 'auto' : 'smooth' });
+      });
       dots.appendChild(s);
       return s;
     });

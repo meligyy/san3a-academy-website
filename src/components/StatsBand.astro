@@ -3,6 +3,7 @@ import Shapes from './Shapes.astro';
 import { site } from '../data/site.js';
 import { fillDeep } from '../lib/figures.js';
 import { statLabel } from '../lib/url.js';
+import { bidiHtml } from '../lib/bidi.js';
 interface Props { lang: 'en' | 'ar'; title?: string }
 const { lang, title } = Astro.props;
 const label = title || (lang === 'ar' ? 'الدليل من برامجنا' : 'Proof from our own programs');
@@ -18,7 +19,7 @@ const impact = fillDeep(site.impact); // headline figures come from site.figures
       {impact.map((i, k) => (
         <div class="stat">
           <div class="n ltr" data-count data-count-delay={k * 140}>{i.n}</div>
-          <div class="l">{statLabel(i[lang], lang)}</div>
+          <div class="l" set:html={bidiHtml(statLabel(i[lang], lang), lang)} />
         </div>
       ))}
     </div>

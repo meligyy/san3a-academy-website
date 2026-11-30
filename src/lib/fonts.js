@@ -73,9 +73,14 @@ const FALLBACKS = {
   ],
 };
 
+// English pages: just the Arabic glyphs of Alexandria, for the one Arabic link (language switch in the menu);
+// unicode-range keeps it from downloading until that text is shown
+FACES.alexandriaArabic = [FACES.alexandria[0]];
+FALLBACKS.alexandriaArabic = FALLBACKS.alexandria.slice(0, 2);
+
 const familiesFor = (lang, path) => {
   const f = lang === 'ar' ? ['alexandria', 'montserrat', 'sourceSans'] : ['montserrat', 'sourceSans', 'arvo'];
-  if (lang !== 'ar' && path === '/404/') f.push('alexandria'); // the 404 page has an Arabic half
+  if (lang !== 'ar') f.push(path === '/404/' ? 'alexandria' : 'alexandriaArabic'); // the 404 page has an Arabic half
   return f;
 };
 

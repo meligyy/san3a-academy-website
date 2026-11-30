@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { bidiHtml } from '../lib/bidi.js';
 import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import Shapes from '../components/Shapes.astro';
@@ -98,7 +99,7 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
                 loading={i === 0 ? 'eager' : undefined} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" /></div>
               <a class="title-box hero-box" href={lp(lang, sl.href)} tabindex={i === 0 ? undefined : '-1'}>
                 <span class="t">{t(sl.label, lang)}</span>
-                <span class="s"><span class="s-txt">{t(sl.line, lang)}</span> <Icon name="arrow" class="arrow" /></span>
+                <span class="s"><span class="s-txt" set:html={bidiHtml(t(sl.line, lang), lang)} /> <Icon name="arrow" class="arrow" /></span>
               </a>
             </figure>
           ))}

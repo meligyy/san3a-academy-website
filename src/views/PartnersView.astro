@@ -13,6 +13,7 @@ import PartnerEnquiry from '../components/PartnerEnquiry.astro';
 import Faq from '../components/Faq.astro';
 import StatsBand from '../components/StatsBand.astro';
 import Lockup from '../components/Lockup.astro';
+import { bidiHtml } from '../lib/bidi.js';
 import { cases, getProgram } from '../lib/content.js';
 import { url, lp, t, idx } from '../lib/url.js';
 import { fillDeep, arDigits } from '../lib/figures.js';
@@ -105,10 +106,10 @@ const tabs = [
               <article class="card card-pad org-offer reveal" id={`${sg.id}-${o.id}`}>
                 <Icon name={o.icon} diamond style="width:44px;height:44px" />
                 <h3 class="h-sm">{t(o.title, lang)}</h3>
-                <p class="muted">{t(o.body, lang)}</p>
+                <p class="muted" set:html={bidiHtml(t(o.body, lang), lang)} />
                 {progs.length > 0 && (
                   <ul class="oo-progs" aria-label={ar ? 'المعسكرات' : 'Bootcamps'}>
-                    {progs.map((x) => <li><a class="chip" href={lp(lang, `/programs/${x.slug}/`)}>{x.title}</a></li>)}
+                    {progs.map((x) => <li><a class="chip" href={lp(lang, `/programs/${x.slug}/`)} set:html={bidiHtml(x.title, lang)} /></li>)}
                   </ul>
                 )}
                 {o.links && o.links.length > 0 && (
@@ -176,7 +177,7 @@ const tabs = [
     <section class="section section--tight">
       <div class="container">
         <h2 class="h-xl" id="partners-logos-h">{ar ? 'شركاء وداعمين' : 'Partners & funders'}</h2>
-        <div class="logo-wall logo-wall--tiles mt-2 m-rail m-rail--narrow">{P.list.map((p) => <div class="logo-tile reveal"><PartnerLogo partner={p} size="md" lang={lang} /><small>{t(p.role, lang)}</small></div>)}</div>
+        <div class="logo-wall logo-wall--tiles mt-2 m-rail m-rail--narrow">{P.list.map((p) => <div class="logo-tile reveal"><PartnerLogo partner={p} size="md" lang={lang} /><small set:html={bidiHtml(t(p.role, lang), lang)} /></div>)}</div>
         <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
       </div>
     </section>
