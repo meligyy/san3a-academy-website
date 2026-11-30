@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import Flag from './Flag.astro';
 import Img from './Img.astro';
 import Shapes from './Shapes.astro';
 import { lp } from '../lib/url.js';
@@ -8,6 +9,7 @@ import { getProgram, posts, news, stories, cases, BLOG_CATEGORIES, AUDIENCES } f
 import { shortDate } from '../lib/dates.js';
 import { navTitle, programMeta, programCount, hasApplyForm, audienceGroups, currentFor } from '../lib/nav.js';
 import { site } from '../data/site.js';
+import partnersPage from '../content/pages/partners.json';
 
 interface Props { lang: 'en' | 'ar'; path: string; altPath?: string | null; program?: string; audience?: string }
 const { lang, path, altPath, program, audience } = Astro.props;
@@ -46,6 +48,9 @@ const audLinks = [
 // Every page sits in exactly ONE menu (owner's rule): Case studies under Blog, Impact under About,
 // so "For organisations" is a plain link to the Partner page.
 const orgsCurrent = path === '/partners/' ? 'page' : undefined;
+// the organisations path's groups (businesses, schools & universities, NGOs & funders) unfold in the mobile menu
+const orgGroups = (partnersPage.segments || []).map((g) => ({ id: g.id, label: g.label[lang] || g.label.en }));
+const orgGroupCount = lang === 'ar' ? `${orgGroups.length.toLocaleString('ar-EG')} فئات` : `${orgGroups.length} groups`;
 const blogMenu = [
   { href: '/blog/', label: L.nav_articles, short: L.nav_blog, desc: L.blog_desc, icon: 'book' },
   { href: '/stories/', label: L.nav_stories, desc: L.stories_desc, icon: 'users' },
@@ -181,7 +186,7 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       ))}
     </nav>
     <div class="header-actions">
-      <a class="lang-switch" href={switchHref} lang={other} hreflang={other} title={L.lang_switch_label} data-keep-state={keepState}>{L.lang_switch}</a>
+      <a class="lang-switch" href={switchHref} lang={other} hreflang={other} title={L.lang_switch_label} data-keep-state={keepState}><Flag lang={other} /><span class="sr-only">{L.lang_switch}</span></a>
       {site.lmsUrl && <a class="btn btn-outline btn-sm btn-login" href={site.lmsUrl}>{lang === 'ar' ? 'تسجيل الدخول' : 'Log in'}</a>}
       <a class="btn btn-primary btn-sm btn-apply" href={applyHref} data-track={applyTrack}><span class="lbl-long">{applyLabel}</span><span class="lbl-short">{applyShort}</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-toggle data-label-open={L.menu} data-label-close={L.close_menu}>
@@ -208,6 +213,15 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
         ))}
         <li class="dg dg--orgs">
           <a class="dg-link" href={lp(lang, '/partners/')} aria-current={orgsCurrent}>{L.nav_orgs}</a>
+          {orgGroups.length > 0 && (
+            <details class="dg-more">
+              <summary><span class="sr-only">{L.nav_orgs}: </span>{orgGroupCount}<Icon name="chevron" /></summary>
+              <ul>
+                {orgGroups.map((g) => <li><a href={lp(lang, `/partners/#${g.id}`)}>{g.label}</a></li>)}
+                <li><a class="link-arrow" href={lp(lang, '/partners/')}>{lang === 'ar' ? 'كل طرق الشغل معانا' : 'All ways to work with us'} <Icon name="arrow" class="arrow" /></a></li>
+              </ul>
+            </details>
+          )}
         </li>
       </ul>
       <a class="drawer-all link-arrow" href={catalog} aria-current={path === '/programs/' ? 'page' : undefined}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
@@ -218,7 +232,7 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       <p class="drawer-h" id="dh-about">{site.name[lang]}</p>
       <ul class="drawer-list" aria-labelledby="dh-about">
         {aboutMenu.map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, aboutMenu)}>{m.label}</a></li>)}
-        <li><a class="drawer-lang" href={switchHref} lang={other} hreflang={other} data-keep-state={keepState}><Icon name="globe" />{L.lang_switch_label}</a></li>
+        <li><a class="drawer-lang" href={switchHref} lang={other} hreflang={other} data-keep-state={keepState}><Flag lang={other} />{L.lang_switch_label}</a></li>
       </ul>
     </div>
     <div class="drawer-cta">

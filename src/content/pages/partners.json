@@ -1,46 +1,367 @@
 {
-  "hero": {
-    "eyebrow": {
-      "en": "For schools, universities & organisations",
-      "ar": "للمدارس والجامعات والمؤسسات"
-    },
+  "seo": {
     "title": {
-      "en": "Partner with San3a Academy",
-      "ar": "كن شريكًا لصنعة أكاديمي"
+      "en": "Team Training, CSR & Hiring in Egypt",
+      "ar": "تدريب الفرق والمسؤولية المجتمعية والتوظيف في مصر"
     },
-    "lead": {
-      "en": "We design and deliver hands-on learning with you — from a short bootcamp for your team to a multi-year funded program for educators, like EduMakers in Cairo and Aswan.",
-      "ar": "بنصمم وبننفّذ معاك تعلّم عملي — من معسكر قصير لفريقك لحد برنامج ممول على كذا سنة للمدرسين، زي EduMakers في القاهرة وأسوان."
+    "description": {
+      "en": "Team bootcamps, team days at Fab Lab Egypt, sponsored seats, CSR programs and graduate hiring, designed with your organisation by San3a Academy.",
+      "ar": "معسكرات لفرق العمل، وأيام لفريقك في فاب لاب إيچيبت، ورعاية مقاعد وبرامج مسؤولية مجتمعية، وتوظيف خريجين، بتصممها صنعة أكاديمي مع مؤسستك."
     }
   },
-  "offers": [
+  "hero": {
+    "eyebrow": {
+      "en": "For organisations",
+      "ar": "للمؤسسات"
+    },
+    "title": {
+      "en": "Hands-on learning, built with your organisation",
+      "ar": "تعلّم عملي، بنبنيه مع مؤسستك"
+    },
+    "h1Desc": {
+      "en": "Team training, CSR programs and graduate hiring in Egypt",
+      "ar": "تدريب فرق العمل وبرامج المسؤولية المجتمعية وتوظيف الخريجين في مصر"
+    },
+    "lead": {
+      "en": "For businesses from startups to enterprises, for schools and universities, and for NGOs, funders and government. Train your team, sponsor learners or a whole program, or hire graduates who already build. We design it with you and run it hands-on.",
+      "ar": "للشركات من الناشئة للكبيرة، وللمدارس والجامعات، وللجمعيات والجهات المانحة والحكومية. درّب فريقك، أو ارعى متعلمين أو برنامج كامل، أو وظّف خريجين بيصنعوا بإيديهم بالفعل. بنصمم معاك وبننفّذ بشكل عملي."
+    }
+  },
+  "paths": {
+    "eyebrow": {
+      "en": "Choose your path",
+      "ar": "اختار طريقك"
+    },
+    "title": {
+      "en": "Who we work with",
+      "ar": "بنشتغل مع مين"
+    }
+  },
+  "segments": [
     {
-      "icon": "users",
-      "en": "Custom programs & bootcamps",
-      "ar": "برامج ومعسكرات مخصوصة",
-      "den": "Maker, electronics, AI and design-thinking programs built around your learners, your goals and your timeline.",
-      "dar": "برامج تصنيع وإلكترونيات وذكاء اصطناعي وتفكير تصميمي متفصّلة على متعلمينك وأهدافك وجدولك."
+      "id": "businesses",
+      "icon": "laptop",
+      "label": {
+        "en": "Businesses",
+        "ar": "الشركات"
+      },
+      "who": {
+        "en": "From startups to enterprises",
+        "ar": "من الشركات الناشئة للشركات الكبيرة"
+      },
+      "title": {
+        "en": "Grow your team’s skills, and your impact",
+        "ar": "طوّر مهارات فريقك، ووسّع أثرك"
+      },
+      "lead": {
+        "en": "Four ways to work with us: train your team, bring them to the lab for a day, sponsor learners, or hire the makers we train.",
+        "ar": "٤ طرق تشتغل بيها معانا: تدرّب فريقك، أو تجيبهم المعمل يوم، أو ترعى متعلمين، أو توظّف الميكرز اللي بندرّبهم."
+      },
+      "offers": [
+        {
+          "id": "team-bootcamps",
+          "icon": "chip",
+          "title": {
+            "en": "Upskilling bootcamps for your team",
+            "ar": "معسكرات تطوير مهارات لفريقك"
+          },
+          "body": {
+            "en": "Our ESP32, IoT, Physical AI and CAD & digital fabrication bootcamps, or a design-thinking program, run for your team only and shaped around your goals and schedule. In Cairo, at your site or hybrid.",
+            "ar": "معسكراتنا في ESP32 وإنترنت الأشياء والذكاء الاصطناعي التطبيقي (Physical AI) والتصميم والتصنيع الرقمي (CAD)، أو برنامج تفكير تصميمي، بنقدّمها لفريقك لوحده ومتفصّلة على أهدافك وجدولك. في القاهرة أو عندك أو هجين."
+          },
+          "programs": [
+            "esp32-for-beginners",
+            "iot-explorers-bootcamp",
+            "physical-ai-bootcamp",
+            "cad-digital-fabrication"
+          ],
+          "cta": {
+            "en": "Request a proposal",
+            "ar": "اطلب عرض"
+          }
+        },
+        {
+          "id": "team-day",
+          "icon": "tool",
+          "title": {
+            "en": "Team days at Fab Lab Egypt",
+            "ar": "يوم لفريقك في فاب لاب إيچيبت"
+          },
+          "body": {
+            "en": "A half day (about 3 hours) or a full day (about 4.5 hours) in our lab in Maadi: a tour of the machines, hands-on making activities and a project everyone takes home. For groups of 6 or more, with up to 25 people per session.",
+            "ar": "نص يوم (حوالي ٣ ساعات) أو يوم كامل (حوالي ٤٫٥ ساعة) في معملنا بالمعادي: جولة على الماكينات، وأنشطة تصنيع عملية، ومشروع كل واحد بياخده معاه. للمجموعات من ٦ أشخاص أو أكتر، ولحد ٢٥ شخص في كل سيشن."
+          },
+          "cta": {
+            "en": "Plan a team day",
+            "ar": "خطّط ليوم فريقك"
+          }
+        },
+        {
+          "id": "sponsor",
+          "icon": "heart",
+          "title": {
+            "en": "Sponsored seats & CSR programs",
+            "ar": "رعاية مقاعد وبرامج مسؤولية مجتمعية"
+          },
+          "body": {
+            "en": "Fund Maker Diploma seats for your staff or for young people, as the Université Française d’Égypte did for its students, or a whole program, the way Chevron funds Girls Make.",
+            "ar": "موّل مقاعد في دبلومة الميكر لموظفينك أو لشباب، زي ما عملت الجامعة الفرنسية في مصر لطلابها، أو برنامج كامل، زي ما شيفرون بتموّل Girls Make."
+          },
+          "links": [
+            {
+              "href": "/partners/cases/girls-make-chevron/",
+              "label": {
+                "en": "How Chevron sponsors Girls Make",
+                "ar": "إزاي شيفرون بترعى Girls Make"
+              }
+            },
+            {
+              "href": "/blog/csr-stem-education-egypt/",
+              "label": {
+                "en": "A CSR guide to real impact",
+                "ar": "دليل المسؤولية المجتمعية لأثر حقيقي"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Talk to us about sponsoring",
+            "ar": "كلّمنا عن الرعاية"
+          }
+        },
+        {
+          "id": "hire",
+          "icon": "award",
+          "title": {
+            "en": "Hire Maker Diploma graduates",
+            "ar": "وظّف خريجين من دبلومة الميكر"
+          },
+          "body": {
+            "en": "{{makerDiploma}} makers have graduated since {{makerDiplomaSince}}. Learners build hands-on skills in CAD, digital fabrication, electronics and ESP32, and document their projects in a public Maker Journal, so you see real work, not just a CV.",
+            "ar": "{{makerDiploma}} ميكر اتخرّجوا منذ {{makerDiplomaSince}}. والمتعلمين بيكتسبوا مهارات عملية في الـCAD والتصنيع الرقمي والإلكترونيات والـESP32، وبيوثّقوا مشاريعهم في «جورنال الميكر» منشور للجميع، فبتشوف شغل حقيقي مش سيرة ذاتية بس."
+          },
+          "links": [
+            {
+              "href": "/programs/maker-diploma/",
+              "label": {
+                "en": "About the Maker Diploma",
+                "ar": "عن دبلومة الميكر"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Tell us about the role",
+            "ar": "احكيلنا عن الوظيفة"
+          }
+        }
+      ]
     },
     {
+      "id": "schools",
       "icon": "book",
-      "en": "Educator training",
-      "ar": "تدريب المدرسين",
-      "den": "Programs like EduMakers that help teachers and facilitators bring making and design thinking into the classroom.",
-      "dar": "برامج زي EduMakers بتساعد المدرسين والميسرين يدخّلوا التصنيع والتفكير التصميمي في الفصل."
+      "label": {
+        "en": "Schools & universities",
+        "ar": "المدارس والجامعات"
+      },
+      "who": {
+        "en": "For your students and teachers",
+        "ar": "لطلابك ومدرسينك"
+      },
+      "title": {
+        "en": "Bring making to your students and teachers",
+        "ar": "دخّل التصنيع لطلابك ومدرسينك"
+      },
+      "lead": {
+        "en": "Train your teachers, build a makerspace, or bring a full program to your school or campus.",
+        "ar": "درّب مدرسينك، أو ابني مساحة تصنيع، أو هات برنامج كامل لمدرستك أو جامعتك."
+      },
+      "offers": [
+        {
+          "id": "educators",
+          "icon": "users",
+          "title": {
+            "en": "Educator training",
+            "ar": "تدريب المدرسين"
+          },
+          "body": {
+            "en": "Programs like EduMakers (supported by Drosos Foundation) that help teachers and facilitators bring making and design thinking into the classroom.",
+            "ar": "برامج زي EduMakers (بدعم من مؤسسة دروسوس) بتساعد المدرسين والميسرين يدخّلوا التصنيع والتفكير التصميمي في الفصل."
+          },
+          "links": [
+            {
+              "href": "/educators/",
+              "label": {
+                "en": "Programs for educators",
+                "ar": "برامج المدرسين"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Request a proposal",
+            "ar": "اطلب عرض"
+          }
+        },
+        {
+          "id": "makerspace",
+          "icon": "tool",
+          "title": {
+            "en": "Makerspaces & labs",
+            "ar": "معامل ومساحات تصنيع"
+          },
+          "body": {
+            "en": "With San3a Tech and Fab Lab Egypt we plan, equip and run makerspaces in schools, universities and communities.",
+            "ar": "مع صنعة تك وفاب لاب إيچيبت بنخطط ونجهّز وندير مساحات تصنيع في المدارس والجامعات والمجتمعات."
+          },
+          "cta": {
+            "en": "Request a proposal",
+            "ar": "اطلب عرض"
+          }
+        },
+        {
+          "id": "curricula",
+          "icon": "chip",
+          "title": {
+            "en": "Curricula & kits",
+            "ar": "مناهج وأدوات تعليمية"
+          },
+          "body": {
+            "en": "Ready-to-teach curricula, STEM kits and guides tested in our own studios.",
+            "ar": "مناهج جاهزة للتدريس وأدوات STEM وأدلة متجرّبة في ستوديوهاتنا."
+          },
+          "cta": {
+            "en": "Request a proposal",
+            "ar": "اطلب عرض"
+          }
+        },
+        {
+          "id": "university",
+          "icon": "award",
+          "title": {
+            "en": "University editions",
+            "ar": "نسخ للجامعات"
+          },
+          "body": {
+            "en": "Bring the Maker Diploma to your university: sponsored seats for your students, your campus as a venue and joint outreach, the model we built with the Université Française d’Égypte.",
+            "ar": "هات دبلومة الميكر لجامعتك: مقاعد بترعاها لطلابك، وحرمك الجامعي مكان للبرنامج، وترويج مشترك، زي النموذج اللي بنيناه مع الجامعة الفرنسية في مصر."
+          },
+          "links": [
+            {
+              "href": "/partners/cases/maker-diploma-ufe/",
+              "label": {
+                "en": "The UFE Edition case study",
+                "ar": "قصة نسخة الجامعة الفرنسية"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Request a proposal",
+            "ar": "اطلب عرض"
+          }
+        }
+      ]
     },
     {
-      "icon": "tool",
-      "en": "Makerspaces & labs",
-      "ar": "معامل ومساحات تصنيع",
-      "den": "With San3a Tech and Fab Lab Egypt we plan, equip and run makerspaces in schools, universities and communities.",
-      "dar": "مع صنعة تك وفاب لاب إيچيبت بنخطط ونجهّز وندير مساحات تصنيع في المدارس والجامعات والمجتمعات."
-    },
-    {
-      "icon": "chip",
-      "en": "Curricula & kits",
-      "ar": "مناهج وأدوات تعليمية",
-      "den": "Ready-to-teach curricula, STEM kits and guides tested in our own studios.",
-      "dar": "مناهج جاهزة للتدريس وأدوات STEM وأدلة متجرّبة في ستوديوهاتنا."
+      "id": "funders",
+      "icon": "globe",
+      "label": {
+        "en": "NGOs, funders & government",
+        "ar": "الجمعيات والجهات المانحة والحكومية"
+      },
+      "who": {
+        "en": "Programs that reach people where they live",
+        "ar": "برامج بتوصل للناس في أماكنهم"
+      },
+      "title": {
+        "en": "Fund programs that last",
+        "ar": "موّل برامج بتستمر"
+      },
+      "lead": {
+        "en": "We co-design funded programs with you, run them on the ground and report on what changed.",
+        "ar": "بنصمم البرامج الممولة معاك، وبننفّذها على الأرض، وبنقدّم تقرير باللي اتغيّر."
+      },
+      "offers": [
+        {
+          "id": "youth-programs",
+          "icon": "users",
+          "title": {
+            "en": "Programs for young people",
+            "ar": "برامج للشباب"
+          },
+          "body": {
+            "en": "Programs like Girls Make, funded by Chevron since 2022 and now in 7 governorates, and Manshia 2.0, a community maker club in Manshiyat Nasser.",
+            "ar": "برامج زي Girls Make، اللي بتموّلها شيفرون من ٢٠٢٢ وبقت في ٧ محافظات، وManshia 2.0، نادي مجتمعي للصنّاع في منشية ناصر."
+          },
+          "links": [
+            {
+              "href": "/partners/cases/girls-make-chevron/",
+              "label": {
+                "en": "The Girls Make case study",
+                "ar": "قصة Girls Make"
+              }
+            },
+            {
+              "href": "/partners/cases/manshia-youth-innovation/",
+              "label": {
+                "en": "The Manshiyat Nasser case study",
+                "ar": "قصة منشية ناصر"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Talk to us about funding",
+            "ar": "كلّمنا عن التمويل"
+          }
+        },
+        {
+          "id": "educator-programs",
+          "icon": "book",
+          "title": {
+            "en": "Educator programs in your region",
+            "ar": "برامج للمدرسين في منطقتك"
+          },
+          "body": {
+            "en": "Multi-year initiatives like Nur Tech in Cairo and Aswan, supported by Drosos Foundation: {{eduMakers}} educators trained in the first EduMakers cohort.",
+            "ar": "مبادرات على كذا سنة زي نور تك في القاهرة وأسوان، بدعم من مؤسسة دروسوس: {{eduMakers}} مدرّس ومدرّسة اتدرّبوا في أول دفعة من EduMakers."
+          },
+          "links": [
+            {
+              "href": "/partners/cases/edumakers-nur-tech/",
+              "label": {
+                "en": "The EduMakers case study",
+                "ar": "قصة EduMakers"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Talk to us about funding",
+            "ar": "كلّمنا عن التمويل"
+          }
+        },
+        {
+          "id": "public-programs",
+          "icon": "level",
+          "title": {
+            "en": "Programs with schools and ministries",
+            "ar": "برامج مع المدارس والوزارات"
+          },
+          "body": {
+            "en": "Programs for top students, like SPRIX Young Innovators, which we ran with SPRIX in collaboration with the Egyptian Ministry of Education: 43 graduates and 16 working prototypes.",
+            "ar": "برامج للطلاب المتفوقين، زي SPRIX Young Innovators اللي نفّذناه مع SPRIX بالتعاون مع وزارة التربية والتعليم: ٤٣ خريج و١٦ نموذج أولي شغّال."
+          },
+          "links": [
+            {
+              "href": "/partners/cases/sprix-young-innovators/",
+              "label": {
+                "en": "The SPRIX case study",
+                "ar": "قصة SPRIX"
+              }
+            }
+          ],
+          "cta": {
+            "en": "Talk to us about a program",
+            "ar": "كلّمنا عن برنامج"
+          }
+        }
+      ]
     }
   ],
   "cases": [
@@ -114,6 +435,48 @@
       "ar": "نقيس ونعرض",
       "den": "Learners present what they built; you get an impact report.",
       "dar": "المتعلمين بيعرضوا اللي بنوه، وانت بتستلم تقرير أثر."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you run a program at our offices or outside Cairo?",
+        "ar": "ينفع تنفّذوا البرنامج عندنا أو برا القاهرة؟"
+      },
+      "a": {
+        "en": "Yes. We deliver in Cairo, at your site or hybrid, and our programs already reach beyond Cairo: Girls Make runs in 7 governorates, and EduMakers (supported by Drosos Foundation) in Cairo and Aswan.",
+        "ar": "أيوه. بننفّذ في القاهرة أو عندك أو هجين، وبرامجنا موجودة برا القاهرة بالفعل: Girls Make في ٧ محافظات، وEduMakers (بدعم من مؤسسة دروسوس) في القاهرة وأسوان."
+      }
+    },
+    {
+      "q": {
+        "en": "How much does it cost?",
+        "ar": "بيتكلف كام؟"
+      },
+      "a": {
+        "en": "It depends on the number of people, the format and the length, so we send a proposal after a first conversation. Fill in the short form and our partnerships team replies within two working days.",
+        "ar": "حسب عدد الناس وشكل البرنامج ومدته، علشان كده بنبعت عرض بعد أول مكالمة. املأ الاستمارة القصيرة وفريق الشراكات هيرد خلال يومين عمل."
+      }
+    },
+    {
+      "q": {
+        "en": "Can we sponsor a few seats instead of a whole program?",
+        "ar": "ينفع نرعى كام مقعد بدل برنامج كامل؟"
+      },
+      "a": {
+        "en": "Yes. Partner-funded seats have been part of past Maker Diploma rounds. The Université Française d’Égypte, for example, fully sponsored five seats for its students in Summer 2026. Tell us how many people you’d like to support.",
+        "ar": "أيوه. المقاعد اللي بيموّلها شركاء كانت جزء من دفعات سابقة لدبلومة الميكر، زي الجامعة الفرنسية في مصر اللي موّلت ٥ مقاعد بالكامل لطلابها في صيف ٢٠٢٦. قولّنا عايزين تدعموا كام شخص."
+      }
+    },
+    {
+      "q": {
+        "en": "How do we hire your graduates?",
+        "ar": "إزاي نوظّف من خريجينكم؟"
+      },
+      "a": {
+        "en": "Tell us about the role in the partnership form. Maker Diploma learners document their projects in a public Maker Journal, so you can look at real work before you meet.",
+        "ar": "احكيلنا عن الوظيفة في استمارة الشراكة. المتعلمين في دبلومة الميكر بيوثّقوا مشاريعهم في «جورنال الميكر» منشور للجميع، فتقدر تشوف شغل حقيقي قبل ما تقابلهم."
+      }
     }
   ],
   "list": [

@@ -1,4 +1,8 @@
 ---
+// The organisations path (/partners/): the fourth path next to Kids, Youth and Educators. Businesses come
+// first, then schools & universities, then NGOs, funders & government. Every offer's button opens the
+// partnership form as a popup (site.js, [data-tally-popup]) with `source` naming the offer, so the team knows
+// what the enquiry is about; without JS it opens the form in a new tab. Content: src/content/pages/partners.json.
 import PartnerLogo from '../components/PartnerLogo.astro';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
@@ -6,10 +10,14 @@ import HeroBg from '../components/HeroBg.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import CaseCard from '../components/CaseCard.astro';
 import PartnerEnquiry from '../components/PartnerEnquiry.astro';
-import { cases } from '../lib/content.js';
+import Faq from '../components/Faq.astro';
+import StatsBand from '../components/StatsBand.astro';
+import Lockup from '../components/Lockup.astro';
+import { cases, getProgram } from '../lib/content.js';
 import { url, lp, t, idx } from '../lib/url.js';
 import { fillDeep, arDigits } from '../lib/figures.js';
 import { s } from '../i18n/ui.js';
+import { site } from '../data/site.js';
 import P0 from '../content/pages/partners.json';
 
 interface Props { lang: 'en' | 'ar' }
@@ -20,14 +28,29 @@ const P = fillDeep(P0); // {{figure}} tokens from site.figures
 const HERO = '/images/photos/gen-funder-visit-group-hq.jpg';
 // the three most recent case studies here; the full set lives on /partners/cases/
 const shown = cases.slice(0, 3);
+const pf = site.tally && site.tally.partner;
+const formId = pf ? (typeof pf === 'string' ? pf : pf[lang] || pf.en) : null;
+const formHref = (src) => (formId ? `https://tally.so/r/${formId}?lang=${lang}&source=${src}` : '#enquire');
+const progTitle = (slug) => { const p = getProgram(slug); return p ? (p[lang] || p.en).title : null; };
+const ways = (n) => (ar ? `${arDigits(n)} طرق` : `${n} ways`);
+const segments = P.segments || [];
+const faq = (P.faq || []).map((f) => ({ q: t(f.q, lang), a: t(f.a, lang) }));
+// the sticky section bar (same component and script as the program pages: scroll spy, and on phones the
+// header tucks away so only this bar stays on top)
+const tabs = [
+  ...segments.map((sg) => [sg.id, t(sg.tab || sg.label, lang)]),
+  ['cases', ar ? 'قصص شراكة' : 'Case studies'],
+  ['how', ar ? 'إزاي بنشتغل' : 'How it works'],
+  ...(faq.length ? [['faq', L.faq]] : []),
+];
 ---
-<Base lang={lang} title={t(P.hero.title, lang)} description={t(P.hero.lead, lang)} path="/partners/" image={HERO}>
-  <section class="page-hero">
+<Base lang={lang} title={t(P.seo.title, lang)} description={t(P.seo.description, lang)} path="/partners/" image={HERO} audience="orgs">
+  <section class="page-hero" data-audience="orgs">
     <HeroBg src={HERO} />
     <div class="container">
-      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_partners }]} />
-      <span class="eyebrow">{t(P.hero.eyebrow, lang)}</span>
-      <h1 class="display" style="max-width:16ch">{t(P.hero.title, lang)}</h1>
+      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_orgs }]} />
+      <div style="margin-bottom:18px"><Lockup audience="orgs" dark lang={lang} /></div>
+      <h1 class="display" style="max-width:18ch">{t(P.hero.title, lang)}{P.hero.h1Desc && <span class="h1-desc"><span class="sr-only"> — </span>{t(P.hero.h1Desc, lang)}</span>}</h1>
       <p class="lead">{t(P.hero.lead, lang)}</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#enquire" data-track="partner_click">{ar ? 'كلّم فريق الشراكات' : 'Talk to our partnerships team'} <Icon name="arrow" class="arrow" /></a>
@@ -36,26 +59,76 @@ const shown = cases.slice(0, 3);
     </div>
     <div class="stripe-edge" aria-hidden="true"></div>
   </section>
+  <div data-hero-end></div>
 
-  <section class="section">
+  <nav class="subnav" data-subnav aria-label={ar ? 'أقسام الصفحة' : 'On this page'}>
     <div class="container">
-      <div class="section-head"><div>
-        <span class="eyebrow"><span class="diamond"></span>{ar ? 'بنقدّم إيه' : 'What we offer'}</span>
-        <h2 class="h-xl">{ar ? '٤ طرق نشتغل بيها معاك' : 'Four ways to work with us'}</h2>
-      </div></div>
-      <div class="grid grid-4">
-        {P.offers.map((o) => (
-          <div class="card card-pad reveal">
-            <Icon name={o.icon} diamond style="width:48px;height:48px" />
-            <h3 class="h-sm mt-2">{ar ? o.ar : o.en}</h3>
-            <p class="muted mb-0">{ar ? o.dar : o.den}</p>
-          </div>
-        ))}
-      </div>
+      {tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
     </div>
-  </section>
+  </nav>
 
-  <section id="cases" class="section section--alt">
+  {segments.length > 0 && (
+    <section class="section" aria-labelledby="org-paths-h">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{t(P.paths.eyebrow, lang)}</span>
+          <h2 class="h-xl" id="org-paths-h">{t(P.paths.title, lang)}</h2>
+        </div></div>
+        <div class="grid grid-3 org-paths m-rail">
+          {segments.map((sg) => (
+            <div class="org-path reveal">
+              <Icon name={sg.icon} diamond style="width:48px;height:48px" />
+              <h3 class="h-sm"><a class="op-link" href={`#${sg.id}`}>{t(sg.label, lang)}</a></h3>
+              <p class="op-who">{t(sg.who, lang)}</p>
+              <ul class="op-list">{sg.offers.map((o) => <li>{t(o.title, lang)}</li>)}</ul>
+              <span class="link-arrow op-more" aria-hidden="true">{ways(sg.offers.length)} <Icon name="arrow" class="arrow" /></span>
+            </div>
+          ))}
+        </div>
+        <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
+      </div>
+    </section>
+  )}
+
+  {segments.map((sg, si) => (
+    <section id={sg.id} class:list={['section', si % 2 === 0 && 'section--alt']} aria-labelledby={`${sg.id}-h`}>
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{t(sg.label, lang)}</span>
+          <h2 class="h-xl" id={`${sg.id}-h`}>{t(sg.title, lang)}</h2>
+          {sg.lead && <p class="lead">{t(sg.lead, lang)}</p>}
+        </div></div>
+        <div class:list={['grid', sg.offers.length % 3 === 0 ? 'grid-3' : 'grid-2', 'org-offers', 'm-rail']}>
+          {sg.offers.map((o) => {
+            const progs = (o.programs || []).map((slug) => ({ slug, title: progTitle(slug) })).filter((x) => x.title);
+            return (
+              <article class="card card-pad org-offer reveal" id={`${sg.id}-${o.id}`}>
+                <Icon name={o.icon} diamond style="width:44px;height:44px" />
+                <h3 class="h-sm">{t(o.title, lang)}</h3>
+                <p class="muted">{t(o.body, lang)}</p>
+                {progs.length > 0 && (
+                  <ul class="oo-progs" aria-label={ar ? 'المعسكرات' : 'Bootcamps'}>
+                    {progs.map((x) => <li><a class="chip" href={lp(lang, `/programs/${x.slug}/`)}>{x.title}</a></li>)}
+                  </ul>
+                )}
+                {o.links && o.links.length > 0 && (
+                  <ul class="oo-links">
+                    {o.links.map((l) => <li><a class="link-arrow" href={lp(lang, l.href)}>{t(l.label, lang)} <Icon name="arrow" class="arrow" /></a></li>)}
+                  </ul>
+                )}
+                <a class="btn btn-outline btn-sm oo-cta" href={formHref(`orgs_${o.id}`)} target={formId ? '_blank' : undefined} rel={formId ? 'noopener' : undefined} data-tally-popup={formId || undefined} data-source={`orgs_${o.id}`} data-track="partner_click">{t(o.cta, lang)}{formId && <span class="sr-only"> ({ar ? 'بيفتح استمارة' : 'opens a form'})</span>}</a>
+              </article>
+            );
+          })}
+        </div>
+        <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
+      </div>
+    </section>
+  ))}
+
+  <StatsBand lang={lang} />
+
+  <section id="cases" class="section">
     <div class="container">
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{ar ? 'قصص شراكة' : 'Case studies'}</span>
@@ -64,9 +137,10 @@ const shown = cases.slice(0, 3);
         {cases.length > shown.length && <a class="btn btn-outline" href={lp(lang, '/partners/cases/')}>{ar ? `كل قصص الشراكة (${arDigits(cases.length)})` : `All ${cases.length} case studies`} <Icon name="arrow" class="arrow" /></a>}
       </div>
       {cases.length > 0 ? (
-        <div class="case-grid">
+        <div class="case-grid m-rail">
           {shown.map((cs, i) => <CaseCard cs={cs} lang={lang} featured={i === 0} />)}
         </div>
+        <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
       ) : (
         <div class="grid grid-3">
           {P.cases.map((c) => (
@@ -84,7 +158,7 @@ const shown = cases.slice(0, 3);
     </div>
   </section>
 
-  <section class="section">
+  <section id="how" class="section section--alt">
     <div class="container">
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{ar ? 'إزاي بنشتغل' : 'How it works'}</span>
@@ -99,13 +173,28 @@ const shown = cases.slice(0, 3);
   </section>
 
   {P.list.length > 0 && (
-    <section class="section section--alt section--tight">
+    <section class="section section--tight">
       <div class="container">
-        <h2 class="h-xl">{ar ? 'شركاء وداعمين' : 'Partners & funders'}</h2>
-        <div class="logo-wall logo-wall--tiles mt-2">{P.list.map((p) => <div class="logo-tile reveal"><PartnerLogo partner={p} size="md" lang={lang} /><small>{t(p.role, lang)}</small></div>)}</div>
+        <h2 class="h-xl" id="partners-logos-h">{ar ? 'شركاء وداعمين' : 'Partners & funders'}</h2>
+        <div class="logo-wall logo-wall--tiles mt-2 m-rail m-rail--narrow">{P.list.map((p) => <div class="logo-tile reveal"><PartnerLogo partner={p} size="md" lang={lang} /><small>{t(p.role, lang)}</small></div>)}</div>
+        <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
+      </div>
+    </section>
+  )}
+
+  {faq.length > 0 && (
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <div class="section-head"><div><span class="eyebrow"><span class="diamond"></span>{L.faq}</span><h2 class="h-xl">{L.faq_title}</h2></div></div>
+        <Faq items={faq} />
       </div>
     </section>
   )}
 
   <PartnerEnquiry lang={lang} />
+
+  <div class="mobile-apply" data-mobile-apply data-hide-at="enquire">
+    <span class="m-facts"><span class="m-f m-f1">{ar ? 'للمؤسسات' : 'For organisations'}</span><span class="m-f">{ar ? 'بنرد خلال يومين عمل' : 'Reply in 2 working days'}</span></span>
+    <a class="btn btn-primary" href={formHref('orgs_mobile_bar')} target={formId ? '_blank' : undefined} rel={formId ? 'noopener' : undefined} data-tally-popup={formId || undefined} data-source="orgs_mobile_bar" data-track="partner_click">{ar ? 'اطلب عرض' : 'Request a proposal'}</a>
+  </div>
 </Base>

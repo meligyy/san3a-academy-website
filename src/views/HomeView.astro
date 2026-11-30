@@ -161,6 +161,13 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
           );
         })}
       </div>
+      {H.paths.orgs && (
+        <a class="org-band reveal" href={lp(lang, '/partners/')} data-audience="orgs">
+          <span class="acard-label">{ar ? <><span class="ar" lang="ar">{t(H.paths.orgs.label, lang)}</span><span class="en" lang="en">ORGANISATIONS</span></> : <span class="en-big">{t(H.paths.orgs.label, lang)}</span>}</span>
+          <p class="ob-text">{t(H.paths.orgs.text, lang)}</p>
+          <span class="link-arrow">{t(H.paths.orgs.cta, lang)} <Icon name="arrow" class="arrow" /></span>
+        </a>
+      )}
     </div>
   </section>
 

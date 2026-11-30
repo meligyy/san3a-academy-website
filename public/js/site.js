@@ -400,7 +400,8 @@
     }
   }
   var mobileApply = d.querySelector('[data-mobile-apply]');
-  var applySec = d.getElementById('apply');
+  // the bar steps aside when its own section is on screen: #apply on program pages, #enquire on /partners/
+  var applySec = d.getElementById((mobileApply && mobileApply.getAttribute('data-hide-at')) || 'apply');
   if (mobileApply && heroEnd) {
     // pastHero comes from the scroll position (an observer on the zero-height marker misses instant jumps)
     var pastHero = false, atApply = false, raf = 0;
@@ -411,6 +412,52 @@
     window.addEventListener('resize', sched);
     check();
     if (applySec && 'IntersectionObserver' in window) new IntersectionObserver(function (e) { atApply = e[0].isIntersecting; upd(); }, { rootMargin: '0px 0px -30% 0px' }).observe(applySec);
+  }
+
+  // ---- phones: swipe rails (.m-rail) get dots that follow the card in view; a dot scrolls to its card ----
+  d.querySelectorAll('[data-rail-dots]').forEach(function (dots) {
+    var rail = dots.previousElementSibling;
+    if (!rail || !rail.classList.contains('m-rail')) return;
+    var items = Array.prototype.slice.call(rail.children);
+    if (items.length < 2 || items.length > 8) { dots.hidden = true; return; } // long rails (logos): the peek is enough
+    var spans = items.map(function (it) {
+      var s = d.createElement('span');
+      // scrollIntoView handles RTL rails too (hand-computed scrollLeft would not)
+      s.addEventListener('click', function () { it.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest', inline: 'start' }); });
+      dots.appendChild(s);
+      return s;
+    });
+    var setOn = function (i) { spans.forEach(function (s, k) { s.classList.toggle('is-on', k === i); }); };
+    setOn(0);
+    if (!('IntersectionObserver' in window)) return;
+    var seen = items.map(function () { return 0; });
+    var rio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[items.indexOf(e.target)] = e.intersectionRatio; });
+      var best = 0;
+      seen.forEach(function (v, k) { if (v > seen[best] + 0.01) best = k; });
+      setOn(best);
+    }, { root: rail, threshold: [0, 0.25, 0.5, 0.75, 1] });
+    items.forEach(function (it) { rio.observe(it); });
+  });
+  // A swipe row whose cards hold nothing focusable (the logo wall) can't be scrolled from the keyboard. While it
+  // actually scrolls (phones) it becomes a named, focusable region, so Tab reaches it and the arrow keys scroll it.
+  var keyRails = Array.prototype.filter.call(d.querySelectorAll('.m-rail'), function (r) { return !r.querySelector('a[href], button, input, select, textarea, [tabindex]'); });
+  if (keyRails.length) {
+    var railKeys = function () {
+      keyRails.forEach(function (r) {
+        var on = r.scrollWidth > r.clientWidth + 1;
+        if (on === r.hasAttribute('tabindex')) return;
+        if (on) {
+          var h = r.closest('section');
+          h = h && h.querySelector('h2[id]');
+          r.tabIndex = 0;
+          r.setAttribute('role', 'region');
+          if (h) r.setAttribute('aria-labelledby', h.id);
+        } else ['tabindex', 'role', 'aria-labelledby'].forEach(function (a) { r.removeAttribute(a); });
+      });
+    };
+    railKeys();
+    window.addEventListener('resize', railKeys);
   }
 
   // ---- catalog filters ----

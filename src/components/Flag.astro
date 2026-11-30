@@ -1,0 +1,30 @@
+---
+// Language flags for the language switch: Egypt for Arabic (the site's Arabic is Egyptian) and the UK for
+// English (the site's English uses British spelling). Decorative only: the link around it carries the
+// language name as text for screen readers. Both are drawn at 3:2 so they sit the same size side by side.
+interface Props { lang: 'en' | 'ar'; class?: string }
+const { lang, class: cls = '' } = Astro.props;
+---
+<span class:list={['flag', cls]} aria-hidden="true">
+  {lang === 'ar' ? (
+    <svg viewBox="0 0 30 20" preserveAspectRatio="none">
+      <path d="M0 0h30v6.7H0z" fill="#CE1126" />
+      <path d="M0 6.7h30v6.6H0z" fill="#fff" />
+      <path d="M0 13.3h30V20H0z" fill="#000" />
+      <g fill="#C09300">
+        <circle cx="15" cy="8.1" r=".7" />
+        <path d="M14.1 8.7h1.8l.2 2.6-1.1.9-1.1-.9z" />
+        <path d="M14.1 9l-2 .3.5 2.4 1.6-.6zM15.9 9l2 .3-.5 2.4-1.6-.6z" />
+        <path d="M14 12.1h2l.5.9h-3z" />
+      </g>
+    </svg>
+  ) : (
+    <svg viewBox="0 0 30 20" preserveAspectRatio="none">
+      <path d="M0 0h30v20H0z" fill="#012169" />
+      <path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4" />
+      <path d="M0 0l30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4" />
+      <path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.6" />
+      <path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="4" />
+    </svg>
+  )}
+</span>

@@ -118,6 +118,7 @@ html[dir="rtl"] {
 [data-audience="kids"] { --accent: var(--kids); --accent-ink: var(--night); }
 [data-audience="youth"] { --accent: var(--youth); --accent-ink: #fff; }
 [data-audience="educators"] { --accent: var(--edu); --accent-ink: #fff; }
+[data-audience="orgs"] { --accent: var(--night); --accent-ink: #fff; }
 
 /* ---------- reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -325,6 +326,13 @@ html[lang="ar"] .info-item b { text-transform: none; }
 /* One Apply button site-wide: it stays in the header's top-right, in the same place and size on every page
    (program pages included: their section bar carries only the section tabs). Phones use the bottom apply bar. */
 .lang-switch:hover { border-color: var(--ink); }
+/* The switch shows the flag of the other language (Egypt for Arabic, the UK for English), square like the
+   menu button; its language name is sr-only text, and the title gives sighted mouse users the same words */
+.lang-switch { justify-content: center; min-width: 44px; padding: 0 9px; }
+.flag { display: inline-flex; flex: none; width: 26px; aspect-ratio: 3 / 2; border-radius: 3px; overflow: hidden; box-shadow: 0 0 0 1px rgba(36,13,24,.16); transition: transform .3s cubic-bezier(.22, 1, .36, 1); }
+.flag svg { display: block; width: 100%; height: 100%; }
+.lang-switch:hover .flag, .lang-switch:focus-visible .flag { transform: scale(1.1); }
+@media (prefers-reduced-motion: reduce) { .lang-switch:hover .flag, .lang-switch:focus-visible .flag { transform: none; } }
 .lang-switch[lang="ar"] { font-family: var(--f-ar); }
 .lang-switch[lang="en"] { font-family: "Source Sans 3", system-ui, sans-serif; }
 
@@ -423,7 +431,9 @@ html[lang="ar"] .mega-feature-k { letter-spacing: 0; text-transform: none; font-
   .dg-more li a.link-arrow { color: var(--red); font-weight: 700; }
   .drawer .drawer-all { display: flex; min-height: 52px; font-size: 1rem; color: var(--red); }
   .drawer-list a { display: flex; align-items: center; gap: 10px; min-height: 52px; border-bottom: 1px solid var(--line-2); font-weight: 600; font-size: 1.05rem; }
-  .drawer-lang svg { width: 18px; height: 18px; color: var(--ink-3); }
+  .drawer-lang .flag { width: 24px; }
+  .drawer-lang[lang="ar"] { font-family: var(--f-ar); }
+  .drawer-lang[lang="en"] { font-family: "Source Sans 3", system-ui, sans-serif; }
   .drawer-cta { position: sticky; bottom: 0; padding: 12px var(--gutter) calc(12px + env(safe-area-inset-bottom)); background: #fff; box-shadow: 0 -10px 24px rgba(36,13,24,.08); }
   .drawer .drawer-cta .btn { width: 100%; color: #fff; }
   body.no-scroll { overflow: hidden; }
@@ -735,6 +745,36 @@ html[lang="ar"] .page-hero--compact h1 { font-size: clamp(1.65rem, 3vw, 2.5rem);
 .acard-label { display: flex; align-items: baseline; gap: 10px; }
 .acard-label .ar { font-family: var(--f-ar); font-weight: 700; font-size: 1.5rem; }
 .acard-label .en { font-weight: 700; letter-spacing: var(--ls-label); font-size: var(--fs-label); text-transform: uppercase; color: var(--ink-3); }
+/* ---------- organisations path (/partners/) ---------- */
+/* "Who we work with": one card per group; the title link covers the whole card */
+.org-path { position: relative; display: flex; flex-direction: column; gap: 8px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--night); border-radius: var(--radius-lg); padding: var(--card-pad); transition: box-shadow var(--dur), transform var(--dur) var(--ease); }
+.org-path:hover { box-shadow: var(--shadow-lg); transform: translateY(var(--lift)); }
+.org-path:focus-within { outline: 2px solid var(--red); outline-offset: 3px; }
+.org-path h3 { margin: 6px 0 0; }
+.op-link { color: inherit; text-decoration: none; }
+.op-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.op-link:focus-visible { outline: none; }
+.op-who { margin: 0; color: var(--ink-3); font-size: .95rem; }
+.op-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.op-list li { position: relative; padding-inline-start: 18px; color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
+.op-list li::before { content: ""; position: absolute; inset-inline-start: 2px; top: .55em; width: 7px; height: 7px; background: var(--red); transform: rotate(45deg); }
+.op-more { margin-top: auto; padding-top: 6px; }
+/* offer cards: the button always sits at the bottom, so a row of cards lines up */
+.org-offer { display: flex; flex-direction: column; gap: 10px; }
+.org-offer h3 { margin: 4px 0 0; }
+.org-offer p { margin: 0; }
+.oo-progs, .oo-links { list-style: none; margin: 0; padding: 0; }
+.oo-progs { display: flex; flex-wrap: wrap; gap: 6px; }
+.oo-progs .chip { text-decoration: none; }
+.oo-progs .chip:hover { border-color: var(--ink-3); color: var(--ink); }
+.oo-links { display: grid; gap: 2px; }
+.oo-links .link-arrow { font-size: .92rem; min-height: 32px; }
+.oo-cta { margin-top: auto; align-self: flex-start; }
+/* home: the organisations path under the three learner paths */
+.org-band { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px 28px; margin-top: 22px; padding: 20px 26px; background: #fff; border: 1px solid var(--line); border-inline-start: 6px solid var(--night); border-radius: var(--radius-lg); text-decoration: none; color: inherit; transition: box-shadow var(--dur), transform var(--dur) var(--ease); }
+.org-band:hover { box-shadow: var(--shadow-lg); transform: translateY(var(--lift)); }
+.org-band .ob-text { color: var(--ink-2); margin: 0; }
+@media (max-width: 760px) { .org-band { grid-template-columns: minmax(0, 1fr); padding: 18px 20px; } }
 .acard-label .en-big { font-family: var(--f-display); font-weight: 800; font-size: 1.3rem; text-transform: uppercase; letter-spacing: .02em; }
 .acard .progs { font-size: var(--fs-sm); color: var(--ink-2); margin: 0; }
 .acard .progs b { color: var(--ink); }
@@ -1226,13 +1266,16 @@ html[lang="ar"] .cta-split .h-xl { font-size: clamp(1.45rem, 2.2vw, 1.9rem); }
 .lockup .lbl .ar { font-family: var(--f-ar); font-weight: 700; font-size: 1.25rem; }
 .lockup .lbl .en { font-family: "Source Sans 3", system-ui, sans-serif; font-weight: 700; font-size: .8rem; letter-spacing: .12em; }
 .lockup .lbl .en-big { font-family: var(--f-display); font-weight: 800; font-size: 1.05rem; letter-spacing: .08em; }
+/* the organisations accent is Night, which would vanish on a dark hero: blush there instead */
+.lockup--dark[data-audience="orgs"] .bar { background: var(--blush); }
 
 /* ---------- footer ---------- */
 .site-footer { background: var(--night); color: var(--on-dark-2); }
 /* the stripes mark the step from the page onto the Night ground (as under the page heroes), where all 8 steps show */
 .site-footer > .stripe-edge { margin-bottom: 64px; }
-.site-footer a { color: #fff; text-decoration: none; }
-.site-footer a:hover { text-decoration: underline; }
+.site-footer a { color: #fff; text-decoration: none; transition: color .2s, background-color .2s; }
+/* hover/focus turns a footer link the brand blush (about 13:1 on the night background) instead of underlining it */
+.site-footer a:is(:hover, :focus-visible) { color: var(--blush); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 32px; padding-bottom: 48px; }
 .footer-grid h2 { color: #fff; font-family: var(--f-body); font-size: var(--fs-label); letter-spacing: var(--ls-label); text-transform: uppercase; margin-bottom: 14px; }
 html[lang="ar"] .footer-grid h2 { letter-spacing: 0; font-size: .95rem; }
@@ -1247,7 +1290,7 @@ html[dir="rtl"] .f-all .arrow { transform: scaleX(-1); }
 .footer-bottom { position: relative; padding-block: 20px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: var(--fs-meta); color: var(--on-dark-3); }
 .socials { display: flex; gap: 10px; margin-top: 16px; }
 .socials a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.08); }
-.socials a:hover { background: var(--red); text-decoration: none; }
+.socials a:is(:hover, :focus-visible) { background: var(--red); color: #fff; }
 .socials svg { width: 18px; height: 18px; }
 .socials { flex-wrap: wrap; } /* WhatsApp sits first in the row, styled like the other social icons */
 @media (max-width: 980px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
@@ -1463,10 +1506,23 @@ html[lang="ar"] .story-art .p { text-transform: none; letter-spacing: 0; }
 .head-link:hover { color: var(--red); }
 /* phones: the home's program, story and news rows become swipeable rails (the next card peeks in) */
 @media (max-width: 640px) {
-  .home-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 84%; grid-template-columns: none; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 4px var(--gutter) 16px; scrollbar-width: thin; position: relative; /* keeps absolutely positioned bits (sr-only text) inside the scroller */ }
-  .home-rail > * { scroll-snap-align: start; min-width: 0; }
-  .home-rail > .reveal { opacity: 1; transform: none; }
+  .home-rail, .m-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 84%; grid-template-columns: none; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 4px var(--gutter) 16px; scrollbar-width: thin; position: relative; /* keeps absolutely positioned bits (sr-only text) inside the scroller */ }
+  .home-rail > *, .m-rail > * { scroll-snap-align: start; min-width: 0; }
+  .home-rail > .reveal, .m-rail > .reveal { opacity: 1; transform: none; }
+  /* the same swipe rails on other pages (organisations path): every card full height, the featured case
+     card no longer spans two columns, logo tiles narrower; dots under a rail follow the card in view */
+  .m-rail { align-items: stretch; }
+  /* .case-grid's own phone rule (later in this file) sets a 1fr template column, which would squeeze the first
+     card to nothing in a swipe row; the doubled class wins over it */
+  .m-rail.case-grid { grid-template-columns: none; }
+  .m-rail.case-grid > .case-card--featured { grid-column: auto; }
+  .m-rail--narrow { grid-auto-columns: 62%; }
+  .m-rail:focus-visible { outline-offset: -3px; border-radius: 12px; } /* the row bleeds to the screen edges */
+  .rail-dots { display: flex; justify-content: center; gap: 8px; margin-top: 2px; min-height: 8px; }
+  .rail-dots > span { width: 8px; height: 8px; border-radius: 999px; background: var(--line); cursor: pointer; transition: width .25s var(--ease), background .25s; }
+  .rail-dots > span.is-on { width: 22px; background: var(--red); }
 }
+@media (min-width: 641px) { .rail-dots { display: none; } }
 /* story quote cards (no photo): quote mark + programme, initials badge; no empty image area */
 .story--quote { border-top: var(--card-bar) solid var(--accent); }
 .story-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }

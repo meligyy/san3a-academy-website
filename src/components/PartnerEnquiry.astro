@@ -14,8 +14,8 @@ const ar = lang === 'ar';
 const pf = site.tally && site.tally.partner;
 const formId = pf ? (typeof pf === 'string' ? pf : pf[lang] || pf.en) : null;
 const asks = ar
-  ? ['مؤسستك ودورك فيها', 'مين المتعلمين: السن والعدد والمكان', 'عايزين تعملوا إيه: برنامج أو تدريب مدرسين أو معمل تصنيع أو مناهج', 'المدة اللي في دماغك والميزانية التقريبية']
-  : ['Your organisation and your role', 'Who your learners are: age, number and location', 'What you would like to build: a program, educator training, a makerspace or curricula', 'Your timeline and a rough budget'];
+  ? ['مؤسستك ودورك فيها', 'عايزين تعملوا إيه: تدريب لفريقكم، أو يوم لفريقكم في فاب لاب إيچيبت، أو رعاية مقاعد أو برنامج، أو توظيف خريجين، أو تدريب مدرسين، أو إنشاء معمل تصنيع', 'لمين: كام شخص، وفين', 'التوقيت اللي في دماغكم والميزانية التقريبية']
+  : ['Your organisation and your role', 'What you’d like to do: train your team, plan a team day at Fab Lab Egypt, sponsor seats or a program, hire graduates, train educators or build a makerspace', 'Who it’s for: how many people, and where', 'Your timeline and a rough budget'];
 const subject = ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy';
 const body = (ar ? 'أهلًا فريق الشراكات،\n\n' : 'Hello partnerships team,\n\n') + asks.map((a) => `${a}:\n`).join('\n');
 const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -26,7 +26,7 @@ const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=$
       <div class="enquire-copy">
         <span class="eyebrow"><span class="diamond"></span>{ar ? 'للمؤسسات والجهات المانحة' : 'For organisations and funders'}</span>
         <h2 class="h-xl" id={`${id}-title`}>{ar ? 'احكيلنا عايزين تبنوا إيه' : 'Tell us what you’d like to build'}</h2>
-        <p class="lead">{formId ? (ar ? 'املأ استمارة قصيرة عن مؤسستك واللي عايزين تبنوه، وفريق الشراكات هيرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Fill in a short form about your organisation and what you’d like to build. Our partnerships team replies within two working days with next steps.') : (ar ? 'ابعت لفريق الشراكات نبذة قصيرة، وهنرجعلك خلال يومين عمل بالخطوة الجاية.' : 'Send our partnerships team a short note. We reply within two working days with next steps.')}</p>
+        <p class="lead">{formId ? (ar ? 'املأ استمارة قصيرة عن مؤسستك واللي عايزين تعملوه معانا، وفريق الشراكات هيرجعلك خلال يومين عمل بالخطوات الجاية.' : 'Fill in a short form about your organisation and what you’d like to do with us. Our partnerships team replies within two working days with next steps.') : (ar ? 'ابعت لفريق الشراكات نبذة قصيرة، وهنرجعلك خلال يومين عمل بالخطوات الجاية.' : 'Send our partnerships team a short note. We reply within two working days with next steps.')}</p>
         <p class="enquire-asks-t">{formId ? (ar ? 'الاستمارة بتسأل عن:' : 'The form asks about:') : (ar ? 'يساعدنا لو كتبت:' : 'It helps to include:')}</p>
         <ul class="enquire-asks">{asks.map((a) => <li>{a}</li>)}</ul>
       </div>
