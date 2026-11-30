@@ -12,7 +12,7 @@ author: "San3a Academy Education Team"
 program: "maker-diploma"
 story: "ebram-gadelrb"
 related: ["engineering-portfolio-that-gets-you-hired", "tech-skills-employers-want-egypt"]
-featured: true
+featured: false
 faq:
   - q: "Do I need an engineering background to join the Maker Diploma?"
     a: "No. The Maker Diploma needs no prior technical experience. Materials and documentation are in English, so a working level of English reading helps."

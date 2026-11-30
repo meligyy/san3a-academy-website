@@ -12,7 +12,7 @@ author: "فريق التعليم في صنعة أكاديمي"
 program: "maker-diploma"
 story: "ebram-gadelrb"
 related: ["engineering-portfolio-that-gets-you-hired", "tech-skills-employers-want-egypt"]
-featured: true
+featured: false
 faq:
   - q: "هل أحتاج إلى خلفية هندسية للالتحاق بدبلومة الميكر؟"
     a: "لا، الدبلومة لا تتطلب أي خبرة تقنية سابقة. لكن المواد والتوثيق باللغة الإنجليزية، لذلك يساعدك مستوى معقول في قراءة الإنجليزية."

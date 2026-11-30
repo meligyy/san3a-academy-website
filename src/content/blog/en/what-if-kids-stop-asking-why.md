@@ -10,7 +10,7 @@ keywords: ["project-based learning for kids", "learning studios for kids Cairo",
 author: "San3a Academy"
 program: "learning-studios"
 related: ["why-kids-learn-better-by-making", "coding-for-kids-guide-by-age"]
-featured: false
+featured: true
 faq:
   - q: "Which grades are San3a Academy's Learning Studios for?"
     a: "Grades 1 to 6, in two studios: one for Grades 1–3, and the Inventing with Electronics Studio for Grades 4–6 (ages 10–12). No experience is needed, and our team recommends the right studio for your child."
