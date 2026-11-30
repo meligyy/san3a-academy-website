@@ -17,6 +17,9 @@ const OUT = path.resolve('public/live/snapshot.json');
 const MIN = site.liveMinCount ?? 3;
 const DAY = 864e5;
 const TREND_DAYS = 14;
+const TZ = 'Africa/Cairo';
+// "Last sign-up …" is only worth showing while it is fresh ("12 minutes ago"); "5 days ago" would work against us
+const LAST_SIGNUP_MAX_AGE = 24 * 36e5;
 
 // snapshot key (what the site reads) -> Tally form id
 const FORMS = {
@@ -29,9 +32,17 @@ const FORMS = {
 
 if (!KEY) { console.error('live-tally: TALLY_API_KEY is not set'); process.exit(1); }
 
-const now = Date.now();
-const since = new Date(now - 30 * DAY).toISOString();
-const cairoDay = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Africa/Cairo' }); // YYYY-MM-DD
+const now = process.env.LIVE_NOW ? Date.parse(process.env.LIVE_NOW) : Date.now(); // LIVE_NOW only for tests
+// One day more than the 30-day window needs, so the Cairo calendar-day boundary never cuts a day short.
+const since = new Date(now - 31 * DAY).toISOString();
+const cairoDay = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: TZ }); // YYYY-MM-DD
+// Windows are whole Cairo calendar days ending today, exactly what Tally's own 7d / 30d views use, so the
+// numbers here match the Tally dashboard. Date arithmetic is done on the date itself, so a daylight-saving
+// change can never repeat or skip a day.
+const todayKey = cairoDay(now);
+const keyBack = (k) => { const d = new Date(todayKey + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - k); return d.toISOString().slice(0, 10); };
+const DAYS30 = Array.from({ length: 30 }, (_, i) => keyBack(29 - i)); // oldest first, last one is today
+if (new Set(DAYS30).size !== 30) throw new Error('calendar-day window is not 30 distinct days');
 
 async function timestamps(formId) {
   const out = [];
@@ -43,7 +54,7 @@ async function timestamps(formId) {
     for (const s of j.submissions || []) {
       if (s.isCompleted === false) continue;
       const t = Date.parse(s.submittedAt || s.createdAt || '');
-      if (!isNaN(t) && t >= now - 30 * DAY && t <= now + 5 * 60e3) out.push(t); // timestamps only; answers are dropped here
+      if (!isNaN(t) && t <= now + 5 * 60e3) out.push(t); // timestamps only; answers are dropped here
     }
     if (!j.hasMore) return out;
   }
@@ -51,18 +62,21 @@ async function timestamps(formId) {
 }
 
 function aggregate(ts) {
-  const d7 = ts.filter((t) => t >= now - 7 * DAY).length;
-  const d30 = ts.length;
-  const days = Array.from({ length: TREND_DAYS }, (_, i) => cairoDay(now - (TREND_DAYS - 1 - i) * DAY));
-  const perDay = Object.fromEntries(days.map((k) => [k, 0]));
-  for (const t of ts) { const k = cairoDay(t); if (k in perDay) perDay[k]++; }
-  const last = ts.length ? Math.max(...ts) : null;
+  const perDay = Object.fromEntries(DAYS30.map((k) => [k, 0]));
+  let last = null;
+  for (const t of ts) {
+    const k = cairoDay(t);
+    if (k in perDay) { perDay[k]++; if (last === null || t > last) last = t; }
+  }
+  const sum = (keys) => keys.reduce((a, k) => a + perDay[k], 0);
+  const d30 = sum(DAYS30), d7 = sum(DAYS30.slice(-7));
+  const fresh = last !== null && now - last <= LAST_SIGNUP_MAX_AGE;
   return {
     d7, d30,
-    // rounded down to 5 minutes, and only when the form has enough sign-ups to say nothing about one person
-    lastSignupAt: last && d30 >= MIN ? new Date(Math.floor(last / 3e5) * 3e5).toISOString() : null,
+    // rounded down to 5 minutes; only while fresh, and only when the form has enough sign-ups that it says nothing about one person
+    lastSignupAt: fresh && d30 >= MIN ? new Date(Math.floor(last / 3e5) * 3e5).toISOString() : null,
     governorates30: null,
-    daily: d7 >= MIN ? days.map((k) => perDay[k]) : null,
+    daily: d7 >= MIN ? DAYS30.slice(-TREND_DAYS).map((k) => perDay[k]) : null,
   };
 }
 
@@ -76,7 +90,7 @@ try {
   const sum = (f) => Object.values(products).reduce((a, p) => a + p[f], 0);
   const snapshot = {
     ok: true,
-    source: 'Tally API: completed submissions per application form in the last 30 days (aggregate counts only, no personal data). Refreshed hourly by GitHub Actions.',
+    source: 'Tally API: completed submissions per application form over the last 7 / 30 calendar days, Cairo time, the same windows as Tally\'s own dashboard (aggregate counts only, no personal data). Refreshed hourly by GitHub Actions.',
     generatedAt: new Date(now).toISOString(),
     totals: { d7: sum('d7'), d30: sum('d30'), lastSignupAt: null, governorates30: null, daily: null },
     products,
