@@ -394,6 +394,24 @@
     }
   }
 
+  // ---- "Sign up": a small "our LMS is coming soon" message (header and phone menu) until the LMS opens ----
+  d.querySelectorAll('[data-lms-soon]').forEach(function (btn) {
+    var pop = d.getElementById(btn.getAttribute('aria-controls'));
+    if (!pop) return;
+    var timer;
+    var close = function () { pop.hidden = true; pop.textContent = ''; btn.setAttribute('aria-expanded', 'false'); };
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (!pop.hidden) { close(); return; }
+      pop.hidden = false;
+      pop.textContent = pop.getAttribute('data-msg'); // set after showing, so screen readers announce it
+      btn.setAttribute('aria-expanded', 'true');
+      clearTimeout(timer); timer = setTimeout(close, 4500);
+    });
+    d.addEventListener('click', function (e) { if (!pop.hidden && e.target !== btn && !pop.contains(e.target)) close(); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { close(); btn.focus(); } });
+  });
+
   // ---- /stories/#name: the home page's "Full story" link opens that person's full story ----
   var openStory = function () {
     var id = ''; try { id = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { return; }

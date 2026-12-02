@@ -1857,3 +1857,17 @@ html[dir="rtl"] .pw-nav--next svg { transform: scaleX(-1); }
 /* home stories: a story told in our words (no quote) reads like the quotes beside it, not as a headline */
 .home-stories .story-text { font-family: var(--f-body); font-weight: 400; font-size: 1rem; line-height: 1.6; color: var(--ink-2); }
 html[lang="ar"] .home-stories .story-text { line-height: 1.8; }
+
+/* "Sign up" (header and phone menu): a small "our LMS is coming soon" message until the LMS opens (site.lmsUrl) */
+.lms-wrap { position: relative; display: inline-flex; }
+.lms-pop { position: absolute; top: calc(100% + 12px); inset-inline-end: 0; z-index: 130; width: max-content; max-width: 240px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--night); color: #fff; font-weight: 700; font-size: .92rem; line-height: 1.35; box-shadow: 0 12px 28px rgba(36,13,24,.22); animation: lmsPop .18s ease both; }
+.lms-pop::before { content: ""; position: absolute; top: -6px; inset-inline-end: 22px; width: 12px; height: 12px; background: var(--night); transform: rotate(45deg); }
+.lms-pop[hidden] { display: none; }
+@keyframes lmsPop { from { opacity: 0; transform: translateY(-4px); } }
+.lms-pop--inline { position: static; display: block; width: auto; max-width: none; margin-top: 10px; text-align: center; }
+.lms-pop--inline::before { top: -6px; inset-inline-end: auto; inset-inline-start: calc(50% - 6px); }
+.drawer-signup { list-style: none; padding: 12px 0; }
+.drawer-signup .btn { width: 100%; }
+@media (min-width: 1081px) { .drawer-signup { display: none; } }
+/* phones: the header keeps flag, Apply and menu; "Sign up" sits in the menu */
+@media (max-width: 600px) { .header-actions .lms-wrap { display: none; } }

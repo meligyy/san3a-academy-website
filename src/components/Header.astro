@@ -85,6 +85,9 @@ const blogCols = [
 // Blog, stories, case studies and news sit in the About menu with the company pages, so the bar itself is
 // about what we sell: Programs, For Learners, For organisations (owner's request, 2026-12)
 const dropdowns = [];
+// "Sign up" opens a small "our LMS is coming soon" message until site.lmsUrl is set (then "Log in" links to it)
+const lmsMsg = lang === 'ar' ? 'منصة التعلّم الإلكتروني بتاعتنا قريبًا!' : 'Our LMS is coming soon!';
+const signupLabel = lang === 'ar' ? 'سجّل حساب' : 'Sign up';
 const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined);
 ---
 <header class="site-header">
@@ -177,6 +180,12 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
     <div class="header-actions">
       <a class="lang-switch" href={switchHref} lang={other} hreflang={other} title={L.lang_switch_label} data-keep-state={keepState}><Flag lang={other} /><span class="sr-only">{L.lang_switch}</span></a>
       {site.lmsUrl && <a class="btn btn-outline btn-sm btn-login" href={site.lmsUrl}>{lang === 'ar' ? 'تسجيل الدخول' : 'Log in'}</a>}
+      {!site.lmsUrl && (
+        <span class="lms-wrap">
+          <button type="button" class="btn btn-outline btn-sm btn-signup" aria-expanded="false" aria-controls="lms-soon" data-lms-soon data-track="lms_signup_click">{signupLabel}</button>
+          <span class="lms-pop" id="lms-soon" role="status" data-msg={lmsMsg} hidden></span>
+        </span>
+      )}
       <a class="btn btn-primary btn-sm btn-apply" href={applyHref} data-track={applyTrack}><span class="lbl-long">{applyLabel}</span><span class="lbl-short">{applyShort}</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-toggle data-label-open={L.menu} data-label-close={L.close_menu}>
         <span class="sr-only" data-drawer-label>{L.menu}</span><Icon name="menu" class="i-open" /><Icon name="close" class="i-close" />
@@ -217,6 +226,12 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       <p class="drawer-h" id="dh-about">{L.nav_about}</p>
       <ul class="drawer-list" aria-labelledby="dh-about">
         {[...aboutMenu.slice(0, 2), ...blogMenu, ...aboutMenu.slice(2)].map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, [...aboutMenu, ...blogMenu])}>{m.short || m.label}</a></li>)}
+        {!site.lmsUrl && (
+          <li class="drawer-signup">
+            <button type="button" class="btn btn-outline" aria-expanded="false" aria-controls="lms-soon-m" data-lms-soon data-track="lms_signup_click">{signupLabel}</button>
+            <span class="lms-pop lms-pop--inline" id="lms-soon-m" role="status" data-msg={lmsMsg} hidden></span>
+          </li>
+        )}
         <li><a class="drawer-lang" href={switchHref} lang={other} hreflang={other} data-keep-state={keepState}><Flag lang={other} />{L.lang_switch_label}</a></li>
       </ul>
     </div>
