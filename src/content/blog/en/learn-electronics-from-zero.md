@@ -164,7 +164,7 @@ Learning alone is slower with nobody to spot the wire in the wrong row. San3a Ac
 - **It's hybrid:** 13 sessions (about 44 hours), online and in the lab at Fab Lab Egypt in Maadi, Cairo.
 - **No kit to buy:** we lend you an ESP32 kit for the whole course. Bring a laptop and the will to build.
 
-You get a San3a Academy certificate of completion, and can go on to the [IoT Explorers Bootcamp](../../programs/iot-explorers-bootcamp/) or the [Physical AI Bootcamp](../../programs/physical-ai-bootcamp/). See all our programs for students and young professionals on the [youth page](../../youth/).
+You get a San3a Academy certificate of completion, and can go on to the [IoT Explorers Bootcamp](../../programs/iot-explorers-bootcamp/) or the [Physical AI Bootcamp](../../programs/physical-ai-bootcamp/). See all our programs for students and young professionals on the [learners page](../../learners/?stage=university).
 
 ## Conclusion: build first, the theory will follow
 

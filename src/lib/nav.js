@@ -1,5 +1,5 @@
 // Navigation helpers shared by the header, footer and 404 page.
-import { AUDIENCES, programs, programsFor } from './content.js';
+import { AUDIENCES, PATHS, programs, programsFor, programsOnPath } from './content.js';
 import { site } from '../data/site.js';
 
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
@@ -39,13 +39,13 @@ export function hasApplyForm(p, lang) {
   return typeof entry === 'object' ? !!(entry[lang] || entry.en || entry.ar) : true;
 }
 
-/** Audience groups in menu order. */
-export const audienceGroups = () => AUDIENCES.map((key) => ({ key, items: programsFor(key) }));
+/** Menu groups in order: For Learners (kids and youth programs together), then For Educators. */
+export const audienceGroups = () => PATHS.map((key) => ({ key, items: programsOnPath(key) })).filter((g) => g.items.length);
 
 /** Footer program list: at least one program per audience, then the next featured ones,
  *  shown grouped by audience (kids → youth → educators). */
 export function footerPrograms(max = 6) {
-  const featured = programs.filter((p) => p.featured);
+  const featured = programs.filter((p) => p.featured && p.status !== 'closed');
   const pick = AUDIENCES.map((a) => featured.find((p) => p.audience === a)).filter(Boolean);
   for (const p of featured) { if (pick.length >= max) break; if (!pick.includes(p)) pick.push(p); }
   const rank = (p) => AUDIENCES.indexOf(p.audience) * 1000 + (p.order ?? 99);

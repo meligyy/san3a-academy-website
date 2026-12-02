@@ -137,7 +137,7 @@ Meanwhile, here is how our **Learning Studios** work today, against the checklis
 - **What your child brings home:** parents receive photos of their child's work during the studio, and every studio ends with a showcase where your child presents what they built and how it evolved.
 - **Booking:** a down payment reserves a seat. Places go first come, first served, and once a studio's six places are taken, families join a waitlist.
 
-Today's format is nine in-person sessions of 3–4 hours each, on weekends. That describes our current Learning Studios; the format of Summer Studios is confirmed when you register. From time to time we also host free demo days and lab tours where children try hands-on stations and parents meet our team. See everything we offer young makers on our [kids page](../../kids/).
+Today's format is nine in-person sessions of 3–4 hours each, on weekends. That describes our current Learning Studios; the format of Summer Studios is confirmed when you register. From time to time we also host free demo days and lab tours where children try hands-on stations and parents meet our team. See everything we offer young makers on our [school-age programs](../../learners/?stage=school).
 
 ## Conclusion: choose the summer your child will talk about
 

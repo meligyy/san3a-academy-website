@@ -15,7 +15,7 @@ import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
-import { programs, stories, cases } from '../lib/content.js';
+import { programs, stories, cases, pathOf } from '../lib/content.js';
 
 interface Props { lang: 'en' | 'ar'; program: any }
 const { lang, program: p } = Astro.props;
@@ -115,15 +115,15 @@ const courseSchema = {
 };
 const progCase = cases.find((x) => x.program === p.slug);
 ---
-<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={p.audience} schema={courseSchema} program={p.slug}>
-  <section class="ph" data-audience={p.audience}>
+<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} schema={courseSchema} program={p.slug}>
+  <section class="ph" data-audience={pathOf(p.audience)}>
     <div class="ph-bg"><Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={(p.heroFocus || p.imageFocus) ? `object-position:${p.heroFocus || p.imageFocus}` : undefined} /></div>
     <div class="container">
       <div class="ph-grid">
         <div>
           <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_programs, href: '/programs/' }, { label: c.title }]} />
           <div class="badges">
-            <a class="badge badge--audience" href={lp(lang, `/${p.audience}/`)}>{L[`audience_${p.audience}`]}</a>
+            <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
             <span class:list={['badge', statusClass]}>{L[statusKey] || L.status_open}</span>
             {p.funded && <span class="badge">{L.funded_badge}</span>}
@@ -145,7 +145,7 @@ const progCase = cases.find((x) => x.program === p.slug);
             ))}
           </ul>
           {hasFees && <a class="facts-more" href="#fees">{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
-          <div class="facts-lockup"><Lockup audience={p.audience} lang={lang} /></div>
+          <div class="facts-lockup"><Lockup audience={pathOf(p.audience)} lang={lang} /></div>
         </aside>
       </div>
     </div>

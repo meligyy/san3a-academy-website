@@ -52,8 +52,7 @@ const allPosts = [...posts('en'), ...posts('ar')];
 const HUB = {
   '/': () => newest(page('home'), allPosts.map(postDate).sort().slice(-3), news.slice(0, 1).map(newsDate), programs.filter((p) => p.featured).map(progDate)),
   '/programs/': () => newest(programs.map(progDate)),
-  '/kids/': () => newest(page('audiences'), programs.filter((p) => p.audience === 'kids').map(progDate)),
-  '/youth/': () => newest(page('audiences'), programs.filter((p) => p.audience === 'youth').map(progDate)),
+  '/learners/': () => newest(page('audiences'), programs.filter((p) => p.audience === 'kids' || p.audience === 'youth').map(progDate)),
   '/educators/': () => newest(page('audiences'), programs.filter((p) => p.audience === 'educators').map(progDate)),
   '/about/': () => page('about'),
   '/impact/': () => page('impact'),

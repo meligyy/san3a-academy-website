@@ -9,7 +9,7 @@ import { seo } from '../lib/seo.js';
 import { bidiHtml } from '../lib/bidi.js';
 import { site } from '../data/site.js';
 import { waHref } from '../lib/wa.js';
-import { programsFor } from '../lib/content.js';
+import { programsOnPath } from '../lib/content.js';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
@@ -19,15 +19,14 @@ const socialName = { facebook: 'Facebook', instagram: 'Instagram', linkedin: 'Li
 const socialAr = { facebook: 'فيسبوك', instagram: 'إنستجرام', linkedin: 'لينكدإن', youtube: 'يوتيوب', tiktok: 'تيك توك' };
 const socials = Object.entries(site.socials).filter(([, v]) => v);
 const routes = [
-  { k: 'kids', t: ar ? 'ولي أمر وعايز تسجّل لطفلك؟' : 'A parent looking for a kids program?', all: ar ? 'كل برامج الأطفال' : 'All programs for kids' },
-  { k: 'youth', t: ar ? 'طالب أو خريج وعايز تتعلّم مهارة جديدة؟' : 'A student or graduate looking to upskill?', all: ar ? 'كل برامج الشباب' : 'All programs for youth' },
+  { k: 'learners', t: ar ? 'طالب أو خريج أو ولي أمر بيدوّر على برنامج؟' : 'A student, graduate or parent looking for a program?', all: ar ? 'كل برامج المتعلمين' : 'All programs for learners' },
   { k: 'educators', t: ar ? 'مدرس أو ميسّر؟' : 'A teacher or facilitator?', all: ar ? 'كل برامج المدرسين' : 'All programs for educators' },
 ];
 const title = ar ? 'تواصل مع صنعة أكاديمي — المعادي، القاهرة' : 'Contact San3a Academy — Maadi, Cairo';
 const generalMail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'سؤال لصنعة أكاديمي' : 'Question for San3a Academy')}`;
 const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name: title, url: S.page(lang, '/contact/'), inLanguage: ar ? 'ar' : 'en', about: S.orgRef };
 ---
-<Base lang={lang} title={title} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للأطفال أو الشباب أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for kids, youth or educators.`} path="/contact/" schema={schema}>
+<Base lang={lang} title={title} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للمتعلمين أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for learners or educators.`} path="/contact/" schema={schema}>
   <section class="page-hero">
     <div class="container">
       <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.contact_us }]} />
@@ -85,7 +84,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name:
           <div class="card card-pad ct-route" data-audience={r.k}>
             <h3 class="h-sm">{r.t}</h3>
             <ul>
-              {programsFor(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`) + (p.tally ? '#apply' : '')}><span set:html={bidiHtml((p[lang] || p.en).title, lang)} /><Icon name="arrow" class="arrow" /></a></li>)}
+              {programsOnPath(r.k).map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`) + (p.tally ? '#apply' : '')}><span set:html={bidiHtml((p[lang] || p.en).title, lang)} /><Icon name="arrow" class="arrow" /></a></li>)}
             </ul>
             <a class="link-arrow ct-all" href={lp(lang, `/${r.k}/`)}>{r.all} <Icon name="arrow" class="arrow" /></a>
           </div>

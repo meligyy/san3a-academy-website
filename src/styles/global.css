@@ -118,6 +118,7 @@ html[dir="rtl"] {
 
 [data-audience="kids"] { --accent: var(--kids); --accent-ink: var(--night); }
 [data-audience="youth"] { --accent: var(--youth); --accent-ink: #fff; }
+[data-audience="learners"] { --accent: var(--youth); --accent-ink: #fff; } /* kids + youth, one path */
 [data-audience="educators"] { --accent: var(--edu); --accent-ink: #fff; }
 [data-audience="orgs"] { --accent: var(--night); --accent-ink: #fff; }
 
@@ -345,10 +346,9 @@ html[lang="ar"] .info-item b { text-transform: none; }
   box-shadow: 0 24px 48px rgba(36,13,24,.12); display: none;
 }
 .mega.is-open { display: block; max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain; }
-/* kids + educators share the first column, the long youth list runs in two, the flagship closes the row */
-.mega-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; grid-template-areas: "kids youth side" "educators youth side"; gap: 22px 28px; padding-block: 24px 26px; }
-.mega-col[data-audience="kids"] { grid-area: kids; }
-.mega-col[data-audience="youth"] { grid-area: youth; }
+/* the long learners list runs in two columns, educators beside it, the flagship closes the row */
+.mega-inner { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1.15fr); grid-template-rows: auto; grid-template-areas: "learners educators side"; gap: 22px 28px; padding-block: 24px 26px; }
+.mega-col[data-audience="learners"] { grid-area: learners; }
 .mega-col[data-audience="educators"] { grid-area: educators; }
 .mega-h { font-family: var(--f-body); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; display: flex; gap: 8px; align-items: center; }
 html[lang="ar"] .mega-h { letter-spacing: 0; font-size: .95rem; text-transform: none; }
@@ -1750,3 +1750,6 @@ html[dir="rtl"] .hero-status .notify .arrow { transform: scaleX(-1); }
   html[lang="ar"] .announce-k { font-size: .74rem; }
 }
 @media (max-width: 600px) and (max-height: 620px) { .hero-slides { min-height: clamp(88px, 16svh, 220px); } }
+/* /learners/: the stage chips above the program cards */
+.stage-chips { margin: 0 0 22px; }
+.stage-chips button { min-height: 44px; }

@@ -5,7 +5,7 @@ import Img from './Img.astro';
 import Shapes from './Shapes.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { getProgram, posts, news, stories, cases, BLOG_CATEGORIES, AUDIENCES } from '../lib/content.js';
+import { getProgram, posts, news, stories, cases, BLOG_CATEGORIES, PATHS } from '../lib/content.js';
 import { shortDate } from '../lib/dates.js';
 import { navTitle, programMeta, programCount, hasApplyForm, audienceGroups, currentFor } from '../lib/nav.js';
 import { site } from '../data/site.js';
@@ -30,7 +30,7 @@ const onProgram = !!prog && path === `/programs/${prog.slug}/`;
 const withForm = onProgram && hasApplyForm(prog, lang);
 const catalog = lp(lang, '/programs/');
 const applyHref = onProgram ? '#apply-form'
-  : AUDIENCES.includes(audience) && path === `/${audience}/` ? `${catalog}?audience=${audience}#catalog`
+  : PATHS.includes(audience) && path === `/${audience}/` ? `${catalog}?audience=${audience}#catalog`
   : `${catalog}#catalog`;
 const interest = onProgram && !withForm;
 const applyLabel = interest ? L.register_interest : L.apply_now;
@@ -41,8 +41,7 @@ const applyTrack = onProgram ? (withForm ? 'apply_click' : 'interest_click') : u
 // triggers light up when one of their pages is current
 const programsActive = path.startsWith('/programs/');
 const audLinks = [
-  { href: '/kids/', label: L.nav_kids },
-  { href: '/youth/', label: L.nav_youth },
+  { href: '/learners/', label: L.nav_learners },
   { href: '/educators/', label: L.nav_educators },
 ];
 // Every page sits in exactly ONE menu (owner's rule): Case studies under Blog, Impact under About,

@@ -114,7 +114,7 @@ San3a Academy's method combines three things: purposeful projects that solve rea
 - **Coding, electronics and digital fabrication,** explored through projects, for example in the "Inventing with Electronics" studio for ages 10–12.
 - **No experience needed.** Curiosity is the only prerequisite.
 
-Explore the studios on the [Learning Studios program page](../../programs/learning-studios/) or browse all our [programs for kids](../../kids/). If you have a daughter who loves to build, you may also enjoy our article on [girls in STEM in Egypt](../girls-in-stem-egypt/). And for a family day out, look out for Maker Faire Cairo, San3a's yearly family festival of making since 2015.
+Explore the studios on the [Learning Studios program page](../../programs/learning-studios/) or browse all our [programs for school-age learners](../../learners/?stage=school). If you have a daughter who loves to build, you may also enjoy our article on [girls in STEM in Egypt](../girls-in-stem-egypt/). And for a family day out, look out for Maker Faire Cairo, San3a's yearly family festival of making since 2015.
 
 ## Conclusion: let them build
 

@@ -27,10 +27,14 @@ const hours = site.whatsappHours ? site.whatsappHours[lang] : '';
 const T = ar
   ? [['البرامج والأسعار', 'أهلًا! عايز أعرف عن برامجكم وأسعارها.'], ['ستوديوهات الأطفال', 'أهلًا! عايز أعرف عن ستوديوهات التعلّم للأطفال.'], ['دبلومة الميكر', 'أهلًا! عندي سؤال عن دبلومة الميكر.'], ['الشراكات', 'أهلًا! عايزين نتكلم عن شراكة مع صنعة أكاديمي.']]
   : [['Programs & fees', 'Hi! I’d like to know about your programs and fees.'], ['Kids’ studios', 'Hi! I’d like to know about the Learning Studios for kids.'], ['Maker Diploma', 'Hi! I have a question about the Maker Diploma.'], ['Partnerships', 'Hi! We’d like to talk about a partnership with San3a Academy.']];
+// the studios topic shows only while the Learning Studios run (a closed program leaves no trace)
+const studios = getProgram('learning-studios');
+const studiosOn = !!studios && studios.status !== 'closed';
+const T2 = T.filter(([k]) => studiosOn || !/studios|ستوديوهات/i.test(k));
 const progTitle = prog ? (prog[lang] || prog.en).title : '';
 const topics = progTitle
-  ? [[ar ? `عن ${progTitle}` : `About ${progTitle}`, ar ? `أهلًا! عندي سؤال عن ${progTitle}.` : `Hi! I have a question about ${progTitle}.`], ...T.filter(([, x]) => !x.includes(progTitle))].slice(0, 4)
-  : T;
+  ? [[ar ? `عن ${progTitle}` : `About ${progTitle}`, ar ? `أهلًا! عندي سؤال عن ${progTitle}.` : `Hi! I have a question about ${progTitle}.`], ...T2.filter(([, x]) => !x.includes(progTitle))].slice(0, 4)
+  : T2;
 ---
 {site.whatsapp && (
   <div class="wa" data-wa data-num={site.whatsapp} data-about={about}>

@@ -19,6 +19,12 @@ export const altFor = (path, lang) => {
 };
 
 export const AUDIENCES = ['kids', 'youth', 'educators'];
+// What visitors see: two paths. Kids and youth programs sit together under "For Learners" (/learners/), split
+// only by stage (school age, or university & careers), so a stage with nothing running simply disappears.
+export const PATHS = ['learners', 'educators'];
+export const pathOf = (audience) => (audience === 'kids' || audience === 'youth' ? 'learners' : audience);
+export const STAGES = ['school', 'university'];
+export const stageOf = (p) => p.stage || (p.audience === 'kids' ? 'school' : 'university');
 
 export const programs = Object.values(programModules)
   .map(unwrap)
@@ -28,6 +34,8 @@ export const programs = Object.values(programModules)
 
 export const getProgram = (slug) => programs.find((p) => p.slug === slug);
 export const programsFor = (audience) => programs.filter((p) => p.audience === audience);
+/** Programs on a path (learners or educators); closed programs leave the path's lists. */
+export const programsOnPath = (path) => programs.filter((p) => pathOf(p.audience) === path && p.status !== 'closed');
 export const featuredPrograms = () => programs.filter((p) => p.featured);
 
 export const news = Object.values(newsModules)

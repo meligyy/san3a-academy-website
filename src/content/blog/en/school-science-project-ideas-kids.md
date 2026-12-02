@@ -160,7 +160,7 @@ San3a Academy's [Learning Studios](../../programs/learning-studios/) are built a
 - **Small groups** of up to six, in person in Maadi, over nine sessions ending in a showcase where each child presents their project.
 - **No experience needed.** Each child learns what their own project needs.
 
-See more on our [kids page](../../kids/).
+See more on our [school-age programs](../../learners/?stage=school).
 
 ## Conclusion: the project they can explain is the one that counts
 

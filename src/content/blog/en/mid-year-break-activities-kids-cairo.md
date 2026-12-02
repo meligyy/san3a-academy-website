@@ -134,7 +134,7 @@ The studios grow from the same idea as this plan, with real tools and facilitato
 
 Parents receive photos of their child's work during the studio, and every studio ends with a showcase where your child presents what they built and how it evolved. From time to time, San3a also hosts free demo days and lab tours where children try hands-on stations and parents meet the team. Looking further ahead, Summer Studios are planned for summer 2027.
 
-To see what a studio day looks like, read [what happens inside a Learning Studio](../what-if-kids-stop-asking-why/), or browse everything we offer on our [kids page](../../kids/).
+To see what a studio day looks like, read [what happens inside a Learning Studio](../what-if-kids-stop-asking-why/), or browse everything we offer on our [school-age programs](../../learners/?stage=school).
 
 ## Conclusion: a break they'll remember
 

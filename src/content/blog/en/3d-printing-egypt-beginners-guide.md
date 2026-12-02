@@ -134,7 +134,7 @@ If you are looking for a 3D printing course in Egypt that starts from zero, **[C
 - **Small groups:** one instructor for every six learners, so everyone gets time on the machines.
 - **A real capstone:** you finish with a mixed-media gadget in wood and plastic that you design and make yourself, plus a San3a Academy certificate of completion.
 
-Drawn to fine detail? The [From 3D Print to Jewelry](../../programs/3d-print-to-jewelry/) workshop prints on an MSLA resin printer at 0.05 mm layers before casting the piece in metal. And if you want 3D printing as part of a bigger path, the [Maker Diploma](../../programs/maker-diploma/) includes a full module on CAD, Laser & 3D Printing. You can browse every course for young adults on our [youth page](../../youth/).
+Drawn to fine detail? The [From 3D Print to Jewelry](../../programs/3d-print-to-jewelry/) workshop prints on an MSLA resin printer at 0.05 mm layers before casting the piece in metal. And if you want 3D printing as part of a bigger path, the [Maker Diploma](../../programs/maker-diploma/) includes a full module on CAD, Laser & 3D Printing. You can browse every course for young adults on our [learners page](../../learners/?stage=university).
 
 ## Conclusion: start small, print often
 

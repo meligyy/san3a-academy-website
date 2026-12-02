@@ -146,7 +146,7 @@ Here is what that looks like:
 - **Safety first.** Children only use a machine after a safety orientation, machines are never left unattended, protective equipment is used, and at least two authorised adults are always present.
 - **No kit to bring and no experience needed.** Children build with the studio's own tools and machines.
 
-These are not children-only tools either: San3a also teaches Arduino and ESP32 in its programs for older learners. For the thinking behind this approach, read [why kids learn better by making](../why-kids-learn-better-by-making/), or browse everything we offer young makers on our [kids page](../../kids/).
+These are not children-only tools either: San3a also teaches Arduino and ESP32 in its programs for older learners. For the thinking behind this approach, read [why kids learn better by making](../why-kids-learn-better-by-making/), or browse everything we offer young makers on our [school-age programs](../../learners/?stage=school).
 
 ## Conclusion: start with an idea, not a box
 

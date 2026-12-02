@@ -128,7 +128,7 @@ Our approach turns the usual lesson around. Instead of "today we learn circuits,
 
 Curious about the thinking behind it? Read [why kids learn better by making](../why-kids-learn-better-by-making/). For teenage girls ready for the next step, see [girls in STEM in Egypt](../girls-in-stem-egypt/).
 
-Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details. See everything we offer young makers on our [kids page](../../kids/).
+Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details. See everything we offer young makers on our [school-age programs](../../learners/?stage=school).
 
 ## Final Thoughts: Start With Curiosity, Not a Language
 

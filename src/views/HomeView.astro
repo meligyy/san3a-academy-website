@@ -13,7 +13,7 @@ import PartnerLogo from '../components/PartnerLogo.astro';
 import StoryCard from '../components/StoryCard.astro';
 import { lp, t, pctOf, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { AUDIENCES, featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
+import { AUDIENCES, featuredPrograms, programsFor, programsOnPath, getProgram, posts, news, stories } from '../lib/content.js';
 import { site } from '../data/site.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
@@ -28,8 +28,9 @@ const virtualForm = site.tally.virtual?.[lang] || site.tally.virtual?.en;
 const virtualHref = (src) => `https://tally.so/r/${virtualForm}?lang=${lang}&source=virtual_${src}`;
 // Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
 const featured = (() => {
-  const pool = featuredPrograms();
-  const out = AUDIENCES.map((a) => pool.find((p) => p.audience === a) || programsFor(a)[0]).filter(Boolean);
+  const live = (p) => p.status !== 'closed';
+  const pool = featuredPrograms().filter(live);
+  const out = AUDIENCES.map((a) => pool.find((p) => p.audience === a) || programsFor(a).filter(live)[0]).filter(Boolean);
   for (const p of pool) { if (out.length < 3 && !out.includes(p)) out.push(p); }
   return out.slice(0, 3);
 })();
@@ -46,7 +47,9 @@ const homeStories = (() => {
   for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x)) out.push({ x }); }
   return out.slice(0, 3);
 })();
-const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], educators: ['مدرسين', 'EDUCATORS'] };
+const audLabel = { learners: ['متعلمين', 'LEARNERS'], educators: ['مدرسين', 'EDUCATORS'] };
+// hero slides: a slide tied to a program (requires) shows only while that program is published and not closed
+const slides = H.hero.slides.filter((sl) => !sl.requires || sl.requires.some((slug) => { const p = getProgram(slug); return p && p.status !== 'closed'; }));
 // Path cards: "7 programs — Maker Diploma, Girls Make and 5 more" instead of every program name.
 const AR_D = '٠١٢٣٤٥٦٧٨٩';
 const arNum = (n) => String(n).replace(/[0-9]/g, (d) => AR_D[+d]);
@@ -82,7 +85,7 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
           {/* The rotating words are drawn from data-w (CSS generated content), so the heading's text is
               "Learn by making" + the sentence below once, not every rotator word glued together. */}
           <span class="rot" aria-hidden="true">
-            {H.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i} data-w={t(sl.word, lang)}></span>)}
+            {slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i} data-w={t(sl.word, lang)}></span>)}
           </span>
           <span class="sr-only">{t(H.hero.srTail, lang)}</span>
         </h1>
@@ -104,7 +107,7 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
       </div>
       <div class="hero-media">
         <div class="hero-slides">
-          {H.hero.slides.map((sl, i) => (
+          {slides.map((sl, i) => (
             <figure class:list={['hero-slide', i === 0 && 'is-on']} id={`hero-slide-${i}`} data-i={i} data-audience={sl.audience} data-shapes={sl.shapesPos} aria-hidden={i === 0 ? undefined : 'true'}>
               {/* slides 2 and 3 are hidden for the first 6 s: site.js loads them after the page has loaded */}
               <div class="frame"><Img class="photo" src={sl.image} alt={t(sl.alt, lang)} width="800" height="880" sizes={HERO_SIZES}
@@ -127,11 +130,11 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
         </div>
         <div class="hero-tabs">
           {/* the audience switches are one named group; the pause button controls motion, so it sits outside it */}
-          <div class="hero-tabset" role="group" aria-label={ar ? 'اختار الفئة' : 'Choose an audience'}>
-            {H.hero.slides.map((sl, i) => (
+          <div class="hero-tabset" role="group" aria-label={ar ? 'هتصنع إيه' : 'What you can make'}>
+            {slides.map((sl, i) => (
               <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`hero-slide-${i}`}>
                 <span class="track" aria-hidden="true"><span class="fill"></span></span>
-                <span class="lbl">{t(sl.label, lang)}</span>
+                <span class="lbl">{t(sl.tab || sl.label, lang)}</span>
               </button>
             ))}
           </div>
@@ -164,9 +167,9 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
         <h2 class="h-xl">{t(H.paths.title, lang)}</h2>
         <p class="lead">{t(H.paths.lead, lang)}</p>
       </div></div>
-      <div class="grid grid-3">
+      <div class:list={['grid', H.paths.items.length === 2 ? 'grid-2' : 'grid-3']}>
         {H.paths.items.map((a) => {
-          const list = programsFor(a.key);
+          const list = programsOnPath(a.key);
           return (
             <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
               <div class="acard-media"><Img src={a.image} alt="" loading="lazy" decoding="async" sizes={a.zoom ? zoomSizes(+a.zoom) : CARD_SIZES}

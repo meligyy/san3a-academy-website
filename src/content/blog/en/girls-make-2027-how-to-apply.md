@@ -172,7 +172,7 @@ San3a Academy is the education arm of San3a Tech, a social enterprise founded in
 - **Families in the loop,** from orientation to graduation.
 - **Girls finish.** In 2026, 83 of the 84 girls in the cohort graduated, and 14 graduates from earlier cycles came back as volunteers to support the new cohort.
 
-For older students and young adults, our [youth page](../../youth/) lists San3a Academy's other programs.
+For older students and young adults, our [learners page](../../learners/?stage=university) lists San3a Academy's other programs.
 
 ## Applications are open: how to apply
 

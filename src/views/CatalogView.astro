@@ -9,7 +9,7 @@ import CtaBand from '../components/CtaBand.astro';
 import { lp } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
-import { programs } from '../lib/content.js';
+import { programs, pathOf } from '../lib/content.js';
 import { countText, arDigits } from '../lib/catalog.js';
 
 interface Props { lang: 'en' | 'ar' }
@@ -24,11 +24,11 @@ const rank = { soon: 1, closed: 2 };
 const list = [...programs].sort((a, b) => (rank[a.status] || 0) - (rank[b.status] || 0));
 
 const uniq = (a) => [...new Set(a.filter(Boolean))];
-const count = (key, v) => list.filter((p) => (key === 'cost' ? (p.funded ? 'funded' : 'paid') : p[key]) === v).length;
+const count = (key, v) => list.filter((p) => (key === 'cost' ? (p.funded ? 'funded' : 'paid') : key === 'audience' ? pathOf(p.audience) : p[key]) === v).length;
 const n = (x) => (ar ? arDigits(x) : String(x));
 const sep = ar ? '، ' : ', '; // before each chip's spoken count
 // Audience is the main choice and always visible; type, format and cost sit behind "More filters".
-const audience = { key: 'audience', label: L.filter_audience, values: ['kids', 'youth', 'educators'], text: (v) => L[`audience_${v}`] };
+const audience = { key: 'audience', label: L.filter_audience, values: ['learners', 'educators'], text: (v) => L[`audience_${v}`] };
 const more = [
   { key: 'type', label: L.filter_type, values: uniq(list.map((p) => p.type)), text: (v) => L[`type_${v}`] || v },
   { key: 'format', label: L.filter_format, values: uniq(list.map((p) => p.format)), text: (v) => L[`format_${v}`] || v },

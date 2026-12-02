@@ -172,7 +172,7 @@ To learn this with instructors and real hardware, San3a Academy's [Physical AI B
 
 Example projects include a banknote classifier and a trash classifier, like this guide's.
 
-It's for adults 20+ with no prior machine-learning experience, just basic computer skills and a laptop. A hardware kit (ESP32-S3 board, sensors and actuators) is lent to you and returned at the end, and you earn a San3a Academy certificate for 24 in-person training hours. New to code and electronics? Our team may suggest starting with [ESP32 for Beginners](../../programs/esp32-for-beginners/). Looking for a hands-on **machine learning course in Cairo**? Browse our [programs for students, graduates and career shifters](../../youth/).
+It's for adults 20+ with no prior machine-learning experience, just basic computer skills and a laptop. A hardware kit (ESP32-S3 board, sensors and actuators) is lent to you and returned at the end, and you earn a San3a Academy certificate for 24 in-person training hours. New to code and electronics? Our team may suggest starting with [ESP32 for Beginners](../../programs/esp32-for-beginners/). Looking for a hands-on **machine learning course in Cairo**? Browse our [programs for students, graduates and career shifters](../../learners/?stage=university).
 
 ## Conclusion: the data is the program
 

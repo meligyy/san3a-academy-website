@@ -12,16 +12,19 @@ import CtaBand from '../components/CtaBand.astro';
 import { lp, t, idx } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { liveNow, liveOk } from '../lib/live.js';
-import { programsFor, stories, altFor } from '../lib/content.js';
+import { programsOnPath, pathOf, stageOf, STAGES, stories, altFor } from '../lib/content.js';
 import audiences from '../content/pages/audiences.json';
 
-interface Props { lang: 'en' | 'ar'; audience: 'kids' | 'youth' | 'educators' }
+interface Props { lang: 'en' | 'ar'; audience: 'learners' | 'educators' }
 const { lang, audience } = Astro.props;
 const L = s(lang);
 const A = audiences[audience];
 const c = A[lang] || A.en;
-const list = programsFor(audience);
-const st = stories.filter((x) => x.audience === audience && x.quote).slice(0, 3);
+const ar = lang === 'ar';
+// the path's programs (closed ones drop out); learners are split by stage, and a stage with nothing running has no chip
+const list = programsOnPath(audience);
+const stages = audience === 'learners' ? STAGES.filter((st) => list.some((p) => stageOf(p) === st)) : [];
+const st = stories.filter((x) => pathOf(x.audience) === audience && x.quote).slice(0, 3);
 // the hero's sign-up badge is in place at first paint when the build-time snapshot has a number
 const live = liveNow();
 const liveShown = !!A.liveKey && liveOk(live?.products?.[A.liveKey]?.d30);
@@ -77,9 +80,15 @@ const allHref = lp(lang, list.length > 2 ? `/programs/?audience=${audience}` : '
       </div>
         <a class="link-arrow" href={allHref}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
       </div>
+      {stages.length > 1 && (
+        <div class="seg stage-chips" role="group" aria-label={ar ? 'المرحلة' : 'Stage'} data-stage-chips>
+          <button type="button" data-stage="all" aria-pressed="true">{L.filter_all}</button>
+          {stages.map((sg) => <button type="button" data-stage={sg} aria-pressed="false">{L[`stage_${sg}`]}</button>)}
+        </div>
+      )}
       {one
         ? <div class="reveal"><ProgramCard program={list[0]} lang={lang} variant="wide" /></div>
-        : <div class={gridClass}>{list.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} sizes={list.length === 2 ? '(max-width: 680px) calc(100vw - 32px), 560px' : undefined} /></div>)}</div>}
+        : <div class={gridClass} data-stage-grid>{list.map((p) => <div class="reveal" data-stage={stageOf(p)}><ProgramCard program={p} lang={lang} sizes={list.length === 2 ? '(max-width: 680px) calc(100vw - 32px), 560px' : undefined} /></div>)}</div>}
     </div>
   </section>
 

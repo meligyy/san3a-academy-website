@@ -195,8 +195,13 @@
   if (drawerBtn && drawer) {
     var drawerLabel = drawerBtn.querySelector('[data-drawer-label]');
     var drawerInert = [];
+    // the drawer starts where the header ends: below the announcement bar at the top of the page, under the header once scrolled
+    var siteHeader = d.querySelector('.site-header');
+    var placeDrawer = function () { if (siteHeader) drawer.style.top = Math.max(0, Math.round(siteHeader.getBoundingClientRect().bottom)) + 'px'; };
+    window.addEventListener('scroll', function () { if (drawer.classList.contains('is-open')) placeDrawer(); }, { passive: true });
     var setDrawer = function (open, refocus) {
       if (open === drawer.classList.contains('is-open')) return;
+      if (open) placeDrawer();
       drawer.classList.toggle('is-open', open);
       drawerBtn.setAttribute('aria-expanded', String(open));
       if (drawerLabel) drawerLabel.textContent = drawerBtn.getAttribute(open ? 'data-label-close' : 'data-label-open') || drawerLabel.textContent;
@@ -237,6 +242,24 @@
   } else {
     d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
+
+  // ---- /learners/: stage chips (All / School age / University & careers) filter the program cards; ?stage= preselects ----
+  d.querySelectorAll('[data-stage-chips]').forEach(function (bar) {
+    var grid = bar.parentNode.querySelector('[data-stage-grid]');
+    if (!grid) return;
+    var chips = bar.querySelectorAll('[data-stage]');
+    var pick = function (v) {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-stage') === v)); });
+      Array.prototype.forEach.call(grid.children, function (el) {
+        var show = v === 'all' || el.getAttribute('data-stage') === v;
+        el.hidden = !show;
+        if (show) el.classList.add('is-in');
+      });
+    };
+    chips.forEach(function (c) { c.addEventListener('click', function () { pick(c.getAttribute('data-stage')); }); });
+    var want = new URLSearchParams(location.search).get('stage');
+    if (want && bar.querySelector('[data-stage="' + want.replace(/[^a-z]/g, '') + '"]')) pick(want.replace(/[^a-z]/g, ''));
+  });
 
   // ---- home hero: audience carousel ----
   // The active tab's progress-bar animation drives autoplay: when it ends we advance.
@@ -478,7 +501,8 @@
     var fresh = function () { return { audience: 'all', type: 'all', format: 'all', cost: 'all', q: '' }; };
     var state = fresh();
     var params = new URLSearchParams(location.search);
-    KEYS.forEach(function (k) { var v = params.get(k); if (v && chipFor(k, v)) state[k] = v; });
+    // old links (?audience=kids / youth) land on the Learners path, which holds both
+    KEYS.forEach(function (k) { var v = params.get(k); if (k === 'audience' && (v === 'kids' || v === 'youth')) v = 'learners'; if (v && chipFor(k, v)) state[k] = v; });
     if (params.get('q')) state.q = params.get('q');
     var filtersEl = d.querySelector('[data-filters]');
     var resultsEl = d.querySelector('[data-results]');

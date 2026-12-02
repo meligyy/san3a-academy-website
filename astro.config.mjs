@@ -32,5 +32,10 @@ export default defineConfig({
     '/edumakers-diploma': to('/programs/edumakers/'),
     '/get-in-touch': to('/contact/'),
     '/learning-experiences': to('/programs/'),
+    // Kids and Youth became one path, For Learners (2026-12); the old pages open it at the matching stage
+    '/kids': to('/learners/?stage=school'),
+    '/youth': to('/learners/?stage=university'),
+    '/ar/kids': to('/ar/learners/?stage=school'),
+    '/ar/youth': to('/ar/learners/?stage=university'),
   },
 });

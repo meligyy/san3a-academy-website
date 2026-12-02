@@ -10,7 +10,7 @@ import Shapes from '../components/Shapes.astro';
 import Icon from '../components/Icon.astro';
 import { lp, url, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { programs, programsFor, posts, news, cases, AUDIENCES } from '../lib/content.js';
+import { programs, programsFor, programsOnPath, posts, news, cases, AUDIENCES, PATHS } from '../lib/content.js';
 import { navTitle } from '../lib/nav.js';
 import { site } from '../data/site.js';
 
@@ -39,7 +39,7 @@ const COPY = {
 const pagesFor = (lg) => {
   const L = s(lg);
   return [
-    ['/', L.home], ['/programs/', L.nav_programs], ['/kids/', L.nav_kids], ['/youth/', L.nav_youth],
+    ['/', L.home], ['/programs/', L.nav_programs], ['/learners/', L.nav_learners],
     ['/educators/', L.nav_educators], ['/partners/', L.nav_partners], ['/partners/cases/', L.nav_cases],
     ['/impact/', L.nav_our_impact], ['/about/', L.nav_about_us], ['/contact/', L.nav_contact],
     ['/blog/', L.nav_blog], ['/stories/', L.nav_stories], ['/news/', L.nav_news],
@@ -85,8 +85,8 @@ const byAudience = [...programs].sort((a, b) => AUDIENCES.indexOf(a.audience) - 
           </div>
           <h2 class="nf-paths-h">{C.paths}</h2>
           <ul class="nf-paths">
-            {AUDIENCES.map((a) => (
-              <li data-audience={a}><a href={lp(lg, `/${a}/`)}><strong>{L[`nav_${a}`]}</strong><span>{programsFor(a).slice(0, 3).map((p) => navTitle(p, lg)).join(' · ')}</span></a></li>
+            {PATHS.map((a) => (
+              <li data-audience={a}><a href={lp(lg, `/${a}/`)}><strong>{L[`nav_${a}`]}</strong><span>{programsOnPath(a).slice(0, 3).map((p) => navTitle(p, lg)).join(' · ')}</span></a></li>
             ))}
             <li class="nf-orgs"><a href={lp(lg, '/partners/')}><strong>{L.nav_orgs}</strong><span>{L.nav_partners} · {L.nav_cases}</span></a></li>
           </ul>
