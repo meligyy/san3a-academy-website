@@ -34,7 +34,8 @@ jobs:
 
   build:
     needs: gate
-    if: ${{ github.event_name != 'schedule' || needs.gate.outputs.live == 'true' }}
+    # v2 branch: never build or deploy from here, so v1 (main) stays the live site. Hosting for v2 is decided separately.
+    if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || needs.gate.outputs.live == 'true') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
