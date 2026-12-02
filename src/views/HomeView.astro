@@ -14,7 +14,7 @@ import StoryCard from '../components/StoryCard.astro';
 import { lp, t, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { navTitle, programMeta } from '../lib/nav.js';
-import { AUDIENCES, featuredPrograms, programsFor, programsOnPath, getProgram, posts, news, stories } from '../lib/content.js';
+import { AUDIENCES, featuredPrograms, programsFor, getProgram, posts, news, stories, altFor } from '../lib/content.js';
 import { site } from '../data/site.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
@@ -24,9 +24,6 @@ const { lang } = Astro.props;
 const L = s(lang);
 const H = home;
 const ar = lang === 'ar';
-// the virtual-learning waitlist form (Tally): the hero's "Virtual · Coming soon" chip opens it as a popup (site.js)
-const virtualForm = site.tally.virtual?.[lang] || site.tally.virtual?.en;
-const virtualHref = (src) => `https://tally.so/r/${virtualForm}?lang=${lang}&source=virtual_${src}`;
 // Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
 const featured = (() => {
   const live = (p) => p.status !== 'closed';
@@ -37,15 +34,17 @@ const featured = (() => {
 })();
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 1);
-// Home stories: the picks in home.json (each with a short verbatim pull quote), topped up with other
-// stories. Only stories with their own photo appear on the home page (owner's request: no text-only card here).
+// Home stories: three programs, not three of the same (owner's request). The picks in home.json; a story
+// without its own portrait shows a photo from its program instead (home.json `image`, never a stranger's face).
+// Topped up, when a pick is missing, with other stories that have a photo, from programs not shown yet.
 const homeStories = (() => {
+  const withPhoto = (x, e) => (x.image ? x : e && e.image ? { ...x, image: e.image, imageFocus: e.focus, imageAlt: { en: altFor(e.image, 'en'), ar: altFor(e.image, 'ar') } } : null);
   const out = (H.proof.stories || [])
-    .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x && x.image ? { x, pull: e.pull } : null; })
+    .map((e) => { const x = stories.find((st) => st.slug === e.slug); const y = x && withPhoto(x, e); return y ? { x: y, pull: e.pull } : null; })
     .filter(Boolean);
   const pool = stories.filter((x) => x.image && (x.quote || x.story));
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x || o.x.audience === x.audience && o.x.program === x.program)) out.push({ x }); }
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x)) out.push({ x }); }
+  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x.slug === x.slug || o.x.program === x.program)) out.push({ x }); }
+  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x.slug === x.slug)) out.push({ x }); }
   return out.slice(0, 3);
 })();
 // Find your pathway: each stop is a program (name, type and length, price) or an organisations offer;
@@ -89,17 +88,8 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <p class="lead hero-lead">{leadA}{leadB && <span class="lead-more"> {leadB}</span>}</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
-          <a class="btn btn-outline btn-lg" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
+          <a class="btn btn-lg btn-text" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
         </div>
-        {H.hero.status && (
-          <ul class="hero-status" aria-label={ar ? 'إزاي تتعلّم معانا' : 'How you can learn'}>
-            {H.hero.status.map((x) => x.state === 'soon' && virtualForm ? (
-              <li data-state={x.state}><a href={virtualHref('hero')} target="_blank" rel="noopener" data-tally-popup={virtualForm} data-source="virtual_hero" data-track="virtual_notify"><span class="dot" aria-hidden="true"></span>{t(x.label, lang)}<span class="sep" aria-hidden="true">·</span><b>{t(x.value, lang)}</b><span class="notify">{ar ? 'بلّغني' : 'Get notified'} <Icon name="arrow" class="arrow" /></span></a></li>
-            ) : (
-              <li data-state={x.state}><span class="dot" aria-hidden="true"></span>{t(x.label, lang)}<span class="sep" aria-hidden="true">·</span><b>{t(x.value, lang)}</b></li>
-            ))}
-          </ul>
-        )}
       </div>
       <div class="hero-media">
         <div class="hero-slides">
