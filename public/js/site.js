@@ -243,6 +243,54 @@
     d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  // ---- home: Find your pathway, the "I'm a…" row: one line that scrolls sideways when it doesn't fit ----
+  d.querySelectorAll('[data-pw-scroll]').forEach(function (box) {
+    var row = box.querySelector('.pw-chips');
+    if (!row) return;
+    var prev = box.querySelector('[data-pw-nav="-1"]'), next = box.querySelector('[data-pw-nav="1"]');
+    var rtl = getComputedStyle(row).direction === 'rtl';
+    var update = function () {
+      var max = row.scrollWidth - row.clientWidth, x = Math.abs(row.scrollLeft); // RTL scrollLeft runs negative
+      var canPrev = max > 2 && x > 2, canNext = max > 2 && x < max - 2;
+      box.classList.toggle('can-prev', canPrev); box.classList.toggle('can-next', canNext);
+      if (prev) prev.hidden = !canPrev;
+      if (next) next.hidden = !canNext;
+    };
+    [prev, next].forEach(function (b) {
+      if (!b) return;
+      b.addEventListener('click', function () {
+        var step = row.clientWidth * 0.7 * +b.getAttribute('data-pw-nav');
+        row.scrollBy({ left: rtl ? -step : step, behavior: 'smooth' });
+      });
+    });
+    // a picked option scrolls fully into view
+    row.addEventListener('click', function (e) {
+      var c = e.target.closest && e.target.closest('.pw-chip');
+      if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    });
+    row.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(update);
+    update();
+  });
+
+  // ---- home: Find your pathway (one road of stops per "I'm a…" chip) ----
+  d.querySelectorAll('.pw').forEach(function (sec) {
+    var chips = sec.querySelectorAll('[data-pw]'), roads = sec.querySelectorAll('[data-pw-panel]');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        var id = c.getAttribute('data-pw');
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', String(x === c)); });
+        roads.forEach(function (r) {
+          var on = r.getAttribute('data-pw-panel') === id;
+          r.hidden = !on;
+          r.classList.remove('pw-anim');
+          if (on) { void r.offsetWidth; r.classList.add('pw-anim'); }
+        });
+      });
+    });
+  });
+
   // ---- /learners/: stage chips (All / School age / University & careers) filter the program cards; ?stage= preselects ----
   d.querySelectorAll('[data-stage-chips]').forEach(function (bar) {
     var grid = bar.parentNode.querySelector('[data-stage-grid]');
@@ -493,16 +541,18 @@
   // word starts in each card's data-search index (src/lib/catalog.js; normQ mirrors its norm()).
   var grid = d.querySelector('[data-catalog]');
   if (grid) {
-    var KEYS = ['audience', 'type', 'format', 'cost'], MORE = ['type', 'format', 'cost'];
+    var KEYS = ['stage', 'type', 'format', 'cost'], MORE = ['type', 'format', 'cost'];
     var isAr = d.documentElement.lang === 'ar';
     var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-card]'));
     var chips = Array.prototype.slice.call(d.querySelectorAll('[data-filter]'));
     var chipFor = function (k, v) { return chips.filter(function (b) { return b.dataset.filter === k && b.dataset.value === v; })[0]; };
-    var fresh = function () { return { audience: 'all', type: 'all', format: 'all', cost: 'all', q: '' }; };
+    var fresh = function () { return { stage: 'all', type: 'all', format: 'all', cost: 'all', q: '' }; };
     var state = fresh();
     var params = new URLSearchParams(location.search);
-    // old links (?audience=kids / youth) land on the Learners path, which holds both
-    KEYS.forEach(function (k) { var v = params.get(k); if (k === 'audience' && (v === 'kids' || v === 'youth')) v = 'learners'; if (v && chipFor(k, v)) state[k] = v; });
+    // old links (?audience=kids / youth / educators) open the matching stage
+    var oldAud = { kids: 'school', youth: 'university', educators: 'teaching' }[params.get('audience')];
+    if (oldAud && !params.get('stage')) params.set('stage', oldAud);
+    KEYS.forEach(function (k) { var v = params.get(k); if (v && chipFor(k, v)) state[k] = v; });
     if (params.get('q')) state.q = params.get('q');
     var filtersEl = d.querySelector('[data-filters]');
     var resultsEl = d.querySelector('[data-results]');
@@ -628,6 +678,7 @@
       }
       // keep every other query param (utm_*, gclid, fbclid…) and the hash
       var p = new URLSearchParams(location.search);
+      p.delete('audience'); // an old ?audience= link has already been turned into ?stage=
       KEYS.forEach(function (k) { if (state[k] !== 'all') p.set(k, state[k]); else p.delete(k); });
       if (state.q) p.set('q', state.q); else p.delete('q');
       var qs = p.toString();

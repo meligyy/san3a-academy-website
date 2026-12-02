@@ -130,7 +130,7 @@ The **[EduMakers Diploma](../../programs/edumakers/)** brings that method to edu
 - **A smart graduation project** in the final weeks (11–13), combining digital fabrication and Arduino through a full design-thinking cycle. In 2026, these projects explored education, wellbeing for older people, daily life and transport, and arts and heritage.
 - **A six-month applied fellowship,** in which you run a club of at least 15 students, with hands-on projects and a final exhibition of their work.
 
-The first cohort of 51 teachers graduated in October 2026 after 166+ learning hours, 32 interactive labs, 130+ classroom experiments and two integrated projects. Everything we offer teachers is on our [educators page](../../educators/).
+The first cohort of 51 teachers graduated in October 2026 after 166+ learning hours, 32 interactive labs, 130+ classroom experiments and two integrated projects. Everything we offer teachers is in our [programs for teachers](../../learners/?stage=teaching).
 
 ## Conclusion: start with one question
 

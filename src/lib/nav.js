@@ -1,5 +1,5 @@
 // Navigation helpers shared by the header, footer and 404 page.
-import { AUDIENCES, PATHS, programs, programsFor, programsOnPath } from './content.js';
+import { AUDIENCES, PATHS, STAGES, stageOf, programs, programsFor, programsOnPath } from './content.js';
 import { site } from '../data/site.js';
 
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
@@ -39,8 +39,10 @@ export function hasApplyForm(p, lang) {
   return typeof entry === 'object' ? !!(entry[lang] || entry.en || entry.ar) : true;
 }
 
-/** Menu groups in order: For Learners (kids and youth programs together), then For Educators. */
-export const audienceGroups = () => PATHS.map((key) => ({ key, items: programsOnPath(key) })).filter((g) => g.items.length);
+/** Programs menu columns: one per stage (school age, university & careers, teachers); an empty stage has no column. */
+export const audienceGroups = () => STAGES.map((key) => ({ key, items: programsOnPath('learners').filter((p) => stageOf(p) === key) })).filter((g) => g.items.length);
+/** Phone menu: one group per path (For Learners). */
+export const pathGroups = () => PATHS.map((key) => ({ key, items: programsOnPath(key) })).filter((g) => g.items.length);
 
 /** Footer program list: at least one program per audience, then the next featured ones,
  *  shown grouped by audience (kids → youth → educators). */

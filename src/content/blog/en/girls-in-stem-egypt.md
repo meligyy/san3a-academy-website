@@ -112,7 +112,7 @@ Teachers shape how girls see themselves in STEM, often in small, everyday moment
 4. **Normalise failure.** Celebrate the third version of a prototype, not just the first one that worked.
 5. **Bring women into the room.** A video call with a woman engineer can change a girl's picture of her future.
 
-To bring this approach into your school, browse our [programs for educators](../../educators/).
+To bring this approach into your school, browse our [programs for teachers](../../learners/?stage=teaching).
 
 ## How San3a Academy helps girls in STEM in Egypt
 

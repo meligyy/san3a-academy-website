@@ -19,14 +19,13 @@ const socialName = { facebook: 'Facebook', instagram: 'Instagram', linkedin: 'Li
 const socialAr = { facebook: 'فيسبوك', instagram: 'إنستجرام', linkedin: 'لينكدإن', youtube: 'يوتيوب', tiktok: 'تيك توك' };
 const socials = Object.entries(site.socials).filter(([, v]) => v);
 const routes = [
-  { k: 'learners', t: ar ? 'طالب أو خريج أو ولي أمر بيدوّر على برنامج؟' : 'A student, graduate or parent looking for a program?', all: ar ? 'كل برامج المتعلمين' : 'All programs for learners' },
-  { k: 'educators', t: ar ? 'مدرس أو ميسّر؟' : 'A teacher or facilitator?', all: ar ? 'كل برامج المدرسين' : 'All programs for educators' },
+  { k: 'learners', t: ar ? 'طالب أو خريج أو مدرس أو ولي أمر بيدوّر على برنامج؟' : 'A student, graduate, teacher or parent looking for a program?', all: ar ? 'كل برامج المتعلمين' : 'All programs for learners' },
 ];
 const title = ar ? 'تواصل مع صنعة أكاديمي — المعادي، القاهرة' : 'Contact San3a Academy — Maadi, Cairo';
 const generalMail = `mailto:${site.email}?subject=${encodeURIComponent(ar ? 'سؤال لصنعة أكاديمي' : 'Question for San3a Academy')}`;
 const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name: title, url: S.page(lang, '/contact/'), inLanguage: ar ? 'ar' : 'en', about: S.orgRef };
 ---
-<Base lang={lang} title={title} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج للمتعلمين أو المدرسين.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program for learners or educators.`} path="/contact/" schema={schema}>
+<Base lang={lang} title={title} description={ar ? `تواصل مع صنعة أكاديمي: ابعتلنا على ${site.email}، أو زورنا في مقر صنعة في المعادي بالقاهرة، أو قدّم في برنامج.` : `Contact San3a Academy: email ${site.email}, visit San3a Tech HQ in Maadi, Cairo, or apply to a program.`} path="/contact/" schema={schema}>
   <section class="page-hero">
     <div class="container">
       <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.contact_us }]} />

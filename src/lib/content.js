@@ -19,12 +19,13 @@ export const altFor = (path, lang) => {
 };
 
 export const AUDIENCES = ['kids', 'youth', 'educators'];
-// What visitors see: two paths. Kids and youth programs sit together under "For Learners" (/learners/), split
-// only by stage (school age, or university & careers), so a stage with nothing running simply disappears.
-export const PATHS = ['learners', 'educators'];
-export const pathOf = (audience) => (audience === 'kids' || audience === 'youth' ? 'learners' : audience);
-export const STAGES = ['school', 'university'];
-export const stageOf = (p) => p.stage || (p.audience === 'kids' ? 'school' : 'university');
+// What visitors see: one path for everyone who learns. Kids, youth and educator programs sit together under
+// "For Learners" (/learners/), split only by stage (school age, university & careers, teachers), so a stage with
+// nothing running simply disappears. Organisations have their own path (/partners/).
+export const PATHS = ['learners'];
+export const pathOf = (audience) => (audience === 'kids' || audience === 'youth' || audience === 'educators' ? 'learners' : audience);
+export const STAGES = ['school', 'university', 'teaching'];
+export const stageOf = (p) => p.stage || (p.audience === 'kids' ? 'school' : p.audience === 'educators' ? 'teaching' : 'university');
 
 export const programs = Object.values(programModules)
   .map(unwrap)

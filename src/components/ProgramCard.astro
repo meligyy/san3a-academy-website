@@ -1,5 +1,5 @@
 ---
-import { pathOf } from '../lib/content.js';
+import { pathOf, stageOf } from '../lib/content.js';
 // Program card for the catalog, audience pages and "you may also like". Carries the shortlisting
 // facts that exist in the program file (next start, price of paid programs, format, duration,
 // level/age) and, in the catalog (searchable), the search index. variant="wide": image beside
@@ -30,7 +30,7 @@ const Tag = wide ? 'article' : 'a';
 const id = uid('pc');
 const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.funded && `${id}-f`].filter(Boolean).join(' ') };
 ---
-<Tag class:list={['pcard', wide && 'pcard--wide']} {...attrs} data-audience={pathOf(p.audience)} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
+<Tag class:list={['pcard', wide && 'pcard--wide']} {...attrs} data-audience={pathOf(p.audience)} data-stage={stageOf(p)} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
   <div class="pcard-media">
     <Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes={imgSizes} loading="lazy" decoding="async" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
     <div class="badges">

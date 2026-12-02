@@ -40,7 +40,7 @@ const pagesFor = (lg) => {
   const L = s(lg);
   return [
     ['/', L.home], ['/programs/', L.nav_programs], ['/learners/', L.nav_learners],
-    ['/educators/', L.nav_educators], ['/partners/', L.nav_partners], ['/partners/cases/', L.nav_cases],
+    ['/partners/', L.nav_partners], ['/partners/cases/', L.nav_cases],
     ['/impact/', L.nav_our_impact], ['/about/', L.nav_about_us], ['/contact/', L.nav_contact],
     ['/blog/', L.nav_blog], ['/stories/', L.nav_stories], ['/news/', L.nav_news],
     ...programs.map((p) => [`/programs/${p.slug}/`, navTitle(p, lg)]),

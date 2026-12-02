@@ -5,9 +5,9 @@ import Img from './Img.astro';
 import Shapes from './Shapes.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { getProgram, posts, news, stories, cases, BLOG_CATEGORIES, PATHS } from '../lib/content.js';
+import { getProgram, posts, news, stories, cases, BLOG_CATEGORIES } from '../lib/content.js';
 import { shortDate } from '../lib/dates.js';
-import { navTitle, programMeta, programCount, hasApplyForm, audienceGroups, currentFor } from '../lib/nav.js';
+import { navTitle, programMeta, programCount, hasApplyForm, audienceGroups, pathGroups, currentFor } from '../lib/nav.js';
 import { site } from '../data/site.js';
 import partnersPage from '../content/pages/partners.json';
 
@@ -19,7 +19,8 @@ const switchPath = altPath === null ? (path.startsWith('/blog/') ? '/blog/' : '/
 const switchHref = lp(other, switchPath);
 // the switch keeps ?filters and #section only when it opens the same page in the other language
 const keepState = altPath !== null ? '' : undefined;
-const groups = audienceGroups();
+const groups = audienceGroups(); // Programs menu: one column per stage
+const drawerGroups = pathGroups(); // phone menu: For Learners
 const feature = getProgram('maker-diploma');
 const latest = posts(lang)[0];
 
@@ -30,7 +31,6 @@ const onProgram = !!prog && path === `/programs/${prog.slug}/`;
 const withForm = onProgram && hasApplyForm(prog, lang);
 const catalog = lp(lang, '/programs/');
 const applyHref = onProgram ? '#apply-form'
-  : PATHS.includes(audience) && path === `/${audience}/` ? `${catalog}?audience=${audience}#catalog`
   : `${catalog}#catalog`;
 const interest = onProgram && !withForm;
 const applyLabel = interest ? L.register_interest : L.apply_now;
@@ -42,7 +42,6 @@ const applyTrack = onProgram ? (withForm ? 'apply_click' : 'interest_click') : u
 const programsActive = path.startsWith('/programs/');
 const audLinks = [
   { href: '/learners/', label: L.nav_learners },
-  { href: '/educators/', label: L.nav_educators },
 ];
 // Every page sits in exactly ONE menu (owner's rule): Case studies under Blog, Impact under About,
 // so "For organisations" is a plain link to the Partner page.
@@ -69,9 +68,11 @@ const ar = lang === 'ar';
 const allPosts = posts(lang);
 const featuredPost = allPosts.find((p) => p.featured) || allPosts[0];
 const tx = (v) => (v && typeof v === 'object' ? v[lang] || v.en : v) || '';
-const blogActive = blogMenu.some((m) => cur(m.href, blogMenu));
+const blogActive = blogMenu.some((m) => cur(m.href, blogMenu)) || aboutMenu.some((m) => cur(m.href, aboutMenu));
 const pageCur = (href) => (path === href ? 'page' : undefined);
 const blogCols = [
+  { id: 'about', label: site.name[lang], href: '/about/', all: L.nav_about_us,
+    items: aboutMenu.filter((m) => m.href !== '/about/').map((m) => ({ href: m.href, title: m.label, meta: m.desc })) },
   { id: 'articles', label: ar ? 'مقالات' : 'Articles', href: '/blog/', all: L.nav_articles,
     items: allPosts.filter((p) => p !== featuredPost).slice(0, 3).map((p) => ({ href: `/blog/${p.slug}/`, title: p.title, meta: BLOG_CATEGORIES[p.category]?.[lang] || '' })) },
   { id: 'stories', label: L.nav_stories, href: '/stories/', all: ar ? 'كل القصص' : 'All stories',
@@ -81,9 +82,9 @@ const blogCols = [
   { id: 'news', label: L.nav_news, href: '/news/', all: ar ? 'كل الأخبار والفعاليات' : 'All news & events',
     items: news.slice(0, 3).map((n) => ({ href: `/news/${n.slug}/`, title: tx(n.title), meta: shortDate(n.eventDate || n.date, lang) })) },
 ];
-const dropdowns = [
-  { id: 'about', href: '/about/', label: L.nav_about, items: aboutMenu, active: aboutMenu.some((m) => cur(m.href, aboutMenu)), end: true },
-];
+// Blog, stories, case studies and news sit in the About menu with the company pages, so the bar itself is
+// about what we sell: Programs, For Learners, For organisations (owner's request, 2026-12)
+const dropdowns = [];
 const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined);
 ---
 <header class="site-header">
@@ -100,13 +101,13 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
           <div class="container mega-inner">
             {groups.map((g) => (
               <div class="mega-col" data-audience={g.key}>
-                <p class="mega-h" id={`mh-${g.key}`}><span class="sw"></span>{L[`audience_${g.key}`]}</p>
+                <p class="mega-h" id={`mh-${g.key}`}><span class="sw"></span>{L[`stage_${g.key}`]}</p>
                 <ul aria-labelledby={`mh-${g.key}`} class:list={[g.items.length > 4 && 'cols-2']}>
                   {g.items.map((p) => (
                     <li><a href={lp(lang, `/programs/${p.slug}/`)} aria-current={progCurrent(p)}><strong>{navTitle(p, lang)}</strong><span>{programMeta(p, lang, L)}</span></a></li>
                   ))}
                 </ul>
-                <a class="link-arrow mega-more" href={lp(lang, `/programs/?audience=${g.key}`)}>{L[`nav_all_${g.key}`]} <Icon name="arrow" class="arrow" /></a>
+                <a class="link-arrow mega-more" href={lp(lang, `/programs/?stage=${g.key}`)}>{L[`nav_all_${g.key}`]} <Icon name="arrow" class="arrow" /></a>
               </div>
             ))}
             <div class="mega-side">
@@ -128,8 +129,8 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       ))}
       <a href={lp(lang, '/partners/')} aria-current={orgsCurrent}>{L.nav_orgs}</a>
       <div class="nav-dd nav-dd--mega">
-        <button class:list={['nav-trigger', blogActive && 'is-active']} type="button" aria-expanded="false" aria-controls="mega-blog" data-mega-toggle data-href={lp(lang, '/blog/')}>
-          {L.nav_blog}<Icon name="chevron" />
+        <button class:list={['nav-trigger', blogActive && 'is-active']} type="button" aria-expanded="false" aria-controls="mega-blog" data-mega-toggle data-href={lp(lang, '/about/')}>
+          {L.nav_about}<Icon name="chevron" />
         </button>
         <div class="mega" id="mega-blog" data-mega tabindex="-1">
           <div class="container mega-inner mega-inner--blog">
@@ -144,17 +145,6 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
                 <a class="link-arrow mega-more" href={lp(lang, col.href)} aria-current={pageCur(col.href)}>{col.all} <Icon name="arrow" class="arrow" /></a>
               </div>
             ))}
-            {featuredPost && (
-              <div class="mega-side">
-                <a class="mega-feature mega-feature--post" href={lp(lang, `/blog/${featuredPost.slug}/`)}>
-                  <Img src={featuredPost.cover} alt="" sizes="320px" loading="lazy" class="mega-feature-img" />
-                  <span class="mega-feature-k">{L.blog_featured}</span>
-                  <span class="mega-feature-t">{featuredPost.title}</span>
-                  <span class="mega-feature-p">{featuredPost.description}</span>
-                  <span class="btn btn-white btn-sm">{ar ? 'اقرأ المقال' : 'Read the article'} <Icon name="arrow" class="arrow" /></span>
-                </a>
-              </div>
-            )}
           </div>
         </div>
       </div>
@@ -198,14 +188,14 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
     <div class="drawer-body">
       <p class="drawer-h" id="dh-programs">{L.nav_programs}</p>
       <ul class="dg-list" aria-labelledby="dh-programs">
-        {groups.map((g) => (
+        {drawerGroups.map((g) => (
           <li class="dg" data-audience={g.key}>
             <a class="dg-link" href={lp(lang, `/${g.key}/`)} aria-current={cur(`/${g.key}/`)}>{L[`nav_${g.key}`]}</a>
             <details class="dg-more" open={g.items.some((p) => progCurrent(p)) || undefined}>
               <summary><span class="sr-only">{L[`nav_${g.key}`]}: </span>{programCount(g.items.length, lang)}<Icon name="chevron" /></summary>
               <ul>
                 {g.items.map((p) => <li><a href={lp(lang, `/programs/${p.slug}/`)} aria-current={progCurrent(p)}>{navTitle(p, lang)}</a></li>)}
-                <li><a class="link-arrow" href={lp(lang, `/programs/?audience=${g.key}`)}>{L[`nav_all_${g.key}`]} <Icon name="arrow" class="arrow" /></a></li>
+                <li><a class="link-arrow" href={lp(lang, '/programs/')}>{L[`nav_all_${g.key}`]} <Icon name="arrow" class="arrow" /></a></li>
               </ul>
             </details>
           </li>
@@ -224,13 +214,9 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
         </li>
       </ul>
       <a class="drawer-all link-arrow" href={catalog} aria-current={path === '/programs/' ? 'page' : undefined}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
-      <p class="drawer-h" id="dh-blog">{L.nav_more_blog}</p>
-      <ul class="drawer-list" aria-labelledby="dh-blog">
-        {blogMenu.map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, blogMenu)}>{m.short || m.label}</a></li>)}
-      </ul>
-      <p class="drawer-h" id="dh-about">{site.name[lang]}</p>
+      <p class="drawer-h" id="dh-about">{L.nav_about}</p>
       <ul class="drawer-list" aria-labelledby="dh-about">
-        {aboutMenu.map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, aboutMenu)}>{m.label}</a></li>)}
+        {[...aboutMenu.slice(0, 2), ...blogMenu, ...aboutMenu.slice(2)].map((m) => <li><a href={lp(lang, m.href)} aria-current={cur(m.href, [...aboutMenu, ...blogMenu])}>{m.short || m.label}</a></li>)}
         <li><a class="drawer-lang" href={switchHref} lang={other} hreflang={other} data-keep-state={keepState}><Flag lang={other} />{L.lang_switch_label}</a></li>
       </ul>
     </div>

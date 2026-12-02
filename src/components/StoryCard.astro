@@ -8,7 +8,7 @@ import Icon from './Icon.astro';
 import Img from './Img.astro';
 import { lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { getProgram } from '../lib/content.js';
+import { getProgram, pathOf } from '../lib/content.js';
 interface Props { story: any; lang: 'en' | 'ar'; featured?: boolean; compact?: boolean; headingLevel?: 'h2' | 'h3'; pull?: any }
 const { story: x, lang, featured = false, compact = false, headingLevel = 'h3', pull } = Astro.props;
 const L = s(lang);
@@ -26,7 +26,7 @@ const initials = lang === 'ar'
   : String(name).replace(/^(Ms|Mr|Dr)\.?\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
 const sizes = featured ? '(max-width: 860px) 100vw, 640px' : compact ? '(max-width: 640px) 84vw, (max-width: 1000px) 50vw, 380px' : '(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 380px';
 ---
-<article id={compact ? undefined : x.slug} class:list={['story', featured && 'story--featured', !x.image && 'story--quote', compact && 'story--compact', short && 'story--pull', 'reveal']} data-audience={x.audience} data-program={x.program || ''}>
+<article id={compact ? undefined : x.slug} class:list={['story', featured && 'story--featured', !x.image && 'story--quote', compact && 'story--compact', short && 'story--pull', 'reveal']} data-audience={pathOf(x.audience)} data-program={x.program || ''}>
   {x.image && (
     <div class="story-media">
       <Img src={x.image} alt={x.imageAlt ? t(x.imageAlt, lang) : ''} loading="lazy" decoding="async" sizes={sizes} style={x.imageFocus ? `object-position:${x.imageFocus}` : undefined} />

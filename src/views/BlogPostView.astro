@@ -12,7 +12,7 @@ import { url, lp, t, num, statLabel } from '../lib/url.js';
 import { coverSet } from '../lib/images.js';
 import { s } from '../i18n/ui.js';
 import { seo } from '../lib/seo.js';
-import { posts, getProgram, stories, cases, BLOG_CATEGORIES, readingTime } from '../lib/content.js';
+import { posts, getProgram, stories, cases, BLOG_CATEGORIES, readingTime, pathOf } from '../lib/content.js';
 import { isoCairo, readingLabel } from '../lib/dates.js';
 import about from '../content/pages/about.json';
 
@@ -99,10 +99,10 @@ const articleSchema = {
               </details>
             )}
             {program && (
-              <a class="post-prog" href={programHref} data-audience={program.audience}>
+              <a class="post-prog" href={programHref} data-audience={pathOf(program.audience)}>
                 <Img src={program.image} alt="" sizes="88px" loading="lazy" class="pp-img" />
                 <span class="pp-body">
-                  <span class="pcard-kicker">{L[`audience_${program.audience}`]} · {L[`type_${program.type}`]}</span>
+                  <span class="pcard-kicker">{L[`audience_${pathOf(program.audience)}`]} · {L[`type_${program.type}`]}</span>
                   <span class="pp-title">{pc.title}</span>
                   {program.commercial && <LiveBadge slug={program.liveKey || program.slug} lang={lang} />}
                 </span>
@@ -149,10 +149,10 @@ const articleSchema = {
           </nav>
         )}
         {program && (
-          <div class="card post-cta post-cta--sticky" data-audience={program.audience}>
+          <div class="card post-cta post-cta--sticky" data-audience={pathOf(program.audience)}>
             <Img src={program.image} alt="" sizes="320px" loading="lazy" />
             <div class="card-pad">
-              <span class="pcard-kicker">{L[`audience_${program.audience}`]} · {L[`type_${program.type}`]}</span>
+              <span class="pcard-kicker">{L[`audience_${pathOf(program.audience)}`]} · {L[`type_${program.type}`]}</span>
               <h2 class="h-sm" style="margin:6px 0">{pc.title}</h2>
               <p class="muted" style="font-size:.95rem">{pc.short}</p>
               {program.commercial && <LiveBadge slug={program.liveKey || program.slug} lang={lang} />}

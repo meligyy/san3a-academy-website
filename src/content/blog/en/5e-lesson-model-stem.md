@@ -153,7 +153,7 @@ Mid-program, in weeks 5–6, participants build an Arduino smart device and turn
 - It is open to teachers of any subject and other educators aged 20–50 living in Cairo or Aswan: about 13 weeks of training, then a six-month fellowship with a club of at least 15 of your students.
 - The first cohort of 51 teachers graduated in October 2026 after 166+ learning hours, 32 interactive labs, 130+ classroom experiments and two integrated projects.
 
-For the full picture of eligibility, schedule and selection, read our guide to [EduMakers free teacher training](../edumakers-free-teacher-training/), or see everything we offer on our [educators page](../../educators/).
+For the full picture of eligibility, schedule and selection, read our guide to [EduMakers free teacher training](../edumakers-free-teacher-training/), or see everything we offer in our [programs for teachers](../../learners/?stage=teaching).
 
 ## Conclusion
 

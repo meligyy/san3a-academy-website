@@ -74,8 +74,8 @@
           "ar": "واصنع روبوتك."
         },
         "label": {
-          "en": "Learners",
-          "ar": "متعلمين"
+          "en": "School age",
+          "ar": "سن المدرسة"
         },
         "tab": {
           "en": "Robots",
@@ -104,8 +104,8 @@
           "ar": "واصنع جهازك الذكي."
         },
         "label": {
-          "en": "Learners",
-          "ar": "متعلمين"
+          "en": "University & careers",
+          "ar": "الجامعة والشغل"
         },
         "tab": {
           "en": "Smart devices",
@@ -121,17 +121,17 @@
         }
       },
       {
-        "audience": "educators",
+        "audience": "learners",
         "image": "/images/photos/edu-teacher-explaining-project-exhibition.jpg",
         "focus": "45% 55%",
-        "href": "/educators/",
+        "href": "/learners/?stage=teaching",
         "word": {
           "en": "better lessons.",
           "ar": "وغيّر شكل فصلك."
         },
         "label": {
-          "en": "Educators",
-          "ar": "مدرسين"
+          "en": "Teachers",
+          "ar": "المدرسين"
         },
         "tab": {
           "en": "Better lessons",
@@ -144,7 +144,11 @@
         "alt": {
           "en": "Teacher explaining her project to visitors at the EduMakers graduation exhibition",
           "ar": "معلّمة تشرح مشروعها للزوار في معرض تخرّج برنامج EduMakers"
-        }
+        },
+        "requires": [
+          "edumakers",
+          "design-thinking-bootcamp"
+        ]
       }
     ],
     "org": {
@@ -159,51 +163,180 @@
       "href": "/partners/"
     }
   },
-  "paths": {
+  "pathway": {
     "eyebrow": {
-      "en": "Choose your path",
-      "ar": "اختار طريقك"
+      "en": "Your pathway",
+      "ar": "مسارك"
     },
     "title": {
-      "en": "One academy. Three ways to make.",
-      "ar": "أكاديمية واحدة. ٣ طرق للتصنيع."
+      "en": "Find your pathway",
+      "ar": "لاقي مسارك"
     },
-    "lead": {
-      "en": "Each path has its own programs and the same promise: you learn by building something real.",
-      "ar": "لكل فئة برامجها، وكلهم ليهم نفس الوعد: هتتعلم وانت بتبني حاجة حقيقية."
+    "iam": {
+      "en": "I’m a…",
+      "ar": "أنا…"
+    },
+    "steps": {
+      "start": {
+        "en": "Start here",
+        "ar": "ابدأ من هنا"
+      },
+      "next": {
+        "en": "Level up",
+        "ar": "طوّر نفسك"
+      },
+      "far": {
+        "en": "Go further",
+        "ar": "روح لأبعد"
+      }
     },
     "items": [
       {
-        "key": "learners",
-        "image": "/images/photos/md-graduate-presenting-project.jpg",
-        "en": "Students, graduates and young makers learn electronics, code and fabrication by building real projects.",
-        "ar": "طلبة وخريجين وصنّاع صغيرين بيتعلموا الإلكترونيات والبرمجة والتصنيع وهم بيبنوا مشاريع حقيقية.",
-        "focus": "60% 40%",
-        "zoom": "1.5",
-        "zoomAt": "62% 85%"
+        "id": "student",
+        "icon": "award",
+        "label": {
+          "en": "Student or graduate",
+          "ar": "طالب أو خريج"
+        },
+        "stops": [
+          "esp32-for-beginners",
+          "iot-explorers-bootcamp",
+          "maker-diploma"
+        ]
       },
       {
-        "key": "educators",
-        "image": "/images/photos/edu-teachers-joyful-3d-printed-parts.jpg",
-        "en": "Teachers bringing making and design thinking into their classrooms.",
-        "ar": "مدرسين بيدخّلوا التصنيع والتفكير التصميمي في فصولهم.",
-        "focus": "40% 48%"
-      }
-    ],
-    "orgs": {
-      "label": {
-        "en": "Organisations",
-        "ar": "مؤسسات"
+        "id": "engineer",
+        "icon": "spark",
+        "label": {
+          "en": "Engineer",
+          "ar": "مهندس"
+        },
+        "stops": [
+          "iot-explorers-bootcamp",
+          "physical-ai-bootcamp",
+          "maker-diploma"
+        ]
       },
-      "text": {
-        "en": "Businesses, schools, universities, NGOs and funders: train your team, sponsor learners or hire our graduates.",
-        "ar": "للشركات والمدارس والجامعات والجمعيات والجهات المانحة: درّب فريقك، أو ارعى متعلمين، أو وظّف من خريجينا."
+      {
+        "id": "changer",
+        "icon": "level",
+        "label": {
+          "en": "Career changer",
+          "ar": "بغيّر مجالي"
+        },
+        "stops": [
+          "cad-digital-fabrication",
+          "esp32-for-beginners",
+          "maker-diploma"
+        ]
       },
-      "cta": {
-        "en": "Explore the organisations path",
-        "ar": "اكتشف مسار المؤسسات"
+      {
+        "id": "designer",
+        "icon": "tool",
+        "label": {
+          "en": "Designer or creative",
+          "ar": "مصمم أو فنان"
+        },
+        "stops": [
+          "3d-print-to-jewelry",
+          "cad-digital-fabrication",
+          "maker-diploma"
+        ]
+      },
+      {
+        "id": "educator",
+        "icon": "book",
+        "label": {
+          "en": "Educator",
+          "ar": "مدرس"
+        },
+        "stops": [
+          "design-thinking-bootcamp",
+          "edumakers",
+          {
+            "href": "/partners/#schools",
+            "title": {
+              "en": "Bring it to your school",
+              "ar": "هاتها لمدرستك"
+            },
+            "meta": {
+              "en": "Makerspaces & teacher training",
+              "ar": "معامل تصنيع وتدريب مدرسين"
+            }
+          }
+        ]
+      },
+      {
+        "id": "parent",
+        "icon": "users",
+        "label": {
+          "en": "Parent",
+          "ar": "ولي أمر"
+        },
+        "stepLabels": [
+          {
+            "en": "Grades 1–6",
+            "ar": "أولى لستة ابتدائي"
+          },
+          {
+            "en": "Girls · Grades 8–11",
+            "ar": "للبنات · تانية إعدادي لتانية ثانوي"
+          },
+          {
+            "en": "Ages 20+",
+            "ar": "من ٢٠ سنة"
+          }
+        ],
+        "stops": [
+          "learning-studios",
+          "girls-make",
+          "maker-diploma"
+        ]
+      },
+      {
+        "id": "company",
+        "icon": "globe",
+        "label": {
+          "en": "Company or organisation",
+          "ar": "شركة أو مؤسسة"
+        },
+        "stops": [
+          {
+            "href": "/partners/#businesses-team-bootcamps",
+            "title": {
+              "en": "Upskilling bootcamps for your team",
+              "ar": "معسكرات تطوير مهارات لفريقك"
+            },
+            "meta": {
+              "en": "IoT, embedded systems, CAD, Physical AI",
+              "ar": "إنترنت الأشياء والأنظمة المدمجة والـCAD والذكاء الاصطناعي"
+            }
+          },
+          {
+            "href": "/partners/#businesses-team-day",
+            "title": {
+              "en": "A team day at Fab Lab Egypt",
+              "ar": "يوم لفريقك في فاب لاب إيچيبت"
+            },
+            "meta": {
+              "en": "Half or full day, hands-on",
+              "ar": "نص يوم أو يوم كامل، عملي"
+            }
+          },
+          {
+            "href": "/partners/#businesses-hire",
+            "title": {
+              "en": "Hire Maker Diploma graduates",
+              "ar": "وظّف خريجين من دبلومة الميكر"
+            },
+            "meta": {
+              "en": "Graduates with a portfolio of real projects",
+              "ar": "خريجين معاهم بورتفوليو مشاريع حقيقية"
+            }
+          }
+        ]
       }
-    }
+    ]
   },
   "featured": {
     "eyebrow": {
@@ -265,8 +398,8 @@
       "ar": "الدليل من برامجنا"
     },
     "title": {
-      "en": "What learners built — and where they went next",
-      "ar": "المتعلمين بنوا إيه — وراحوا فين بعدها"
+      "en": "What learners built",
+      "ar": "المتعلمين بنوا إيه"
     },
     "stats": [
       {
@@ -297,9 +430,6 @@
           "en": "The Maker Diploma taught me how to turn curiosity into action, how to see every failure as a prototype for something better, and how to approach problems with creativity instead of fear.",
           "ar": "دبلومة الميكر علّمتني أحوّل الفضول لفعل، وأشوف كل فشل كنموذج أولي لحاجة أحسن، وأواجه المشاكل بالإبداع بدل الخوف."
         }
-      },
-      {
-        "slug": "malak-i"
       },
       {
         "slug": "israa-abdulfattah"

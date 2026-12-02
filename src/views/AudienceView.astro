@@ -15,7 +15,7 @@ import { liveNow, liveOk } from '../lib/live.js';
 import { programsOnPath, pathOf, stageOf, STAGES, stories, altFor } from '../lib/content.js';
 import audiences from '../content/pages/audiences.json';
 
-interface Props { lang: 'en' | 'ar'; audience: 'learners' | 'educators' }
+interface Props { lang: 'en' | 'ar'; audience: 'learners' }
 const { lang, audience } = Astro.props;
 const L = s(lang);
 const A = audiences[audience];

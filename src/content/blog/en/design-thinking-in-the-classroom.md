@@ -124,7 +124,7 @@ For educators, there are two paths:
 - **[Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/):** a practical, project-based bootcamp for STEAM educators and facilitators, relaunching in a hybrid format. You practise the method yourself before taking it to your students.
 - **[EduMakers Diploma](../../programs/edumakers/):** a roughly 13-week intensive diploma plus a six-month applied fellowship for teachers and educators in Cairo and Aswan, part of Nur Tech, a three-year initiative supported by the Drosos Foundation. Its first cohort of 51 teachers graduated in October 2026 after more than 166 learning hours, 32 interactive labs, over 130 classroom experiments and two integrated projects.
 
-See everything we offer on our [educators page](../../educators/).
+See everything we offer in our [programs for teachers](../../learners/?stage=teaching).
 
 ## Conclusion: start small next week
 

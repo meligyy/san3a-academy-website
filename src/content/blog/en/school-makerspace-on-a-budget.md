@@ -124,7 +124,7 @@ San3a Academy is the education arm of San3a Tech, a social enterprise founded in
 - **[Design Thinking Bootcamp](../../programs/design-thinking-bootcamp/):** a hybrid bootcamp for STEAM educators and facilitators. See also our guide to [design thinking in the classroom](../design-thinking-in-the-classroom/).
 - **Fab Lab Egypt:** visit to see 3D printers, laser cutters, CNC milling and an electronics bench in action before you invest.
 
-To explore working together, visit our [partners page](../../partners/) or browse everything we offer on the [educators page](../../educators/).
+To explore working together, visit our [partners page](../../partners/) or browse everything we offer in our [programs for teachers](../../learners/?stage=teaching).
 
 ## Conclusion: start small, start this term
 

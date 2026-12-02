@@ -11,8 +11,9 @@ import PostCard from '../components/PostCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
 import StoryCard from '../components/StoryCard.astro';
-import { lp, t, pctOf, statLabel } from '../lib/url.js';
+import { lp, t, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
+import { navTitle, programMeta } from '../lib/nav.js';
 import { AUDIENCES, featuredPrograms, programsFor, programsOnPath, getProgram, posts, news, stories } from '../lib/content.js';
 import { site } from '../data/site.js';
 import home from '../content/pages/home.json';
@@ -36,32 +37,32 @@ const featured = (() => {
 })();
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 1);
-// Home stories: the picks in home.json (one per audience, each with a short verbatim pull quote),
-// topped up with stories that have their own photo, one per program where possible.
+// Home stories: the picks in home.json (each with a short verbatim pull quote), topped up with other
+// stories. Only stories with their own photo appear on the home page (owner's request: no text-only card here).
 const homeStories = (() => {
   const out = (H.proof.stories || [])
-    .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: e.pull } : null; })
+    .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x && x.image ? { x, pull: e.pull } : null; })
     .filter(Boolean);
-  const pool = [...stories.filter((x) => x.image && (x.quote || x.story)), ...stories.filter((x) => !x.image && x.quote)];
+  const pool = stories.filter((x) => x.image && (x.quote || x.story));
   for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x || o.x.audience === x.audience && o.x.program === x.program)) out.push({ x }); }
   for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x)) out.push({ x }); }
   return out.slice(0, 3);
 })();
-const audLabel = { learners: ['متعلمين', 'LEARNERS'], educators: ['مدرسين', 'EDUCATORS'] };
+// Find your pathway: each stop is a program (name, type and length, price) or an organisations offer;
+// a closed program drops out of its pathway, and a pathway left with fewer than two stops is not offered
+const PW = H.pathway;
+const pathways = (PW?.items || []).map((pw) => ({
+  ...pw,
+  stops: pw.stops.map((st, k) => {
+    const step = t((pw.stepLabels && pw.stepLabels[k]) || [PW.steps.start, PW.steps.next, PW.steps.far][k], lang);
+    if (typeof st !== 'string') return { step, href: st.href, title: t(st.title, lang), meta: t(st.meta, lang) };
+    const p = getProgram(st); if (!p || p.status === 'closed') return null;
+    const c = p[lang] || p.en;
+    return { step, href: `/programs/${p.slug}/`, title: navTitle(p, lang), meta: programMeta(p, lang, L), price: p.funded ? L.cost_funded : (c.price || '') };
+  }).filter(Boolean),
+})).filter((pw) => pw.stops.length >= 2);
 // hero slides: a slide tied to a program (requires) shows only while that program is published and not closed
 const slides = H.hero.slides.filter((sl) => !sl.requires || sl.requires.some((slug) => { const p = getProgram(slug); return p && p.status !== 'closed'; }));
-// Path cards: "7 programs — Maker Diploma, Girls Make and 5 more" instead of every program name.
-const AR_D = '٠١٢٣٤٥٦٧٨٩';
-const arNum = (n) => String(n).replace(/[0-9]/g, (d) => AR_D[+d]);
-const progCount = (n) => ar
-  ? (n === 1 ? 'برنامج واحد' : n === 2 ? 'برنامجين' : n <= 10 ? `${arNum(n)} برامج` : `${arNum(n)} برنامج`)
-  : `${n} program${n === 1 ? '' : 's'}`;
-const progNames = (list) => {
-  const names = list.map((p) => (p[lang] || p.en).title);
-  if (names.length <= 2) return names.join(' · ');
-  const more = names.length - 2;
-  return ar ? `${names[0]} · ${names[1]} · و${arNum(more)} كمان` : `${names[0]} · ${names[1]} · +${more} more`;
-};
 // the lead's second sentence is dropped on short phone screens so the whole hero fits one screen
 const [leadA, ...leadRest] = String(t(H.hero.lead, lang)).split(/(?<=\.)\s+/);
 const leadB = leadRest.join(' ');
@@ -71,15 +72,11 @@ const hpWords = t(H.partners.eyebrow, lang).split(' ');
 const hpLast = hpWords.pop();
 // image sizes: the hero photo column is at most ~525px wide on desktop and full width when stacked
 const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientation: portrait) 100vw, 525px';
-const CARD_SIZES = '(max-width: 680px) 100vw, (max-width: 1024px) 50vw, 380px';
-// a photo reframed with zoom (home.json paths.items[].zoom) needs a proportionally larger file to stay sharp
-const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-width: 1024px) ${Math.round(50 * z)}vw, ${Math.round(380 * z)}px`;
 ---
 <Base lang={lang} title={t(H.seo.title, lang)} description={t(H.seo.description, lang)} path="/" image={H.hero.image}>
   <section class="hero hero--anim" data-hero>
     <div class="container hero-grid">
       <div class="hero-copy">
-        <span class="eyebrow"><span class="diamond"></span>{t(H.hero.eyebrow, lang)}</span>
         <h1 class="display hero-title">
           <span class="l1">{t(H.hero.titleA, lang)}</span>{' '}
           {/* The rotating words are drawn from data-w (CSS generated content), so the heading's text is
@@ -103,7 +100,6 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
             ))}
           </ul>
         )}
-        <div class="hero-live"><LiveTicker lang={lang} /></div>
       </div>
       <div class="hero-media">
         <div class="hero-slides">
@@ -160,40 +156,48 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
     <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
   </section>
 
-  <section id="paths" class="section section--alt">
-    <div class="container">
-      <div class="section-head"><div>
-        <span class="eyebrow"><span class="diamond"></span>{t(H.paths.eyebrow, lang)}</span>
-        <h2 class="h-xl">{t(H.paths.title, lang)}</h2>
-        <p class="lead">{t(H.paths.lead, lang)}</p>
-      </div></div>
-      <div class:list={['grid', H.paths.items.length === 2 ? 'grid-2' : 'grid-3']}>
-        {H.paths.items.map((a) => {
-          const list = programsOnPath(a.key);
-          return (
-            <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
-              <div class="acard-media"><Img src={a.image} alt="" loading="lazy" decoding="async" sizes={a.zoom ? zoomSizes(+a.zoom) : CARD_SIZES}
-                style={[a.focus && `object-position:${a.focus}`, a.zoom && `transform:scale(${a.zoom});transform-origin:${a.zoomAt || a.focus || '50% 50%'}`].filter(Boolean).join(';') || undefined} /></div>
-              <div class="acard-bar"></div>
-              <div class="acard-body">
-                <div class="acard-label">{ar ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
-                <p class="mb-0">{a[lang]}</p>
-                {list.length > 0 && <p class="progs"><b>{progCount(list.length)}</b> <span aria-hidden="true">—</span> {progNames(list)}</p>}
-                <span class="link-arrow">{L.learn_more} <Icon name="arrow" class="arrow" /></span>
-              </div>
-            </a>
-          );
-        })}
+  {/* Find your pathway: "I'm a…" chips; each draws a road of up to three stops (start here, level up, go further).
+      It is #paths, where the hero's "Find your path" button lands. */}
+  {pathways.length > 0 && (
+    <section id="paths" class="section section--alt pw" aria-labelledby="pw-h">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{t(PW.eyebrow, lang)}</span>
+          <h2 class="h-xl pw-title" id="pw-h">{t(PW.title, lang)}</h2>
+        </div></div>
+        {/* one row of options; when they do not fit it scrolls sideways (swipe, or the arrow buttons on desktop) */}
+        <div class="pw-pick">
+          <span class="pw-iam" id="pw-iam">{t(PW.iam, lang)}</span>
+          <div class="pw-scroll" data-pw-scroll>
+            <div class="pw-chips" role="group" aria-labelledby="pw-iam">
+              {pathways.map((pw, i) => (
+                <button type="button" class="pw-chip" aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`pw-${pw.id}`} data-pw={pw.id}><Icon name={pw.icon} />{t(pw.label, lang)}</button>
+              ))}
+            </div>
+            <button type="button" class="pw-nav pw-nav--prev" data-pw-nav="-1" tabindex="-1" aria-hidden="true" hidden><Icon name="arrow" /></button>
+            <button type="button" class="pw-nav pw-nav--next" data-pw-nav="1" tabindex="-1" aria-hidden="true" hidden><Icon name="arrow" /></button>
+          </div>
+        </div>
+        {pathways.map((pw, i) => (
+          <ol class:list={['pw-road', i === 0 && 'pw-anim']} id={`pw-${pw.id}`} data-pw-panel={pw.id} hidden={i !== 0} aria-label={`${t(PW.iam, lang)} ${t(pw.label, lang)}`}>
+            {pw.stops.map((st, k) => (
+              <li class="pw-stop" style={`--k:${k}`}>
+                <span class="pw-node" aria-hidden="true">{k + 1}</span>
+                <a class="pw-card" href={lp(lang, st.href)}>
+                  <span class="pw-k">{st.step}</span>
+                  <strong>{st.title}</strong>
+                  {st.meta && <span class="pw-m">{st.meta}</span>}
+                  {st.price && <span class="pw-p">{st.price}</span>}
+                  <Icon name="arrow" class="arrow" />
+                </a>
+              </li>
+            ))}
+            <li class="pw-goal" aria-hidden="true"><span class="pw-flag"><Icon name="award" /></span></li>
+          </ol>
+        ))}
       </div>
-      {H.paths.orgs && (
-        <a class="org-band reveal" href={lp(lang, '/partners/')} data-audience="orgs">
-          <span class="acard-label">{ar ? <><span class="ar" lang="ar">{t(H.paths.orgs.label, lang)}</span><span class="en" lang="en">ORGANISATIONS</span></> : <span class="en-big">{t(H.paths.orgs.label, lang)}</span>}</span>
-          <p class="ob-text">{t(H.paths.orgs.text, lang)}</p>
-          <span class="link-arrow">{t(H.paths.orgs.cta, lang)} <Icon name="arrow" class="arrow" /></span>
-        </a>
-      )}
-    </div>
-  </section>
+    </section>
+  )}
 
   <section class="section">
     <div class="container">
@@ -210,7 +214,7 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
     </div>
   </section>
 
-  <section class="section section--night home-stories">
+  <section class="section section--alt home-stories">
     <div class="container">
       <div class="section-head"><div>
         <span class="eyebrow"><span class="diamond"></span>{t(H.proof.eyebrow, lang)}</span>
@@ -222,7 +226,6 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
         {H.proof.stats.map((st, k) => (
           <li>
             <span class="n ltr" data-count data-count-delay={k * 140}>{st.n}</span>
-            {pctOf(st.n) !== null && <span class="count-bar on-dark" aria-hidden="true" style={`--pct:${pctOf(st.n)}`}><i></i></span>}
             <span class="l">{statLabel(st[lang], lang)}</span>
           </li>
         ))}
