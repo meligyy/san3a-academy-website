@@ -21,7 +21,9 @@ const HERO = '/images/photos/bc-lab-wide-iot-session.jpg';
 
 // Programs taking sign-ups first (editor's order within), then "coming soon", then closed.
 const rank = { soon: 1, closed: 2 };
-const list = [...programs].sort((a, b) => (rank[a.status] || 0) - (rank[b.status] || 0));
+// v2 (adults first): the Maker Diploma, then courses and bootcamps, then the scholarships & youth hub's programs
+const group = (p) => (p.slug === 'maker-diploma' ? 0 : isHub(p) ? 2 : 1);
+const list = [...programs].sort((a, b) => (rank[a.status] || 0) - (rank[b.status] || 0) || group(a) - group(b));
 
 const uniq = (a) => [...new Set(a.filter(Boolean))];
 const count = (key, v) => list.filter((p) => (key === 'cost' ? (p.funded ? 'funded' : 'paid') : p[key]) === v).length;
@@ -43,6 +45,7 @@ const itemList = {
   '@context': 'https://schema.org', '@type': 'ItemList',
   itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: (p[lang] || p.en).title, url: S.page(lang, `/programs/${p.slug}/`) })),
 };
+import { isHub } from '../lib/v2.js';
 ---
 <Base lang={lang} title={L.catalog_seo_title} description={L.catalog_seo_desc} path="/programs/" image={HERO} schema={itemList}>
   <section class="page-hero page-hero--compact">

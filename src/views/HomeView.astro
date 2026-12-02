@@ -1,195 +1,189 @@
 ---
+// v2 home (adults first, Safty's direction): a calm hero, a "who are you?" router, the courses with
+// format and price, the Maker Diploma, how we teach, proof, partners, organisations, the scholarships &
+// youth hub, FAQ. Same content as v1, rearranged; v1 lives on the archive/v1 branch.
 import Base from '../layouts/Base.astro';
-import { bidiHtml } from '../lib/bidi.js';
 import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import Shapes from '../components/Shapes.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import LiveTicker from '../components/LiveTicker.astro';
 import CtaBand from '../components/CtaBand.astro';
-import PostCard from '../components/PostCard.astro';
-import NewsCard from '../components/NewsCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
 import StoryCard from '../components/StoryCard.astro';
+import Faq from '../components/Faq.astro';
 import { lp, t, pctOf, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { AUDIENCES, featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
+import { getProgram, stories } from '../lib/content.js';
+import { cardFacts } from '../lib/catalog.js';
+import { coursePrograms, hubPrograms } from '../lib/v2.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
+import audiences from '../content/pages/audiences.json';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const H = home;
+const V = home.v2;
 const ar = lang === 'ar';
-// Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
-const featured = (() => {
-  const pool = featuredPrograms();
-  const out = AUDIENCES.map((a) => pool.find((p) => p.audience === a) || programsFor(a)[0]).filter(Boolean);
-  for (const p of pool) { if (out.length < 3 && !out.includes(p)) out.push(p); }
-  return out.slice(0, 3);
-})();
-const latestPosts = posts(lang).slice(0, 3);
-const latestNews = news.slice(0, 1);
-// Home stories: the picks in home.json (one per audience, each with a short verbatim pull quote),
-// topped up with stories that have their own photo, one per program where possible.
-const homeStories = (() => {
-  const out = (H.proof.stories || [])
-    .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: e.pull } : null; })
-    .filter(Boolean);
-  const pool = [...stories.filter((x) => x.image && (x.quote || x.story)), ...stories.filter((x) => !x.image && x.quote)];
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x || o.x.audience === x.audience && o.x.program === x.program)) out.push({ x }); }
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x === x)) out.push({ x }); }
-  return out.slice(0, 3);
-})();
-const audLabel = { kids: ['أطفال', 'KIDS'], youth: ['شباب', 'YOUTH'], educators: ['مدرسين', 'EDUCATORS'] };
-// Path cards: "7 programs — Maker Diploma, Girls Make and 5 more" instead of every program name.
-const AR_D = '٠١٢٣٤٥٦٧٨٩';
-const arNum = (n) => String(n).replace(/[0-9]/g, (d) => AR_D[+d]);
-const progCount = (n) => ar
-  ? (n === 1 ? 'برنامج واحد' : n === 2 ? 'برنامجين' : n <= 10 ? `${arNum(n)} برامج` : `${arNum(n)} برنامج`)
-  : `${n} program${n === 1 ? '' : 's'}`;
-const progNames = (list) => {
-  const names = list.map((p) => (p[lang] || p.en).title);
-  if (names.length <= 2) return names.join(' · ');
-  const more = names.length - 2;
-  return ar ? `${names[0]} · ${names[1]} · و${arNum(more)} كمان` : `${names[0]} · ${names[1]} · +${more} more`;
-};
-// the lead's second sentence is dropped on short phone screens so the whole hero fits one screen
-const [leadA, ...leadRest] = String(t(H.hero.lead, lang)).split(/(?<=\.)\s+/);
-const leadB = leadRest.join(' ');
+const courses = coursePrograms();
+const hub = hubPrograms().slice(0, 3);
+const md = getProgram('maker-diploma');
+const mdc = md ? md[lang] || md.en : null;
+const mdFacts = md ? cardFacts(md, lang, L) : null;
+// "3 months · 200+ hours · 7 modules" → stat tiles
+const mdDur = mdc ? String(mdc.duration || '').split(/\s·\s/) : [];
+const mdStats = mdc ? [
+  { k: ar ? 'المدة' : 'Duration', v: mdDur[0] },
+  { k: ar ? 'عملي' : 'Hands-on', v: mdDur[1] },
+  { k: ar ? 'الدفعة الجاية' : 'Next cohort', v: mdFacts?.start },
+  { k: ar ? 'السعر' : 'Price', v: mdc.price },
+].filter((x) => x.v) : [];
+const mdModules = (mdc?.modules || []).slice(0, 8);
+const homeStories = (H.proof.stories || [])
+  .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: e.pull } : null; })
+  .filter(Boolean);
 const logoPartners = (partners.list || []).filter((p) => p.home !== false).slice(0, 12);
-// the partner-bar label's arrow stays on the line of its last word (the label wraps in a narrow column)
-const hpWords = t(H.partners.eyebrow, lang).split(' ');
-const hpLast = hpWords.pop();
-// image sizes: the hero photo column is at most ~525px wide on desktop and full width when stacked
-const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientation: portrait) 100vw, 525px';
-const CARD_SIZES = '(max-width: 680px) 100vw, (max-width: 1024px) 50vw, 380px';
-// a photo reframed with zoom (home.json paths.items[].zoom) needs a proportionally larger file to stay sharp
-const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-width: 1024px) ${Math.round(50 * z)}vw, ${Math.round(380 * z)}px`;
+const faq = ((audiences.youth[lang] || audiences.youth.en).faq || []).map((f, i, all) => (i === all.length - 1 ? { q: f.q, a: t(V.faq.pay, lang) } : f));
+const HERO_SIZES = '(max-width: 900px) 100vw, 560px';
 ---
 <Base lang={lang} title={t(H.seo.title, lang)} description={t(H.seo.description, lang)} path="/" image={H.hero.image}>
-  <section class="hero hero--anim" data-hero>
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="diamond"></span>{t(H.hero.eyebrow, lang)}</span>
+  <section class="hero v2-hero hero--anim" data-hero>
+    <div class="container v2-hero-grid">
+      <div class="v2-hero-copy">
+        <span class="v2-pill">{t(V.hero.eyebrow, lang)}</span>
         <h1 class="display hero-title">
           <span class="l1">{t(H.hero.titleA, lang)}</span>{' '}
-          {/* The rotating words are drawn from data-w (CSS generated content), so the heading's text is
-              "Learn by making" + the sentence below once, not every rotator word glued together. */}
           <span class="rot" aria-hidden="true">
-            {H.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i} data-w={t(sl.word, lang)}></span>)}
+            {V.hero.slides.map((sl, i) => <span class:list={['rot-w', i === 0 && 'is-on']} data-i={i} data-w={t(sl.word, lang)}></span>)}
           </span>
-          <span class="sr-only">{t(H.hero.srTail, lang)}</span>
+          <span class="sr-only">{V.hero.slides.map((sl) => t(sl.word, lang)).join(' ')}</span>
         </h1>
-        <p class="lead hero-lead">{leadA}{leadB && <span class="lead-more"> {leadB}</span>}</p>
+        <p class="lead v2-hero-lead">{t(V.hero.lead, lang)}</p>
         <div class="hero-cta">
-          <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
-          <a class="btn btn-outline btn-lg" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
+          <a class="btn btn-primary btn-lg" href="#courses">{t(V.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
+          <a class="btn btn-outline btn-lg" href={lp(lang, '/programs/maker-diploma/')}>{t(V.hero.ctaSecondary, lang)}</a>
         </div>
+        <p class="v2-hero-note">{t(V.hero.note, lang)}</p>
         <div class="hero-live"><LiveTicker lang={lang} /></div>
       </div>
-      <div class="hero-media">
+      <div class="v2-hero-media">
         <div class="hero-slides">
-          {H.hero.slides.map((sl, i) => (
-            <figure class:list={['hero-slide', i === 0 && 'is-on']} id={`hero-slide-${i}`} data-i={i} data-audience={sl.audience} data-shapes={sl.shapesPos} aria-hidden={i === 0 ? undefined : 'true'}>
-              {/* slides 2 and 3 are hidden for the first 6 s: site.js loads them after the page has loaded */}
-              <div class="frame"><Img class="photo" src={sl.image} alt={t(sl.alt, lang)} width="800" height="880" sizes={HERO_SIZES}
+          {V.hero.slides.map((sl, i) => (
+            <figure class:list={['hero-slide', i === 0 && 'is-on']} id={`hero-slide-${i}`} data-i={i} aria-hidden={i === 0 ? undefined : 'true'}>
+              <div class="frame"><Img class="photo" src={sl.image} alt="" width="800" height="800" sizes={HERO_SIZES}
                 style={`object-position:${sl.focus || '50% 50%'}`} deferred={i > 0}
                 loading={i === 0 ? 'eager' : undefined} fetchpriority={i === 0 ? 'high' : undefined} decoding="async" /></div>
-              <a class="title-box hero-box" href={lp(lang, sl.href)} tabindex={i === 0 ? undefined : '-1'}>
-                <span class="t">{t(sl.label, lang)}</span>
-                <span class="s"><span class="s-txt" set:html={bidiHtml(t(sl.line, lang), lang)} /> <Icon name="arrow" class="arrow" /></span>
-              </a>
+              <figcaption class="v2-cap"><span class="k">{ar ? 'من صنع المتعلمين' : 'Made by learners'}</span><span class="t">{t(sl.caption, lang)}</span></figcaption>
             </figure>
           ))}
-          <Shapes variant="cluster" />
-          {/* organisations: a box that stays on the slider while the learner slides rotate */}
-          {H.hero.org && (
-            <a class="hero-org" href={lp(lang, H.hero.org.href || '/partners/')} data-track="partner_click">
-              <span class="ho-k">{t(H.hero.org.label, lang)}</span><span class="sr-only">: </span>
-              <span class="ho-s"><span class="ho-txt">{t(H.hero.org.line, lang)}</span><Icon name="arrow" class="arrow" /></span>
-            </a>
-          )}
-        </div>
-        <div class="hero-tabs">
-          {/* the audience switches are one named group; the pause button controls motion, so it sits outside it */}
-          <div class="hero-tabset" role="group" aria-label={ar ? 'اختار الفئة' : 'Choose an audience'}>
-            {H.hero.slides.map((sl, i) => (
-              <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} data-audience={sl.audience} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`hero-slide-${i}`}>
-                <span class="track" aria-hidden="true"><span class="fill"></span></span>
-                <span class="lbl">{t(sl.label, lang)}</span>
-              </button>
-            ))}
+          <div class="hero-tabs v2-dots">
+            <div class="hero-tabset" role="group" aria-label={ar ? 'الصور' : 'Photos'}>
+              {V.hero.slides.map((sl, i) => (
+                <button type="button" class:list={['hero-tab', i === 0 && 'is-on']} data-i={i} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`hero-slide-${i}`} aria-label={t(sl.caption, lang)}>
+                  <span class="track" aria-hidden="true"><span class="fill"></span></span>
+                </button>
+              ))}
+            </div>
+            <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
           </div>
-          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
         </div>
       </div>
     </div>
-    {logoPartners.length > 0 && (
-      <div class="hero-partners">
-        <div class="container hp-inner">
-          {/* one link to the full partner list; the moving logos are plain images (no off-screen tab stops) */}
-          <a class="hp-label" href={lp(lang, '/partners/')}>{hpWords.length > 0 && `${hpWords.join(' ')} `}<span class="hp-nw">{hpLast}<Icon name="arrow" class="arrow" /></span></a>
-          <div class="hp-marquee" data-hp-marquee>
-            <ul class="hp-track" aria-label={t(H.partners.eyebrow, lang)}>
-              {[0, 1].map((copy) => logoPartners.map((p) => (
-                <li class="hp-item" aria-hidden={copy === 1 ? 'true' : undefined}><PartnerLogo partner={p} /></li>
-              )))}
-            </ul>
-          </div>
-        </div>
-      </div>
-    )}
-    <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
   </section>
 
-  <section id="paths" class="section section--alt">
+  <section class="v2-formats" aria-label={ar ? 'طرق التعلّم' : 'Ways to learn'}>
+    <div class="container v2-formats-grid">
+      {V.formats.map((f) => {
+        const Tag = f.href ? 'a' : 'div';
+        return (
+          <Tag class="v2-format" href={f.href ? lp(lang, f.href) : undefined}>
+            <span class="v2-ico" aria-hidden="true"><Icon name={f.icon} /></span>
+            <span><strong>{t(f.title, lang)}</strong><span class="d">{t(f.text, lang)}</span></span>
+          </Tag>
+        );
+      })}
+    </div>
+  </section>
+
+  <section id="who" class="section" aria-labelledby="who-h">
     <div class="container">
       <div class="section-head"><div>
-        <span class="eyebrow"><span class="diamond"></span>{t(H.paths.eyebrow, lang)}</span>
-        <h2 class="h-xl">{t(H.paths.title, lang)}</h2>
-        <p class="lead">{t(H.paths.lead, lang)}</p>
+        <span class="eyebrow"><span class="diamond"></span>{t(V.who.eyebrow, lang)}</span>
+        <h2 class="h-xl" id="who-h">{t(V.who.title, lang)}</h2>
       </div></div>
-      <div class="grid grid-3">
-        {H.paths.items.map((a) => {
-          const list = programsFor(a.key);
-          return (
-            <a class="acard reveal" href={lp(lang, `/${a.key}/`)} data-audience={a.key}>
-              <div class="acard-media"><Img src={a.image} alt="" loading="lazy" decoding="async" sizes={a.zoom ? zoomSizes(+a.zoom) : CARD_SIZES}
-                style={[a.focus && `object-position:${a.focus}`, a.zoom && `transform:scale(${a.zoom});transform-origin:${a.zoomAt || a.focus || '50% 50%'}`].filter(Boolean).join(';') || undefined} /></div>
-              <div class="acard-bar"></div>
-              <div class="acard-body">
-                <div class="acard-label">{ar ? <><span class="ar" lang="ar">{audLabel[a.key][0]}</span><span class="en" lang="en">{audLabel[a.key][1]}</span></> : <span class="en-big">{L[`audience_${a.key}`]}</span>}</div>
-                <p class="mb-0">{a[lang]}</p>
-                {list.length > 0 && <p class="progs"><b>{progCount(list.length)}</b> <span aria-hidden="true">—</span> {progNames(list)}</p>}
-                <span class="link-arrow">{L.learn_more} <Icon name="arrow" class="arrow" /></span>
-              </div>
-            </a>
-          );
-        })}
-      </div>
-      {H.paths.orgs && (
-        <a class="org-band reveal" href={lp(lang, '/partners/')} data-audience="orgs">
-          <span class="acard-label">{ar ? <><span class="ar" lang="ar">{t(H.paths.orgs.label, lang)}</span><span class="en" lang="en">ORGANISATIONS</span></> : <span class="en-big">{t(H.paths.orgs.label, lang)}</span>}</span>
-          <p class="ob-text">{t(H.paths.orgs.text, lang)}</p>
-          <span class="link-arrow">{t(H.paths.orgs.cta, lang)} <Icon name="arrow" class="arrow" /></span>
-        </a>
-      )}
+      <ul class="v2-who">
+        {V.who.items.map((w) => (
+          <li><a class="v2-who-card" href={lp(lang, w.href)}>
+            <span class="v2-ico" aria-hidden="true"><Icon name={w.icon} /></span>
+            <strong>{t(w.title, lang)}</strong>
+            <span class="d">{t(w.text, lang)}</span>
+            <Icon name="arrow" class="arrow" />
+          </a></li>
+        ))}
+      </ul>
     </div>
   </section>
 
-  <section class="section">
+  <section id="courses" class="section section--alt" aria-labelledby="courses-h">
     <div class="container">
       <div class="section-head">
         <div>
-          <span class="eyebrow"><span class="diamond"></span>{t(H.featured.eyebrow, lang)}</span>
-          <h2 class="h-xl">{t(H.featured.title, lang)}</h2>
+          <span class="eyebrow"><span class="diamond"></span>{t(V.courses.eyebrow, lang)}</span>
+          <h2 class="h-xl" id="courses-h">{t(V.courses.title, lang)}</h2>
+          <p class="lead">{t(V.courses.lead, lang)}</p>
         </div>
         <a class="link-arrow" href={lp(lang, '/programs/')}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
       </div>
       <div class="grid grid-3 home-rail">
-        {featured.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} /></div>)}
+        {courses.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} /></div>)}
+      </div>
+    </div>
+  </section>
+
+  {md && mdc && (
+    <section class="section" aria-labelledby="md-h">
+      <div class="container">
+        <div class="v2-md">
+          <div class="v2-md-media"><Img src={V.diploma.image} alt="" sizes="(max-width: 900px) 100vw, 520px" loading="lazy" style={`object-position:${V.diploma.focus}`} /></div>
+          <div class="v2-md-body">
+            <span class="eyebrow"><span class="diamond"></span>{t(V.diploma.eyebrow, lang)}</span>
+            <h2 class="h-xl" id="md-h">{mdc.title}</h2>
+            <p class="lead">{mdc.short}</p>
+            {mdStats.length > 0 && (
+              <dl class="v2-md-stats">
+                {mdStats.map((x) => <div><dt>{x.k}</dt><dd>{x.v}</dd></div>)}
+              </dl>
+            )}
+            {mdModules.length > 0 && (
+              <ol class="v2-md-mods">{mdModules.map((m, i) => <li><span class="n ltr">{String(i + 1).padStart(2, '0')}</span>{m.title}</li>)}</ol>
+            )}
+            <div class="actions">
+              <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/maker-diploma/#apply-form')} data-track="apply_click">{L.apply_now} <Icon name="arrow" class="arrow" /></a>
+              <a class="link-arrow on-dark-link" href={lp(lang, '/programs/maker-diploma/')}>{ar ? 'شوف المنهج كله' : 'See the full curriculum'} <Icon name="arrow" class="arrow" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section id="how" class="section section--alt" aria-labelledby="how-h">
+    <div class="container">
+      <div class="section-head"><div>
+        <span class="eyebrow"><span class="diamond"></span>{t(H.how.eyebrow, lang)}</span>
+        <h2 class="h-xl" id="how-h">{t(H.how.title, lang)}</h2>
+        <p class="lead">{t(H.how.lead, lang)}</p>
+      </div></div>
+      <div class="v2-how">
+        {H.how.items.map((it) => (
+          <div class="v2-how-item reveal">
+            <span class="n ltr">{it.k}</span>
+            <h3 class="h-sm">{ar ? it.ar : it.en}</h3>
+            <p>{ar ? it.dar : it.den}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
@@ -216,41 +210,73 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
     </div>
   </section>
 
-  {/* Next step: learners and parents on one side, schools and organisations on the other */}
-  <section class="section section--tight">
-    <div class="container">
-      <div class="cta-split">
-        <div class="cta-learn">
-          <span class="eyebrow"><span class="diamond"></span>{t(H.next.eyebrow, lang)}</span>
-          <h2 class="h-xl">{t(H.next.title, lang)}</h2>
-          <p class="lead">{t(H.next.text, lang)}</p>
-          <div class="actions">
-            <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.next.cta, lang)} <Icon name="arrow" class="arrow" /></a>
-            <a class="btn btn-outline btn-lg" href={lp(lang, '/contact/')}>{t(H.next.ask, lang)}</a>
+  {logoPartners.length > 0 && (
+    <section class="v2-logos" aria-labelledby="logos-h">
+      <div class="container"><p class="eyebrow v2-logos-h" id="logos-h"><span class="diamond"></span>{t(H.partners.eyebrow, lang)}</p></div>
+      <div class="hero-partners v2-hp">
+        <div class="container hp-inner">
+          <a class="hp-label" href={lp(lang, '/partners/')}>{ar ? 'اشتغل معانا' : 'Work with us'}<Icon name="arrow" class="arrow" /></a>
+          <div class="hp-marquee" data-hp-marquee>
+            <ul class="hp-track" aria-label={t(H.partners.eyebrow, lang)}>
+              {[0, 1].map((copy) => logoPartners.map((p) => (
+                <li class="hp-item" aria-hidden={copy === 1 ? 'true' : undefined}><PartnerLogo partner={p} /></li>
+              )))}
+            </ul>
           </div>
         </div>
-        <CtaBand title={t(H.business.title, lang)} text={t(H.business.text, lang)}>
-          <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{t(H.business.cta, lang)} <Icon name="arrow" class="arrow" /></a>
-          <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/contact/')}>{L.contact_us}</a>
-        </CtaBand>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--tight">
+    <div class="container">
+      <CtaBand title={t(H.business.title, lang)} text={t(H.business.text, lang)}>
+        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/')}>{t(H.business.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-outline btn-lg" style="color:#fff" href={lp(lang, '/contact/')}>{L.contact_us}</a>
+      </CtaBand>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="hub-h">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><span class="diamond"></span>{t(V.youth.eyebrow, lang)}</span>
+          <h2 class="h-xl" id="hub-h">{t(V.youth.title, lang)}</h2>
+        </div>
+        <a class="link-arrow" href={lp(lang, '/scholarships/')}>{t(V.youth.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+      </div>
+      <div class="v2-hub">
+        {hub.map((p) => {
+          const c = p[lang] || p.en;
+          return (
+            <a class="v2-hub-card reveal" href={lp(lang, `/programs/${p.slug}/`)} data-audience={p.audience}>
+              <Img src={p.image} alt="" sizes="(max-width: 760px) 100vw, 380px" loading="lazy" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
+              <span class="v2-hub-body">
+                <span class="pcard-kicker">{p.funded ? L.cost_funded : L[`audience_${p.audience}`]}</span>
+                <strong>{c.title}</strong>
+                <span class="d">{c.short}</span>
+              </span>
+            </a>
+          );
+        })}
       </div>
     </div>
   </section>
 
-  {(latestPosts.length > 0 || latestNews.length > 0) && (
-    <section class="section section--alt">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow"><span class="diamond"></span>{t(H.latest.eyebrow, lang)}</span><h2 class="h-xl">{t(H.latest.title, lang)}</h2></div>
-          <div class="head-links">
-            <a class="head-link" href={lp(lang, '/news/')}>{L.nav_news}</a>
-            <a class="link-arrow" href={lp(lang, '/blog/')}>{t(H.latest.allArticles, lang)} <Icon name="arrow" class="arrow" /></a>
+  {faq.length > 0 && (
+    <section id="faq" class="section" aria-labelledby="faq-h">
+      <div class="container v2-faq">
+        <div>
+          <span class="eyebrow"><span class="diamond"></span>{t(V.faq.eyebrow, lang)}</span>
+          <h2 class="h-xl" id="faq-h">{t(V.faq.title, lang)}</h2>
+          <p class="lead">{t(H.next.text, lang)}</p>
+          <div class="actions">
+            <a class="btn btn-primary" href={lp(lang, '/programs/')}>{t(H.next.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+            <a class="btn btn-outline" href={lp(lang, '/contact/')}>{t(H.next.ask, lang)}</a>
           </div>
         </div>
-        <div class="grid grid-3 home-rail">
-          {latestNews.map((n) => <div class="reveal"><NewsCard item={n} lang={lang} /></div>)}
-          {latestPosts.slice(0, latestNews.length ? 2 : 3).map((p) => <div class="reveal"><PostCard post={p} lang={lang} /></div>)}
-        </div>
+        <Faq items={faq} />
       </div>
     </section>
   )}

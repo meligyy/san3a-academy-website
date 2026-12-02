@@ -49,6 +49,8 @@ export const site = {
   metaPixelId: '',    // e.g. '1234567890'
   // Learning platform (Softobia / Odoo LMS). When set, a "Log in" button appears in the header.
   lmsUrl: '',
+  // v2 is a review copy at its own address: keep it out of search results so it doesn't compete with v1
+  preview: true,
 
   // Live stats feed (Google Apps Script web app — see /apps-script/README.md).
   // Leave empty until deployed; the site then shows the hourly snapshot written by GitHub Actions.

@@ -6,13 +6,16 @@ import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
 import { waHref } from '../lib/wa.js';
-import { navTitle, footerPrograms } from '../lib/nav.js';
+import { navTitle } from '../lib/nav.js';
+import { getProgram } from '../lib/content.js';
+import { coursePrograms } from '../lib/v2.js';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
 const year = new Date().getFullYear();
-const top = footerPrograms(6); // at least one program per audience, kids → youth → educators
+// v2: the flagship, then the courses and bootcamps (the hub's programs have their own column)
+const top = [getProgram('maker-diploma'), ...coursePrograms()].filter(Boolean).slice(0, 6);
 const socials = Object.entries(site.socials).filter(([, v]) => v);
 const socialName = lang === 'ar'
   ? { facebook: 'فيسبوك', instagram: 'إنستجرام', linkedin: 'لينكدإن', youtube: 'يوتيوب', tiktok: 'تيك توك' }
@@ -69,8 +72,9 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
     <div>
       <h2>{lang === 'ar' ? 'لمين' : 'Who it’s for'}</h2>
       <ul>
+        <li><a href={lp(lang, '/youth/')}>{lang === 'ar' ? 'للطلبة والخريجين' : 'Students & graduates'}</a></li>
+        <li><a href={lp(lang, '/scholarships/')}>{L.nav_scholarships}</a></li>
         <li><a href={lp(lang, '/kids/')}>{L.nav_kids}</a></li>
-        <li><a href={lp(lang, '/youth/')}>{L.nav_youth}</a></li>
         <li><a href={lp(lang, '/educators/')}>{L.nav_educators}</a></li>
         <li><a href={lp(lang, '/partners/')}>{L.nav_orgs}</a></li>
       </ul>

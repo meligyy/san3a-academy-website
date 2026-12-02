@@ -1,0 +1,59 @@
+---
+// v2: "Scholarships & youth" hub. Funded programs, kids' and educators' programs in one place, so the main
+// path can lead with courses for students and professionals. Content comes from the program files.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import HeroBg from '../components/HeroBg.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import ProgramCard from '../components/ProgramCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { lp, t } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { getProgram } from '../lib/content.js';
+import hub from '../content/pages/hub.json';
+
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const L = s(lang);
+const H = hub;
+const groups = H.groups.map((g) => ({ ...g, list: g.programs.map(getProgram).filter((p) => p && p.published !== false) })).filter((g) => g.list.length);
+---
+<Base lang={lang} title={t(H.seo.title, lang)} description={t(H.seo.description, lang)} path="/scholarships/" image={H.hero.image}>
+  <section class="page-hero" data-audience="kids">
+    <HeroBg src={H.hero.image} focus={H.hero.focus} />
+    <div class="container">
+      <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_scholarships }]} />
+      <span class="eyebrow"><span class="diamond"></span>{t(H.hero.eyebrow, lang)}</span>
+      <h1 class="display" style="max-width:16ch">{t(H.hero.title, lang)}</h1>
+      <p class="lead">{t(H.hero.lead, lang)}</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#funded">{L.explore_programs} <Icon name="arrow" class="arrow" /></a>
+      </div>
+    </div>
+  </section>
+
+  {groups.map((g, i) => (
+    <section id={g.id} class:list={['section', i % 2 === 1 && 'section--alt']} aria-labelledby={`${g.id}-h`}>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="h-xl" id={`${g.id}-h`}>{t(g.title, lang)}</h2>
+            <p class="lead">{t(g.lead, lang)}</p>
+          </div>
+          {g.more && <a class="link-arrow" href={lp(lang, g.more.href)}>{g.more[lang] || g.more.en} <Icon name="arrow" class="arrow" /></a>}
+        </div>
+        <div class:list={['grid', g.list.length > 1 ? 'grid-2' : 'grid-2']}>
+          {g.list.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} headingLevel="h3" /></div>)}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <section class="section section--tight">
+    <div class="container">
+      <CtaBand title={t(H.funders.title, lang)} text={t(H.funders.text, lang)}>
+        <a class="btn btn-white btn-lg" href={lp(lang, '/partners/#funders')}>{t(H.funders.cta, lang)} <Icon name="arrow" class="arrow" /></a>
+      </CtaBand>
+    </div>
+  </section>
+</Base>

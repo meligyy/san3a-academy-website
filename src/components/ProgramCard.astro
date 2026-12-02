@@ -28,6 +28,12 @@ const Tag = wide ? 'article' : 'a';
 // the whole card is one link: name it by its title and status (not photo alt + every line of the card)
 const id = uid('pc');
 const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.funded && `${id}-f`].filter(Boolean).join(' ') };
+// v2 card (Safty's direction): "Course · 7 weeks" on top, format chips, and a footer with the price
+const ar = lang === 'ar';
+const durShort = String(c.duration || '').split(/\s[·+]\s/)[0].replace(/^about\s+/i, '').trim();
+const priceRaw = p.funded ? '' : (c.price || '');
+const priceFrom = /^(From|يبدأ من)\s+/.exec(priceRaw);
+const priceVal = priceFrom ? priceRaw.slice(priceFrom[0].length) : priceRaw;
 ---
 <Tag class:list={['pcard', wide && 'pcard--wide']} {...attrs} data-audience={p.audience} data-type={p.type} data-format={p.format} data-cost={p.funded ? 'funded' : 'paid'} data-search={search} data-card>
   <div class="pcard-media">
@@ -39,22 +45,24 @@ const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.fu
   </div>
   <div class="pcard-bar" data-audience={p.audience}></div>
   <div class="pcard-body">
-    <span class="pcard-kicker">{L[`audience_${p.audience}`]} · {L[`type_${p.type}`] || p.type}</span>
+    <span class="pcard-kicker">{L[`type_${p.type}`] || p.type}{durShort && <> · {durShort}</>}</span>
     {wide ? <H><a href={href}>{c.title}</a></H> : <H id={`${id}-t`}>{c.title}</H>}
     <p>{c.short}</p>
     {p.commercial && <LiveBadge slug={p.liveKey || p.slug} lang={lang} />}
-    {(f.start || f.price) && (
-      <div class="pcard-when">
-        {f.start && <span><Icon name="calendar" />{f.start}</span>}
-        {f.price && <span><Icon name="money" />{f.price}</span>}
+    <div class="pcard-chips">
+      {p.format && <span class="chip-s"><Icon name="laptop" />{L[`format_${p.format}`]}</span>}
+      {f.who && <span class="chip-s"><Icon name={p.audience === 'kids' ? 'users' : 'level'} />{f.who}</span>}
+      {f.start && <span class="chip-s"><Icon name="calendar" />{f.start}</span>}
+      {wide && c.location && <span class="chip-s"><Icon name="pin" />{c.location}</span>}
+    </div>
+    {!wide && (
+      <div class="pcard-foot">
+        {p.funded ? <span class="pcard-price pcard-price--funded">{L.cost_funded}</span>
+          : priceVal ? <span class="pcard-price">{priceFrom && <small>{priceFrom[1]} </small>}<b>{priceVal}</b></span>
+          : <span class="pcard-price pcard-price--ask">{ar ? 'اسأل عن السعر' : 'Ask about fees'}</span>}
+        <span class="pcard-go" aria-hidden="true"><Icon name="arrow" class="arrow" /></span>
       </div>
     )}
-    <div class="pcard-meta">
-      {c.duration && <span><Icon name="clock" />{c.duration}</span>}
-      {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}</span>}
-      {f.who && <span><Icon name={p.audience === 'kids' ? 'users' : 'level'} />{f.who}</span>}
-      {wide && c.location && <span><Icon name="pin" />{c.location}</span>}
-    </div>
     {wide && (
       <div class="pcard-actions">
         <a class="btn btn-primary" href={`${href}#apply-form`}>{c.ctaLabel || c.applyTitle || L.apply_now} <Icon name="arrow" class="arrow" /></a>
