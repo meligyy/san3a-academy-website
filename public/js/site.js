@@ -644,12 +644,22 @@
     var topics = Array.prototype.slice.call(blog.querySelectorAll('[data-topic]'));
     var cat = new URLSearchParams(location.search).get('topic') || 'all';
     if (!topics.some(function (b) { return b.dataset.topic === cat; })) cat = 'all';
+    var search = blog.querySelector('[data-blog-search]'), none = blog.querySelector('[data-blog-none]'), term = '';
     function renderBlog() {
-      // "All" shows the featured article on its own; a topic hides it and filters its grid copy with the rest
-      if (feat) feat.hidden = cat !== 'all';
-      posts.forEach(function (p) { p.hidden = cat === 'all' ? p.hasAttribute('data-featured') : p.dataset.cat !== cat; });
+      // "All" shows the featured row on its own; a topic or a search hides it and filters one grid (featured copies included)
+      var looking = term.length > 0;
+      if (feat) feat.hidden = cat !== 'all' || looking;
+      var shown = 0;
+      posts.forEach(function (p) {
+        var inTopic = cat === 'all' ? (looking || !p.hasAttribute('data-featured')) : p.dataset.cat === cat;
+        var hit = !looking || (p.dataset.q || '').indexOf(term) !== -1;
+        p.hidden = !(inTopic && hit);
+        if (!p.hidden) shown++;
+      });
+      if (none) none.hidden = shown > 0;
       topics.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.topic === cat)); });
     }
+    if (search) search.addEventListener('input', function () { term = search.value.trim().toLowerCase(); renderBlog(); });
     // phones show the topics as one swipeable row: bring a topic chosen by link (?topic=) into view
     var picked = cat !== 'all' && topics.filter(function (b) { return b.dataset.topic === cat; })[0];
     if (picked && picked.parentNode.scrollWidth > picked.parentNode.clientWidth) picked.scrollIntoView({ block: 'nearest', inline: 'center' });
@@ -877,19 +887,33 @@
     var warm = function () { loadTallyJs(); };
     a.addEventListener('pointerenter', warm, { once: true });
     a.addEventListener('focus', warm, { once: true });
-    if ('IntersectionObserver' in window) {
+    a.addEventListener('touchstart', warm, { once: true, passive: true });
+    // data-tally-lazy (the announcement bar, on every page): load Tally's script only when someone reaches for the link
+    if (!a.hasAttribute('data-tally-lazy') && 'IntersectionObserver' in window) {
       var tio = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { warm(); tio.disconnect(); } }, { rootMargin: '300px 0px' });
       tio.observe(a);
     }
-    a.addEventListener('click', function (e) {
-      if (!window.Tally || typeof window.Tally.openPopup !== 'function') return; // falls back to the new-tab link
-      e.preventDefault();
+    var ready = function () { return window.Tally && typeof window.Tally.openPopup === 'function'; };
+    var open = function () {
       var q = new URLSearchParams(location.search), hf = { lang: d.documentElement.lang || 'en', source: a.getAttribute('data-source') || 'site', originPage: location.pathname };
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hf[k] = q.get(k); });
       window.Tally.openPopup(fid, {
         layout: 'modal', width: 680, overlay: true, hiddenFields: hf,
         onClose: function () { try { a.focus({ preventScroll: true }); } catch (err) {} },
       });
+    };
+    a.addEventListener('click', function (e) {
+      if (ready()) { e.preventDefault(); open(); return; }
+      if (tallyState === 'error') return; // Tally can't load: the link opens the form in a new tab
+      // clicked before the script arrived: wait for it (up to 6 s) and open the popup, instead of leaving the page
+      e.preventDefault();
+      loadTallyJs();
+      var t0 = Date.now();
+      (function wait() {
+        if (ready()) { open(); return; }
+        if (tallyState === 'error' || Date.now() - t0 > 6000) { window.open(a.href, '_blank', 'noopener'); return; }
+        setTimeout(wait, 80);
+      })();
     });
   });
 

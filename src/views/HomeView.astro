@@ -14,6 +14,7 @@ import StoryCard from '../components/StoryCard.astro';
 import { lp, t, pctOf, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { AUDIENCES, featuredPrograms, programsFor, posts, news, stories } from '../lib/content.js';
+import { site } from '../data/site.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
 
@@ -22,6 +23,9 @@ const { lang } = Astro.props;
 const L = s(lang);
 const H = home;
 const ar = lang === 'ar';
+// the virtual-learning waitlist form (Tally): the hero's "Virtual · Coming soon" chip opens it as a popup (site.js)
+const virtualForm = site.tally.virtual?.[lang] || site.tally.virtual?.en;
+const virtualHref = (src) => `https://tally.so/r/${virtualForm}?lang=${lang}&source=virtual_${src}`;
 // Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
 const featured = (() => {
   const pool = featuredPrograms();
@@ -87,6 +91,15 @@ const zoomSizes = (z) => `(max-width: 680px) ${Math.round(100 * z)}vw, (max-widt
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
           <a class="btn btn-outline btn-lg" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
         </div>
+        {H.hero.status && (
+          <ul class="hero-status" aria-label={ar ? 'إزاي تتعلّم معانا' : 'How you can learn'}>
+            {H.hero.status.map((x) => x.state === 'soon' && virtualForm ? (
+              <li data-state={x.state}><a href={virtualHref('hero')} target="_blank" rel="noopener" data-tally-popup={virtualForm} data-source="virtual_hero" data-track="virtual_notify"><span class="dot" aria-hidden="true"></span>{t(x.label, lang)}<span class="sep" aria-hidden="true">·</span><b>{t(x.value, lang)}</b><span class="notify">{ar ? 'بلّغني' : 'Get notified'} <Icon name="arrow" class="arrow" /></span></a></li>
+            ) : (
+              <li data-state={x.state}><span class="dot" aria-hidden="true"></span>{t(x.label, lang)}<span class="sep" aria-hidden="true">·</span><b>{t(x.value, lang)}</b></li>
+            ))}
+          </ul>
+        )}
         <div class="hero-live"><LiveTicker lang={lang} /></div>
       </div>
       <div class="hero-media">

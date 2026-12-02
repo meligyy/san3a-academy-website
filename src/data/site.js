@@ -66,6 +66,7 @@ export const site = {
     eduMakers: '7XqaE2',      // EduMakers diploma application (teachers)
     studios: 'WObLzk',        // Learning Studios (kids, parents register)
     partner: { en: '9NQPkQ', ar: 'BE7qyQ' }, // Partner enquiry (organisations): opens as a popup from /partners/#enquire
+    virtual: { en: 'bZxLd2', ar: 'zEDZY8' }, // Virtual learning waitlist ("Get notified" in the announcement bar and hero), one form per language
     newsletter: { en: 'OQGVe7', ar: 'peOZXb' }, // Newsletter sign-up (footer), one form per language; the footer email pre-fills it via the `email` hidden field
   },
 
