@@ -24,6 +24,9 @@ const [qo, qc] = lang === 'ar' ? ['«', '»'] : ['“', '”'];
 const initials = lang === 'ar'
   ? String(name).replace(/^(أ|د|م)\.\s*/, '').trim().charAt(0)
   : String(name).replace(/^(Ms|Mr|Dr)\.?\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
+// the full story on /stories/: three short steps (where it started, what changed, today), built on their own words
+const journey = !compact && x.journey ? (x.journey[lang] || x.journey.en || []) : [];
+const SJ = lang === 'ar' ? ['البداية', 'اللي اتغيّر', 'النهارده'] : ['Where it started', 'What changed', 'Today'];
 const sizes = featured ? '(max-width: 860px) 100vw, 640px' : compact ? '(max-width: 640px) 84vw, (max-width: 1000px) 50vw, 380px' : '(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 380px';
 ---
 <article id={compact ? undefined : x.slug} class:list={['story', featured && 'story--featured', !x.image && 'story--quote', compact && 'story--compact', short && 'story--pull', 'reveal']} data-audience={pathOf(x.audience)} data-program={x.program || ''}>
@@ -43,6 +46,14 @@ const sizes = featured ? '(max-width: 860px) 100vw, 640px' : compact ? '(max-wid
       <H class="story-name">{name}</H>
       <p class="story-role">{t(x.role, lang)}</p>
     </footer>
+    {journey.length > 0 && (
+      <details class="story-journey" data-story-journey>
+        <summary>{lang === 'ar' ? 'اقرأ القصة كاملة' : 'Read the full story'}<span class="sr-only">: {name}</span><Icon name="chevron" /></summary>
+        <ol class="sj">
+          {journey.map((para, i) => <li><span class="sj-k">{SJ[i] || ''}</span><p>{para}</p></li>)}
+        </ol>
+      </details>
+    )}
     {compact ? (
       <div class="story-links">
         {pr && <a class="link-arrow story-link" href={lp(lang, `/programs/${pr.slug}/`)}>{progTitle} <Icon name="arrow" class="arrow" /></a>}
@@ -51,3 +62,22 @@ const sizes = featured ? '(max-width: 860px) 100vw, 640px' : compact ? '(max-wid
     ) : pr && <a class="link-arrow story-link" href={lp(lang, `/programs/${pr.slug}/`)}>{progTitle} <Icon name="arrow" class="arrow" /></a>}
   </div>
 </article>
+
+<style>
+  /* the full story: a quiet "Read the full story" toggle, then three steps on a thin red thread */
+  .story-journey { margin-top: 4px; border-top: 1px solid var(--line-2); padding-top: 10px; }
+  .story-journey summary { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; list-style: none; cursor: pointer; font-weight: 700; color: var(--red); }
+  .story-journey summary::-webkit-details-marker { display: none; }
+  .story-journey summary :global(svg) { width: 16px; height: 16px; transition: transform .2s; }
+  .story-journey[open] summary :global(svg) { transform: rotate(180deg); }
+  .story-journey summary:hover { color: var(--red-hover, #B51E25); }
+  .sj { list-style: none; margin: 6px 0 4px; padding: 0; display: grid; gap: 14px; }
+  .sj li { position: relative; padding-inline-start: 22px; }
+  .sj li::before { content: ""; position: absolute; top: .45em; inset-inline-start: 2px; width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 2px solid var(--red); }
+  .sj li:not(:last-child)::after { content: ""; position: absolute; top: calc(.45em + 14px); bottom: -12px; inset-inline-start: 7px; border-inline-start: 2px solid var(--line); }
+  .sj li:last-child::before { background: var(--red); }
+  .sj-k { display: block; font-size: var(--fs-label, .78rem); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+  :global(html[lang="ar"]) .sj-k { letter-spacing: 0; text-transform: none; font-size: .9rem; }
+  .sj p { margin: 4px 0 0; font-size: .98rem; line-height: 1.6; color: var(--ink-2); }
+  :global(html[lang="ar"]) .sj p { line-height: 1.85; }
+</style>

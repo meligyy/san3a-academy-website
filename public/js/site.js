@@ -394,6 +394,16 @@
     }
   }
 
+  // ---- /stories/#name: the home page's "Full story" link opens that person's full story ----
+  var openStory = function () {
+    var id = ''; try { id = decodeURIComponent((location.hash || '').slice(1)); } catch (e) { return; }
+    var card = id && d.getElementById(id);
+    var det = card && card.querySelector('[data-story-journey]');
+    if (det) det.open = true;
+  };
+  openStory();
+  window.addEventListener('hashchange', openStory);
+
   // ---- stories filter (by program) ----
   var storyGrid = d.querySelector('[data-stories]');
   if (storyGrid) {
