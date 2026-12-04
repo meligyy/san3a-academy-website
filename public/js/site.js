@@ -149,12 +149,17 @@
         m.hoverT = setTimeout(function () { setMenu(m, false); }, 260);
       });
     }
+    // remember what pressed the trigger: iPad Safari's click event doesn't say (no pointerType), and a tap
+    // there must open the menu, never jump to the page (tablets have no hover to open it)
+    m.btn.addEventListener('pointerdown', function (e) { m.pressedBy = e.pointerType || ''; });
+    m.btn.addEventListener('touchstart', function () { m.pressedBy = 'touch'; }, { passive: true });
     m.btn.addEventListener('click', function (e) {
       e.stopPropagation();
-      // a mouse click on the trigger goes to its page (Programs, Blog, About); touch and keyboard still
-      // toggle the menu, whose panel has the same page as its "view all" link
+      // a mouse click on the trigger goes to its page (Programs, About); touch, pen and keyboard toggle the
+      // menu, whose panel has the same page as its "view all" link
       var href = m.btn.getAttribute('data-href');
-      if (href && e.detail > 0 && e.pointerType !== 'touch' && e.pointerType !== 'pen') { window.location.href = href; return; }
+      var by = m.pressedBy || e.pointerType || ''; m.pressedBy = '';
+      if (href && canHover && e.detail > 0 && by === 'mouse') { window.location.href = href; return; }
       var open = !m.panel.classList.contains('is-open');
       menus.forEach(function (o) { if (o !== m) setMenu(o, false); });
       setMenu(m, open);
