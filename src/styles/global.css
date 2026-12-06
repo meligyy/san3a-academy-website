@@ -1925,6 +1925,11 @@ html[lang="ar"] .ts-q p { font-size: clamp(1.05rem, 1.4vw, 1.25rem); line-height
 @media (max-width: 1000px) { .ts-track { --ts-col: 78%; } }
 @media (max-width: 640px) { .ts-track { --ts-gap: 12px; --ts-col: 88%; } .ts-card { padding: 22px 22px 24px; } .ts-av { width: 52px; height: 52px; } .ts-mark { width: 40px; height: 29px; } }
 @media (prefers-reduced-motion: reduce) { .ts-pause { display: none; } }
+/* No pause button on view (owner, 2026-12): hovering or using the arrows, tabs or a swipe already holds or stops the
+   sliding. Like the hero's, it appears only when reached with the Tab key, beside the arrows (WCAG 2.2.2). */
+.ts-ctrl { position: relative; }
+.ts-pause:not(:focus-visible) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ts-pause:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; } /* takes its own place beside the arrows, never over a neighbour */
 
 /* Payment methods (footer and the sign-in page): white tiles with each brand's own mark */
 .pay { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }

@@ -248,8 +248,10 @@
     d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
 
-  // ---- home stories: a sliding row of cards. Arrows step one card (wrapping at the ends); it also slides on its own
-  // every 5 s while on screen, except on hover, keyboard focus or a touch, after the Pause button, or with reduced motion ----
+  // ---- sliding rows (home stories, How we teach): arrows step one card (wrapping at the ends); it also slides on its
+  // own while on screen. A mouse resting on it or keyboard focus inside it holds it; using the arrows, the tabs or a
+  // swipe hands control to the visitor and stops it for good; reduced motion never starts it. The pause button is
+  // hidden from view (owner, 2026-12) and shows only when reached with the Tab key (WCAG 2.2.2). ----
   d.querySelectorAll('[data-rail]').forEach(function (track) {
     var name = track.getAttribute('data-rail');
     var ctrl = d.querySelector('[data-rail-ctrl="' + name + '"]');
@@ -273,6 +275,17 @@
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var paused = reduce, held = false, seen = false, timer = null;
     var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !held && seen && !d.hidden) go(1); }, ms); };
+    var pb = ctrl ? ctrl.querySelector('[data-rail-pause]') : null;
+    var setPaused = function (on) {
+      paused = on;
+      if (pb) {
+        var ar = d.documentElement.lang === 'ar';
+        pb.setAttribute('aria-pressed', on ? 'true' : 'false');
+        pb.setAttribute('aria-label', on ? (ar ? 'تشغيل الحركة' : 'Play sliding') : (ar ? 'إيقاف الحركة' : 'Pause sliding'));
+      }
+      restart();
+    };
+    var takeOver = function () { if (!paused) setPaused(true); };
     // numbered tabs (optional): jump to a card; the tab of the card in view is marked as current
     var goTo = function (i) {
       var f = track.children[0], c = track.children[i];
@@ -286,28 +299,22 @@
       var i = max() - pos() <= 4 ? track.children.length - 1 : Math.round(pos() / step());
       tabs.forEach(function (b, k) { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
     };
-    tabs.forEach(function (b) { b.addEventListener('click', function () { goTo(+b.getAttribute('data-rail-go')); restart(); }); });
+    tabs.forEach(function (b) { b.addEventListener('click', function () { goTo(+b.getAttribute('data-rail-go')); takeOver(); }); });
     track.addEventListener('scroll', function () { clearTimeout(markT); markT = setTimeout(mark, 80); }, { passive: true });
     if (ctrl) {
       ctrl.querySelectorAll('[data-rail-nav]').forEach(function (b) {
-        b.addEventListener('click', function () { go(+b.getAttribute('data-rail-nav')); restart(); });
+        b.addEventListener('click', function () { go(+b.getAttribute('data-rail-nav')); takeOver(); });
       });
-      var pb = ctrl.querySelector('[data-rail-pause]');
-      if (pb) pb.addEventListener('click', function () {
-        paused = !paused; pb.setAttribute('aria-pressed', paused ? 'true' : 'false');
-        var ar = d.documentElement.lang === 'ar';
-        pb.setAttribute('aria-label', paused ? (ar ? 'تشغيل الحركة' : 'Play sliding') : (ar ? 'إيقاف الحركة' : 'Pause sliding'));
-        restart();
-      });
+      if (pb) pb.addEventListener('click', function () { setPaused(!paused); });
     }
     var box = track.closest('section') || track;
-    // a mouse resting on the section holds it; a tap doesn't (touch has no "leave"), it only restarts the 5 s wait
+    // a mouse resting on the section holds it (touch has no "leave", so a tap doesn't); a swipe on the row stops it
     box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') held = true; });
     box.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') held = false; });
     box.addEventListener('focusin', function () { held = true; });
     box.addEventListener('focusout', function () { held = false; });
-    track.addEventListener('pointerdown', restart, { passive: true });
-    track.addEventListener('touchstart', restart, { passive: true });
+    track.addEventListener('pointerdown', takeOver, { passive: true });
+    track.addEventListener('touchstart', takeOver, { passive: true });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: 0.5 }).observe(track);
     else seen = true;
     window.addEventListener('resize', update);
