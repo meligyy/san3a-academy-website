@@ -10,7 +10,6 @@ import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
-import StoryCard from '../components/StoryCard.astro';
 import { lp, t, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { navTitle, programMeta } from '../lib/nav.js';
@@ -30,19 +29,13 @@ const ar = lang === 'ar';
 const featured = featuredPrograms().filter((p) => p.status !== 'closed' && p.audience !== 'educators').slice(0, 3);
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 1);
-// Home stories: three programs, not three of the same (owner's request). The picks in home.json; a story
-// without its own portrait shows a photo from its program instead (home.json `image`, never a stranger's face).
-// Topped up, when a pick is missing, with other stories that have a photo, from programs not shown yet.
-const homeStories = (() => {
-  const withPhoto = (x, e) => (x.image ? x : e && e.image ? { ...x, image: e.image, imageFocus: e.focus, imageAlt: { en: altFor(e.image, 'en'), ar: altFor(e.image, 'ar') } } : null);
-  const out = (H.proof.stories || [])
-    .map((e) => { const x = stories.find((st) => st.slug === e.slug); const y = x && withPhoto(x, e); return y ? { x: y, pull: e.pull } : null; })
-    .filter(Boolean);
-  const pool = stories.filter((x) => x.image && (x.quote || x.story));
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x.slug === x.slug || o.x.program === x.program)) out.push({ x }); }
-  for (const x of pool) { if (out.length < 3 && !out.some((o) => o.x.slug === x.slug)) out.push({ x }); }
-  return out.slice(0, 3);
-})();
+// Home stories: a small sliding row of graduates (owner's request, 2026-12): their own portrait in a circle,
+// one short line from their own words (`pull` in home.json) and a short role; "Full story" opens it on /stories/.
+// Only published stories with their own photo show, so no one else's face sits next to a named quote.
+const [qo, qc] = lang === 'ar' ? ['«', '»'] : ['“', '”'];
+const homeStories = (H.proof.stories || [])
+  .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x && x.image ? { x, pull: t(e.pull, lang) || t(x.quoteShort || x.quote, lang), role: t(e.role || x.role, lang) } : null; })
+  .filter(Boolean);
 // Find your pathway: each stop is a program (name, type and length, price) or an organisations offer;
 // a closed program drops out of its pathway, and a pathway left with fewer than two stops is not offered
 const PW = H.pathway;
@@ -214,7 +207,16 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <span class="eyebrow"><span class="diamond"></span>{t(H.proof.eyebrow, lang)}</span>
         <h2 class="h-xl">{t(H.proof.title, lang)}</h2>
       </div>
-        <a class="link-arrow" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
+        <div class="ts-head">
+          <a class="link-arrow" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
+          {homeStories.length > 1 && (
+            <div class="ts-ctrl" data-rail-ctrl="ts">
+              <button class="ts-btn ts-prev" type="button" data-rail-nav="-1" aria-controls="ts-track" aria-label={ar ? 'القصة اللي قبلها' : 'Previous story'}><Icon name="arrow" class="arrow" /></button>
+              <button class="ts-btn ts-next" type="button" data-rail-nav="1" aria-controls="ts-track" aria-label={ar ? 'القصة اللي بعدها' : 'Next story'}><Icon name="arrow" class="arrow" /></button>
+              <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause sliding'}><span aria-hidden="true"></span></button>
+            </div>
+          )}
+        </div>
       </div>
       <ul class="home-outcomes">
         {H.proof.stats.map((st, k) => (
@@ -224,7 +226,20 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
           </li>
         ))}
       </ul>
-      <div class="stories-grid stories-grid--home home-rail">{homeStories.map((o) => <StoryCard story={o.x} lang={lang} pull={o.pull} compact />)}</div>
+      <ul class="ts-track" id="ts-track" data-rail="ts" aria-label={t(H.proof.title, lang)}>
+        {homeStories.map((o) => (
+          <li class="ts-card">
+            <figure>
+              <figcaption class="ts-who">
+                <Img class="ts-av" src={o.x.image} alt="" sizes="64px" loading="lazy" decoding="async" width="64" height="64" style={o.x.imageFocus ? `object-position:${o.x.imageFocus}` : undefined} />
+                <span><strong>{t(o.x.name, lang)}</strong><span class="ts-role">{o.role}</span></span>
+              </figcaption>
+              <blockquote class="ts-q">{qo}{o.pull}{qc}</blockquote>
+            </figure>
+            <a class="ts-more" href={lp(lang, `/stories/#${o.x.slug}`)}>{L.full_story}<span class="sr-only">: {t(o.x.name, lang)}</span> <Icon name="arrow" class="arrow" /></a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 

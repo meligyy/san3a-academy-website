@@ -248,6 +248,53 @@
     d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  // ---- home stories: a sliding row of cards. Arrows step one card (wrapping at the ends); it also slides on its own
+  // every 5 s while on screen, except on hover, keyboard focus or a touch, after the Pause button, or with reduced motion ----
+  d.querySelectorAll('[data-rail]').forEach(function (track) {
+    var ctrl = d.querySelector('[data-rail-ctrl="' + track.getAttribute('data-rail') + '"]');
+    var rtl = getComputedStyle(track).direction === 'rtl';
+    var max = function () { return track.scrollWidth - track.clientWidth; };
+    var pos = function () { return Math.abs(track.scrollLeft); }; // RTL scrollLeft runs negative
+    var step = function () {
+      var c = track.firstElementChild; if (!c) return track.clientWidth;
+      return c.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 0);
+    };
+    var go = function (dir) {
+      var m = max(), x = pos();
+      if (m <= 2) return;
+      if (dir > 0 && x >= m - 4) track.scrollTo({ left: 0, behavior: 'smooth' });
+      else if (dir < 0 && x <= 4) track.scrollTo({ left: rtl ? -m : m, behavior: 'smooth' });
+      else track.scrollBy({ left: (rtl ? -1 : 1) * dir * step(), behavior: 'smooth' });
+    };
+    var update = function () { if (ctrl) ctrl.classList.toggle('is-static', max() <= 2); };
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var paused = reduce, held = false, seen = false, timer = null;
+    var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !held && seen && !d.hidden) go(1); }, 5000); };
+    if (ctrl) {
+      ctrl.querySelectorAll('[data-rail-nav]').forEach(function (b) {
+        b.addEventListener('click', function () { go(+b.getAttribute('data-rail-nav')); restart(); });
+      });
+      var pb = ctrl.querySelector('[data-rail-pause]');
+      if (pb) pb.addEventListener('click', function () {
+        paused = !paused; pb.setAttribute('aria-pressed', paused ? 'true' : 'false');
+        var ar = d.documentElement.lang === 'ar';
+        pb.setAttribute('aria-label', paused ? (ar ? 'تشغيل الحركة' : 'Play sliding') : (ar ? 'إيقاف الحركة' : 'Pause sliding'));
+        restart();
+      });
+    }
+    var box = track.closest('section') || track;
+    box.addEventListener('mouseenter', function () { held = true; });
+    box.addEventListener('mouseleave', function () { held = false; });
+    box.addEventListener('focusin', function () { held = true; });
+    box.addEventListener('focusout', function () { held = false; });
+    track.addEventListener('pointerdown', restart, { passive: true });
+    track.addEventListener('touchstart', restart, { passive: true });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: 0.5 }).observe(track);
+    else seen = true;
+    window.addEventListener('resize', update);
+    update(); restart();
+  });
+
   // ---- home: Find your pathway, the "I'm a…" row: one line that scrolls sideways when it doesn't fit ----
   d.querySelectorAll('[data-pw-scroll]').forEach(function (box) {
     var row = box.querySelector('.pw-chips');

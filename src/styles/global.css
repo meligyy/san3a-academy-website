@@ -1883,3 +1883,38 @@ html[lang="ar"] .home-stories .story-text { line-height: 1.8; }
 html[lang="ar"] .flag-badge { letter-spacing: 0; text-transform: none; font-size: .74rem; }
 .badge.badge--flagship { display: inline-flex; align-items: center; gap: 6px; background: var(--red); border-color: var(--red); color: #fff; }
 .badge.badge--flagship svg { width: 15px; height: 15px; }
+
+/* Home stories: a small sliding row, one graduate per card: round portrait, name, short role, one line of
+   their own words, "Full story". Three cards on desktop, two on tablets, one and a peek on phones. */
+.ts-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.ts-ctrl { display: flex; gap: 8px; }
+.ts-btn { width: 40px; height: 40px; display: grid; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--ink); cursor: pointer; transition: color .2s, border-color .2s; }
+.ts-btn:hover { color: var(--red); border-color: var(--red); }
+.ts-btn svg { width: 18px; height: 18px; }
+.ts-prev .arrow, html[dir="rtl"] .ts-next .arrow { transform: scaleX(-1); }
+html[dir="rtl"] .ts-prev .arrow { transform: none; }
+.ts-pause span { position: relative; width: 10px; height: 12px; border-inline: 3px solid currentColor; box-sizing: border-box; }
+.ts-pause[aria-pressed="true"] span { width: 0; height: 0; border: 0; border-block: 6px solid transparent; border-inline-start: 10px solid currentColor; margin-inline-start: 3px; }
+html[dir="rtl"] .ts-pause[aria-pressed="true"] span { border-inline-start: 0; border-inline-end: 10px solid currentColor; margin-inline: 0 3px; }
+.ts-ctrl.is-static { display: none; }
+/* contain: paint keeps the sideways row from breaking scroll-into-view of the page on phones (Chrome) */
+.ts-track { contain: paint; --ts-gap: 18px; --ts-col: calc((100% - 2 * var(--ts-gap)) / 3); list-style: none; margin: 0; padding: 4px 2px 12px; display: flex; gap: var(--ts-gap); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 2px; overscroll-behavior-x: contain; scrollbar-width: none; }
+.ts-track::-webkit-scrollbar { display: none; }
+.ts-card { flex: 0 0 var(--ts-col); scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 20px 22px 18px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 18px rgba(36,13,24,.05); }
+.ts-card figure { margin: 0; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.ts-who { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.ts-av { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--paper-2); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--red); margin: 5px; margin-inline-end: 0; }
+.ts-who > span { min-width: 0; }
+.ts-who strong { display: block; font-weight: 700; font-size: 1.02rem; line-height: 1.3; color: var(--ink); }
+.ts-role { display: block; font-size: .88rem; line-height: 1.4; color: var(--ink-3); }
+.ts-q { margin: 0; flex: 1; font-size: 1rem; line-height: 1.6; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+html[lang="ar"] .ts-q { line-height: 1.8; }
+.ts-more { align-self: flex-start; display: inline-flex; align-items: center; gap: .4em; min-height: 32px; font-weight: 700; font-size: .94rem; color: var(--red); text-decoration: none; }
+.ts-more:hover { color: var(--red-dark, #A5161C); }
+.ts-more .arrow { width: 16px; height: 16px; transition: transform .2s; }
+.ts-more:hover .arrow { transform: translateX(3px); }
+html[dir="rtl"] .ts-more .arrow { transform: scaleX(-1); }
+html[dir="rtl"] .ts-more:hover .arrow { transform: scaleX(-1) translateX(3px); }
+@media (max-width: 1000px) { .ts-track { --ts-col: calc((100% - var(--ts-gap)) / 2); } }
+@media (max-width: 640px) { .ts-track { --ts-gap: 12px; --ts-col: 84%; } .ts-card { padding: 18px 18px 14px; } .ts-av { width: 56px; height: 56px; } }
+@media (prefers-reduced-motion: reduce) { .ts-pause { display: none; } }

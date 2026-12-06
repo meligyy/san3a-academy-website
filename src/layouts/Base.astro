@@ -147,7 +147,7 @@ const liveConfig = {
     {/* announcement: virtual learning is coming (owner's news); "Get notified" opens the virtual-learning waitlist form as a popup */}
     <div class="announce">
       <div class="container announce-inner">
-        <span class="announce-k">{lang === 'ar' ? 'جديد' : 'New'}</span>
+        <span class="announce-k">{lang === 'ar' ? 'قريبًا' : 'Coming soon'}</span>
         <span class="announce-t"><span class="announce-long">{L.announce_virtual}</span><span class="announce-short">{L.announce_short}</span></span>
         <a class="announce-a" href={virtualHref('announce')} target="_blank" rel="noopener" data-tally-popup={virtualForm} data-tally-lazy data-source="virtual_announce" data-track="virtual_notify">{L.announce_cta}<span class="sr-only">: {L.announce_virtual}</span> <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></a>
       </div>
