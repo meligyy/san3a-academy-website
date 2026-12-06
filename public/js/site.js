@@ -272,19 +272,19 @@
       else track.scrollBy({ left: (rtl ? -1 : 1) * dir * step(), behavior: 'smooth' });
     };
     var update = function () { if (ctrl) ctrl.classList.toggle('is-static', max() <= 2); };
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var paused = reduce, held = false, seen = false, timer = null;
-    var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !held && seen && !d.hidden) go(1); }, ms); };
+    var rm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var paused = !!(rm && rm.matches), hover = false, focusIn = false, seen = false, timer = null;
+    var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !hover && !focusIn && seen && !d.hidden) go(1); }, ms); };
     var pb = ctrl ? ctrl.querySelector('[data-rail-pause]') : null;
+    // a toggle button: its label stays "Pause sliding" and aria-pressed says whether it is paused
     var setPaused = function (on) {
       paused = on;
-      if (pb) {
-        var ar = d.documentElement.lang === 'ar';
-        pb.setAttribute('aria-pressed', on ? 'true' : 'false');
-        pb.setAttribute('aria-label', on ? (ar ? 'تشغيل الحركة' : 'Play sliding') : (ar ? 'إيقاف الحركة' : 'Pause sliding'));
-      }
+      if (pb) pb.setAttribute('aria-pressed', on ? 'true' : 'false');
       restart();
     };
+    if (paused && pb) pb.setAttribute('aria-pressed', 'true');
+    // reduced motion switched on while the page is open stops the row too
+    if (rm) { var onRm = function (e) { if (e.matches) setPaused(true); }; if (rm.addEventListener) rm.addEventListener('change', onRm); else if (rm.addListener) rm.addListener(onRm); }
     var takeOver = function () { if (!paused) setPaused(true); };
     // numbered tabs (optional): jump to a card; the tab of the card in view is marked as current
     var goTo = function (i) {
@@ -309,10 +309,10 @@
     }
     var box = track.closest('section') || track;
     // a mouse resting on the section holds it (touch has no "leave", so a tap doesn't); a swipe on the row stops it
-    box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') held = true; });
-    box.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') held = false; });
-    box.addEventListener('focusin', function () { held = true; });
-    box.addEventListener('focusout', function () { held = false; });
+    box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+    box.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hover = false; });
+    box.addEventListener('focusin', function () { focusIn = true; });
+    box.addEventListener('focusout', function (e) { focusIn = !!(e.relatedTarget && box.contains(e.relatedTarget)); });
     track.addEventListener('pointerdown', takeOver, { passive: true });
     track.addEventListener('touchstart', takeOver, { passive: true });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; }, { threshold: 0.5 }).observe(track);
@@ -454,7 +454,7 @@
       var f = t.querySelector('.fill');
       if (f) f.addEventListener('animationend', function () { if (k === hCur) heroGo(hCur + 1); });
     });
-    var hMedia = hero.querySelector('.hero-media');
+    var hMedia = hero.querySelector('.hero-grid') || hero.querySelector('.hero-media'); // copy and photo: the rotating headline word too
     if (hMedia && window.matchMedia && window.matchMedia('(hover: hover)').matches) {
       hMedia.addEventListener('mouseenter', function () { hero.classList.add('is-hover'); });
       hMedia.addEventListener('mouseleave', function () { hero.classList.remove('is-hover'); });
@@ -862,6 +862,8 @@
   var scrollers = [].filter.call(d.querySelectorAll('.prose .table-scroll, .prose table'), function (el) {
     return !(el.tagName === 'TABLE' && el.parentNode.classList.contains('table-scroll'));
   });
+  var hpM = !reduceMotion && d.querySelector('[data-hp-marquee]');
+  if (hpM) hpM.addEventListener('click', function () { hpM.classList.toggle('is-held'); });
   var hpRow = reduceMotion && d.querySelector('[data-hp-marquee]');
   if (hpRow) scrollers.push(hpRow);
   var fitScrollers = function () {

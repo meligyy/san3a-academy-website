@@ -5,7 +5,6 @@ import Img from '../components/Img.astro';
 import Shapes from '../components/Shapes.astro';
 import PostCard from '../components/PostCard.astro';
 import StoryCard from '../components/StoryCard.astro';
-import LiveBadge from '../components/LiveBadge.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import Faq from '../components/Faq.astro';
 import { url, lp, t, num, statLabel } from '../lib/url.js';
@@ -104,7 +103,6 @@ const articleSchema = {
                 <span class="pp-body">
                   <span class="pcard-kicker">{L[`audience_${pathOf(program.audience)}`]} · {L[`type_${program.type}`]}</span>
                   <span class="pp-title">{pc.title}</span>
-                  {program.commercial && <LiveBadge slug={program.liveKey || program.slug} lang={lang} />}
                 </span>
                 <Icon name="arrow" class="arrow pp-arrow" />
               </a>
@@ -155,7 +153,6 @@ const articleSchema = {
               <span class="pcard-kicker">{L[`audience_${pathOf(program.audience)}`]} · {L[`type_${program.type}`]}</span>
               <h2 class="h-sm" style="margin:6px 0">{pc.title}</h2>
               <p class="muted" style="font-size:.95rem">{pc.short}</p>
-              {program.commercial && <LiveBadge slug={program.liveKey || program.slug} lang={lang} />}
               <a class="btn btn-primary mt-2" style="width:100%" href={programHref}>{L.see_program} <Icon name="arrow" class="arrow" /></a>
             </div>
           </div>

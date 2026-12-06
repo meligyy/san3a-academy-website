@@ -591,8 +591,9 @@ html[dir="rtl"] .hero-tab .fill { transform-origin: right center; }
 .hero-pause[aria-pressed="true"] span { width: 0; height: 0; margin-left: 3px; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 10px solid currentColor; border-right: 0; }
 /* Hidden from view: tapping a tab, hovering the photo or tabbing into the hero already pause the
    rotation. It stays for keyboard and screen-reader users and shows up only when it has keyboard focus. */
-.hero-pause:not(:focus-visible) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.hero-pause:focus-visible { position: absolute; inset-inline-end: 0; top: 50%; translate: 0 -50%; background: #fff; }
+.hero-pause { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* with keyboard focus it takes its own place after the tabs (they make room), never over a tab */
+.hero-pause:focus-visible { position: relative; width: 44px; height: 44px; margin: 0; border: 1px solid var(--line); overflow: visible; clip-path: none; background: #fff; }
 
 /* brand stripes sweep in along the bottom edge */
 .hero-stripes { position: absolute; left: 0; right: 0; bottom: 0; height: 10px; display: flex; }
@@ -638,7 +639,7 @@ html[dir="rtl"] .hero-tab .fill { transform-origin: right center; }
   .hero-org::after { content: ""; position: absolute; inset: -5px -4px; } /* 44px tap area, no visual change */
   .hero-org .ho-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* still read aloud */
   .hero-slides:has(.hero-org):has(.hero-slide.is-on[data-shapes="right"]) .shape-cluster { top: 52px; }
-  .hero-pause { width: 40px; height: 40px; }
+  .hero-pause:focus-visible { width: 40px; height: 40px; }
   .hero .live-ticker { font-size: .92rem; gap: 4px 10px; }
   /* phones: tighter rhythm so photo + copy + partner bar share one screen */
   .hero-grid { gap: 12px; padding-block: clamp(8px, 1.6svh, 16px) clamp(8px, 1.4svh, 16px); }
@@ -1427,8 +1428,10 @@ html[dir="rtl"] .hp-label .arrow { transform: scaleX(-1); }
 .hp-marquee { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .hp-track { display: flex; align-items: center; width: max-content; margin: 0; padding: 0; list-style: none; animation: hpScroll 48s linear infinite; }
 html[dir="rtl"] .hp-track { animation-name: hpScrollRtl; }
-.hero-partners:hover .hp-track, .hp-track:focus-within { animation-play-state: paused; }
-.hero.is-paused .hp-track { animation-play-state: paused; }
+/* a resting mouse holds the logos; on touch screens a tap does (site.js), since a tap's :hover sticks around */
+@media (hover: hover) { .hero-partners:hover .hp-track { animation-play-state: paused; } }
+.hp-track:focus-within { animation-play-state: paused; }
+.hero.is-paused .hp-track, .hp-marquee.is-held .hp-track { animation-play-state: paused; } /* .is-held: tapped (site.js) */
 @keyframes hpScroll { to { transform: translateX(-50%); } }
 @keyframes hpScrollRtl { to { transform: translateX(50%); } }
 .hp-item { flex: none; display: flex; align-items: center; min-height: 44px; padding-inline-end: 56px; }
@@ -1928,8 +1931,8 @@ html[lang="ar"] .ts-q p { font-size: clamp(1.05rem, 1.4vw, 1.25rem); line-height
 /* No pause button on view (owner, 2026-12): hovering or using the arrows, tabs or a swipe already holds or stops the
    sliding. Like the hero's, it appears only when reached with the Tab key, beside the arrows (WCAG 2.2.2). */
 .ts-ctrl { position: relative; }
-.ts-pause:not(:focus-visible) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.ts-pause:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; } /* takes its own place beside the arrows, never over a neighbour */
+.ts-btn.ts-pause { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ts-btn.ts-pause:focus-visible { position: static; width: 40px; height: 40px; margin: 0; border: 1px solid var(--line); overflow: visible; clip-path: none; outline: 2px solid var(--red); outline-offset: 2px; } /* its own place beside the arrows, never over a neighbour */
 
 /* Payment methods (footer and the sign-in page): white tiles with each brand's own mark */
 .pay { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }

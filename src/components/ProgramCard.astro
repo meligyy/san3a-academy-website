@@ -6,7 +6,6 @@ import { pathOf, stageOf } from '../lib/content.js';
 // the facts with an apply button, for an audience page that has only one program.
 import Icon from './Icon.astro';
 import Img from './Img.astro';
-import LiveBadge from './LiveBadge.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { searchIndex, cardFacts } from '../lib/catalog.js';
@@ -43,7 +42,6 @@ const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.fu
     <span class="pcard-kicker">{L[`audience_${pathOf(p.audience)}`]} · {L[`type_${p.type}`] || p.type}</span>
     {wide ? <H><a href={href}>{c.title}</a></H> : <H id={`${id}-t`}>{c.title}</H>}
     <p>{c.short}</p>
-    {p.commercial && <LiveBadge slug={p.liveKey || p.slug} lang={lang} />}
     {(f.start || f.price) && (
       <div class="pcard-when">
         {f.start && <span><Icon name="calendar" />{f.start}</span>}

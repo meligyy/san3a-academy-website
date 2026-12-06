@@ -5,7 +5,6 @@ import Img from '../components/Img.astro';
 import HeroBg from '../components/HeroBg.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import ProgramCard from '../components/ProgramCard.astro';
-import LiveBadge from '../components/LiveBadge.astro';
 import Faq from '../components/Faq.astro';
 import Lockup from '../components/Lockup.astro';
 import CtaBand from '../components/CtaBand.astro';
@@ -44,7 +43,6 @@ const allHref = lp(lang, list.length > 2 ? `/programs/?audience=${audience}` : '
       <p class="lead">{c.lead}</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="#programs">{c.cta || L.explore_programs} <Icon name="arrow" class="arrow" /></a>
-        {A.liveKey && <span class="live-strip on-dark" style="padding:10px 14px" data-live-wrap hidden={!liveShown}><LiveBadge slug={A.liveKey} lang={lang} /></span>}
       </div>
     </div>
     <div style="position:absolute;bottom:0;left:0;right:0;height:8px;background:var(--accent);z-index:1"></div>
