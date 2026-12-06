@@ -230,13 +230,13 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         {homeStories.map((o) => (
           <li class="ts-card">
             <figure>
+              <svg class="ts-mark" viewBox="0 0 56 40" aria-hidden="true" focusable="false"><g fill="currentColor"><circle cx="12" cy="28" r="12"/><path d="M0 28C0 13 7 3 20 0l2 5C13 8 9 15 9 24z"/><circle cx="42" cy="28" r="12"/><path d="M30 28C30 13 37 3 50 0l2 5C43 8 39 15 39 24z"/></g></svg>
+              <blockquote class="ts-q"><p>{o.pull}</p></blockquote>
               <figcaption class="ts-who">
-                <Img class="ts-av" src={o.x.image} alt="" sizes="64px" loading="lazy" decoding="async" width="64" height="64" style={o.x.imageFocus ? `object-position:${o.x.imageFocus}` : undefined} />
-                <span><strong>{t(o.x.name, lang)}</strong><span class="ts-role">{o.role}</span></span>
+                <Img class="ts-av" src={o.x.image} alt="" sizes="72px" loading="lazy" decoding="async" width="72" height="72" style={o.x.imageFocus ? `object-position:${o.x.imageFocus}` : undefined} />
+                <span><a class="ts-name" href={lp(lang, `/stories/#${o.x.slug}`)}>{t(o.x.name, lang)}<span class="sr-only"> · {L.full_story}</span></a><span class="ts-role">{o.role}</span></span>
               </figcaption>
-              <blockquote class="ts-q">{qo}{o.pull}{qc}</blockquote>
             </figure>
-            <a class="ts-more" href={lp(lang, `/stories/#${o.x.slug}`)}>{L.full_story}<span class="sr-only">: {t(o.x.name, lang)}</span> <Icon name="arrow" class="arrow" /></a>
           </li>
         ))}
       </ul>

@@ -1,0 +1,27 @@
+---
+// How to pay (owner's request, 2026-12), from the registration forms: a Kashier payment link for cards
+// (Visa, Mastercard) and instalments through your bank or valU, InstaPay, Vodafone Cash, and cash.
+// The marks are the brands' own (Wikimedia Commons, the apps' store icons), trimmed in public/pay/.
+// variant: 'footer' (white tiles on the dark footer) | 'aside' (the dark panel of the sign-in page).
+import Icon from './Icon.astro';
+import { url } from '../lib/url.js';
+interface Props { lang: 'en' | 'ar'; variant?: 'footer' | 'aside' }
+const { lang, variant = 'footer' } = Astro.props;
+const ar = lang === 'ar';
+const T = ar
+  ? { h: 'ادفع بالطريقة اللي تناسبك', list: 'طرق الدفع', note: 'تقسيط من خلال البنك أو valU', vf: 'فودافون كاش', bank: 'تقسيط بنكي', cash: 'كاش' }
+  : { h: 'Pay your way', list: 'Payment methods', note: 'Instalments through your bank or valU', vf: 'Vodafone Cash', bank: 'Bank instalments', cash: 'Cash' };
+---
+<div class:list={['pay', `pay--${variant}`]}>
+  <p class="pay-h">{T.h}</p>
+  <ul class="pay-list" aria-label={T.list}>
+    <li class="pay-chip"><img src={url('/pay/visa.svg')} alt="Visa" width="44" height="14" class="pay-visa" loading="lazy" decoding="async" /></li>
+    <li class="pay-chip"><img src={url('/pay/mastercard.svg')} alt="Mastercard" width="34" height="21" class="pay-mc" loading="lazy" decoding="async" /></li>
+    <li class="pay-chip"><img src={url('/pay/instapay.png')} alt="InstaPay" width="38" height="24" class="pay-ip" loading="lazy" decoding="async" /></li>
+    <li class="pay-chip"><img src={url('/pay/vodafone.png')} alt="" width="20" height="20" loading="lazy" decoding="async" /><span>{T.vf}</span></li>
+    <li class="pay-chip"><img src={url('/pay/valu.png')} alt="" width="20" height="18" loading="lazy" decoding="async" /><span lang="en" dir="ltr">valU</span></li>
+    <li class="pay-chip"><Icon name="calendar" /><span>{T.bank}</span></li>
+    <li class="pay-chip"><Icon name="money" /><span>{T.cash}</span></li>
+  </ul>
+  <p class="pay-note">{T.note}</p>
+</div>

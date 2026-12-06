@@ -2,6 +2,7 @@
 import Icon from './Icon.astro';
 import Shapes from './Shapes.astro';
 import Img from './Img.astro';
+import PayMethods from './PayMethods.astro';
 import { lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
@@ -94,6 +95,7 @@ const nlForm = site.tally.newsletter?.[lang] || site.tally.newsletter?.en;
       </ul>
     </div>
   </div>
+  <div class="container footer-pay"><PayMethods lang={lang} /></div>
   <div class="container footer-bottom">
     <span>© {year} {site.name[lang]} · {L.rights}</span>
     <Shapes variant="cluster" class="fb-shapes" />
