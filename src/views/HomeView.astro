@@ -229,7 +229,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
             <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause sliding'}><span aria-hidden="true"></span></button>
           </div>
         </div>
-        <ul class="hwt-track" id="hwt-track" data-rail="hwt" data-rail-interval="7000" aria-label={t(TE.title, lang)}>
+        <ul class="hwt-track" id="hwt-track" data-rail="hwt" data-rail-interval="7000" aria-label={t(TE.title, lang)} tabindex="0">
           {TE.slides.map((sl, i) => (
             <li class:list={['hwt-card', `hwt-card--${sl.key}`]}>
               <div class="hwt-copy">
