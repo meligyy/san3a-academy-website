@@ -283,8 +283,9 @@
       });
     }
     var box = track.closest('section') || track;
-    box.addEventListener('mouseenter', function () { held = true; });
-    box.addEventListener('mouseleave', function () { held = false; });
+    // a mouse resting on the section holds it; a tap doesn't (touch has no "leave"), it only restarts the 5 s wait
+    box.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') held = true; });
+    box.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') held = false; });
     box.addEventListener('focusin', function () { held = true; });
     box.addEventListener('focusout', function () { held = false; });
     track.addEventListener('pointerdown', restart, { passive: true });
