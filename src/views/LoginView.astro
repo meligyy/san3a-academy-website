@@ -1,0 +1,302 @@
+---
+// The Sign in page (/login/, header "Sign in"): one card for signing in and creating an account, with
+// Google, Apple, Facebook and email. How it signs people in is set in site.auth (src/data/site.js):
+// 'soon' (accounts open with the LMS: every option works up to the last step, which offers the waitlist),
+// 'lms' (each option goes to the learning platform's own sign-in) or 'firebase' (Firebase Authentication).
+// The behaviour lives in public/js/auth.js; this file is the markup, the words (EN/AR) and the look.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Shapes from '../components/Shapes.astro';
+import { lp, url } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { site } from '../data/site.js';
+
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const A = site.auth || { mode: 'soon', methods: ['google', 'apple', 'facebook', 'email'] };
+const methods = (A.methods || []).filter((m) => ['google', 'apple', 'facebook', 'email'].includes(m));
+const socials = methods.filter((m) => m !== 'email');
+const withEmail = methods.includes('email');
+const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
+
+const T = ar ? {
+  title: 'تسجيل الدخول', seo: 'ادخل على حسابك في صنعة أكاديمي بـGoogle أو Apple أو Facebook أو الإيميل.',
+  h_in: 'أهلًا بيك تاني', h_up: 'اعمل حسابك',
+  sub_in: 'ادخل على كورساتك وتقدّمك وشهاداتك.', sub_up: 'حساب واحد لكورساتك وتقدّمك وشهاداتك.',
+  tab_in: 'تسجيل الدخول', tab_up: 'حساب جديد', tabs: 'تسجيل الدخول أو حساب جديد',
+  google: 'كمّل بحساب Google', apple: 'كمّل بحساب Apple', facebook: 'كمّل بحساب Facebook',
+  last: 'آخر مرة', or: 'أو بالإيميل',
+  name: 'الاسم بالكامل', email: 'الإيميل', password: 'كلمة السر', show: 'إظهار', hide: 'إخفاء',
+  forgot: 'نسيت كلمة السر؟', magic: 'ابعتلي لينك دخول على الإيميل بدل كلمة السر', usePassword: 'ادخل بكلمة السر',
+  submit_in: 'دخول', submit_up: 'اعمل الحساب', submit_link: 'ابعتلي لينك الدخول', submit_reset: 'ابعتلي لينك تغيير كلمة السر',
+  reset_title: 'تغيير كلمة السر', reset_sub: 'اكتب إيميلك وهنبعتلك لينك تختار بيه كلمة سر جديدة.', back: 'رجوع لتسجيل الدخول',
+  req_len: '٨ حروف أو أكتر', req_num: 'رقم واحد على الأقل', req_case: 'حروف كبيرة وصغيرة',
+  weak: 'ضعيفة', ok: 'مقبولة', strong: 'قوية', strength: 'قوة كلمة السر',
+  caps: 'زرار Caps Lock شغّال',
+  hint_google: 'بتستخدم Gmail؟ الدخول بحساب Google أسرع.', hint_apple: 'بتستخدم iCloud؟ كمّل بحساب Apple.',
+  typo: 'قصدك', yes: 'أيوه',
+  consent: 'لما تكمّل، إنت موافق تستقبل إيميلات الحساب من صنعة أكاديمي. عمرنا ما بنشارك إيميلك.',
+  switch_up: 'جديد هنا؟', switch_up_a: 'اعمل حساب', switch_in: 'عندك حساب؟', switch_in_a: 'ادخل',
+  soon_t: 'الحسابات هتفتح مع منصة التعلّم قريب جدًا', soon_b: 'تسجيل الدخول هيشتغل هنا أول ما الكورسات الأونلاين تبدأ. سيب إيميلك وهنبلّغك أول واحد.',
+  soon_btn: 'بلّغني أول ما تفتح', soon_alt: 'شوف البرامج',
+  aside_k: 'حساب صنعة أكاديمي', aside_t: 'تعلّمك كله في مكان واحد', aside_soon: 'قريبًا مع منصة التعلّم',
+  aside_1: 'كورساتك ومواعيد جلساتك', aside_2: 'تقدّمك مشروع ورا مشروع', aside_3: 'شهاداتك جاهزة للمشاركة',
+} : {
+  title: 'Sign in', seo: 'Sign in to your San3a Academy account with Google, Apple, Facebook or email.',
+  h_in: 'Welcome back', h_up: 'Create your account',
+  sub_in: 'Sign in to your courses, progress and certificates.', sub_up: 'One account for your courses, progress and certificates.',
+  tab_in: 'Sign in', tab_up: 'Create account', tabs: 'Sign in or create an account',
+  google: 'Continue with Google', apple: 'Continue with Apple', facebook: 'Continue with Facebook',
+  last: 'Last used', or: 'or with email',
+  name: 'Full name', email: 'Email', password: 'Password', show: 'Show', hide: 'Hide',
+  forgot: 'Forgot password?', magic: 'Email me a sign-in link instead', usePassword: 'Use a password instead',
+  submit_in: 'Sign in', submit_up: 'Create account', submit_link: 'Email me a sign-in link', submit_reset: 'Send reset link',
+  reset_title: 'Reset your password', reset_sub: 'Enter your email and we’ll send you a link to choose a new password.', back: 'Back to sign in',
+  req_len: '8+ characters', req_num: 'A number', req_case: 'Upper and lower case',
+  weak: 'Weak', ok: 'Okay', strong: 'Strong', strength: 'Password strength',
+  caps: 'Caps Lock is on',
+  hint_google: 'Using Gmail? Continue with Google is the quickest.', hint_apple: 'Using iCloud? Continue with Apple.',
+  typo: 'Did you mean', yes: 'Yes',
+  consent: 'By continuing, you agree to get account emails from San3a Academy. We never share your email.',
+  switch_up: 'New here?', switch_up_a: 'Create an account', switch_in: 'Already have an account?', switch_in_a: 'Sign in',
+  soon_t: 'Accounts open with our LMS, very soon', soon_b: 'Sign-in will work here the day our online courses launch. Leave your email and we’ll tell you first.',
+  soon_btn: 'Notify me when it opens', soon_alt: 'Explore programs',
+  aside_k: 'San3a Academy account', aside_t: 'All your learning in one place', aside_soon: 'Coming with our LMS',
+  aside_1: 'Your courses and session dates', aside_2: 'Your progress, project by project', aside_3: 'Certificates, ready to share',
+};
+// the words the script needs (messages it shows), and the settings it runs on
+const MSG = ar ? {
+  email: 'اكتب إيميل صحيح، زي name@example.com', password: 'اكتب كلمة السر', name: 'اكتب اسمك',
+  weakpw: 'استخدم ٨ حروف على الأقل ومعاهم رقم', generic: 'حصلت مشكلة. جرّب تاني بعد شوية.',
+  wrong: 'الإيميل أو كلمة السر مش صح.', exists: 'فيه حساب بالإيميل ده فعلًا.', existsA: 'ادخل بدل كده',
+  other: 'الإيميل ده متسجّل بطريقة دخول تانية. جرّب Google أو Apple أو الإيميل.',
+  many: 'محاولات كتير. استنى دقيقة وجرّب تاني.', network: 'مفيش اتصال بالإنترنت. اتأكد من الشبكة وجرّب تاني.',
+  domain: 'تسجيل الدخول لسه مش متظبط للعنوان ده.', resetSent: 'شوف الإيميل: بعتنالك لينك تغيير كلمة السر على', linkSent: 'شوف الإيميل: بعتنالك لينك الدخول على',
+  verify: 'بعتنالك إيميل تأكيد على', signedIn: 'إنت داخل باسم', signout: 'خروج', go: 'كمّل لكورساتك', soonNote: 'هنبعتلك على إيميلك أول ما منصة التعلّم تفتح.',
+  confirmEmail: 'اكتب إيميلك تاني علشان نكمّل الدخول', redirecting: 'بنوديك لتسجيل الدخول…',
+} : {
+  email: 'Enter a valid email, like name@example.com', password: 'Enter your password', name: 'Enter your name',
+  weakpw: 'Use at least 8 characters with a number', generic: 'Something went wrong. Please try again in a moment.',
+  wrong: 'That email or password isn’t right.', exists: 'There’s already an account with this email.', existsA: 'Sign in instead',
+  other: 'This email uses another sign-in method. Try Google, Apple or email.',
+  many: 'Too many attempts. Wait a minute and try again.', network: 'You seem to be offline. Check your connection and try again.',
+  domain: 'Sign-in isn’t set up for this address yet.', resetSent: 'Check your inbox: we sent a reset link to', linkSent: 'Check your inbox: we sent a sign-in link to',
+  verify: 'We sent a confirmation email to', signedIn: 'You’re signed in as', signout: 'Sign out', go: 'Continue to your courses', soonNote: 'We’ll email you the day our LMS opens.',
+  confirmEmail: 'Enter your email again to finish signing in', redirecting: 'Taking you to sign in…',
+};
+const cfg = { mode: A.mode || 'soon', lms: A.lms || {}, firebase: A.firebase || null, afterSignIn: A.afterSignIn || '', lang, msg: MSG, words: { weak: T.weak, ok: T.ok, strong: T.strong, show: T.show, hide: T.hide, h_in: T.h_in, h_up: T.h_up, sub_in: T.sub_in, sub_up: T.sub_up, submit_in: T.submit_in, submit_up: T.submit_up, submit_link: T.submit_link, submit_reset: T.submit_reset, reset_title: T.reset_title, reset_sub: T.reset_sub, typo: T.typo, yes: T.yes, hint_google: T.hint_google, hint_apple: T.hint_apple, magic: T.magic, usePassword: T.usePassword } };
+const ICON = {
+  google: '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.5-4.5 2.4-7.2 2.4-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>',
+  apple: '<svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>',
+  facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.43c0-3 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>',
+};
+---
+<Base lang={lang} title={T.title} description={T.seo} path="/login/" noindex>
+  <section class="auth" data-auth>
+    <div class="container auth-grid">
+      <aside class="auth-aside" aria-hidden="true">
+        <Shapes variant="cluster" class="auth-shapes" />
+        <p class="auth-k">{T.aside_k}</p>
+        <p class="auth-t">{T.aside_t}</p>
+        <ul class="auth-list">
+          <li><Icon name="book" />{T.aside_1}</li>
+          <li><Icon name="level" />{T.aside_2}</li>
+          <li><Icon name="award" />{T.aside_3}</li>
+        </ul>
+        {cfg.mode !== 'firebase' && cfg.mode !== 'lms' && <span class="auth-soon-chip"><span class="dot"></span>{T.aside_soon}</span>}
+        <div class="stripe-edge auth-stripe"></div>
+      </aside>
+
+      <div class="auth-card">
+        <div class="seg auth-tabs" role="group" aria-label={T.tabs}>
+          <button type="button" data-auth-tab="signin" aria-pressed="true">{T.tab_in}</button>
+          <button type="button" data-auth-tab="signup" aria-pressed="false">{T.tab_up}</button>
+        </div>
+        <h1 class="auth-h" data-auth-h tabindex="-1">{T.h_in}</h1>
+        <p class="auth-sub" data-auth-sub>{T.sub_in}</p>
+
+        {/* signed in (Firebase): who you are, where to go next */}
+        <div class="auth-done" data-auth-done hidden>
+          <span class="auth-avatar" data-auth-avatar aria-hidden="true"></span>
+          <p class="auth-done-t"><span data-auth-done-label>{MSG.signedIn}</span> <b data-auth-done-name></b></p>
+          <p class="auth-done-s" data-auth-done-note>{MSG.soonNote}</p>
+          <div class="auth-done-a">
+            <a class="btn btn-primary" data-auth-continue hidden href="#">{MSG.go} <Icon name="arrow" class="arrow" /></a>
+            <button type="button" class="btn btn-outline" data-auth-signout>{MSG.signout}</button>
+          </div>
+        </div>
+
+        <div class="auth-body" data-auth-body>
+          {socials.length > 0 && (
+            <div class="auth-socials">
+              {socials.map((m) => (
+                <button type="button" class:list={['auth-social', `auth-social--${m}`]} data-auth-provider={m}>
+                  <span class="auth-ico" set:html={ICON[m]} />
+                  <span class="auth-lbl">{T[m]}</span>
+                  <span class="auth-last" data-auth-last hidden>{T.last}</span>
+                </button>
+              ))}
+            </div>
+          )}
+
+          {withEmail && (
+            <>
+              {socials.length > 0 && <p class="auth-or"><span>{T.or}</span></p>}
+              <form class="auth-form" data-auth-form novalidate>
+                <div class="auth-field" data-only="signup" hidden>
+                  <label for="auth-name">{T.name}</label>
+                  <input id="auth-name" name="name" type="text" autocomplete="name" autocapitalize="words" aria-describedby="auth-name-err" />
+                  <p class="auth-err" id="auth-name-err" data-err-for="name" hidden></p>
+                </div>
+                <div class="auth-field">
+                  <label for="auth-email">{T.email}</label>
+                  <input id="auth-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="name@example.com" required aria-describedby="auth-email-err auth-email-tip" />
+                  <p class="auth-tip" id="auth-email-tip" data-email-tip aria-live="polite" hidden></p>
+                  <p class="auth-err" id="auth-email-err" data-err-for="email" hidden></p>
+                </div>
+                <div class="auth-field" data-pw-field>
+                  <div class="auth-lrow">
+                    <label for="auth-password">{T.password}</label>
+                    <button type="button" class="auth-link" data-auth-forgot data-only="signin">{T.forgot}</button>
+                  </div>
+                  <div class="auth-pw">
+                    <input id="auth-password" name="password" type="password" autocomplete="current-password" required aria-describedby="auth-pw-err auth-caps auth-req" />
+                    <button type="button" class="auth-eye" data-auth-eye aria-pressed="false" aria-controls="auth-password">{T.show}</button>
+                  </div>
+                  <p class="auth-caps" id="auth-caps" data-auth-caps hidden><Icon name="info" />{T.caps}</p>
+                  <div class="auth-meter" data-only="signup" hidden>
+                    <div class="auth-bar" aria-hidden="true"><i data-auth-bar></i></div>
+                    <p class="auth-strength"><span>{T.strength}:</span> <b data-auth-strength>—</b></p>
+                    <ul class="auth-req" id="auth-req">
+                      <li data-req="len">{T.req_len}</li>
+                      <li data-req="num">{T.req_num}</li>
+                      <li data-req="case">{T.req_case}</li>
+                    </ul>
+                  </div>
+                  <p class="auth-err" id="auth-pw-err" data-err-for="password" hidden></p>
+                </div>
+                <p class="auth-status" data-auth-status role="status" aria-live="polite" hidden></p>
+                <button type="submit" class="btn btn-primary btn-lg auth-submit" data-auth-submit><span data-auth-submit-label>{T.submit_in}</span><span class="auth-spin" aria-hidden="true"></span></button>
+                <button type="button" class="auth-link auth-magic" data-auth-magic>{T.magic}</button>
+              </form>
+            </>
+          )}
+
+          {/* coming soon (mode 'soon'): shown when someone tries to sign in, with the waitlist */}
+          <div class="auth-soon" data-auth-soon tabindex="-1" hidden>
+            <p class="auth-soon-t"><Icon name="spark" />{T.soon_t}</p>
+            <p class="auth-soon-b">{T.soon_b}</p>
+            <div class="auth-soon-a">
+              {waitForm && <a class="btn btn-primary" href={`https://tally.so/r/${waitForm}?lang=${lang}&source=lms_login`} target="_blank" rel="noopener" data-tally-popup={waitForm} data-source="lms_login" data-track="lms_waitlist">{T.soon_btn}</a>}
+              <a class="btn btn-outline" href={lp(lang, '/programs/')}>{T.soon_alt}</a>
+            </div>
+          </div>
+
+          <p class="auth-switch">
+            <span data-only="signin">{T.switch_up} <button type="button" class="auth-link" data-auth-tab="signup">{T.switch_up_a}</button></span>
+            <span data-only="signup" hidden>{T.switch_in} <button type="button" class="auth-link" data-auth-tab="signin">{T.switch_in_a}</button></span>
+          </p>
+          <p class="auth-consent">{T.consent}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="auth-config" set:html={JSON.stringify(cfg)} />
+  <script is:inline type="module" src={url('/js/auth.js')}></script>
+</Base>
+
+<style>
+  .auth { background: var(--paper-alt); padding-block: clamp(24px, 5vw, 64px); }
+  .auth-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 460px); gap: clamp(20px, 4vw, 56px); align-items: stretch; }
+  /* the brand side: what the account gives you */
+  .auth-aside { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: clamp(28px, 4vw, 56px); border-radius: var(--radius-lg); background: var(--night); color: #fff; }
+  .auth-aside :global(.auth-shapes) { font-size: 34px; color: #fff; margin-bottom: 8px; }
+  .auth-k { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blush); }
+  :global(html[lang="ar"]) .auth-k { letter-spacing: 0; font-size: .95rem; }
+  .auth-t { margin: 0; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.05; }
+  :global(html[lang="ar"]) .auth-t { text-transform: none; line-height: 1.3; }
+  .auth-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 12px; }
+  .auth-list li { display: flex; align-items: center; gap: 12px; color: var(--on-dark); font-size: 1.02rem; }
+  .auth-list :global(svg) { flex: none; width: 22px; height: 22px; color: var(--blush); }
+  .auth-soon-chip { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; padding: 6px 12px; border: 1px dashed rgba(255,255,255,.4); border-radius: 999px; font-size: .88rem; font-weight: 700; color: #fff; }
+  .auth-soon-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--blush); }
+  .auth-stripe { position: absolute; left: 0; right: 0; bottom: 0; }
+
+  /* the card */
+  .auth-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: 0 18px 44px rgba(36,13,24,.08); padding: clamp(22px, 3.4vw, 36px); }
+  .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--paper-alt); margin-bottom: 22px; }
+  .auth-tabs button { min-height: 44px; border: 0; background: transparent; border-radius: 999px; font: inherit; font-weight: 700; color: var(--ink-3); cursor: pointer; }
+  .auth-tabs button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(36,13,24,.12); }
+  .auth-h { margin: 0; font-family: var(--f-sub); font-weight: 700; font-size: clamp(1.5rem, 2.4vw, 1.9rem); line-height: 1.2; outline: none; }
+  .auth-sub { margin: 6px 0 20px; color: var(--ink-3); }
+  .auth-socials { display: grid; gap: 10px; }
+  .auth-social { position: relative; display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; padding: 0 16px; border-radius: var(--radius-sm); border: 1.5px solid var(--line); background: #fff; color: var(--ink); font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; transition: border-color .15s, background .15s, box-shadow .15s; }
+  .auth-social:hover { border-color: var(--ink-3); background: #fdfbfb; }
+  .auth-social:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  .auth-ico { position: absolute; inset-inline-start: 16px; display: grid; place-items: center; width: 22px; height: 22px; }
+  .auth-ico :global(svg) { width: 22px; height: 22px; }
+  /* brand guidelines: Apple black, Facebook blue */
+  .auth-social--apple { background: #000; border-color: #000; color: #fff; }
+  .auth-social--apple:hover { background: #222; border-color: #222; }
+  .auth-social--facebook { background: #0866FF; border-color: #0866FF; color: #fff; } /* Meta's brand blue; white text 4.6:1 */
+  .auth-social--facebook:hover { background: #0757D8; border-color: #0757D8; }
+  .auth-social.is-suggested { box-shadow: 0 0 0 3px rgba(209,30,36,.25); }
+  .auth-last { position: absolute; inset-inline-end: 10px; top: 50%; translate: 0 -50%; padding: 2px 8px; border-radius: 999px; background: var(--blush); color: var(--night); font-size: .72rem; font-weight: 800; }
+  .auth-or { display: flex; align-items: center; gap: 12px; margin: 20px 0 14px; color: var(--ink-3); font-size: .9rem; }
+  .auth-or::before, .auth-or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .auth-form { display: grid; gap: 14px; }
+  .auth-field { display: grid; gap: 6px; }
+  .auth-field label { font-weight: 700; font-size: .95rem; }
+  .auth-lrow { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .auth-field input { width: 100%; min-height: 50px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); background: #fff; font: inherit; font-size: 1rem; color: var(--ink); }
+  .auth-field input:focus { outline: 3px solid rgba(209,30,36,.25); outline-offset: 0; border-color: var(--red); }
+  .auth-field input[aria-invalid="true"] { border-color: var(--red); }
+  .auth-pw { position: relative; }
+  .auth-pw input { padding-inline-end: 76px; }
+  .auth-eye { position: absolute; inset-inline-end: 6px; top: 50%; translate: 0 -50%; min-height: 38px; padding: 0 10px; border: 0; border-radius: var(--radius-sm); background: transparent; font: inherit; font-weight: 700; font-size: .9rem; color: var(--ink-2); cursor: pointer; }
+  .auth-eye:hover { background: var(--paper-alt); }
+  .auth-link { padding: 0; min-height: 32px; border: 0; background: none; font: inherit; font-weight: 700; font-size: .92rem; color: var(--red); cursor: pointer; }
+  .auth-link:hover { color: var(--red-hover, #B51E25); }
+  .auth-err { display: flex; gap: 6px; margin: 0; color: #B3261E; font-size: .9rem; font-weight: 600; }
+  .auth-tip { margin: 0; padding: 8px 12px; border-radius: var(--radius-sm); background: var(--paper-alt); color: var(--ink-2); font-size: .9rem; }
+  .auth-tip button { margin-inline-start: 6px; }
+  .auth-caps { display: flex; align-items: center; gap: 6px; margin: 0; color: #8A5300; font-size: .88rem; font-weight: 600; }
+  .auth-caps :global(svg) { width: 16px; height: 16px; }
+  .auth-meter { display: grid; gap: 6px; }
+  .auth-bar { height: 6px; border-radius: 999px; background: var(--line-2); overflow: hidden; }
+  .auth-bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: #B3261E; transition: width .25s, background .25s; }
+  .auth-strength { margin: 0; font-size: .88rem; color: var(--ink-3); }
+  .auth-req { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .86rem; color: var(--ink-3); }
+  .auth-req li::before { content: "○"; margin-inline-end: 6px; }
+  .auth-req li.is-ok { color: #1E7A43; }
+  .auth-req li.is-ok::before { content: "✓"; }
+  .auth-status { margin: 0; padding: 10px 12px; border-radius: var(--radius-sm); background: #EAF6EE; color: #1E5E37; font-weight: 600; font-size: .95rem; }
+  .auth-status.is-error { background: #FCEBEA; color: #8C1D18; }
+  .auth-status button { margin-inline-start: 6px; }
+  .auth-submit { width: 100%; position: relative; }
+  .auth-spin { display: none; width: 18px; height: 18px; border: 2px solid rgba(255,255,255,.5); border-top-color: #fff; border-radius: 50%; animation: authSpin .7s linear infinite; }
+  .auth-submit.is-busy .auth-spin { display: inline-block; }
+  .auth-submit.is-busy { pointer-events: none; opacity: .85; }
+  @keyframes authSpin { to { transform: rotate(360deg); } }
+  .auth-magic { justify-self: center; }
+  .auth-soon { margin-top: 16px; padding: 18px; border-radius: var(--radius); border: 1px dashed #D9C6CB; background: #FFF8F8; outline: none; }
+  .auth-soon-t { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-weight: 800; color: var(--ink); }
+  .auth-soon-t :global(svg) { flex: none; width: 20px; height: 20px; color: var(--red); }
+  .auth-soon-b { margin: 0 0 14px; color: var(--ink-2); font-size: .95rem; }
+  .auth-soon-a { display: flex; flex-wrap: wrap; gap: 10px; }
+  .auth-switch { margin: 20px 0 6px; text-align: center; color: var(--ink-2); }
+  .auth-consent { margin: 0; text-align: center; font-size: .82rem; color: var(--ink-3); }
+  .auth-done { display: grid; justify-items: center; gap: 8px; text-align: center; padding: 10px 0 4px; }
+  .auth-avatar { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--night); color: #fff; font-family: var(--f-display); font-weight: 800; font-size: 1.5rem; background-size: cover; background-position: center; }
+  .auth-done-t { margin: 4px 0 0; font-size: 1.05rem; }
+  .auth-done-s { margin: 0; color: var(--ink-3); }
+  .auth-done-a { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) {
+    .auth-grid { grid-template-columns: minmax(0, 1fr); max-width: 520px; margin-inline: auto; }
+    .auth-aside { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .auth-spin { animation-duration: 2s; } }
+</style>

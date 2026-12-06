@@ -139,6 +139,42 @@ apps-script/                  Live API (Google Apps Script) + setup guide
 
 The redirects for old URLs are HTML redirects (GitHub Pages can't send server redirects). If real 301s are ever needed, put Cloudflare in front of GitHub Pages and use its Redirect Rules.
 
+## 9b. Accounts and sign-in (/login/)
+
+The header's **Sign in** opens `/login/` (Arabic `/ar/login/`): Google, Apple, Facebook and email, with sign-in
+and "create account" on one card. It is `noindex` and not in the sitemap. Everything is set in
+`src/data/site.js` → `auth`:
+
+| `mode` | What happens |
+|---|---|
+| `soon` (now) | Every option works up to the last step, which says accounts open with the LMS and offers the waitlist (Tally). |
+| `lms` | Each option goes to the learning platform's own sign-in, so learners have **one account** everywhere. Recommended with Odoo. |
+| `firebase` | People sign in on this site with Firebase Authentication. |
+
+**With the Odoo LMS (recommended).** Learners' accounts live in Odoo, so the sign-in should too:
+1. In Odoo, install *OAuth Authentication* and turn on Google (Settings → Integrations → OAuth). Facebook and Apple are
+   added as OAuth providers with their own app IDs (an Odoo partner such as Softobia can set these up).
+2. In `site.js`: `mode: 'lms'` and `lms: { signin: 'https://<lms>/web/login', signup: 'https://<lms>/web/signup' }`
+   (add `google`, `apple`, `facebook` with each provider's direct sign-in link if you want one tap, otherwise they open
+   the LMS sign-in page). The email field is passed on as `login`, so the LMS form arrives filled in.
+3. Set `lmsUrl` and `afterSignIn` to the LMS home.
+
+**Without the LMS (Firebase).** Free up to tens of thousands of monthly users and works on GitHub Pages:
+1. console.firebase.google.com → new project → Build → Authentication → Sign-in method: enable Email/Password
+   (and Email link), Google, Facebook, Apple.
+2. Authentication → Settings → Authorized domains: add `meligyy.github.io` (and `san3aacademy.com` after the cutover).
+3. Project settings → Your apps → Web app: copy the config into `site.js` → `firebase: { apiKey, authDomain, projectId, appId }`
+   (these values are public by design), and set `mode: 'firebase'`.
+4. Providers: **Google** needs nothing more. **Facebook**: create an app at developers.facebook.com (Facebook Login),
+   paste its App ID and secret into Firebase, and add Firebase's redirect URL to the app. **Apple**: needs the Apple
+   Developer Program (USD 99 a year): a Services ID with "Sign in with Apple", its key, and Firebase's redirect URL.
+5. Facebook and Apple ask for a **privacy policy URL** before going live: publish one (e.g. `/privacy/`) first.
+
+Remove a provider from `methods` to hide its button. The page remembers the last method used ("Last used"),
+suggests Google for Gmail and Apple for iCloud addresses, catches common email typos, has show/hide password, a
+Caps Lock warning, a strength meter on sign-up, sign-in links by email and password reset (Firebase), and returns
+people to `?next=/path` after signing in.
+
 ## 10. Launch checklist (target: Sun 20 Dec 2026)
 
 - [ ] Repo public, Pages on, custom domain + HTTPS (runbook: §9)

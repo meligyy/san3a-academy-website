@@ -34,10 +34,15 @@ export const programs = Object.values(programModules)
   .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 
 export const getProgram = (slug) => programs.find((p) => p.slug === slug);
-export const programsFor = (audience) => programs.filter((p) => p.audience === audience);
+/** Listed programs are on the grid: menus, catalog, home, Learners, footer, sitemap. An unlisted one
+ *  (listed: false, owner 2026-12: the donor-funded calls and the kids' studios) keeps its page for campaigns,
+ *  reachable by its link only, and is hidden from search engines (noindex) and from every list. */
+export const isListed = (p) => !!p && p.listed !== false;
+export const listedPrograms = programs.filter(isListed);
+export const programsFor = (audience) => listedPrograms.filter((p) => p.audience === audience);
 /** Programs on a path (learners or educators); closed programs leave the path's lists. */
-export const programsOnPath = (path) => programs.filter((p) => pathOf(p.audience) === path && p.status !== 'closed');
-export const featuredPrograms = () => programs.filter((p) => p.featured);
+export const programsOnPath = (path) => listedPrograms.filter((p) => pathOf(p.audience) === path && p.status !== 'closed');
+export const featuredPrograms = () => listedPrograms.filter((p) => p.featured);
 
 export const news = Object.values(newsModules)
   .map(unwrap)

@@ -1870,4 +1870,8 @@ html[lang="ar"] .home-stories .story-text { line-height: 1.8; }
 .drawer-signup .btn { width: 100%; }
 @media (min-width: 1081px) { .drawer-signup { display: none; } }
 /* phones: the header keeps flag, Apply and menu; "Sign up" sits in the menu */
-@media (max-width: 600px) { .header-actions .lms-wrap { display: none; } }
+@media (max-width: 600px) { .header-actions .btn-signin { display: none; } }
+/* the hero's "Learn online": its coming-soon message opens under the words, from the start edge */
+.lms-pop--start { inset-inline-end: auto; inset-inline-start: 0; }
+.lms-pop--start::before { inset-inline-end: auto; inset-inline-start: 22px; }
+.hero-cta .lms-wrap { flex: 0 0 auto; }

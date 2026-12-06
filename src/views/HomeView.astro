@@ -14,7 +14,7 @@ import StoryCard from '../components/StoryCard.astro';
 import { lp, t, statLabel } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { navTitle, programMeta } from '../lib/nav.js';
-import { AUDIENCES, featuredPrograms, programsFor, getProgram, posts, news, stories, altFor } from '../lib/content.js';
+import { AUDIENCES, featuredPrograms, programsFor, getProgram, isListed, posts, news, stories, altFor } from '../lib/content.js';
 import { site } from '../data/site.js';
 import home from '../content/pages/home.json';
 import partners from '../content/pages/partners.json';
@@ -55,13 +55,20 @@ const pathways = (PW?.items || []).map((pw) => ({
   stops: pw.stops.map((st, k) => {
     const step = t((pw.stepLabels && pw.stepLabels[k]) || [PW.steps.start, PW.steps.next, PW.steps.far][k], lang);
     if (typeof st !== 'string') return { step, href: st.href, title: t(st.title, lang), meta: t(st.meta, lang) };
-    const p = getProgram(st); if (!p || p.status === 'closed') return null;
+    const p = getProgram(st); if (!isListed(p) || p.status === 'closed') return null;
     const c = p[lang] || p.en;
     return { step, href: `/programs/${p.slug}/`, title: navTitle(p, lang), meta: programMeta(p, lang, L), price: p.funded ? L.cost_funded : (c.price || '') };
   }).filter(Boolean),
 })).filter((pw) => pw.stops.length >= 2);
 // hero slides: a slide tied to a program (requires) shows only while that program is published and not closed
-const slides = H.hero.slides.filter((sl) => !sl.requires || sl.requires.some((slug) => { const p = getProgram(slug); return p && p.status !== 'closed'; }));
+// hero slides: commercial programs only (owner, 2026-12). A slide with `program` takes its link, title, meta line
+// and photo text from that program, and disappears when the program is unpublished or closed.
+const slides = H.hero.slides.map((sl) => {
+  if (!sl.program) return sl;
+  const p = getProgram(sl.program);
+  if (!isListed(p) || p.status === 'closed') return null;
+  return { ...sl, audience: 'learners', href: sl.href || `/programs/${p.slug}/`, label: sl.label || navTitle(p, lang), line: sl.line || programMeta(p, lang, L), alt: sl.alt || altFor(sl.image, lang) };
+}).filter(Boolean).filter((sl) => !sl.requires || sl.requires.some((slug) => { const p = getProgram(slug); return p && p.status !== 'closed'; }));
 // the lead's second sentence is dropped on short phone screens so the whole hero fits one screen
 const [leadA, ...leadRest] = String(t(H.hero.lead, lang)).split(/(?<=\.)\s+/);
 const leadB = leadRest.join(' ');
@@ -88,7 +95,11 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <p class="lead hero-lead">{leadA}{leadB && <span class="lead-more"> {leadB}</span>}</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
-          <a class="btn btn-lg btn-text" href="#paths">{t(H.hero.ctaSecondary, lang)}</a>
+          {/* the LMS: "Learn online" says it is coming soon (a small message, like the header's Sign in did) */}
+          <span class="lms-wrap lms-wrap--hero">
+            <button type="button" class="btn btn-lg btn-text" aria-expanded="false" aria-controls="lms-soon-hero" data-lms-soon data-track="lms_hero_click">{t(H.hero.ctaSecondary, lang)}</button>
+            <span class="lms-pop lms-pop--start" id="lms-soon-hero" role="status" data-msg={L.lms_soon} hidden></span>
+          </span>
         </div>
       </div>
       <div class="hero-media">

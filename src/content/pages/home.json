@@ -19,16 +19,16 @@
       "ar": "اتعلّم بإيدك"
     },
     "lead": {
-      "en": "Hands-on programs in making, electronics and code, for learners, educators and organisations.",
-      "ar": "برامج عملية في التصنيع والإلكترونيات والبرمجة، للمتعلمين والمدرسين والمؤسسات."
+      "en": "Hands-on courses, bootcamps and a diploma in electronics, IoT, AI and digital fabrication.",
+      "ar": "كورسات ومعسكرات ودبلومة عملية في الإلكترونيات وإنترنت الأشياء والذكاء الاصطناعي والتصنيع الرقمي."
     },
     "ctaPrimary": {
       "en": "Explore programs",
       "ar": "استكشف البرامج"
     },
     "ctaSecondary": {
-      "en": "Find your path",
-      "ar": "اختار طريقك"
+      "en": "Learn online",
+      "ar": "اتعلّم أونلاين"
     },
     "image": "/images/photos/md-smart-home-model-exhibition.jpg",
     "imageAlt": {
@@ -36,95 +36,56 @@
       "ar": "شباب بيعرضوا مشاريعهم في معرض صنعة أكاديمي"
     },
     "srTail": {
-      "en": "robots, smart devices and better lessons, for learners and educators.",
-      "ar": "واصنع روبوتك وجهازك الذكي وغيّر شكل فصلك، للمتعلمين والمدرسين."
+      "en": "smart devices, AI robots and real products.",
+      "ar": "واصنع جهازك الذكي وروبوتك ومنتجك بنفسك."
     },
     "slides": [
       {
-        "audience": "learners",
-        "image": "/images/photos/kids-girl-coding-microbit.jpg",
-        "focus": "60% 40%",
-        "href": "/learners/?stage=school",
-        "word": {
-          "en": "robots.",
-          "ar": "واصنع روبوتك."
-        },
-        "label": {
-          "en": "School age",
-          "ar": "سن المدرسة"
-        },
-        "tab": {
-          "en": "Robots",
-          "ar": "روبوتات"
-        },
-        "line": {
-          "en": "Learning Studios · Grades 1–6",
-          "ar": "ستوديوهات التعلّم · أولى لسادسة"
-        },
-        "alt": {
-          "en": "A girl codes a micro:bit program in a block editor on a laptop",
-          "ar": "طفلة تبرمج لوحة مايكروبت باستخدام محرر الكتل على حاسوب محمول"
-        },
-        "requires": [
-          "learning-studios"
-        ]
-      },
-      {
-        "audience": "learners",
-        "image": "/images/photos/md-maker-wiring-breadboard.jpg",
-        "focus": "50% 30%",
-        "shapesPos": "right",
-        "href": "/learners/?stage=university",
+        "program": "maker-diploma",
+        "image": "/images/photos/md-rfid-project-demo.jpg",
+        "focus": "30% 50%",
         "word": {
           "en": "smart devices.",
           "ar": "واصنع جهازك الذكي."
         },
-        "label": {
-          "en": "University & careers",
-          "ar": "الجامعة والشغل"
-        },
         "tab": {
           "en": "Smart devices",
           "ar": "أجهزة ذكية"
-        },
-        "line": {
-          "en": "Maker Diploma · bootcamps · Girls Make",
-          "ar": "دبلومة الميكر · المعسكرات · Girls Make"
-        },
-        "alt": {
-          "en": "A young maker wires a breadboard circuit beside his laptop during a Maker Diploma lab session.",
-          "ar": "صانع شاب يوصّل دائرة على لوحة التجارب بجوار حاسوبه خلال جلسة عملية في دبلومة الميكر."
         }
       },
       {
-        "audience": "learners",
-        "image": "/images/photos/edu-teacher-explaining-project-exhibition.jpg",
-        "focus": "45% 55%",
-        "href": "/learners/?stage=teaching",
-        "word": {
-          "en": "better lessons.",
-          "ar": "وغيّر شكل فصلك."
-        },
+        "program": "physical-ai-bootcamp",
+        "image": "/images/photos/out-robot-car-build.jpg",
+        "focus": "50% 45%",
         "label": {
-          "en": "Teachers",
-          "ar": "المدرسين"
+          "en": "Physical AI",
+          "ar": "الذكاء الاصطناعي التطبيقي"
+        },
+        "word": {
+          "en": "AI robots.",
+          "ar": "واصنع روبوتك الذكي."
         },
         "tab": {
-          "en": "Better lessons",
-          "ar": "دروس أحسن"
+          "en": "AI robots",
+          "ar": "روبوتات ذكية"
+        }
+      },
+      {
+        "program": "3d-print-to-jewelry",
+        "image": "/images/photos/bc-jewelry-wire-ring-pliers.jpg",
+        "focus": "50% 40%",
+        "label": {
+          "en": "3D Print to Jewelry",
+          "ar": "من الطباعة للمجوهرات"
         },
-        "line": {
-          "en": "EduMakers · teacher training",
-          "ar": "EduMakers · تدريب المدرسين"
+        "word": {
+          "en": "real products.",
+          "ar": "واصنع منتجك بنفسك."
         },
-        "alt": {
-          "en": "Teacher explaining her project to visitors at the EduMakers graduation exhibition",
-          "ar": "معلّمة تشرح مشروعها للزوار في معرض تخرّج برنامج EduMakers"
-        },
-        "requires": [
-          "edumakers",
-          "design-thinking-bootcamp"
-        ]
+        "tab": {
+          "en": "Real products",
+          "ar": "منتجات حقيقية"
+        }
       }
     ],
     "org": {

@@ -1,5 +1,5 @@
 // Navigation helpers shared by the header, footer and 404 page.
-import { AUDIENCES, PATHS, STAGES, stageOf, programs, programsFor, programsOnPath } from './content.js';
+import { AUDIENCES, PATHS, STAGES, stageOf, listedPrograms as programs, programsFor, programsOnPath } from './content.js';
 import { site } from '../data/site.js';
 
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';

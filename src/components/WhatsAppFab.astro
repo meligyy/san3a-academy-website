@@ -10,7 +10,7 @@
 import Icon from './Icon.astro';
 import Img from './Img.astro';
 import { site } from '../data/site.js';
-import { getProgram } from '../lib/content.js';
+import { getProgram, isListed } from '../lib/content.js';
 import { waHref } from '../lib/wa.js';
 interface Props { lang: 'en' | 'ar'; title: string; program?: string; path?: string }
 const { lang, title, program, path = '' } = Astro.props;
@@ -29,7 +29,7 @@ const T = ar
   : [['Programs & fees', 'Hi! I’d like to know about your programs and fees.'], ['Kids’ studios', 'Hi! I’d like to know about the Learning Studios for kids.'], ['Maker Diploma', 'Hi! I have a question about the Maker Diploma.'], ['Partnerships', 'Hi! We’d like to talk about a partnership with San3a Academy.']];
 // the studios topic shows only while the Learning Studios run (a closed program leaves no trace)
 const studios = getProgram('learning-studios');
-const studiosOn = !!studios && studios.status !== 'closed';
+const studiosOn = isListed(studios) && studios.status !== 'closed';
 const T2 = T.filter(([k]) => studiosOn || !/studios|ستوديوهات/i.test(k));
 const progTitle = prog ? (prog[lang] || prog.en).title : '';
 const topics = progTitle

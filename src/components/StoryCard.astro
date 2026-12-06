@@ -8,12 +8,14 @@ import Icon from './Icon.astro';
 import Img from './Img.astro';
 import { lp, t } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
-import { getProgram, pathOf } from '../lib/content.js';
+import { getProgram, pathOf, isListed } from '../lib/content.js';
 interface Props { story: any; lang: 'en' | 'ar'; featured?: boolean; compact?: boolean; headingLevel?: 'h2' | 'h3'; pull?: any }
 const { story: x, lang, featured = false, compact = false, headingLevel = 'h3', pull } = Astro.props;
 const L = s(lang);
-const pr = x.program ? getProgram(x.program) : null;
-const progTitle = pr ? (pr[lang] || pr.en).title : '';
+const prog = x.program ? getProgram(x.program) : null;
+const progTitle = prog ? (prog[lang] || prog.en).title : '';
+// the program link only for programs on the grid (unlisted ones keep their page for campaigns, not for browsing)
+const pr = isListed(prog) ? prog : null;
 const short = compact ? t(pull || x.quoteShort, lang) : '';
 const quote = short || (x.quote ? t(x.quote, lang) : '');
 const text = x.story ? t(x.story, lang) : '';

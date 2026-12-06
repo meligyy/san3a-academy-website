@@ -47,8 +47,20 @@ export const site = {
   // Analytics (leave empty to disable). Funnel events sent: apply_click, form_view, form_start, generate_lead (Tally submit).
   ga4Id: '',          // e.g. 'G-XXXXXXXXXX'
   metaPixelId: '',    // e.g. '1234567890'
-  // Learning platform (Softobia / Odoo LMS). When set, a "Log in" button appears in the header.
+  // Learning platform (Softobia / Odoo LMS): its home, for links once it opens.
   lmsUrl: '',
+
+  // Accounts: the Sign in page (/login/, header "Sign in"). See README → "Accounts and sign-in".
+  //  mode 'soon'     every option is there, and signing in says accounts open with the LMS (waitlist form)
+  //  mode 'lms'      each option goes to the LMS's own sign-in (one account everywhere; recommended with Odoo)
+  //  mode 'firebase' people sign in on this site with Firebase Authentication (Google, Apple, Facebook, email)
+  auth: {
+    mode: 'soon',
+    methods: ['google', 'apple', 'facebook', 'email'], // the order of the buttons; remove one to hide it
+    lms: { signin: '', signup: '', google: '', apple: '', facebook: '' }, // full LMS URLs (mode 'lms'); empty ones use signin
+    firebase: null, // mode 'firebase': the web app config, { apiKey, authDomain, projectId, appId } (public values)
+    afterSignIn: '', // where people go once signed in (e.g. the LMS dashboard); empty: stay on the page
+  },
 
   // Live stats feed (Google Apps Script web app — see /apps-script/README.md).
   // Leave empty until deployed; the site then shows the hourly snapshot written by GitHub Actions.

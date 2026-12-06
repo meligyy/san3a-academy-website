@@ -15,7 +15,7 @@ import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
-import { programs, stories, cases, pathOf } from '../lib/content.js';
+import { programs, stories, cases, pathOf, isListed } from '../lib/content.js';
 
 interface Props { lang: 'en' | 'ar'; program: any }
 const { lang, program: p } = Astro.props;
@@ -43,9 +43,9 @@ const applyTrack = formId ? 'apply_click' : 'interest_click';
 
 // "You may also like": the editor's curated list first, in their order, then same-audience programs.
 // Scholarships have their own eligibility rules, so they only appear when an editor curates them.
-const bySlug = (sl) => programs.find((x) => x.slug === sl);
+const bySlug = (sl) => programs.find((x) => x.slug === sl && isListed(x));
 const curated = (p.related || []).map(bySlug).filter((x) => x && x.slug !== p.slug);
-const fill = programs.filter((x) => x.slug !== p.slug && x.audience === p.audience && !x.funded && !curated.includes(x));
+const fill = programs.filter((x) => isListed(x) && x.slug !== p.slug && x.audience === p.audience && !x.funded && !curated.includes(x));
 const related = [...curated, ...fill].slice(0, 3);
 const progStories = stories.filter((x) => x.program === p.slug && x.quote && (!c.testimonial || (x.name?.en !== c.testimonial.name && x.name?.ar !== c.testimonial.name))).slice(0, 3);
 
@@ -115,7 +115,7 @@ const courseSchema = {
 };
 const progCase = cases.find((x) => x.program === p.slug);
 ---
-<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} schema={courseSchema} program={p.slug}>
+<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} noindex={!isListed(p)} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={pathOf(p.audience)}>
     <div class="ph-bg"><Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={(p.heroFocus || p.imageFocus) ? `object-position:${p.heroFocus || p.imageFocus}` : undefined} /></div>
     <div class="container">

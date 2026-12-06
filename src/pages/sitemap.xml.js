@@ -5,13 +5,13 @@
 // every file the same date, so then no git dates are used at all). Hub pages take the newest date of
 // what they list. A page with no date gets no <lastmod> — never the build date.
 import { execFileSync } from 'node:child_process';
-import { programs, news, posts, cases } from '../lib/content.js';
+import { listedPrograms as programs, news, posts, cases } from '../lib/content.js'; // unlisted programs stay out
 import { seo } from '../lib/seo.js';
 
 // Top-level pages: every non-dynamic src/pages/**/index.astro (English routes; Arabic twins under /ar/)
 const STATIC = Object.keys(import.meta.glob('./**/index.astro'))
   .map((f) => f.replace(/^\.\//, '/').replace(/index\.astro$/, ''))
-  .filter((p) => !p.startsWith('/ar/') && !p.includes('['))
+  .filter((p) => !p.startsWith('/ar/') && !p.includes('[') && p !== '/login/') // the sign-in page is noindex
   .sort();
 const AR_STATIC = new Set(Object.keys(import.meta.glob('./ar/**/index.astro')).map((f) => f.replace(/^\.\/ar\//, '/').replace(/index\.astro$/, '')));
 
