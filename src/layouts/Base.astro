@@ -159,6 +159,6 @@ const liveConfig = {
     <Footer lang={lang} />
     <WhatsAppFab lang={lang} title={title} program={program} path={path} />
     <script is:inline src={`${url('/js/site.js')}?v=${jsv('site.js')}`} defer></script>
-    <script is:inline src={`${url('/js/live.js')}?v=${jsv('live.js')}`} defer></script>
+    {/* live sign-up counters are off (owner, 2026-12); public/js/live.js and the Live* components stay for later */}
   </body>
 </html>

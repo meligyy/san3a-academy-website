@@ -284,8 +284,17 @@
     };
     if (paused && pb) pb.setAttribute('aria-pressed', 'true');
     // reduced motion switched on while the page is open stops the row too
-    if (rm) { var onRm = function (e) { if (e.matches) setPaused(true); }; if (rm.addEventListener) rm.addEventListener('change', onRm); else if (rm.addListener) rm.addListener(onRm); }
-    var takeOver = function () { if (!paused) setPaused(true); };
+    // reduced motion switched on while the page is open stops the row; switched off, the row runs again unless the
+    // visitor stopped it themselves
+    var rmStopped = paused, userStopped = false;
+    if (rm) {
+      var onRm = function (e) {
+        if (e.matches) { if (!paused) { rmStopped = true; setPaused(true); } }
+        else if (rmStopped && !userStopped) { rmStopped = false; setPaused(false); }
+      };
+      if (rm.addEventListener) rm.addEventListener('change', onRm); else if (rm.addListener) rm.addListener(onRm);
+    }
+    var takeOver = function () { userStopped = true; if (!paused) setPaused(true); };
     // numbered tabs (optional): jump to a card; the tab of the card in view is marked as current
     var goTo = function (i) {
       var f = track.children[0], c = track.children[i];
@@ -305,7 +314,7 @@
       ctrl.querySelectorAll('[data-rail-nav]').forEach(function (b) {
         b.addEventListener('click', function () { go(+b.getAttribute('data-rail-nav')); takeOver(); });
       });
-      if (pb) pb.addEventListener('click', function () { setPaused(!paused); });
+      if (pb) pb.addEventListener('click', function () { userStopped = !paused; rmStopped = false; setPaused(!paused); });
     }
     var box = track.closest('section') || track;
     // a mouse resting on the section holds it (touch has no "leave", so a tap doesn't); a swipe on the row stops it
@@ -862,9 +871,15 @@
   var scrollers = [].filter.call(d.querySelectorAll('.prose .table-scroll, .prose table'), function (el) {
     return !(el.tagName === 'TABLE' && el.parentNode.classList.contains('table-scroll'));
   });
-  var hpM = !reduceMotion && d.querySelector('[data-hp-marquee]');
-  if (hpM) hpM.addEventListener('click', function () { hpM.classList.toggle('is-held'); });
-  var hpRow = reduceMotion && d.querySelector('[data-hp-marquee]');
+  // partner logos: a tap (touch or pen) holds or releases the moving row; a mouse holds it by resting on it (CSS)
+  var hpM = d.querySelector('[data-hp-marquee]');
+  if (hpM) hpM.addEventListener('pointerup', function (e) { if (e.pointerType && e.pointerType !== 'mouse') hpM.classList.toggle('is-held'); });
+  var hpRow = reduceMotion && hpM;
+  if (hpRow && window.matchMedia) {
+    var hpRm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var hpRmOff = function (e) { if (!e.matches) { ['tabindex', 'role', 'aria-label'].forEach(function (a) { hpRow.removeAttribute(a); }); scrollers = scrollers.filter(function (el) { return el !== hpRow; }); } };
+    if (hpRm.addEventListener) hpRm.addEventListener('change', hpRmOff); else if (hpRm.addListener) hpRm.addListener(hpRmOff);
+  }
   if (hpRow) scrollers.push(hpRow);
   var fitScrollers = function () {
     scrollers.forEach(function (el) {

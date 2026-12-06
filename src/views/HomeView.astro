@@ -98,7 +98,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         </div>
       </div>
       <div class="hero-media">
-        <div class="hero-slides">
+        <div class="hero-slides" id="hero-slides">
           {slides.map((sl, i) => (
             <figure class:list={['hero-slide', i === 0 && 'is-on']} id={`hero-slide-${i}`} data-i={i} data-audience={sl.audience} data-shapes={sl.shapesPos} aria-hidden={i === 0 ? undefined : 'true'}>
               {/* slides 2 and 3 are hidden for the first 6 s: site.js loads them after the page has loaded */}
@@ -130,7 +130,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
               </button>
             ))}
           </div>
-          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause animation'}><span aria-hidden="true"></span></button>
+          <button type="button" class="hero-pause" data-hero-pause aria-pressed="false" aria-controls="hero-slides" aria-label={ar ? 'إيقاف حركة الصور' : 'Pause the slideshow'}><span aria-hidden="true"></span></button>
         </div>
       </div>
     </div>
@@ -225,7 +225,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
           <div class="ts-ctrl" data-rail-ctrl="hwt">
             <button class="ts-btn ts-prev" type="button" data-rail-nav="-1" aria-controls="hwt-track" aria-label={ar ? 'اللي قبلها' : 'Previous'}><Icon name="arrow" class="arrow" /></button>
             <button class="ts-btn ts-next" type="button" data-rail-nav="1" aria-controls="hwt-track" aria-label={ar ? 'اللي بعدها' : 'Next'}><Icon name="arrow" class="arrow" /></button>
-            <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause sliding'}><span aria-hidden="true"></span></button>
+            <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-controls="hwt-track" aria-label={ar ? 'إيقاف حركة «إزاي بنعلّم»' : 'Pause How we teach'}><span aria-hidden="true"></span></button>
           </div>
         </div>
         <ul class="hwt-track" id="hwt-track" data-rail="hwt" data-rail-interval="7000" aria-label={t(TE.title, lang)} tabindex="0">
@@ -291,7 +291,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
             <div class="ts-ctrl" data-rail-ctrl="ts">
               <button class="ts-btn ts-prev" type="button" data-rail-nav="-1" aria-controls="ts-track" aria-label={ar ? 'القصة اللي قبلها' : 'Previous story'}><Icon name="arrow" class="arrow" /></button>
               <button class="ts-btn ts-next" type="button" data-rail-nav="1" aria-controls="ts-track" aria-label={ar ? 'القصة اللي بعدها' : 'Next story'}><Icon name="arrow" class="arrow" /></button>
-              <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause sliding'}><span aria-hidden="true"></span></button>
+              <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-controls="ts-track" aria-label={ar ? 'إيقاف حركة القصص' : 'Pause the stories'}><span aria-hidden="true"></span></button>
             </div>
           )}
         </div>
