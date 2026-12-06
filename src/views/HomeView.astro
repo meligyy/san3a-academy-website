@@ -33,6 +33,16 @@ const latestNews = news.slice(0, 1);
 // one short line from their own words (`pull` in home.json) and a short role; "Full story" opens it on /stories/.
 // Only published stories with their own photo show, so no one else's face sits next to a named quote.
 const [qo, qc] = lang === 'ar' ? ['«', '»'] : ['“', '”'];
+// How we teach (owner's request, 2026-12): three short slides, practical / portfolio / community, from facts on
+// file: kits lent on the electronics courses (owned or rented on the Maker Diploma), Fab Lab access, mentoring,
+// TinkerCAD simulation, the weekly Maker Journal portfolio, 100+ job opportunities (profile, Jul 2026), 12 partners.
+const TE = H.teach;
+const faces = stories.filter((x) => x.image && x.imageKind === 'person').slice(0, 8);
+const HJ = {
+  box: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M32 8 56 20v24L32 56 8 44V20z" fill="#F7DADB"/><path d="M8 20l24 12 24-12M32 32v24"/><circle cx="33" cy="20" r="4" stroke="#CF2027"/><path d="M13 31h6v4h5M39 45h5v-4h6" stroke="#CF2027"/></svg>',
+  node: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="18" y="24" width="28" height="26" rx="4"/><rect x="26" y="31" width="12" height="12" rx="1.5" fill="currentColor"/><path d="M22 50v6M28 50v6M36 50v6M42 50v6"/><path d="M24 17a12 12 0 0 1 16 0M19 11a19 19 0 0 1 26 0" stroke="#CF2027"/></svg>',
+  print: '<svg viewBox="0 0 64 64" fill="none" stroke-width="3" stroke-linecap="round"><path d="M32 5v14M26 14l6 6 6-6" stroke="currentColor"/><path d="M20 27h24M18 33h28M18 39h28M18 45h28M20 51h24" stroke="#CF2027"/><path d="M12 57h40" stroke="currentColor"/></svg>',
+};
 const homeStories = (H.proof.stories || [])
   .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x && x.image ? { x, pull: t(e.pull, lang) || t(x.quoteShort || x.quote, lang), role: t(e.role || x.role, lang) } : null; })
   .filter(Boolean);
@@ -200,6 +210,75 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
       </div>
     </div>
   </section>
+
+  {TE && (
+    <section class="section hwt" aria-labelledby="hwt-h">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{t(TE.eyebrow, lang)}</span>
+          <h2 class="h-xl" id="hwt-h">{t(TE.title, lang)}</h2>
+          <p class="lead hwt-lead">{t(TE.lead, lang)}</p>
+        </div></div>
+        <div class="hwt-bar">
+          <div class="hwt-tabs" data-rail-tabs="hwt" role="group" aria-label={t(TE.eyebrow, lang)}>
+            {TE.slides.map((sl, i) => <button type="button" data-rail-go={i} aria-controls="hwt-track" aria-current={i === 0 ? 'true' : undefined}><b class="ltr">{`0${i + 1}`}</b> {t(sl.label, lang)}</button>)}
+          </div>
+          <div class="ts-ctrl" data-rail-ctrl="hwt">
+            <button class="ts-btn ts-prev" type="button" data-rail-nav="-1" aria-controls="hwt-track" aria-label={ar ? 'اللي قبلها' : 'Previous'}><Icon name="arrow" class="arrow" /></button>
+            <button class="ts-btn ts-next" type="button" data-rail-nav="1" aria-controls="hwt-track" aria-label={ar ? 'اللي بعدها' : 'Next'}><Icon name="arrow" class="arrow" /></button>
+            <button class="ts-btn ts-pause" type="button" data-rail-pause aria-pressed="false" aria-label={ar ? 'إيقاف الحركة' : 'Pause sliding'}><span aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <ul class="hwt-track" id="hwt-track" data-rail="hwt" data-rail-interval="7000" aria-label={t(TE.title, lang)}>
+          {TE.slides.map((sl, i) => (
+            <li class:list={['hwt-card', `hwt-card--${sl.key}`]}>
+              <div class="hwt-copy">
+                <p class="hwt-k"><span class="ltr">{`0${i + 1}`}</span> · {t(sl.label, lang)}</p>
+                <h3 class="hwt-t">{t(sl.title, lang)}</h3>
+                <p class="hwt-p">{t(sl.text, lang)}</p>
+                {sl.chips && (
+                  <>
+                    <p class="hwt-more">{t(sl.more, lang)}</p>
+                    <ul class="hwt-chips">{sl.chips.map((c) => <li><Icon name={c.icon} />{c[lang] || c.en}</li>)}</ul>
+                  </>
+                )}
+              </div>
+              {sl.image && (
+                <div class="hwt-vis hwt-photo">
+                  <Img src={sl.image} alt={altFor(sl.image, lang)} sizes="(max-width: 760px) 86vw, 460px" loading="lazy" decoding="async" style={sl.focus ? `object-position:${sl.focus}` : undefined} />
+                  {sl.badge && <span class="hwt-badge"><Icon name="tool" />{t(sl.badge, lang)}</span>}
+                </div>
+              )}
+              {sl.projects && (
+                <div class="hwt-vis hwt-journal" aria-hidden="true">
+                  <div class="hj-bar"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
+                  <div class="hj-grid">
+                    {sl.projects.map((pr) => (
+                      <div class="hj-item">
+                        <span class="hj-ic" set:html={HJ[pr.icon]} />
+                        <b>{pr[lang] || pr.en}</b>
+                        <span class="hj-tag">{t(pr.tag, lang)}</span>
+                        <em><Icon name="check" />{t(sl.done, lang)}</em>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {sl.stats && (
+                <div class="hwt-vis hwt-comm">
+                  <div class="hc-faces" aria-hidden="true">
+                    {faces.map((f) => <Img class="hc-face" src={f.image} alt="" sizes="56px" width="56" height="56" loading="lazy" decoding="async" style={f.imageFocus ? `object-position:${f.imageFocus}` : undefined} />)}
+                    <span class="hc-more"><Icon name="users" /></span>
+                  </div>
+                  <ul class="hc-stats">{sl.stats.map((st) => <li><b class="ltr">{st.n}</b><span>{st[lang] || st.en}</span></li>)}</ul>
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 
   <section class="section section--alt home-stories">
     <div class="container">

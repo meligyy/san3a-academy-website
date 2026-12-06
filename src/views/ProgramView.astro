@@ -4,11 +4,9 @@ import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import Shapes from '../components/Shapes.astro';
-import LiveStrip from '../components/LiveStrip.astro';
 import TallyEmbed from '../components/TallyEmbed.astro';
 import ProgramCard from '../components/ProgramCard.astro';
 import Faq from '../components/Faq.astro';
-import Lockup from '../components/Lockup.astro';
 import CaseCard from '../components/CaseCard.astro';
 import ProgramReading from '../components/ProgramReading.astro';
 import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
@@ -76,7 +74,18 @@ const facts = [
   ['globe', L.language, c.language],
   ['award', L.certificate, c.certificate],
   ['money', L.fees, c.price || L.fees_fallback],
-].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v, wide: String(v).length > 34 }));
+].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v }));
+// The hero card (owner, 2026-12: concise and evenly aligned): six facts in two even columns, each cut to its
+// first part ("3 months", "Beginner", "14 Dec 2026"); the full wording of every fact is in Overview (The details).
+const cut = (v) => String(v || '').split(/ · |، | — /)[0].trim(); // ' · ' and ' — ' add detail; Arabic lists use '، '
+const heroFacts = [
+  ['clock', L.duration, cut(c.duration)],
+  ['laptop', L.format, cut(c.formatLabel || (p.format ? L[`format_${p.format}`] : ''))],
+  ['level', p.audience === 'kids' ? L.age : L.level, cut(c.level)],
+  ['globe', L.language, cut(c.language)],
+  ['calendar', L.next_start, nextStart ? cut(nextStart) : L.next_start_fallback],
+  ['money', L.fees, c.price || L.fees_fallback],
+].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v }));
 
 // Mobile apply bar: the deciding facts (start + cost), not the title the visitor already knows.
 const firstPart = (v) => String(v || '').split(' · ')[0].trim();
@@ -137,16 +146,14 @@ const progCase = cases.find((x) => x.program === p.slug);
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
-          {p.commercial && <LiveStrip slug={p.liveKey || p.slug} lang={lang} dark nextRound={p.nextRound} />}
         </div>
         <aside class="facts-card" aria-label={L.key_facts}>
           <ul class="info-list">
-            {facts.map((f) => (
-              <li class:list={['info-item', f.wide && 'info-item--wide']}><Icon name={f.ic} diamond /><div><b>{f.k}</b><span>{f.v}</span></div></li>
+            {heroFacts.map((f) => (
+              <li class="info-item"><Icon name={f.ic} diamond /><div><b>{f.k}</b><span>{f.v}</span></div></li>
             ))}
           </ul>
           {hasFees && <a class="facts-more" href="#fees">{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
-          <div class="facts-lockup"><Lockup audience={pathOf(p.audience)} lang={lang} /></div>
         </aside>
       </div>
     </div>
@@ -171,6 +178,12 @@ const progCase = cases.find((x) => x.program === p.slug);
         )}
       </div>
       <div>
+        <div class="card card-pad details-card">
+          <h3 class="h-sm">{L.details_title}</h3>
+          <ul class="details-list">
+            {facts.map((f) => <li><Icon name={f.ic} /><div><b>{f.k}</b><span>{f.v}</span></div></li>)}
+          </ul>
+        </div>
         {has(c.skills) && (
           <div class="card card-pad">
             <h3 class="h-sm">{L.skills}</h3>
@@ -357,7 +370,6 @@ const progCase = cases.find((x) => x.program === p.slug);
         </div>
       )}
       <div class="apply-steps">
-        {p.commercial && formId && <LiveStrip slug={p.liveKey || p.slug} lang={lang} nextRound={p.nextRound} />}
         {has(c.applySteps) && (
           <ol class="steps">
             {c.applySteps.map((st, i) => (

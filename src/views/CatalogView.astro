@@ -4,7 +4,6 @@ import Icon from '../components/Icon.astro';
 import HeroBg from '../components/HeroBg.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import ProgramCard from '../components/ProgramCard.astro';
-import LiveTicker from '../components/LiveTicker.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { lp } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
@@ -51,7 +50,6 @@ const itemList = {
       <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_programs }]} />
       <h1 class="display">{L.catalog_title}</h1>
       <p class="lead">{L.catalog_lead}</p>
-      <div class="ph-ticker"><LiveTicker lang={lang} dark /></div>
     </div>
     <div class="stripe-edge" aria-hidden="true"></div>
   </section>

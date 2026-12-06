@@ -251,7 +251,10 @@
   // ---- home stories: a sliding row of cards. Arrows step one card (wrapping at the ends); it also slides on its own
   // every 5 s while on screen, except on hover, keyboard focus or a touch, after the Pause button, or with reduced motion ----
   d.querySelectorAll('[data-rail]').forEach(function (track) {
-    var ctrl = d.querySelector('[data-rail-ctrl="' + track.getAttribute('data-rail') + '"]');
+    var name = track.getAttribute('data-rail');
+    var ctrl = d.querySelector('[data-rail-ctrl="' + name + '"]');
+    var ms = +track.getAttribute('data-rail-interval') || 5000;
+    var tabs = [].slice.call(d.querySelectorAll('[data-rail-tabs="' + name + '"] [data-rail-go]'));
     var rtl = getComputedStyle(track).direction === 'rtl';
     var max = function () { return track.scrollWidth - track.clientWidth; };
     var pos = function () { return Math.abs(track.scrollLeft); }; // RTL scrollLeft runs negative
@@ -269,7 +272,22 @@
     var update = function () { if (ctrl) ctrl.classList.toggle('is-static', max() <= 2); };
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var paused = reduce, held = false, seen = false, timer = null;
-    var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !held && seen && !d.hidden) go(1); }, 5000); };
+    var restart = function () { clearInterval(timer); timer = setInterval(function () { if (!paused && !held && seen && !d.hidden) go(1); }, ms); };
+    // numbered tabs (optional): jump to a card; the tab of the card in view is marked as current
+    var goTo = function (i) {
+      var f = track.children[0], c = track.children[i];
+      if (!f || !c) return;
+      var x = rtl ? -((f.offsetLeft + f.offsetWidth) - (c.offsetLeft + c.offsetWidth)) : c.offsetLeft - f.offsetLeft;
+      track.scrollTo({ left: x, behavior: 'smooth' });
+    };
+    var markT;
+    var mark = function () {
+      if (!tabs.length) return;
+      var i = max() - pos() <= 4 ? track.children.length - 1 : Math.round(pos() / step());
+      tabs.forEach(function (b, k) { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    };
+    tabs.forEach(function (b) { b.addEventListener('click', function () { goTo(+b.getAttribute('data-rail-go')); restart(); }); });
+    track.addEventListener('scroll', function () { clearTimeout(markT); markT = setTimeout(mark, 80); }, { passive: true });
     if (ctrl) {
       ctrl.querySelectorAll('[data-rail-nav]').forEach(function (b) {
         b.addEventListener('click', function () { go(+b.getAttribute('data-rail-nav')); restart(); });
