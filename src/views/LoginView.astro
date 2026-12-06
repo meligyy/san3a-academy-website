@@ -226,7 +226,7 @@ const ICON = {
   .auth-stripe { position: absolute; left: 0; right: 0; bottom: 0; }
 
   /* the card */
-  .auth-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: 0 18px 44px rgba(36,13,24,.08); padding: clamp(18px, 3svh, 32px) clamp(18px, 2.6vw, 32px); }
+  .auth-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: 0 18px 44px rgba(36,13,24,.08); padding: clamp(18px, 3svh, 32px) clamp(18px, 2.6vw, 32px); }
   .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--paper-alt); margin-bottom: var(--gap); }
   .auth-tabs button { min-height: 40px; border: 0; background: transparent; border-radius: 999px; font: inherit; font-weight: 700; color: var(--ink-3); cursor: pointer; }
   .auth-tabs button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(36,13,24,.12); }
@@ -290,7 +290,7 @@ const ICON = {
   .auth-soon-b { margin: 0 0 14px; color: var(--ink-2); font-size: .95rem; }
   .auth-soon-a { display: flex; flex-wrap: wrap; gap: 10px; }
   .auth-back { margin-top: 10px; }
-  .auth-consent { margin: calc(var(--gap) * .8) 0 0; text-align: center; font-size: .78rem; line-height: 1.45; color: var(--ink-3); }
+  .auth-consent { margin: auto 0 0; padding-top: calc(var(--gap) * .8); text-align: center; font-size: .78rem; line-height: 1.45; color: var(--ink-3); }
   .auth-done { display: grid; justify-items: center; gap: 8px; text-align: center; padding: 10px 0 4px; }
   .auth-avatar { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: var(--night); color: #fff; font-family: var(--f-display); font-weight: 800; font-size: 1.5rem; background-size: cover; background-position: center; }
   .auth-done-t { margin: 4px 0 0; font-size: 1.05rem; }

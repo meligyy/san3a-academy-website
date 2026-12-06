@@ -41,8 +41,8 @@
 
   // ---------- modes: signin | signup | reset | link ----------
   var view = new URLSearchParams(location.search).get('mode') === 'signup' ? 'signup' : 'signin';
-  function setView(v, focusHeading) {
-    view = v;
+  // what a view shows (fields, words, buttons); setView adds the URL, focus and clean-up
+  function applyView(v) {
     var isUp = v === 'signup', isIn = v === 'signin', isReset = v === 'reset', isLink = v === 'link';
     $$('[data-auth-tab]').forEach(function (b) { if (b.closest('.auth-tabs')) b.setAttribute('aria-pressed', String(b.getAttribute('data-auth-tab') === (isUp ? 'signup' : 'signin'))); });
     $$('[data-only="signup"]').forEach(function (el) { el.hidden = !isUp; });
@@ -64,6 +64,11 @@
       magicBtn.hidden = mode === 'lms' || isUp;
       magicBtn.textContent = isLink || isReset ? (isReset ? (lang === 'ar' ? 'رجوع لتسجيل الدخول' : 'Back to sign in') : W.usePassword) : W.magic;
     }
+  }
+  function setView(v, focusHeading) {
+    view = v;
+    var isUp = v === 'signup';
+    applyView(v);
     clearErrors(); hideStatus();
     if (soon && !soon.hidden) { soon.hidden = true; if (form) form.hidden = false; }
     try {
@@ -350,4 +355,23 @@
   }
 
   setView(view, false);
+
+  // ---------- one card size for both tabs ----------
+  // Beside the dark panel (wide screens) the card keeps the height of the taller tab, so switching between
+  // Sign in and Create account doesn't resize both panels or move the page. Phones keep their own fit.
+  var card = $('.auth-card');
+  var wide = window.matchMedia ? window.matchMedia('(min-width: 901px)') : null;
+  function lockHeight() {
+    if (!card) return;
+    card.style.minHeight = '';
+    if (!wide || !wide.matches || (form && form.hidden)) return;
+    var h = 0;
+    ['signin', 'signup'].forEach(function (v) { applyView(v); h = Math.max(h, card.offsetHeight); });
+    applyView(view);
+    card.style.minHeight = h + 'px';
+  }
+  lockHeight();
+  if (d.fonts && d.fonts.ready) d.fonts.ready.then(lockHeight);
+  var lockT;
+  window.addEventListener('resize', function () { clearTimeout(lockT); lockT = setTimeout(lockHeight, 150); });
 })();
