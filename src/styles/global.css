@@ -349,11 +349,9 @@ html[lang="ar"] .info-item b { text-transform: none; }
   box-shadow: 0 24px 48px rgba(36,13,24,.12); display: none;
 }
 .mega.is-open { display: block; max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain; }
-/* school age and teachers share the first column, the long university & careers list runs in two, the flagship closes the row */
-.mega-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; grid-template-areas: "school university side" "teaching university side"; gap: 22px 28px; padding-block: 24px 26px; }
-.mega-col[data-audience="school"] { grid-area: school; }
-.mega-col[data-audience="university"] { grid-area: university; }
-.mega-col[data-audience="teaching"] { grid-area: teaching; }
+/* Programs menu: one column per product type (diploma, bootcamps, courses, workshops) in two columns, the flagship beside them */
+.mega-inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.15fr); grid-auto-rows: auto; grid-template-areas: none; gap: 22px 28px; padding-block: 24px 26px; }
+.mega-inner:not(.mega-inner--blog) > .mega-side { grid-area: auto; grid-column: 3; grid-row: 1 / span 2; }
 .mega-h { font-family: var(--f-body); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; display: flex; gap: 8px; align-items: center; }
 html[lang="ar"] .mega-h { letter-spacing: 0; font-size: .95rem; text-transform: none; }
 .mega-h .sw { width: 22px; height: 4px; background: var(--accent); border-radius: 2px; }
@@ -1875,3 +1873,9 @@ html[lang="ar"] .home-stories .story-text { line-height: 1.8; }
 .lms-pop--start { inset-inline-end: auto; inset-inline-start: 0; }
 .lms-pop--start::before { inset-inline-end: auto; inset-inline-start: 22px; }
 .hero-cta .lms-wrap { flex: 0 0 auto; }
+
+/* "Flagship": the Maker Diploma, in the Programs menu, the phone menu and on its page */
+.flag-badge { display: inline-flex; align-items: center; margin-inline-start: 8px; padding: 2px 8px; border-radius: 999px; background: var(--red); color: #fff; font-size: .66rem; font-style: normal; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; line-height: 1.5; vertical-align: 2px; }
+html[lang="ar"] .flag-badge { letter-spacing: 0; text-transform: none; font-size: .74rem; }
+.badge.badge--flagship { display: inline-flex; align-items: center; gap: 6px; background: var(--red); border-color: var(--red); color: #fff; }
+.badge.badge--flagship svg { width: 15px; height: 15px; }

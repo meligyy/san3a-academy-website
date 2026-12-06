@@ -25,13 +25,9 @@ const L = s(lang);
 const H = home;
 const ar = lang === 'ar';
 // Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
-const featured = (() => {
-  const live = (p) => p.status !== 'closed';
-  const pool = featuredPrograms().filter(live);
-  const out = AUDIENCES.map((a) => pool.find((p) => p.audience === a) || programsFor(a).filter(live)[0]).filter(Boolean);
-  for (const p of pool) { if (out.length < 3 && !out.includes(p)) out.push(p); }
-  return out.slice(0, 3);
-})();
+// Featured programs: the first three featured (listed) programs in their order: the commercial products
+// (owner, 2026-12: no teachers' bootcamp here)
+const featured = featuredPrograms().filter((p) => p.status !== 'closed' && p.audience !== 'educators').slice(0, 3);
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 1);
 // Home stories: three programs, not three of the same (owner's request). The picks in home.json; a story
@@ -95,11 +91,8 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <p class="lead hero-lead">{leadA}{leadB && <span class="lead-more"> {leadB}</span>}</p>
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
-          {/* the LMS: "Learn online" says it is coming soon (a small message, like the header's Sign in did) */}
-          <span class="lms-wrap lms-wrap--hero">
-            <button type="button" class="btn btn-lg btn-text" aria-expanded="false" aria-controls="lms-soon-hero" data-lms-soon data-track="lms_hero_click">{t(H.hero.ctaSecondary, lang)}</button>
-            <span class="lms-pop lms-pop--start" id="lms-soon-hero" role="status" data-msg={L.lms_soon} hidden></span>
-          </span>
+          {/* the LMS: "Learn online" opens the sign-in page (accounts open with the LMS) */}
+          <a class="btn btn-lg btn-text" href={lp(lang, '/login/')} data-track="lms_hero_click">{t(H.hero.ctaSecondary, lang)}</a>
         </div>
       </div>
       <div class="hero-media">
@@ -159,7 +152,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
 
   {/* Find your pathway: "I'm a…" chips; each draws a road of up to three stops (start here, level up, go further).
       It is #paths, where the hero's "Find your path" button lands. */}
-  {pathways.length > 0 && (
+  {pathways.length > 0 && !PW.hidden && (
     <section id="paths" class="section section--alt pw" aria-labelledby="pw-h">
       <div class="container">
         <div class="section-head"><div>

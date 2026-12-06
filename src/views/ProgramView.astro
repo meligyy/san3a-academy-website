@@ -123,6 +123,7 @@ const progCase = cases.find((x) => x.program === p.slug);
         <div>
           <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_programs, href: '/programs/' }, { label: c.title }]} />
           <div class="badges">
+            {p.flagship && <span class="badge badge--flagship"><Icon name="award" />{L.flagship}</span>}
             <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
             <span class:list={['badge', statusClass]}>{L[statusKey] || L.status_open}</span>

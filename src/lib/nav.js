@@ -39,10 +39,17 @@ export function hasApplyForm(p, lang) {
   return typeof entry === 'object' ? !!(entry[lang] || entry.en || entry.ar) : true;
 }
 
-/** Programs menu columns: one per stage (school age, university & careers, teachers); an empty stage has no column. */
-export const audienceGroups = () => STAGES.map((key) => ({ key, items: programsOnPath('learners').filter((p) => stageOf(p) === key) })).filter((g) => g.items.length);
-/** Phone menu: one group per path (For Learners). */
-export const pathGroups = () => PATHS.map((key) => ({ key, items: programsOnPath(key) })).filter((g) => g.items.length);
+/** Product types in menu order: the flagship diploma, then bootcamps, courses and workshops (owner, 2026-12). */
+export const TYPES = ['diploma', 'bootcamp', 'course', 'workshop'];
+const typeRank = (p) => { const i = TYPES.indexOf(p.type); return (i < 0 ? TYPES.length : i) * 1000 + (p.order ?? 99); };
+/** Programs menu columns: one per product type; a type with nothing listed has no column. */
+export const audienceGroups = () => {
+  const list = programsOnPath('learners');
+  const types = [...TYPES, ...new Set(list.map((p) => p.type).filter((t) => !TYPES.includes(t)))];
+  return types.map((key) => ({ key, items: list.filter((p) => p.type === key).sort((a, b) => typeRank(a) - typeRank(b)) })).filter((g) => g.items.length);
+};
+/** Phone menu: one group per path (Learners), its programs in the same type order as the Programs menu. */
+export const pathGroups = () => PATHS.map((key) => ({ key, items: [...programsOnPath(key)].sort((a, b) => typeRank(a) - typeRank(b)) })).filter((g) => g.items.length);
 
 /** Footer program list: at least one program per audience, then the next featured ones,
  *  shown grouped by audience (kids → youth → educators). */

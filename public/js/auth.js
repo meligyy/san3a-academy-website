@@ -46,6 +46,7 @@
     var isUp = v === 'signup', isIn = v === 'signin', isReset = v === 'reset', isLink = v === 'link';
     $$('[data-auth-tab]').forEach(function (b) { if (b.closest('.auth-tabs')) b.setAttribute('aria-pressed', String(b.getAttribute('data-auth-tab') === (isUp ? 'signup' : 'signin'))); });
     $$('[data-only="signup"]').forEach(function (el) { el.hidden = !isUp; });
+    var meter = $('.auth-meter'); if (meter) meter.hidden = !(isUp && f.password && f.password.value);
     $$('[data-only="signin"]').forEach(function (el) { el.hidden = !isIn; });
     if (heading) heading.textContent = isReset ? W.reset_title : isUp ? W.h_up : W.h_in;
     if (sub) sub.textContent = isReset ? W.reset_sub : isUp ? W.sub_up : W.sub_in;
@@ -63,7 +64,8 @@
       magicBtn.hidden = mode === 'lms' || isUp;
       magicBtn.textContent = isLink || isReset ? (isReset ? (lang === 'ar' ? 'رجوع لتسجيل الدخول' : 'Back to sign in') : W.usePassword) : W.magic;
     }
-    clearErrors(); hideStatus(); if (soon) soon.hidden = true;
+    clearErrors(); hideStatus();
+    if (soon && !soon.hidden) { soon.hidden = true; if (form) form.hidden = false; }
     try {
       var u = new URL(location.href);
       if (isUp) u.searchParams.set('mode', 'signup'); else u.searchParams.delete('mode');
@@ -96,12 +98,22 @@
   }
   function hideStatus() { if (statusEl) { statusEl.hidden = true; statusEl.textContent = ''; } }
   function busy(on) { if (submit) { submit.classList.toggle('is-busy', on); submit.setAttribute('aria-busy', String(on)); } }
+  // coming soon takes the form's place (the card keeps its size, so the page still fits one screen)
   function showSoon() {
     if (!soon) return;
+    [socials, orLine, form].forEach(function (el) { if (el) el.hidden = true; });
     soon.hidden = false;
-    soon.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     soon.focus({ preventScroll: true });
   }
+  function hideSoon() {
+    if (!soon) return;
+    soon.hidden = true;
+    if (form) form.hidden = false;
+    setView(view, false);
+    var first = view === 'signup' && f.name ? f.name : f.email; if (first) first.focus();
+  }
+  var backBtn = $('[data-auth-back]');
+  if (backBtn) backBtn.addEventListener('click', hideSoon);
 
   // ---------- email: typo fixes and provider hints ----------
   var DOMAINS = ['gmail.com', 'yahoo.com', 'hotmail.com', 'outlook.com', 'icloud.com', 'live.com', 'googlemail.com', 'me.com', 'msn.com', 'yahoo.co.uk', 'aucegypt.edu'];
@@ -173,6 +185,7 @@
   var bar = $('[data-auth-bar]'), sLabel = $('[data-auth-strength]');
   if (f.password) f.password.addEventListener('input', function () {
     setErr('password', '');
+    var meterEl = $('.auth-meter'); if (meterEl) meterEl.hidden = !(view === 'signup' && f.password.value);
     if (view !== 'signup') return;
     var r = strength(f.password.value);
     ['len', 'num', 'case'].forEach(function (k) { var li = root.querySelector('[data-req="' + k + '"]'); if (li) li.classList.toggle('is-ok', r[k]); });
