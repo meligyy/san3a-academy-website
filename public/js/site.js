@@ -585,6 +585,20 @@
       header.addEventListener('focusin', function () { d.body.classList.remove('hdr-tucked'); });
     }
   }
+  // ---- program pages: In person / Online toggle (html[data-delivery]); ?mode=online opens the online view ----
+  var modeBtns = d.querySelectorAll('[data-mode-set]');
+  if (modeBtns.length) {
+    var modeStatus = d.querySelector('[data-mode-status]');
+    var setMode = function (m, user) {
+      if (m === 'online') d.documentElement.setAttribute('data-delivery', 'online'); else d.documentElement.removeAttribute('data-delivery');
+      modeBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-mode-set') === m ? 'true' : 'false'); });
+      if (!user) return;
+      if (modeStatus) modeStatus.textContent = modeStatus.getAttribute(m === 'online' ? 'data-online' : 'data-inperson') || '';
+      try { var u = new URL(location.href); if (m === 'online') u.searchParams.set('mode', 'online'); else u.searchParams.delete('mode'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
+    };
+    modeBtns.forEach(function (b) { b.addEventListener('click', function () { setMode(b.getAttribute('data-mode-set'), true); }); });
+    setMode(d.documentElement.getAttribute('data-delivery') === 'online' ? 'online' : 'inperson', false);
+  }
   var mobileApply = d.querySelector('[data-mobile-apply]');
   // the bar steps aside when its own section is on screen: #apply on program pages, #enquire on /partners/
   var applySec = d.getElementById((mobileApply && mobileApply.getAttribute('data-hide-at')) || 'apply');

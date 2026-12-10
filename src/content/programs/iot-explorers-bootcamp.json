@@ -184,7 +184,7 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "Rounds are currently held at Fab Lab Egypt in Maadi, Cairo. Tell us your governorate in the form — we use it to plan rounds in other governorates."
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens."
       },
       {
         "q": "How do I register and pay?",
@@ -357,7 +357,7 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات حاليًا بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح."
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
@@ -365,5 +365,36 @@
       }
     ]
   },
-  "imageFocus": "50% 62%"
+  "imageFocus": "50% 62%",
+  "online": {
+    "status": "soon",
+    "en": {
+      "statusLabel": "Online · coming soon",
+      "formatLabel": "Online",
+      "location": "Online, from anywhere",
+      "nextStart": "Opening soon",
+      "lead": "An online version of IoT Explorers is on the way. Leave your details and we’ll tell you first when it opens, with its schedule and fees.",
+      "requirements": [
+        "Adults 20+",
+        "No prior programming, electronics or IoT experience",
+        "A laptop and a stable internet connection"
+      ],
+      "syllabusNote": "This is the in-person syllabus. The online version’s sessions are shared when it opens.",
+      "h1Desc": "Hands-on Internet of Things course with ESP32, online"
+    },
+    "ar": {
+      "statusLabel": "أونلاين · قريبًا",
+      "formatLabel": "أونلاين",
+      "location": "أونلاين، من أي مكان",
+      "nextStart": "بيفتح قريبًا",
+      "lead": "نسخة أونلاين من IoT Explorers جاية في السكة. سيب بياناتك وهنبلّغك أول ما تفتح، بمواعيدها ورسومها.",
+      "requirements": [
+        "سن ٢٠ سنة فأكتر",
+        "مش محتاج خبرة سابقة في البرمجة أو الإلكترونيات أو إنترنت الأشياء",
+        "لابتوب وإنترنت مستقر"
+      ],
+      "syllabusNote": "ده منهج النسخة الحضورية. سيشنز النسخة الأونلاين بتتعلن أول ما تفتح.",
+      "h1Desc": "كورس عملي في إنترنت الأشياء بـESP32، أونلاين"
+    }
+  }
 }

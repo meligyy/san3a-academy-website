@@ -190,7 +190,7 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "Rounds are currently held at Fab Lab Egypt in Maadi, Cairo. Tell us your governorate in the form — we use it to plan rounds in other governorates."
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens."
       },
       {
         "q": "How do I register and pay?",
@@ -369,7 +369,7 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات حاليًا بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. اكتب محافظتك في الاستمارة — بنجمعها علشان نخطط لدفعات في محافظات تانية."
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح."
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
@@ -377,5 +377,108 @@
       }
     ]
   },
-  "imageFocus": "38% 50%"
+  "imageFocus": "38% 50%",
+  "online": {
+    "status": "soon",
+    "en": {
+      "statusLabel": "Online · coming soon",
+      "duration": "17 live sessions · 2 hours each",
+      "formatLabel": "Online · live on Google Meet",
+      "location": "Online, from anywhere",
+      "nextStart": "Opening soon",
+      "lead": "The online version runs live on Google Meet. You start in San3a Bench, a circuit simulator in your browser, then build with your own ESP32-S3 kit and finish with an AI project of your own.",
+      "points": [
+        "Live 2-hour sessions for up to 12 learners, with two instructors",
+        "Part A: 5 foundation sessions in San3a Bench, in your browser, with no kit needed yet",
+        "Part B: 12 sessions with your ESP32-S3 kit: sound, image and sensor AI, then TinyML on the board",
+        "Short videos before each session, and a recording if you miss one",
+        "An individual final project, from a real problem to a working demo"
+      ],
+      "requirements": [
+        "Adults 20+",
+        "No prior machine-learning experience",
+        "A laptop with Chrome or Edge, a webcam and a microphone",
+        "A stable internet connection",
+        "The ESP32-S3 kit for Part B: how you get it is shared when you register"
+      ],
+      "journey": [
+        {
+          "title": "Part A · Foundations in your browser",
+          "meta": "5 sessions · San3a Bench",
+          "items": [
+            "Hello ESP32",
+            "Inputs and decisions",
+            "Variables, loops and fading",
+            "Reading the world",
+            "Libraries, serial commands and a checkpoint"
+          ]
+        },
+        {
+          "title": "Part B · Physical AI with your kit",
+          "meta": "12 sessions · ESP32-S3",
+          "items": [
+            "From the simulator to a real board",
+            "Sound AI: teach a machine to hear, then control the board with your voice",
+            "Image AI: data makes the model, then image-controlled systems",
+            "Sensors: rules from sensor data, then your own dataset",
+            "Edge AI: your first TinyML model, then a fully autonomous system",
+            "Final project: from problem to plan, build and deploy, then improve and present"
+          ]
+        }
+      ],
+      "syllabusTitle": "17 live sessions, from your browser to on-device AI",
+      "syllabusLead": "Part A runs in San3a Bench, in your browser. Part B adds your ESP32-S3 kit and AI models, and ends with your own project.",
+      "h1Desc": "Hands-on AI, TinyML & ESP32 course, live online"
+    },
+    "ar": {
+      "statusLabel": "أونلاين · قريبًا",
+      "duration": "١٧ سيشن لايف · ساعتين للسيشن",
+      "formatLabel": "أونلاين · لايف على Google Meet",
+      "location": "أونلاين، من أي مكان",
+      "nextStart": "بيفتح قريبًا",
+      "lead": "النسخة الأونلاين لايف على Google Meet. بتبدأ على San3a Bench، محاكي دوائر بيشتغل في المتصفح، وبعدها بتبني بكيت ESP32-S3 بتاعك، وبتختم بمشروع ذكاء اصطناعي من فكرتك.",
+      "points": [
+        "سيشنز لايف مدتها ساعتين، لحد ١٢ متعلم مع اتنين مدربين",
+        "الجزء الأول: ٥ سيشنز أساسيات على San3a Bench في المتصفح، من غير ما تحتاج كيت",
+        "الجزء التاني: ١٢ سيشن بكيت ESP32-S3: ذكاء اصطناعي للصوت والصورة والحساسات، وبعدها TinyML على البوردة",
+        "فيديوهات قصيرة قبل كل سيشن، وتسجيل لو فاتك سيشن",
+        "مشروع نهائي فردي، من مشكلة حقيقية لديمو شغّال"
+      ],
+      "requirements": [
+        "سن ٢٠ سنة فأكتر",
+        "مش محتاج خبرة سابقة في التعلم الآلي",
+        "لابتوب عليه Chrome أو Edge، وكاميرا ومايك",
+        "إنترنت مستقر",
+        "كيت ESP32-S3 للجزء التاني: بنقولك إزاي تاخده لما تسجّل"
+      ],
+      "journey": [
+        {
+          "title": "الجزء الأول · أساسيات في المتصفح",
+          "meta": "٥ سيشنز · San3a Bench",
+          "items": [
+            "أهلًا ESP32",
+            "المدخلات والقرارات",
+            "المتغيرات والتكرار والإضاءة المتدرجة",
+            "قراءة العالم من حواليك",
+            "المكتبات وأوامر السيريال ونقطة مراجعة"
+          ]
+        },
+        {
+          "title": "الجزء التاني · Physical AI بالكيت بتاعك",
+          "meta": "١٢ سيشن · ESP32-S3",
+          "items": [
+            "من المحاكي للبوردة الحقيقية",
+            "ذكاء الصوت: علّم الآلة تسمع، وبعدها تحكّم في البوردة بصوتك",
+            "ذكاء الصورة: الداتا هي اللي بتعمل الموديل، وبعدها أنظمة بتتحكم فيها الصور",
+            "الحساسات: قواعد من بيانات الحساسات، وبعدها الداتاسيت بتاعتك",
+            "الذكاء على البوردة (Edge AI): أول موديل TinyML ليك، وبعدها نظام بيشتغل لوحده تمامًا",
+            "المشروع النهائي: من المشكلة للخطة، وبعدها البناء والتشغيل، وبعدها التحسين والعرض"
+          ]
+        }
+      ],
+      "syllabusTitle": "١٧ سيشن لايف، من المتصفح للذكاء الاصطناعي على البوردة",
+      "syllabusLead": "الجزء الأول على San3a Bench في المتصفح. والجزء التاني بيضيف كيت ESP32-S3 بتاعك وموديلات الذكاء الاصطناعي، وبيخلص بمشروعك.",
+      "h1Desc": "كورس عملي في الذكاء الاصطناعي وTinyML وESP32، لايف أونلاين"
+    }
+  }
 }

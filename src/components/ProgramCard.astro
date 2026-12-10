@@ -52,7 +52,7 @@ const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.fu
     )}
     <div class="pcard-meta">
       {c.duration && <span><Icon name="clock" />{c.duration}</span>}
-      {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}</span>}
+      {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}{p.online && ` · ${L.online_soon}`}</span>}
       {f.who && <span><Icon name={p.audience === 'kids' ? 'users' : 'level'} />{f.who}</span>}
       {wide && c.location && <span><Icon name="pin" />{c.location}</span>}
     </div>

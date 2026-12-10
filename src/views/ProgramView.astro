@@ -138,6 +138,33 @@ const byLang = (v) => (v && typeof v === 'object' ? v[lang] || v.en : v);
 const heroOwn = byLang(p.heroImage);
 const heroSrc = heroOwn || p.image || '/images/photos/instructor-demo.jpg';
 const heroFocus = byLang(p.heroFocus) || p.imageFocus;
+// In person / Online (owner, 2026-12): a program with an `online` block gets a toggle in the hero. The online view
+// swaps the status, facts, call to action, requirements, fees and apply block (html[data-delivery="online"]).
+// While the online round isn't open (status 'soon'), its call to action is the online waitlist.
+const onl = p.online ? (p.online[lang] || p.online.en) : null;
+const onlSoon = !!onl && (p.online.status || 'soon') === 'soon';
+const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
+const onlHref = waitForm ? `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${p.slug}` : interestHref;
+const onlAttrs = waitForm ? { target: '_blank', rel: 'noopener', 'data-tally-popup': waitForm, 'data-source': `online_${p.slug}` } : {};
+const onlFacts = onl ? [
+  ['clock', L.duration, onl.duration],
+  ['laptop', L.format, onl.formatLabel || L.delivery_online],
+  ['level', L.level, c.level],
+  ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
+  ['pin', L.location, onl.location],
+  ['money', L.fees, onl.price || L.online_fee_fallback],
+].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
+const onlHeroFacts = onl ? [
+  ['clock', L.duration, cut(onl.duration)],
+  ['laptop', L.format, cut(onl.formatLabel || L.delivery_online)],
+  ['level', L.level, cut(c.level)],
+  ['globe', L.language, cut(c.language)],
+  ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
+  ['money', L.fees, onl.price || L.online_fee_fallback],
+].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
+// what each view shows: on a page without an online version, nothing is marked
+const IN = onl ? { 'data-mode': 'inperson' } : {};
+const ON = { 'data-mode': 'online' };
 ---
 <Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} noindex={!isListed(p)} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={pathOf(p.audience)}>
@@ -151,14 +178,28 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
             {p.flagship && <span class="badge badge--flagship"><Icon name="award" />{L.flagship}</span>}
             <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
-            <span class:list={['badge', statusClass]}>{c.statusLabel || L[statusKey] || L.status_open}</span>
+            <span class:list={['badge', statusClass]} {...IN}>{c.statusLabel || L[statusKey] || L.status_open}</span>
+            {onl && <span class="badge badge--soon" {...ON}>{onl.statusLabel || L.delivery_online}</span>}
             {p.funded && <span class="badge">{c.deliveredWith || L.funded_badge}</span>}
           </div>
-          <h1>{c.title}{c.h1Desc && <span class="h1-desc"><span class="sr-only"> — </span>{c.h1Desc}</span>}</h1>
+          <h1>{c.title}{c.h1Desc && <span class="h1-desc" {...(onl?.h1Desc ? IN : {})}><span class="sr-only"> — </span>{c.h1Desc}</span>}{onl?.h1Desc && <span class="h1-desc" {...ON}><span class="sr-only"> — </span>{onl.h1Desc}</span>}</h1>
           {c.tagline && <p class="tagline">{c.tagline}</p>}
-          {c.summary && <p class="summary">{c.summary}</p>}
+          {c.summary && <p class="summary" {...IN}>{c.summary}</p>}
+          {onl?.lead && <p class="summary" {...ON}>{onl.lead}</p>}
+          {onl && (
+            <>
+              {/* ?mode=online opens the online view before the page paints (site.js does the rest) */}
+              <script is:inline>if (/[?&]mode=online(&|$)/.test(location.search)) document.documentElement.setAttribute('data-delivery', 'online');</script>
+              <div class="mode-toggle" role="group" aria-label={L.delivery_label}>
+                <button type="button" aria-pressed="true" data-mode-set="inperson" data-track="delivery_toggle"><Icon name="pin" />{L.delivery_inperson}</button>
+                <button type="button" aria-pressed="false" data-mode-set="online" data-track="delivery_toggle"><Icon name="laptop" />{L.delivery_online}{onlSoon && <span class="soon-pill">{L.soon_pill}</span>}</button>
+              </div>
+              <p class="sr-only" aria-live="polite" data-mode-status data-online={L.delivery_showing_online} data-inperson={L.delivery_showing_inperson}></p>
+            </>
+          )}
           <div class="ph-cta">
-            <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
+            <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} {...IN}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
+            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify} <Icon name="arrow" class="arrow" /></a>}
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
@@ -166,11 +207,18 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
           {c.heroNote && <p class="ph-note"><Icon name="money" />{c.heroNote}</p>}
         </div>
         <aside class="facts-card" aria-label={L.key_facts}>
-          <ul class="info-list">
+          <ul class="info-list" {...IN}>
             {heroFacts.map((f) => (
               <li class="info-item"><Icon name={f.ic} diamond /><div><b>{f.k}</b><span>{f.v}</span></div></li>
             ))}
           </ul>
+          {onl && (
+            <ul class="info-list" {...ON}>
+              {onlHeroFacts.map((f) => (
+                <li class="info-item"><Icon name={f.ic} diamond /><div><b>{f.k}</b><span>{f.v}</span></div></li>
+              ))}
+            </ul>
+          )}
           {hasFees && <a class="facts-more" href="#fees">{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
         </aside>
       </div>
@@ -184,7 +232,8 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
         always one click away (feedback, 2026-12); phones have the bottom apply bar instead */}
     <div class="container subnav-row">
       <div class="subnav-tabs">{tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}</div>
-      <a class="btn btn-primary btn-sm subnav-apply" href={applyHref} data-track={applyTrack}>{formId ? L.apply_now : L.register_interest}</a>
+      <a class="btn btn-primary btn-sm subnav-apply" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
+      {onl && <a class="btn btn-primary btn-sm subnav-apply" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}</a>}
     </div>
   </nav>
 
@@ -199,12 +248,23 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
         )}
       </div>
       <div>
-        <div class="card card-pad details-card">
+        <div class="card card-pad details-card" {...IN}>
           <h3 class="h-sm">{L.details_title}</h3>
           <ul class="details-list">
             {facts.map((f) => <li><Icon name={f.ic} /><div><b>{f.k}</b><span>{f.v}</span></div></li>)}
           </ul>
         </div>
+        {onl && (
+          <div class="card card-pad details-card ol-card" {...ON}>
+            <h3 class="h-sm">{L.online_how}</h3>
+            {has(onl.points) ? (
+              <ul class="ol-points">{onl.points.map((x) => <li><Icon name="check" />{x}</li>)}</ul>
+            ) : onl.lead && <p class="muted">{onl.lead}</p>}
+            <ul class="details-list">
+              {onlFacts.map((f) => <li><Icon name={f.ic} /><div><b>{f.k}</b><span>{f.v}</span></div></li>)}
+            </ul>
+          </div>
+        )}
         {has(c.skills) && (
           <div class="card card-pad">
             <h3 class="h-sm">{L.skills}</h3>
@@ -232,10 +292,23 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
       <div class="container">
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{L.syllabus}</span>
-          <h2 class="h-xl">{c.syllabusTitle || (lang === 'ar' ? `${c.modules.length} وحدات من الفكرة للنموذج` : `${c.modules.length} modules, idea to working prototype`)}</h2>
-          {c.syllabusLead && <p class="lead">{c.syllabusLead}</p>}
+          <h2 class="h-xl" {...(onl?.journey ? IN : {})}>{c.syllabusTitle || (lang === 'ar' ? `${c.modules.length} وحدات من الفكرة للنموذج` : `${c.modules.length} modules, idea to working prototype`)}</h2>
+          {onl?.journey && <h2 class="h-xl" {...ON}>{onl.syllabusTitle}</h2>}
+          {c.syllabusLead && <p class="lead" {...(onl?.journey ? IN : {})}>{c.syllabusLead}</p>}
+          {onl?.journey && onl.syllabusLead && <p class="lead" {...ON}>{onl.syllabusLead}</p>}
+          {onl?.syllabusNote && <p class="ol-note" {...ON}>{onl.syllabusNote}</p>}
         </div></div>
-        <div class="modules">
+        {onl?.journey && (
+          <div class="ol-journey" {...ON}>
+            {onl.journey.map((part, i) => (
+              <div class="ol-part">
+                <p class="ol-part-h"><span class="num ltr">{idx(i + 1, lang, 2)}</span><span>{part.title}<small>{part.meta}</small></span></p>
+                <ol class="ol-steps">{part.items.map((x) => <li>{x}</li>)}</ol>
+              </div>
+            ))}
+          </div>
+        )}
+        <div class="modules" {...(onl?.journey ? IN : {})}>
           {c.modules.map((m, i) => (
             <details class="module" open={i === 0}>
               <summary>
@@ -347,7 +420,8 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
         </div></div>
         <div class="who">
           {has(c.whoFor) && <div class="who-box"><h3 class="h-sm">{L.who_for}</h3><ul>{c.whoFor.map((x) => <li>{x}</li>)}</ul></div>}
-          {has(c.requirements) && <div class="who-box"><h3 class="h-sm">{L.requirements}</h3><ul>{c.requirements.map((x) => <li>{x}</li>)}</ul></div>}
+          {has(c.requirements) && <div class="who-box" {...(has(onl?.requirements) ? IN : {})}><h3 class="h-sm">{L.requirements}</h3><ul>{c.requirements.map((x) => <li>{x}</li>)}</ul></div>}
+          {has(onl?.requirements) && <div class="who-box" {...ON}><h3 class="h-sm">{L.requirements}</h3><ul>{onl.requirements.map((x) => <li>{x}</li>)}</ul></div>}
         </div>
       </div>
     </section>
@@ -405,7 +479,16 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
           <span class="eyebrow"><span class="diamond"></span>{c.price ? L.fees_title : L.included_title}</span>
           <h2 class="h-xl">{c.fees?.title || L.fees_title}</h2>
         </div></div>
-        <div class="fees">
+        {onl && (
+          <div class="fees" {...ON}>
+            <div class="card card-pad">
+              <div class="price">{onl.price || L.online_fee_fallback}</div>
+              <p class="muted">{L.online_fees_body}</p>
+              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}</a>
+            </div>
+          </div>
+        )}
+        <div class="fees" {...IN}>
           <div class="card card-pad">
             {c.price && <div class="price">{c.price}</div>}
             {c.priceNote && <p class="muted">{c.priceNote}</p>}
@@ -439,7 +522,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
   <!-- Head, then the form, then the steps: on phones "Apply" lands on the form, and the steps reassure below it. -->
   <section id="apply" class="section">
     <div class="container apply-wrap">
-      <div class="apply-head">
+      <div class="apply-head" {...IN}>
         <span class="eyebrow"><span class="diamond"></span>{formId ? L.apply : L.register_interest}</span>
         <h2 class="h-xl">{c.applyTitle || (formId ? L.apply_title : L.register_interest)}</h2>
         <p class="lead mb-0">{c.applyLead || (formId ? L.apply_lead : L.interest_lead)}</p>
@@ -454,7 +537,21 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
           <p class="interest-addr">{L.interest_or} <a href={`mailto:${site.email}`} data-track="interest_click"><bdi>{site.email}</bdi></a></p>
         </div>
       )}
-      <div class="apply-steps">
+      {onl && (
+        <>
+          <div class="apply-head" {...ON}>
+            <span class="eyebrow"><span class="diamond"></span>{L.delivery_online}</span>
+            <h2 class="h-xl">{L.online_apply_title}</h2>
+            <p class="lead mb-0">{L.online_apply_lead}</p>
+          </div>
+          <div class="interest-card ol-apply" {...ON}>
+            <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
+            {onl.lead && <p class="muted">{onl.lead}</p>}
+            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify} <Icon name="arrow" class="arrow" /></a>
+          </div>
+        </>
+      )}
+      <div class="apply-steps" {...IN}>
         {has(c.applySteps) && (
           <ol class="steps">
             {c.applySteps.map((st, i) => (
@@ -484,7 +581,9 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
   <ProgramReading slug={p.slug} title={c.title} lang={lang} />
 
   <div class="mobile-apply" data-mobile-apply>
-    <span class="m-facts">{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
-    <a class="btn btn-primary" href={applyHref} data-track={applyTrack}>{formId ? L.apply_now : L.register_interest}</a>
+    <span class="m-facts" {...IN}>{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
+    <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
+    {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{onl.duration && <span class="m-f">{cut(onl.duration)}</span>}</span>}
+    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}</a>}
   </div>
 </Base>
