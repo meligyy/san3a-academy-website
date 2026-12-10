@@ -1,0 +1,601 @@
+{
+ "slug": "ahmed-talha-solar-panel-sun-tracker",
+ "name": "Ahmed Talha",
+ "project": "Solar Panel Sun Tracker",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Energy & Environment",
+ "type": "Solar Tracker",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-ahmedtalha",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-talha-solar-panel-sun-tracker/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [
+  {
+   "yt": "8gvDRPyfTRE"
+  }
+ ],
+ "words": 1351,
+ "thin": false,
+ "excerpt": "The primary goal of the project is to build a system that tracks the sun for a solar panel, helping it get the most efficient energy throughout the day. The system uses light sensors to detect where…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "8gvDRPyfTRE"
+    },
+    {
+     "t": "p",
+     "html": "The primary goal of the project is to build a system that tracks the sun for a solar panel, helping it get the most efficient energy throughout the day. The system uses light sensors to detect where the sunlight is strongest, and motors will then move the panel to follow that direction. The system uses light sensors to detect the direction of the strongest sunlight and automatically moves the solar panel to that position. This automatic mode is the core feature, ensuring the panel is always optimized for the best energy collection with minimal effort from the user."
+    },
+    {
+     "t": "p",
+     "html": "I've actually done a version of this project before as part of my university coursework, but this time, I'm adding two modes: an automatic mode as the basic feature and a manual mode controlled via an Android app, which is more of a \"nice-to-have\" addition. The automatic mode ensures the solar panel moves on its own to track the sun, while the manual mode gives users more control, letting them adjust the panel’s position using a simple interface on their phone."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The First Part is a Base"
+    },
+    {
+     "t": "p",
+     "html": "that includes"
+    },
+    {
+     "t": "p",
+     "html": "-Arduino"
+    },
+    {
+     "t": "p",
+     "html": "-an ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "a DC Jack"
+    },
+    {
+     "t": "p",
+     "html": "-2 bread board"
+    },
+    {
+     "t": "p",
+     "html": "-horizontal servo"
+    },
+    {
+     "t": "p",
+     "html": "I started by making another component inside the main component and I named it ''The Base''"
+    },
+    {
+     "t": "p",
+     "html": "at the beginning I started the 4 sides and connect them with Xslots together"
+    },
+    {
+     "t": "p",
+     "html": "Then I Projected the Top &amp; Ground"
+    },
+    {
+     "t": "p",
+     "html": "I made 1 rectangle in the top face to mount the servo motor"
+    },
+    {
+     "t": "p",
+     "html": "and i made place for each component in its side"
+    },
+    {
+     "t": "p",
+     "html": "The second part is the Panel Holder"
+    },
+    {
+     "t": "p",
+     "html": "Which contains connector , Solar panel holder as shown in figure ."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "h",
+     "text": "LAser Cutting Toolchain :"
+    },
+    {
+     "t": "li",
+     "html": "Software: 1- Fusion 360 2- RD Works V8"
+    },
+    {
+     "t": "li",
+     "html": "Machines : El Malky ML149"
+    },
+    {
+     "t": "li",
+     "html": "Materials : ply wood 3mm thickness."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting Steps :"
+    },
+    {
+     "t": "li",
+     "html": "Save file as DXF from the shortcut imported in Fusion"
+    },
+    {
+     "t": "p",
+     "html": "2 .Color the design lines in Black based on the desired operation:"
+    },
+    {
+     "t": "li",
+     "html": "Black/cut:"
+    },
+    {
+     "t": "p",
+     "html": "Max. Speed: 40 , Power: 45 , Export the file and Save in a *.RLD format."
+    },
+    {
+     "t": "li",
+     "html": "Set up the laser cutter machine:"
+    },
+    {
+     "t": "li",
+     "html": "I Placed the plywood sheet on the laser cutter bed and chose my origin point (where the nozzle will start from)."
+    },
+    {
+     "t": "li",
+     "html": "I watched the laser cutter to make sure it had been running correctly."
+    },
+    {
+     "t": "li",
+     "html": "At the end, I picked up the item once it finished, then turned it off."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/02.webp",
+     "w": 800,
+     "h": 341
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Circuit Wiring Diagram and Summary of the components onTinkerCad"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/03.webp",
+     "w": 800,
+     "h": 456
+    },
+    {
+     "t": "p",
+     "html": "The LDRs send data to the Arduino, which processes the input to determine the optimal panel direction."
+    },
+    {
+     "t": "p",
+     "html": "The Arduino serves as the central processing unit, running the control logic based on the light sensor data."
+    },
+    {
+     "t": "p",
+     "html": "The LCD display shows real-time feedback of the system, such as the Mode of the system"
+    },
+    {
+     "t": "p",
+     "html": "The servo motors receive signals from the Arduino and adjust the position of the solar panel, making the entire system smart and dynamic in tracking sunlight."
+    },
+    {
+     "t": "p",
+     "html": "The power supply ensures all components function properly by providing the necessary voltage and current."
+    },
+    {
+     "t": "p",
+     "html": "Components :"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "(Brain)"
+    },
+    {
+     "t": "p",
+     "html": "Acts as the control unit, processing inputs from sensors and controlling the servos."
+    },
+    {
+     "t": "p",
+     "html": "LDR sensor Module"
+    },
+    {
+     "t": "p",
+     "html": "(Input)"
+    },
+    {
+     "t": "p",
+     "html": "Serve as input components, detecting sunlight intensity and sending data to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Servo Motors"
+    },
+    {
+     "t": "p",
+     "html": "(Action Component)"
+    },
+    {
+     "t": "p",
+     "html": "Function as action components, moving the solar panel based on signals from the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "LCD display I2C"
+    },
+    {
+     "t": "p",
+     "html": "(Output)"
+    },
+    {
+     "t": "p",
+     "html": "Display Messages for the user as Powering Up the system and the mode of the system"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "(Input)"
+    },
+    {
+     "t": "p",
+     "html": "Controls the input power, allowing the user to turn the system on or off manually."
+    },
+    {
+     "t": "p",
+     "html": "I selected a 5V, 2A power supply based on the power requirements of each component. THE micro servos typically need around 4.8-6V to function effectively. The LCD display also requires 5V for proper operation."
+    },
+    {
+     "t": "p",
+     "html": "Ensuring that the power supply provides at least 2A of current is crucial, as the servos can draw significant current when moving, and I needed to avoid voltage drops or system instability."
+    },
+    {
+     "t": "p",
+     "html": "I have selected a 9V adapter with a DC power connector and an on/off switch to control the flow of electricity to the Arduino board. The choice of 9 volts is based on the voltage range that can be safely applied to the Arduino UNO VIN pin, which is typically between 7 to 12V."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Concept of Averaging:"
+    },
+    {
+     "t": "li",
+     "html": "Averaging is used to smooth out the light readings from the LDRs. By taking the average of the readings from pairs of LDRs, the system can reduce noise and fluctuations caused by sudden changes in light intensity. This provides a more reliable input for decision-making in servo adjustments. For example:The average of the top left and top right LDR readings helps determine if the light is more intense on the top side of the setup, prompting the vertical servo to adjust accordingly."
+    },
+    {
+     "t": "li",
+     "html": "The average of the top left and top right LDR readings helps determine if the light is more intense on the top side of the setup, prompting the vertical servo to adjust accordingly."
+    },
+    {
+     "t": "p",
+     "html": "Pseudocode for the Project :"
+    },
+    {
+     "t": "p",
+     "html": "// Step 1: Set up the LCD and Servos"
+    },
+    {
+     "t": "p",
+     "html": "1. Include libraries for LCD and Servos"
+    },
+    {
+     "t": "p",
+     "html": "2. Initialize LCD with address 0x27"
+    },
+    {
+     "t": "p",
+     "html": "3. Initialize horizontal and vertical servos"
+    },
+    {
+     "t": "p",
+     "html": "4. Set the limits for servo movement"
+    },
+    {
+     "t": "p",
+     "html": "5. Turn on the LCD backlight and display \"Solar Tracker ON\""
+    },
+    {
+     "t": "p",
+     "html": "6. Set initial positions for servos"
+    },
+    {
+     "t": "p",
+     "html": "Step 2: Continuously check light levels and adjust servos"
+    },
+    {
+     "t": "p",
+     "html": "WHILE the program is running:"
+    },
+    {
+     "t": "p",
+     "html": "// Read current positions of the servos"
+    },
+    {
+     "t": "p",
+     "html": "Get the current position of horizontal servo"
+    },
+    {
+     "t": "p",
+     "html": "Get the current position of vertical servo"
+    },
+    {
+     "t": "p",
+     "html": "// Read light levels from all LDRs"
+    },
+    {
+     "t": "p",
+     "html": "Get light level from top left LDR"
+    },
+    {
+     "t": "p",
+     "html": "Get light level from top right LDR"
+    },
+    {
+     "t": "p",
+     "html": "Get light level from bottom left LDR"
+    },
+    {
+     "t": "p",
+     "html": "Get light level from bottom right LDR"
+    },
+    {
+     "t": "p",
+     "html": "// Step 3: Calculate averages"
+    },
+    {
+     "t": "p",
+     "html": "Calculate average light level for the top LDRs"
+    },
+    {
+     "t": "p",
+     "html": "Calculate average light level for the bottom LDRs"
+    },
+    {
+     "t": "p",
+     "html": "Calculate average light level for the left LDRs"
+    },
+    {
+     "t": "p",
+     "html": "Calculate average light level for the right LDR"
+    },
+    {
+     "t": "p",
+     "html": "// Step 4: Adjust the vertical servo based on light levels"
+    },
+    {
+     "t": "p",
+     "html": "IF bottom light level is much higher than top light level:"
+    },
+    {
+     "t": "p",
+     "html": "Move vertical servo up by 1 degree"
+    },
+    {
+     "t": "p",
+     "html": "Check if the vertical servo is within its upper limit"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF top light level is much higher than bottom light level:"
+    },
+    {
+     "t": "p",
+     "html": "Move vertical servo down by 1 degree"
+    },
+    {
+     "t": "p",
+     "html": "Check if the vertical servo is within its lower limit"
+    },
+    {
+     "t": "p",
+     "html": "ELSE:"
+    },
+    {
+     "t": "p",
+     "html": "Keep the vertical servo in its current position"
+    },
+    {
+     "t": "p",
+     "html": "// Step 5: Adjust the horizontal servo based on light levels"
+    },
+    {
+     "t": "p",
+     "html": "IF left light level is much higher than right light level:"
+    },
+    {
+     "t": "p",
+     "html": "Move horizontal servo left by 1 degree"
+    },
+    {
+     "t": "p",
+     "html": "Check if the horizontal servo is within its upper limit"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF right light level is much higher than left light level:"
+    },
+    {
+     "t": "p",
+     "html": "Move horizontal servo right by 1 degree"
+    },
+    {
+     "t": "p",
+     "html": "Check if the horizontal servo is within its lower limit"
+    },
+    {
+     "t": "p",
+     "html": "ELSE:"
+    },
+    {
+     "t": "p",
+     "html": "Keep the horizontal servo in its current position"
+    },
+    {
+     "t": "p",
+     "html": "END"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Wood Components:"
+    },
+    {
+     "t": "li",
+     "html": "Wooden Enclosure: I mounted the Arduino and other electronics inside a sturdy wooden box to protect them from environmental factors."
+    },
+    {
+     "t": "li",
+     "html": "Wooden Panel Holder: The solar panel is securely mounted on a wooden frame, allowing smooth movement by the servos."
+    },
+    {
+     "t": "li",
+     "html": "Wooden connectors : The entire system is mounted on a solid wooden base for stability."
+    },
+    {
+     "t": "h",
+     "text": "Testing and Assembly:"
+    },
+    {
+     "t": "p",
+     "html": "I successfully tested the system, ensuring that all components worked together seamlessly. The solar panel moved accurately in response to sunlight changes, and the feedback was displayed on the LCD. The wooden structure provided a stable and organized way to mount everything, keeping the system protected and functional."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "h",
+     "text": "DEMo"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was stuck at the Upper part of the design . My Instructor Eman helped me with this inspiration from a Camera stabilizer. She recommended at first to print it on the 3D printer but after that because of shortage of time she advised to use laser cutting instead."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/06.webp",
+     "w": 505,
+     "h": 327
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Implementing the nice to have Features to control the system manually using and Android GUI . Also investing more time to the design to make it's appearance cooler . I guess using the 3D priniting for the Upper part of the solar tracker and the panel holder will help with project appearance ."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Final_project [f3d']"
+    },
+    {
+     "t": "p",
+     "html": "Panel_Holder[f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Final_Code[.ino]"
+    },
+    {
+     "t": "p",
+     "html": "Final_project[dxf]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at ahmedabdo12000@gmail.com"
+    }
+   ]
+  }
+ ]
+}

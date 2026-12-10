@@ -1,0 +1,633 @@
+{
+ "slug": "fatma-samir-automatic-plant-watering",
+ "name": "Fatma Samir",
+ "project": "Automatic Plant Watering",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Garden & Plants",
+ "type": "Smart Planter",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/fatmasamir/final-project-journal",
+ "site": "https://sites.google.com/view/fatmasamir",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/fatmasamir/home"
+  },
+  {
+   "title": "Week 1- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-1-journal"
+  },
+  {
+   "title": "Week 2- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-3-journal"
+  },
+  {
+   "title": "ًWeek 4- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-4-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/view/fatmasamir/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/fatmasamir/final-project-proposal"
+  },
+  {
+   "title": "Final project showcasing",
+   "url": "https://sites.google.com/view/fatmasamir/final-project-showcasing"
+  }
+ ],
+ "cover": {
+  "src": "/journals/fatma-samir-automatic-plant-watering/cover.jpg",
+  "w": 1000,
+  "h": 1333
+ },
+ "videos": [],
+ "words": 982,
+ "thin": false,
+ "excerpt": "I love plants and green areas. they make me more comfortable and relaxed. but I have a problem that I forgive to water on time. so, I think to solve this problem and apply what I've learnt at the…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I love plants and green areas. they make me more comfortable and relaxed. but I have a problem that I forgive to water on time. so, I think to solve this problem and apply what I've learnt at the maker diploma. I decided to build a system that could water them on time."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I needed to make just an enclosure for the electronic components to be contained."
+    },
+    {
+     "t": "p",
+     "html": "so, I used fusion 360 to design it."
+    },
+    {
+     "t": "p",
+     "html": "it was 6 parts. I drew them with T-slots to use screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "I drew them in 2D sketch, then I extruded them to 2.5D then I exported them by using fusion extension that called \" DXF 4 laser\"."
+    },
+    {
+     "t": "img",
+     "src": "/journals/fatma-samir-automatic-plant-watering/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "First, I used laser works to transform DXF files to G code so the laser cutting machine could read it. I used 3mm PLY wood in manufacturing ."
+    },
+    {
+     "t": "p",
+     "html": "I adjusted the parameters for cutting and engraving then I downloaded them."
+    },
+    {
+     "t": "p",
+     "html": "I chose the file, chose track and adjusted the origin of cutting then pressed \"enter\". the machine started its mission and I took some photos as I love this step so much :\"D"
+    },
+    {
+     "t": "img",
+     "src": "/journals/fatma-samir-automatic-plant-watering/02.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "the electronic components were:"
+    },
+    {
+     "t": "p",
+     "html": "1- breadboard (make electrical connection between the components)"
+    },
+    {
+     "t": "p",
+     "html": "2-arduino UNO(micro controller)"
+    },
+    {
+     "t": "p",
+     "html": "3-soil moisture sensor (measuring the watering content. the probes act as variable resistance that changes according to water content. the more water the more conductivity the lower resistance and vice versa. The sensor produces an output voltage according to the resistance). (input component)"
+    },
+    {
+     "t": "p",
+     "html": "4- ultrasonic sensor (measuring the distance of the target object by emitting ultrasonic sound waves and convert it after reflection to an electrical signal ). (input component)"
+    },
+    {
+     "t": "p",
+     "html": "5- mini water pump ( it contains piston or turbine to create negative pressure at it inlet so, the atmospheric pressure will push the water). ( output component)"
+    },
+    {
+     "t": "p",
+     "html": "6- mini speaker (output component)"
+    },
+    {
+     "t": "p",
+     "html": "7- DF mini MP3 player module"
+    },
+    {
+     "t": "p",
+     "html": "8-SD card ( flash memory that store files)"
+    },
+    {
+     "t": "p",
+     "html": "9- Jumpers ( males &amp; females) used to connect components with each others."
+    },
+    {
+     "t": "p",
+     "html": "10-PVC tube used to transfer water from pump to the target object."
+    },
+    {
+     "t": "p",
+     "html": "11-relay module ( electrical switch that is operated by an electromagnet. I used it specially to power the water pump)."
+    },
+    {
+     "t": "p",
+     "html": "12- 6V adaptor for powering"
+    },
+    {
+     "t": "p",
+     "html": "13- 2K resistor I used for the MP3 module"
+    },
+    {
+     "t": "img",
+     "src": "/journals/fatma-samir-automatic-plant-watering/03.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "I used 6V adaptor to power it instead of batteries as there is no movement.\nI also used Relay module which is an electrical switch to give current to the pump.\nan I connected it as in the following diagram."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I programmed each single object alone. at first, I programmed the soil moisture sensor to read the serial monitor to choose the appropriate read to put it as a limit in the code."
+    },
+    {
+     "t": "p",
+     "html": "the second was to programme the ultrasonic to measure the water level and also know the range of reading.\nthen I integrate between the codes as following:"
+    },
+    {
+     "t": "p",
+     "html": "1- upon the reading of soil moisture if it is above 400 so, turn on the pump else, turn it off"
+    },
+    {
+     "t": "p",
+     "html": "2- according to the read of the ultra sonic sensor if the distance is larger than 10 cm then turn off the pump and turn on the mp3 module ( which I've added its code it to the library) . if not? follow the previous step.\n#include \"DFRobotDFPlayerMini.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include \"SoftwareSerial.h\""
+    },
+    {
+     "t": "p",
+     "html": "int sensorPin = A0;"
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue;"
+    },
+    {
+     "t": "p",
+     "html": "int limit = 400;"
+    },
+    {
+     "t": "p",
+     "html": "#define echoPin 2"
+    },
+    {
+     "t": "p",
+     "html": "#define trigPin 3"
+    },
+    {
+     "t": "p",
+     "html": "long duration;"
+    },
+    {
+     "t": "p",
+     "html": "int distance;"
+    },
+    {
+     "t": "p",
+     "html": "SoftwareSerial mySoftwareSerial(0, 1); // RX, TX"
+    },
+    {
+     "t": "p",
+     "html": "DFRobotDFPlayerMini myDFPlayer;"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(sensorPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(8, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(trigPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(echoPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Ultrasonic Sensor HC-SR04 Test\");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"with Arduino UNO R3\");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(115200);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"DFRobot DFPlayer Mini Demo\"));"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"Initializing DFPlayer ... (May take 3~5 seconds)\"));"
+    },
+    {
+     "t": "p",
+     "html": "if (!myDFPlayer.begin(mySoftwareSerial)) { //Use softwareSerial to communicate with mp3."
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"Unable to begin:\"));"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"1.Please recheck the connection!\"));"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"2.Please insert the SD card!\"));"
+    },
+    {
+     "t": "p",
+     "html": "while (true);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(F(\"DFPlayer Mini online.\"));"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volume(25);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trigPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(2);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trigPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(10);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trigPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "duration = pulseIn(echoPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "distance = duration * 0.034 / 2;"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Distance: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(distance);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\" cm\");"
+    },
+    {
+     "t": "p",
+     "html": "sensorValue = analogRead(sensorPin);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Analog Value : \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(sensorValue);"
+    },
+    {
+     "t": "p",
+     "html": "if (distance &lt;= 5) {"
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue &lt; limit) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(8, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(8, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(8, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(1); //Play the first mp3"
+    },
+    {
+     "t": "p",
+     "html": "delay(2000);"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.pause(); //pause the mp3"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Ultrasonic connection"
+    },
+    {
+     "t": "p",
+     "html": "1- VCC to 5V"
+    },
+    {
+     "t": "p",
+     "html": "2- GND to GND"
+    },
+    {
+     "t": "p",
+     "html": "3-Trig to pin 2"
+    },
+    {
+     "t": "p",
+     "html": "4- Echo to pin 3"
+    },
+    {
+     "t": "li",
+     "html": "Moisture sensor"
+    },
+    {
+     "t": "p",
+     "html": "1- VCC to 5V"
+    },
+    {
+     "t": "p",
+     "html": "2- GND to GND"
+    },
+    {
+     "t": "p",
+     "html": "3-A0 to A0"
+    },
+    {
+     "t": "li",
+     "html": "Relay module"
+    },
+    {
+     "t": "p",
+     "html": "1- DC + to 5V"
+    },
+    {
+     "t": "p",
+     "html": "2- DC- to GND"
+    },
+    {
+     "t": "p",
+     "html": "3- IN to pin 8"
+    },
+    {
+     "t": "p",
+     "html": "4- COM to (+) of the adaptor"
+    },
+    {
+     "t": "p",
+     "html": "5- NO to (+) of the pump"
+    },
+    {
+     "t": "li",
+     "html": "MP3 module"
+    },
+    {
+     "t": "p",
+     "html": "1- VCC to 5V"
+    },
+    {
+     "t": "p",
+     "html": "2- RX to pin 0"
+    },
+    {
+     "t": "p",
+     "html": "3- RX to pin 1"
+    },
+    {
+     "t": "p",
+     "html": "4- SPK1 to 5V"
+    },
+    {
+     "t": "p",
+     "html": "5-GND to GND"
+    },
+    {
+     "t": "p",
+     "html": "6- SPK2 to GND"
+    },
+    {
+     "t": "li",
+     "html": "pump"
+    },
+    {
+     "t": "p",
+     "html": "1- (+) to NO of the relay"
+    },
+    {
+     "t": "p",
+     "html": "2- (-) to GND"
+    },
+    {
+     "t": "li",
+     "html": "Adaptor"
+    },
+    {
+     "t": "p",
+     "html": "1- (+) to VIN on Arduino &amp; COM on relay"
+    },
+    {
+     "t": "p",
+     "html": "2- (-) to GND"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I got stuck after cutting the enclosure parts as I did not cancel the overlapping of the parts so, the things that I wanted to have it engraved, got cut. don't repeat my mistakes you should check the overlapping before cutting :\"D\nI also made some modifications on the design."
+    },
+    {
+     "t": "li",
+     "html": "I also got stuck when it comes to code the MP3 module. I've searched and asked for help."
+    },
+    {
+     "t": "img",
+     "src": "/journals/fatma-samir-automatic-plant-watering/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "that is what i talked about the wrong cutting instead of engraving"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'll make it move and detect the plants by camera."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "part 1"
+    },
+    {
+     "t": "p",
+     "html": "part 2,3"
+    },
+    {
+     "t": "p",
+     "html": "part 3,4"
+    },
+    {
+     "t": "p",
+     "html": "part 5, 6"
+    },
+    {
+     "t": "p",
+     "html": "The integration step"
+    },
+    {
+     "t": "p",
+     "html": "while working"
+    },
+    {
+     "t": "p",
+     "html": "the final shape"
+    },
+    {
+     "t": "p",
+     "html": "Sokara ( my lovely cactus), aquatic plants and sunflower with my beehive project"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [fatmasamir505@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

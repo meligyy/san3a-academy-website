@@ -1,0 +1,782 @@
+{
+ "slug": "hend-atef-remote-light-control",
+ "name": "Hend Atef",
+ "project": "Remote Light Control",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Smart Home & Automation",
+ "type": "Smart Switch & Remote",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-hendatef/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-hendatef",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/home"
+  },
+  {
+   "title": "Week 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-hendatef/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hend-atef-remote-light-control/cover.jpg",
+  "w": 1000,
+  "h": 1159
+ },
+ "videos": [],
+ "words": 1971,
+ "thin": false,
+ "excerpt": "Sometimes I forget to turn off the light before going out, and sometimes I need to make sure that the light is turned off while I am outside the house. I designed this product to help me with that.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sometimes I forget to turn off the light before going out, and sometimes I need to make sure that the light is turned off while I am outside the house. I designed this product to help me with that."
+    },
+    {
+     "t": "p",
+     "html": "Overall, a smart lamp that opens when you say \"Open\" or detects movement is a convenient and fun addition to any home or workspace. With their advanced technology and ease of use, these lamps offer a unique and innovative way to light up your space."
+    },
+    {
+     "t": "p",
+     "html": "The story of the naming of the Smartlamp"
+    },
+    {
+     "t": "p",
+     "html": "\"I named my smartlamp 'Atiyat' which simply came about when I was sitting with my sister, watching the TV series 'Al Kabeer'. I was trying to turn on the smartlamp in the scene where the actor kidnaps a مربوحة and introduces her to his family,and they name the light bulb 'Atiyat' The light bulb in the show was turning on and off, just like the issue I was having'. So my sister said to me, 'Let's just call this lamp Atiyat, it suits it.'\""
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i used fusion to design model"
+    },
+    {
+     "t": "p",
+     "html": "but before that , i draw sketch on paper"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hend-atef-remote-light-control/01.webp",
+     "w": 632,
+     "h": 700
+    },
+    {
+     "t": "p",
+     "html": "First Step"
+    },
+    {
+     "t": "p",
+     "html": "Drawing sketch on paper"
+    },
+    {
+     "t": "p",
+     "html": "Second Step"
+    },
+    {
+     "t": "p",
+     "html": "Design the sketch on Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "I made sketches with dimensions (in the paper draft)."
+    },
+    {
+     "t": "li",
+     "html": "I designed the 7 sides , then extruded them as 3 mm for the thickness of plywood."
+    },
+    {
+     "t": "li",
+     "html": "I used the (extrude - cut ) feature in Fusion360 to make sure that the angles will be perfectly spotted in their place."
+    },
+    {
+     "t": "li",
+     "html": "i design T- slots, taps ,"
+    },
+    {
+     "t": "li",
+     "html": "Fully defined sketch"
+    },
+    {
+     "t": "p",
+     "html": "Right Side"
+    },
+    {
+     "t": "p",
+     "html": "Back Side"
+    },
+    {
+     "t": "p",
+     "html": "Top Side"
+    },
+    {
+     "t": "p",
+     "html": "Left Side"
+    },
+    {
+     "t": "p",
+     "html": "Front Side"
+    },
+    {
+     "t": "p",
+     "html": "Stand for Lamp"
+    },
+    {
+     "t": "p",
+     "html": "bottom Side"
+    },
+    {
+     "t": "p",
+     "html": "Third Step"
+    },
+    {
+     "t": "p",
+     "html": "Extrude &amp; Appearance"
+    },
+    {
+     "t": "p",
+     "html": "Back Side"
+    },
+    {
+     "t": "p",
+     "html": "Right Side"
+    },
+    {
+     "t": "p",
+     "html": "Left Side"
+    },
+    {
+     "t": "p",
+     "html": "Front Side"
+    },
+    {
+     "t": "p",
+     "html": "Bottom Side"
+    },
+    {
+     "t": "p",
+     "html": "Appearance (wood)"
+    },
+    {
+     "t": "p",
+     "html": "Stand For Lamp"
+    },
+    {
+     "t": "p",
+     "html": "Fourth Step"
+    },
+    {
+     "t": "p",
+     "html": "Import Component"
+    },
+    {
+     "t": "p",
+     "html": "3D Fabrication On The Project"
+    },
+    {
+     "t": "p",
+     "html": "ultimaker cura"
+    },
+    {
+     "t": "li",
+     "html": "PLA Plastic"
+    },
+    {
+     "t": "p",
+     "html": "Prusa"
+    },
+    {
+     "t": "p",
+     "html": "(3D Printer)"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Fabrication On The Project"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO2"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter)"
+    },
+    {
+     "t": "p",
+     "html": "plywood mdf(3mm)"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing"
+    },
+    {
+     "t": "h",
+     "text": "Saving parts from Fusion360 To .STL"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Saving parts from Fusion360 To .DXF"
+    },
+    {
+     "t": "p",
+     "html": "1- Drag File on Cura it must be *.STL format"
+    },
+    {
+     "t": "p",
+     "html": "2- i change Properties"
+    },
+    {
+     "t": "li",
+     "html": "infill (20)"
+    },
+    {
+     "t": "li",
+     "html": "resolution (0.2mm)"
+    },
+    {
+     "t": "p",
+     "html": "3- then click on slice to show number of grams and time"
+    },
+    {
+     "t": "p",
+     "html": "(17 gram ) -(2 hours 25 min )"
+    },
+    {
+     "t": "p",
+     "html": "4- finally save to disk (extension .gcode)"
+    },
+    {
+     "t": "p",
+     "html": "1- Import file on RDwork it must be *.DXF format"
+    },
+    {
+     "t": "p",
+     "html": "2- change Properties"
+    },
+    {
+     "t": "p",
+     "html": "cut ( Black)"
+    },
+    {
+     "t": "p",
+     "html": "speed 30 - power 50"
+    },
+    {
+     "t": "p",
+     "html": "4- finally download ,The laptop must be connected to a machine"
+    },
+    {
+     "t": "p",
+     "html": "The video for the lasercutting process."
+    },
+    {
+     "t": "p",
+     "html": "The video for the 3D Printing process."
+    },
+    {
+     "t": "p",
+     "html": "The sides after lasercutting."
+    },
+    {
+     "t": "p",
+     "html": "coloring"
+    },
+    {
+     "t": "p",
+     "html": "\"I used a wood stain to make the color of the wood more distinctive.\""
+    },
+    {
+     "t": "img",
+     "src": "/journals/hend-atef-remote-light-control/02.webp",
+     "w": 800,
+     "h": 1197
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The device is Smart Lamp the input is bluetooth and IR Sensor the output is lighting LED"
+    },
+    {
+     "t": "h",
+     "text": "Components"
+    },
+    {
+     "t": "p",
+     "html": "Design circuits on tinkercad using this component :"
+    },
+    {
+     "t": "p",
+     "html": "1- Mini Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "2- Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "3-bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "4- Neo pixels Matrix"
+    },
+    {
+     "t": "p",
+     "html": "5- IR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "5- Adapter"
+    },
+    {
+     "t": "p",
+     "html": "7- jumber Wires"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hend-atef-remote-light-control/03.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "p",
+     "html": "Arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "ADapter 5v"
+    },
+    {
+     "t": "p",
+     "html": "bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "jumber Wires"
+    },
+    {
+     "t": "p",
+     "html": "IR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "Neo Pixels 4*4"
+    },
+    {
+     "t": "p",
+     "html": "i used this website to design the curcit Because the compound was not all present in tinkercad"
+    },
+    {
+     "t": "h",
+     "text": "Circuito.io"
+    },
+    {
+     "t": "p",
+     "html": "I begin with open the Circuito and drag and drop the component in the working area then built the circuit as shown in the image below."
+    },
+    {
+     "t": "p",
+     "html": "The circuit will use the IR sensor to detect signals from a remote control and activate the NeoPixels accordingly. The Bluetooth module will allow you to control the NeoPixels from a smartphone app."
+    },
+    {
+     "t": "p",
+     "html": "Here are the steps to create the circuit:"
+    },
+    {
+     "t": "li",
+     "html": "Open Tinkercad and create a new circuit project."
+    },
+    {
+     "t": "li",
+     "html": "Drag and drop an Arduino Uno from the components panel onto the workspace."
+    },
+    {
+     "t": "li",
+     "html": "Connect a 5V power source to the Arduino's 5V and GND pins."
+    },
+    {
+     "t": "li",
+     "html": "Add the NeoPixels by searching for \"NeoPixel\" in the components panel and dragging them onto the workspace."
+    },
+    {
+     "t": "li",
+     "html": "Connect the NeoPixels to the Arduino by connecting the data pin of the first NeoPixel to pin 6 on the Arduino, and the power and ground pins to the 5V and GND pins on the Arduino, respectively."
+    },
+    {
+     "t": "li",
+     "html": "Add the IR sensor by searching for \"IR receiver\" in the components panel and dragging it onto the workspace."
+    },
+    {
+     "t": "li",
+     "html": "Connect the IR sensor to the Arduino by connecting its VCC pin to 5V, GND to GND, and the output pin to pin 11 on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Add the HC-05 Bluetooth module by searching for \"HC-05\" in the components panel and dragging it onto the workspace."
+    },
+    {
+     "t": "li",
+     "html": "Connect the Bluetooth module to the Arduino by connecting the VCC pin to 5V, GND to GND, and the TXD and RXD pins to pins 2 and 3 on the Arduino, respectively."
+    },
+    {
+     "t": "p",
+     "html": "I used 5 V adapter the ardiuno uno powering range is from 5V to 9V. The components also are powered Bettwen 6V-12V."
+    },
+    {
+     "t": "p",
+     "html": "But for the Neo pixels display I used the 3.3V pin in the arduino to power it."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "at the first"
+    },
+    {
+     "t": "p",
+     "html": "I am coding a test code to check if the Neopixel with Bluetooth is functioning properly."
+    },
+    {
+     "t": "p",
+     "html": "that uses the Adafruit_NeoPixel library to control a strip of NeoPixels (LEDs) based on the serial data received from the serial monitor or another device."
+    },
+    {
+     "t": "p",
+     "html": "1-In the setup() function, the serial communication is started with a baud rate of 9600 using the Serial.begin() function. The NeoPixel strip is initialized with the pixels.begin() function, and the pin connected to the strip is set as an output using the pinMode() function."
+    },
+    {
+     "t": "p",
+     "html": "2-In the loop() function, the code waits for incoming serial data using a while loop that checks if the Serial.available() function returns a non-zero value. Once data is available, it is read and stored in the \"incomingData\" variable using the Serial.read() function."
+    },
+    {
+     "t": "p",
+     "html": "3-The code then clears the NeoPixel strip using the pixels.clear() function. It then enters a for loop that iterates through each pixel in the strip and calls the pixels.show() function to display the updated color values."
+    },
+    {
+     "t": "p",
+     "html": "4- Depending on the value of the \"incomingData\" variable, the NeoPixel strip is filled with white color (255, 255, 255) or black color (0, 0, 0) using the pixels.fill() function. If the received data is not equal to '1' or '2', the code sends the \"invalid\" message to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "video to test function ( neo pixels with BT)"
+    },
+    {
+     "t": "p",
+     "html": "Then"
+    },
+    {
+     "t": "p",
+     "html": "I am coding a test code to check if the Microwave with Neopixel is functioning properly."
+    },
+    {
+     "t": "p",
+     "html": "uses the Adafruit_NeoPixel library to control a strip of NeoPixels (LEDs) based on the status of a push button connected to a digital input pin."
+    },
+    {
+     "t": "p",
+     "html": "1-In the setup() function, the serial communication is started with a baud rate of 9600 using the Serial.begin() function. The pin connected to the NeoPixel strip and the push button are set as an output and input respectively using the pinMode() function. The NeoPixel strip is also initialized with the pixels.begin() function."
+    },
+    {
+     "t": "p",
+     "html": "2- In the loop() function, the code first clears the NeoPixel strip using the pixels.clear() function. It then enters a for loop that iterates through each pixel in the strip and calls the pixels.show() function to display the updated color values."
+    },
+    {
+     "t": "p",
+     "html": "3- The state of the push button is checked using the digitalRead() function. If the button is pressed (i.e., the digital input pin reads 1), the NeoPixel strip is filled with white color (255, 255, 255) using the pixels.fill() function, and the status of the button is printed to the serial monitor using the Serial.println() function. If the button is not pressed (i.e., the digital input pin reads 0), the NeoPixel strip is filled with black color (0, 0, 0) using the pixels.fill() function, and the status of the button is printed to the serial monitor using the Serial.println() function."
+    },
+    {
+     "t": "p",
+     "html": "after that i make integration with 2 codes but sensor not working , i try it more than once finaly change sensor to \"IR sensor \""
+    },
+    {
+     "t": "h",
+     "text": "Final code for SmartLamp"
+    },
+    {
+     "t": "p",
+     "html": "uses the Adafruit_NeoPixel library and an IR sensor to control a strip of NeoPixels (LEDs) based on the data received from the serial monitor or another device."
+    },
+    {
+     "t": "p",
+     "html": "1-In the setup() function, the serial communication is started with a baud rate of 9600 using the Serial.begin() function. The NeoPixel strip and the IR sensor pins are set as an output and input respectively using the pinMode() function. The NeoPixel strip is also initialized with the pixels.begin() function."
+    },
+    {
+     "t": "p",
+     "html": "2- In the loop() function, the code first enters a while loop that waits for incoming serial data using the Serial.available() function. Once data is available, the code reads and stores it in the \"incomingData\" variable using the Serial.read() function."
+    },
+    {
+     "t": "p",
+     "html": "3- The code then reads the value of the IR sensor using the digitalRead() function and stores it in the \"sensorValue\" variable. It then enters a for loop that iterates through each pixel in the strip and calls the pixels.show() function to display the updated color values."
+    },
+    {
+     "t": "p",
+     "html": "4- Depending on the values of the \"sensorValue\" and \"incomingData\" variables, the NeoPixel strip is filled with white color (255, 255, 255) or black color (0, 0, 0) using the pixels.fill() function. If the \"incomingData\" variable is not equal to '1' or '2', the code sends the \"invalid\" message to the serial monitor using the Serial.println() function."
+    },
+    {
+     "t": "p",
+     "html": "5-After the for loop, the code reads the incoming serial data again and stores it in the \"incomingData\" variable. It then clears the NeoPixel strip using the pixels.clear() function, reads the value of the IR sensor again, and enters another for loop that iterates through each pixel in the strip and calls the pixels.show() function to display the updated color values."
+    },
+    {
+     "t": "p",
+     "html": "6- Depending on the values of the \"sensorValue\" and \"incomingData\" variables, the NeoPixel strip is filled with white color or black color using the pixels.fill() function, similar to the previous for loop."
+    },
+    {
+     "t": "p",
+     "html": "Overall, this code provides a more complex example of how to use an IR sensor and serial communication to control NeoPixel strip lighting effects."
+    },
+    {
+     "t": "p",
+     "html": "Final video of turning on the Smart lamp"
+    },
+    {
+     "t": "p",
+     "html": "Complete Features"
+    },
+    {
+     "t": "p",
+     "html": "just make sure the lamp is OFF through BT When I'm away from the lamp"
+    },
+    {
+     "t": "p",
+     "html": "steps :"
+    },
+    {
+     "t": "p",
+     "html": "1/ open MIT APP Invertor"
+    },
+    {
+     "t": "p",
+     "html": "2/ Design simple APP (import photo , button )"
+    },
+    {
+     "t": "p",
+     "html": "3/ Create code by blocks"
+    },
+    {
+     "t": "h",
+     "text": "MIT APP Invertor"
+    },
+    {
+     "t": "p",
+     "html": "1/Design simple APP (import photo , button )"
+    },
+    {
+     "t": "p",
+     "html": "2/Choose size to fit on my mobile"
+    },
+    {
+     "t": "p",
+     "html": "3/Creat code by blocks"
+    },
+    {
+     "t": "p",
+     "html": "Screenshot for the application on the mobile"
+    },
+    {
+     "t": "p",
+     "html": "video of turning on the Smart lamp through MIT APP"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In the beginning, I tested the Neo pixles with bluetooth once and with the microwave once, and added the code for each of them to make sure that the function works correctly before merging them together."
+    },
+    {
+     "t": "p",
+     "html": "Testing Bluetooth with Neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "Testing Microwave with Neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "Final video of turning on the Smart lamp"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In fact, there was a problem with the operation of the sensor, bluetooth, and the lamp, and I tried a lot. My friends Mukhtar and Maryam helped me, and also from the Instructors Menna and Asmaa, they helped me and we solved the problem."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The problem that I encountered when connecting the IR sensor with Bluetooth is that the lamp does not work"
+    },
+    {
+     "t": "p",
+     "html": "But when connecting each one individually, the lamp on at the first i use this code"
+    },
+    {
+     "t": "p",
+     "html": "but this code not work"
+    },
+    {
+     "t": "p",
+     "html": "solve it"
+    },
+    {
+     "t": "p",
+     "html": "that I transferred the entire code to the Loop and write function (IR Sensor ) inside the loop"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hend-atef-remote-light-control/04.webp",
+     "w": 800,
+     "h": 650
+    },
+    {
+     "t": "p",
+     "html": "the problem"
+    },
+    {
+     "t": "p",
+     "html": "the solution"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1-the lamp will be open with RGB Color via application"
+    },
+    {
+     "t": "p",
+     "html": "2-use RTC and show time on the lamp and set Alarm"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Files of Design"
+    },
+    {
+     "t": "p",
+     "html": "smartlamp.f3z"
+    },
+    {
+     "t": "p",
+     "html": "MiniBreadboard.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Side1.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Side2.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Top.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Back.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Bottom.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Front.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Front2.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Holder.stl"
+    },
+    {
+     "t": "p",
+     "html": "Files of Code"
+    },
+    {
+     "t": "p",
+     "html": "Voice with Bluetooth.ino"
+    },
+    {
+     "t": "p",
+     "html": "Microwave or IR sensor .ino"
+    },
+    {
+     "t": "p",
+     "html": "SmartLamp.ino"
+    },
+    {
+     "t": "p",
+     "html": "You can contact me on"
+    }
+   ]
+  }
+ ]
+}

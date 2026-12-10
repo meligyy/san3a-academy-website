@@ -1,0 +1,954 @@
+{
+ "slug": "naeem-faheem-kids-tablet",
+ "name": "Naeem Faheem",
+ "project": "Kids Tablet",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-naeemfaheem",
+ "pages": [
+  {
+   "title": "Naeem",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/home"
+  },
+  {
+   "title": "Week # 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-1-journal"
+  },
+  {
+   "title": "Week # 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-2-journal"
+  },
+  {
+   "title": "Week # 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-3-journal"
+  },
+  {
+   "title": "Week # 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-5-journal"
+  },
+  {
+   "title": "Week # 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-6-journal"
+  },
+  {
+   "title": "Week # 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-7-journal"
+  },
+  {
+   "title": "Week # 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-naeemfaheem/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/naeem-faheem-kids-tablet/cover.jpg",
+  "w": 947,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 1448,
+ "thin": false,
+ "excerpt": "It helps teach them to memorize colors in an easy and fun way",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Kids tablet"
+    },
+    {
+     "t": "p",
+     "html": "This project targets children with learning difficulties"
+    },
+    {
+     "t": "p",
+     "html": "It helps teach them to memorize colors in an easy and fun way"
+    },
+    {
+     "t": "p",
+     "html": "Where I send a question via mobile (Bluetooth)"
+    },
+    {
+     "t": "p",
+     "html": "Click on the red button"
+    },
+    {
+     "t": "p",
+     "html": "The child chooses the appropriate color from the buttons"
+    },
+    {
+     "t": "p",
+     "html": "and press it ."
+    },
+    {
+     "t": "p",
+     "html": "In the case of the correct answer, three red lights are ON"
+    },
+    {
+     "t": "p",
+     "html": "A colored rose rotates in half of the tablet"
+    },
+    {
+     "t": "p",
+     "html": "Where there are three requests in three colors"
+    },
+    {
+     "t": "p",
+     "html": "Red - green - blue"
+    },
+    {
+     "t": "p",
+     "html": "When choosing the wrong color, we hear the wrong sound from the buzzer ."
+    },
+    {
+     "t": "p",
+     "html": "The purpose of the project is to produce a simple game for children to use"
+    },
+    {
+     "t": "p",
+     "html": "And it has even a small part of thinking about the method of operation"
+    },
+    {
+     "t": "p",
+     "html": "And part of getting attention is doing something and getting a reaction"
+    },
+    {
+     "t": "p",
+     "html": "The reason for my interest is that I have two daughters who have learning difficulties"
+    },
+    {
+     "t": "p",
+     "html": "The source of inspiration is the tablet that children spend many hours using"
+    },
+    {
+     "t": "p",
+     "html": "I can replace it with this game."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fusion file"
+    },
+    {
+     "t": "p",
+     "html": "Softwares :"
+    },
+    {
+     "t": "li",
+     "html": "I used Arduino IDE Software ."
+    },
+    {
+     "t": "p",
+     "html": "to write the code"
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad : make wires . Arduino BlueControl : to send the order by mobile phone . Fusion 360 : Create design and save it (DXF) file for laser cutting ."
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad : make wires ."
+    },
+    {
+     "t": "li",
+     "html": "Arduino BlueControl : to send the order by mobile phone ."
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360 : Create design and save it (DXF) file for laser cutting ."
+    },
+    {
+     "t": "p",
+     "html": "and save another part as mash file (stl)"
+    },
+    {
+     "t": "li",
+     "html": "the RDworks for Elmalky laser cutter . Ultimaker Cura : to make 3d printing design. then save gcode ."
+    },
+    {
+     "t": "li",
+     "html": "the RDworks for Elmalky laser cutter ."
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker Cura : to make 3d printing design. then save gcode ."
+    },
+    {
+     "t": "p",
+     "html": "Machines :"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Machine :"
+    },
+    {
+     "t": "li",
+     "html": "El Malky Laser Cutter machine"
+    },
+    {
+     "t": "p",
+     "html": "3d printer :"
+    },
+    {
+     "t": "li",
+     "html": "Prusa i3 mk2 machine"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "li",
+     "html": "sheet wood material 3m"
+    },
+    {
+     "t": "li",
+     "html": "I use Filament PLA"
+    },
+    {
+     "t": "p",
+     "html": "I chose the above because they are most suitable for making good"
+    },
+    {
+     "t": "p",
+     "html": "Tools :"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "3 push button ."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer ."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard ."
+    },
+    {
+     "t": "li",
+     "html": "LCD Liquidcrystal i2c ."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers ."
+    },
+    {
+     "t": "li",
+     "html": "Adaptor 9 V ."
+    },
+    {
+     "t": "li",
+     "html": "3 neopixcel led ."
+    },
+    {
+     "t": "li",
+     "html": "switche on / off"
+    },
+    {
+     "t": "li",
+     "html": "Dc motor"
+    },
+    {
+     "t": "li",
+     "html": "L298 N driver ."
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/01.webp",
+     "w": 455,
+     "h": 294
+    },
+    {
+     "t": "p",
+     "html": "I Installing and assembling parts with the joint feature"
+    },
+    {
+     "t": "p",
+     "html": "The picture on the left shows"
+    },
+    {
+     "t": "p",
+     "html": "The part with the Arduino slots"
+    },
+    {
+     "t": "p",
+     "html": "And the power entry circuit"
+    },
+    {
+     "t": "p",
+     "html": "An Arduino projection was made to make this hole"
+    },
+    {
+     "t": "p",
+     "html": "For the power, a circuit was made after measuring the connection with digital buckles"
+    },
+    {
+     "t": "p",
+     "html": "And the second photo"
+    },
+    {
+     "t": "p",
+     "html": "Described as assembling the entire fusion of identical and equal parts"
+    },
+    {
+     "t": "p",
+     "html": "and assembling Dc motor - Arduino Uno - Lcd screen"
+    },
+    {
+     "t": "p",
+     "html": "The joint connection was made by choosing a point in the middle of the end of the parts and connecting it to the other parts"
+    },
+    {
+     "t": "p",
+     "html": "I create components - components for each part of the project"
+    },
+    {
+     "t": "p",
+     "html": "The number of parts is 6 parts"
+    },
+    {
+     "t": "p",
+     "html": "And added components such as Arduino and motor"
+    },
+    {
+     "t": "p",
+     "html": "And neopixcel to make slots for screws accurately"
+    },
+    {
+     "t": "p",
+     "html": "And make a place to connect the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "And another to connect the electricity transformer 9volts"
+    },
+    {
+     "t": "p",
+     "html": "Then I assembled the parts on the program and made sure they were correct"
+    },
+    {
+     "t": "p",
+     "html": "Save the file and convert to dxf files"
+    },
+    {
+     "t": "p",
+     "html": "To cut it on the laser cut"
+    },
+    {
+     "t": "p",
+     "html": "And I made a print part that is installed on the motor, the suction part"
+    },
+    {
+     "t": "p",
+     "html": "And I saved it as a MASH to use Cura, then print the file and save it to gcode"
+    },
+    {
+     "t": "p",
+     "html": "All files attached"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "STL File"
+    },
+    {
+     "t": "p",
+     "html": "Video for Laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "Video for 3d Printing"
+    },
+    {
+     "t": "p",
+     "html": "The fabriction process using Laser Cutting"
+    },
+    {
+     "t": "p",
+     "html": "and 3D Printing"
+    },
+    {
+     "t": "p",
+     "html": "After designing the model with Fusion program"
+    },
+    {
+     "t": "p",
+     "html": "and save the file as dxf"
+    },
+    {
+     "t": "p",
+     "html": "Files are placed on memory"
+    },
+    {
+     "t": "p",
+     "html": "And I made an import of the files on the RDworks program The parts were collected next to each other to save wood"
+    },
+    {
+     "t": "p",
+     "html": "And I set the machine to cut at a speed of 30 and the power from 50 to 60"
+    },
+    {
+     "t": "p",
+     "html": "It took about four minutes cutting"
+    },
+    {
+     "t": "p",
+     "html": "Video file attached"
+    },
+    {
+     "t": "p",
+     "html": "also"
+    },
+    {
+     "t": "p",
+     "html": "I took from Fusion the other design for 3D printing"
+    },
+    {
+     "t": "p",
+     "html": "and i saved as a mash file"
+    },
+    {
+     "t": "p",
+     "html": "Then use Cura and open it and adjust its measurements as ( infill 20 - Resolution 0.3 mm extra fast ) that cost one g and 5 min"
+    },
+    {
+     "t": "p",
+     "html": "A video file is attached"
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/02.webp",
+     "w": 288,
+     "h": 187
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Video"
+    },
+    {
+     "t": "p",
+     "html": "I used this components :"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "3 push button ."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer ."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard ."
+    },
+    {
+     "t": "li",
+     "html": "LCD Liquidcrystal i2c ."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers ."
+    },
+    {
+     "t": "li",
+     "html": "Adaptor 9 V ."
+    },
+    {
+     "t": "li",
+     "html": "3 neopixcel led ."
+    },
+    {
+     "t": "li",
+     "html": "switche on / off"
+    },
+    {
+     "t": "li",
+     "html": "Dc motor"
+    },
+    {
+     "t": "li",
+     "html": "L298 N driver ."
+    },
+    {
+     "t": "p",
+     "html": "the Describe electronic circuit"
+    },
+    {
+     "t": "p",
+     "html": "I created the electronic circuit as follows:"
+    },
+    {
+     "t": "p",
+     "html": "I started with Arduino after uploading the code to it"
+    },
+    {
+     "t": "p",
+     "html": "Who will control all departments and orders"
+    },
+    {
+     "t": "p",
+     "html": "And I connected it positively and negatively on the breadboard that we use to connect all the other parts on it"
+    },
+    {
+     "t": "p",
+     "html": "To take the negative and the positive"
+    },
+    {
+     "t": "p",
+     "html": "there are Four input units were used"
+    },
+    {
+     "t": "p",
+     "html": "3 Push Buttons + Bluetooth module via mobile phone"
+    },
+    {
+     "t": "p",
+     "html": "And output units (screen - buzzer - 3 neopixcl - and a Dc motor with L298N Driver )"
+    },
+    {
+     "t": "p",
+     "html": "Then I send the value (1) from the mobile"
+    },
+    {
+     "t": "p",
+     "html": "The Bluetooth connected to the breadboard receives it"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino commands the screen to display a message by pressing the red button"
+    },
+    {
+     "t": "p",
+     "html": "It appears on the screen and within three seconds"
+    },
+    {
+     "t": "p",
+     "html": "The person must press the correct red button"
+    },
+    {
+     "t": "p",
+     "html": "It happens that the three neopixcels light up in a red color"
+    },
+    {
+     "t": "p",
+     "html": "The motor works and rotates the shape of a flower clockwise for two seconds and counterclockwise for two seconds"
+    },
+    {
+     "t": "p",
+     "html": "When pressing an error input unit ex. the green button instead of the red one, we hear a beep (Buzzer)"
+    },
+    {
+     "t": "p",
+     "html": "The smart device is powered through a power source"
+    },
+    {
+     "t": "p",
+     "html": "Adaptor 9 V = 2 A"
+    },
+    {
+     "t": "p",
+     "html": "All electronic circuit components"
+    },
+    {
+     "t": "p",
+     "html": "It only needs five volts, and the Arduino can give it what it needs"
+    },
+    {
+     "t": "p",
+     "html": "However, there is a DC motor that needs about 300 milliamps"
+    },
+    {
+     "t": "p",
+     "html": "This is a number that the Arduino does not cover"
+    },
+    {
+     "t": "p",
+     "html": "So we need another source of energy"
+    },
+    {
+     "t": "p",
+     "html": "A nine-volt transformer"
+    },
+    {
+     "t": "p",
+     "html": "inputs power to the L298 N driver And the motor is given"
+    },
+    {
+     "t": "p",
+     "html": "It gives electricity and ground to the five-volt Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Also, at the same time, the Arduino controls the motor"
+    },
+    {
+     "t": "p",
+     "html": "The motor works efficiently in both directions ."
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/03.webp",
+     "w": 800,
+     "h": 309
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Coding file *ino by IDE"
+    },
+    {
+     "t": "p",
+     "html": "Reserve a place worth one letter"
+    },
+    {
+     "t": "p",
+     "html": "And the definition of the three push buttons on arduino pins :"
+    },
+    {
+     "t": "p",
+     "html": "the Red pin 5 - the green pin 6 - blue pin 7"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer in pin 9"
+    },
+    {
+     "t": "p",
+     "html": "Arduino motor definitions"
+    },
+    {
+     "t": "p",
+     "html": "To control the speed and direction of the DC motor"
+    },
+    {
+     "t": "p",
+     "html": "They are output units"
+    },
+    {
+     "t": "p",
+     "html": "Define the Buzzer an output unit"
+    },
+    {
+     "t": "p",
+     "html": "And the definition of push buttons as Input Pullup"
+    },
+    {
+     "t": "p",
+     "html": "Download LCD screen playback library"
+    },
+    {
+     "t": "p",
+     "html": "And the Neopixels playback library"
+    },
+    {
+     "t": "p",
+     "html": "And the definition of Benz pixels on the pin 2"
+    },
+    {
+     "t": "p",
+     "html": "and count of neopixel are 3"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen operation command"
+    },
+    {
+     "t": "p",
+     "html": "and backlighting"
+    },
+    {
+     "t": "p",
+     "html": "Turn on the screen when entering a value"
+    },
+    {
+     "t": "p",
+     "html": "Run the first condition"
+    },
+    {
+     "t": "p",
+     "html": "When sending value (1) from bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "The screen displays an order"
+    },
+    {
+     "t": "p",
+     "html": "(press the red button)"
+    },
+    {
+     "t": "p",
+     "html": "and witting for 3 second"
+    },
+    {
+     "t": "p",
+     "html": "If the red button is pressed"
+    },
+    {
+     "t": "p",
+     "html": "The answer becomes correct"
+    },
+    {
+     "t": "p",
+     "html": "So turn on the three neopixcel with the same red color"
+    },
+    {
+     "t": "p",
+     "html": "With the motor running by 150 speed"
+    },
+    {
+     "t": "p",
+     "html": "for two direction"
+    },
+    {
+     "t": "p",
+     "html": "else make buzzer for one second"
+    },
+    {
+     "t": "p",
+     "html": "the same things by sending values ( 2 and 3 ) with different color == Green and Blue"
+    },
+    {
+     "t": "p",
+     "html": "last code"
+    },
+    {
+     "t": "p",
+     "html": "waitfor four seconds"
+    },
+    {
+     "t": "p",
+     "html": "Then clear the screen"
+    },
+    {
+     "t": "p",
+     "html": "And close the neopixcel off"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "All project units are integrated"
+    },
+    {
+     "t": "p",
+     "html": "Since the beginning of the design, I use separate components for each part"
+    },
+    {
+     "t": "p",
+     "html": "And add the internal components from Arduino, motor and others"
+    },
+    {
+     "t": "p",
+     "html": "Through the GrabCAD and also from files sent on the portal"
+    },
+    {
+     "t": "p",
+     "html": "Use the joint property"
+    },
+    {
+     "t": "p",
+     "html": "Installing and assembling parts with the joint feature"
+    },
+    {
+     "t": "p",
+     "html": "I also made holes for the internal components by projection"
+    },
+    {
+     "t": "p",
+     "html": "And make separate sketches for it"
+    },
+    {
+     "t": "p",
+     "html": "Then made an Extrud for it"
+    },
+    {
+     "t": "p",
+     "html": "The integration was tested several times, with errors corrected when any"
+    },
+    {
+     "t": "p",
+     "html": "And i will add at the challenges"
+    },
+    {
+     "t": "p",
+     "html": "The project is working fine and excellent"
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/04.webp",
+     "w": 339,
+     "h": 490
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/05.webp",
+     "w": 800,
+     "h": 943
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "No I did not"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "challenged"
+    },
+    {
+     "t": "p",
+     "html": "It is after cutting the wood with a laser"
+    },
+    {
+     "t": "p",
+     "html": "I found that some parts have errors"
+    },
+    {
+     "t": "p",
+     "html": "The first part, because I'm on RDworks,"
+    },
+    {
+     "t": "p",
+     "html": "I moved the parts closer to each other"
+    },
+    {
+     "t": "p",
+     "html": "But this part has tab holes and it was not assembled"
+    },
+    {
+     "t": "p",
+     "html": "The holes are in the wrong place"
+    },
+    {
+     "t": "p",
+     "html": "The second part"
+    },
+    {
+     "t": "p",
+     "html": "It broke when assembling the wood by hand"
+    },
+    {
+     "t": "p",
+     "html": "the third part"
+    },
+    {
+     "t": "p",
+     "html": "It is that I found the openings of the internal components were accurate, and did not allow entry to the screen, for example"
+    },
+    {
+     "t": "p",
+     "html": "So I made The size larger than normal, one millimeter, so that the parts could fit in their place"
+    },
+    {
+     "t": "img",
+     "src": "/journals/naeem-faheem-kids-tablet/06.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Change The color of wood"
+    },
+    {
+     "t": "p",
+     "html": "and choise the sheet wood 6mm"
+    },
+    {
+     "t": "p",
+     "html": "Add other ingredients"
+    },
+    {
+     "t": "p",
+     "html": "And make the screen write in Arabic"
+    },
+    {
+     "t": "p",
+     "html": "And add a game with numbers in addition to colors"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion File"
+    },
+    {
+     "t": "p",
+     "html": "File (*.ino)"
+    },
+    {
+     "t": "p",
+     "html": "3D file *.gcode"
+    },
+    {
+     "t": "p",
+     "html": "Cura File"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [naeemmegla@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

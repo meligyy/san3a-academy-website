@@ -1,0 +1,338 @@
+{
+ "slug": "yahya-khalaf-smart-dispenser",
+ "name": "Yahya Khalaf",
+ "project": "Smart Dispenser",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Smart Home & Automation",
+ "type": "Dispenser & Vending",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf",
+ "pages": [
+  {
+   "title": "Yahya Alariny",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/home"
+  },
+  {
+   "title": "Week 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/final-project-proposal"
+  },
+  {
+   "title": "Yahya's Highlights",
+   "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/yahyas-highlights"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yahya-khalaf-smart-dispenser/cover.jpg",
+  "w": 960,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 726,
+ "thin": false,
+ "excerpt": "I found a smart dispenser project that control water pump, which I liked but of course I will put my touch on it, So lets see how.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Idea!!"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://in.pinterest.com/pin/automatic-water-dispenser-using-arduino-in-action--834925218397238003/\" rel=\"nofollow ugc noopener\" target=\"_blank\">visit Paintrest</a>"
+    },
+    {
+     "t": "p",
+     "html": "I found a smart dispenser project that control water pump, which I liked but of course I will put my touch on it, So lets see how."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fusion360 is a very useful/easy to learn tool. which I used is to design the 2.5D parts and the 3D parts."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yahya-khalaf-smart-dispenser/01.webp",
+     "w": 399,
+     "h": 113
+    },
+    {
+     "t": "p",
+     "html": "For the laser cutting a 3mm thickness Plywood is used."
+    },
+    {
+     "t": "p",
+     "html": "The material used in 3D fabrication is the PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "Design and Preparations:"
+    },
+    {
+     "t": "h",
+     "text": "2.5D part ( the front part):"
+    },
+    {
+     "t": "p",
+     "html": "Referring the cardboard model I started to make the design and start working on fusion to shape the main shape of it and then implemented the internal details."
+    },
+    {
+     "t": "h",
+     "text": "3D part :"
+    },
+    {
+     "t": "p",
+     "html": "the 3d parts is limited to a bracket that holds the ultrasonic sensor in it's place and part that holds the water pipe."
+    },
+    {
+     "t": "h",
+     "text": "Fabrication process"
+    },
+    {
+     "t": "p",
+     "html": "For 2.5D parts the first thing needed is to save DXF for laser cutting then complete the preparation on RDWorks."
+    },
+    {
+     "t": "p",
+     "html": "on RDWorks import DXF files one by one and set the parameters for speed and power as following:"
+    },
+    {
+     "t": "p",
+     "html": "cut(speed= 40mm/s &amp; power=60)"
+    },
+    {
+     "t": "p",
+     "html": "Now at the Elmalki laser cutter UI I select the file and set the origin and make sure the frame is in the sheet area then start the cut."
+    },
+    {
+     "t": "p",
+     "html": "For 3D parts the first thing needed is to save as mesh then complete the preparation on Cura."
+    },
+    {
+     "t": "p",
+     "html": "On cure after selecting the machine (Prusa i3 MK2), we should set up the parameters as following:"
+    },
+    {
+     "t": "p",
+     "html": "resolution =0.3mm"
+    },
+    {
+     "t": "p",
+     "html": "infill =20%"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yahya-khalaf-smart-dispenser/02.webp",
+     "w": 504,
+     "h": 178
+    },
+    {
+     "t": "p",
+     "html": "then click on slicing to get the material wight and machine time."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/yahya-khalaf-smart-dispenser/03.webp",
+     "w": 800,
+     "h": 370
+    },
+    {
+     "t": "p",
+     "html": "See Full circuit diagram on <a href=\"https://www.tinkercad.com/things/0jRmygRbwpI-epic-esboo/editel?returnTo=%2Fdashboard&amp;sharecode=AMQ4exjq-mH9ydLJ_JrLK49bIgdC2DjhWmzX6ZFMaeE\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad</a>"
+    },
+    {
+     "t": "p",
+     "html": "The input component is the Ultrasonic sensor which responsible for sensing whether the user put the cup or not."
+    },
+    {
+     "t": "p",
+     "html": "The action components are the water pump and the LCD. the water pump pumps the water once the user put the cup in it's place, and the LCD shows the state whether the cup is left in it's place or not."
+    },
+    {
+     "t": "p",
+     "html": "other component used:"
+    },
+    {
+     "t": "p",
+     "html": "-One channel relay module: allows to control the 12v water pump with Arduino."
+    },
+    {
+     "t": "p",
+     "html": "-Voltage regulator: Step the 12 volts down to 5 to power the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Power Management:"
+    },
+    {
+     "t": "p",
+     "html": "By looking at each component datasheet we can find that :"
+    },
+    {
+     "t": "p",
+     "html": "water pump consume 0.7 Ampere."
+    },
+    {
+     "t": "p",
+     "html": "Arduino with LCD around 0.9 Ampere"
+    },
+    {
+     "t": "p",
+     "html": "So a 12volts ,2Ampere adapter is more than enough."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "LCD:"
+    },
+    {
+     "t": "p",
+     "html": "This \"hello world\" code is an open source code, it starts with import the LCD library \"LiquidCrystal_I2C\" then set up and initialize the screen."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic:"
+    },
+    {
+     "t": "p",
+     "html": "As same as LCD this is an open source code contains a function to calculate the distance for ultra sonic \"readUltrasonicDistance\""
+    },
+    {
+     "t": "p",
+     "html": "With migration of both 2 codes it is time to set the logical conditions for the ultrasonic, LCD and pump connected to bin 7."
+    },
+    {
+     "t": "p",
+     "html": "This part of code is setting the conditions that controls the pump operation with ultrasonic."
+    },
+    {
+     "t": "p",
+     "html": "You can find the full code <a href=\"https://drive.google.com/file/d/1-bksgl6tg7Y6Jj2OMViPeHGe-r4sOZ8F/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Each module is connected according to it's data sheet the full connection is shown in the diagram"
+    },
+    {
+     "t": "p",
+     "html": "Each single part is connected as shown:"
+    },
+    {
+     "t": "p",
+     "html": "At the End, we got it fully functioning:"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My friends suggestions were focusing on the design, since it is very basic and it would be better if it shaped quite different. and these is one of the suggestions, but it was too late to redesign the project."
+    },
+    {
+     "t": "p",
+     "html": "As I have a good experience with Arduino code I used to debug my peers code and help them fixing errors all along the diploma."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My instructor is the best mentor and I was asking her a lot to know were to find in solution to my problems, especially in the power management part."
+    },
+    {
+     "t": "p",
+     "html": "when it comes to multipart design on fusion the joints are tricky, so my advice is to make sure that the joints are well designed and it is good to fabricate it in a small scale to make sure everything is good."
+    },
+    {
+     "t": "p",
+     "html": "Connecting multiple parts at a time especially voltage regulator and relay module was tricky the amount of wires caused many conflicts."
+    },
+    {
+     "t": "p",
+     "html": "but with trial and error at the beginning and after referring to connection guide (find the link <a href=\"https://forum.arduino.cc/t/12v-relay-module/693502\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>) the conflict just solved."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yahya-khalaf-smart-dispenser/04.webp",
+     "w": 776,
+     "h": 324
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "if i had more time i would implement the cooling unit, so i can cool down the water, and also it would be cool to power the project with solar panels."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "2.5D PARTS .dxf"
+    },
+    {
+     "t": "p",
+     "html": "Design .f3d"
+    }
+   ]
+  }
+ ]
+}

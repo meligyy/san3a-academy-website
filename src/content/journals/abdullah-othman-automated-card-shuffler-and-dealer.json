@@ -1,0 +1,962 @@
+{
+ "slug": "abdullah-othman-automated-card-shuffler-and-dealer",
+ "name": "Abdullah Othman",
+ "project": "Automated Card Shuffler & Dealer",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-abdullahothman/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-abdullahothman",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/home"
+  },
+  {
+   "title": "Week #0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-0-journal"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-abdullahothman/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 2002,
+ "thin": false,
+ "excerpt": "project is an automated card shuffler and dealer, designed to shuffle and distribute playing cards. The goal is to make card games faster, and more enjoyable by removing the hassle of manual…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Source"
+    },
+    {
+     "t": "p",
+     "html": "IDEA &amp; INSPIRATION :"
+    },
+    {
+     "t": "p",
+     "html": "project is an automated card shuffler and dealer, designed to shuffle and distribute playing cards. The goal is to make card games faster, and more enjoyable by removing the hassle of manual shuffling."
+    },
+    {
+     "t": "p",
+     "html": "WHY THIS PROJECT :"
+    },
+    {
+     "t": "p",
+     "html": "I love card games, especially Uno, regular playing cards, and سكروو I thought it would be fun to build a device that could shuffle cards It felt like a cool and practical project that could add a unique touch to our game nights."
+    },
+    {
+     "t": "p",
+     "html": "PERSONAL TOUCH :"
+    },
+    {
+     "t": "p",
+     "html": "I wanted the project to reflect a part of my personality, so I thought about adding a fun theme. After some brainstorming and research, I found no better than the panda🐼🥰 a calm, lovable, and playful animal"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "STEP 1: sketching"
+    },
+    {
+     "t": "li",
+     "html": "I looked for an existing sketch with a similar concept to what I had in mind and used it as a reference."
+    },
+    {
+     "t": "li",
+     "html": "Card Size: I determined the exact dimensions of the playing cards I would be working with."
+    },
+    {
+     "t": "li",
+     "html": "Panda: sketch panda as part of the design to integrate it into the overall aesthetic."
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/01.webp",
+     "w": 640,
+     "h": 370
+    },
+    {
+     "t": "p",
+     "html": "STEP 2: Designing On Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "2D Design: Created sketches for the laser-cut parts, ensuring precise dimensions."
+    },
+    {
+     "t": "li",
+     "html": "3D Modeling: Built a 3D model parts of the project."
+    },
+    {
+     "t": "li",
+     "html": "Exporting Files: Converted the necessary parts into DXF files for laser cutting and STL files for 3D printing."
+    },
+    {
+     "t": "p",
+     "html": "Designing On Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "1. Since the most crucial and clear part of the design is the cardholder, I started with it first."
+    },
+    {
+     "t": "li",
+     "html": "Focused on ensuring the correct dimensions to fit the cards properly."
+    },
+    {
+     "t": "li",
+     "html": "Designed the structure to be stable and easy to load."
+    },
+    {
+     "t": "li",
+     "html": "Focused on designing the pushing wheels for proper friction and the card passage for smooth movement."
+    },
+    {
+     "t": "li",
+     "html": "Imported the motor and IR sensor models and designed mounts to secure them in place."
+    },
+    {
+     "t": "p",
+     "html": "2. Second part of the design, I created the dealing"
+    },
+    {
+     "t": "li",
+     "html": "Designed the card holder to securely stack the cards before dealing."
+    },
+    {
+     "t": "li",
+     "html": "Created a long wheel to push the cards one by one."
+    },
+    {
+     "t": "li",
+     "html": "Added a mounting space for the motor to drive the wheel smoothly."
+    },
+    {
+     "t": "li",
+     "html": "Ensured proper alignment so the cards are dealt correctly."
+    },
+    {
+     "t": "p",
+     "html": "3. Third part of the design, PANDA🐼"
+    },
+    {
+     "t": "li",
+     "html": "Designed the face, hands, and legs to complete the panda shape."
+    },
+    {
+     "t": "li",
+     "html": "Created slots in each part to ensure they fit securely with the other components."
+    },
+    {
+     "t": "p",
+     "html": "4. Fourth part of the design, Base of component"
+    },
+    {
+     "t": "li",
+     "html": "Designed the base structure by creating the top, bottom, and side panels."
+    },
+    {
+     "t": "li",
+     "html": "Imported the components (Breadboard, 2 H-bridge, LCD, and Arduino)."
+    },
+    {
+     "t": "li",
+     "html": "Created mounting points to securely fix all components in place."
+    },
+    {
+     "t": "li",
+     "html": "Added a small panda SVG engraving on the front panel for a personalized touch."
+    },
+    {
+     "t": "p",
+     "html": "5. Fifth part of the design, Wheels"
+    },
+    {
+     "t": "li",
+     "html": "Shuffling Wheel: Created a wheel with enough grip to push the cards smoothly."
+    },
+    {
+     "t": "li",
+     "html": "Dealing Wheel: Designed a longer wheel to reach and push the cards out."
+    },
+    {
+     "t": "li",
+     "html": "Used Involve Feature."
+    },
+    {
+     "t": "p",
+     "html": "All Design F3D File"
+    },
+    {
+     "t": "p",
+     "html": "F3D File for component"
+    },
+    {
+     "t": "p",
+     "html": "LASER CUTTING PROCESS"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cad software For Design"
+    },
+    {
+     "t": "p",
+     "html": "Malky ML64 Machine For Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "Plywood 3mm, 50*30mm"
+    },
+    {
+     "t": "p",
+     "html": "STEP 1: Prepare Files"
+    },
+    {
+     "t": "li",
+     "html": "Exported all parts as DXF files."
+    },
+    {
+     "t": "p",
+     "html": "Configuring Cutting Settings:"
+    },
+    {
+     "t": "li",
+     "html": "Cut: Set appropriate speed and power for clean edges."
+    },
+    {
+     "t": "p",
+     "html": "parameters : Speed: 10 , Power: 65"
+    },
+    {
+     "t": "li",
+     "html": "Engrave: Adjusted settings for adding details like the panda design."
+    },
+    {
+     "t": "p",
+     "html": "parameters : Speed: 300 , Power: 50"
+    },
+    {
+     "t": "li",
+     "html": "Speed Cut: Adjusted speed and power for precise cutting ."
+    },
+    {
+     "t": "p",
+     "html": "parameters : Speed: 200 , Power: 30"
+    },
+    {
+     "t": "li",
+     "html": "Final Check: Ensured all parts fit within the material dimensions before starting the cut."
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 1"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 2"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 3"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 4"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 5"
+    },
+    {
+     "t": "p",
+     "html": "STEP 2: Send Files to the Machine for Fabricate"
+    },
+    {
+     "t": "p",
+     "html": "3D PRINTING PROCESS"
+    },
+    {
+     "t": "p",
+     "html": "Cura software For Design"
+    },
+    {
+     "t": "p",
+     "html": "Creality ender 3 v2 Machine For Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament Material of Machine"
+    },
+    {
+     "t": "p",
+     "html": "STEP 1: Prepare Files"
+    },
+    {
+     "t": "li",
+     "html": "Exporting Models: STL format from Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Slicing Process: Used Cura to slice the models and adjusting settings layer height 0.28 (low quality) , infill 10%, print speed 50, and Supoort."
+    },
+    {
+     "t": "li",
+     "html": "Printer Setup: Loaded the filament, calibrated the bed, and ensured optimal adhesion."
+    },
+    {
+     "t": "li",
+     "html": "Printing: Started the 3D printing process and monitored for any issues."
+    },
+    {
+     "t": "li",
+     "html": "Post-Processing: Removed supports, cleaned edges, and tested fitment with other components."
+    },
+    {
+     "t": "p",
+     "html": "STL Files"
+    },
+    {
+     "t": "p",
+     "html": "STEP 2: Send Files to the Machine for Fabricate"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/02.webp",
+     "w": 800,
+     "h": 671
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Electronics Components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/03.webp",
+     "w": 343,
+     "h": 424
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "Regulator"
+    },
+    {
+     "t": "p",
+     "html": "Adapter 9v"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "2 IR Sensors"
+    },
+    {
+     "t": "p",
+     "html": "2 H-Bridge L298n"
+    },
+    {
+     "t": "p",
+     "html": "3 Geared motor"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "DC power Jack"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
+     "t": "p",
+     "html": "Wiring"
+    },
+    {
+     "t": "p",
+     "html": "Wiring On Fritzing"
+    },
+    {
+     "t": "h",
+     "text": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "Power Switch (Pin 2)Used to turn the system on and off by controlling the power supply to the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Used to turn the system on and off by controlling the power supply to the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Push Button (Pin 12)Used to trigger the dealing mechanism.One leg connected to GND, and the other to pin 12"
+    },
+    {
+     "t": "li",
+     "html": "Used to trigger the dealing mechanism."
+    },
+    {
+     "t": "li",
+     "html": "One leg connected to GND, and the other to pin 12"
+    },
+    {
+     "t": "li",
+     "html": "IR Sensors for Shuffling (Pins 3 &amp; 4)IR Sensor 1 (Pin 3): Detects card presence while shuffling.IR Sensor 2 (Pin 4): Detects card presence while shuffling.Both powered by 5V and GND from the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "IR Sensor 1 (Pin 3): Detects card presence while shuffling."
+    },
+    {
+     "t": "li",
+     "html": "IR Sensor 2 (Pin 4): Detects card presence while shuffling."
+    },
+    {
+     "t": "li",
+     "html": "Both powered by 5V and GND from the Arduino."
+    },
+    {
+     "t": "h",
+     "text": "Output Components:"
+    },
+    {
+     "t": "li",
+     "html": "LCD Display with I2C (SDA: A4, SCL: A5)Displays system status and feedback.Communicates via SDA (A4) and SCL (A5)."
+    },
+    {
+     "t": "li",
+     "html": "Displays system status and feedback."
+    },
+    {
+     "t": "li",
+     "html": "Communicates via SDA (A4) and SCL (A5)."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer (Pin 13)Provides audio feedback when the system is activated, And it reacts when the shuffling process is completed."
+    },
+    {
+     "t": "li",
+     "html": "Provides audio feedback when the system is activated, And it reacts when the shuffling process is completed."
+    },
+    {
+     "t": "li",
+     "html": "Motor Drivers (H-Bridges - L298N):First H-Bridge (Shuffling Motors - Pins 6, 7, 8, 9):Controls the two motors responsible for shuffling the cards.Second H-Bridge (Dealing Motor - Pins 10, 11):Controls the motor responsible for dealing the cards."
+    },
+    {
+     "t": "li",
+     "html": "First H-Bridge (Shuffling Motors - Pins 6, 7, 8, 9):Controls the two motors responsible for shuffling the cards."
+    },
+    {
+     "t": "li",
+     "html": "Controls the two motors responsible for shuffling the cards."
+    },
+    {
+     "t": "li",
+     "html": "Second H-Bridge (Dealing Motor - Pins 10, 11):Controls the motor responsible for dealing the cards."
+    },
+    {
+     "t": "li",
+     "html": "Controls the motor responsible for dealing the cards."
+    },
+    {
+     "t": "h",
+     "text": "Power System:"
+    },
+    {
+     "t": "li",
+     "html": "A 9V battery powers the motor drivers."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino is powered via USB or an external 5V source."
+    },
+    {
+     "t": "p",
+     "html": "Wiring on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "The Actual Wiring Connection"
+    },
+    {
+     "t": "p",
+     "html": "9v Adapter"
+    },
+    {
+     "t": "li",
+     "html": "Power Source Selection: A 9V adapter was chosen as it provides the required voltage for the motors to operate efficiently."
+    },
+    {
+     "t": "li",
+     "html": "Dedicated Power Supply: The adapter is connected to the VIN pin of the Arduino, ensuring the system runs independently without relying on a laptop's USB connection."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Step 1: Shuffle part code"
+    },
+    {
+     "t": "p",
+     "html": "In <a href=\"https://sites.google.com/san3atech.com/md25w-abdullahothman/week-6-journal?authuser=0\" rel=\"nofollow ugc noopener\" target=\"_blank\">week 6 assignment</a>, the core functionality of the shuffling mechanism was implemented. The code was initially developed using code blocks, and later modifications were made to enhance its performance."
+    },
+    {
+     "t": "li",
+     "html": "Key modifications:Added a second motor for improved card shuffling.Integrated a switch to control the system.Replaced the ultrasonic sensor with an IR sensor for more precise card detection."
+    },
+    {
+     "t": "li",
+     "html": "Added a second motor for improved card shuffling."
+    },
+    {
+     "t": "li",
+     "html": "Integrated a switch to control the system."
+    },
+    {
+     "t": "li",
+     "html": "Replaced the ultrasonic sensor with an IR sensor for more precise card detection."
+    },
+    {
+     "t": "li",
+     "html": "uses if, while, and for loops to control the process."
+    },
+    {
+     "t": "li",
+     "html": "The switch (switchPin) is checked to start or stop the operation."
+    },
+    {
+     "t": "li",
+     "html": "The IR sensors detect card presence before starting the motors."
+    },
+    {
+     "t": "li",
+     "html": "Motors run until the sensors confirm the process is complete."
+    },
+    {
+     "t": "li",
+     "html": "INPUT_PULLUP is used for the switch to keep it HIGH by default, preventing false triggers."
+    },
+    {
+     "t": "li",
+     "html": "If Condition: Button Press"
+    },
+    {
+     "t": "li",
+     "html": "If buttonPin is LOW (button is pressed), the dealer motor turns on by setting dealer_motor1 to HIGH and dealer_motor2 to LOW."
+    },
+    {
+     "t": "p",
+     "html": "Else Condition: Button Release"
+    },
+    {
+     "t": "li",
+     "html": "If the button is released, both motor pins are set to LOW, stopping the dealer motor."
+    },
+    {
+     "t": "p",
+     "html": "If Condition: Switch is HIGH"
+    },
+    {
+     "t": "li",
+     "html": "If switchPin is HIGH, the function exits (return), stopping execution and turning off everything."
+    },
+    {
+     "t": "p",
+     "html": "Step 2: Dealer part code"
+    },
+    {
+     "t": "p",
+     "html": "In <a href=\"https://sites.google.com/san3atech.com/md25w-abdullahothman/week-6-journal?authuser=0\" rel=\"nofollow ugc noopener\" target=\"_blank\">week 6 assignment</a>, the core functionality of the shuffling mechanism was implemented. The code was initially developed using code blocks, and later modifications were made to enhance its performance."
+    },
+    {
+     "t": "li",
+     "html": "Key modifications:Added a second motor for improved card shuffling.Integrated a switch to control the system.Replaced the ultrasonic sensor with an IR sensor for more precise card detection."
+    },
+    {
+     "t": "li",
+     "html": "Added a second motor for improved card shuffling."
+    },
+    {
+     "t": "li",
+     "html": "Integrated a switch to control the system."
+    },
+    {
+     "t": "li",
+     "html": "Replaced the ultrasonic sensor with an IR sensor for more precise card detection."
+    },
+    {
+     "t": "p",
+     "html": "Step 3: LCD messages"
+    },
+    {
+     "t": "li",
+     "html": "Library Installation &amp; Integration"
+    },
+    {
+     "t": "li",
+     "html": "Installed the required LiquidCrystal_I2C library."
+    },
+    {
+     "t": "li",
+     "html": "Checked its example codes inside the Arduino IDE."
+    },
+    {
+     "t": "li",
+     "html": "Integrated it into the main project."
+    },
+    {
+     "t": "li",
+     "html": "Customization &amp; Modification"
+    },
+    {
+     "t": "li",
+     "html": "Adjusted the messages to fit the project's flow."
+    },
+    {
+     "t": "li",
+     "html": "Cleared the display (lcd.clear()) before printing new messages."
+    },
+    {
+     "t": "li",
+     "html": "Used lcd.setCursor() to position text correctly."
+    },
+    {
+     "t": "li",
+     "html": "Ensured updates are displayed at the right moments in the workflow."
+    },
+    {
+     "t": "p",
+     "html": "Step 4: Full code"
+    },
+    {
+     "t": "li",
+     "html": "Defined variables : Assigned pins for motors, sensors, switch, and button."
+    },
+    {
+     "t": "li",
+     "html": "Initialized components : Set pin modes and initialized LCD."
+    },
+    {
+     "t": "li",
+     "html": "Shuffling function : Controlled motors using if and while based on sensor input."
+    },
+    {
+     "t": "li",
+     "html": "Dealing function : Activated dealer motor when the button was pressed."
+    },
+    {
+     "t": "li",
+     "html": "Final integration &amp; testing : Uploaded code, tested responses, and adjusted logic."
+    },
+    {
+     "t": "p",
+     "html": "Full Code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fitting all parts"
+    },
+    {
+     "t": "p",
+     "html": "Fitting All Parts: Assembled all components to ensure proper alignment and secure fitting before final testing."
+    },
+    {
+     "t": "p",
+     "html": "Attach Motors"
+    },
+    {
+     "t": "p",
+     "html": "Securing Shuffle Motors: Fixed the shuffle motors to their wooden base using screws and clamps for stability."
+    },
+    {
+     "t": "p",
+     "html": "Base Copmonent"
+    },
+    {
+     "t": "p",
+     "html": "Securing the Base Components: Mounted the essential components onto the base"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/04.webp",
+     "w": 800,
+     "h": 645
+    },
+    {
+     "t": "p",
+     "html": "Test Shuffle"
+    },
+    {
+     "t": "p",
+     "html": "Powered the system and tested the shuffling mechanism to ensure smooth and random card mixing"
+    },
+    {
+     "t": "p",
+     "html": "Test Dealer"
+    },
+    {
+     "t": "p",
+     "html": "Close Base of Component"
+    },
+    {
+     "t": "p",
+     "html": "Test Power On &amp; Start Shuffling"
+    },
+    {
+     "t": "p",
+     "html": "Successful Shuffle test"
+    },
+    {
+     "t": "p",
+     "html": "Verified that the shuffling mechanism works correctly, ensuring smooth card movement and proper mixing."
+    },
+    {
+     "t": "p",
+     "html": "First Try Test Dealer after shuffle done"
+    },
+    {
+     "t": "p",
+     "html": "Successful Dealer test"
+    },
+    {
+     "t": "p",
+     "html": "Ensured that the dealer mechanism dispenses one card at a time smoothly and accurately."
+    },
+    {
+     "t": "p",
+     "html": "Pre-Final Test"
+    },
+    {
+     "t": "p",
+     "html": "Tested the integration of both the shuffler and dealer to ensure they work together seamlessly."
+    },
+    {
+     "t": "p",
+     "html": "Final Video 🐼🥳"
+    },
+    {
+     "t": "p",
+     "html": "Note: The pause in the middle of the video was to flip the cards that got reversed during shuffling."
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/05.webp",
+     "w": 800,
+     "h": 903
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Throughout each stage of the project, I tested my progress and shared updates with my family🥰♥️ to get their feedback. They always supported me without any negative impact. I also asked my friends and Joo Mahorous for their opinions and reached out to them whenever I faced a problem."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First challenge I faced was in the design"
+    },
+    {
+     "t": "p",
+     "html": "I planned to use the wheels that came with the motor. However, after cutting the part where the wheels would be placed, I realized they were too large and became an obstacle."
+    },
+    {
+     "t": "p",
+     "html": "The solution was to use 3D-printed wheels instead. I designed them myself, which successfully solved the problem."
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-othman-automated-card-shuffler-and-dealer/06.webp",
+     "w": 532,
+     "h": 533
+    },
+    {
+     "t": "p",
+     "html": "Solution"
+    },
+    {
+     "t": "p",
+     "html": "Second challenge"
+    },
+    {
+     "t": "p",
+     "html": "was with one of the sensors, which most likely received a higher voltage than it could handle, causing it to malfunction."
+    },
+    {
+     "t": "p",
+     "html": "The solution was to buy a new sensor and use a voltage regulator to ensure it receives a stable 5V supply."
+    },
+    {
+     "t": "p",
+     "html": "Solution"
+    },
+    {
+     "t": "p",
+     "html": "Last challenge"
+    },
+    {
+     "t": "p",
+     "html": "The last challenge was that multiple cards were coming out at once from the exit slot in dealing."
+    },
+    {
+     "t": "p",
+     "html": "The solution was to add a thin strip at the top of the slot, reducing the opening by about 1mm. This improved the process, but sometimes the card exits more slowly."
+    },
+    {
+     "t": "p",
+     "html": "Solution"
+    },
+    {
+     "t": "p",
+     "html": "After add tape"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. Rotation and Movement while dealing the cards"
+    },
+    {
+     "t": "p",
+     "html": "This feature will allow the dealer mechanism to rotate and move while distributing the cards, ensuring a more dynamic and randomized dealing process. It will enhance the functionality and make the card distribution more efficient."
+    },
+    {
+     "t": "p",
+     "html": "2. Automated Card Dealing with Player Control"
+    },
+    {
+     "t": "p",
+     "html": "This feature will automate the dealer process, allowing users to set the number of cards to be distributed to each player. It will improve accuracy and efficiency, making the dealing process hands-free and customizable."
+    },
+    {
+     "t": "p",
+     "html": "3. Voice Interaction Announcing the Starting Player"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Design File as F3z"
+    },
+    {
+     "t": "p",
+     "html": "Parts as DXF"
+    },
+    {
+     "t": "p",
+     "html": "Wiring Diagram"
+    },
+    {
+     "t": "p",
+     "html": "3D models(STL)"
+    },
+    {
+     "t": "p",
+     "html": "Project Code .ino"
+    },
+    {
+     "t": "p",
+     "html": "Test Videos"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at abdullahothman0191@gmail.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "slug": "zahraa-sallam-smart-curtain",
+ "name": "Zahraa Sallam",
+ "project": "Smart Curtain",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Smart Home & Automation",
+ "type": "Home Climate Device",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-zahraasallam/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-zahraasallam",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/home"
+  },
+  {
+   "title": "Week 0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/zahraa-sallam-smart-curtain/cover.jpg",
+  "w": 1000,
+  "h": 651
+ },
+ "videos": [],
+ "words": 1014,
+ "thin": false,
+ "excerpt": "The idea of my project is to make a smart curtain with a light sensor for the sun,It also shows the daily temperature and humidity on the LCD, the user can be controll it by phone to open and close…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of my project is to make a smart curtain with a light sensor for the sun,It also shows the daily temperature and humidity on the LCD, the user can be controll it by phone to open and close it according to his need."
+    },
+    {
+     "t": "p",
+     "html": "This idea is intended for the convenience of the user, as when it is present, he will not need to get up and move from the bed to close it at sunrise"
+    },
+    {
+     "t": "p",
+     "html": "You can see similar models through the following links:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://youtu.be/bCorS3rzcek\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/bCorS3rzcek</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://youtu.be/gAN71jl27eY\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/gAN71jl27eY</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://youtu.be/P7RXWAgp0RQ\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/P7RXWAgp0RQ</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/01.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "h",
+     "text": "RDWorks (software for laser machine)"
+    },
+    {
+     "t": "h",
+     "text": "malky ML1930 CO2 manual laser cutter machine"
+    },
+    {
+     "t": "h",
+     "text": "fusion 360 program for design"
+    },
+    {
+     "t": "h",
+     "text": "RDWorks (software for laser machine)"
+    },
+    {
+     "t": "p",
+     "html": "Arduino to copy the text code and upload it to Arduino UNO."
+    },
+    {
+     "t": "h",
+     "text": "3M SCREWS AND NUTS"
+    },
+    {
+     "t": "h",
+     "text": "design stage ( I used Program Fusion 360 to make a 2.5D design)"
+    },
+    {
+     "t": "h",
+     "text": "here I started drawing the base for the project, which represents the floor of the room"
+    },
+    {
+     "t": "h",
+     "text": "Then I drew the back part that represents the wall and has a window"
+    },
+    {
+     "t": "h",
+     "text": "Here I drew the parts in which the motors and the curtain will be installed"
+    },
+    {
+     "t": "h",
+     "text": "Then I drew the part that represents the side wall"
+    },
+    {
+     "t": "h",
+     "text": "Here I drew the part on which the component box will be installed"
+    },
+    {
+     "t": "h",
+     "text": "Then I drew the outside of the component box"
+    },
+    {
+     "t": "h",
+     "text": "These are the sides of the component box"
+    },
+    {
+     "t": "h",
+     "text": "Here I made an extrusion of the constituent parts of the room and linked them together And I selected a wood material for them"
+    },
+    {
+     "t": "h",
+     "text": "And here I made an extrusion of the component box, assembled it and installed it on its wall"
+    },
+    {
+     "t": "h",
+     "text": "Then locate the LCD and install it"
+    },
+    {
+     "t": "h",
+     "text": "Then determine the locations of the brokers and nuts and install them in the places designated for them"
+    },
+    {
+     "t": "h",
+     "text": "Finally, I made sure that all the slots and the studs are set and assembled correctly"
+    },
+    {
+     "t": "h",
+     "text": "After completion, I extracted the file with the extension DXF"
+    },
+    {
+     "t": "h",
+     "text": "Then I entered them into the RDWORKS program to make the laser cutting settings"
+    },
+    {
+     "t": "h",
+     "text": "These are the settings:"
+    },
+    {
+     "t": "p",
+     "html": "for cuttind power:65,speed 25"
+    },
+    {
+     "t": "p",
+     "html": "for scan power:30, speed 150"
+    },
+    {
+     "t": "h",
+     "text": "After making sure that the file was saved in rd format, I transferred it to the flash memory and saved it on the laser cutting machine, then the machine started cutting the desired shape"
+    },
+    {
+     "t": "p",
+     "html": "After the machine has finished cutting all the parts..it's time to assemble"
+    },
+    {
+     "t": "p",
+     "html": "I also fabricated some furniture models to give the project more realism"
+    },
+    {
+     "t": "p",
+     "html": "Here I assembled the component box and installed the screws"
+    },
+    {
+     "t": "p",
+     "html": "Then I assembled the components for the walls"
+    },
+    {
+     "t": "p",
+     "html": "And this is the final shape of the room..now we are ready to assemble the components and do the electricity"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/02.webp",
+     "w": 800,
+     "h": 582
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/03.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "h",
+     "text": "DC MOTORS To control the movement of the curtain"
+    },
+    {
+     "t": "h",
+     "text": "Arduino for writing code and programming components"
+    },
+    {
+     "t": "p",
+     "html": "LDR Sensor for light sensitivity"
+    },
+    {
+     "t": "h",
+     "text": "lcd i2c To write the temperature and humidity on it"
+    },
+    {
+     "t": "h",
+     "text": "DHT To sense humidity and temperature"
+    },
+    {
+     "t": "p",
+     "html": "dc motor driver To control the direction and speed of the motors"
+    },
+    {
+     "t": "h",
+     "text": "RTC module To set a specific time and date and time"
+    },
+    {
+     "t": "h",
+     "text": "breadboard To connect components together by wires"
+    },
+    {
+     "t": "p",
+     "html": "bloutootht module To control components remotely by phone"
+    },
+    {
+     "t": "h",
+     "text": "wires to connect components together"
+    },
+    {
+     "t": "h",
+     "text": "9v adapter To supply the components with the required current"
+    },
+    {
+     "t": "p",
+     "html": "Electrical tape to stick wires together"
+    },
+    {
+     "t": "h",
+     "text": "electrical wiring stage"
+    },
+    {
+     "t": "h",
+     "text": "At first, I connected 2 motors to the driver and connected the control wires to the Arduino .. I also connected the place of connection of the 9 volt adapter"
+    },
+    {
+     "t": "h",
+     "text": "These are the wiring connections to the driver"
+    },
+    {
+     "t": "p",
+     "html": "Then I connected the LDR sensor to pin No. 2 to the Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Then I connected the bluetooth module to the arduino to control the curtain remotely"
+    },
+    {
+     "t": "p",
+     "html": "And here I connected the DHT sensor"
+    },
+    {
+     "t": "h",
+     "text": "I also connected the LCD to show the daily temperature and humidity on it"
+    },
+    {
+     "t": "h",
+     "text": "Finally, I connected the RTC module to control the time of opening and closing the curtain"
+    },
+    {
+     "t": "h",
+     "text": "Then I made an extension with wires for the motor and LDR sensor so that I could not put them in their specific places in the project"
+    },
+    {
+     "t": "p",
+     "html": "And this is the shape of the electrical circuit at the end.. Now we can write the code and assemble the components of the project together"
+    },
+    {
+     "t": "h",
+     "text": "I used TinkerCAD to simulate the circuit before actually building it .. I made the connections as follows:"
+    },
+    {
+     "t": "p",
+     "html": "Input of the first motor ( IN1 = pin7 ... IN2 =pin 6 )"
+    },
+    {
+     "t": "p",
+     "html": "Input of the second motor ( IN3 =pin 5 ... IN4 =pin 4)"
+    },
+    {
+     "t": "p",
+     "html": "To control the speed of the first motor ( ENA =pin 9 )"
+    },
+    {
+     "t": "p",
+     "html": "To control the speed of the second motor ( ENB = pin3 )"
+    },
+    {
+     "t": "p",
+     "html": "pin 2 for LDR pin 10 for DHT11"
+    },
+    {
+     "t": "h",
+     "text": "It is the method of connecting the DC motors and the LDR sensor"
+    },
+    {
+     "t": "p",
+     "html": "Here are the complete connections with the LCD and the DHT11 sensor"
+    },
+    {
+     "t": "p",
+     "html": "..I used a 9-volt adapter to feed the driver because there are 2 motors connected to it, and this needs a high current, and I took out 5 volts from it, connected to the breadboard to supply the Arduino and the rest of the components with the required current"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I define the input and specify the pin number for each component"
+    },
+    {
+     "t": "p",
+     "html": "At first, I wrote the first feature, which is to control the motors based on the feeling of the LDR"
+    },
+    {
+     "t": "p",
+     "html": "Then I wrote the void lobe and determined the speed of the motors and determined their movement based on the LDR sensor"
+    },
+    {
+     "t": "p",
+     "html": "And here I determined the direction of movement of the motors in each case through the inputs of each of them"
+    },
+    {
+     "t": "p",
+     "html": "And here, after defining the inputs and the numbers of the components pin, I defined the Bluetooth module to be the data entered through the phone"
+    },
+    {
+     "t": "p",
+     "html": "Then I wrote the bluetooth module code to control the opening and closing of the curtain according to the inputs"
+    },
+    {
+     "t": "p",
+     "html": "Here I set the required movement where the curtain closes when sending number 1 and opens when sending number 2"
+    },
+    {
+     "t": "p",
+     "html": "Then I wrote the code to show the temperature and humidity on the LCD..And in the end I put all this code together"
+    },
+    {
+     "t": "p",
+     "html": "At first, I downloaded the dht11 library and the LCD i2c to identify the components"
+    },
+    {
+     "t": "p",
+     "html": "Then I typed a Void SetUp and wrote the required words on the screen with it"
+    },
+    {
+     "t": "p",
+     "html": "Finally, I defined that the outputs are based on the inputs of the DHT11 sensor connected to the PIN No. 10"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "At first, I assembled the wooden parts of the room and the window"
+    },
+    {
+     "t": "p",
+     "html": "Then I assembled the parts of the component box and installed them together ..I put the LCD in its place"
+    },
+    {
+     "t": "p",
+     "html": "Then I installed the motors in their specified places"
+    },
+    {
+     "t": "p",
+     "html": "and here I made the curtain movement path"
+    },
+    {
+     "t": "p",
+     "html": "And here I installed it in the place specified in the upper part of the wood"
+    },
+    {
+     "t": "p",
+     "html": "Then I made the curtain and before installing it, I made sure that the motors were working correctly"
+    },
+    {
+     "t": "p",
+     "html": "And here I put the LDR sensor in a place outside the window"
+    },
+    {
+     "t": "p",
+     "html": "I installed the Arduino and the power outlet to connect the adapter"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/04.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "p",
+     "html": "And here I installed the curtain in place"
+    },
+    {
+     "t": "p",
+     "html": "Then I installed the outer wood piece"
+    },
+    {
+     "t": "p",
+     "html": "Here I put the rest of the components and wires in the box installed on the wall"
+    },
+    {
+     "t": "p",
+     "html": "Then I installed it and put furniture models to give a real look to the room"
+    },
+    {
+     "t": "p",
+     "html": "After making sure of the locations of all the parts, I uploaded the code to the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "I made sure that all components are working successfully"
+    },
+    {
+     "t": "p",
+     "html": "I connected the 9 volt adapter to supply the components with the required current"
+    },
+    {
+     "t": "p",
+     "html": "Here the LCD shows the temperature and humidity"
+    },
+    {
+     "t": "p",
+     "html": "Explain how the motor controls the curtain"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "Finally, this is our smart curtain"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR/view?usp=sharing</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/05.webp",
+     "w": 640,
+     "h": 629
+    },
+    {
+     "t": "p",
+     "html": "This is the bluetooth module window on the phone"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I asked my friends, if they have a smart curtain, what are the characteristics that they prefer to have? They suggested the idea of controlling it remotely by phone, and I actually made this feature"
+    },
+    {
+     "t": "p",
+     "html": "My friend Salma helped me as she fabricated the plywood on the laser machine because I was sick and could not go to the lab"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "*I encountered some problems while writing the code, and I searched on YouTube and asked my Instructor Mohanad"
+    },
+    {
+     "t": "p",
+     "html": "*I also faced a problem with the way to connect the motors with the curtain to control its movement, and these videos helped me reach a satisfactory result"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/RHvIHQJatOI\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/RHvIHQJatOI</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/1e9sYWjpXtY\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/1e9sYWjpXtY</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/4upbma8NL-U\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/4upbma8NL-U</a>"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I think it's fun to control things around us with sound.. so I was going to control the curtain by some specific words through the code"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "ٌRLD files"
+    },
+    {
+     "t": "p",
+     "html": "Coding files.ino"
+    },
+    {
+     "t": "p",
+     "html": "CAD.f3z"
+    },
+    {
+     "t": "p",
+     "html": "DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    },
+    {
+     "t": "h",
+     "text": "zahraa.sallam@gmail.com"
+    }
+   ]
+  }
+ ]
+}

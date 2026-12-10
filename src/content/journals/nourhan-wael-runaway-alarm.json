@@ -1,0 +1,1452 @@
+{
+ "slug": "nourhan-wael-runaway-alarm",
+ "name": "Nourhan Wael",
+ "project": "Runaway Alarm",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-nourhanwael/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-nourhanwael",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/home"
+  },
+  {
+   "title": "Week 1 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week-1-journal"
+  },
+  {
+   "title": "Week2 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week2-journal"
+  },
+  {
+   "title": "Week3 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week3-journal"
+  },
+  {
+   "title": "Week5 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week5-journal"
+  },
+  {
+   "title": "Week6 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week6-journal"
+  },
+  {
+   "title": "Week7 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week7-journal"
+  },
+  {
+   "title": "Week8 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nourhan-wael-runaway-alarm/cover.jpg",
+  "w": 1000,
+  "h": 620
+ },
+ "videos": [],
+ "words": 3168,
+ "thin": false,
+ "excerpt": "I made a clock on wheels that when I set up an alarm, it runs away from me so I can get up to turn it off as walking, trying to catch the clock that wakes the body.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I made a clock on wheels that when I set up an alarm, it runs away from me so I can get up to turn it off as walking, trying to catch the clock that wakes the body."
+    },
+    {
+     "t": "p",
+     "html": "I care about this as sometimes when I go to sleep after a long, exhausting day, I wake up so difficult, and that makes me late."
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by the idea as I had seen it before on amazon and to solve my problem of waking up late."
+    },
+    {
+     "t": "p",
+     "html": "also I set the alarm with an annoying ringtone ."
+    },
+    {
+     "t": "p",
+     "html": "so ,my Idea for the final project is a running alarm clock and some features to make it the most annoying alarm ever."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/nourhan-wael-runaway-alarm/01.webp",
+     "w": 283,
+     "h": 300
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 Software to design the sketches of the car"
+    },
+    {
+     "t": "p",
+     "html": "I used<a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grab Cad</a> Website to insert components like LCD, arduino, motor driver and ultrasonic sensor to project it."
+    },
+    {
+     "t": "p",
+     "html": "Designing:"
+    },
+    {
+     "t": "li",
+     "html": "I started to sketch the base ,first I started a new component to design the base by dimensions 20*10 cm, then making T-slots and holes for motor ,then I finished the sketch and extrude the component and finally upload and project arduino and motor driver."
+    },
+    {
+     "t": "li",
+     "html": "the next component was the sides: I sketched the sides by dimensions 20*10 cm and make T-slots and the tabs, then finish the sketch and extrude it and project the arduino power and the switches. and then copy and extrude the component to make the other side but without the arduino and switches projection."
+    },
+    {
+     "t": "li",
+     "html": "I sketched the component of the LCD by dimensions 10*10 cm by making the taps in the sketch, finish the sketch and extrude it then project the LCD ."
+    },
+    {
+     "t": "li",
+     "html": "I copied the lcd component and extrude it without the lcd place to make the back of the car."
+    },
+    {
+     "t": "li",
+     "html": "I sketched the component of the ultrasonic sensor by making the taps in the sketch, finish the sketch and extrude it then project the ultrasonic."
+    },
+    {
+     "t": "li",
+     "html": "then I make the side between the sensor side and lcd side and extrude it."
+    },
+    {
+     "t": "li",
+     "html": "finally I made the top of the car by making to components one to cover the top of ultrasonic and the other to cover the arduino and motor driver."
+    },
+    {
+     "t": "p",
+     "html": "Laser cad to send the design to machine"
+    },
+    {
+     "t": "li",
+     "html": "the base dimensions 20*10 cm"
+    },
+    {
+     "t": "li",
+     "html": "the sides dimensions 20*10 cm"
+    },
+    {
+     "t": "li",
+     "html": "the component of the LCD dimensions 10*10 cm"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutter machine"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nourhan-wael-runaway-alarm/02.webp",
+     "w": 217,
+     "h": 215
+    },
+    {
+     "t": "p",
+     "html": "ply wood 3mm"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "components :"
+    },
+    {
+     "t": "li",
+     "html": "i connected the +ve &amp; -ve of the battery to the breadboard then connect the +ve of the battery to the vin of arduino ."
+    },
+    {
+     "t": "li",
+     "html": "i connected the RTC the +ve to 5v of the arduino , the -ve to the -ve of the battery in breadboard and SCL &amp; SDA to the SCL &amp;SDA of arduino."
+    },
+    {
+     "t": "li",
+     "html": "i connected the LCD the +ve to 5v of the arduino , the -ve to the -ve of the battery in breadboard and SCL &amp; SDA to the A4&amp;A5 of arduino."
+    },
+    {
+     "t": "li",
+     "html": "i connected the DHT the +ve to 5v of the arduino , the -ve to the -ve of the battery in breadboard and signal pin 7 to arduino."
+    },
+    {
+     "t": "li",
+     "html": "i connected the buzzer the +ve to pin 3 of the arduino and the -ve to the -ve of the battery in breadboard."
+    },
+    {
+     "t": "li",
+     "html": "i connected the first push button (set the alarm) the +ve to pin 4 of the arduino and the -ve to the -ve of the battery in breadboard."
+    },
+    {
+     "t": "li",
+     "html": "i connected the second push button (set hours) the +ve to pin 5 of the arduino and the -ve to the -ve of the battery in breadboard."
+    },
+    {
+     "t": "li",
+     "html": "i connected the third push button (set minites) the +ve to pin 6 of the arduino and the -ve to the -ve of the battery in breadboard."
+    },
+    {
+     "t": "li",
+     "html": "i connected the ultrasonic sensor the +ve to 5v of the arduino , the -ve to the -ve of the battery in breadboard and echo&amp; triggle to pins A1 &amp; A2 to arduino."
+    },
+    {
+     "t": "li",
+     "html": "I connected the motor drivers to the terminals of the two motors ,the ground to the -ve of the battery ,the 5 v to the battery and the vin to the 5v pin of the arduino."
+    },
+    {
+     "t": "p",
+     "html": "I utilized a 9V battery to supply power to both the motor driver and Arduino. Additionally, I connected the remaining components to the 5V pin of the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. Serial communication is initialized with a baud rate of 115200. This allows the Arduino to communicate with a computer through the USB port."
+    },
+    {
+     "t": "p",
+     "html": "2. The LCD display is initialized and its backlight is turned on. The begin() function is called to specify the dimensions of the LCD display (16 columns and 2 rows)."
+    },
+    {
+     "t": "p",
+     "html": "3. The Real-Time Clock (RTC) module is initialized. If the RTC module cannot be found, an error message is printed to the serial monitor and the program enters an infinite loop."
+    },
+    {
+     "t": "p",
+     "html": "4. The DHT sensor is initialized. This sensor is used to measure temperature and humidity."
+    },
+    {
+     "t": "p",
+     "html": "5. The mode, minutes, and hours pins are configured as input pins with internal pull-up resistors enabled. These pins are likely used for input buttons or switches to control the program's behavior."
+    },
+    {
+     "t": "p",
+     "html": "6. The previousMillis variable is set to the current time in milliseconds using the millis() function. This variable is used for timing purposes in the main program loop."
+    },
+    {
+     "t": "p",
+     "html": "7. Various pins are configured as input or output pins for controlling motors and measuring distance using an ultrasonic sensor."
+    },
+    {
+     "t": "p",
+     "html": "void setup()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(115200);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.begin(16, 2);"
+    },
+    {
+     "t": "p",
+     "html": "if(!rtc.begin()) {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Couldn't find RTC!\");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.flush();"
+    },
+    {
+     "t": "p",
+     "html": "while (1) delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "dht.begin();"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Mode,INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Minutes,INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Hours,INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis=millis();"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(RightMotorForward, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LeftMotorForward, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LeftMotorBackward, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(RightMotorBackward, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(trig_pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(echo_pin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "1. The code checks the value of the page variable. If it is 0, it means that the normal page is active. If it is not 0, it means that the alarm page is active."
+    },
+    {
+     "t": "p",
+     "html": "2. If the page variable is 0, it calls the normalPage() function. This function is responsible for executing the code related to the normal page."
+    },
+    {
+     "t": "p",
+     "html": "3. If the page variable is not 0, it calls the alarmPage() function. This function is responsible for executing the code related to the alarm page."
+    },
+    {
+     "t": "p",
+     "html": "4. The code inside the normalPage() and alarmPage() functions will execute based on the active page. The specific actions performed in these functions are not provided in the given code and would need to be examined separately."
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if(page==0)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "normalPage();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "alarmPage();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "the code of the alarm on:"
+    },
+    {
+     "t": "p",
+     "html": "1. The code enters a while loop that continues as long as the variable alarmSound is true."
+    },
+    {
+     "t": "p",
+     "html": "2. It calculates the current time in milliseconds using the millis() function and assigns it to the variable currentMillis."
+    },
+    {
+     "t": "p",
+     "html": "3. It measures the distance using a ping sensor by calling the readPing() function and assigns it to the variable distance."
+    },
+    {
+     "t": "p",
+     "html": "4. It checks if the measured distance is greater than 30. If it is, it calls the moveForward() function to move the robot forward and prints \"Forward\" to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "5. If the measured distance is less than or equal to 30, it calls the turnRight() function to make the robot turn right and prints \"Right\" to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "6. It checks if the difference between the current time and the previous time (currentMillis - previousMillis) is greater than or equal to 150 milliseconds."
+    },
+    {
+     "t": "p",
+     "html": "7. If the condition in step 6 is true, it updates the previous time to the current time (previousMillis = currentMillis)."
+    },
+    {
+     "t": "p",
+     "html": "8. If the alarmState variable is 0, it sets alarmState to 1, indicating that the alarm is active. It then calls the tone() function to play a sound on the buzzer with a frequency of 500 Hz for 1000 milliseconds."
+    },
+    {
+     "t": "p",
+     "html": "9. If the alarmState variable is 1, it sets alarmState to 0, indicating that the alarm is not active. It then calls the noTone() function to stop the sound on the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "10. It checks if a button connected to the Hours pin is pressed (digitalRead(Hours) == LOW)."
+    },
+    {
+     "t": "p",
+     "html": "11. If the button is pressed, it resets the alarm hours and minutes to 0, turns off the alarm (alarmOn and alarmSound set to false), stops the robot's movement by calling the moveStop() function, and prints \"Stop\" to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "while(alarmSound)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "distance = readPing();"
+    },
+    {
+     "t": "p",
+     "html": "if (distance &gt; 30)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "moveForward();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Forward\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "turnRight();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Right\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 150) {"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "if (alarmState == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "alarmState = 1;"
+    },
+    {
+     "t": "p",
+     "html": "tone(Buzzer, 500, 1000);"
+    },
+    {
+     "t": "p",
+     "html": "} else if (alarmState == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "alarmState = 0;"
+    },
+    {
+     "t": "p",
+     "html": "noTone(Buzzer);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(digitalRead(Hours)==LOW)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "AlarmHours=0;"
+    },
+    {
+     "t": "p",
+     "html": "alarmOn=false;"
+    },
+    {
+     "t": "p",
+     "html": "alarmSound=false;"
+    },
+    {
+     "t": "p",
+     "html": "AlarmMinutes=0;"
+    },
+    {
+     "t": "p",
+     "html": "moveStop();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Stop\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "the code to display the time:"
+    },
+    {
+     "t": "p",
+     "html": "1. The function normalPage() is defined."
+    },
+    {
+     "t": "p",
+     "html": "2. It calculates the current time in milliseconds using the millis() function."
+    },
+    {
+     "t": "p",
+     "html": "3. It checks if one second has passed since the last update by comparing the difference between the current time and the previous time with 1000 milliseconds (1 second)."
+    },
+    {
+     "t": "p",
+     "html": "4. If one second has passed, it updates the previous time to the current time."
+    },
+    {
+     "t": "p",
+     "html": "5. It gets the current date and time from the real-time clock (RTC) module using the rtc.now() function and assigns it to the now variable."
+    },
+    {
+     "t": "p",
+     "html": "6. It sets the cursor position on the LCD screen to (0, 0) and prints the current day of the week using the daysOfTheWeek[] array."
+    },
+    {
+     "t": "p",
+     "html": "7. It checks if the current month is less than 10. If it is, it sets the cursor position to (11, 0) and prints a leading zero followed by the current month. Otherwise, it sets the cursor position to (11, 0) and prints only the current month."
+    },
+    {
+     "t": "p",
+     "html": "8. It sets the cursor position to (13, 0) and prints a forward slash (\"/\")."
+    },
+    {
+     "t": "p",
+     "html": "9. It checks if the current day is less than 10. If it is, it sets the cursor position to (14, 0) and prints a leading zero followed by the current day. Otherwise, it sets the cursor position to (14, 0) and prints only the current day."
+    },
+    {
+     "t": "p",
+     "html": "10. It checks if the current hour is greater than 12. If it is, it sets the cursor position to (10, 1) and prints \"PM\". It also checks if the current hour is exactly 12, and if it is, it sets the cursor position to (4, 1) and prints the current hour. If the current hour is greater than 12, it sets the cursor position to (4, 1) and prints the current hour minus 12. It also checks if the current hour minus 12 is less than 10. If it is, it sets the cursor position to (4, 1) and prints a leading zero followed by the current hour minus 12. Otherwise, it sets the cursor position to (4, 1) and prints only the current hour minus 12."
+    },
+    {
+     "t": "p",
+     "html": "11. If the current hour is not greater than 12, it checks if the current hour is less than 10. If it is, it sets the cursor position to (4, 1) and prints a leading zero followed by the current hour. Otherwise, it sets the cursor position to (4, 1) and prints only the current hour. It then sets the cursor position to (10, 1) and prints \"AM\"."
+    },
+    {
+     "t": "p",
+     "html": "12. It sets the cursor position to (6, 1) and prints a colon (\":\")."
+    },
+    {
+     "t": "p",
+     "html": "13. It checks if the current minute is less than 10. If it is, it sets the cursor position to (7, 1) and prints a leading zero followed by the current minute. Otherwise, it sets the cursor position to (7, 1) and prints only the current minute."
+    },
+    {
+     "t": "p",
+     "html": "14. It reads the temperature from a DHT sensor using the dht.readTemperature() function and assigns it to the temperature variable."
+    },
+    {
+     "t": "p",
+     "html": "15. It sets the cursor position to (7, 0) and prints the temperature followed by \"C\" to indicate Celsius."
+    },
+    {
+     "t": "p",
+     "html": "16. If the alarm is turned on (alarmOn is true), it checks if the current hour and minute match the set alarm hours and minutes (AlarmHours and AlarmMinutes). If they do, it sets the alarmSound variable to true."
+    },
+    {
+     "t": "p",
+     "html": "void normalPage()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis=millis();"
+    },
+    {
+     "t": "p",
+     "html": "if(currentMillis - previousMillis &gt;= 1000)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "DateTime now = rtc.now();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(daysOfTheWeek[now.dayOfTheWeek()]);"
+    },
+    {
+     "t": "p",
+     "html": "if (now.month() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(11, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.month());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(11, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.month());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(13, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"/\");"
+    },
+    {
+     "t": "p",
+     "html": "if (now.day() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(14, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(15, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.day());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(14, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.day());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() &gt; 12) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(10, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"PM\");"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() == 12) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() &gt; 12) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour() - 12);"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() - 12 &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(5, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour() - 12);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour() - 12);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(5, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.hour());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(10, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"AM\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(6, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\":\");"
+    },
+    {
+     "t": "p",
+     "html": "if (now.minute() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.minute());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(now.minute());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "int temperature = dht.readTemperature();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(temperature);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"C\");"
+    },
+    {
+     "t": "p",
+     "html": "if(alarmOn)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if(AlarmHours == int(now.hour()) &amp;&amp; AlarmMinutes == int(now.minute()))"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "alarmSound=true;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "the code to set the alarm:"
+    },
+    {
+     "t": "p",
+     "html": "1. The function alarmPage() is defined."
+    },
+    {
+     "t": "p",
+     "html": "2. It checks if the button connected to the Hours pin is pressed (LOW). If it is, it increments the AlarmHours variable by 1."
+    },
+    {
+     "t": "p",
+     "html": "3. It checks the value of AlarmHours and determines the appropriate position on the LCD screen to display the value."
+    },
+    {
+     "t": "p",
+     "html": "4. If AlarmHours is less than 10, it sets the cursor position to (5,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "5. If AlarmHours is between 10 and 23 (inclusive), it sets the cursor position to (4,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "6. If AlarmHours is greater than 23, it sets AlarmHours to 0, sets the cursor position to (4,0) on the LCD screen, prints \"00\", and sets the cursor position to (5,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "7. It prints the value of AlarmHours on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "8. It checks if the button connected to the Minutes pin is pressed (LOW). If it is, it increments the AlarmMinutes variable by 1."
+    },
+    {
+     "t": "p",
+     "html": "9. It checks the value of AlarmMinutes and determines the appropriate position on the LCD screen to display the value."
+    },
+    {
+     "t": "p",
+     "html": "10. If AlarmMinutes is less than 10, it sets the cursor position to (8,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "11. If AlarmMinutes is between 10 and 59 (inclusive), it sets the cursor position to (7,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "12. If AlarmMinutes is greater than 59, it sets AlarmMinutes to 0, sets the cursor position to (7,0) on the LCD screen, prints \"00\", and sets the cursor position to (8,0) on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "13. It prints the value of AlarmMinutes on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "14. It checks if the button connected to the Mode pin is pressed (LOW). If it is, it sets the alarmOn variable to true, clears the LCD screen, and sets the page variable to 0."
+    },
+    {
+     "t": "p",
+     "html": "void alarmPage()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if(digitalRead(Hours) == LOW)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "AlarmHours++;"
+    },
+    {
+     "t": "p",
+     "html": "if(AlarmHours &lt; 10)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(5,0);"
+    },
+    {
+     "t": "p",
+     "html": "}else if(AlarmHours &gt;= 10 &amp;&amp; AlarmHours &lt;= 23)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4,0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if(AlarmHours &gt; 23)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "AlarmHours=0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"00\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(5,0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(AlarmHours);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(digitalRead(Minutes) == LOW)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "AlarmMinutes++;"
+    },
+    {
+     "t": "p",
+     "html": "if(AlarmMinutes &lt; 10)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8,0);"
+    },
+    {
+     "t": "p",
+     "html": "}else if(AlarmMinutes &gt;= 10 &amp;&amp; AlarmMinutes &lt;= 59)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7,0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if(AlarmMinutes &gt; 59)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "AlarmMinutes=0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"00\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8,0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(AlarmMinutes);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(digitalRead(Mode)== LOW)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "alarmOn=true;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "page=0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "code for the car movement:"
+    },
+    {
+     "t": "p",
+     "html": "1. The function moveStop() is defined. It is responsible for stopping the movement of the alarm clock by setting the motor pins to LOW."
+    },
+    {
+     "t": "p",
+     "html": "2. The function moveForward() is defined. It checks if the alarm clock is already moving forward using a boolean variable goesForward. If it is not moving forward, it sets the motor pins accordingly to make it move forward."
+    },
+    {
+     "t": "p",
+     "html": "3. The function turnRight() is defined. It sets the motor pins in a specific sequence to make the alarm clock turn right. It uses the delay() function to pause the execution for 500 milliseconds during the turn."
+    },
+    {
+     "t": "p",
+     "html": "4. The function readPing() is defined. It measures the distance using an ultrasonic sensor connected to the Arduino. It first sends a low pulse to the trigger pin, waits for a short period, then sends a high pulse and immediately sets it back to low. It then measures the duration of the pulse received on the echo pin and converts it to centimeters using the microsecondsToCentimeters() function."
+    },
+    {
+     "t": "p",
+     "html": "5. The function microsecondsToCentimeters() is defined. It takes the duration in microseconds and converts it to centimeters by dividing it by 29 and then dividing again by 2."
+    },
+    {
+     "t": "p",
+     "html": "void moveStop(){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorForward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorForward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void moveForward(){"
+    },
+    {
+     "t": "p",
+     "html": "if(!goesForward){"
+    },
+    {
+     "t": "p",
+     "html": "goesForward=true;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorForward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorForward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void turnRight(){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorForward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorBackward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorForward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorForward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorForward, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LeftMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RightMotorBackward, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "int readPing(){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trig_pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(2);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trig_pin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(10);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(trig_pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "duration = pulseIn(echo_pin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "return microsecondsToCentimeters(duration);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "long microsecondsToCentimeters(long microseconds) {"
+    },
+    {
+     "t": "p",
+     "html": "return microseconds / 29 / 2;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ghareeb helped me duplicate the component with the sketch, while Mohamed Ali assisted with the coding. Instructor Ahmed Atef guided me in projecting the components in the design, and Instructor Ahmed Khaled helped me complete the design on Fusion and integrate the project modules. Their collaboration and support greatly contributed to the success of my project."
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "At first, I didn't know how to connect the motor driver to the motors. I searched for a solution and tried connecting them, and it worked. Then, I had another issue with the motor driver and the battery. The motor driver required external power, but I wanted to power the Arduino and all the components with the same battery. So, I asked my instructor, Ahmed Atef, for help. He explained that I could connect the battery to the Vin pin on the Arduino and the motor driver, and connect the other components to the 5V pin on the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I wanted to make the design bigger so that I could easily fit the components in the car. I also decided to add a Bluetooth module so that it could be easily controlled using a mobile app."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "code file"
+    },
+    {
+     "t": "p",
+     "html": "design fusion"
+    },
+    {
+     "t": "p",
+     "html": "laser cut"
+    },
+    {
+     "t": "p",
+     "html": "File Name [FORMAT]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [nourhan.wael.29.3@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

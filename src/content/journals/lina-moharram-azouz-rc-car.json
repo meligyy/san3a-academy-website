@@ -1,0 +1,787 @@
+{
+ "slug": "lina-moharram-azouz-rc-car",
+ "name": "Lina Moharram",
+ "project": "Azouz RC Car",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Games & Toys",
+ "type": "Interactive Toy",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-linamoharram/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-linamoharram",
+ "pages": [
+  {
+   "title": "Final Project showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/final-project/final-project-showcase"
+  },
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/home"
+  },
+  {
+   "title": "Weeks – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal/week-8-journal"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/final-project"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/final-project/final-project-proposal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/lina-moharram-azouz-rc-car/cover.jpg",
+  "w": 1000,
+  "h": 659
+ },
+ "videos": [],
+ "words": 2614,
+ "thin": false,
+ "excerpt": "Aalam Azouz is a hide and seek family game, based on Azouz -a smart device- along with a mobile application called Aalam Azouz.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Aalam Azouz is a hide and seek family game, based on Azouz -a smart device- along with a mobile application called Aalam Azouz."
+    },
+    {
+     "t": "p",
+     "html": "This was my bachelor project I. worked on in 2021, which unfortunately, due to restricted time and knowledge of the field, I wasn't able to realize back then."
+    },
+    {
+     "t": "p",
+     "html": "So, it's time to get Azouz to see the light!"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.pinterest.com/pin/917397386582801356/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino obstacles avoidance car</a>"
+    },
+    {
+     "t": "p",
+     "html": "One of the ideas suggested by Esraa, my instructor, was to design an RC car for Azouz, and tailor its features to it. This is to make the implementation feasible, time wise and complexity wise for the diploma."
+    },
+    {
+     "t": "p",
+     "html": "This also fits the narrative of Azouz quite well! Being a smart device/creature that transcends between two words, it suits Azouz to transport via a cool RC car!"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Following the hand drawn sketch and the low fidelity prototype illustrated in the proposal, I opted for a quick and rough 3D model to refine the silhouette of the car, decide on its height, and draft the placement of components. For this, I used Rhino."
+    },
+    {
+     "t": "p",
+     "html": "Below is a video of the rough modelling I did on Rhino."
+    },
+    {
+     "t": "img",
+     "src": "/journals/lina-moharram-azouz-rc-car/01.webp",
+     "w": 313,
+     "h": 241
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.rhino3d.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rhino</a>"
+    },
+    {
+     "t": "p",
+     "html": "Then, to sketch and build the final design with measurements and exact projections, and extract the CAM files I used Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Given the nature of the enclosure, I decided to do a mixed design; with the top and base in 3mm plywood fabricated using laser cutting, and the sides in PLA printed using FDM 3D printing."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.autodesk.com/products/fusion-360/personal\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360</a>"
+    },
+    {
+     "t": "p",
+     "html": "To sketch and build the RC car enclosure on Fusion 360, I did the following steps:"
+    },
+    {
+     "t": "li",
+     "html": "I opened Fusion 360 and saved the file."
+    },
+    {
+     "t": "li",
+     "html": "From the <a href=\"https://docs.google.com/spreadsheets/d/1EupjkgDfw3_i-wtsu7QAEbRcQ-vdESXtcpJ7gmst3Ms/edit#gid=1723330181\" rel=\"nofollow ugc noopener\" target=\"_blank\">components sheet</a>, I downloaded the step files of the needed components, uploaded them on Fusion, and inserted them into the RC car file using the Derive tool, from the Create dropdown menu."
+    },
+    {
+     "t": "li",
+     "html": "Then, I created a new component for each."
+    },
+    {
+     "t": "li",
+     "html": "I inserted a screenshot of the base and the top using the canvas tool, then I used the scale tool to reach the intended dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Then I started sketch, and chose the top plane to work on."
+    },
+    {
+     "t": "li",
+     "html": "I created a component for the Top and another for the base."
+    },
+    {
+     "t": "li",
+     "html": "I used the line tool from the create drop down menu to trace the silhouettes of the base and the top, each in the respective sketch layer of the respective component."
+    },
+    {
+     "t": "li",
+     "html": "Using the Extrude tool from the Solid category of tools, I extruded both sketches 3mm, also each while activating the respective component."
+    },
+    {
+     "t": "li",
+     "html": "Then, using Move/Copy tool from the Modify dropdown menu, I moved the top layer to the needed height."
+    },
+    {
+     "t": "li",
+     "html": "In a new component called sides, I offset the top sketch by 3mm to the inside (which would be the thickness), then I extruded the 3mm border of the top sketch down to the base. This creates the body of the sides component."
+    },
+    {
+     "t": "p",
+     "html": "Now we have shell of the design."
+    },
+    {
+     "t": "li",
+     "html": "Using the Move/Copy tool from the Modify dropdown menu, I moved the components as per the model I did in Rhino."
+    },
+    {
+     "t": "li",
+     "html": "To create the openings for attaching each of the components, I either used Project/Include tool from the Create dropdown menu, or drew the openings directly on the needed surface plane, tracing the component in place."
+    },
+    {
+     "t": "li",
+     "html": "I exported the top and base files as dxf for laser cutting from the embedded extension in Fusion 360, found at the Create menu. And I exported the sides body as .stl for the laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "The pictures below give glimpses of the process in pictures."
+    },
+    {
+     "t": "p",
+     "html": "LASER CUTTING:"
+    },
+    {
+     "t": "p",
+     "html": "To laser cut the top and base, I inserted the .dxf files on LaserWorks software to be able to program it for the laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "I set the power to 65 and the speed to 20, then I was able to upload the .rld file to the Malky Laser Cutter to cut it on 3mm plywood."
+    },
+    {
+     "t": "p",
+     "html": "3mm plywood"
+    },
+    {
+     "t": "p",
+     "html": "LaserWorks interface"
+    },
+    {
+     "t": "p",
+     "html": "Malky Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "3D PRINTING:"
+    },
+    {
+     "t": "p",
+     "html": "First I prepared the .stl file by slicing it on the Prusa slicer, which is needed for the machine I used (Prusa MK2), and I exported the file as a .gcode."
+    },
+    {
+     "t": "p",
+     "html": "To start 3D printing the sides I inserted the .gcode file to the printer via the given SD card."
+    },
+    {
+     "t": "p",
+     "html": "PLA plus filament"
+    },
+    {
+     "t": "p",
+     "html": "Prusa MK2 and MK3 FDM 3D printing machines"
+    },
+    {
+     "t": "img",
+     "src": "/journals/lina-moharram-azouz-rc-car/02.webp",
+     "w": 800,
+     "h": 1122
+    },
+    {
+     "t": "p",
+     "html": "All the fabricated pieces!"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The electronic circuit I used is a smart one, controlled by Arduino UNO. Below is the breakdown of the components and their functions in the circuit."
+    },
+    {
+     "t": "img",
+     "src": "/journals/lina-moharram-azouz-rc-car/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO, the brain of the smart circuit"
+    },
+    {
+     "t": "p",
+     "html": "IR sesnor (input)"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic sensor (input)"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer (action)"
+    },
+    {
+     "t": "p",
+     "html": "Rechargeable battery"
+    },
+    {
+     "t": "p",
+     "html": "Mini breadboard to wire the circuit on"
+    },
+    {
+     "t": "p",
+     "html": "Motor driver to provide the DC motor with sufficient voltage"
+    },
+    {
+     "t": "p",
+     "html": "DC motor"
+    },
+    {
+     "t": "p",
+     "html": "Screwdriver"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Terminal"
+    },
+    {
+     "t": "p",
+     "html": "9V power supply"
+    },
+    {
+     "t": "p",
+     "html": "FOR PROTOTYPING the wiring of the components, I used Tinkercad."
+    },
+    {
+     "t": "li",
+     "html": "First, I prepared all the components."
+    },
+    {
+     "t": "li",
+     "html": "Then I wired the Arduino to the breadboard, by wiring the 5V pin in the Arduino to the positive row in the breadboard and the GND pin in the Arduino to the negative row in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Then I started with wiring the PIR sensor, which I used only on Tinkercad because there's no IR sensor there. The left node of the PIR (signal) is wired to the pin 12 in Arduino, then the middle node (power) to the positive row in the breadboard and the right node (ground) to the negative row in the breadboard. Now, the PIR is operating with 5V from the Arduino, and sending signal to the digital pin 12 on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "On the other hand, the DC motors need 9V, which the Arduino is not able to give. This is why I used L293D motor driver and wired it as illustrated in the pictures."
+    },
+    {
+     "t": "li",
+     "html": "Following this, I connected the buzzer; by connecting the positive node to the positive row on the breadboard, and the negative node to the negative row on the breadboard using jumper wires."
+    },
+    {
+     "t": "li",
+     "html": "Then I connected the ultrasonic sensor as illustrated in the picture below, making sure that it is connected to analogue and digital Arduino pins as needed."
+    },
+    {
+     "t": "p",
+     "html": "Now TO REALIZE THE CIRCUIT:"
+    },
+    {
+     "t": "li",
+     "html": "First, I prepared all the physical components."
+    },
+    {
+     "t": "li",
+     "html": "Then I wired the Arduino to the breadboard, by wiring the 5V pin in the Arduino to the positive row in the breadboard and the GND pin in the Arduino to the negative row in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Then I started with wiring the IR sensor, the left node of the 5R (OUT) is wired to the pin 12 in Arduino, then the left node (VCC) to the positive row in the breadboard and the middle node (GND) to the negative row in the breadboard. Now, the IR is operating with 5V from the Arduino, and sending signal to the digital pin 12 on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "On the other hand, the DC motors need 9V, which the Arduino is not able to give. This is why I used L298N motor driver and wired it exactly as illustrated in the pictures."
+    },
+    {
+     "t": "li",
+     "html": "Following this, I connected the buzzer; by connecting the positive node to the positive row on the breadboard, and the negative node to the negative row on the breadboard using jumper wires."
+    },
+    {
+     "t": "li",
+     "html": "Then I connected the ultrasonic sensor as illustrated in the picture, making sure that Trig is connected to analogue pin 5 and Echo is connected to digital pin 4."
+    },
+    {
+     "t": "p",
+     "html": "To power the circuit, I opted for a rechargeable battery for the convienince of an RC car."
+    },
+    {
+     "t": "p",
+     "html": "The power distribution among the components that need different voltages is as follows:"
+    },
+    {
+     "t": "li",
+     "html": "The battery is charged via a 9v adaptor."
+    },
+    {
+     "t": "li",
+     "html": "The battery supplies the breadboard's positive column, with an ON/OFF switch connected in series"
+    },
+    {
+     "t": "li",
+     "html": "The negative from the ON/OFF switch is connected to the breadboard's negative column."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino is connected to the breadboard's positive column via the VNN (This is power supply TO the Arduino)"
+    },
+    {
+     "t": "li",
+     "html": "The Arduino is connected to another column on the breeadboard via the 5v pin; which makes it a positive row of 5v."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino is connected to the breadboard's negative column via the GND pin."
+    },
+    {
+     "t": "p",
+     "html": "Based on that, the breadboard includes two positive rows:"
+    },
+    {
+     "t": "li",
+     "html": "One powered by the battery and gives out 8v."
+    },
+    {
+     "t": "li",
+     "html": "One powered by the Arduino and gives out 5v."
+    },
+    {
+     "t": "p",
+     "html": "Battery connected to adapter socket, and connected to the rosetta which connects to the ON/OFF switch."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Since I'm using the IR sensor, the logic of the Azouz RC car is as follows:"
+    },
+    {
+     "t": "li",
+     "html": "If a user is closely detects (IR reads), the car moves."
+    },
+    {
+     "t": "li",
+     "html": "If the car meets an obstacle, motors change direction."
+    },
+    {
+     "t": "li",
+     "html": "If a user holds Azouz (IR reads again), the car stops."
+    },
+    {
+     "t": "p",
+     "html": "The components are wired to Arduino via the following pins:"
+    },
+    {
+     "t": "li",
+     "html": "Motor 1: Digital pins 7,8 (control moving to stopping), and analogue pin 9 (controls speed) - all output."
+    },
+    {
+     "t": "li",
+     "html": "Motor 2: Digital pins 11,13 (control moving to stopping), and analogue pin 10 (controls speed) - all output."
+    },
+    {
+     "t": "li",
+     "html": "IR: Digital pin 12 - input"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic: Trig is connected to analogue pin 5 and Echo is connected to digital pin 4."
+    },
+    {
+     "t": "p",
+     "html": "This is identified in the beginning of the code."
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino IDE software write the code, troubleshoot it, then upload it to the Arduino UNO."
+    },
+    {
+     "t": "p",
+     "html": "In this code, Functions and Millies are used."
+    },
+    {
+     "t": "p",
+     "html": "The concept of using functions in the code is to create a function and recalling it in the voild loop whenever needed."
+    },
+    {
+     "t": "p",
+     "html": "In this code we have the following functions:"
+    },
+    {
+     "t": "li",
+     "html": "startMoving"
+    },
+    {
+     "t": "li",
+     "html": "stopMoving"
+    },
+    {
+     "t": "li",
+     "html": "changeDirection"
+    },
+    {
+     "t": "li",
+     "html": "readUltrasonicDistance"
+    },
+    {
+     "t": "p",
+     "html": "Now how does the void loop in this code works?"
+    },
+    {
+     "t": "p",
+     "html": "Arduino reads the voide loop line by line. For the logic of the Azouz RC car to work as we need it, Arduino needs to perform actions in parallel. This is where the Millies come to action."
+    },
+    {
+     "t": "p",
+     "html": "In Arduino there is a timer that starts counting with powering on the Arduino. The Millies uses this timer to read the IR sensor every second, while the rest of the code runs normally. This is what the first line of the void loop unsigned long currentMillis = millis(); dictates."
+    },
+    {
+     "t": "p",
+     "html": "The rest of the lines dictates the following:"
+    },
+    {
+     "t": "li",
+     "html": "If IR reads, check motors"
+    },
+    {
+     "t": "li",
+     "html": "If motors are not moving, recall startMoving function, and set motorMoving variable true. Now the motor works."
+    },
+    {
+     "t": "li",
+     "html": "Next time the IR sensor reads, set motorMoving variable false."
+    },
+    {
+     "t": "li",
+     "html": "If motors are moving, check the ultrasonic. If it reads less than 5, recall changeDirection function."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "First, I prepared the all the enclosure parts, tested the accuracy of the assembly and fetching any errors in the screws holes placements."
+    },
+    {
+     "t": "li",
+     "html": "Now to start assembling the components to the enclosure parts, I started with assembling the motors and wheels to the sides."
+    },
+    {
+     "t": "li",
+     "html": "I also attached the push button and the adaptor socket to the sides."
+    },
+    {
+     "t": "li",
+     "html": "Then I attached motor driver to the top."
+    },
+    {
+     "t": "li",
+     "html": "Arduino attached to the base, ultrasonic attached to the sides."
+    },
+    {
+     "t": "li",
+     "html": "In this stage I did the wiring."
+    },
+    {
+     "t": "li",
+     "html": "Then brackets fixed in place, and the enclosure is complete!"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I always asked for feedback! This project only got realized due to the contributions of my instructor, the fab lab experts, and my colleagues, all who helped me troubleshoot any problems I faced."
+    },
+    {
+     "t": "p",
+     "html": "Beside is an example of a suggestion from Abbdelrahman, which probably spared the misfortune of a short circuit!"
+    },
+    {
+     "t": "p",
+     "html": "These are the terminals connection to the ON/OFF switch and the external adaptor socket. I have already sealed the connections of each wire in place with this red rubber heated on it. However, Abdelrahman suggested to extend this rubber piece to at least one of the terminals on each component, to be safe and secure from them nudging each other and creating a short circuit."
+    },
+    {
+     "t": "p",
+     "html": "The following section also shows some of the challenges I faced, and how sharing and collaboration helped in resolving them."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I have faced multiple challanges in the design and fabrication of the RC car enclosure. Many of them were related to the size of the components imported from the excel sheet."
+    },
+    {
+     "t": "p",
+     "html": "I learned later from Abdelrahman that there are different sizes for each component! For next times, it is important to double check that the components step files are the same dimensions as the physical components I have."
+    },
+    {
+     "t": "img",
+     "src": "/journals/lina-moharram-azouz-rc-car/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "The ON/OFF switch I had was bigger than the digital file. Abdelrahman saved the situation with a smaller one before I attempted to loosen the opening."
+    },
+    {
+     "t": "p",
+     "html": "The same happened with the wheels. I had two different diameters for the insert, and my difital file matched the smaller one."
+    },
+    {
+     "t": "p",
+     "html": "This time we discovered too late! We saw the difference in diameter after we had already loosened the openings!"
+    },
+    {
+     "t": "p",
+     "html": "In the first attempt to print the brackets, the print failed. Turned out the machine needed caliberation."
+    },
+    {
+     "t": "p",
+     "html": "The sides were printed by an older version of the 3D printing machine: the Prusa MK2. It was an overnight print, and it got out with the shown traces. Turns out this also meant the machine needed claiberation. Swipe the pictures above to see the machine that blew heat onto the threads helping to easily remove them."
+    },
+    {
+     "t": "p",
+     "html": "For some reason, the battery sparked flame and smoke while charging, and I'm still working on figuring that out with my instructor. I overcame the challenge buy skipping the battery from the power management temporarily and replaced it with a direct connection from the 9v adaptor to the breadboard and the ON/OFF switch via the rosetta."
+    },
+    {
+     "t": "p",
+     "html": "I missed counting in the volume of the wires in the RC car enclosure. It's not affecting the function, but it's something I have in mind for future developments."
+    },
+    {
+     "t": "p",
+     "html": "A stubborn challange I faced was with the project integration, when every thing was supposed to be good and working, but the RC car didn't function! Pro tips from I learned from Esraa my amazing instructor after troubleshooting the issues:"
+    },
+    {
+     "t": "li",
+     "html": "Eliminate possibilities. We kept tracing the issue backwards till we eliminated all possible bugs and narrowed down the issue to one possible option; which turned out to be the code."
+    },
+    {
+     "t": "li",
+     "html": "Divide and conquer. To debug the code, we broke it down. We removed all the noise (multiple outputs / inputs) and left only the input/output circuit which had the issue. Mvoing forward from this, we were able to troubleshoot and rethink the logic of the code; and so correctly add the other components."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "For future development, I intend to do the following:"
+    },
+    {
+     "t": "li",
+     "html": "Increase the height of the enclosure, to make more room for the wires."
+    },
+    {
+     "t": "li",
+     "html": "Move the motor driver away from the border to make room for the jumper wires attachement."
+    },
+    {
+     "t": "li",
+     "html": "Fishish and texture-spray paint the car to look like a rock and match the sketch!"
+    },
+    {
+     "t": "li",
+     "html": "Experiment with the logic of the RC car to have the following features, and so experiment with PIR or microwave sensor."
+    },
+    {
+     "t": "p",
+     "html": "Minimum User Features"
+    },
+    {
+     "t": "li",
+     "html": "Azouz in his RC car runs when caught by userAction: DC motorSensing: Passive Infrared sensorUser Input: gets closer to Azouz"
+    },
+    {
+     "t": "li",
+     "html": "Action: DC motor"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Passive Infrared sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: gets closer to Azouz"
+    },
+    {
+     "t": "li",
+     "html": "RC car obstacles avoidanceAction: DC motor changes directionSensing: Ultrasonic sensorUser Input: None"
+    },
+    {
+     "t": "li",
+     "html": "Action: DC motor changes direction"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Ultrasonic sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: None"
+    },
+    {
+     "t": "p",
+     "html": "Complete User Features"
+    },
+    {
+     "t": "li",
+     "html": "RC car emits sounds when caughtAction: buzzerSensing: touch sensorUser Input: holds RC car"
+    },
+    {
+     "t": "li",
+     "html": "Action: buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: touch sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: holds RC car"
+    },
+    {
+     "t": "p",
+     "html": "Nice-to-have User Features"
+    },
+    {
+     "t": "li",
+     "html": "RC car vibrates when heldAction: NFP motorSensing: Touch sensorUser Input: Holds Azouz RC car"
+    },
+    {
+     "t": "li",
+     "html": "Action: NFP motor"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Touch sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: Holds Azouz RC car"
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Azouz RC car [F3Z]"
+    },
+    {
+     "t": "p",
+     "html": "Azouz RC car | sides [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Azouz RC car | sides [GCODE]"
+    },
+    {
+     "t": "p",
+     "html": "Azouz RC car | base [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Azouz RC car | top [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Azouz RC car | Arduino code [INO]"
+    },
+    {
+     "t": "p",
+     "html": "Bracket [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Bracket [GCODE]"
+    },
+    {
+     "t": "p",
+     "html": "Email | +201005655547 | Cairo, Egypt"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "slug": "mohamed-ismail-pent-lamp",
+ "name": "Mohamed Ismail",
+ "project": "PENT Lamp",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Lighting & Decor",
+ "type": "Lamp & Light",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-mohamedismail/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-mohamedismail",
+ "pages": [
+  {
+   "title": "M.ISMAIL",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/home"
+  },
+  {
+   "title": "Weeks",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/weeks/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedismail/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-ismail-pent-lamp/cover.jpg",
+  "w": 960,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 767,
+ "thin": false,
+ "excerpt": "The idea of the project is to make a lamp that the user can physically interact with in order to control its features.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of the project is to make a lamp that the user can physically interact with in order to control its features."
+    },
+    {
+     "t": "p",
+     "html": "Depending on the surface the lamp is leaning on, the features differ."
+    },
+    {
+     "t": "p",
+     "html": "Projects I got inspired from."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I decided to make the prototype 3D printed, In order to achieve good quality and finish that can be close to the final outcome."
+    },
+    {
+     "t": "p",
+     "html": "So, I started by scaling down the design and doing quick 3D models as drafts in order to simulate the printing on Ultimaker Cura until I reach the desired time and weight, then I started to 3D model the printable version with the correct measurments."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/01.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "p",
+     "html": "After saving the file and creating new component I started a sketch to draw the whole shape using polygon tool."
+    },
+    {
+     "t": "p",
+     "html": "For the thickness of the base, I created a 5 mm offset (inward direction) Then created a line to divide the base from the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Then extruded the curves by 50 mm."
+    },
+    {
+     "t": "p",
+     "html": "Then started a new sketch to modify the upper part."
+    },
+    {
+     "t": "p",
+     "html": "Then chose this side of the object in order to be projected when drawing the curves, then made a 5mm offset."
+    },
+    {
+     "t": "p",
+     "html": "I drew a rectangle in order to split the upper part from the base so I can modify them separately."
+    },
+    {
+     "t": "p",
+     "html": "Split body tool"
+    },
+    {
+     "t": "p",
+     "html": "I used Shell tool to cut the enclosure and create opening for light to emit."
+    },
+    {
+     "t": "p",
+     "html": "Then repeated the previous steps to extrude cut the upper part to create a detachable lid for the enclosure.."
+    },
+    {
+     "t": "p",
+     "html": "Created new component (lid) then started a sketch to draw the tabs for the slots in the detachable lid."
+    },
+    {
+     "t": "p",
+     "html": "Extrude"
+    },
+    {
+     "t": "p",
+     "html": "New sketch for the lid."
+    },
+    {
+     "t": "p",
+     "html": "project tool, to use these points as guides to draw the lid and its slots."
+    },
+    {
+     "t": "p",
+     "html": "Extrude."
+    },
+    {
+     "t": "p",
+     "html": "After filleting the edges, drew a circle to cut and opening for the power chord."
+    },
+    {
+     "t": "p",
+     "html": "To make more space for the enclosure I drew a rectangle to extrude cut the unnecessary part."
+    },
+    {
+     "t": "p",
+     "html": "Used sweep tool instead have a horizontal extrusion."
+    },
+    {
+     "t": "p",
+     "html": "then added appearance with the desired material."
+    },
+    {
+     "t": "p",
+     "html": "rendered view."
+    },
+    {
+     "t": "p",
+     "html": "I exported the two parts of the design separately by saving each as mesh (stl format)."
+    },
+    {
+     "t": "p",
+     "html": "Then opened the exported stl files in Ultimaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "Profile 0.3 mm"
+    },
+    {
+     "t": "p",
+     "html": "Layer Height: 0.3 mm"
+    },
+    {
+     "t": "p",
+     "html": "Infill 10%"
+    },
+    {
+     "t": "p",
+     "html": "Support needed for the enclosure part."
+    },
+    {
+     "t": "p",
+     "html": "White PLA"
+    },
+    {
+     "t": "p",
+     "html": "After pre-heating and loading the desired color"
+    },
+    {
+     "t": "p",
+     "html": "Skirt"
+    },
+    {
+     "t": "p",
+     "html": "First layer"
+    },
+    {
+     "t": "p",
+     "html": "Lid"
+    },
+    {
+     "t": "p",
+     "html": "After consulting with the lab specialist, we decided that it's more convenient to use tree support - touching bulitplate."
+    },
+    {
+     "t": "p",
+     "html": "Will be easier to remove."
+    },
+    {
+     "t": "p",
+     "html": "First layer"
+    },
+    {
+     "t": "p",
+     "html": "After 1 hour"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/02.webp",
+     "w": 800,
+     "h": 703
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Components used:"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/03.webp",
+     "w": 800,
+     "h": 728
+    },
+    {
+     "t": "p",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "p",
+     "html": "NeoPixel Strip"
+    },
+    {
+     "t": "p",
+     "html": "Mercury tilt switch"
+    },
+    {
+     "t": "p",
+     "html": "5V Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Mini breadboard"
+    },
+    {
+     "t": "p",
+     "html": "DC power Jack Socket"
+    },
+    {
+     "t": "p",
+     "html": "Wiring:"
+    },
+    {
+     "t": "p",
+     "html": "Neopixel (OUTPUT):"
+    },
+    {
+     "t": "p",
+     "html": "4VDC -&gt; 5V"
+    },
+    {
+     "t": "p",
+     "html": "DIN -&gt; PIN 5"
+    },
+    {
+     "t": "p",
+     "html": "GND -&gt; GND"
+    },
+    {
+     "t": "p",
+     "html": "Tilt switch (INPUT):"
+    },
+    {
+     "t": "p",
+     "html": "-VE -&gt; GND"
+    },
+    {
+     "t": "p",
+     "html": "MIDDLE -&gt; 5V"
+    },
+    {
+     "t": "p",
+     "html": "S -&gt; PIN 4"
+    },
+    {
+     "t": "p",
+     "html": "Wiring diagram:"
+    },
+    {
+     "t": "p",
+     "html": "5V Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "It has the needed operating voltage for the components which is 5V."
+    },
+    {
+     "t": "p",
+     "html": "Considering the usage of the product and that it's mostly will be used will stationed in one spot, it's more convenient to use the 5V power adapter."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "// include the output library"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "// the data pin for the NeoPixels"
+    },
+    {
+     "t": "p",
+     "html": "int neoPixelPin = 5;"
+    },
+    {
+     "t": "p",
+     "html": "// How many NeoPixels we will be using, charge accordingly"
+    },
+    {
+     "t": "p",
+     "html": "int numPixels = 8;"
+    },
+    {
+     "t": "p",
+     "html": "// Instatiate the NeoPixel from the ibrary"
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_NeoPixel strip = Adafruit_NeoPixel(numPixels, neoPixelPin, NEO_GRB + NEO_KHZ800);"
+    },
+    {
+     "t": "p",
+     "html": "// Global RGB values, change to suit your needs, I made it white."
+    },
+    {
+     "t": "p",
+     "html": "int r = 255;"
+    },
+    {
+     "t": "p",
+     "html": "int g = 255;"
+    },
+    {
+     "t": "p",
+     "html": "int b = 255;"
+    },
+    {
+     "t": "p",
+     "html": "// pin for input"
+    },
+    {
+     "t": "p",
+     "html": "int switchPin = 4;"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "strip.begin(); // initialize the strip"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); // make sure it is visible"
+    },
+    {
+     "t": "p",
+     "html": "strip.clear(); // Initialize all pixels to 'off'"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// Check to see if the button is down"
+    },
+    {
+     "t": "p",
+     "html": "if( digitalRead(switchPin) == true ) {"
+    },
+    {
+     "t": "p",
+     "html": "// if value is 0,0,0, then the pixel will be \"off\""
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i &lt; numPixels; i++ )"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, 0, 0, 0 );"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"off\");"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i &lt; numPixels; i++ )"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, r, g, b);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "strip.show();"
+    },
+    {
+     "t": "p",
+     "html": "// delay for the purposes of debouncing the switch"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1ZeO84syZK3VcrbznatV-fUXD0sAiamDn/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">TEST</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/04.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1WF0X-yuF9ilFytr_0vo96U49XrdlDzm5/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">VIDEO</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/05.webp",
+     "w": 800,
+     "h": 1266
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/06.webp",
+     "w": 800,
+     "h": 517
+    },
+    {
+     "t": "p",
+     "html": "Sweep"
+    },
+    {
+     "t": "p",
+     "html": "To extrude a surface to a specific direction it's better to use Sweep tool."
+    },
+    {
+     "t": "p",
+     "html": "By drawing a line in the desired direction of then choosing it as a path for the extruded shape."
+    },
+    {
+     "t": "p",
+     "html": "Extrude."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'd pay more attention to the mounted components before fabricating. and make sure that each has enough space for the wires."
+    },
+    {
+     "t": "p",
+     "html": "And will increase the printing infill or add a layer of opaque material as an interior finish."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "3D Model (Fusion360)"
+    },
+    {
+     "t": "p",
+     "html": "Lid (STL)"
+    },
+    {
+     "t": "p",
+     "html": "Body+Enclosure (STL)"
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura (3MF)"
+    },
+    {
+     "t": "p",
+     "html": "Gcode (lid)"
+    },
+    {
+     "t": "p",
+     "html": "Gcode (Body)"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE - Code"
+    }
+   ]
+  }
+ ]
+}

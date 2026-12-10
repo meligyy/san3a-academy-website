@@ -1,0 +1,598 @@
+{
+ "slug": "souhaib-guelleh-smart-pv-panel-cleaning-system",
+ "name": "Souhaib Guelleh",
+ "project": "Smart PV Panel Cleaning System",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Energy & Environment",
+ "type": "Cleaning Robot",
+ "tech": "Energy & Power Tech",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh",
+ "pages": [
+  {
+   "title": "Souhaib Houssein Guelleh",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/home"
+  },
+  {
+   "title": "Week 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-1-journal"
+  },
+  {
+   "title": "week 2-Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-2-journal"
+  },
+  {
+   "title": "week 3-journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-3-journal"
+  },
+  {
+   "title": "week 5-Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-5-journal"
+  },
+  {
+   "title": "week 6-Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-6-journal"
+  },
+  {
+   "title": "week 7-Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-7-journal"
+  },
+  {
+   "title": "week 8-Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-souhaib-guelleh/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [],
+ "words": 1430,
+ "thin": false,
+ "excerpt": "Photovoltaic systems need regular washing to avoid efficiency degradation. Dust deposition on the surface limits solar penetration into photovoltaics and consequently the PV output. Efficiency may…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Photovoltaic systems need regular washing to avoid efficiency degradation. Dust deposition on the surface limits solar penetration into photovoltaics and consequently the PV output. Efficiency may fall by 50% after a month without cleaning the modules. This effect strongly depends on the area, being desert climates,hot and arid environment.For that reason i care about this project which is imperative in our modern time where solar energy are an abundant source of energy.I got inspired from the pictures in the left.i will be using two designs one for enclosure of electronics and one for the pv systems and the pump,i wil also design a 3d printed drainage system and a spray nozzle to spray water and then collect the water from the drainage system to the tank and the tank to spray nozzle via pvc tubes by the pump so that its a kind of loop."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Materials &amp; Machines"
+    },
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/01.webp",
+     "w": 800,
+     "h": 395
+    },
+    {
+     "t": "p",
+     "html": "Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "creality ender 3 pro"
+    },
+    {
+     "t": "p",
+     "html": "Plywood 3mm"
+    },
+    {
+     "t": "p",
+     "html": "Rdwork"
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "Spray paint"
+    },
+    {
+     "t": "p",
+     "html": "6mm PVC tube"
+    },
+    {
+     "t": "p",
+     "html": "Drawing on Fusion:"
+    },
+    {
+     "t": "p",
+     "html": "Let's start with enclosure"
+    },
+    {
+     "t": "p",
+     "html": "Frist with the enclosure i started working on the sides with X slots of 3mm and dimension of 100mm heigh and 170mm base,with tslots and taps,following by the holes for arduino inputs,power and all are extruded."
+    },
+    {
+     "t": "p",
+     "html": "Then i designed the top and bottom by projecting them,joined the sides and extruded."
+    },
+    {
+     "t": "p",
+     "html": "For the PV system, i frist started designing the sidesmade xslots and t slots in such that the plywood representing the panel has a depth of 5mm in order for water to not flow from the sides and goes directly to the drainage system.then i started designing the panel and the bottom."
+    },
+    {
+     "t": "p",
+     "html": "The 3D printing part :"
+    },
+    {
+     "t": "p",
+     "html": "For the nozzle spray, i used the sweep function,drew an arc of 70 radius, then drew a circle of inner diameter 8.3mm and outer diameter of 10.3mm. once extruded i added four 2mm of circles using circular pattern at outlet of nozzle and extrude cutted."
+    },
+    {
+     "t": "p",
+     "html": "for the drainage system i drew half circle of 30mm diameter and 15mm radius , took an offset of 3mm and extruded by 200mm. Finally designed connectors with 8.3mm diameter to hold the 6mm pvc tubes during the cleaning process."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting the PV system and enclosure:"
+    },
+    {
+     "t": "p",
+     "html": "Uploading the DXF files into LaserCAD and adjust settings to cut , speed = 10 , power = 65"
+    },
+    {
+     "t": "p",
+     "html": "3D printing:"
+    },
+    {
+     "t": "p",
+     "html": "Uploading the STL files into Cura and adjusting the parameters with layer thickness 0.2 and adding brim for the connectors and nozzle but add support of type tree to the drainage system"
+    },
+    {
+     "t": "p",
+     "html": "drainage system"
+    },
+    {
+     "t": "p",
+     "html": "spray nozzle"
+    },
+    {
+     "t": "p",
+     "html": "connectors"
+    },
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/02.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "PV system"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/03.webp",
+     "w": 292,
+     "h": 166
+    },
+    {
+     "t": "p",
+     "html": "arduino software for coding the system"
+    },
+    {
+     "t": "p",
+     "html": "arduino uno with usb cable"
+    },
+    {
+     "t": "p",
+     "html": "1 channel relay"
+    },
+    {
+     "t": "p",
+     "html": "bluetoth module sensor for auto mode"
+    },
+    {
+     "t": "p",
+     "html": "for circuit drawing"
+    },
+    {
+     "t": "p",
+     "html": "RGB led for system state indication"
+    },
+    {
+     "t": "p",
+     "html": "push buttons for starting the cleaning and increasing and decreasing the interval time of cleaning"
+    },
+    {
+     "t": "p",
+     "html": "12v adaptor for input power"
+    },
+    {
+     "t": "p",
+     "html": "12v pump for pumping water"
+    },
+    {
+     "t": "p",
+     "html": "Arduino bluetooth controler app"
+    },
+    {
+     "t": "p",
+     "html": "a switch to power on/Off the system"
+    },
+    {
+     "t": "p",
+     "html": "16*2 LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Circuit in tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "INPUTS:"
+    },
+    {
+     "t": "p",
+     "html": "I used two types of input components, one are the three push buttons(one that tells the the Arduino to start watering, second one to add more time to watering cycle and third to reduces the watering cycle. All buttons are connected with internal pull-up resistors. When pressed, they send a LOW signal to the Arduino, making them easy to read."
+    },
+    {
+     "t": "p",
+     "html": "second type is a Bluetooth Module (HC-05) that receives commands like \"START\", \"INC\", \"DEC\" from an Android phone. This lets the user control the system wirelessly instead of pressing buttons. Together, these inputs give the user two ways of controlling the system: either directly (buttons) or remotely (Bluetooth)."
+    },
+    {
+     "t": "p",
+     "html": "ACTION COMPONENTS:"
+    },
+    {
+     "t": "p",
+     "html": "Relay Module"
+    },
+    {
+     "t": "li",
+     "html": "Connected to pin 8 of the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Acts like an electronic switch that controls the water pump."
+    },
+    {
+     "t": "li",
+     "html": "When the Arduino outputs a HIGH signal, the relay closes its contacts and powers the pump ,water flows."
+    },
+    {
+     "t": "li",
+     "html": "When the Arduino outputs LOW, the relay cuts the power and stops the pump."
+    },
+    {
+     "t": "p",
+     "html": "RGB LED"
+    },
+    {
+     "t": "li",
+     "html": "Connected to pins 5 (Red), 6 (Green), and 9 (Blue)."
+    },
+    {
+     "t": "li",
+     "html": "Used as a status indicator:\nBlue : waiting for command.\nRed : Watering in progress.\nGreen :Watering cycle finished."
+    },
+    {
+     "t": "li",
+     "html": "Blue : waiting for command."
+    },
+    {
+     "t": "li",
+     "html": "Red : Watering in progress."
+    },
+    {
+     "t": "li",
+     "html": "Green :Watering cycle finished."
+    },
+    {
+     "t": "li",
+     "html": "This gives a quick, colorful way to check the system state without reading the LCD."
+    },
+    {
+     "t": "p",
+     "html": "LCD Display (16x2 with I2C)"
+    },
+    {
+     "t": "li",
+     "html": "Connected to Arduino via I2C (SDA &amp;SCL)"
+    },
+    {
+     "t": "p",
+     "html": "It shows:"
+    },
+    {
+     "t": "li",
+     "html": "System name on startup.Current watering time.Countdown during watering.“Watering Done” message when finished."
+    },
+    {
+     "t": "li",
+     "html": "System name on startup."
+    },
+    {
+     "t": "li",
+     "html": "Current watering time."
+    },
+    {
+     "t": "li",
+     "html": "Countdown during watering."
+    },
+    {
+     "t": "li",
+     "html": "“Watering Done” message when finished."
+    },
+    {
+     "t": "li",
+     "html": "The LCD makes the system user-friendly by giving live updates."
+    },
+    {
+     "t": "p",
+     "html": "INTEGRATION OF COMPONENTS:"
+    },
+    {
+     "t": "p",
+     "html": "The Inputs (buttons/Bluetooth) go into the Arduino Processing (code + timing) which drive the Outputs (relay, LCD, RGB LED) and then complete the smart watering cycle."
+    },
+    {
+     "t": "p",
+     "html": "My power source is a 12V adapter and this is 4 reasons i selected it:"
+    },
+    {
+     "t": "p",
+     "html": "1.It matches my 12V pump’s requirement ."
+    },
+    {
+     "t": "p",
+     "html": "2. It can also power the Arduino Uno through VIN/barrel jack."
+    },
+    {
+     "t": "p",
+     "html": "3.It allows me to use one adapter for the entire project instead of separate supplies."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I programmed this project in a way that the Arduino always waits for two types of input: either button presses or Bluetooth commands. Based on what input comes in, it changes the watering time or starts the pump."
+    },
+    {
+     "t": "p",
+     "html": "The relay physically controls the pump, the LCD gives me live feedback, and the RGB LED adds a quick color signal. Together, they make the system easy to use both manually (buttons) and wirelessly (phone)."
+    },
+    {
+     "t": "p",
+     "html": "The code is AI labeled for inspiration and therefore customized for the purpose of the circuit requirement."
+    },
+    {
+     "t": "p",
+     "html": "I used the LiquidCrystal_I2C library to control the 16×2 LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "Relay controls the water pump,RGB LED is on pins 5, 6, 9 respectively are all PWM pins, so analogWrite() works correctly.Buttons use pins 2, 3, and 4 with INPUT_PULLUP."
+    },
+    {
+     "t": "p",
+     "html": "Default watering time = 5s,each press of INC or DEC changes time by 1s.Limits are 1s minimum and 60s maximum."
+    },
+    {
+     "t": "p",
+     "html": "This function prevents starting a new watering cycle while one is already running."
+    },
+    {
+     "t": "li",
+     "html": "Relay OFF at startup."
+    },
+    {
+     "t": "li",
+     "html": "Buttons ready with pull-ups."
+    },
+    {
+     "t": "li",
+     "html": "LCD backlight ON."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED set to blue ."
+    },
+    {
+     "t": "li",
+     "html": "LCD shows default time."
+    },
+    {
+     "t": "p",
+     "html": "Each button press changes wateringTime or starts watering.Bluetooth commands are read as strings and passed to handleBT(cmd)."
+    },
+    {
+     "t": "p",
+     "html": "\"START\" → begin watering."
+    },
+    {
+     "t": "p",
+     "html": "\"INC\" / \"DEC\" → adjust watering time."
+    },
+    {
+     "t": "p",
+     "html": "\"TIME=xx\" → set watering time (xx seconds)."
+    },
+    {
+     "t": "p",
+     "html": "Sends back confirmation to phone."
+    },
+    {
+     "t": "p",
+     "html": "Checks if already watering to avoids conflicts.Turns relay ON, LED red, shows countdown on LCD.Uses a blocking while-loop (buttons/Bluetooth won’t work until watering ends).At the end: relay OFF, LED green, “done” message, then back to idle."
+    },
+    {
+     "t": "p",
+     "html": "updateLCD() → always shows project name and time."
+    },
+    {
+     "t": "p",
+     "html": "setColor() → controls RGB LED brightness with analogWrite()."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "connecting the pvc tubes to the PV system"
+    },
+    {
+     "t": "p",
+     "html": "Integrating draining system with PV system"
+    },
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "The spray nozzle is connected to the system"
+    },
+    {
+     "t": "p",
+     "html": "The electronic circuit is well tested and integrated to the system"
+    },
+    {
+     "t": "p",
+     "html": "the system is ready to function"
+    },
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/05.webp",
+     "w": 800,
+     "h": 676
+    },
+    {
+     "t": "p",
+     "html": "moments before launching"
+    },
+    {
+     "t": "p",
+     "html": "Final project video"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Both my instructors contributed on the design of the system, Ahmed sami has gave me an sketch of how the system would look and its where my design was inspired from."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The challenge i had was with the designing of nozzle spray which has to bend and also include holes to spray with water with more pressure. i used arc with shell at first but the nozzle was not efficient, then to solve the problem i used the sweep feature which was efficient for designing the nozzle as seen in the picture."
+    },
+    {
+     "t": "p",
+     "html": "another challenge was fixing the RGB led to the circuit via the enclosure,in order to fix the rgb led, we use a special kit that has only two holes while the rgb led has 4 legs. In order to solve the issue i made 2 distant holes from the original ones to not create a short circuit."
+    },
+    {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/06.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "if i had more time, i would have added a temperature sensor that activates the system whenever the PV Panel temperatures reaches a certain level.Second i would have added a stepper motor to the nozzle spray in order clean with 40 degree angles"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "enclosure fusion design file"
+    },
+    {
+     "t": "p",
+     "html": "enclosure DXF files"
+    },
+    {
+     "t": "p",
+     "html": "PV system DXF files"
+    },
+    {
+     "t": "p",
+     "html": "PV system fusion design file"
+    },
+    {
+     "t": "p",
+     "html": "nozzle stl file"
+    },
+    {
+     "t": "p",
+     "html": "arduino code"
+    },
+    {
+     "t": "p",
+     "html": "drainage system stl file"
+    },
+    {
+     "t": "p",
+     "html": "connectors stl file"
+    },
+    {
+     "t": "p",
+     "html": "tinkercad circuit"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at souhaibhoussein1@gmail.com"
+    }
+   ]
+  }
+ ]
+}

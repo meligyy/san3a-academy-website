@@ -1,0 +1,594 @@
+{
+ "slug": "inas-ali-storyteller-otto",
+ "name": "Inas Ali",
+ "project": "StoryTeller Otto",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Education & Kids",
+ "type": "Companion & Social Robot",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-inas-ali/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-inas-ali",
+ "pages": [
+  {
+   "title": "Inas ElTanany",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-1-journal"
+  },
+  {
+   "title": "Week 2- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-inas-ali/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/inas-ali-storyteller-otto/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [],
+ "words": 1840,
+ "thin": false,
+ "excerpt": "Personally, the 'otto Robot' concept was new to me, and it was the first time I had ever built something like it. But I felt really excited when it was proposed, and I loved the idea of adding a…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "StoryTeller Otto()"
+    },
+    {
+     "t": "p",
+     "html": "Personally, the 'otto Robot' concept was new to me, and it was the first time I had ever built something like it. But I felt really excited when it was proposed, and I loved the idea of adding a visual component with a screen to show a fun story for kids."
+    },
+    {
+     "t": "p",
+     "html": "source :- https://www.ottodiy.com/"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/01.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 to design the robot's body and utilized the grabcad to place the electronic components so I could create cutouts for them."
+    },
+    {
+     "t": "p",
+     "html": "I started by sketching the front face(with dimention 15cm*9cm) and created holes for 3mm screws, as well as a space for buttons. After extruding the sketch and placing the electronics in their positions, I used the Project function on them. I then created a new sketch on top(with 15*11cm) of that projection to define the locations of the cutouts."
+    },
+    {
+     "t": "p",
+     "html": "I copied the main body itself and modified it to create the back panel, applying the same process. I did the same thing for the sides(with11*9cm), additionally creating a space for a T-slot. I repeated the entire procedure for the base and the top panel."
+    },
+    {
+     "t": "p",
+     "html": "And here is the second part of the design."
+    },
+    {
+     "t": "p",
+     "html": "For the legs:\nI created a rectangle of 39.95 x 18.20 cm, with another rectangle inside it. Then I performed an extrusion."
+    },
+    {
+     "t": "p",
+     "html": "After that, I started creating a cavity/housing for the servo motor and also made a cutout for it. On the back side, I made a space for a wire opening and also a circle with a diameter of 8mm. I extruded this circle outward by 3mm."
+    },
+    {
+     "t": "p",
+     "html": "Then, I designed the top plate (roof) to be wider in order to support the robot's body, incorporating four screw holes."
+    },
+    {
+     "t": "p",
+     "html": "I created a 46x53 cm rectangle, then extruded it by 3 mm. After that, I created a circle with a 20 mm diameter on one of the sides, with a smaller 8 mm diameter circle inside it. I then extruded this by 3 mm. Finally, I used the 'Mirror' tool for it, and this was the final part of the design."
+    },
+    {
+     "t": "p",
+     "html": "vedio of the process"
+    },
+    {
+     "t": "p",
+     "html": "The final outcome after adding appearance"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
+     "t": "p",
+     "html": "RDworks software"
+    },
+    {
+     "t": "p",
+     "html": "Cura software"
+    },
+    {
+     "t": "p",
+     "html": "I used RDWorks to create files for the robot's body so I could prepare them for laser cutting. I used Cura to prepare the robot's lower part for 3D printing, so I could run them on the 3D printer."
+    },
+    {
+     "t": "h",
+     "text": "Laser cutting:-"
+    },
+    {
+     "t": "h",
+     "text": "After I designed the robot's body with a DXF extension to use it in RDWorks and aligned all the parts, I exported it with an .ai extension to load it onto the computer connected to the laser machine. Then, I set the speed to 30 and the power to 50, specified the parts to be cut, and started the machine."
+    },
+    {
+     "t": "p",
+     "html": "All Parts of body"
+    },
+    {
+     "t": "p",
+     "html": "speed and power"
+    },
+    {
+     "t": "h",
+     "text": "3Dprinting:-"
+    },
+    {
+     "t": "p",
+     "html": "As for the 3D printing, I created the design in .stl extension to import it into Cura for slicing. I checked which print orientation would be the fastest in terms of time. I adjusted the temperature to 120°C, the layer height to 0.2mm, and the infill to 20%. Finally, I exported the file in .gcode format to load it onto the 3D printer."
+    },
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/02.webp",
+     "w": 800,
+     "h": 444
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fritzing is a software I used to simulate the wiring for my circuit."
+    },
+    {
+     "t": "p",
+     "html": "Then, I started connecting the servos: the GND wire to the breadboard's GND, the VCC (positive) wire to the 5V rail, and the signal wire of each servo to Arduino pins 2 and 3, respectively."
+    },
+    {
+     "t": "p",
+     "html": "After that, I connected the ultrasonic sensor: VCC to 5V, GND to GND, and the Trig and Echo pins to Arduino pins 7 and 8, in that order."
+    },
+    {
+     "t": "p",
+     "html": "Furthermore, I connected the 2 LED matrix modules together. I used an external 5V adapter for them and placed the modules on the breadboard. I made a common ground (GND) connection for them and connected the VCC and GND of the matrices to the positive and negative terminals of this external power source. I connected the CS (Chip Select), CLK (Clock), and DIN (Data In) pins of the matrix to Arduino pins 10, 13, and 11, respectively."
+    },
+    {
+     "t": "p",
+     "html": "The logic is that the LED matrix will display the story it is programmed with, and the two servos will start moving. As soon as the ultrasonic sensor detects an object at a specific distance, the servos will stop."
+    },
+    {
+     "t": "p",
+     "html": "My outputs are 2 servos and 2 LED matrix modules. My input is an ultrasonic sensor."
+    },
+    {
+     "t": "p",
+     "html": "I connected the step-down converter to the Arduino: its V-in to the Arduino's Vin pin, and its G-out to the Arduino's GND. I will supply 9V to the Arduino, and I've adjusted this converter to output 5V. I distributed these power lines (5V and GND) commonly on the breadboard."
+    },
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/03.webp",
+     "w": 213,
+     "h": 237
+    },
+    {
+     "t": "p",
+     "html": "After much deliberation, I decided to use a 5V adapter to power the led matrix and a 9V adapter to power the Arduino. The Arduino will then power the rest of the components."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used Arduino IDE to code my circuit"
+    },
+    {
+     "t": "h",
+     "text": "led matrix"
+    },
+    {
+     "t": "p",
+     "html": "MAX_DEVICES = 2: The number of MAX7219 units connected in series → each unit is 8 pixels wide × 8 pixels high ⇒ combined they form a 16×8 display (16 wide × 8 high)."
+    },
+    {
+     "t": "p",
+     "html": "CS_PIN 10: The Chip-Select / Load pin used for SPI communication (may vary depending on your wiring)."
+    },
+    {
+     "t": "li",
+     "html": "parola is used for displaying text and pre-built effects."
+    },
+    {
+     "t": "li",
+     "html": "mx is the object for direct pixel control using functions"
+    },
+    {
+     "t": "p",
+     "html": "The code displays four static sprites on a 16x8 LED matrix array (a chain of 2 modules, each 8x8) using the MD_MAX72XX library to control the MAX7219 and the MD_Parola library specialized in text effects and display. Each image is stored as an array of 8 uint16_t values — each value represents one row with a width of 16 bits."
+    },
+    {
+     "t": "p",
+     "html": "HARDWARE_TYPE: Defines the type of LED panel (connection configuration and driver layout). FC16_HW is a common type for pre-made modules."
+    },
+    {
+     "t": "p",
+     "html": "Bit Order Handling in the Drawing Function:\nThe code reads the bit at position 15 - col. This means:"
+    },
+    {
+     "t": "li",
+     "html": "The Most Significant Bit (MSB = bit 15) represents the leftmost column (col=0)."
+    },
+    {
+     "t": "li",
+     "html": "The Least Significant Bit (LSB = bit 0) represents the rightmost column (col=15)."
+    },
+    {
+     "t": "li",
+     "html": "mx.clear(); → Clears the screen before drawing to prevent remnants of previous images."
+    },
+    {
+     "t": "li",
+     "html": "for (int row = 0; row &lt; 8; row++) → Iterates through each row (0 = top row)."
+    },
+    {
+     "t": "li",
+     "html": "for (int col = 0; col &lt; 16; col++) → Iterates through each column from left to right."
+    },
+    {
+     "t": "li",
+     "html": "bitRead(sprite[row], 15 - col) → Reads the required bit value from the uint16_t value for the current row:Because bit 15 is the MSB, using 15 - col makes column 0 correspond to bit 15 (left side).The result of bitRead is 0 or 1 → converted to a bool variable pix."
+    },
+    {
+     "t": "li",
+     "html": "Because bit 15 is the MSB, using 15 - col makes column 0 correspond to bit 15 (left side)."
+    },
+    {
+     "t": "li",
+     "html": "The result of bitRead is 0 or 1 → converted to a bool variable pix."
+    },
+    {
+     "t": "li",
+     "html": "mx.setPoint(row, col, pix); → Sets a pixel (ON/OFF) at the coordinates (row, col) on the display."
+    },
+    {
+     "t": "li",
+     "html": "parola.begin(); Initializes the MD_Parola library and its underlying hardware."
+    },
+    {
+     "t": "li",
+     "html": "parola.displayClear(); Clears any text/state within the Parola library."
+    },
+    {
+     "t": "li",
+     "html": "mx.begin(); Initializes the MD_MAX72XX library (SPI communication and internal variables)."
+    },
+    {
+     "t": "li",
+     "html": "mx.control(MD_MAX72XX::INTENSITY, 5); Sets the brightness intensity for the MAX7219."
+    },
+    {
+     "t": "li",
+     "html": "mx.clear(); Physically clears the LED matrix."
+    },
+    {
+     "t": "p",
+     "html": "Display Sequence:"
+    },
+    {
+     "t": "li",
+     "html": "Each image is displayed for a specific duration (delay) before moving to the next."
+    },
+    {
+     "t": "li",
+     "html": "After the last image, the program enters an infinite loop while(true); to stop execution completely."
+    },
+    {
+     "t": "p",
+     "html": "1. Including the Servo.h library to control the servo motor."
+    },
+    {
+     "t": "p",
+     "html": "2. Pin definitions:"
+    },
+    {
+     "t": "li",
+     "html": "2 pins for the sensor (Trig/Echo)"
+    },
+    {
+     "t": "li",
+     "html": "2 pins for the servos (Right/Left)"
+    },
+    {
+     "t": "p",
+     "html": "3. Creating two Servo objects representing the legs."
+    },
+    {
+     "t": "p",
+     "html": "4. Variable definitions:"
+    },
+    {
+     "t": "li",
+     "html": "centerAngle: The default/standing position for the foot (upright)."
+    },
+    {
+     "t": "li",
+     "html": "stepAmplitude: The deviation amount (left/right) from 90° during walking."
+    },
+    {
+     "t": "li",
+     "html": "stepDelayMs: The speed of movement (delay between each degree change)."
+    },
+    {
+     "t": "li",
+     "html": "stepHoldMs: The hold time after each leg movement."
+    },
+    {
+     "t": "li",
+     "html": "stopThresholdCm: If an obstacle is detected closer than 30 cm → stop."
+    },
+    {
+     "t": "p",
+     "html": "5. Obstacle Avoidance Logic:"
+    },
+    {
+     "t": "li",
+     "html": "Reads the distance from the Ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "If an obstacle is &lt; 30 cm: Stops both servos at 90° and returns to the initial standing position."
+    },
+    {
+     "t": "p",
+     "html": "6. Left Leg Movement:"
+    },
+    {
+     "t": "li",
+     "html": "Makes the left leg lean forward (from 90° to approximately 65°)."
+    },
+    {
+     "t": "li",
+     "html": "Simultaneously makes the right leg lean in the opposite direction (from 90° to approximately 115°)."
+    },
+    {
+     "t": "li",
+     "html": "Then returns both legs to the center position."
+    },
+    {
+     "t": "p",
+     "html": "7. Right Leg Movement:"
+    },
+    {
+     "t": "li",
+     "html": "Same concept as the left leg movement, but in reverse."
+    },
+    {
+     "t": "p",
+     "html": "It measures the time the Echo pin was HIGH (the return time of the ultrasonic wave)."
+    },
+    {
+     "t": "p",
+     "html": "It converts this time into distance in centimeters (duration / 58)."
+    },
+    {
+     "t": "p",
+     "html": "If no signal is reflected/returns → it returns -1."
+    },
+    {
+     "t": "li",
+     "html": "The speed of sound is approximately 340 m/s, or 0.034 cm/μs."
+    },
+    {
+     "t": "li",
+     "html": "The distance traveled is time * speed."
+    },
+    {
+     "t": "li",
+     "html": "Since the sound wave travels to the object and back, the distance to the object is (time * speed) / 2."
+    },
+    {
+     "t": "li",
+     "html": "This simplifies to time / 58 to get the distance in cm (time / 29 for the one-way distance, but the common formula for the round trip using pulseIn is time / 58)."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-Screw the horns of the servo motors to the leg bodies."
+    },
+    {
+     "t": "p",
+     "html": "-Screw the legs to the servo motors."
+    },
+    {
+     "t": "p",
+     "html": "-Screw the horns of the servo motors to the feet."
+    },
+    {
+     "t": "p",
+     "html": "-Screw the feet to the servo motors."
+    },
+    {
+     "t": "p",
+     "html": "and then :-"
+    },
+    {
+     "t": "p",
+     "html": "-Mount the side of the head with the top to match the holes for the Arduino USB and power ports."
+    },
+    {
+     "t": "p",
+     "html": "-Mount the breadboard to the base."
+    },
+    {
+     "t": "p",
+     "html": "-Mount the side of the head with the plug to the base."
+    },
+    {
+     "t": "p",
+     "html": "-Mount the ultrasonic sensor and LED matrix to the front face."
+    },
+    {
+     "t": "p",
+     "html": "-Mount the front face to the base."
+    },
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/04.webp",
+     "w": 800,
+     "h": 601
+    },
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/05.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yeah, I got feedback from Menna my instructor. give me a lot of useful notes, especially regarding the robot's leg. She suggested that I increase its base area so it can support the body's weight better. Also, regarding the LED matrix programming."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-When I face a problem—and this has indeed happened—I first try to search for a solution online. If I can't figure it out, I then ask my instructor and also my friends. Everyone was genuinely willing to help."
+    },
+    {
+     "t": "p",
+     "html": "- challenges that others can avoid :-"
+    },
+    {
+     "t": "p",
+     "html": "They could allocate more internal space for the electronics during the design phase, and also research more about the LED matrix to understand how the specific type they are using operates."
+    },
+    {
+     "t": "p",
+     "html": "the challenge:-"
+    },
+    {
+     "t": "p",
+     "html": "the beginning, I designed the robot's leg exactly as shown in the first picture. After printing it, I discovered that it wouldn't be able to support the weight of the robot's body."
+    },
+    {
+     "t": "p",
+     "html": "the solution:-"
+    },
+    {
+     "t": "p",
+     "html": "My instructor menna then suggested that I increase the surface area of the upper part of the leg, as shown in the second picture, and create hole for 4 screws to ensure it is firmly attached"
+    },
+    {
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/06.webp",
+     "w": 800,
+     "h": 537
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would have added Bluetooth functionality, and I would have added more stories to the LED matrix. Lastly, I would have added 2 more servo motors so it wouldn't just move in a linear direction but could also dance"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "fusion360files.f3d"
+    },
+    {
+     "t": "p",
+     "html": "desginfile.dxf"
+    },
+    {
+     "t": "p",
+     "html": "lowerbody.stl"
+    },
+    {
+     "t": "p",
+     "html": "Code.ino"
+    },
+    {
+     "t": "p",
+     "html": "upper body.rld"
+    },
+    {
+     "t": "p",
+     "html": "laser cutting file.ai"
+    },
+    {
+     "t": "p",
+     "html": "lowerbody.gcode"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at enaseltanany3@gmail.com"
+    }
+   ]
+  }
+ ]
+}

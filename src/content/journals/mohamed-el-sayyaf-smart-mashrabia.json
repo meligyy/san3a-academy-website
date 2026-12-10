@@ -1,0 +1,1180 @@
+{
+ "slug": "mohamed-el-sayyaf-smart-mashrabia",
+ "name": "Mohamed El-Sayyaf",
+ "project": "Smart Mashrabia",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Furniture & Architecture",
+ "type": "Kinetic Facade",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/cover.jpg",
+  "w": 1000,
+  "h": 1071
+ },
+ "videos": [],
+ "words": 2498,
+ "thin": false,
+ "excerpt": "Al-Mashrabiya is an architectural element which is characteristic of traditional architecture in the Islamic world and beyond] It is a type of projecting oriel window enclosed with carved wood…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=q2tVw4aN6Bg\" rel=\"nofollow ugc noopener\" target=\"_blank\">Al-Mashrabiya</a> is an architectural element which is characteristic of traditional architecture in the Islamic world and beyond] It is a type of projecting oriel window enclosed with carved wood latticework located on the upper floors of a building, sometimes enhanced with stained glass. It was traditionally used to catch wind and for passive cooling. Jars and basins of water could be placed in it to cause evaporative cooling It is most commonly used on the street side of the buildings."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=ivZk6fOtxZ0\" rel=\"nofollow ugc noopener\" target=\"_blank\">Kinetic Architecture</a>, simply put, is the process of creating buildings which have moving elements in them. Kinetic buildings are designed to allow certain parts to operate independently without impacting the structural integrity of the building. These techniques can be incorporated either to serve a practical purpose or simply to create an artistic effect. Read on to learn about different creations which harness this concept."
+    },
+    {
+     "t": "p",
+     "html": "in modern structures, movement in the building can serve several different purposes, both practical or to create an aesthetic effect. In addition to improving aspects of a building’s appearance, kinetic techniques are also used to adapt in response to environmental conditions that will affect the building, or to offer a specific function that would not be possible with a static structure."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "How this project was made?"
+    },
+    {
+     "t": "p",
+     "html": "Software programs:"
+    },
+    {
+     "t": "li",
+     "html": "ThinkerCad to build and simulate the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE for coding."
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360 to design the shape and export DXF for laser cut."
+    },
+    {
+     "t": "li",
+     "html": "LaserWorks to make the DXF file readable for the laser cut machine and set cutting parameters."
+    },
+    {
+     "t": "p",
+     "html": "Electric Components: to build the actual circuit designed on ThinkerCad."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno Board."
+    },
+    {
+     "t": "li",
+     "html": "9-Volt Adapter."
+    },
+    {
+     "t": "li",
+     "html": "LED"
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen."
+    },
+    {
+     "t": "li",
+     "html": "SERVOS (3)"
+    },
+    {
+     "t": "li",
+     "html": "potentiometer"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF SWITCH (2)"
+    },
+    {
+     "t": "li",
+     "html": "DH 11 SESNOR"
+    },
+    {
+     "t": "li",
+     "html": "LDR SENSOR"
+    },
+    {
+     "t": "li",
+     "html": "VOLTAGE REGOLATOR"
+    },
+    {
+     "t": "li",
+     "html": "BLE (NICE TO HAVE )"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/01.webp",
+     "w": 504,
+     "h": 283
+    },
+    {
+     "t": "h",
+     "text": "Thinkercad"
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "bluetooth terminal"
+    },
+    {
+     "t": "h",
+     "text": "Arduino Bluetooth Control"
+    },
+    {
+     "t": "p",
+     "html": "Materials : polywood 3mm"
+    },
+    {
+     "t": "p",
+     "html": "arduino"
+    },
+    {
+     "t": "p",
+     "html": "jumpers"
+    },
+    {
+     "t": "p",
+     "html": "9v adaptor"
+    },
+    {
+     "t": "p",
+     "html": "resistor"
+    },
+    {
+     "t": "p",
+     "html": "DHT SENSOR"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "BREADBOARD"
+    },
+    {
+     "t": "p",
+     "html": "BLUETOOTH"
+    },
+    {
+     "t": "p",
+     "html": "LDR SENSOR"
+    },
+    {
+     "t": "p",
+     "html": "Potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF SWITCH"
+    },
+    {
+     "t": "p",
+     "html": "SWITCH"
+    },
+    {
+     "t": "p",
+     "html": "How did I used the CAD Software to design the project?"
+    },
+    {
+     "t": "p",
+     "html": "1."
+    },
+    {
+     "t": "li",
+     "html": "I began working on louvers part by creating a sketch using the Arc and Line"
+    },
+    {
+     "t": "li",
+     "html": "I also drew a centerline to mirror the shape and make it symmetrical. Then, I defined all the dimensions of the shape to make it fully defined."
+    },
+    {
+     "t": "li",
+     "html": "started by creating a separate component for each part of the design. This allowed me to easily make adjustments on each component and to keep track of when a design feature was added, making the overall design more organized."
+    },
+    {
+     "t": "p",
+     "html": "2."
+    },
+    {
+     "t": "li",
+     "html": "I extruded each part into a solid shape with a thickness of three millimeters."
+    },
+    {
+     "t": "p",
+     "html": "3."
+    },
+    {
+     "t": "li",
+     "html": "Importing specific components into the file and positioning them exactly where they would be placed , I could not the Red Circle on/off switch so i searched for its dimensions and draw it in the sketch"
+    },
+    {
+     "t": "li",
+     "html": "I projected the curves of the holes needed for the components and extruded them to accommodate screws or allow space for wires, ensuring a seamless integration of electronics into the final product."
+    },
+    {
+     "t": "p",
+     "html": "4."
+    },
+    {
+     "t": "li",
+     "html": "Using the \"joint\" command in the assembly menu proved to be highly beneficial as it allowed me to visualize how the design would be assembled prior to cutting the sheet material. First selection will be the part that moves to the second selected part.and created T-slots on all sides"
+    },
+    {
+     "t": "p",
+     "html": "5."
+    },
+    {
+     "t": "li",
+     "html": "Here i came up with a solution to mount the louver on the servo"
+    },
+    {
+     "t": "li",
+     "html": "by creating a space between the louver faces with the samw width of the fan and add screws to hold the servo fan on them acting like a support"
+    },
+    {
+     "t": "p",
+     "html": "6. Fit parts together for mounting each component."
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (DXF)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (plt)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (F3D)"
+    },
+    {
+     "t": "p",
+     "html": "1."
+    },
+    {
+     "t": "li",
+     "html": "Prepare files for the laser cutting machine. I exported each sketch as a separate DXF file and then imported them into Laserworks to begin the cutting process and assembly of the final product."
+    },
+    {
+     "t": "p",
+     "html": "2."
+    },
+    {
+     "t": "li",
+     "html": "Upload laser-cut files on Laserworks software."
+    },
+    {
+     "t": "li",
+     "html": "adjust laser power and speed used to cut polywood."
+    },
+    {
+     "t": "p",
+     "html": "3."
+    },
+    {
+     "t": "li",
+     "html": "Here i came up with a solution to mount the louver on the servo"
+    },
+    {
+     "t": "li",
+     "html": "by creating a space between the louver faces with the samw width of the fan and add screws to hold the servo fan on them acting like a support"
+    },
+    {
+     "t": "li",
+     "html": "when screwed togather it strongly attached to the servo"
+    },
+    {
+     "t": "li",
+     "html": "i also made sure to attach the fan of the servo to the head using little screws that came with the servo."
+    },
+    {
+     "t": "p",
+     "html": "4."
+    },
+    {
+     "t": "li",
+     "html": "Mounting test before adding the circuit."
+    },
+    {
+     "t": "p",
+     "html": "5."
+    },
+    {
+     "t": "li",
+     "html": "i attached the faces with T-Slot to make sure the structure is strong"
+    },
+    {
+     "t": "p",
+     "html": "6."
+    },
+    {
+     "t": "li",
+     "html": "After cutting the box of the components i found out that the LRD sensor and DHT sensor will not fit next to each other because of the wiring so a moved the LDR sensor."
+    },
+    {
+     "t": "li",
+     "html": "I also forgot to project the sensors mounting holes so i ha to recut this face."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/02.webp",
+     "w": 800,
+     "h": 945
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (DXF)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (plt)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (F3D)"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Electric Components: to build the actual circuit designed on ThinkerCad."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno Board."
+    },
+    {
+     "t": "li",
+     "html": "9-Volt Adapter."
+    },
+    {
+     "t": "li",
+     "html": "LED"
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen."
+    },
+    {
+     "t": "li",
+     "html": "SERVOS (3)"
+    },
+    {
+     "t": "li",
+     "html": "potentiometer"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF SWITCH (2)"
+    },
+    {
+     "t": "li",
+     "html": "DH 11 SESNOR"
+    },
+    {
+     "t": "li",
+     "html": "LDR SENSOR"
+    },
+    {
+     "t": "li",
+     "html": "VOLTAGE REGOLATOR"
+    },
+    {
+     "t": "li",
+     "html": "BLE (NICE TO HAVE )"
+    },
+    {
+     "t": "li",
+     "html": "Wiring :"
+    },
+    {
+     "t": "li",
+     "html": "The electronic circuit is designed with an Arduino Uno board as the main controller, powered by a 9-volt adapter."
+    },
+    {
+     "t": "li",
+     "html": "Inputs are ( LM35 HEAT SESNOR . LRD SENSOR , OPTENTIOMETER , BLE )."
+    },
+    {
+     "t": "li",
+     "html": "Outputs are ( SERVO , LCD SCREEN , LED )"
+    },
+    {
+     "t": "li",
+     "html": "i used bread board to connect the circuit"
+    },
+    {
+     "t": "li",
+     "html": "a USED VOLTAGE REQULATOR to power the servos."
+    },
+    {
+     "t": "li",
+     "html": "i attached the LDR SENSOR to pin A3 acting analog as input"
+    },
+    {
+     "t": "li",
+     "html": "i attached the potentiometer to pin A2 acting analog as Input"
+    },
+    {
+     "t": "li",
+     "html": "i attached the servos to pin 13,12,11 acting as output"
+    },
+    {
+     "t": "li",
+     "html": "the DHT sesnor is attached to pin A1 acting as analog input"
+    },
+    {
+     "t": "li",
+     "html": "The circuit is constructed on a breadboard using jumpers to connect the different components. An LCD screen is also integrated with the circuit and controlled by the LiquidCrystal_I2C library to pins A4 AND A5 acting as output"
+    },
+    {
+     "t": "li",
+     "html": "Connecting the bluetooth RX to arduino TX &amp; bluetooth TX to Arduino RX."
+    },
+    {
+     "t": "li",
+     "html": "i attached the switch to pin 3 acting as Input to determine whether to operate the servos manually or automatically"
+    },
+    {
+     "t": "li",
+     "html": "attached the led directly to the curcuit as an indication to power on."
+    },
+    {
+     "t": "li",
+     "html": "the upper side of the breadboard was connected to 9 volt then from it to PIN VIN to power the arduino , then form pin v5 to the lower part power the sensors and screen."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "The electronic circuit is designed with an Arduino Uno board as the main controller, powered by a 9-volt adapter."
+    },
+    {
+     "t": "li",
+     "html": "the upper side of the breadboard was connected to 9 volt then from it to PIN VIN to power the arduino , then form pin v5 to the lower part power the sensors and screen."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#include &lt;DHT.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#define DHTPIN A1 // what pin we're connected to"
+    },
+    {
+     "t": "p",
+     "html": "#define DHTTYPE DHT11 // DHT 11 (AM2302)"
+    },
+    {
+     "t": "p",
+     "html": "// Initialize DHT sensor for normal 16mhz Arduino"
+    },
+    {
+     "t": "p",
+     "html": "DHT dht(DHTPIN, DHTTYPE);"
+    },
+    {
+     "t": "p",
+     "html": "int chk;"
+    },
+    {
+     "t": "p",
+     "html": "float hum; //Stores humidity value"
+    },
+    {
+     "t": "p",
+     "html": "float temp; //Stores temperature value"
+    },
+    {
+     "t": "p",
+     "html": "//#define 2; // Slide switch input"
+    },
+    {
+     "t": "p",
+     "html": "char incomingData = '0';"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "int photo_sensor = 0; // light sensor"
+    },
+    {
+     "t": "p",
+     "html": "int OUTPUT2 = 0; // poteniometer maneual controll"
+    },
+    {
+     "t": "p",
+     "html": "int mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo_11;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo_12;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo_13;"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd_4(0x27, 16, 2);"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "dht.begin();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A0, INPUT); // pin of light sensor"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(DHTPIN, INPUT); // pin of heat sesnr LM35 A1"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A2, INPUT); // pin for poteniometer"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.attach(11, 500, 2500);"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.attach(12, 500, 2500);"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.attach(13, 500, 2500);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.init();"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(2, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "photo_sensor = analogRead(A0); /* Read Temperature */"
+    },
+    {
+     "t": "p",
+     "html": "hum = dht.readHumidity();"
+    },
+    {
+     "t": "p",
+     "html": "temp = dht.readTemperature();"
+    },
+    {
+     "t": "p",
+     "html": "while (Serial.available() == '0')"
+    },
+    {
+     "t": "p",
+     "html": ";"
+    },
+    {
+     "t": "p",
+     "html": "incomingData = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "int mode = digitalRead(2);"
+    },
+    {
+     "t": "p",
+     "html": "if (mode == HIGH) { // maneual"
+    },
+    {
+     "t": "p",
+     "html": "if (incomingData == '1') {"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\".HOT\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" CLOSE LOUVERS \");"
+    },
+    {
+     "t": "p",
+     "html": "} else if (incomingData == '2') {"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.write(45);"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.write(45);"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.write(135);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"LITTLE HOT\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" ENJOY THE VIEW \");"
+    },
+    {
+     "t": "p",
+     "html": "} else if (incomingData == '3') {"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"NICE NICE\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" ENJOY THE WEATHER \");"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.write(map(analogRead(A2), 0, 1023, 90, 0));"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.write(map(analogRead(A2), 0, 1023, 90, 0));"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.write(map(analogRead(A2), 0, 1023, 0, 90));"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"Nice Weather.\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"It`s = \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(temp);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" C\"); }}"
+    },
+    {
+     "t": "p",
+     "html": "else if (mode == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "if (temp &gt;= 37 || photo_sensor &lt;= 300 || hum &gt;= 60) {"
+    },
+    {
+     "t": "p",
+     "html": "servo_11.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "servo_12.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "servo_13.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\".HOT\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" CLOSE LOUVERS \");"
+    },
+    {
+     "t": "p",
+     "html": "}else{"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"Nice Weather.\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\"It`s = \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(temp);"
+    },
+    {
+     "t": "p",
+     "html": "lcd_4.print(\" C\");} }"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Humidity: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(hum);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\" %, Temp: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(temp);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\" Celsius\");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"LIGHT = \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(photo_sensor);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); // Delay a little bit to improve simulation performance"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The Code:"
+    },
+    {
+     "t": "p",
+     "html": "to control three servos,it reads data from a DHT11 temperature and humidity sensor,also it reads data from a light sensor and displays information on an I2C LCD screen. and use input from a potentiometer and a switch to determine whether to operate the servos manually or automatically when it is in manual mode it also can get reads through a bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "i attached the LDR SENSOR to pin A3 acting analog as input"
+    },
+    {
+     "t": "li",
+     "html": "i attached the potentiometer to pin A2 acting analog as Input"
+    },
+    {
+     "t": "li",
+     "html": "i attached the servos to pin 13,12,11 acting as output"
+    },
+    {
+     "t": "li",
+     "html": "the DHT sesnor is attached to pin A1 acting as analog input"
+    },
+    {
+     "t": "li",
+     "html": "The circuit is constructed on a breadboard using jumpers to connect the different components. An LCD screen is also integrated with the circuit and controlled by the LiquidCrystal_I2C library to pins A4 AND A5 acting as output"
+    },
+    {
+     "t": "li",
+     "html": "i attached the switch to pin 3 acting as Input to determine whether to operate the servos manually or automatically"
+    },
+    {
+     "t": "li",
+     "html": "here is some closer look to the code"
+    },
+    {
+     "t": "li",
+     "html": "It reads data from the light sensor (photo_sensor), the DHT11 sensor (humidity and temperature), It checks the state of the slide switch (mode), which determines whether to operate in manual or automatic mode.Manual Mode (Slide switch is HIGH): the code checks for incoming serial data (incomingData) bluetooth module to control the servos ,Depending on the received data, it sets the servo positions accordingly and displays messages on the LCD screen.If no specific command is received, it uses the potentiometer reading to control the servos and displays the temperature on the LCD.Automatic Mode (Slide switch is LOW): it checks the temperature, humidity, and light sensor values.If conditions indicate (high temperature, high humidity, low light), it adjusts the servo positions and displays a message on the LCD screen.Otherwise, it displays the current temperature on the LCD screen.Serial Output: The code sends temperature, humidity, and light sensor data to the serial monitor.Delay: There's a delay at the end of the loop to improve simulation performance."
+    },
+    {
+     "t": "li",
+     "html": "It reads data from the light sensor (photo_sensor), the DHT11 sensor (humidity and temperature),"
+    },
+    {
+     "t": "li",
+     "html": "It checks the state of the slide switch (mode), which determines whether to operate in manual or automatic mode."
+    },
+    {
+     "t": "li",
+     "html": "Manual Mode (Slide switch is HIGH): the code checks for incoming serial data (incomingData) bluetooth module to control the servos ,Depending on the received data, it sets the servo positions accordingly and displays messages on the LCD screen."
+    },
+    {
+     "t": "li",
+     "html": "If no specific command is received, it uses the potentiometer reading to control the servos and displays the temperature on the LCD."
+    },
+    {
+     "t": "li",
+     "html": "Automatic Mode (Slide switch is LOW): it checks the temperature, humidity, and light sensor values."
+    },
+    {
+     "t": "li",
+     "html": "If conditions indicate (high temperature, high humidity, low light), it adjusts the servo positions and displays a message on the LCD screen."
+    },
+    {
+     "t": "li",
+     "html": "Otherwise, it displays the current temperature on the LCD screen."
+    },
+    {
+     "t": "li",
+     "html": "Serial Output: The code sends temperature, humidity, and light sensor data to the serial monitor."
+    },
+    {
+     "t": "li",
+     "html": "Delay: There's a delay at the end of the loop to improve simulation performance."
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (ino)"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Steps of the integration:"
+    },
+    {
+     "t": "li",
+     "html": "To integrate the project's modules, I had to connect the hardware components, uploaded the code to the arduino, and ensured that the code is functioning as expected"
+    },
+    {
+     "t": "li",
+     "html": "Connect each component to their corresponding pins."
+    },
+    {
+     "t": "li",
+     "html": "to control three servos,it reads data from a DHT11 temperature and humidity sensor,also it reads data from a light sensor and displays information on an I2C LCD screen. and use input from a potentiometer and a switch to determine whether to operate the servos manually or automatically when it is in manual mode it also can get reads through a bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "as an output, the project adjusts the servo positions and displays the current temperature on the LCD screen."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/04.webp",
+     "w": 800,
+     "h": 744
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "At first i was suggesting to make to louvers 3d printed to make more organic design of the louvers"
+    },
+    {
+     "t": "li",
+     "html": "when i modeled and sliced it on cura i found out each louver will take up to 9 hours of printing and about 50 gm of pla."
+    },
+    {
+     "t": "li",
+     "html": "also Al-Mashrabia are made of wood in real life ."
+    },
+    {
+     "t": "li",
+     "html": "after asking my instructor Eng. Menna ElBadry and couple of my friends advise , i decided to make it from polywood by laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "it saved me more time and was easier to assemble to the servos, and also looks more nutural."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "At first i had hard times figuring how o mount the louvers on the servos so"
+    },
+    {
+     "t": "li",
+     "html": "Here i came up with a solution to mount the louver on the servo"
+    },
+    {
+     "t": "li",
+     "html": "by creating a space between the louver faces with the samw width of the fan and add screws to hold the servo fan on them acting like a support"
+    },
+    {
+     "t": "li",
+     "html": "when screwed togather it strongly attached to the servo"
+    },
+    {
+     "t": "li",
+     "html": "i also made sure to attach the fan of the servo to the head using little screws that came with the servo."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "li",
+     "html": "After cutting the box of the components i found out that the LRD sensor and DHT sensor will not fit next to each other because of the wiring so I moved the LDR sensor."
+    },
+    {
+     "t": "li",
+     "html": "I also forgot to project the sensors mounting holes so i had to re-cut this face."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "i hope to design more prototypes of kinetic architeture applications to develop my design skills and fabrication knowledge"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (ino)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (F3D)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (plt)"
+    },
+    {
+     "t": "p",
+     "html": "SMART MASHRABIA (DXF)"
+    },
+    {
+     "t": "h",
+     "text": "Mohamedelsayyaf@gmail.com"
+    }
+   ]
+  }
+ ]
+}

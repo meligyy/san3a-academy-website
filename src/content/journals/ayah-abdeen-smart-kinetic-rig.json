@@ -1,0 +1,748 @@
+{
+ "slug": "ayah-abdeen-smart-kinetic-rig",
+ "name": "Ayah Abdeen",
+ "project": "Smart Kinetic Rig",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Tools & Gadgets",
+ "type": "Camera & Studio Gear",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ayahabdeen",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/weeks/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayahabdeen/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ayah-abdeen-smart-kinetic-rig/cover.jpg",
+  "w": 1000,
+  "h": 638
+ },
+ "videos": [
+  {
+   "yt": "B2ofutpavb0"
+  },
+  {
+   "yt": "itbOnyDfA3E"
+  },
+  {
+   "yt": "wxVyb6ImqU8"
+  }
+ ],
+ "words": 1427,
+ "thin": false,
+ "excerpt": "I am making a smart kinetic Rig for stop-motion puppet animation. The animator changes the position of the puppet to the desired position using buttons or graphical user interface. The animator can…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "B2ofutpavb0"
+    },
+    {
+     "t": "p",
+     "html": "How rig is used in animation"
+    },
+    {
+     "t": "p",
+     "html": "I am making a smart kinetic Rig for stop-motion puppet animation. The animator changes the position of the puppet to the desired position using buttons or graphical user interface. The animator can also select a pre-set cycle that will save time and effort and provide a more consistent motion."
+    },
+    {
+     "t": "p",
+     "html": "To make sure the shots are taken properly, there rig base can detect any undesired motion and alerts the user so they fix it at the right time."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software used for CAD process"
+    },
+    {
+     "t": "p",
+     "html": "Autodesk Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "My design consists of two main parts, a gearbox and a base."
+    },
+    {
+     "t": "p",
+     "html": "Gearbox design process"
+    },
+    {
+     "t": "li",
+     "html": "I needed to create a rack and a pinion that fit together. I used the GF Gear Generator to create the rack and the spur gear and-in script to generate the pinion to be able to control the hole dimensions to be the same as the motor's shaft. I used the same pressure angle (14.5 degrees) and the same module (1.00 mm)."
+    },
+    {
+     "t": "li",
+     "html": "I projected the motor's dimensions and used it to cut a hole in the pinion then connected the three parts together, the rack, the pinion, and the motor."
+    },
+    {
+     "t": "li",
+     "html": "To make the gearbox, I created a cube, then used 3mm shell, then at the bottom of it, I cut for the rack, the motor cable, the motor holder. On the side, I made t-slots and taps and cut for the arm to be fixed with screws and nuts. I created the lid by extruding a sketch after adding all the details. same with the motor holder."
+    },
+    {
+     "t": "li",
+     "html": "I finally assembled all gearbox parts together."
+    },
+    {
+     "t": "li",
+     "html": "After making sure they fit together, I exported all components as STL files to be prepared for printing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/01.webp",
+     "w": 440,
+     "h": 246
+    },
+    {
+     "t": "p",
+     "html": "GF gear generator"
+    },
+    {
+     "t": "p",
+     "html": "Hole"
+    },
+    {
+     "t": "p",
+     "html": "Creating gearbox from cube"
+    },
+    {
+     "t": "p",
+     "html": "Lid part"
+    },
+    {
+     "t": "p",
+     "html": "Rack"
+    },
+    {
+     "t": "p",
+     "html": "Pinion with hole"
+    },
+    {
+     "t": "p",
+     "html": "bottom cuts"
+    },
+    {
+     "t": "p",
+     "html": "motor holder part"
+    },
+    {
+     "t": "p",
+     "html": "Pinion"
+    },
+    {
+     "t": "p",
+     "html": "Rack and pinion assembled"
+    },
+    {
+     "t": "p",
+     "html": "side cuts and joints"
+    },
+    {
+     "t": "p",
+     "html": "Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Base Design Process"
+    },
+    {
+     "t": "li",
+     "html": "I started by importing Arduino Uno board in the project and creating a breadboard sized cube."
+    },
+    {
+     "t": "li",
+     "html": "At the bottom of the component, I created a sketch for the base part taking into account the holes to fix the Arduino to the base."
+    },
+    {
+     "t": "li",
+     "html": "I then created a sketch for the front of the with openings for the USB cable and the power cable of the Arduino. I also added holes, taps, and t-slots for assembly."
+    },
+    {
+     "t": "li",
+     "html": "The back sketch contained a hole for the power supply (adaptor) terminal."
+    },
+    {
+     "t": "li",
+     "html": "The top sketch contains holes to fix the rack and the gearbox, the motor driver, the buttons, and to pass the motor cables."
+    },
+    {
+     "t": "li",
+     "html": "After extruding and assembling all parts with joints, I removed all extra guide lines and exported all the sketches as DXF files to be prepared for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Components"
+    },
+    {
+     "t": "p",
+     "html": "Front sketch"
+    },
+    {
+     "t": "p",
+     "html": "Back extruded"
+    },
+    {
+     "t": "p",
+     "html": "Top sketch"
+    },
+    {
+     "t": "p",
+     "html": "Base sketch"
+    },
+    {
+     "t": "p",
+     "html": "Front extruded"
+    },
+    {
+     "t": "p",
+     "html": "sides sketch"
+    },
+    {
+     "t": "p",
+     "html": "Top extruded"
+    },
+    {
+     "t": "p",
+     "html": "Base extruded"
+    },
+    {
+     "t": "p",
+     "html": "Back sketch"
+    },
+    {
+     "t": "p",
+     "html": "Sides extruded"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 1"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 2"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 3"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 4"
+    },
+    {
+     "t": "p",
+     "html": "Final Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Software used for file preparation"
+    },
+    {
+     "t": "li",
+     "html": "RD works which is used to prepare files for laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker Cura to prepare files for 3D printing."
+    },
+    {
+     "t": "p",
+     "html": "Machines"
+    },
+    {
+     "t": "li",
+     "html": "PRUSA i3 MK2 3D Printer."
+    },
+    {
+     "t": "li",
+     "html": "El Malky ML1930 CO2 Laser Cutter."
+    },
+    {
+     "t": "p",
+     "html": "Materials"
+    },
+    {
+     "t": "li",
+     "html": "3mm wood sheets."
+    },
+    {
+     "t": "li",
+     "html": "Plastic filament."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting"
+    },
+    {
+     "t": "li",
+     "html": "I imported and arranged the DXF files inside RD works software."
+    },
+    {
+     "t": "li",
+     "html": "I added a text \"up\" and \"down\" to be engraved to show the function of each button."
+    },
+    {
+     "t": "li",
+     "html": "I sat the parameters of black colour to be speed 15 and power 60 for cutting parts."
+    },
+    {
+     "t": "li",
+     "html": "I sat the parameters of red colour to be speed 200 and power 25 for scanning parts."
+    },
+    {
+     "t": "li",
+     "html": "I exported the RD file to a USB drive then copied it to the machines memory, tracked the design on the empty part of the sheet, then started cutting."
+    },
+    {
+     "t": "p",
+     "html": "laser-cut parts"
+    },
+    {
+     "t": "p",
+     "html": "3D printing"
+    },
+    {
+     "t": "li",
+     "html": "I imported the pieces in two different projects, one for the gearbox body and one for the other parts because I needed the rack and the arm to be 100% infill to be solid enough but that wasn't required for the gearbox parts to reduce time."
+    },
+    {
+     "t": "li",
+     "html": "I sat the orientation of the parts for optimum printing conditions."
+    },
+    {
+     "t": "li",
+     "html": "I sat the parameters then sliced and exported the gCode file."
+    },
+    {
+     "t": "li",
+     "html": "I copied the file to the machine's SD card."
+    },
+    {
+     "t": "p",
+     "html": "Time 3h and 34min"
+    },
+    {
+     "t": "p",
+     "html": "weight 40g"
+    },
+    {
+     "t": "p",
+     "html": "layer thickness 0.2mm"
+    },
+    {
+     "t": "p",
+     "html": "Infill 20%"
+    },
+    {
+     "t": "p",
+     "html": "colour black"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/02.webp",
+     "w": 497,
+     "h": 276
+    },
+    {
+     "t": "p",
+     "html": "Time 1h and 38min"
+    },
+    {
+     "t": "p",
+     "html": "weight 14g"
+    },
+    {
+     "t": "p",
+     "html": "layer thickness 0.2mm"
+    },
+    {
+     "t": "p",
+     "html": "Infill 100%"
+    },
+    {
+     "t": "p",
+     "html": "colour orange"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Input components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/03.webp",
+     "w": 800,
+     "h": 422
+    },
+    {
+     "t": "p",
+     "html": "Push buttons to control stepper movement."
+    },
+    {
+     "t": "p",
+     "html": "Vibration sensor 801S to detect movement of the base."
+    },
+    {
+     "t": "p",
+     "html": "Output Components"
+    },
+    {
+     "t": "p",
+     "html": "Stepper motor to move the gear and make the arm slide."
+    },
+    {
+     "t": "p",
+     "html": "Piezo buzzer to alarm user when the base moves."
+    },
+    {
+     "t": "p",
+     "html": "Brain"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO board to control the inputs and outputs of the circuit."
+    },
+    {
+     "t": "p",
+     "html": "Circuit wiring"
+    },
+    {
+     "t": "li",
+     "html": "I started by using a simulation programme."
+    },
+    {
+     "t": "li",
+     "html": "I imported the motor and its driver after downloading them from <a href=\"https://github.com/mgesteiro/fritzing-parts\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a> and the vibration sensor module from <a href=\"https://forum.fritzing.org/t/vibration-sensor-module-sw-420-custom-part/2389\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>."
+    },
+    {
+     "t": "li",
+     "html": "I included the rest of the component from fritzing library and connected them as following"
+    },
+    {
+     "t": "p",
+     "html": "Motor driver to pins 8,9,10,11."
+    },
+    {
+     "t": "p",
+     "html": "Sensor to pin 2."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer to pin 3."
+    },
+    {
+     "t": "p",
+     "html": "Push buttons to pins 6,7."
+    },
+    {
+     "t": "p",
+     "html": "Vin and ground on Arduino to VCC and ground on board to be connected with the adaptor."
+    },
+    {
+     "t": "li",
+     "html": "After that I connected the hardware components to be ready for programming and testing."
+    },
+    {
+     "t": "p",
+     "html": "Simulation software user is Fritzing. and below is a screenshot from the wiring."
+    },
+    {
+     "t": "p",
+     "html": "Here's a photo of the hardware connections."
+    },
+    {
+     "t": "p",
+     "html": "I am using a 5V DC adaptor. My choice was based on the functionality of the project. The project is used in a fixed position and often in a filming setting where there are other devices that require electricity to function which means arability of power plugs and extensions so it's better to use adaptor as it's a more sustainable source."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The code consists of 3 main parts"
+    },
+    {
+     "t": "p",
+     "html": "Initialisation"
+    },
+    {
+     "t": "li",
+     "html": "calling libraries used."
+    },
+    {
+     "t": "li",
+     "html": "Defining pins used."
+    },
+    {
+     "t": "li",
+     "html": "Setting public variables and constants."
+    },
+    {
+     "t": "li",
+     "html": "Initialising stepper library."
+    },
+    {
+     "t": "p",
+     "html": "Setup function"
+    },
+    {
+     "t": "li",
+     "html": "Setting input and output pins."
+    },
+    {
+     "t": "li",
+     "html": "Setting stepper speed."
+    },
+    {
+     "t": "li",
+     "html": "initialising serial connection to be used for debugging."
+    },
+    {
+     "t": "p",
+     "html": "Loop function"
+    },
+    {
+     "t": "li",
+     "html": "Checking for input signals from buttons and sensor."
+    },
+    {
+     "t": "li",
+     "html": "moving stepper based on buttons input."
+    },
+    {
+     "t": "li",
+     "html": "activating alarm when the base is moved. Buzzer rings three times then stops."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Adding an insert nut in the arm to attach the puppet to it using a screw."
+    },
+    {
+     "t": "li",
+     "html": "Adding an insert nut to the rack to attach the top part."
+    },
+    {
+     "t": "p",
+     "html": "Insert the motor holder in its place"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the arm using screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "Adding the rack and lid and fixing lid using crews and nuts."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/04.webp",
+     "w": 800,
+     "h": 695
+    },
+    {
+     "t": "p",
+     "html": "Attach motor and pinion to the motor holder"
+    },
+    {
+     "t": "p",
+     "html": "Fixing the rack top part with screw so it prevents it from leaving the gearbox."
+    },
+    {
+     "t": "p",
+     "html": "Mount components and connect the sides to the base."
+    },
+    {
+     "t": "p",
+     "html": "Test before closing the enclosure."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/05.webp",
+     "w": 800,
+     "h": 494
+    },
+    {
+     "t": "p",
+     "html": "Voila !"
+    },
+    {
+     "t": "p",
+     "html": "Final Demo"
+    },
+    {
+     "t": "video",
+     "yt": "itbOnyDfA3E"
+    },
+    {
+     "t": "video",
+     "yt": "wxVyb6ImqU8"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "instructor support"
+    },
+    {
+     "t": "li",
+     "html": "Mohanad sent me <a href=\"https://apps.autodesk.com/FUSION/en/Detail/Index?id=1236778940008086660&amp;appLang=en&amp;os=Win64\" rel=\"nofollow ugc noopener\" target=\"_blank\">this link</a> to download the GF gear generator to make it easier for me to design the rack."
+    },
+    {
+     "t": "p",
+     "html": "Online search"
+    },
+    {
+     "t": "li",
+     "html": "I used <a href=\"https://microcontrollerslab.com/28byj-48-stepper-motor-uln2003-driver-arduino-tutorial/\" rel=\"nofollow ugc noopener\" target=\"_blank\">this project</a> as a guide on how to connect and set the stepper with the driver and control it with Arduino and <a href=\"https://fluxworkshop.com/blogs/getting-started/lets-workshop-keyes-801s-vibration-sensor-module\" rel=\"nofollow ugc noopener\" target=\"_blank\">this project</a> to programme the sensor."
+    },
+    {
+     "t": "p",
+     "html": "Peers help"
+    },
+    {
+     "t": "li",
+     "html": "Yaseen helped me install the insert nuts."
+    },
+    {
+     "t": "li",
+     "html": "Fikry helped me fit some parts together when they were stuck."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Design Problems"
+    },
+    {
+     "t": "li",
+     "html": "I used laser cutting to test the initial design of the gearbox and it turned out to be too small that some parts couldn't fit and I increased the dimensions by 5 mm and the final design worked."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ayah-abdeen-smart-kinetic-rig/06.webp",
+     "w": 800,
+     "h": 591
+    },
+    {
+     "t": "p",
+     "html": "Logistic Problems"
+    },
+    {
+     "t": "li",
+     "html": "I lost my screw adaptor terminal at the ODC and I had to use the adaptor to supply the motor so i inserted a screw inside to connect with the 5V terminal and a crocodile from outside to connect to the ground terminal."
+    },
+    {
+     "t": "p",
+     "html": "Technical Problem"
+    },
+    {
+     "t": "li",
+     "html": "I used AccelStepper library to control the stepper direction but the motor goes only in the clockwise direction. It vibrates and struggles when it's trying to move in the counter clockwise direction."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "The smallest design possible for the gearbox in the current approach is very big and heavy and it's not possible to have two of them to make vertical and horizontal motion as it was in the reference design (it's manual and doesn't contain motors so the gearbox is small and light). I'd like to find another approach to perform motion in both coordinates."
+    },
+    {
+     "t": "li",
+     "html": "I'll work on making bluetooth connection to be controlled from laptop."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 file"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting files"
+    },
+    {
+     "t": "p",
+     "html": "3D printing files"
+    },
+    {
+     "t": "p",
+     "html": "Code File"
+    },
+    {
+     "t": "p",
+     "html": "Circuit File"
+    },
+    {
+     "t": "h",
+     "text": "THIS IS JUST A FOOTER"
+    }
+   ]
+  }
+ ]
+}

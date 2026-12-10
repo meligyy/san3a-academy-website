@@ -1,0 +1,1276 @@
+{
+ "slug": "nariman-nashaat-blooming-wall-mounted-tulip",
+ "name": "Nariman Nashaat",
+ "project": "Blooming Wall-Mounted Tulip",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Art & Kinetic Sculpture",
+ "type": "Kinetic Art & Installation",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-narimannashaat/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-narimannashaat",
+ "pages": [
+  {
+   "title": "Nariman Shehab",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-narimannashaat/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/cover.jpg",
+  "w": 1000,
+  "h": 1305
+ },
+ "videos": [
+  {
+   "yt": "n_lfZmhMrls"
+  },
+  {
+   "yt": "KCG7hh1WS_w"
+  },
+  {
+   "yt": "UbHiXc6DH8c"
+  }
+ ],
+ "words": 3100,
+ "thin": false,
+ "excerpt": "Inspiration Link : https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Inspiration Link : https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323"
+    },
+    {
+     "t": "p",
+     "html": "BLOOMING WALL MOUNTED ABLIQUE"
+    },
+    {
+     "t": "p",
+     "html": "I am inspired by the colors of the sunset throughout the day as the sun angles change and the shadows vary. This would difinetly contribute to the psychological factors in which you would feel pleased by the gradients of the following colors such as Red, Yellow, Green, Orange, Blue, and Violette. These colors will be my output colors using RGB LED strip to imitate the real sunset colors. Currently, I will connect LDR Sensor (Input Component) to control the RGB LED STRIP ( output component) in order to produce green, yellow, orange, red, Blue, and Violette colors in response to the intensity of the sunlight during daytime or the the light intensity in the room."
+    },
+    {
+     "t": "video",
+     "yt": "n_lfZmhMrls"
+    },
+    {
+     "t": "p",
+     "html": "Kinetic Mechanism Inspiration : https://www.youtube.com/watch?v=n_lfZmhMrls&amp;t=2s"
+    },
+    {
+     "t": "p",
+     "html": "KINETIC MECHANISM"
+    },
+    {
+     "t": "p",
+     "html": "I would like to make the blooming effect more realistic so i have added some kinetic mechanism using geers and push plungers which are 3d printed in order to move 4 arms in response to any movement infront of the wall ablique. This will be conducted using IR sensor input (input component) in order to feel any user which will pass infront of the ablique, and the servo Motor (output component) will rotate 70 degrees to push the plunger and move the fabric which will imitate the blooming mechanism."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "PART A"
+    },
+    {
+     "t": "p",
+     "html": "This image is illustrating the maint component responsible for the mechanism of moving the 4 arms of the blooming effect. It is composed of the following parts :"
+    },
+    {
+     "t": "p",
+     "html": "1) servo gear: to rotate in 70 degress and push the plunger"
+    },
+    {
+     "t": "p",
+     "html": "2) the plunger: it is moved by the servo gear and cause the rotation of the arms gears"
+    },
+    {
+     "t": "p",
+     "html": "3) The gear Holder: to fix the gears in its position and respond to the friction of the push plunger with gears"
+    },
+    {
+     "t": "p",
+     "html": "4) gears: have holes to fix wooden sticks in the left part, while in the right part it is attached to the head of the push plunger to respond to the rotation effect of the servo and by default the stick will move in the 70 degress to imitate the blooming effect."
+    },
+    {
+     "t": "p",
+     "html": "5) Servo holder: all of which are fixed in the servo holder which holds the components together and has openenings for each component and the mounting mechanism."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/01.webp",
+     "w": 547,
+     "h": 755
+    },
+    {
+     "t": "p",
+     "html": "The Gear and push plunger is ready made from <a href=\"https://www.instructables.com/Origami-Interactive-Kinetic-Art-parallel-Processin/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Origami-Interactive-Kinetic-Art-parallel-Processin/</a> to avoid any errors and make use of the previous experience, less waste of time and resources in the design process while the servo holder is made by me to fit to the components i have selected and the servo model is from grabcad <a href=\"https://grabcad.com/library/mg995_server-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/mg995_server-1</a>"
+    },
+    {
+     "t": "p",
+     "html": "Servo Holder"
+    },
+    {
+     "t": "p",
+     "html": "Servo Gear"
+    },
+    {
+     "t": "p",
+     "html": "Push Plunger"
+    },
+    {
+     "t": "p",
+     "html": "Main Gear Holder"
+    },
+    {
+     "t": "p",
+     "html": "4 Gears"
+    },
+    {
+     "t": "p",
+     "html": "PART B"
+    },
+    {
+     "t": "p",
+     "html": "This image is illustrating the main components responsible for the wall mounting object of the ablique it is composed as follows"
+    },
+    {
+     "t": "p",
+     "html": "1) Circuit Compenents box: to hold the arduino, bread board, hbridge, ir sensor, ldr sensor, and the whole jumpers"
+    },
+    {
+     "t": "p",
+     "html": "2) The hangers : the arms that will carry the blooming component"
+    },
+    {
+     "t": "p",
+     "html": "3) LED skirt : A gap behind the blooming component which will held the led strip"
+    },
+    {
+     "t": "p",
+     "html": "The sketches of the holder of the wall mounted ablique"
+    },
+    {
+     "t": "p",
+     "html": "The Assembly of the holder of the wall mounted ablique"
+    },
+    {
+     "t": "p",
+     "html": "Component box with opening for the IR Sensor and lDR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "Hangers arm"
+    },
+    {
+     "t": "p",
+     "html": "LED Skirt and Servo Holder"
+    },
+    {
+     "t": "p",
+     "html": "Revolvers to let the ablique lighting element rotates freely"
+    },
+    {
+     "t": "h",
+     "text": "ONE Final Integrated Assembly with materials :"
+    },
+    {
+     "t": "p",
+     "html": "FRONT"
+    },
+    {
+     "t": "p",
+     "html": "SIDE"
+    },
+    {
+     "t": "p",
+     "html": "BACK"
+    },
+    {
+     "t": "p",
+     "html": "REVOLVER AND SERVO HOLDER"
+    },
+    {
+     "t": "p",
+     "html": "Process of laser cutting :"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 1"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 1,2, and 3 in Laseworks"
+    },
+    {
+     "t": "p",
+     "html": "1) export the dxf sketches from fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "2) opened the file in laserworks"
+    },
+    {
+     "t": "p",
+     "html": "3) do the chaset 30cmx50cm (three) to arrange the sketches and fit the plywood"
+    },
+    {
+     "t": "p",
+     "html": "4) selected the layer to cut in black color and speed 10 with power 75 min and 75 max."
+    },
+    {
+     "t": "p",
+     "html": "5) download to send the file to printer"
+    },
+    {
+     "t": "p",
+     "html": "6) set the focus , adjust the origin and trackframe and run the file"
+    },
+    {
+     "t": "p",
+     "html": "sheet 2"
+    },
+    {
+     "t": "p",
+     "html": "sheet 3"
+    },
+    {
+     "t": "p",
+     "html": "Process of 3d printing in Cura:"
+    },
+    {
+     "t": "p",
+     "html": "1st Part"
+    },
+    {
+     "t": "p",
+     "html": "the holder body of the servo"
+    },
+    {
+     "t": "li",
+     "html": "layer height 0.3"
+    },
+    {
+     "t": "li",
+     "html": "added skirt and supports"
+    },
+    {
+     "t": "li",
+     "html": "infill 20%"
+    },
+    {
+     "t": "li",
+     "html": "temperature 215"
+    },
+    {
+     "t": "li",
+     "html": "speed 60"
+    },
+    {
+     "t": "li",
+     "html": "took 1hr 2 min (14g)"
+    },
+    {
+     "t": "p",
+     "html": "2nd Part"
+    },
+    {
+     "t": "p",
+     "html": "the holder body of the servo"
+    },
+    {
+     "t": "li",
+     "html": "layer height 0.2"
+    },
+    {
+     "t": "li",
+     "html": "added skirt and no supports"
+    },
+    {
+     "t": "li",
+     "html": "infill 20%"
+    },
+    {
+     "t": "li",
+     "html": "temperature 215"
+    },
+    {
+     "t": "li",
+     "html": "speed 60"
+    },
+    {
+     "t": "li",
+     "html": "took 40 min (5g)"
+    },
+    {
+     "t": "p",
+     "html": "3rd Part"
+    },
+    {
+     "t": "p",
+     "html": "The gears"
+    },
+    {
+     "t": "li",
+     "html": "layer height 0.1"
+    },
+    {
+     "t": "li",
+     "html": "no skirt and supports"
+    },
+    {
+     "t": "li",
+     "html": "infill 20%"
+    },
+    {
+     "t": "li",
+     "html": "temperature 215"
+    },
+    {
+     "t": "li",
+     "html": "speed 50"
+    },
+    {
+     "t": "li",
+     "html": "took 24min (1g)"
+    },
+    {
+     "t": "p",
+     "html": "Softwares:"
+    },
+    {
+     "t": "p",
+     "html": "TinkerCAD"
+    },
+    {
+     "t": "p",
+     "html": "360 Fusion"
+    },
+    {
+     "t": "p",
+     "html": "CURA"
+    },
+    {
+     "t": "p",
+     "html": "To get the actual sizes of the components"
+    },
+    {
+     "t": "p",
+     "html": "Tools:"
+    },
+    {
+     "t": "p",
+     "html": "PRUSAmk3 3d print (to print the servo holder part)"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut machine (to cut the plywood sheets)"
+    },
+    {
+     "t": "p",
+     "html": "Driller (to make extra holes when needed)"
+    },
+    {
+     "t": "p",
+     "html": "sanding machine (Some of the available plywoods were not the same thickness so i used sanding machine)"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "SLA Filament (Strengthful for the push plunger 3d printing)"
+    },
+    {
+     "t": "p",
+     "html": "wooden sheets 3mm 30x50cm"
+    },
+    {
+     "t": "p",
+     "html": "4mm nails for the rotational gears"
+    },
+    {
+     "t": "h",
+     "text": "Rotational Nuts"
+    },
+    {
+     "t": "p",
+     "html": "This type of nuts has allowed me to rotate the gears with no pressure"
+    },
+    {
+     "t": "h",
+     "text": "M3 Nails"
+    },
+    {
+     "t": "p",
+     "html": "the 3mm nails is used in all the project"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/02.webp",
+     "w": 370,
+     "h": 370
+    },
+    {
+     "t": "h",
+     "text": "flanges nuts"
+    },
+    {
+     "t": "p",
+     "html": "Flanges nuts are used in some parts of the project related to the gears of the servo to avoid gluing"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/03.webp",
+     "w": 800,
+     "h": 411
+    },
+    {
+     "t": "h",
+     "text": "Wiring Diagram"
+    },
+    {
+     "t": "p",
+     "html": "TinkerCad Circuits were used to illustrate the wiring diagram"
+    },
+    {
+     "t": "p",
+     "html": "1) Power supply 12v is connected to a regulator (+ve to 12v input in regulator) and (-ve to ground of the regulator)."
+    },
+    {
+     "t": "p",
+     "html": "2) The LDR sensor ( +ve, GND, SIGNAL A0) are connected to (5v output of the regulator, common ground, and A0 in arduino)"
+    },
+    {
+     "t": "p",
+     "html": "3) The IR sensor (VCC, GND, OUT) are connected to ( 5v output of the regulator, common ground, and pin 6 in arduino)"
+    },
+    {
+     "t": "p",
+     "html": "4) the servo (+ve, -ve, signal) are connected to (5v output of the regulator, common ground, and pin 5 in arduino)"
+    },
+    {
+     "t": "p",
+     "html": "5) LED STRIP 12V (R, G, B , vcc, GND) are connected to pin 9,10, and 11 in Arduino through H-Bridge , common ground and +ve 12 volts in regulator."
+    },
+    {
+     "t": "p",
+     "html": "Components :"
+    },
+    {
+     "t": "p",
+     "html": "Servo MG9550 which has metal gear and can hold up to 12kg"
+    },
+    {
+     "t": "p",
+     "html": "H bridge to connect the LED Strip and manage the voltage required for the LEDs'"
+    },
+    {
+     "t": "p",
+     "html": "IR sensor to feel the motion of any user passing in front of the ablique"
+    },
+    {
+     "t": "p",
+     "html": "LDR connected using the A0 PIN as it will read analog intensity of light which will vary by the daytime."
+    },
+    {
+     "t": "h",
+     "text": "Analog LED Strip"
+    },
+    {
+     "t": "p",
+     "html": "that has Red Green and Blue values, which will be manipulated."
+    },
+    {
+     "t": "h",
+     "text": "ARDUINO UNO"
+    },
+    {
+     "t": "p",
+     "html": "It acts as a controller for all the components and does not supply any power."
+    },
+    {
+     "t": "video",
+     "yt": "KCG7hh1WS_w"
+    },
+    {
+     "t": "h",
+     "text": "Power Management"
+    },
+    {
+     "t": "p",
+     "html": "1) the power source is 12v Adapter which is connected to the regulator as an input source of power."
+    },
+    {
+     "t": "p",
+     "html": "2) The regulator is grounded (Common ground) -mid pin of the regulator."
+    },
+    {
+     "t": "p",
+     "html": "3) the output pin of the regulator will have 5v which will be used to power up the Arduino by connecting it to VIN Pin (so it will not need to be connected to the laptop), the IR sensor, the LDR sensor, and the Servo."
+    },
+    {
+     "t": "h",
+     "text": "Voltage Regulator"
+    },
+    {
+     "t": "p",
+     "html": "to control the 12v input (optimum to power the LED strip) and transform 5v output to the rest of the elements (IR, LDR, and servo)"
+    },
+    {
+     "t": "h",
+     "text": "12V Power adapter"
+    },
+    {
+     "t": "p",
+     "html": "it is used to supply the components with power and mainly for the LED strip"
+    },
+    {
+     "t": "p",
+     "html": "And the arduino is connected to VIN (in arduino pins) 5v part of the regulator to power the arduino from the adapter"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#define ldr A0 //input LDR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "#define Rpin 9 // Red Pin in RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "#define Gpin 10 // Green Pin in RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "#define Bpin 11 // Blue Pin in RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "int Rvalue;"
+    },
+    {
+     "t": "p",
+     "html": "int Gvalue;"
+    },
+    {
+     "t": "p",
+     "html": "int Bvalue;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo_5;"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(6, INPUT); //IR SENSOR INPUT"
+    },
+    {
+     "t": "p",
+     "html": "servo_5.attach(5);// Control SERVO MOTOR"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "int x = analogRead(ldr);"
+    },
+    {
+     "t": "p",
+     "html": "x = map(x, 0, 1023, 0, 100);"
+    },
+    {
+     "t": "p",
+     "html": "if (x &lt;= 17) //if the light is less than 17%, turn purple"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 75);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 130);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"COLOR PURPLE \"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(150);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (x &gt; 17 &amp;&amp; x &lt;= 34) // if the light is between 17-34%, the blue color will shine"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"COLOR BLUE\"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (x &gt; 34 &amp;&amp; x &lt;= 50) //Green pin between 34-50%"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"COLOR GREEN\"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(150);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (x &gt; 50 &amp;&amp; x &lt;= 67) //light up yellow"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGBB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"COLOR YELLOW\"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(150);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (x &gt; 67 &amp;&amp; x &lt;= 84) //glow orange"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 165);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"COLOR ORANGE\"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(150);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (x &gt; 84) //glow red"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"ARDUINO LDR SENSOR RGB \");"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Rpin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Gpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(Bpin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"COLOR RED\"); Serial.println(x);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(6) == HIGH)"
+    },
+    {
+     "t": "p",
+     "html": "{ Serial.println(\"IR SENSOR \");"
+    },
+    {
+     "t": "p",
+     "html": "servo_5.write(60);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1500); // Wait for 1500 millisecond(s)"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "servo_5.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Description in text for each coding part :"
+    },
+    {
+     "t": "li",
+     "html": "defining the LDR sensor (ldr) that it is connected to A0 as an analogue input."
+    },
+    {
+     "t": "li",
+     "html": "defining the red pin (Rpin) in the RGB LED that it is connected to pin 9."
+    },
+    {
+     "t": "li",
+     "html": "defining the green pin (Gpin) in the RGB LED that it is connected to pin 10."
+    },
+    {
+     "t": "li",
+     "html": "defining the blue pin (Bpin) in the RGB LED that it is connected to pin 11."
+    },
+    {
+     "t": "li",
+     "html": "The three values of the red, green, and blue will use integers (int) with no decimals."
+    },
+    {
+     "t": "p",
+     "html": "in void setup"
+    },
+    {
+     "t": "li",
+     "html": "the serial begin is used for serial monitor to check any bugs and errors in readings."
+    },
+    {
+     "t": "li",
+     "html": "the IR Sensor is defined as 6 (since this is the number of its pin in arduino) and it is input components, it means that it will be used in digital read to write on the output pins of the DC motor."
+    },
+    {
+     "t": "li",
+     "html": "The digital pins of the servo motor, the output pins will be Pin 5 is controling the motor degree of rotation"
+    },
+    {
+     "t": "p",
+     "html": "in Void loop (Commands that will be repeated)"
+    },
+    {
+     "t": "li",
+     "html": "x is an integer value to store the readings of the ldr sensor (analog read) and it is analogue because we will recieve different number of light intensity values to lighten the RGB LED (Not Digital which means HIGH OR LOW , YES LIGHT IT OR NO DO NOT LIGHT IT)."
+    },
+    {
+     "t": "li",
+     "html": "the mapping here will scale the readings of the values produced from the ldr sensor from (0-1023) which is the default range of readings to ( 0-100)."
+    },
+    {
+     "t": "li",
+     "html": "The formula is as follows:"
+    },
+    {
+     "t": "p",
+     "html": "1) If the LDR readings (light intensity) are less than or equal to 17 then turn the purple color of the RGB LED so analog write on the red and green pins with values (75 and 130 respectively)."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "2) If the LDR readings (light intensity) are more than 17 and less than or equal to 34 then turn the blue color of the RGB LED so analog write on the blue pin with values ( 50 )."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "3) If the LDR readings (light intensity) are more than 34 and less than or equal to 50 then turn the green color of the RGB LED so analog write on the green pin with values ( 255 )."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "3) If the LDR readings (light intensity) are more than 50 and less than or equal to 67, then turn the yellow color of the RGB LED so analog values are written on the Red and Green pin with values ( 255 and 255 respictevly )."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "4) If the LDR readings (light intensity) are more than 67 and less than or equal to 84 then turn the orange color of the RGB LED so analog write on the Red and Green pin with values ( 255 and 165 respectively)."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "4) If the LDR readings (light intensity) are more than 84 then turn the red color of the RGB LED so analog write on the red pin with value ( 255 )."
+    },
+    {
+     "t": "li",
+     "html": "serial print that LDR had received the light intensity values correctly."
+    },
+    {
+     "t": "li",
+     "html": "serial print that the RGB led has produced the right values on each pin as the equation."
+    },
+    {
+     "t": "p",
+     "html": "The Values of RGB LED STRIP COLOR ranges are from this website : <a href=\"https://www.rapidtables.com/web/color/orange-color.html?fbclid=IwAR3jxbgYA9YUyjb4zYL-fhifhY7swLHIAEfvKkuc_nbJHVIQ9SDO2IlCK_w\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.rapidtables.com/web/color/orange-color.html?fbclid=IwAR3jxbgYA9YUyjb4zYL-fhifhY7swLHIAEfvKkuc_nbJHVIQ9SDO2IlCK_w</a>"
+    },
+    {
+     "t": "p",
+     "html": "4) To read the IR sensor readings on pin 6, i wrote digital read pin 6 and if it reads a movement (High) please move the SERVO on pin 5 to a DEGREE of 70"
+    },
+    {
+     "t": "p",
+     "html": "5) if the latter didn't happen, make the SERVO stop on pin 5 and make the SERVO rotate to zero degree."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "THE KINETIC MECHANISM 3D PRINTED"
+    },
+    {
+     "t": "p",
+     "html": "For 3D Printing :"
+    },
+    {
+     "t": "p",
+     "html": "I used Ultimakercura to prepare my files into gcode."
+    },
+    {
+     "t": "p",
+     "html": "In the body i used layer height 0.2 in the push plunger and the servo holder part while the gears and servo gear was 0.1 to obtain higher details and made the speed 50 instead of 60 and make supports. Finally I export my files then put them in the SD card. Then I used PRUSA i3 mk2 machine and PLA, and SLA (only for the push plunger) material."
+    },
+    {
+     "t": "p",
+     "html": "1- I put the SD card in the 3D printing machine (PRUSA) ."
+    },
+    {
+     "t": "p",
+     "html": "2- clean the bed."
+    },
+    {
+     "t": "p",
+     "html": "3-change the color to grey ("
+    },
+    {
+     "t": "p",
+     "html": "4- preheat."
+    },
+    {
+     "t": "p",
+     "html": "5-choose my file."
+    },
+    {
+     "t": "p",
+     "html": "The body tooks 2h54m - 45g (Some of the printed parts i have repeated because it was faulty in clearnce such as the servo gear which needs to be more detailed to get attached to the push plunger tooth firmly)."
+    },
+    {
+     "t": "p",
+     "html": "For Laser cutting:"
+    },
+    {
+     "t": "p",
+     "html": "I used laser works to open the dxf (saved from 360 fusion of the sketches)"
+    },
+    {
+     "t": "p",
+     "html": "the cut layer was set to 10 in speed and the power was 75 then i send it to the laser cut machine. It took 14 minutes and 33 seconds."
+    },
+    {
+     "t": "h",
+     "text": "THE LASER CUT AND ASSEMBLED HANGER"
+    },
+    {
+     "t": "p",
+     "html": "The servo is mounted infront of the led circle attached to the 3d printed servo holder"
+    },
+    {
+     "t": "p",
+     "html": "The LED is attached behind the servo in groove and held with zip tie around the circumference of the circle"
+    },
+    {
+     "t": "p",
+     "html": "The wiring of the sensors and the power supply adapter 12v"
+    },
+    {
+     "t": "p",
+     "html": "Integration:"
+    },
+    {
+     "t": "p",
+     "html": "1) I tried and tested the first input (ldr sensor) with the first output LED seperately to check that the LED is working."
+    },
+    {
+     "t": "p",
+     "html": "2) then i tried the servo and tested it with IR Sensor."
+    },
+    {
+     "t": "p",
+     "html": "3) both inputs and outputs of The project are integrated together and the LDR sensor is responding to the different intensities of the torch light. And the IR sensor is responding to any motion infront of the ablique which allows the servo to rotate in 70 degrees and cause the movement of the gears, then the gears moves the sticks attached to them and it causes the blooming effects of the fabric."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/04.webp",
+     "w": 800,
+     "h": 1199
+    },
+    {
+     "t": "p",
+     "html": "Green Color"
+    },
+    {
+     "t": "p",
+     "html": "Blue Color"
+    },
+    {
+     "t": "p",
+     "html": "Red Color"
+    },
+    {
+     "t": "p",
+     "html": "Viollette Color"
+    },
+    {
+     "t": "p",
+     "html": "Closed blooming effect (servo is zero degree)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/05.webp",
+     "w": 151,
+     "h": 243
+    },
+    {
+     "t": "p",
+     "html": "Open blooming effect (servo is 70 degrees)"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1) Amany has helped a lot. Firstly, in the coding part, I was intending to have both inputs from the microwave and IR sensor to make the blooming effect happen when someone passes in front of the ablique or just moves in the space within a range of 5 m because the IR sensor has a very limited distance to feel the motion, which might be less than one meter. I have developed a code for the latter; unfortunately, the code has worked but there was a confusion between both readings, so i reduced it to only IR since the microwave within crowds will not work well as suggested by Amany."
+    },
+    {
+     "t": "p",
+     "html": "2) Ibrahim Raafat has helped me a lot and suggested that I could connect the LDR in an analog state instead of digital to feel the different values of the light intensity."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1) The push plunger was stuck in the shaft although I have clearance in the design of 0.2m but it happens because the PLA is not accurate after cooling so it expands and when the servo rotates it breaks the Push plunger so I replaced it with SLA material to gain some strength and become accurate in details."
+    },
+    {
+     "t": "p",
+     "html": "2) I tried the code with RGB LED first before the LED Strip and the values of the RGB Ranges varied, so the analog indications are given in this chart <a href=\"https://www.rapidtables.com/web/color/orange-color.html?fbclid=IwAR3jxbgYA9YUyjb4zYL-fhifhY7swLHIAEfvKkuc_nbJHVIQ9SDO2IlCK_w\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.rapidtables.com/web/color/orange-color.html?fbclid=IwAR3jxbgYA9YUyjb4zYL-fhifhY7swLHIAEfvKkuc_nbJHVIQ9SDO2IlCK_w</a>"
+    },
+    {
+     "t": "p",
+     "html": "3) The gears does not rotate as it cannot hold the weight of the sticks so it stop and causes higher friction to the push plunger which prevent its movement so i had to lessen its length to the half in order to reduce its weight, prevents it from being broken and increase its strength and reduce the degree of the servo rotation from 90/180 to 70/60 which are optimum and it works well by then."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nariman-nashaat-blooming-wall-mounted-tulip/06.webp",
+     "w": 800,
+     "h": 707
+    },
+    {
+     "t": "p",
+     "html": "The broken PLA push plunger"
+    },
+    {
+     "t": "p",
+     "html": "The forces are distributed well when the length of the sticks are 10 cm and the degree of the rotation of the servo is set to 70 degrees."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will add decorative finishing (gold and shiny ) painting and make many of the blooming effect in layers such as the example shown in the video."
+    },
+    {
+     "t": "p",
+     "html": "I will make it controllable using a Bluetooth module controller (graphical remote control application)."
+    },
+    {
+     "t": "video",
+     "yt": "UbHiXc6DH8c"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code.ino"
+    },
+    {
+     "t": "p",
+     "html": "Servo Holder.stl"
+    },
+    {
+     "t": "p",
+     "html": "MG955 Servo (GrabCad).stl"
+    },
+    {
+     "t": "p",
+     "html": "Mounted Object Holder.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Mounted Object Laserworks.rld"
+    },
+    {
+     "t": "p",
+     "html": "Mounted Object Laserworks.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Servo Holder.f3d"
+    },
+    {
+     "t": "p",
+     "html": "gear 1 and 2 .gcode"
+    },
+    {
+     "t": "p",
+     "html": "Servo gear.gcode"
+    },
+    {
+     "t": "p",
+     "html": "push plunger.gcode"
+    },
+    {
+     "t": "p",
+     "html": "gear holder.gcode"
+    },
+    {
+     "t": "p",
+     "html": "servo holder.gcode"
+    },
+    {
+     "t": "p",
+     "html": "gear 3 and 4"
+    },
+    {
+     "t": "p",
+     "html": "Light element (Extra)"
+    },
+    {
+     "t": "p",
+     "html": "The whole elements.gcode"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at nariman.nashaat.gamil@gmail.com"
+    }
+   ]
+  }
+ ]
+}

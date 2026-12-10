@@ -1,0 +1,512 @@
+{
+ "slug": "khadija-radwan-replika",
+ "name": "Khadija Radwan",
+ "project": "Replika",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-khadijaradwan",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-khadijaradwan/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/khadija-radwan-replika/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 2133,
+ "thin": false,
+ "excerpt": "As an aunt to four kids, I've noticed how phones grab their attention more than anything else during family gatherings. To combat this, I came up with the idea of creating an interactive board game…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As an aunt to four kids, I've noticed how phones grab their attention more than anything else during family gatherings. To combat this, I came up with the idea of creating an interactive board game that will engage and bond my three nephews and niece. The game is designed to be played on a central board with each family member occupying one corner. The objective is to repeat a sequence of colors created by one of the family members by quickly pressing buttons on the board. The game is rotated between family members, with each person taking turns to create a specific sequence for others to repeat."
+    },
+    {
+     "t": "p",
+     "html": "Mirroring is a powerful technique used in psychology to create a deep connection between people. By engaging in the game and repeating each other's sequences, family members will naturally mirror each other's movements, creating a deeper connection and strengthening their bonds. The game is enhanced with buzzer sounds and LED lights, making it more interactive and entertaining. This game offers a unique opportunity for families to bond over a shared experience, working together to overcome challenges and create lasting memories."
+    },
+    {
+     "t": "p",
+     "html": "Link to similar projects:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://duino4projects.com/simon-says-box/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://duino4projects.com/simon-says-box/</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=MDbnw7U_0-Q\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=MDbnw7U_0-Q</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "How this project was made?"
+    },
+    {
+     "t": "p",
+     "html": "Software programs:"
+    },
+    {
+     "t": "li",
+     "html": "ThinkerCad to build and simulate the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE for coding."
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360 to design the shape and export DXF for laser cut."
+    },
+    {
+     "t": "li",
+     "html": "LaserWorks to make the DXF file readable for the laser cut machine and set cutting parameters."
+    },
+    {
+     "t": "img",
+     "src": "/journals/khadija-radwan-replika/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "Electric Components: to build the actual circuit designed on ThinkerCad."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno Board."
+    },
+    {
+     "t": "li",
+     "html": "9-Volt Adapter."
+    },
+    {
+     "t": "li",
+     "html": "LEDs in three different colours."
+    },
+    {
+     "t": "li",
+     "html": "7-Segment Display (nice-to-have-feature)."
+    },
+    {
+     "t": "li",
+     "html": "SD Card Module (nice-to-have-feature)."
+    },
+    {
+     "t": "li",
+     "html": "12 Push Buttons."
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen."
+    },
+    {
+     "t": "p",
+     "html": "Materials, Tools and Machines used:"
+    },
+    {
+     "t": "p",
+     "html": "Three MM Plywood to build the shape."
+    },
+    {
+     "t": "p",
+     "html": "BRM Laser Machine to implement the design."
+    },
+    {
+     "t": "p",
+     "html": "Acrylic rings around the push buttons."
+    },
+    {
+     "t": "p",
+     "html": "Screws, nuts and tools to assemble the parts together."
+    },
+    {
+     "t": "p",
+     "html": "How did I used the software to design the project?"
+    },
+    {
+     "t": "li",
+     "html": "I started by creating a separate component for each part of the design. This allowed me to easily make adjustments on each component and to keep track of when a design feature was added, making the overall design more organized."
+    },
+    {
+     "t": "li",
+     "html": "To create a fully defined sketch on Fusion 360, I had to add dimensions and constraints to all elements in the sketch."
+    },
+    {
+     "t": "li",
+     "html": "To ensure precision and avoid errors in dimension, I began by constructing the base and four sides of the box, and then projected the top shell onto the top of the four sides for a seamless fit."
+    },
+    {
+     "t": "li",
+     "html": "It was time to turn my 2D sketches into 3D models, so I extruded each part into a solid shape with a thickness of three millimeters."
+    },
+    {
+     "t": "li",
+     "html": "Using the \"joint\" command in the assembly menu proved to be highly beneficial as it allowed me to visualize how the design would be assembled prior to cutting the sheet material. First selection will be the part that moves to the second selected part."
+    },
+    {
+     "t": "li",
+     "html": "To incorporate the electronic components into my design, I began by importing the specific components into the file and positioning them exactly where they would be placed in the final product."
+    },
+    {
+     "t": "li",
+     "html": "From there, I projected the curves of the holes needed for the components and extruded them to accommodate screws or allow space for wires, ensuring a seamless integration of electronics into the final product."
+    },
+    {
+     "t": "li",
+     "html": "After confirming that the parts fit together and that I had a clear plan for mounting each component, my next step was to prepare files for the laser cutting machine. I saved each sketch as a separate DXF file and then imported them into Laserworks to begin the cutting process and assembly of the final product."
+    },
+    {
+     "t": "p",
+     "html": "creating a fully defined sketch for each part on a separate component (2D)"
+    },
+    {
+     "t": "p",
+     "html": "extruding parts and joining them together (3D)"
+    },
+    {
+     "t": "p",
+     "html": "mounting components and finalizing design"
+    },
+    {
+     "t": "p",
+     "html": "laser-cut files on Laserworks software"
+    },
+    {
+     "t": "p",
+     "html": "laser power and speed used to cut wood and acrylic"
+    },
+    {
+     "t": "p",
+     "html": "The first step was cutting the base part."
+    },
+    {
+     "t": "p",
+     "html": "Then I added the right side to check the clearance."
+    },
+    {
+     "t": "p",
+     "html": "To ensure a nice fit, I assembled the sides together without attaching the screws"
+    },
+    {
+     "t": "p",
+     "html": "Once all parts were assembled together, I proceeded to mount the electronics onto the wooden model."
+    },
+    {
+     "t": "p",
+     "html": "The holes on the panel did not perfectly match the AC socket and the USB cable, so I had to make some adjustments."
+    },
+    {
+     "t": "p",
+     "html": "I had to measure the holes again with a caliper before increasing their size."
+    },
+    {
+     "t": "p",
+     "html": "To ensure accuracy, I used a cardboard as a reference point to position the piece in the exact same place it was in when I made the first cut, before cutting it again."
+    },
+    {
+     "t": "p",
+     "html": "I wired the USB cable to ensure that the measurements were correct, and it came out like a perfect fit."
+    },
+    {
+     "t": "p",
+     "html": "After confirming the fit with the USB cable, I proceeded to attach the screws and assemble the remaining parts."
+    },
+    {
+     "t": "p",
+     "html": "I conducted a few tests using cardboard to design a frame that could be used to mount the breadboard onto the base."
+    },
+    {
+     "t": "p",
+     "html": "Once completed, the wood frame provided excellent stability to the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "The fully assembled parts were put together, including the top piece. At this point, I was ready to attach each component to the top panel."
+    },
+    {
+     "t": "p",
+     "html": "Since I could only find red push buttons at the store, I had to add colorful rings to differentiate each button and give them a specific label according to their color, as the game required multiple colors."
+    },
+    {
+     "t": "p",
+     "html": "After adding colorful rings to differentiate each button and give them a specific label, I proceeded to attach LEDs that matched their respective colors."
+    },
+    {
+     "t": "p",
+     "html": "Before closing the shape with the top shell, I attached the screen and completed the wiring."
+    },
+    {
+     "t": "img",
+     "src": "/journals/khadija-radwan-replika/02.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "After completing the assembly and wiring of all the components, I ended up with a fully functional game ready for a challenge!"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "The electronic circuit is designed with an Arduino Uno board as the main controller, powered by a 9-volt adapter. The circuit consists of input components, including 6 push buttons (connected to pins 2, 3, 4, 5, 6, and 7), and output components, including 6 LEDs in three different colors (green, blue, and red) (connected to pins 8, 9, 10, 11, 12, and 13), and a buzzer (connected to pin 1) for providing feedback. The circuit is constructed on a breadboard using jumpers to connect the different components. An LCD screen is also integrated with the circuit and controlled by the LiquidCrystal_I2C library to display the color of the LED that is currently lit."
+    },
+    {
+     "t": "li",
+     "html": "The input components of the circuit are the 6 push buttons, which are used to create specific sequences of colors for other users to repeat. The output components of the circuit are the 6 LEDs and buzzer, which provide feedback and signals to the players. The game is programmed using the Arduino Integrated Development Environment (IDE), which provides a platform for writing, compiling, and uploading code to the Arduino board."
+    },
+    {
+     "t": "img",
+     "src": "/journals/khadija-radwan-replika/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "List of the components used to build the game:"
+    },
+    {
+     "t": "li",
+     "html": "Jumpers."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno Board."
+    },
+    {
+     "t": "li",
+     "html": "9-Volt Adapter."
+    },
+    {
+     "t": "li",
+     "html": "LEDs in three different colours."
+    },
+    {
+     "t": "li",
+     "html": "7-Segment Display (nice-to-have-feature)."
+    },
+    {
+     "t": "li",
+     "html": "SD Card Module (nice-to-have-feature)."
+    },
+    {
+     "t": "li",
+     "html": "12 Push Buttons."
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen."
+    },
+    {
+     "t": "li",
+     "html": "Based on the components used in the project, the suitable power source is a 9-volt adapter, which is used to power the Arduino Uno board. This power source provides a stable and reliable voltage for the electronic components to function properly."
+    },
+    {
+     "t": "li",
+     "html": "To select the suitable power source, the voltage requirements of each component were considered. The Arduino Uno board requires a power supply of 6-20 volts, and a 9-volt adapter was chosen to provide the necessary voltage for the board. The LEDs and push buttons also require a voltage of around 5 volts, which is provided by the Arduino board."
+    },
+    {
+     "t": "li",
+     "html": "In addition, various software and tools were used in the project, including the Arduino Integrated Development Environment (IDE) for programming the game code, the LiquidCrystal_I2C library for controlling the LCD screen, and jumper wires for connecting the different components on the breadboard. The breadboard was also used to construct the circuit and provide a platform for prototyping and testing the project."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This code is for controlling six push buttons and six LEDs using an Arduino board. The code also controls a buzzer and an LCD display."
+    },
+    {
+     "t": "p",
+     "html": "The first few lines of the code include two libraries: the Wire.h library for I2C communication protocol and the LiquidCrystal_I2C library for controlling an LCD display via I2C."
+    },
+    {
+     "t": "p",
+     "html": "The next section of the code defines variables for the pins that the LEDs and push buttons are connected to. These variables are used later in the code to set the pins as inputs or outputs and to read or write to them."
+    },
+    {
+     "t": "p",
+     "html": "The next section of the code defines the pin for the buzzer and creates an instance of the LiquidCrystal_I2C library. In the setup function, the pins are initialized as inputs or outputs using the pinMode function, and the LCD display is started and cleared."
+    },
+    {
+     "t": "p",
+     "html": "This line creates an instance of the LiquidCrystal_I2C library with the I2C address of the LCD display, and the number of columns and rows."
+    },
+    {
+     "t": "p",
+     "html": "In the loop function, the code checks for button presses using the digitalRead function. If a button is pressed, the corresponding LED is turned on, the LCD display is updated with the name of the LED, and a tone is played on the buzzer. The tone function generates a square wave at a given frequency, and the noTone function turns off the tone. The delay function is used to pause the program for a specified amount of time."
+    },
+    {
+     "t": "p",
+     "html": "After checking for button presses, the code turns off all LEDs using the digitalWrite function."
+    },
+    {
+     "t": "p",
+     "html": "The code will loop indefinitely, checking for button presses and turning on the corresponding LED until the power is turned off or the program is reset."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Steps of the integration:"
+    },
+    {
+     "t": "li",
+     "html": "To integrate the project's modules, I had to connect the hardware components, uploaded the code to the microcontroller, and ensured that the code is functioning as expected."
+    },
+    {
+     "t": "li",
+     "html": "In this project, the modules are the LED lights, push buttons, buzzer, and LCD display. To connect the components, I had to follow the pin configuration mentioned in the code. I had to connect the LED lights to their corresponding pins, the push buttons to their corresponding pins with pull-up resistors, the buzzer to the analog pin, and the LCD display using the I2C protocol."
+    },
+    {
+     "t": "li",
+     "html": "Once the hardware connections are made, I uploaded the code to the microcontroller using the Arduino IDE. After the code is uploaded, the microcontroller should start functioning, and I was able to see the LED lights, buzzer, and LCD display working."
+    },
+    {
+     "t": "p",
+     "html": "This video demonstrates the project's functionality, showcasing how the push buttons control the LED lights, buzzer, and LCD display. It also shows how all the LED lights turn off when all push buttons are released."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "@Mokhtar you have a unique set of qualities that are rarely found in one person. You are a tech geek, have an exceptional sarcastic sense of humor, and are a tea addict. Without your help, I wouldn't have been able to submit my final project and overcome the challenges I faced in wiring and programming the components. Thank you for opening my eyes to endless resources to find missing information, and what's even more inspiring is that you motivated me to dream again and keep fighting. I wish you nothing but the best in your career, and I am confident that we will collaborate on more projects in the future."
+    },
+    {
+     "t": "p",
+     "html": "@Menna thank you for always bringing a good mood to the session and for your constructive feedback, encouragements, and deep knowledge. I think you are a super talented instructor, and this career is exactly where you are meant to be."
+    },
+    {
+     "t": "p",
+     "html": "@Abdalrahman thanks for always being helpful and available to answer any questions on Slack. I appreciate your support in my final project, and without your advice, I would not have been able to acquire the missing components for my project."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Getting the correct clearance for the electronic components was a significant challenge, and I had to re-cut several parts using the cardboard reference to avoid replacing them."
+    },
+    {
+     "t": "p",
+     "html": "Despite this, I was able to increase the holes in the existing parts and successfully overcome the challenge."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "To enhance the functionality of my project, I will add some nice-to-have features, including a 7-segment display and an SD card module."
+    },
+    {
+     "t": "li",
+     "html": "Additionally, I will work on improving the overall design of the project to make it more user-friendly."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Code for Testing PB"
+    },
+    {
+     "t": "p",
+     "html": "Final Project Code"
+    },
+    {
+     "t": "p",
+     "html": "Design File on Fusion"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [khadija.radwan@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

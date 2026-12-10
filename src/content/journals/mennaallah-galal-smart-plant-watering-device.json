@@ -1,0 +1,638 @@
+{
+ "slug": "mennaallah-galal-smart-plant-watering-device",
+ "name": "Mennaallah Galal",
+ "project": "Smart Plant Watering Device",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Garden & Plants",
+ "type": "Smart Planter",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal",
+ "pages": [
+  {
+   "title": "Menna Galal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-3-journal"
+  },
+  {
+   "title": "Week #5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-6-journal"
+  },
+  {
+   "title": "Week #7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-7-journal"
+  },
+  {
+   "title": "Week #8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mennaallahgalal/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mennaallah-galal-smart-plant-watering-device/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [],
+ "words": 1076,
+ "thin": false,
+ "excerpt": "",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "My project idea is about helping the user (plant geek mainly:\") to leave his plant safely while my device watering it rationally with the help of a moisture sensor when it reads the moisture percentage is below a certain level the water pump will start watering automatically from a water source (bottle) inside the device body."
+    },
+    {
+     "t": "li",
+     "html": "The device enclosure is inspired by an animated character called BAYMAX which in the movie is a healthcare companion so, I made the same idea but as a plant companion."
+    },
+    {
+     "t": "li",
+     "html": "The idea itself is inspired by my own interests as a plant lover and my need to leave my plants at home without how to water it hustle."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The Smart Device Consists Of 6 Main Parts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennaallah-galal-smart-plant-watering-device/01.webp",
+     "w": 800,
+     "h": 437
+    },
+    {
+     "t": "p",
+     "html": "The Cover"
+    },
+    {
+     "t": "li",
+     "html": "with a circular hole projected with the bottle inside the box to be able to refill it easily."
+    },
+    {
+     "t": "li",
+     "html": "and projected groves from the left and right sides to fit the tabs of T-slots."
+    },
+    {
+     "t": "li",
+     "html": "The first side of the box with a rectangular hole for the moisture sensor to be hung from it and a square one for the ON\\OFF switch."
+    },
+    {
+     "t": "h",
+     "text": "Base Dimensions"
+    },
+    {
+     "t": "h",
+     "text": "projected holes for the:"
+    },
+    {
+     "t": "li",
+     "html": "bottle box."
+    },
+    {
+     "t": "li",
+     "html": "ARDUINO."
+    },
+    {
+     "t": "li",
+     "html": "Relay."
+    },
+    {
+     "t": "li",
+     "html": "the sides slots."
+    },
+    {
+     "t": "li",
+     "html": "the second side is the same as the first one but without any holes."
+    },
+    {
+     "t": "li",
+     "html": "For the BAYMAX front face, i downloaded a normal image of him ➡️ transformed it on INKSCAPE program into lines (SVG) ➡️ inserted it on FUSION 360."
+    },
+    {
+     "t": "li",
+     "html": "Then on LASER WORKS I copied his features to be cut with the whole face."
+    },
+    {
+     "t": "li",
+     "html": "The length of the face is 42cm."
+    },
+    {
+     "t": "p",
+     "html": "Front face lines on FUSION"
+    },
+    {
+     "t": "p",
+     "html": "Fully defined lollypop"
+    },
+    {
+     "t": "p",
+     "html": "Extruded"
+    },
+    {
+     "t": "p",
+     "html": "Fitting the character size on the Box size."
+    },
+    {
+     "t": "p",
+     "html": "Features on LASER WORKS"
+    },
+    {
+     "t": "li",
+     "html": "I copied ➡️ paste new the front side ➡️ extruded it again with ARDUINO holes projections."
+    },
+    {
+     "t": "h",
+     "text": "And 2 subparts groups"
+    },
+    {
+     "t": "p",
+     "html": "1) Water Bottle frame (to limit its movement)"
+    },
+    {
+     "t": "p",
+     "html": "Final extruded version of the frame."
+    },
+    {
+     "t": "p",
+     "html": "2) ARDUINO Cover"
+    },
+    {
+     "t": "p",
+     "html": "The wall behind the ARDUINO"
+    },
+    {
+     "t": "p",
+     "html": "The Top part"
+    },
+    {
+     "t": "p",
+     "html": "(the roof)"
+    },
+    {
+     "t": "p",
+     "html": "The final extruded enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Mounting Components Inside the Device and the final integrated parts"
+    },
+    {
+     "t": "p",
+     "html": "Pushbutton and LCD mounting"
+    },
+    {
+     "t": "p",
+     "html": "ARDUINO holes projection"
+    },
+    {
+     "t": "p",
+     "html": "ARDUINO, Relay and Breadboard mounting"
+    },
+    {
+     "t": "p",
+     "html": "ON\\OFF switch mounting"
+    },
+    {
+     "t": "p",
+     "html": "Programs used through this journey"
+    },
+    {
+     "t": "p",
+     "html": "To transfer any image into SVG and lines that FUSION can read and accept."
+    },
+    {
+     "t": "p",
+     "html": "To draw my designs in 2D shapes."
+    },
+    {
+     "t": "p",
+     "html": "The fabrication Process went through 2 Stages"
+    },
+    {
+     "t": "p",
+     "html": "1) File Preparation"
+    },
+    {
+     "t": "p",
+     "html": "1) Transforming each part of the design separately into DXF format using the DXF extension."
+    },
+    {
+     "t": "p",
+     "html": "2) Imported it into RD WORKS"
+    },
+    {
+     "t": "p",
+     "html": "3) Parameters Editing"
+    },
+    {
+     "t": "p",
+     "html": "Cut"
+    },
+    {
+     "t": "p",
+     "html": "Speed cut"
+    },
+    {
+     "t": "p",
+     "html": "Scan"
+    },
+    {
+     "t": "p",
+     "html": "2) Fabrication on laser cut machine"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennaallah-galal-smart-plant-watering-device/02.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Input components:"
+    },
+    {
+     "t": "li",
+     "html": "ON\\OFF switch {to control the circuit electricity}"
+    },
+    {
+     "t": "li",
+     "html": "Pushbutton {when pressing a funny message will appear on LCD}"
+    },
+    {
+     "t": "li",
+     "html": "Moisture sensor.{ indicate the plant moisture level}"
+    },
+    {
+     "t": "p",
+     "html": "Action components"
+    },
+    {
+     "t": "li",
+     "html": "LCD {as an output for the switch and button press}"
+    },
+    {
+     "t": "li",
+     "html": "Water pump{ after the sensor reads the pump will start working}."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennaallah-galal-smart-plant-watering-device/03.webp",
+     "w": 800,
+     "h": 692
+    },
+    {
+     "t": "li",
+     "html": "First I started the wiring of the moisture sensor"
+    },
+    {
+     "t": "p",
+     "html": "VCC ➡️ 5v (ARDUINO)"
+    },
+    {
+     "t": "p",
+     "html": "GND ➡️ GND (ARDUINO)"
+    },
+    {
+     "t": "p",
+     "html": "AO ➡️ A1"
+    },
+    {
+     "t": "li",
+     "html": "Second step wa connecting the water pump"
+    },
+    {
+     "t": "p",
+     "html": "-ve of pump ➡️-ve of power supply (9V)"
+    },
+    {
+     "t": "p",
+     "html": "+ve of pump ➡️NO of relay"
+    },
+    {
+     "t": "p",
+     "html": "we need relay here to control any voltage shortage between the Arduino and the pump"
+    },
+    {
+     "t": "p",
+     "html": "the input side of the relay is connected with:"
+    },
+    {
+     "t": "p",
+     "html": "IN➡️~6"
+    },
+    {
+     "t": "p",
+     "html": "GND➡️ARDUINO GND"
+    },
+    {
+     "t": "p",
+     "html": "VIN➡️+VE ARDUINO"
+    },
+    {
+     "t": "li",
+     "html": "the step before integrating all components together was testing the ON\\OFF switch, LCD &amp; Pushbutton in the circuit"
+    },
+    {
+     "t": "p",
+     "html": "on\\off switch: one leg ➡️ +ve rail &amp; second one ➡️ arduino pin"
+    },
+    {
+     "t": "p",
+     "html": "push button: one leg ➡️ -ve rail and the other ➡️ arduino"
+    },
+    {
+     "t": "p",
+     "html": "LCD: GND➡️-VE rail, VCC ➡️+ve rail, SDA➡️A4, SDL➡️A5"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Diagram"
+    },
+    {
+     "t": "p",
+     "html": "Final wiring and power supply:"
+    },
+    {
+     "t": "p",
+     "html": "1) VIN (Arduino)➡️ +ve rail (breadboard)"
+    },
+    {
+     "t": "p",
+     "html": "GND➡️-ve rail (breadboard)"
+    },
+    {
+     "t": "p",
+     "html": "so, now one rail is -ve and the other will be supplied with 9v source and the VIN pin is on it"
+    },
+    {
+     "t": "p",
+     "html": "2) pushbutton:"
+    },
+    {
+     "t": "p",
+     "html": "one leg ➡️-ve rail"
+    },
+    {
+     "t": "p",
+     "html": "second leg➡️~8 (ARDUINO)"
+    },
+    {
+     "t": "p",
+     "html": "3) LCD:"
+    },
+    {
+     "t": "p",
+     "html": "GND➡️-ve rail"
+    },
+    {
+     "t": "p",
+     "html": "VCC➡️+ve rail"
+    },
+    {
+     "t": "p",
+     "html": "SDA➡️A4"
+    },
+    {
+     "t": "p",
+     "html": "SDL➡️A5"
+    },
+    {
+     "t": "p",
+     "html": "4) ON\\OFF switch:"
+    },
+    {
+     "t": "p",
+     "html": "one leg➡️+ve rosetta"
+    },
+    {
+     "t": "p",
+     "html": "second leg➡️+ve rail"
+    },
+    {
+     "t": "p",
+     "html": "it is controlling the electricity of the whole circuit now"
+    },
+    {
+     "t": "p",
+     "html": "5) Relay:"
+    },
+    {
+     "t": "p",
+     "html": "NO➡️-ve side of pump"
+    },
+    {
+     "t": "p",
+     "html": "Co➡️-ve rail"
+    },
+    {
+     "t": "p",
+     "html": "IN➡️~2"
+    },
+    {
+     "t": "p",
+     "html": "GND➡️GND (breadboard)"
+    },
+    {
+     "t": "p",
+     "html": "VIN➡️+ve rail"
+    },
+    {
+     "t": "p",
+     "html": "6) Regulator: {to regulate voltage from the power supply (9v) to water pump (5v)}"
+    },
+    {
+     "t": "p",
+     "html": "9v rail➡️9v leg on regulator"
+    },
+    {
+     "t": "p",
+     "html": "GND(middle leg)➡️GND rail"
+    },
+    {
+     "t": "p",
+     "html": "5v leg➡️+ve side of water pump"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "What should happen in detail?"
+    },
+    {
+     "t": "li",
+     "html": "when pressing the on\\off switch the device will turn on.(doesn`t need coding)"
+    },
+    {
+     "t": "li",
+     "html": "once the device is on a welcoming message will appear on the LCD saying \"HI, I am your plant companion\", and because it's a long sentence I distributed it into 2 sentences with 2 coding lines in 3,0 &amp; in 0,1. also i wanted it to appear only one time at the start and to not be repeated so i wrote it in the void setup."
+    },
+    {
+     "t": "li",
+     "html": "also I identified the pinMode of the pump in it so it will be read once as an OUTPUT."
+    },
+    {
+     "t": "li",
+     "html": "in addition to the recent point i wrote the LCD backlight code in the void setup to light."
+    },
+    {
+     "t": "li",
+     "html": "inside the void loop I wrote all the code lines i wanted to repeat which are :"
+    },
+    {
+     "t": "p",
+     "html": "the moisture percentage indicated by the sensor and the pushbutton state"
+    },
+    {
+     "t": "p",
+     "html": "The Conditions Needed"
+    },
+    {
+     "t": "p",
+     "html": "1- when the moisture sensor read percentage less than 50% the pump will start watering automatically."
+    },
+    {
+     "t": "p",
+     "html": "2- when the pushbutton pressed anytime a funny message will appear on LCD for the user."
+    },
+    {
+     "t": "li",
+     "html": "that1s why i used 2 if conditions to make 2 orders applicable."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "integrating front face components"
+    },
+    {
+     "t": "p",
+     "html": "link the base and sides together"
+    },
+    {
+     "t": "p",
+     "html": "Mounting base components with screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "Mounting switch and dc jack holes"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennaallah-galal-smart-plant-watering-device/04.webp",
+     "w": 800,
+     "h": 1068
+    },
+    {
+     "t": "p",
+     "html": "make sure that ARDUINO holes size fit"
+    },
+    {
+     "t": "p",
+     "html": "whole circle wiring"
+    },
+    {
+     "t": "p",
+     "html": "cover"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennaallah-galal-smart-plant-watering-device/05.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "DEMO"
+    },
+    {
+     "t": "h",
+     "text": "- i think next time i will takecare of the spaces and dimensions more and maybe think about a new mechanism to make the water source bigger without making the device body itself bigger or make it a movable like hanged device and it takes its water supply from another place."
+    },
+    {
+     "t": "p",
+     "html": "- also i can add a nice to have feature which is controlling the device by my mobile."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Starting without making a prototype to imagine which design do i really need wasn`t a good idea, after that, i tried to make a small prototype just to imagine some connections."
+    },
+    {
+     "t": "li",
+     "html": "made my first design without any T-Slots just tabs and normal slots took a bit of time to redraw it again"
+    },
+    {
+     "t": "li",
+     "html": "if someone want to do the same project i think the most important thing is taking time to draw and thinking of what they want to put and where as i forgot some components holes and made it after that with a driller and it wasn`t an easy way."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Final Project F3D"
+    },
+    {
+     "t": "p",
+     "html": "final project DXF drive"
+    },
+    {
+     "t": "p",
+     "html": "Final project ino."
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [mennagalal.sc@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

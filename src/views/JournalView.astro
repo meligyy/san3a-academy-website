@@ -1,0 +1,263 @@
+---
+// One Maker Journal (owner, 2026-12): a graduate's final-project journal rebuilt from their public Google Site,
+// in their own words (English, as they wrote it), with a selection of their photos and a link to the full
+// journal and its weekly pages. Section names come from the journal template, in the page language.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { url, lp } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { seo } from '../lib/seo.js';
+import { journals, roundLabel, label, partTitle } from '../lib/journals.js';
+
+interface Props { lang: 'en' | 'ar'; j: any }
+const { lang, j } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const T = ar
+  ? {
+      kicker: 'Maker Journal', journals: 'يوميات الميكرز', by: 'بقلم', fp: 'مشروع تخرج في دبلومة الميكر', untitled: 'مشروع التخرج',
+      demo: 'شوف فيديو المشروع', full: 'الـMaker Journal كامل على Google Sites', toc: 'في اليومية دي', video: 'شغّل الفيديو',
+      videoDrive: 'شوف الفيديو على Google Drive', note: (n) => `دي مختارات من يومية ${n} بكلام صاحب المشروع نفسه. اليومية كاملة، بكل الصور واليوميات الأسبوعية، موجودة على Google Sites.`,
+      more: 'باقي صفحات اليومية', related: 'يوميات تانية من نفس المجال', all: 'كل يوميات الميكرز', prev: 'اليومية اللي قبلها', next: 'اليومية اللي بعدها',
+      ctaK: 'دبلومة الميكر', ctaT: 'عايز تبني مشروعك؟', ctaP: 'المشروع ده اتبنى في دبلومة الميكر: من الفكرة لنموذج شغّال في ١١ أسبوع.', ctaB: 'اعرف عن دبلومة الميكر',
+      photo: (p) => `صورة من يومية ${j.name}: ${p}`,
+    }
+  : {
+      kicker: 'Maker Journal', journals: 'Maker Journals', by: 'By', fp: 'Maker Diploma final project', untitled: 'Final project',
+      demo: 'Watch the demo', full: 'Full Maker Journal on Google Sites', toc: 'In this journal', video: 'Play the video',
+      videoDrive: 'Watch the video on Google Drive', note: (n) => `A selection from ${n}’s journal, in the maker’s own words. The full journal, with every photo and the weekly journals, is on Google Sites.`,
+      more: 'More pages from this journal', related: 'More journals on this theme', all: 'All Maker Journals', prev: 'Previous journal', next: 'Next journal',
+      ctaK: 'Maker Diploma', ctaT: 'Want to build your own?', ctaP: 'This project was built in the Maker Diploma: from an idea to a working prototype in 11 weeks.', ctaB: 'About the Maker Diploma',
+      photo: (p) => `Photo from ${j.name}’s journal: ${p}`,
+    };
+const title = j.project || T.untitled;
+const round = roundLabel(j.round, lang);
+const tags = [j.theme, j.type, j.tech].filter(Boolean).map((x) => label(x, lang));
+// consecutive list items make one list
+const groups = (blocks) => {
+  const out = [];
+  for (const b of blocks) {
+    const last = out[out.length - 1];
+    if (b.t === 'li') { if (last && last.t === 'ul') last.items.push(b); else out.push({ t: 'ul', items: [b] }); } else out.push(b);
+  }
+  return out;
+};
+// a paragraph written in Arabic reads right to left inside the English journal
+const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
+const yt = j.videos.find((v) => v.yt);
+const firstVideoHref = yt ? `https://www.youtube.com/watch?v=${yt.yt}` : j.videos[0]?.drive ? `https://drive.google.com/file/d/${j.videos[0].drive}/view` : null;
+// neighbours in the list (newest round first) and journals on the same theme
+const i = journals.findIndex((x) => x.slug === j.slug);
+const prev = i > 0 ? journals[i - 1] : null;
+const next = i < journals.length - 1 ? journals[i + 1] : null;
+const related = journals.filter((x) => x.slug !== j.slug && x.theme && x.theme === j.theme && x.cover).sort((a, b) => (b.round === j.round) - (a.round === j.round) || b.roundKey - a.roundKey).slice(0, 3);
+const desc = ar
+  ? `${title} لـ${j.name}: مشروع تخرج في دبلومة الميكر (${round})، من الفكرة لنموذج متجرّب، بكلام صاحب المشروع.`
+  : `${title} by ${j.name}: a Maker Diploma final project (${round}), from idea to tested prototype, in the maker’s own words.`;
+const S = seo(Astro.site);
+const pageUrl = S.page(lang, `/blog/journals/${j.slug}/`);
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article', '@id': pageUrl + '#article', url: pageUrl, mainEntityOfPage: pageUrl,
+  headline: title, description: desc, inLanguage: 'en',
+  ...(j.cover ? { image: S.abs(url(j.cover.src)) } : {}),
+  author: { '@type': 'Person', name: j.name, url: j.site },
+  publisher: S.orgRef,
+  isPartOf: { '@type': 'CollectionPage', '@id': S.page(lang, '/blog/journals/') + '#page' },
+  about: { '@type': 'Course', '@id': S.page(lang, '/programs/maker-diploma/') + '#course' },
+  ...(j.theme ? { keywords: [j.theme, j.type, j.tech].filter(Boolean).join(', ') } : {}),
+  ...(yt ? { video: { '@type': 'VideoObject', name: title, embedUrl: `https://www.youtube-nocookie.com/embed/${yt.yt}`, thumbnailUrl: `https://i.ytimg.com/vi/${yt.yt}/hqdefault.jpg`, uploadDate: undefined } } : {}),
+};
+if (schema.video) delete schema.video; // no upload dates on file; a VideoObject without one is invalid
+const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}’s Maker Journal`;
+---
+<Base lang={lang} title={seoTitle} description={desc} path={`/blog/journals/${j.slug}/`} image={j.cover?.src} imageAlt={j.cover ? T.photo(title) : undefined} schema={schema} noindex={j.thin} type="article">
+  <article class="jr">
+    <header class="jr-hero">
+      <div class="container jr-hero-in">
+        <div class="jr-hero-txt">
+          <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title }]} />
+          <span class="eyebrow"><span class="diamond"></span>{T.kicker} · {round}</span>
+          <h1 class="jr-title" lang="en" dir="auto">{title}</h1>
+          <p class="jr-by">{T.by} <b lang="en" dir="auto">{j.name}</b><span class="jr-dot" aria-hidden="true">·</span>{T.fp}</p>
+          {tags.length > 0 && <ul class="jr-tags">{tags.map((t) => <li>{t}</li>)}</ul>}
+          <div class="jr-actions">
+            {firstVideoHref && <a class="btn btn-primary" href={firstVideoHref} target="_blank" rel="noopener"><Icon name="play" />{T.demo}<span class="sr-only"> ({L.new_tab})</span></a>}
+            <a class="btn btn-outline" href={j.source} target="_blank" rel="noopener">{T.full}<span class="sr-only"> ({L.new_tab})</span></a>
+          </div>
+        </div>
+        {j.cover && (
+          <figure class="jr-cover">
+            <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt={T.photo(title)} fetchpriority="high" decoding="async" />
+          </figure>
+        )}
+      </div>
+    </header>
+
+    <div class="container jr-layout">
+      {j.parts.length > 1 && (
+        <nav class="jr-toc" aria-labelledby="jr-toc-h">
+          <h2 class="jr-toc-h" id="jr-toc-h">{T.toc}</h2>
+          <ol>{j.parts.map((p) => <li><a href={`#${p.key}`}>{partTitle(p.key, lang)}</a></li>)}</ol>
+        </nav>
+      )}
+      <div class="jr-body">
+        {j.parts.map((p) => (
+          <section class="jr-part" id={p.key} aria-labelledby={`h-${p.key}`}>
+            <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
+            <div class="jr-text" lang="en" dir="ltr">
+              {groups(p.blocks).map((b) => (
+                b.t === 'h' ? <h3 dir="auto">{b.text}</h3>
+                : b.t === 'p' ? <p dir={rtl(b.html) ? 'rtl' : undefined} lang={rtl(b.html) ? 'ar' : undefined} set:html={b.html.replace(/\n/g, '<br>')} />
+                : b.t === 'ul' ? <ul>{b.items.map((li) => <li dir={rtl(li.html) ? 'rtl' : undefined} lang={rtl(li.html) ? 'ar' : undefined} set:html={li.html.replace(/\n/g, '<br>')} />)}</ul>
+                : b.t === 'img' ? <figure class="jr-fig"><img src={url(b.src)} width={b.w} height={b.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" /></figure>
+                : b.t === 'video' && b.yt ? (
+                  <a class="jr-video" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt}>
+                    <span class="jr-video-play"><Icon name="play" /></span><span>{T.video}</span><span class="sr-only"> (YouTube, {L.new_tab})</span>
+                  </a>
+                )
+                : b.t === 'video' && b.drive ? <a class="jr-video jr-video--link" href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener"><span class="jr-video-play"><Icon name="play" /></span><span>{T.videoDrive}</span><span class="sr-only"> ({L.new_tab})</span></a>
+                : null
+              ))}
+            </div>
+          </section>
+        ))}
+        <p class="jr-note">{T.note(j.name)} <a href={j.source} target="_blank" rel="noopener">{T.full}<span class="sr-only"> ({L.new_tab})</span></a></p>
+        {j.pages.length > 0 && (
+          <div class="jr-pages">
+            <h2 class="jr-pages-h">{T.more}</h2>
+            <ul lang="en">{j.pages.map((x) => <li><a href={x.url} target="_blank" rel="noopener" dir="auto">{x.title}<span class="sr-only"> ({L.new_tab})</span></a></li>)}</ul>
+          </div>
+        )}
+        <nav class="jr-pn" aria-label={T.journals}>
+          {prev ? <a class="jr-pn-a" href={lp(lang, `/blog/journals/${prev.slug}/`)} rel="prev"><span>{T.prev}</span><b lang="en" dir="auto">{prev.project || prev.name}</b></a> : <span></span>}
+          {next ? <a class="jr-pn-a jr-pn-a--next" href={lp(lang, `/blog/journals/${next.slug}/`)} rel="next"><span>{T.next}</span><b lang="en" dir="auto">{next.project || next.name}</b></a> : <span></span>}
+        </nav>
+      </div>
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="section section--alt jr-rel" aria-labelledby="jr-rel-h">
+      <div class="container">
+        <div class="section-head"><div><h2 class="h-xl" id="jr-rel-h">{T.related}</h2></div>
+          <a class="link-arrow" href={lp(lang, '/blog/journals/')}>{T.all} <Icon name="arrow" class="arrow" /></a>
+        </div>
+        <ul class="jr-rel-grid">
+          {related.map((x) => (
+            <li>
+              <a class="jr-rel-card" href={lp(lang, `/blog/journals/${x.slug}/`)}>
+                <img src={url(x.cover.src)} width={x.cover.w} height={x.cover.h} alt="" loading="lazy" decoding="async" />
+                <span><small>{roundLabel(x.round, lang)}</small><b lang="en" dir="auto">{x.project || x.name}</b><span lang="en" dir="auto">{x.name}</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="section section--night jr-cta">
+    <div class="container jr-cta-in">
+      <div>
+        <span class="eyebrow"><span class="diamond"></span>{T.ctaK}</span>
+        <h2 class="h-lg">{T.ctaT}</h2>
+        <p>{T.ctaP}</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/maker-diploma/')}>{T.ctaB} <Icon name="arrow" class="arrow" /></a>
+    </div>
+  </section>
+
+  {/* the video plays in place (youtube-nocookie) after a click; without JavaScript the link opens YouTube */}
+  <script is:inline>
+    document.querySelectorAll('a[data-yt]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
+        f.title = a.textContent.trim();
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        f.allowFullscreen = true;
+        f.className = 'jr-iframe';
+        a.replaceWith(f);
+        f.focus();
+      });
+    });
+  </script>
+</Base>
+
+<style>
+  .jr-hero { padding-block: clamp(20px, 3vw, 40px) clamp(24px, 3.4vw, 44px); background: #fff; border-bottom: 1px solid var(--line-2); }
+  .jr-hero-in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+  .jr-title { margin: 8px 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.08; color: var(--ink); text-wrap: balance; overflow-wrap: anywhere; }
+  .jr-by { margin: 0; font-size: 1.02rem; color: var(--ink-2); }
+  .jr-by b { color: var(--ink); }
+  .jr-dot { margin-inline: 8px; color: var(--ink-3); }
+  .jr-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; }
+  .jr-tags li { padding: 4px 12px; border-radius: 999px; background: var(--paper-alt); font-size: .84rem; font-weight: 600; color: var(--ink-2); }
+  .jr-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 22px; }
+  .jr-actions :global(.btn svg) { width: 20px; height: 20px; }
+  .jr-cover { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--paper-alt); box-shadow: 0 18px 40px -22px rgba(36,13,24,.45); }
+  .jr-cover img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; }
+  .jr-layout { display: grid; grid-template-columns: 220px minmax(0, 720px); gap: clamp(24px, 4vw, 64px); justify-content: center; padding-block: clamp(28px, 4vw, 56px); }
+  .jr-toc { position: sticky; top: calc(var(--header-h, 72px) + 20px); align-self: start; }
+  .jr-toc-h { margin: 0 0 10px; font-family: var(--f-body); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  :global(html[lang="ar"]) .jr-toc-h { letter-spacing: 0; font-size: .9rem; }
+  .jr-toc ol { list-style: none; margin: 0; padding: 0; border-inline-start: 2px solid var(--line); }
+  .jr-toc a { display: block; padding: 7px 14px; margin-inline-start: -2px; border-inline-start: 2px solid transparent; font-size: .92rem; color: var(--ink-2); text-decoration: none; }
+  .jr-toc a:hover { color: var(--red); border-inline-start-color: var(--red); }
+  .jr-part + .jr-part { margin-top: clamp(28px, 3.6vw, 44px); padding-top: clamp(24px, 3vw, 36px); border-top: 1px solid var(--line); }
+  .jr-part { scroll-margin-top: calc(var(--header-h, 72px) + 16px); }
+  .jr-part-h { margin: 0 0 14px; font-family: var(--f-sub); font-weight: 700; font-size: clamp(1.35rem, 2vw, 1.6rem); color: var(--ink); }
+  .jr-text { font-size: 1.04rem; line-height: 1.7; color: var(--ink-2); overflow-wrap: anywhere; }
+  .jr-text :global(p) { margin: 0 0 12px; }
+  .jr-text :global(h3) { margin: 22px 0 8px; font-family: var(--f-sub); font-size: 1.08rem; font-weight: 700; color: var(--ink); }
+  .jr-text :global(ul) { margin: 0 0 14px; padding-inline-start: 1.3em; }
+  .jr-text :global(li) { margin-bottom: 4px; }
+  .jr-text :global(a) { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
+  .jr-text :global([dir="rtl"]) { font-family: var(--f-body-ar, inherit); text-align: right; }
+  .jr-fig { margin: 18px 0; }
+  .jr-fig img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: var(--paper-alt); }
+  .jr-video { display: inline-flex; align-items: center; gap: 12px; margin: 10px 0 16px; padding: 10px 18px 10px 10px; border-radius: 999px; background: var(--night); color: #fff !important; text-decoration: none !important; font-weight: 700; }
+  .jr-video:hover { background: var(--red); }
+  .jr-video-play { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--red); }
+  .jr-video:hover .jr-video-play { background: #fff; color: var(--red); }
+  .jr-video-play :global(svg) { width: 24px; height: 24px; }
+  :global(.jr-iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; margin: 10px 0 16px; border: 0; border-radius: var(--radius-sm); background: #000; }
+  .jr-note { margin: clamp(28px, 3.6vw, 40px) 0 0; padding: 16px 18px; border-radius: var(--radius-sm); background: var(--paper-alt); font-size: .95rem; line-height: 1.6; color: var(--ink-2); }
+  .jr-note a { color: var(--red); font-weight: 700; }
+  .jr-pages { margin-top: 24px; }
+  .jr-pages-h { margin: 0 0 10px; font-family: var(--f-sub); font-size: 1.1rem; font-weight: 700; }
+  .jr-pages ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+  .jr-pages a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; color: var(--ink-2); text-decoration: none; }
+  .jr-pages a:hover { border-color: var(--red); color: var(--red); }
+  .jr-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(28px, 3.6vw, 40px); }
+  .jr-pn-a { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
+  .jr-pn-a--next { text-align: end; }
+  .jr-pn-a span { font-size: .8rem; color: var(--ink-3); }
+  .jr-pn-a b { font-family: var(--f-sub); color: var(--ink); }
+  .jr-pn-a:hover { border-color: var(--red); }
+  .jr-pn-a:hover b { color: var(--red); }
+  .jr-rel-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
+  .jr-rel-card { display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: var(--radius-sm); overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36,13,24,.08), 0 8px 24px -12px rgba(36,13,24,.18); }
+  .jr-rel-card img { display: block; width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
+  .jr-rel-card > span { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 18px; }
+  .jr-rel-card small { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+  :global(html[lang="ar"]) .jr-rel-card small { letter-spacing: 0; font-size: .84rem; }
+  .jr-rel-card b { font-family: var(--f-sub); font-size: 1.04rem; color: var(--ink); }
+  .jr-rel-card > span > span { font-size: .9rem; color: var(--ink-2); }
+  .jr-rel-card:hover b { color: var(--red); }
+  .jr-cta-in { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; flex-wrap: wrap; }
+  .jr-cta-in h2 { margin: 6px 0 8px; color: #fff; }
+  .jr-cta-in p { margin: 0; max-width: 60ch; color: var(--on-dark-2); }
+  @media (max-width: 960px) {
+    .jr-hero-in { grid-template-columns: minmax(0, 1fr); }
+    .jr-cover { order: -1; }
+    .jr-layout { grid-template-columns: minmax(0, 1fr); }
+    .jr-toc { position: static; }
+    .jr-toc ol { display: flex; flex-wrap: wrap; gap: 6px; border: 0; }
+    .jr-toc a { margin: 0; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: .86rem; }
+    .jr-rel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) { .jr-rel-grid { grid-template-columns: minmax(0, 1fr); } .jr-pn { grid-template-columns: minmax(0, 1fr); } .jr-pn-a--next { text-align: start; } }
+</style>

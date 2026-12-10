@@ -1,0 +1,686 @@
+{
+ "slug": "mohamed-abdulhaqq-i-plant",
+ "name": "Mohamed Abdulhaqq",
+ "project": "I-Plant",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Garden & Plants",
+ "type": "Smart Planter",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq",
+ "pages": [
+  {
+   "title": "Mohamed Abdul haqq",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/final-project-showcase"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdulhaqq/week-journal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-abdulhaqq-i-plant/cover.jpg",
+  "w": 960,
+  "h": 595
+ },
+ "videos": [],
+ "words": 1303,
+ "thin": false,
+ "excerpt": "My inspiration is to save my plants from drying and depletion",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My inspiration is to save my plants from drying and depletion"
+    },
+    {
+     "t": "p",
+     "html": "Smart planter to irrigate the dry soil and plants by using the water pump and moisture sensor where the LCD provides us with reading in %."
+    },
+    {
+     "t": "p",
+     "html": "Link for the similar design"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/01.webp",
+     "w": 800,
+     "h": 359
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 (2d Sketches)"
+    },
+    {
+     "t": "li",
+     "html": "Creating a component for each side of the design."
+    },
+    {
+     "t": "li",
+     "html": "Design the suitable points for T-slots on each side."
+    },
+    {
+     "t": "li",
+     "html": "Placing the LCD by detecting the proper side and I added 2 small opening below the LCD to add 2 LEDs. I used Varner calliper to find the external circumference of the LED which is 4.8 mm."
+    },
+    {
+     "t": "li",
+     "html": "In the Arduino side I left places for USB port, power sources of both Arduino and adaptor and finally for the On/Off switch."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 (3d Sketches)"
+    },
+    {
+     "t": "li",
+     "html": "Extrude all fully defined sides of my design 3mm typically such as plywood thickness."
+    },
+    {
+     "t": "li",
+     "html": "unhide all bodies to connect them as a final form."
+    },
+    {
+     "t": "li",
+     "html": "using joint feature to assembly the sides."
+    },
+    {
+     "t": "p",
+     "html": "starting to assembly the design sides"
+    },
+    {
+     "t": "p",
+     "html": "Assembly all sides by using rigid joint feature"
+    },
+    {
+     "t": "p",
+     "html": "Soft ware tools"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "li",
+     "html": "Tinker CAD"
+    },
+    {
+     "t": "li",
+     "html": "RDworks for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Online_tool"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/02.webp",
+     "w": 690,
+     "h": 130
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE for Mac Os"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting process"
+    },
+    {
+     "t": "li",
+     "html": "Converting all sides on Fusion 360 to DXF files."
+    },
+    {
+     "t": "li",
+     "html": "Make a final check on the RDWorks program to follow all lines are properly selected and closed to be cut or engraved by laser."
+    },
+    {
+     "t": "li",
+     "html": "set black lines for laser cut with power 30 and speed 55."
+    },
+    {
+     "t": "li",
+     "html": "Red lines for engraved shapes at the top and on left side of the design at power 20 and speed 300."
+    },
+    {
+     "t": "li",
+     "html": "I made all drawings to be closed together to save time and energy during laser cutting process, in addition to check that all lines are single lines without duplicaation."
+    },
+    {
+     "t": "p",
+     "html": "Video to show laser cut process"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Inputs and Outputs actions"
+    },
+    {
+     "t": "p",
+     "html": "Inputs are"
+    },
+    {
+     "t": "li",
+     "html": "Moisture or Soil sensor to read moisture in %"
+    },
+    {
+     "t": "li",
+     "html": "DHT 11 as temperature sensor to read temperature in Celsius."
+    },
+    {
+     "t": "li",
+     "html": "On/Off switch to control open and close the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Power socket supplied by 9 volts to power Arduino ."
+    },
+    {
+     "t": "p",
+     "html": "Outputs are"
+    },
+    {
+     "t": "li",
+     "html": "LCD I2C to present the incoming data from both sensors (DHT11 &amp; Moisture)"
+    },
+    {
+     "t": "li",
+     "html": "RED and Green LEDs to alert according to temperature in Celsius of the atmosphere. Where the RED LED light up at temperature greater than 30 Celsius however the Green one lights up at temperature less than 30 C."
+    },
+    {
+     "t": "li",
+     "html": "Water pump transfers water from the basin to the plant or dry soil."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/03.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "All components are in their suitable places"
+    },
+    {
+     "t": "p",
+     "html": "testing moisture sensor and the water pump after mounting them."
+    },
+    {
+     "t": "p",
+     "html": "Testing temperature sensor"
+    },
+    {
+     "t": "p",
+     "html": "The final product after fixing all sides"
+    },
+    {
+     "t": "p",
+     "html": "Integration phase"
+    },
+    {
+     "t": "li",
+     "html": "Upload the code on Arduino Uno through USB cable."
+    },
+    {
+     "t": "li",
+     "html": "Connect Both On/Off switch and the power socket on a series connection."
+    },
+    {
+     "t": "li",
+     "html": "connect the +ve of 9 volt to the VN of Arduino"
+    },
+    {
+     "t": "li",
+     "html": "on bread board connect 5 V wire to Arduino to supply all components with required power."
+    },
+    {
+     "t": "li",
+     "html": "Connect wire from the GND of Arduino to bread board to generalize all grounds."
+    },
+    {
+     "t": "p",
+     "html": "Moisture sensor connection"
+    },
+    {
+     "t": "li",
+     "html": "VCC to the 5 volt on the bread board and GND to the ground on the board."
+    },
+    {
+     "t": "li",
+     "html": "Data wire is connected on pin A0."
+    },
+    {
+     "t": "p",
+     "html": "Pump connection"
+    },
+    {
+     "t": "li",
+     "html": "One terminal is connected on the GND."
+    },
+    {
+     "t": "li",
+     "html": "+ve is connected on pin 8."
+    },
+    {
+     "t": "p",
+     "html": "DHT 11 sensor"
+    },
+    {
+     "t": "li",
+     "html": "GND and +ve typically such as Moisture sensor."
+    },
+    {
+     "t": "li",
+     "html": "Data on pen A1."
+    },
+    {
+     "t": "p",
+     "html": "LCD connection"
+    },
+    {
+     "t": "li",
+     "html": "GND and + Ve connected on the board."
+    },
+    {
+     "t": "li",
+     "html": "SDA to pin A4 and SCL to pin A5."
+    },
+    {
+     "t": "p",
+     "html": "LEDs connection"
+    },
+    {
+     "t": "li",
+     "html": "GND or the short terminal is connected to the GND on the bread board."
+    },
+    {
+     "t": "li",
+     "html": "Green LED is connect connected to resistor 220 Ohm on pin 5 Arduino while the RED LED to pin 6."
+    },
+    {
+     "t": "p",
+     "html": "Video to check the input power"
+    },
+    {
+     "t": "p",
+     "html": "software tools"
+    },
+    {
+     "t": "p",
+     "html": "for design I used Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "for Circuit I used Tinker Cad"
+    },
+    {
+     "t": "p",
+     "html": "For Coding I used Arduino IDE (Explained in programming section in more details)"
+    },
+    {
+     "t": "p",
+     "html": "Circuit on TinkerCad"
+    },
+    {
+     "t": "p",
+     "html": "Power source is 9 volt wall adaptor as it is recommended to power Arduino with 9 Volts."
+    },
+    {
+     "t": "p",
+     "html": "Selecting the suitable power source according to the components in the project."
+    },
+    {
+     "t": "li",
+     "html": "LCD is powered by 5v via VCC."
+    },
+    {
+     "t": "li",
+     "html": "Both sensors DHT 11 &amp; Moisture are powered by 5V"
+    },
+    {
+     "t": "li",
+     "html": "Pump is powered by 5 V"
+    },
+    {
+     "t": "li",
+     "html": "2 LEDs are powered by less than 5 volts but I used 2 resistors each one has 220 Ohm value."
+    },
+    {
+     "t": "p",
+     "html": "video for design from inside"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Soft ware fabrication (Coding)"
+    },
+    {
+     "t": "p",
+     "html": "a- Testing components"
+    },
+    {
+     "t": "li",
+     "html": "Testing each component alone because some components need a library ."
+    },
+    {
+     "t": "li",
+     "html": "Testing the moisture sensor to record the range of reading."
+    },
+    {
+     "t": "li",
+     "html": "Testing the LCD I2C library."
+    },
+    {
+     "t": "li",
+     "html": "Testing water pump"
+    },
+    {
+     "t": "li",
+     "html": "Testing DHT 11 sensor to detect the temperature of the surrounding atmosphere of the plant."
+    },
+    {
+     "t": "li",
+     "html": "Printing on serial monitor"
+    },
+    {
+     "t": "p",
+     "html": "b- Modification process"
+    },
+    {
+     "t": "p",
+     "html": "I modified some reading"
+    },
+    {
+     "t": "li",
+     "html": "Mapping Moisture sensor by specific values map(output_value, 550, 10, 0, 100);"
+    },
+    {
+     "t": "li",
+     "html": "Modify the cursor for LCD to start at (0,0)."
+    },
+    {
+     "t": "li",
+     "html": "Modify the DHT 11 temperature reading to give reading in Celsius in stead of Fahrenheit by using the conversion f = (t*1.8) +32;"
+    },
+    {
+     "t": "li",
+     "html": "Both f and t are variables where f returns reading in Fahrenheit and t returns reading in Celsius."
+    },
+    {
+     "t": "p",
+     "html": "b- Run all code"
+    },
+    {
+     "t": "li",
+     "html": "Run all code to debug all errors."
+    },
+    {
+     "t": "li",
+     "html": "Double check if there is any code with a logic error or text error."
+    },
+    {
+     "t": "p",
+     "html": "Before void setup"
+    },
+    {
+     "t": "p",
+     "html": "Void setup"
+    },
+    {
+     "t": "p",
+     "html": "void loop"
+    },
+    {
+     "t": "p",
+     "html": "Void loop"
+    },
+    {
+     "t": "p",
+     "html": "The code starts as the following"
+    },
+    {
+     "t": "li",
+     "html": "Read the moisture from the soil, if the moisture = 0 or &lt; 20 ."
+    },
+    {
+     "t": "li",
+     "html": "Allow the water pump to watery the plant and if the sensor reads &gt; 50, the water pump stops to transfer water."
+    },
+    {
+     "t": "li",
+     "html": "At the same time if the temperature returned by DHT 11 sensor is &lt; 20 makes the Green Led to lit up and if the temperature is &gt; 30 makes the Red Led to lit up."
+    },
+    {
+     "t": "li",
+     "html": "All data returned by the both moisture and temperature sensors are clearly presented on the LCD."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Testing components"
+    },
+    {
+     "t": "li",
+     "html": "Connecting the sensor to the Arduino and check the reading for both dry and wet media."
+    },
+    {
+     "t": "li",
+     "html": "Connecting the LCD to present the data in addition to the serial monitor."
+    },
+    {
+     "t": "li",
+     "html": "Connecting the water pump to check its ability to pump water."
+    },
+    {
+     "t": "li",
+     "html": "Connecting LED to work during the reading of temperature."
+    },
+    {
+     "t": "p",
+     "html": "Video to test the sensor with LCD"
+    },
+    {
+     "t": "p",
+     "html": "Video for testing through serial monitor"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/04.webp",
+     "w": 800,
+     "h": 693
+    },
+    {
+     "t": "p",
+     "html": "Video totest Temperature sensor + LCD"
+    },
+    {
+     "t": "p",
+     "html": "Video testing the pump"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "FINAL_VIDEO"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Modification my design"
+    },
+    {
+     "t": "p",
+     "html": "The first design had some mistakes such as big size and the top of design was not suitable to place hinge and there was no suitable places for Arduino data, power and power source."
+    },
+    {
+     "t": "p",
+     "html": "Second design"
+    },
+    {
+     "t": "p",
+     "html": "One of peer suggested to fix the left and right cap stone and to open it from its center , I found it good Idea and I already went through this modification."
+    },
+    {
+     "t": "p",
+     "html": "Changing my design after sharing ideas"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Soft ware challenges"
+    },
+    {
+     "t": "li",
+     "html": "After adding the DHT 11 sensor to measure temperature in addition to the moisture sensor to measure moisture from the soil. I stuck to convert the temperature from Fahrenheit to Celsius degrees."
+    },
+    {
+     "t": "p",
+     "html": "Solution"
+    },
+    {
+     "t": "p",
+     "html": "I googled the problem and then I found different forms to convert I have tried them until I got the proper one."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdulhaqq-i-plant/06.webp",
+     "w": 800,
+     "h": 880
+    },
+    {
+     "t": "p",
+     "html": "Hardware challenges"
+    },
+    {
+     "t": "p",
+     "html": "First challenge to design a completely closed design, but I found it is not practical as the plant will be placed at the top of the system which is not safe for the electronic components."
+    },
+    {
+     "t": "p",
+     "html": "solution"
+    },
+    {
+     "t": "p",
+     "html": "I changed the design before the laser cut step to be a horizontal irrigation system instead of vertical one."
+    },
+    {
+     "t": "p",
+     "html": "Old_design_F3D_Fusion"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I would add a bluetooth module to control watering plant or even to stop pump from working according to the user's need."
+    },
+    {
+     "t": "li",
+     "html": "I would add more moisture sensors to act as a multiple irrigation system."
+    },
+    {
+     "t": "p",
+     "html": "Link for the future addition"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Project as F3D"
+    },
+    {
+     "t": "p",
+     "html": "All DXF files for the project"
+    },
+    {
+     "t": "p",
+     "html": ".ino Formate for the IDE code"
+    },
+    {
+     "t": "p",
+     "html": "Circuit on tinker Cad. BRD format"
+    },
+    {
+     "t": "h",
+     "text": "mohamedscience831@gmail.com"
+    }
+   ]
+  }
+ ]
+}

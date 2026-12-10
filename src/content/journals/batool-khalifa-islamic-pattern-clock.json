@@ -1,0 +1,766 @@
+{
+ "slug": "batool-khalifa-islamic-pattern-clock",
+ "name": "Batool khalifa",
+ "project": "Islamic Pattern Clock",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "LED & Display",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/week-8"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-batoolkhalifa/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/batool-khalifa-islamic-pattern-clock/cover.jpg",
+  "w": 897,
+  "h": 2048
+ },
+ "videos": [],
+ "words": 3006,
+ "thin": false,
+ "excerpt": "The project draws inspiration from the Lixie clock, but instead of numbers, it will display Islamic art patterns, particularly those derived from the Imam al-Shafi’i area and its architectural…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "project idea:"
+    },
+    {
+     "t": "p",
+     "html": "The project draws inspiration from the Lixie clock, but instead of numbers, it will display Islamic art patterns, particularly those derived from the Imam al-Shafi’i area and its architectural features. The system will utilize interactive parallax acrylic sheets, which create a layered, 3D effect. Through dynamic lighting and motion, the intricate patterns of the mosque’s architecture will be brought to life. These patterns will shift and move, much like a stop-motion animation (not exactly, but I mean that is like a frame-by-frame animation or layer-by-layer), and it will make the project come alive."
+    },
+    {
+     "t": "h",
+     "text": "Inspiration came from:"
+    },
+    {
+     "t": "p",
+     "html": "The primary inspiration for this project comes from the architectural and artistic beauty of the Imam al-Shafi'i district, as well as the rich traditions of Islamic art and geometric patterns. These designs are renowned for their intricate symmetry, which will be showcased in a modern, interactive way. The idea was also influenced by the intersection of heritage preservation and technological innovation"
+    },
+    {
+     "t": "h",
+     "text": "Why I Care About This:"
+    },
+    {
+     "t": "p",
+     "html": "My passion for this project stems from my deep connection to heritage and cultural studies, particularly the rich yet often overlooked history of Cairo. The Imam al-Shafi’i area holds immense historical and spiritual value but is frequently dismissed as just an informal settlement or neglected space. This neglect, coupled with urban expansion decisions, has put the site’s cultural treasures at risk of destruction."
+    },
+    {
+     "t": "p",
+     "html": "Through this project, I aim to spotlight the significance of the Imam al-Shafi’i area and its Islamic art and architecture. I believe storytelling and interactive experiences can bridge the gap between the past and present, fostering appreciation and responsibility for preserving these narratives. The loss of such sites reflects a troubling trend of erasing cultural heritage in the name of modernization. My goal is to raise awareness about this area’s importance and inspire efforts to protect and celebrate its history before it’s too late."
+    },
+    {
+     "t": "h",
+     "text": "Prototype for my prototype"
+    },
+    {
+     "t": "p",
+     "html": "I completed this phase before starting my final project to experiment with acrylic sheets since it was my first time working with them. My goal was to understand the engraving process, test different laser cutting parameters compared to plywood, and observe how light interacts with the engraved lines. I also explored various approaches to determine which designs would be most effective for my final project and to minimize potential issues in the future. Throughout this process, I faced many challenges, which I will discuss later."
+    },
+    {
+     "t": "p",
+     "html": "first approach"
+    },
+    {
+     "t": "p",
+     "html": "working on fusion:"
+    },
+    {
+     "t": "p",
+     "html": "First, I created a new component to represent a single acrylic sheet with dimensions of 50×40mm. Then, I added a 30×3mm joint to ensure it fit into the wooden base. I also drew a hexagon with a 12mm diameter in the center of the rectangle and extruded the sketch by 3mm to match the actual thickness of my acrylic sheet. After finalizing this design, I duplicated the component to create five more, resulting in a total of six acrylic rectangular pieces.then added an acrylic appearance."
+    },
+    {
+     "t": "p",
+     "html": "I had an issue adjusting the hexagon shape on the sketch because I had copied the component, and any modification to one affected all the others; they were somehow linked. I wasn’t sure how to fix this, so to save time, I exported one sketch as a DXF file and opened it in Adobe Illustrator to make the necessary adjustments. I reduced the size of each piece by 20%."
+    },
+    {
+     "t": "p",
+     "html": "I encountered another issue during fabrication: the engraved line needed a slight offset of at least 0.1 mm, but I was unsure which value would work best. To experiment, I engraved one piece with a 0.1mm offset and another with a 0.2mm offset. To apply the offset in Illustrator, I selected the path, then went to Object &gt; Path &gt; Offset Path."
+    },
+    {
+     "t": "p",
+     "html": "Next, I removed the subtracted line in the middle between the rectangle and the joint section to prevent it from being cut by the laser cutter. Then, I exported the file as a DXF, ensuring I used the same parameters as shown in the reference image: a scale of 1, units set to millimeters, and 10 units, so that the file was exported at the correct size."
+    },
+    {
+     "t": "p",
+     "html": "I nested everything in RDWorks and set the parameters to suit a 3mm acrylic sheet. In this configuration, black indicates a cut operation with a speed of 30 and a power of 50, while red indicates a scan with a speed of 300 and a power of 25. After testing many settings, I found these to be the best for my project."
+    },
+    {
+     "t": "p",
+     "html": "After fabrication, I ended up with six pieces. The left one is engraved with a 0.1mm offset, while both worked well with the lighting. Ultimately, the final appearance will depend on the size and how I want the lines to be illuminated, ensuring that the engraved lines don't disrupt the light effect."
+    },
+    {
+     "t": "p",
+     "html": "Note: The deeper the engraving, the less effect the light will have on the sheet."
+    },
+    {
+     "t": "p",
+     "html": "For the plywood phase, I exported each face as a DXF file using a 0.1mm kerf. Then, I nested them together in RDWorks with cutting parameters set to a speed of 40 and a power of 45."
+    },
+    {
+     "t": "p",
+     "html": "After assembling all the pieces, I applied blu-tack to the sides because the acrylic ended up being too wide. I made several mistakes during the design and fabrication process. First, when designing the cut area, instead of using the intended 3mm, I accidentally added an extra 0.3mm. Second, when exporting the 3D face from Fusion to a DXF file, the kerf was set too high, which I overlooked. Lastly, I didn't check the laser nozzle's distance from the wood; it was slightly too high, causing it to remove more material than expected."
+    },
+    {
+     "t": "p",
+     "html": "Another problem I encountered was that without inserting cardboard pieces, the ambient light was affecting the other sheets. To solve this, I placed a piece of cardboard between each LED, ensuring that only the acrylic sheet directly above is illuminated. I plan to include this adjustment in the final project."
+    },
+    {
+     "t": "p",
+     "html": "final outcome week06 (click here)"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I downloaded the necessary electronic components from the <a href=\"https://grabcad.com/library/tag/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grabcad</a>library to visualize the project structure. These components included a"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library/dc-barrel-jack-adapter-female-with-screw-terminals-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">DC Barrel Jack Adapter</a>, <a href=\"https://grabcad.com/library/dc-jack-5-5x2-1mm-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">power plug</a>, <a href=\"https://grabcad.com/library/dc-switch-mode-power-supply-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMPs power supply</a>, <a href=\"https://grabcad.com/library/arduino-uno-r3-8\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Uno R3</a>, <a href=\"https://grabcad.com/library/neopixel-led-matrix-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Neopixel LED matrix</a>, <a href=\"https://grabcad.com/library/mini-breadboard-3\" rel=\"nofollow ugc noopener\" target=\"_blank\">mini breadboard</a>."
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "li",
+     "html": "plywood 3mm"
+    },
+    {
+     "t": "li",
+     "html": "acrylic sheets 3mm"
+    },
+    {
+     "t": "li",
+     "html": "pla plastic filliment"
+    },
+    {
+     "t": "p",
+     "html": "software:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "Adobe Illustrator"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.rhino3d.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rhinoceros 3D</a>"
+    },
+    {
+     "t": "p",
+     "html": "designing the wooden base structure for the project"
+    },
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/01.webp",
+     "w": 800,
+     "h": 384
+    },
+    {
+     "t": "p",
+     "html": "designing the domes"
+    },
+    {
+     "t": "p",
+     "html": "designing acrylic sheets"
+    },
+    {
+     "t": "p",
+     "html": "tools:"
+    },
+    {
+     "t": "li",
+     "html": "m3 screws and nuts"
+    },
+    {
+     "t": "li",
+     "html": "hand drill"
+    },
+    {
+     "t": "li",
+     "html": "Metal sanding blades"
+    },
+    {
+     "t": "li",
+     "html": "hack saw"
+    },
+    {
+     "t": "p",
+     "html": "software:"
+    },
+    {
+     "t": "li",
+     "html": "ultimaker cura"
+    },
+    {
+     "t": "li",
+     "html": "RDworks"
+    },
+    {
+     "t": "li",
+     "html": "Malky ML1930 (laser cutter)"
+    },
+    {
+     "t": "li",
+     "html": "Ender-3 3D Printer"
+    },
+    {
+     "t": "li",
+     "html": "prusa mk3 printer"
+    },
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/02.webp",
+     "w": 576,
+     "h": 577
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I have two 8×8 WS2812B RGB LED matrices wired together, with each one displaying eight different sequences of acrylic sheets placed above them. This setup provides three operational modes: ordinary, Bluetooth-controlled, and music visualizer. A 5V/5A power supply powers the setup and includes an on/off switch to activate the circuit in ordinary mode. Additionally, there are two slide switches."
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Mode Switch:\nWhen turned on, the Bluetooth module is activated, allowing me to control the LED lights via a mobile phone. This also disables both the ordinary mode and the music visualizer mode."
+    },
+    {
+     "t": "p",
+     "html": "Music Visualizer Mode Switch:\nWhen turned on, the microphone sensor is activated, enabling the LEDs to respond to sound, effectively turning the project into a music visualizer. This disables both the Bluetooth mode and the ordinary mode. When turned off, the project automatically reverts to ordinary mode."
+    },
+    {
+     "t": "p",
+     "html": "electronic components:"
+    },
+    {
+     "t": "li",
+     "html": "DC Barrel Jack Adapter"
+    },
+    {
+     "t": "li",
+     "html": "power plug."
+    },
+    {
+     "t": "li",
+     "html": "SMPs power supply"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno R3"
+    },
+    {
+     "t": "li",
+     "html": "2 Neopixel LED matrix 8*8"
+    },
+    {
+     "t": "li",
+     "html": "breadboard."
+    },
+    {
+     "t": "li",
+     "html": "jumper wires"
+    },
+    {
+     "t": "li",
+     "html": "Switch on/off"
+    },
+    {
+     "t": "li",
+     "html": "slider switch"
+    },
+    {
+     "t": "li",
+     "html": "10k potentionmeter"
+    },
+    {
+     "t": "li",
+     "html": "relay module"
+    },
+    {
+     "t": "p",
+     "html": "software:"
+    },
+    {
+     "t": "li",
+     "html": "arduino IDE"
+    },
+    {
+     "t": "li",
+     "html": "wokwi for simulation"
+    },
+    {
+     "t": "li",
+     "html": "microfoft exel sheets"
+    },
+    {
+     "t": "li",
+     "html": "thinkercad"
+    },
+    {
+     "t": "p",
+     "html": "I used different simulation software other than Thinkercad called <a href=\"https://wokwi.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">wokwi</a>"
+    },
+    {
+     "t": "p",
+     "html": "I watched that <a href=\"https://www.youtube.com/watch?v=JOuQAyYZDQU\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a>to learn how to use it"
+    },
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/03.webp",
+     "w": 800,
+     "h": 412
+    },
+    {
+     "t": "p",
+     "html": "I attempted to create a simulation diagram for my electronic circuit, including two 8×8 LED matrices connected. The VCC of both matrices is linked to each other and their GND connections. The input and output connections are also properly wired."
+    },
+    {
+     "t": "p",
+     "html": "To power the circuit, I used an external 5V/5A power supply. I connected the power supply’s VCC and GND to the breadboard’s power rails and then linked the breadboard’s 5V and GND to the Arduino’s 5V and GND pins. I didn’t use the VIN pin because the input voltage is already 5V, and the VIN pin typically requires 7–12V."
+    },
+    {
+     "t": "p",
+     "html": "For Bluetooth control, I connected a relay module to the Bluetooth module to manage it efficiently. Here’s how I wired the relay:"
+    },
+    {
+     "t": "li",
+     "html": "The relay’s control pin (IN) is connected to digital pin 7 on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The relay’s VCC is connected to Arduino’s 5V."
+    },
+    {
+     "t": "li",
+     "html": "The relay’s GND is connected to the Arduino’s."
+    },
+    {
+     "t": "li",
+     "html": "The relay’s NO (Normally Open) pin is connected to the Arduino’s 5V pin."
+    },
+    {
+     "t": "li",
+     "html": "The Bluetooth module’s VCC is connected to the COM pin of the relay."
+    },
+    {
+     "t": "li",
+     "html": "The Bluetooth module’s GND is connected to Arduino’s GND."
+    },
+    {
+     "t": "p",
+     "html": "Additionally, I connected three 1KΩ resistors to the Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "For brightness control, I added a 10kΩ potentiometer connected to analog pin A1 on the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "For simulation purposes, I replaced a microphone sensor with an IR sensor. The DO (digital output) pin of the IR sensor is connected to analog pin A0."
+    },
+    {
+     "t": "p",
+     "html": "The circuit also includes three switches:"
+    },
+    {
+     "t": "li",
+     "html": "A main ON/OFF switch is connected to pin 4."
+    },
+    {
+     "t": "li",
+     "html": "A switch to control Bluetooth power is connected to pin 2."
+    },
+    {
+     "t": "li",
+     "html": "A switch to control the microphone (or IR sensor in the simulation) is connected to pin 3."
+    },
+    {
+     "t": "p",
+     "html": "Selecting the appropriate power supply is crucial for ensuring the stable operation of electronic projects, especially those involving high-power components like WS2812 RGB LEDs, along with a Bluetooth module, a sound sensor, and an Arduino Uno R3. That's why I chose the SMPS 5V/5A power supply for the project."
+    },
+    {
+     "t": "p",
+     "html": "Why? WS2812 LEDs require 5V of power. Each LED consumes 60 mA at full brightness (white color). The total number of LEDs in the matrix are 8 × 16 = 128 LEDs, so the maximum current draw will be 128 × 0.06A = 7.68A. ALSO Bluetooth Module Operating Voltage: 3.3V Current Consumption: 30-50mA AND Sound Sensor Operating Voltage: 3.3V-5V Current Consumption: 10-20mA"
+    },
+    {
+     "t": "p",
+     "html": "While the total estimated power consumption could reach around 7A at full brightness, I won’t be using full brightness simultaneously. With brightness levels adjusted to 50–70%, the actual power draw will be around 4–5A, making the 5V/5A SMPS a suitable choice."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, I heard about something called <a href=\"https://github.com/CobraCat/LED_Utility\" rel=\"nofollow ugc noopener\" target=\"_blank\">LED Utility</a>. This is an Excel workbook designed to generate text code for Arduino sketches. That code will map a selected LED according to its RGB values, map it according to any variables added, map dynamic 'xy' positions of RGB selected LEDs, or map dynamic 'xy' positions and any LEDs assigned variables. You can check this <a href=\"https://projecthub.arduino.cc/Murrayman/excel-for-ws2812-rgb-led-array-animations-4f43fa\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>to learn more about it. or this different <a href=\"https://www.youtube.com/watch?v=A_S3LAUQHwU\" rel=\"nofollow ugc noopener\" target=\"_blank\">method</a>. I found it easier because I am using an 8*16 matrix"
+    },
+    {
+     "t": "p",
+     "html": "Also, I recommend this video tutorial <a href=\"https://www.youtube.com/playlist?list=PLgXkGn3BBAGi5dTOCuEwrLuFtfz0kGFTC\" rel=\"nofollow ugc noopener\" target=\"_blank\">playlist</a>; it helped me understand how (ws2812b) works and how \"fast. led\" coding functions work through that <a href=\"https://github.com/FastLED/FastLED/wiki/Pixel-reference\" rel=\"nofollow ugc noopener\" target=\"_blank\">article</a>"
+    },
+    {
+     "t": "p",
+     "html": "I also used these codes and modified them to suit my project the LED sequences from this <a href=\"https://github.com/ckbiddle/light23/blob/master/EdgeLit16_WiFi_I2C_Slave.ino\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a> and the music visualizer concept from that <a href=\"https://github.com/justcallmekoko/Arduino-FastLED-Music-Visualizer/blob/master/music_visualizer.ino\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>"
+    },
+    {
+     "t": "p",
+     "html": "Code description"
+    },
+    {
+     "t": "li",
+     "html": "libraries: 'FastLED.h' used to control the WS2812B LED strips/matrices. It provides functions for setting colors, brightness, and animations."
+    },
+    {
+     "t": "p",
+     "html": "'SoftwareSerial.h' is used for serial communication (though not explicitly used in this code; it’s included for potential Bluetooth communication)."
+    },
+    {
+     "t": "li",
+     "html": "Definitions : LED_PIN: The pin connected to the LED matrix data input."
+    },
+    {
+     "t": "li",
+     "html": "NUM_LEDS: Total number of LEDs (128 for two 8x8 matrices stacked vertically)."
+    },
+    {
+     "t": "li",
+     "html": "MATRIX_WIDTH and MATRIX_HEIGHT: dimensions of the LED matrix (the most important thing because I am working reversely)"
+    },
+    {
+     "t": "li",
+     "html": "BRIGHTNESS: Default brightness level for the LEDs."
+    },
+    {
+     "t": "li",
+     "html": "UPDATES_PER_SECOND: Controls the refresh rate of the LED animations."
+    },
+    {
+     "t": "li",
+     "html": "LED_TYPE and COLOR_ORDER: Define the type of LEDs and their color order (GRB for WS2812)."
+    },
+    {
+     "t": "li",
+     "html": "Switch Definitions: B_SWITCH: Toggles Bluetooth mode."
+    },
+    {
+     "t": "li",
+     "html": "M_SWITCH: Toggles Music Visualizer mode"
+    },
+    {
+     "t": "li",
+     "html": "ON_SWITCH: Main power switch for the entire circuit."
+    },
+    {
+     "t": "li",
+     "html": "RELAY_PIN: Controls the relay for the Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "MIC_PIN: Analog pin connected to the sound sensor/microphone."
+    },
+    {
+     "t": "li",
+     "html": "POT_PIN: Analog pin connected to the potentiometer for brightness control."
+    },
+    {
+     "t": "li",
+     "html": "Global Variables:"
+    },
+    {
+     "t": "li",
+     "html": "k: Controls the position in the color wheel for animations."
+    },
+    {
+     "t": "li",
+     "html": "decay: controls how quickly the LED columns fade after an audio spike."
+    },
+    {
+     "t": "li",
+     "html": "react: Number of columns lit based on the audio input."
+    },
+    {
+     "t": "li",
+     "html": "leds[]: Array storing the color data for each LED."
+    },
+    {
+     "t": "li",
+     "html": "hue: Used for color animations in ordinary mode."
+    },
+    {
+     "t": "li",
+     "html": "brightness: Current brightness level of the LEDs."
+    },
+    {
+     "t": "li",
+     "html": "isCircuitOn: Tracks whether the circuit is powered on or off."
+    },
+    {
+     "t": "li",
+     "html": "micEnabled: Tracks whether the microphone is enabled for the music visualizer."
+    },
+    {
+     "t": "li",
+     "html": "CRGB leds[NUM_LEDS] is an Array to store LED color data"
+    },
+    {
+     "t": "li",
+     "html": "Setup Function:"
+    },
+    {
+     "t": "li",
+     "html": "pinMode: Configures the pins as inputs or outputs."
+    },
+    {
+     "t": "li",
+     "html": "FastLED.addLeds: This initializes the LED strip/matrix."
+    },
+    {
+     "t": "li",
+     "html": "FastLED.set Brightness: Sets the initial brightness of the LEDs."
+    },
+    {
+     "t": "li",
+     "html": "Serial. begin: Starts serial communication for Bluetooth."
+    },
+    {
+     "t": "li",
+     "html": "Main Loop:"
+    },
+    {
+     "t": "li",
+     "html": "Brightness Control: Reads the potentiometer and adjusts the LED brightness."
+    },
+    {
+     "t": "li",
+     "html": "Main Switch: Turns the circuit on or off."
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Mode: Toggles Bluetooth mode and handles Bluetooth commands."
+    },
+    {
+     "t": "li",
+     "html": "Music Visualizer Mode: Toggles the music visualizer and processes audio input."
+    },
+    {
+     "t": "li",
+     "html": "Ordinary Mode: Runs a default LED animation."
+    },
+    {
+     "t": "li",
+     "html": "Functions:"
+    },
+    {
+     "t": "li",
+     "html": "runOrdinaryMode(): Displays a simple color animation across the LED matrix."
+    },
+    {
+     "t": "li",
+     "html": "runMusicVisualizer(): Processes audio input from the microphone and lights up columns of LEDs based on the audio level."
+    },
+    {
+     "t": "li",
+     "html": "verticalRainbow(): Applies a rainbow effect to the lit columns based on the audio input"
+    },
+    {
+     "t": "li",
+     "html": "snakePattern(bool reverse): Displays a \"snake\" pattern that moves forward or backward across the matrix."
+    },
+    {
+     "t": "li",
+     "html": "rainbowWave(): Displays a rainbow wave animation across the matrix."
+    },
+    {
+     "t": "li",
+     "html": "Scroll(int pos): Generates a color based on a virtual color wheel."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "first fixing the arduino with screws, nails and nuts"
+    },
+    {
+     "t": "p",
+     "html": "assemble the power supply with nails inside the wooden base and pass the wire through the project back wall hole"
+    },
+    {
+     "t": "p",
+     "html": "Assemble the neopixel component housing"
+    },
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/04.webp",
+     "w": 577,
+     "h": 791
+    },
+    {
+     "t": "p",
+     "html": "assemple dome enclosure part"
+    },
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/05.webp",
+     "w": 577,
+     "h": 791
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I wanted to use slider switches to switch between modes. I asked Abdelrahman if there was a toggle switch available, but they forgot to bring one. So, I decided to use the slider switch from the kit instead. However, I faced a challenge figuring out how to secure it in place. Abdelrahman then suggested using a slider switch with a PCB since it has a screw hole, allowing me to fix it onto the wood securely"
+    },
+    {
+     "t": "p",
+     "html": "There was an issue with the wood we received in the lab; it was supposed to be 3 mm thick, but in reality, some pieces measured 3.7 mm or even 4 mm. The same problem occurred with the acrylic; not all sheets were exactly 3 mm as expected. Since my design was based on precise 3mm fitting holes, I had to adjust everything manually. In the end, sandpaper and the saw became my best friends in fixing this issue!"
+    },
+    {
+     "t": "p",
+     "html": "The living hinges in my project didn’t work at all at first because I had designed them incorrectly. Asmaa and Eman, the specialists in the lab, suggested that I check one of the lab’s living hinge samples and adjust my design accordingly. However, the sample they provided was meant for larger designs, which didn’t fit my project. Later, I found a smaller design that used living hinges and tried to scale it down and replicate it until I finally got it to work properly."
+    },
+    {
+     "t": "p",
+     "html": "At first, when I tried to print my brackets, it went completely wrong. I double-checked everything, but there didn’t seem to be any issues with my design. Eman then pointed out that the problem was with the PLA filament itself. So, I reprinted it using a different filament."
+    },
+    {
+     "t": "p",
+     "html": "Before reprinting, I tried fixing it manually. I used sandpaper and other tools to smooth it out. I even attempted to use a blower to apply heat, hoping it would help soften and reshape the part. Unfortunately, it ended up melting down instead!"
+    },
+    {
+     "t": "p",
+     "html": "I didn’t want to use crocodile jumpers for the on/off switch, so Abdulrahman brought me a copper terminal and attached it to the switch pins. I wasn’t sure how to cut the power supply wire to pass it through the hole. He suggested removing the nails, threading the wire through the hole, then repositioning it and securing it back with the nails."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/batool-khalifa-islamic-pattern-clock/06.webp",
+     "w": 361,
+     "h": 459
+    },
+    {
+     "t": "p",
+     "html": "While designing and fabricating, I made a few mistakes in the wooden dome Design Issue I didn’t notice that there was a gap between the ribs and the hexagonal base in the design phase. However, when I assembled all the pieces, the structure held together well and fit perfectly.\nand a Fabrication Issues I didn’t adjust the wood thickness properly, knowing it wasn’t exactly 3 mm. I should have increased the machine’s power slightly.\nI also didn’t secure the wood properly in the machine because it was slightly curved, which led to imperfect laser cuts. As a result, I had to manually refine the pieces using a cutter blade."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I would work more on the music visualizer mode to fit it perfectly. I heard about a component called <a href=\"https://www.amazon.com/gp/product/B00X0K30I6/ref=oh_aui_detailpage_o03_s00?ie=UTF8&amp;psc=1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Sparkfun Spectrum Shield</a>, which would be perfect in the future because it allows splitting the audio signal into 7 separate channels (bass, mids, treb). This is important for the music visualizer to respond only to bass."
+    },
+    {
+     "t": "li",
+     "html": "I would work more on the enclosure for my project design to be more structured and inspired via the concept"
+    },
+    {
+     "t": "li",
+     "html": "Integrate sound or historical narratives. Adding an audio component with historical context or ambient sound inspired by the mosque’s atmosphere could elevate the experience."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Brackets PLA (stl+gcode)"
+    },
+    {
+     "t": "p",
+     "html": "fusion wooden base"
+    },
+    {
+     "t": "p",
+     "html": "fusion wooden dome"
+    },
+    {
+     "t": "p",
+     "html": "DXF wood"
+    },
+    {
+     "t": "p",
+     "html": "DXF acrylics"
+    },
+    {
+     "t": "p",
+     "html": "code"
+    },
+    {
+     "t": "h",
+     "text": "https://www.instagram.com/batool.m.khalifa/"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [batool.m.khalifa@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

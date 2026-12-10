@@ -1,0 +1,654 @@
+{
+ "slug": "mario-maged-mechano-floor-cleaning-robot",
+ "name": "Mario Maged",
+ "project": "Mechano Floor Cleaning Robot",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Robotics & Vehicles",
+ "type": "Cleaning Robot",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mariomaged/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mariomaged",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-2"
+  },
+  {
+   "title": "week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-3"
+  },
+  {
+   "title": "week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-5"
+  },
+  {
+   "title": "week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-6"
+  },
+  {
+   "title": "week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-7"
+  },
+  {
+   "title": "week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mario-maged-mechano-floor-cleaning-robot/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 1978,
+ "thin": false,
+ "excerpt": "The purpose of the Mechano Smart Floor Cleaning Robot using Arduino project is to create an autonomous and efficient cleaning robot that can navigate through a floor space, detect and avoid…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "meccano robot cleaner cardboard"
+    },
+    {
+     "t": "p",
+     "html": "Example -1- Link"
+    },
+    {
+     "t": "p",
+     "html": "Example -2-Link"
+    },
+    {
+     "t": "p",
+     "html": "The purpose of the Mechano Smart Floor Cleaning Robot using Arduino project is to create an autonomous and efficient cleaning robot that can navigate through a floor space, detect and avoid obstacles, and perform cleaning tasks. The project aims to address the labor-intensive and time-consuming nature of manual floor cleaning, providing a convenient and automated solution for households and small spaces."
+    },
+    {
+     "t": "p",
+     "html": "The problem this project aims to solve is the need for a cost-effective and practical floor cleaning solution that can autonomously clean floors without constant human intervention. Cleaning floors manually can be time-consuming and tiring, especially for busy individuals or those with physical limitations. By building a smart floor cleaning robot, you can significantly reduce the effort and time required for routine floor cleaning, making it a valuable asset for households and small businesses."
+    },
+    {
+     "t": "p",
+     "html": "The inspiration for this project may come from various sources, such as the desire to explore robotics, automation, and artificial intelligence using an Arduino platform. Additionally, it could be inspired by the need for a practical and fun DIY project that combines engineering, electronics, and programming."
+    },
+    {
+     "t": "p",
+     "html": "Below are some images and videos of similar projects that might serve as inspiration"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Softwares:"
+    },
+    {
+     "t": "p",
+     "html": "To develop both the 2D design and the enclosure of the Mechano , as well as to build its 3D model and the accompanying electronics box, I used the software Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "This program allowed me to create accurate and detailed digital representations of different components and system parts, and then assemble them seamlessly. In this way,"
+    },
+    {
+     "t": "p",
+     "html": "I usedGRABCAD and the sent spreadsheet to download the electronic components that I mounted into the design."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://docs.google.com/spreadsheets/d/1EupjkgDfw3_i-wtsu7QAEbRcQ-vdESXtcpJ7gmst3Ms/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">spreadsheet</a>"
+    },
+    {
+     "t": "li",
+     "html": "I started by drawing the Mechano base design and opening holes for wheels and componant"
+    },
+    {
+     "t": "li",
+     "html": "After that i started to extrude it to 70 mm"
+    },
+    {
+     "t": "p",
+     "html": "Plywood sheets : size 3 mm in thickness"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut : EL Malky ML149 Laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "a 3D-printed component that would fix the DC motor in the base"
+    },
+    {
+     "t": "p",
+     "html": "I used an open-source designed I found in the Prusa community"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/01.webp",
+     "w": 524,
+     "h": 315
+    },
+    {
+     "t": "p",
+     "html": "project designe"
+    },
+    {
+     "t": "p",
+     "html": "dc motor holder"
+    },
+    {
+     "t": "p",
+     "html": "In the beginning, I designed the base, as it is the most important part of the design, with making places for the components and openings to install them, along with making T-slots. Then I made an extrude with a thickness of 3 mm, the thickness of the wood, to ensure that the installation holes would be good. Then I began to design one side of the 8 sides, with a height of 70 mm, the height of the design. He took an offset from the base at a height of 70 mm and an extrude of 3 mm, and this is the top. Then I started adding all the components and combining them in the design."
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "li",
+     "html": "the machine is EL Maliky ML 149 CO2 laser cutter, uses laser beam to cut and engrave the plywood sheets."
+    },
+    {
+     "t": "li",
+     "html": "EL- malky laser cutter machine"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "li",
+     "html": "PLYwood sheets 3mm are used with the machine, plywood boasts a light weight and dimensional stability. With laser technology, you can cut the material quickly, without contact and therefore without wear."
+    },
+    {
+     "t": "li",
+     "html": "PLY wood 3mm sheets"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication on the laser cutter:"
+    },
+    {
+     "t": "li",
+     "html": "I turned on the machine, then the file was imported to the PC that's connected to the machine in the form of RLD. file."
+    },
+    {
+     "t": "li",
+     "html": "all the parameters were checked and the file was downloaded to the machine."
+    },
+    {
+     "t": "li",
+     "html": "the plywood sheet was inserted to the machine, the focus was checked using the focus small wood block."
+    },
+    {
+     "t": "li",
+     "html": "by using the (origin) button the origin was adjusted."
+    },
+    {
+     "t": "li",
+     "html": "the file was selected pressing on the ( file) button."
+    },
+    {
+     "t": "li",
+     "html": "then using the (track frame) button we checked that the machine has the right length and width of the book mark."
+    },
+    {
+     "t": "li",
+     "html": "the last step was to press (run) and the machine started the fabrication process."
+    },
+    {
+     "t": "li",
+     "html": "it took it 3 mins to fabricate."
+    },
+    {
+     "t": "p",
+     "html": "3D printing (Ultimaker Cura)"
+    },
+    {
+     "t": "li",
+     "html": "I took the stl file of the braket and moved it to Cura to set it up for 3D printing"
+    },
+    {
+     "t": "li",
+     "html": "I checked the dimensions of the braket and the scale"
+    },
+    {
+     "t": "li",
+     "html": "I chose Prusa i3 Mk/ Mk3s , Generic PLA"
+    },
+    {
+     "t": "li",
+     "html": "From the settings i chose:"
+    },
+    {
+     "t": "p",
+     "html": "Resolution 0.2 mm"
+    },
+    {
+     "t": "p",
+     "html": "Infill 20%"
+    },
+    {
+     "t": "p",
+     "html": "Temprature 215 C for PLA"
+    },
+    {
+     "t": "p",
+     "html": "The model didn't need any support or adhesion"
+    },
+    {
+     "t": "li",
+     "html": "Time:\n1h 42mins"
+    },
+    {
+     "t": "li",
+     "html": "Weight:"
+    },
+    {
+     "t": "p",
+     "html": "15 g"
+    },
+    {
+     "t": "p",
+     "html": "At last , the model is exported in G-code format"
+    },
+    {
+     "t": "p",
+     "html": "STL FILES"
+    },
+    {
+     "t": "p",
+     "html": "ai FILES"
+    },
+    {
+     "t": "p",
+     "html": "RD WORKS"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/02.webp",
+     "w": 800,
+     "h": 370
+    },
+    {
+     "t": "p",
+     "html": "CURA"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Inputs:"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic Sensor: This sensor measures distance by sending out sound waves and listening for echoes. It's connected as follows:Trigger Pin (Trig): Connected to Arduino Pin 7Echo Pin: Connected to Arduino Pin 8"
+    },
+    {
+     "t": "li",
+     "html": "Trigger Pin (Trig): Connected to Arduino Pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Echo Pin: Connected to Arduino Pin 8"
+    },
+    {
+     "t": "li",
+     "html": "Infrared Sensor: This sensor detects the presence of objects by emitting and detecting infrared light. Its connection is:Signal Pin: Connected to Arduino Pin 2"
+    },
+    {
+     "t": "li",
+     "html": "Signal Pin: Connected to Arduino Pin 2"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Module: This module enables wireless communication for remote control:Connected to the Arduino for serial communication (RX and TX pins). Make sure to cross-connect RX and TX between the Arduino and the module."
+    },
+    {
+     "t": "li",
+     "html": "Connected to the Arduino for serial communication (RX and TX pins). Make sure to cross-connect RX and TX between the Arduino and the module."
+    },
+    {
+     "t": "p",
+     "html": "Outputs: 4. Battery Voltage Display: This display shows the current battery voltage. The connection method may vary depending on the type of display used. Typically, it connects to the Arduino's analog pin."
+    },
+    {
+     "t": "li",
+     "html": "DC Motors: These motors control the robot's movement. The connections typically involve an H-bridge motor driver to control the motor direction and speed. Here are example connections for one motor (you'll need two for a robot with differential drive):Motor Power: Connected to a 12V power source (battery)Motor Ground: Connected to the ground of the batteryMotor Control (PWM): Connected to an H-bridge motor driver (e.g., L298N)H-Bridge Inputs (IN1 and IN2): Connected to Arduino Pins 10 and 11 (for motor control)"
+    },
+    {
+     "t": "li",
+     "html": "Motor Power: Connected to a 12V power source (battery)"
+    },
+    {
+     "t": "li",
+     "html": "Motor Ground: Connected to the ground of the battery"
+    },
+    {
+     "t": "li",
+     "html": "Motor Control (PWM): Connected to an H-bridge motor driver (e.g., L298N)"
+    },
+    {
+     "t": "li",
+     "html": "H-Bridge Inputs (IN1 and IN2): Connected to Arduino Pins 10 and 11 (for motor control)"
+    },
+    {
+     "t": "li",
+     "html": "Arduino: The Arduino receives data from the sensors, processes it, and controls the robot's movement. Additionally, it communicates with the Bluetooth module. Here are the key connections:Power: Connected to a 5V power source (e.g., from the Arduino)Ground: Connected to the ground of the batteryArduino Pin 7: Connects to the Ultrasonic Sensor's Trigger Pin (Trig)Arduino Pin 8: Connects to the Ultrasonic Sensor's Echo PinArduino Pin 2: Connects to the Infrared Sensor's Signal PinArduino Pins 10 and 11: Connect to the H-Bridge Inputs (IN1 and IN2) for motor controlSerial Pins (RX and TX): Connected to the Bluetooth module for wireless communication"
+    },
+    {
+     "t": "li",
+     "html": "Power: Connected to a 5V power source (e.g., from the Arduino)"
+    },
+    {
+     "t": "li",
+     "html": "Ground: Connected to the ground of the battery"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Pin 7: Connects to the Ultrasonic Sensor's Trigger Pin (Trig)"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Pin 8: Connects to the Ultrasonic Sensor's Echo Pin"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Pin 2: Connects to the Infrared Sensor's Signal Pin"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Pins 10 and 11: Connect to the H-Bridge Inputs (IN1 and IN2) for motor control"
+    },
+    {
+     "t": "li",
+     "html": "Serial Pins (RX and TX): Connected to the Bluetooth module for wireless communication"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/03.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "li",
+     "html": "Software:Arduino ide"
+    },
+    {
+     "t": "li",
+     "html": "Arduino ide"
+    },
+    {
+     "t": "li",
+     "html": "Tools:3D modeling software: Fusion 360Electronics design software: tinkerCad"
+    },
+    {
+     "t": "li",
+     "html": "3D modeling software: Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "Electronics design software: tinkerCad"
+    },
+    {
+     "t": "li",
+     "html": "Components:Microcontrollers: ArduinoSensors: Ultrasonic sensors, infrared sensorsMotors: DC motorsPower supplies: Lithium-ion batteries, power adapters for charging the batteryCommunication modules: Bluetooth modules"
+    },
+    {
+     "t": "li",
+     "html": "Microcontrollers: Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Sensors: Ultrasonic sensors, infrared sensors"
+    },
+    {
+     "t": "li",
+     "html": "Motors: DC motors"
+    },
+    {
+     "t": "li",
+     "html": "Power supplies: Lithium-ion batteries, power adapters for charging the battery"
+    },
+    {
+     "t": "li",
+     "html": "Communication modules: Bluetooth modules"
+    },
+    {
+     "t": "p",
+     "html": "I first started searching for used sensors and motors and found that 12 volts is the best choice to power the circuit, and I used the 5 volt output from the Arduino to power the sensors and the Bluetooth module"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Code with describtion"
+    },
+    {
+     "t": "h",
+     "text": "Logic:"
+    },
+    {
+     "t": "p",
+     "html": "In the setup function, the pins for the sensors, motors, LED, and serial communication are initialized."
+    },
+    {
+     "t": "p",
+     "html": "In the loop function, the robot continuously performs the following steps:"
+    },
+    {
+     "t": "p",
+     "html": "Reads data from the IR sensor to detect obstacles."
+    },
+    {
+     "t": "p",
+     "html": "Reads data from the ultrasonic sensor to measure distances."
+    },
+    {
+     "t": "p",
+     "html": "Checks for commands sent via serial communication (e.g., 'F', 'B', 'L', 'R', 'S')."
+    },
+    {
+     "t": "p",
+     "html": "If 'S' is received via serial communication, all motors are stopped."
+    },
+    {
+     "t": "p",
+     "html": "For obstacle avoidance:"
+    },
+    {
+     "t": "p",
+     "html": "If an obstacle is detected by the IR sensor or the distance measured by the ultrasonic sensor is less than 15 cm, and the command is not 'B' (backward), all motors are stopped to avoid collisions."
+    },
+    {
+     "t": "p",
+     "html": "If no obstacles are detected and specific movement commands are received:"
+    },
+    {
+     "t": "p",
+     "html": "'F' (forward): The robot moves forward by setting the appropriate motor pins."
+    },
+    {
+     "t": "p",
+     "html": "'B' (backward): The robot moves backward by reversing the left and right motors."
+    },
+    {
+     "t": "p",
+     "html": "'L' (left): The robot turns left by rotating the left motors forward."
+    },
+    {
+     "t": "p",
+     "html": "'R' (right): The robot turns right by rotating the right motors forward."
+    },
+    {
+     "t": "p",
+     "html": "If the robot is commanded to turn left or right, but an obstacle is detected (IR sensor low and distance &lt; 15 cm), it stops the motors to prevent collision."
+    },
+    {
+     "t": "p",
+     "html": "The LED is turned ON when the IR sensor detects an obstacle and OFF when no obstacle is detected."
+    },
+    {
+     "t": "p",
+     "html": "Adds a delay of 100 milliseconds between iterations to control the loop execution rate."
+    },
+    {
+     "t": "p",
+     "html": "Testing Results:"
+    },
+    {
+     "t": "p",
+     "html": "The testing results"
+    },
+    {
+     "t": "p",
+     "html": "was not bad the robot work correctly after hard work of fixing code and wiring"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Modules in the Project:"
+    },
+    {
+     "t": "p",
+     "html": "IR Sensor: This sensor is used to detect obstacles in front of the robot. It provides a digital signal (LOW for obstacles, HIGH for no obstacles)."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor: This sensor measures distances to objects in front of the robot using ultrasound. It calculates the distance in centimeters and provides this data as input."
+    },
+    {
+     "t": "p",
+     "html": "Motors: There are two pairs of motors for controlling the robot's movement:"
+    },
+    {
+     "t": "p",
+     "html": "Left Motors (Forward and Reverse)"
+    },
+    {
+     "t": "p",
+     "html": "Right Motors (Forward and Reverse)"
+    },
+    {
+     "t": "p",
+     "html": "I first started by installing the moving parts in the base, such as the castor wheel and the DC motor, then I began the process of installing the sides together in the base, then I began by installing the Arduino and the motor driver, adding sensors and wires, and connecting the circuit together. Then I tested the project, then it was time to install the last part, which is the top, and close it well."
+    },
+    {
+     "t": "p",
+     "html": "The testing results"
+    },
+    {
+     "t": "p",
+     "html": "was not bad the robot work correctly after hard work of fixing code and wiring"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I faced a problem in programming. It was about giving a command to go forward and then immediately backward without giving the command to stop. The code was freezing, and the advice was effective. It was about writing commands to the motors, not only high, but commands should be given to the rest of the motors at low."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "During the design stage, I struggled a lot and searched, but the solution was at the hands of Esraa, so she directed me in a proper way, By taking the offset from the base and adding an additional 3 mm to avoid this, this method succeeded in reducing the distances between the faces."
+    },
+    {
+     "t": "p",
+     "html": "and I was able to overcome this problem. In the code stage, research and Tutorials were the solution."
+    },
+    {
+     "t": "p",
+     "html": "The mistakes I made were that the shape was octagonal, which was difficult to close, and it would have been better to 3D print the design in the shape of a circle."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/04.webp",
+     "w": 800,
+     "h": 1097
+    },
+    {
+     "t": "p",
+     "html": "the first fabrication"
+    },
+    {
+     "t": "p",
+     "html": "after implementation"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Adding a water tank to add the option of cleaning with water and adding a movable drawer part to remove the dust resulting from the cleaning process"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "project designe"
+    },
+    {
+     "t": "p",
+     "html": "dc motor holder"
+    },
+    {
+     "t": "p",
+     "html": "CODE"
+    },
+    {
+     "t": "p",
+     "html": "STL FILES"
+    },
+    {
+     "t": "p",
+     "html": "ai FILES"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at maryiomaged@gmail.com"
+    }
+   ]
+  }
+ ]
+}

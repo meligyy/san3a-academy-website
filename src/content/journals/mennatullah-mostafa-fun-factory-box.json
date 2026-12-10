@@ -1,0 +1,2190 @@
+{
+ "slug": "mennatullah-mostafa-fun-factory-box",
+ "name": "Mennatullah Mostafa",
+ "project": "Fun Factory Box",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Education & Kids",
+ "type": "Interactive Toy",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa",
+ "pages": [
+  {
+   "title": "Menna Lasheen",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/week-8-journal"
+  },
+  {
+   "title": "New Idea Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/new-idea-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-mennatullahmostafa/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mennatullah-mostafa-fun-factory-box/cover.jpg",
+  "w": 1000,
+  "h": 770
+ },
+ "videos": [],
+ "words": 3387,
+ "thin": false,
+ "excerpt": "The idea of my project is to create a Montessori busy box designed to engage and educate young children from 3 to 6 years. This project addresses the issue of young children being curious and often…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fun Factory Box"
+    },
+    {
+     "t": "p",
+     "html": "The idea of my project is to create a Montessori busy box designed to engage and educate young children from 3 to 6 years. This project addresses the issue of young children being curious and often playing with dangerous items like switches, plugs, and fans and the issue of being stuck to screens and mobile phones. By providing a safe and stimulating alternative, the busy box allows children to satisfy their curiosity and learn through play which emphasize hands-on learning and exploration without the risk of injury. This busy board will include gears, buttons, lamp, buzzer, motor, and a Whack-a-Mole game, all controlled by Arduino. One of my dreams is to create my own business designing STEM kits and Montessori boxes for kids. I’m thrilled to make this first step with the Fun Factory Box and help children learn while having fun."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "I used fusion 360 application to sketch the design of the box, and save the design as .dxf."
+    },
+    {
+     "t": "h",
+     "text": "GrabCAD"
+    },
+    {
+     "t": "p",
+     "html": "This app were used to download the components needed in the project in order to add it into fusion to the assemle the vitually to the design."
+    },
+    {
+     "t": "h",
+     "text": "Laser work V6"
+    },
+    {
+     "t": "p",
+     "html": "I used LaserWork V6 Application in order to prepare the .dxf prepared on fusion and save it to RLD. file."
+    },
+    {
+     "t": "h",
+     "text": "UltiMaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "I used UltiMaker Cura Application in order to prepare my. stl file for printing and save it as .gcode."
+    },
+    {
+     "t": "h",
+     "text": "First Component: Top Panel"
+    },
+    {
+     "t": "p",
+     "html": "I started to measure the dimensions of the components needed in my project to draw it in Fusion, so as you can see in the left side for the whack -a -mole game it has the LCD Screen place, the buttons and the LED holders, on the right side you will find a rectangular frame for the x-o game, halogen lamp and switch, Dc -motor, servo motor and 2-potentiometers and the empty place is for the Gears."
+    },
+    {
+     "t": "p",
+     "html": "i made new sketch fie creating the gears using Add in option in Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Top.dxf"
+    },
+    {
+     "t": "p",
+     "html": "X-O.dxf"
+    },
+    {
+     "t": "h",
+     "text": "Second Component: bottom Panel"
+    },
+    {
+     "t": "p",
+     "html": "The bottom panel wasn't that hard like the top, just i drew the dimensions of the H-Bridge and download STEP File of the H-bridge from GrabCAD and joint it to the panel."
+    },
+    {
+     "t": "h",
+     "text": "Third: Sides"
+    },
+    {
+     "t": "p",
+     "html": "For the sides i decided to use the t-slots, and on the right side you can see 3-holes, 2 of them for the adapter terminals as my project needs 2-adapters and one hole for the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "frontside.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Right side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Left side .dxf"
+    },
+    {
+     "t": "h",
+     "text": "Final Design"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/01.webp",
+     "w": 800,
+     "h": 463
+    },
+    {
+     "t": "p",
+     "html": "Box.F3Z"
+    },
+    {
+     "t": "h",
+     "text": "Filament"
+    },
+    {
+     "t": "p",
+     "html": "PLA filament is an affordable material that can be used in 3D printers to print the desired model."
+    },
+    {
+     "t": "h",
+     "text": "Prusa 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Prusa i3 MK2 printer can read g.code file and print the 3D model."
+    },
+    {
+     "t": "h",
+     "text": "Plywood"
+    },
+    {
+     "t": "p",
+     "html": "Plywood 3mm is the material used in my design on laser cutting machine."
+    },
+    {
+     "t": "h",
+     "text": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "This Laser cutter Machine used to emit a laser that can cut and engrave according to the settled power and speed."
+    },
+    {
+     "t": "p",
+     "html": "Preparing for laser cutting:"
+    },
+    {
+     "t": "li",
+     "html": "Open LaserWork and Import the saved dxf files."
+    },
+    {
+     "t": "li",
+     "html": "Select the parts needed to cut and make it black, while the parts needed to be scanned with Red"
+    },
+    {
+     "t": "li",
+     "html": "Adjust the power and speed of each.\nCut: Speed 40, Power 45\nScan: Speed 250, Power 30"
+    },
+    {
+     "t": "li",
+     "html": "Save file as .RLD."
+    },
+    {
+     "t": "li",
+     "html": "Turn on the machine from the green circular button."
+    },
+    {
+     "t": "li",
+     "html": "Open Laser work from the PC connected to the machine , and open my .rld file."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that the power and speed of cut and scan are adjusted."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that the origin of software is correctly set with the machine."
+    },
+    {
+     "t": "li",
+     "html": "Press download, so that the file will be downloaded to the machine."
+    },
+    {
+     "t": "li",
+     "html": "Now, from the machine, press on File button., and select my file."
+    },
+    {
+     "t": "li",
+     "html": "Put my plywood sheet in the desired place, where the nozzel is pointing to the sheet, make sure its fixed."
+    },
+    {
+     "t": "li",
+     "html": "Move the nozzel to the desired place on the wood, the press origin to set it as the origin that i wanted."
+    },
+    {
+     "t": "li",
+     "html": "Adjust the focus."
+    },
+    {
+     "t": "li",
+     "html": "Press on frame button to see the area of cutting and make sure that its okay."
+    },
+    {
+     "t": "li",
+     "html": "Close the door, and press start."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/02.webp",
+     "w": 529,
+     "h": 458
+    },
+    {
+     "t": "p",
+     "html": "Propeller.rld"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Using Fritzing app to build my own circuit virtually, as my circuit has a huge number of wires, so that helps me to make the circuit identified and clear for me."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/03.webp",
+     "w": 800,
+     "h": 184
+    },
+    {
+     "t": "h",
+     "text": "Building the circuit:"
+    },
+    {
+     "t": "p",
+     "html": "My circuit includes:"
+    },
+    {
+     "t": "p",
+     "html": "*The Microcontroller: Arduino Nano."
+    },
+    {
+     "t": "p",
+     "html": "*The power: two-adaptors 5V and 9V."
+    },
+    {
+     "t": "li",
+     "html": "Whack-A-Mole Game: For this game i used 5-push buttons, one to start the game and four for playing, also i used 4-LEDs with different colors, and a LCD I2C Module to display the timer and the score, buzzer."
+    },
+    {
+     "t": "li",
+     "html": "Controlling a Fan with potentiometer: For this part i used Hobby gear Dc Motor, H-bridge to control the speed of the moto, potentiometer."
+    },
+    {
+     "t": "li",
+     "html": "Lamp: I used Relay, Halogen Lamp, and switch."
+    },
+    {
+     "t": "li",
+     "html": "Steering wheel: I used servo motor and potentiometer."
+    },
+    {
+     "t": "h",
+     "text": "5 volts and 9 volts Adaptors"
+    },
+    {
+     "t": "p",
+     "html": "At the beginning i wanted to used 9volts battery and 4.5 volts battery instead of using adaptors but the instructors advised me to use adaptors."
+    },
+    {
+     "t": "h",
+     "text": "5-volts adaptor:"
+    },
+    {
+     "t": "p",
+     "html": "Connected to the VIn of Arduino to power up Arduino."
+    },
+    {
+     "t": "h",
+     "text": "9- volts adaptor:"
+    },
+    {
+     "t": "p",
+     "html": "Connected to the H-bridge, Relay and Halogen Lamp."
+    },
+    {
+     "t": "p",
+     "html": "And common GND for all."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Programing on Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Arduino.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt; //including the required libraries"
+    },
+    {
+     "t": "p",
+     "html": "#define startButton 1 //defining the start button"
+    },
+    {
+     "t": "p",
+     "html": "#define Button1 6"
+    },
+    {
+     "t": "p",
+     "html": "#define Button2 7"
+    },
+    {
+     "t": "p",
+     "html": "#define Button3 8"
+    },
+    {
+     "t": "p",
+     "html": "#define Button4 9 //defining the button pins, which when pushed whack the mole"
+    },
+    {
+     "t": "p",
+     "html": "#define LED1 2"
+    },
+    {
+     "t": "p",
+     "html": "#define LED2 3"
+    },
+    {
+     "t": "p",
+     "html": "#define LED3 4"
+    },
+    {
+     "t": "p",
+     "html": "#define LED4 5 //defining the LED Pins (moles)"
+    },
+    {
+     "t": "p",
+     "html": "#define buzzer 10 //Analogpin for different tones"
+    },
+    {
+     "t": "p",
+     "html": "#define motorspeed 11 //Analogpin to change speed of rotation"
+    },
+    {
+     "t": "p",
+     "html": "#define motor 12"
+    },
+    {
+     "t": "p",
+     "html": "#define potentiometer A6 // Potentiometer connected at A6"
+    },
+    {
+     "t": "p",
+     "html": "#define LampSwitch A0 //Halogen Lamp switch"
+    },
+    {
+     "t": "p",
+     "html": "#define Relay 13 //relay controlling Halogen Lamp"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Servo myservo; // create Servo object to control a servo"
+    },
+    {
+     "t": "p",
+     "html": "#define potentiometer2 A2"
+    },
+    {
+     "t": "p",
+     "html": "#define beebButton A1"
+    },
+    {
+     "t": "p",
+     "html": "int potvalue; // variable to read potentiometer value"
+    },
+    {
+     "t": "p",
+     "html": "int potVal = 0; // variable to store value of potentiomter"
+    },
+    {
+     "t": "p",
+     "html": "bool buttonstart = 0; //needed to read the start button"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate4 = 0; //currentbuttonstates"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate4 = 0; //previousbuttonstates"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_4 = 0; //needed to read the LEDs"
+    },
+    {
+     "t": "p",
+     "html": "bool timereset = 0; //resets the millis every time the state goes to start"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long time = 0; //stores the time, which is going by"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long ptime = 0; //stores the previous time"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long gtime = 0; //stores the time, which is going by until the button is pushed"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long gametime = 60000; //defining the gametime (60sec)"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long moleinterval = 1500; //defining the time you have to whack the mole (2sec)"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long moletime = 0; //stores the time, when the random LED went HIGH"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long score = 0; //stores the score"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long mole = 0; //later needed for the random function"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2); //defining the LCD Display"
+    },
+    {
+     "t": "p",
+     "html": "enum state {"
+    },
+    {
+     "t": "p",
+     "html": "menu,"
+    },
+    {
+     "t": "p",
+     "html": "start,"
+    },
+    {
+     "t": "p",
+     "html": "end,"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "state game = menu; //state machine for the menu and start case"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight(); //initialize LCD Display"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(startButton, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button1, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button2, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button3, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button4, INPUT_PULLUP); //defining all Buttons as Pullups for less cables"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzzer, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED1, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED2, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED3, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED4, OUTPUT); //defining LEDs as outputs"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(motorspeed, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(motor, OUTPUT); //motor"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Relay, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LampSwitch, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.attach(A3); // attaches the servo on pin 9 to the Servo object"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(potentiometer2, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(beebButton, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// Servo and potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "potvalue = analogRead(potentiometer2); // reads the value of the potentiometer (0 to 1023)"
+    },
+    {
+     "t": "p",
+     "html": "potvalue = map(potvalue, 0, 1023, 10, 170); // scale it to use it with the servo (0 to 180)"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(potvalue); // sets servo position according to the scaled value"
+    },
+    {
+     "t": "p",
+     "html": "delay(15); // waits for the servo to get there"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(beebButton) == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(15);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Halogen Lamp"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(LampSwitch) == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Relay, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Relay, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Fan speed Code:"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(motor, HIGH); // Set motor to rotate in one direction."
+    },
+    {
+     "t": "p",
+     "html": "potVal = analogRead(potentiometer);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(motorspeed, (map(potVal, 0, 1023, 0, 190))); //controlling motor speed according to potentiometer value"
+    },
+    {
+     "t": "p",
+     "html": "//Whack-A-Mole code:"
+    },
+    {
+     "t": "p",
+     "html": "time = millis(); //storing the current time in time"
+    },
+    {
+     "t": "p",
+     "html": "buttonstart = !digitalRead(startButton);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate1 = !digitalRead(Button1);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate2 = !digitalRead(Button2);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate3 = !digitalRead(Button3);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate4 = !digitalRead(Button4); //reading all Buttons (! because they are pullups)"
+    },
+    {
+     "t": "p",
+     "html": "LED_1 = digitalRead(LED1);"
+    },
+    {
+     "t": "p",
+     "html": "LED_2 = digitalRead(LED2);"
+    },
+    {
+     "t": "p",
+     "html": "LED_3 = digitalRead(LED3);"
+    },
+    {
+     "t": "p",
+     "html": "LED_4 = digitalRead(LED4); //reading all the LEDs"
+    },
+    {
+     "t": "p",
+     "html": "switch (game) {"
+    },
+    {
+     "t": "p",
+     "html": "case menu:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:\"); //printing playtime on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(gametime / 1000); //printing the gametime in sec on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Press Start\");"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonstart) {"
+    },
+    {
+     "t": "p",
+     "html": "gtime = time; //sets gtime to the current time"
+    },
+    {
+     "t": "p",
+     "html": "game = start; //if the start Button is pushed the state goes to start"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear(); //clearing the Display"
+    },
+    {
+     "t": "p",
+     "html": "score = 0; //setting score to zero every restart"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 200, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 500, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 1000, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break; //case menu"
+    },
+    {
+     "t": "p",
+     "html": "case start:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "time = time - gtime; //sets time to the time going by after the button was pushed"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print((gametime - time) / 1000); //printing gametime on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Score:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score); //printing the score on the Display"
+    },
+    {
+     "t": "p",
+     "html": "if (!LED_1 &amp;&amp; !LED_2 &amp;&amp; !LED_3 &amp;&amp; !LED_4) //if no LED is shining"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "mole = random(2, 6); //pick a random LED Pin"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(mole, HIGH); //turn the random LED on"
+    },
+    {
+     "t": "p",
+     "html": "moletime = time;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_1 &amp;&amp; cButtonstate1 &amp;&amp; !pButtonstate1) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_2 &amp;&amp; cButtonstate2 &amp;&amp; !pButtonstate2) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_3 &amp;&amp; cButtonstate3 &amp;&amp; !pButtonstate3) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_4 &amp;&amp; cButtonstate4 &amp;&amp; !pButtonstate4) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (time - moletime &gt; moleinterval) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW); //if the moletime is expired, then set all LEDs to low"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate1 = cButtonstate1;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate2 = cButtonstate2;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate3 = cButtonstate3;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate4 = cButtonstate4; //setting all previous button states to the current button state"
+    },
+    {
+     "t": "p",
+     "html": "if (time &gt;= gametime) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 1800, 300); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "game = end; //if gametime is reached, then clear the Display and go to the end sate"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "case end:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Score:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonstart) {"
+    },
+    {
+     "t": "p",
+     "html": "game = menu; //if the startbutton is pushed, go back in the menu state"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Arduino.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt; //including the required libraries"
+    },
+    {
+     "t": "p",
+     "html": "#define startButton 1 //defining the start button"
+    },
+    {
+     "t": "p",
+     "html": "#define Button1 6"
+    },
+    {
+     "t": "p",
+     "html": "#define Button2 7"
+    },
+    {
+     "t": "p",
+     "html": "#define Button3 8"
+    },
+    {
+     "t": "p",
+     "html": "#define Button4 9 //defining the button pins, which when pushed whack the mole"
+    },
+    {
+     "t": "p",
+     "html": "#define LED1 2"
+    },
+    {
+     "t": "p",
+     "html": "#define LED2 3"
+    },
+    {
+     "t": "p",
+     "html": "#define LED3 4"
+    },
+    {
+     "t": "p",
+     "html": "#define LED4 5 //defining the LED Pins (moles)"
+    },
+    {
+     "t": "p",
+     "html": "#define buzzer 10 //Analogpin for different tones"
+    },
+    {
+     "t": "p",
+     "html": "#define motorspeed 11 //Analogpin to change speed of rotation"
+    },
+    {
+     "t": "p",
+     "html": "#define motor 12"
+    },
+    {
+     "t": "p",
+     "html": "#define potentiometer A6 // Potentiometer connected at A6"
+    },
+    {
+     "t": "p",
+     "html": "#define LampSwitch A0 //Halogen Lamp switch"
+    },
+    {
+     "t": "p",
+     "html": "#define Relay 13 //relay controlling Halogen Lamp"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Servo myservo; // create Servo object to control a servo"
+    },
+    {
+     "t": "p",
+     "html": "#define potentiometer2 A2"
+    },
+    {
+     "t": "p",
+     "html": "#define beebButton A1"
+    },
+    {
+     "t": "p",
+     "html": "int potvalue; // variable to read potentiometer value"
+    },
+    {
+     "t": "p",
+     "html": "int potVal = 0; // variable to store value of potentiomter"
+    },
+    {
+     "t": "p",
+     "html": "bool buttonstart = 0; //needed to read the start button"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool cButtonstate4 = 0; //currentbuttonstates"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool pButtonstate4 = 0; //previousbuttonstates"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_2 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_3 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "bool LED_4 = 0; //needed to read the LEDs"
+    },
+    {
+     "t": "p",
+     "html": "bool timereset = 0; //resets the millis every time the state goes to start"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long time = 0; //stores the time, which is going by"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long ptime = 0; //stores the previous time"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long gtime = 0; //stores the time, which is going by until the button is pushed"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long gametime = 60000; //defining the gametime (60sec)"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long moleinterval = 1500; //defining the time you have to whack the mole (2sec)"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long moletime = 0; //stores the time, when the random LED went HIGH"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long score = 0; //stores the score"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long mole = 0; //later needed for the random function"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2); //defining the LCD Display"
+    },
+    {
+     "t": "p",
+     "html": "enum state {"
+    },
+    {
+     "t": "p",
+     "html": "menu,"
+    },
+    {
+     "t": "p",
+     "html": "start,"
+    },
+    {
+     "t": "p",
+     "html": "end,"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "state game = menu; //state machine for the menu and start case"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight(); //initialize LCD Display"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(startButton, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button1, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button2, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button3, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Button4, INPUT_PULLUP); //defining all Buttons as Pullups for less cables"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzzer, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED1, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED2, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED3, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED4, OUTPUT); //defining LEDs as outputs"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(motorspeed, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(motor, OUTPUT); //motor"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Relay, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LampSwitch, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.attach(A3); // attaches the servo on pin 9 to the Servo object"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(potentiometer2, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(90);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(beebButton, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// Servo and potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "potvalue = analogRead(potentiometer2); // reads the value of the potentiometer (0 to 1023)"
+    },
+    {
+     "t": "p",
+     "html": "potvalue = map(potvalue, 0, 1023, 10, 170); // scale it to use it with the servo (0 to 180)"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(potvalue); // sets servo position according to the scaled value"
+    },
+    {
+     "t": "p",
+     "html": "delay(15); // waits for the servo to get there"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(beebButton) == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(15);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Halogen Lamp"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(LampSwitch) == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Relay, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Relay, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Fan speed Code:"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(motor, HIGH); // Set motor to rotate in one direction."
+    },
+    {
+     "t": "p",
+     "html": "potVal = analogRead(potentiometer);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(motorspeed, (map(potVal, 0, 1023, 0, 190))); //controlling motor speed according to potentiometer value"
+    },
+    {
+     "t": "p",
+     "html": "//Whack-A-Mole code:"
+    },
+    {
+     "t": "p",
+     "html": "time = millis(); //storing the current time in time"
+    },
+    {
+     "t": "p",
+     "html": "buttonstart = !digitalRead(startButton);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate1 = !digitalRead(Button1);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate2 = !digitalRead(Button2);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate3 = !digitalRead(Button3);"
+    },
+    {
+     "t": "p",
+     "html": "cButtonstate4 = !digitalRead(Button4); //reading all Buttons (! because they are pullups)"
+    },
+    {
+     "t": "p",
+     "html": "LED_1 = digitalRead(LED1);"
+    },
+    {
+     "t": "p",
+     "html": "LED_2 = digitalRead(LED2);"
+    },
+    {
+     "t": "p",
+     "html": "LED_3 = digitalRead(LED3);"
+    },
+    {
+     "t": "p",
+     "html": "LED_4 = digitalRead(LED4); //reading all the LEDs"
+    },
+    {
+     "t": "p",
+     "html": "switch (game) {"
+    },
+    {
+     "t": "p",
+     "html": "case menu:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:\"); //printing playtime on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(gametime / 1000); //printing the gametime in sec on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Press Start\");"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonstart) {"
+    },
+    {
+     "t": "p",
+     "html": "gtime = time; //sets gtime to the current time"
+    },
+    {
+     "t": "p",
+     "html": "game = start; //if the start Button is pushed the state goes to start"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear(); //clearing the Display"
+    },
+    {
+     "t": "p",
+     "html": "score = 0; //setting score to zero every restart"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 200, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 500, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 1000, 200); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break; //case menu"
+    },
+    {
+     "t": "p",
+     "html": "case start:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "time = time - gtime; //sets time to the time going by after the button was pushed"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print((gametime - time) / 1000); //printing gametime on the Display"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Score:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score); //printing the score on the Display"
+    },
+    {
+     "t": "p",
+     "html": "if (!LED_1 &amp;&amp; !LED_2 &amp;&amp; !LED_3 &amp;&amp; !LED_4) //if no LED is shining"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "mole = random(2, 6); //pick a random LED Pin"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(mole, HIGH); //turn the random LED on"
+    },
+    {
+     "t": "p",
+     "html": "moletime = time;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_1 &amp;&amp; cButtonstate1 &amp;&amp; !pButtonstate1) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_2 &amp;&amp; cButtonstate2 &amp;&amp; !pButtonstate2) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_3 &amp;&amp; cButtonstate3 &amp;&amp; !pButtonstate3) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (LED_4 &amp;&amp; cButtonstate4 &amp;&amp; !pButtonstate4) {"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "moletime = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (time - moletime &gt; moleinterval) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW); //if the moletime is expired, then set all LEDs to low"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate1 = cButtonstate1;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate2 = cButtonstate2;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate3 = cButtonstate3;"
+    },
+    {
+     "t": "p",
+     "html": "pButtonstate4 = cButtonstate4; //setting all previous button states to the current button state"
+    },
+    {
+     "t": "p",
+     "html": "if (time &gt;= gametime) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 1800, 300); //Pin,Frequency,Duration"
+    },
+    {
+     "t": "p",
+     "html": "game = end; //if gametime is reached, then clear the Display and go to the end sate"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "case end:"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Play time:0\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Score:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED1, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED2, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED3, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LED4, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonstart) {"
+    },
+    {
+     "t": "p",
+     "html": "game = menu; //if the startbutton is pushed, go back in the menu state"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Flow Chart"
+    },
+    {
+     "t": "p",
+     "html": "1. Start Game"
+    },
+    {
+     "t": "li",
+     "html": "Start Button Pressed?Yes → Start the Game No → Wait for Start Button"
+    },
+    {
+     "t": "li",
+     "html": "Yes → Start the Game"
+    },
+    {
+     "t": "li",
+     "html": "No → Wait for Start Button"
+    },
+    {
+     "t": "p",
+     "html": "2. Game Setup"
+    },
+    {
+     "t": "li",
+     "html": "Initialize LCD with \"Whack-a-Mole Game!\""
+    },
+    {
+     "t": "li",
+     "html": "Set all LEDs and score to 0"
+    },
+    {
+     "t": "li",
+     "html": "Randomly select an LED when turned ON"
+    },
+    {
+     "t": "p",
+     "html": "3. Game Running"
+    },
+    {
+     "t": "li",
+     "html": "Player Button Pressed?Correct Button?Yes → Increment Score and Turn Off LED, Randomly Light Another LEDNo → Continue Waiting for Correct Button and keep the score without increment"
+    },
+    {
+     "t": "li",
+     "html": "Correct Button?Yes → Increment Score and Turn Off LED, Randomly Light Another LEDNo → Continue Waiting for Correct Button and keep the score without increment"
+    },
+    {
+     "t": "li",
+     "html": "Yes → Increment Score and Turn Off LED, Randomly Light Another LED"
+    },
+    {
+     "t": "li",
+     "html": "No → Continue Waiting for Correct Button and keep the score without increment"
+    },
+    {
+     "t": "li",
+     "html": "Time Over?Yes → Show Final ScoreNo → Continue Game Loop"
+    },
+    {
+     "t": "li",
+     "html": "Yes → Show Final Score"
+    },
+    {
+     "t": "li",
+     "html": "No → Continue Game Loop"
+    },
+    {
+     "t": "p",
+     "html": "4. Halogen Lamp Control"
+    },
+    {
+     "t": "li",
+     "html": "Switch Pressed?Yes → Turn Relay ON or OFF (Halogen Lamp)"
+    },
+    {
+     "t": "li",
+     "html": "Yes → Turn Relay ON or OFF (Halogen Lamp)"
+    },
+    {
+     "t": "p",
+     "html": "5. Servo Motor Control"
+    },
+    {
+     "t": "li",
+     "html": "Read Potentiometer Value"
+    },
+    {
+     "t": "li",
+     "html": "Map Potentiometer Value to Servo Angle (10° to 170°)"
+    },
+    {
+     "t": "li",
+     "html": "Move Servo to the Corresponding Angle"
+    },
+    {
+     "t": "p",
+     "html": "6. Fan Speed Control"
+    },
+    {
+     "t": "li",
+     "html": "Read Potentiometer Value"
+    },
+    {
+     "t": "li",
+     "html": "Adjust Fan Speed Based on Potentiometer Reading"
+    },
+    {
+     "t": "p",
+     "html": "Final Code.ino"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I started the project by trying the Whack-A-Mole circuit, making the circuit was simple but making the code from scratch wasn't that easy, so i searched for codes that may help me and found one suitable, so i start editing on it."
+    },
+    {
+     "t": "p",
+     "html": "As i already tried controlling the motor speed with H-bridge and potentiometer in week 6 so i started integrating it with the Whack -a-mole circuit, after that i integrated the halogen lamp and relay as i tried them before in week 8 assignment, Finally i decided to add the steering wheel idea instead of the piano idea , as the number of pins in Arduino wasn't enough."
+    },
+    {
+     "t": "p",
+     "html": "First i made the circuit in a simple box just to imagine the idea and make sure that everything can work together and then i redo it again in the wooden box."
+    },
+    {
+     "t": "p",
+     "html": "Assembling and Mounting the components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/04.webp",
+     "w": 800,
+     "h": 608
+    },
+    {
+     "t": "p",
+     "html": "Final Result"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/05.webp",
+     "w": 800,
+     "h": 575
+    },
+    {
+     "t": "p",
+     "html": "Final Project Simulation"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My instructors are suggesting to use multithreading in the code, to avoid lagging or instability of actions happening, i still didn't try to search and try to do it but I'm planning to try it and see if it will make difference in my project."
+    },
+    {
+     "t": "p",
+     "html": "Also adding the X-O Game instead of the Maze was the idea of my instructor Eman which i really loved and it makes the box more catchy for kids."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "One of the challenges that i faced that some components in GrabCAD wasn't with the same dimensions that i had in real, that makes dimensions wasn't accurate, My instructor helped me be sharing some components and the other was measured by the caliper in the Lab."
+    },
+    {
+     "t": "li",
+     "html": "Handling the wires in the box🙊, i tried as much as i can to make color code for the wires, but i wish i could learn how to make PCBs and create my own for this project 😂."
+    },
+    {
+     "t": "li",
+     "html": "I used a propeller dxf design to be fixed on the motor but because the motor's shaft is not circular, it didn't work so i projected the shaft itself on fusion and save it as dxf and add it to the propeller instead of the circle."
+    },
+    {
+     "t": "li",
+     "html": "Handling the powering of the servo motor, as first i connected it to the 5volts coming out of the Arduino, Instructor Abdel-Rahman asked me to try connecting it to the 5volts coming out of the H-bridge and it was really a great idea that makes the servo works better."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/06.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would like to learn how to design a printed circuit board (PCB) as the wires problem will not exist and also this will make it an idea for real project and business to start."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Box.F3Z"
+    },
+    {
+     "t": "p",
+     "html": "X-O.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Right side"
+    },
+    {
+     "t": "p",
+     "html": "Top.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Propeller.rld"
+    },
+    {
+     "t": "p",
+     "html": "frontside.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Final Code.ino"
+    },
+    {
+     "t": "p",
+     "html": "Left side .dxf"
+    },
+    {
+     "t": "h",
+     "text": "menna.lasheen1412@gmail.com"
+    }
+   ]
+  }
+ ]
+}

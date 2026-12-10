@@ -1,0 +1,844 @@
+{
+ "slug": "amany-gomaa-autonomous-911",
+ "name": "Amany Gomaa",
+ "project": "Autonomous 911",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Safety & Security",
+ "type": "Service Robot",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-amanygomaa/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-amanygomaa",
+ "pages": [
+  {
+   "title": "Amany,Gomaa",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-amanygomaa/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/amany-gomaa-autonomous-911/cover.jpg",
+  "w": 900,
+  "h": 1123
+ },
+ "videos": [
+  {
+   "yt": "vzKjqQZ65-Y"
+  }
+ ],
+ "words": 1580,
+ "thin": false,
+ "excerpt": "There are many reported death cases because of fire accidents. There are different reasons that increase the severity of the fire accidents:",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "There are many reported death cases because of fire accidents. There are different reasons that increase the severity of the fire accidents:"
+    },
+    {
+     "t": "li",
+     "html": "Difficulty of evacuation process"
+    },
+    {
+     "t": "li",
+     "html": "Missing alarm systems"
+    },
+    {
+     "t": "li",
+     "html": "Locked doors"
+    },
+    {
+     "t": "li",
+     "html": "Heavy smoke"
+    },
+    {
+     "t": "p",
+     "html": "My project idea aims to save life and reduce the impacts of fire disaster. My solution is based of using autonomous system that can detect the fire and accordingly it raise alarms through lamps and buzzers."
+    },
+    {
+     "t": "p",
+     "html": "But not only alarms but also taking other actions like opening doors locks to ease evacuation process and to operate suction fans to reduce the impacts of the smoke."
+    },
+    {
+     "t": "p",
+     "html": "Also to give additional feature of manual testing the functionality of the system by manual switch."
+    },
+    {
+     "t": "p",
+     "html": "Finally and it worth to mention that I got inspired for this solution by the below video."
+    },
+    {
+     "t": "video",
+     "yt": "vzKjqQZ65-Y"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Design Steps"
+    },
+    {
+     "t": "li",
+     "html": "I used Fusion 360 for Designing."
+    },
+    {
+     "t": "li",
+     "html": "First, I started with the sketches at the base, the enclosure that will contain the circuit."
+    },
+    {
+     "t": "li",
+     "html": "I designed the 2 sides that have the tabs and T-slots ,one side has button and Arduino opening"
+    },
+    {
+     "t": "li",
+     "html": "And then designed the house back, took a copy for the front, and added the slots for the LED"
+    },
+    {
+     "t": "li",
+     "html": "Add top cover and is fixed by four captive nut"
+    },
+    {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/01.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "Front Side"
+    },
+    {
+     "t": "p",
+     "html": "Top Cover"
+    },
+    {
+     "t": "p",
+     "html": "Base Bottom"
+    },
+    {
+     "t": "p",
+     "html": "Back Side"
+    },
+    {
+     "t": "p",
+     "html": "Left Side"
+    },
+    {
+     "t": "p",
+     "html": "Right Side"
+    },
+    {
+     "t": "p",
+     "html": "Assembly steps"
+    },
+    {
+     "t": "p",
+     "html": "I used the Laser cutter machine to make the project enclosure."
+    },
+    {
+     "t": "p",
+     "html": "I used Laser Works to upload the files to the machine."
+    },
+    {
+     "t": "p",
+     "html": "I used Prusa I3 MK2 printer to read the .gcode file &amp; print the 3D physical object"
+    },
+    {
+     "t": "h",
+     "text": "Cura snapshot"
+    },
+    {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/02.webp",
+     "w": 800,
+     "h": 545
+    },
+    {
+     "t": "p",
+     "html": "Captive nut"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/03.webp",
+     "w": 800,
+     "h": 748
+    },
+    {
+     "t": "p",
+     "html": "The project circuit:"
+    },
+    {
+     "t": "p",
+     "html": "There are two inputs in the circuit:"
+    },
+    {
+     "t": "p",
+     "html": "1- on-off switch that the user can activate the system and check its functionality"
+    },
+    {
+     "t": "p",
+     "html": "2-flame sensor to detect fire"
+    },
+    {
+     "t": "p",
+     "html": "There are two action components (OUTPUT) in the circuit:"
+    },
+    {
+     "t": "p",
+     "html": "1- Bulb which will turn on if the sensor detected fire or Button is on position 1."
+    },
+    {
+     "t": "p",
+     "html": "2- Buzzer will be high if the sensor detected fire or Button is on position 1"
+    },
+    {
+     "t": "p",
+     "html": "------------------------------------------------------------------"
+    },
+    {
+     "t": "p",
+     "html": "I used tinkerCAD to sketch the circuit, however as tinkercad does not have relay nor flame detector, I did the following work arounds:\n- Use PIR sensor as its wiring is quite similar to flame sensor\n- Use paint program to add the picture of the relay instead of the dummy components"
+    },
+    {
+     "t": "p",
+     "html": "---------------------------------------------------------------"
+    },
+    {
+     "t": "p",
+     "html": "The components used are:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "li",
+     "html": "Bulb &amp; Relay module"
+    },
+    {
+     "t": "li",
+     "html": "Flame sensor"
+    },
+    {
+     "t": "li",
+     "html": "Push button with resistor"
+    },
+    {
+     "t": "li",
+     "html": "Bread board"
+    },
+    {
+     "t": "li",
+     "html": "Wires"
+    },
+    {
+     "t": "li",
+     "html": "9V Adaptor\n---------------------------------------------------------------"
+    },
+    {
+     "t": "p",
+     "html": "Integration phase"
+    },
+    {
+     "t": "li",
+     "html": "Upload the code on Arduino Uno through USB cable."
+    },
+    {
+     "t": "li",
+     "html": "connect the +ve of 9 volt to the Vin of Arduino"
+    },
+    {
+     "t": "li",
+     "html": "on bread board connect 5 V wire to Arduino to supply all components with required power."
+    },
+    {
+     "t": "li",
+     "html": "Connect wire from the GND of Arduino to bread board to generalize all grounds."
+    },
+    {
+     "t": "p",
+     "html": "Flame sensor connection"
+    },
+    {
+     "t": "li",
+     "html": "VCC to the 5 volt on the bread board and GND to the ground on the board."
+    },
+    {
+     "t": "li",
+     "html": "signal pin is connected on pin 4."
+    },
+    {
+     "t": "p",
+     "html": "on-off switch connection"
+    },
+    {
+     "t": "li",
+     "html": "One terminal is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "second terminal is connected Arduino pin 9 and to resistor."
+    },
+    {
+     "t": "li",
+     "html": "resistor is connected to the GND."
+    },
+    {
+     "t": "p",
+     "html": "Bulb with relay connection:"
+    },
+    {
+     "t": "li",
+     "html": "Relay VCC is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay GND is connected to the GND on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay IN is connected to Arduino pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Relay NO is connected to bulb terminal"
+    },
+    {
+     "t": "li",
+     "html": "Relay C is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Bulb second terminal to GND on bread board"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer connection"
+    },
+    {
+     "t": "li",
+     "html": "Positive terminal to Arduino pin 8"
+    },
+    {
+     "t": "li",
+     "html": "Negative terminal to bread board GND"
+    },
+    {
+     "t": "li",
+     "html": "Generally the circuit is powered by 9v adaptor that is connected to the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "the output 5v from the Arduino is used to power the whole circuit components; Buzzer, Relay, Bulb and Flame sensor,"
+    },
+    {
+     "t": "li",
+     "html": "Also I have used 5v from Arduino to activate pin connected to the switch to detect ON Position."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- Declare all variables"
+    },
+    {
+     "t": "p",
+     "html": "2- Assign Arduino pin to Variable"
+    },
+    {
+     "t": "p",
+     "html": "1- Define Buzzer pin as OUTPUT"
+    },
+    {
+     "t": "p",
+     "html": "2- Define Bulb pin as OUTPUT"
+    },
+    {
+     "t": "p",
+     "html": "3- Define flame pin as INPUT"
+    },
+    {
+     "t": "p",
+     "html": "4- Define button pin as INPUT_PULLUP"
+    },
+    {
+     "t": "p",
+     "html": "1- Read flame status and store it in flame_detected variable"
+    },
+    {
+     "t": "p",
+     "html": "2- Read button status and store it in button_detected variable"
+    },
+    {
+     "t": "p",
+     "html": "1- If flame sensor detects a flame or button was set to position 1"
+    },
+    {
+     "t": "p",
+     "html": "perform the code between {}"
+    },
+    {
+     "t": "p",
+     "html": "2- Once any of the conditions detected ;"
+    },
+    {
+     "t": "p",
+     "html": "activate buzzer pin --&gt; make buzzer ON"
+    },
+    {
+     "t": "p",
+     "html": "activate Bulb pin --&gt; make relay ON"
+    },
+    {
+     "t": "p",
+     "html": "then wait for 2 seconds"
+    },
+    {
+     "t": "p",
+     "html": "deactivate buzzer pin --&gt; make buzzer OFF"
+    },
+    {
+     "t": "p",
+     "html": "deactivate Bulb pin --&gt; make relay OFF"
+    },
+    {
+     "t": "p",
+     "html": "then wait for 0.2 seconds"
+    },
+    {
+     "t": "p",
+     "html": "repeat the code as it is in the void loop"
+    },
+    {
+     "t": "p",
+     "html": "1- If flame sensor does not detect a flame nor button was set to position 1"
+    },
+    {
+     "t": "p",
+     "html": "deactivate buzzer pin --&gt; make buzzer OFF"
+    },
+    {
+     "t": "p",
+     "html": "deactivate Bulb pin --&gt; make relay OFF"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software Tools:"
+    },
+    {
+     "t": "li",
+     "html": "Tinker CAD: to build the virtual circuit"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE: to upload the code to the Arduino board"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360: Design 2D and 3D"
+    },
+    {
+     "t": "li",
+     "html": "Laser work: Prepare files for laser cut"
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker Cura 5.2.1 :to slice the .stl model and create the .gcode file for the 3D printer"
+    },
+    {
+     "t": "p",
+     "html": "TinkerCad"
+    },
+    {
+     "t": "p",
+     "html": "Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "laser works"
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura 5.2.1"
+    },
+    {
+     "t": "p",
+     "html": "BreadBoard"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Relay"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/04.webp",
+     "w": 767,
+     "h": 834
+    },
+    {
+     "t": "p",
+     "html": "MDF"
+    },
+    {
+     "t": "p",
+     "html": "Screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "Bulb"
+    },
+    {
+     "t": "p",
+     "html": "Fire Sensor"
+    },
+    {
+     "t": "p",
+     "html": "On-Off switch"
+    },
+    {
+     "t": "h",
+     "text": "Prusa I3 MK2 printer"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML1390 CO2 laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "Step1: Electronics Interconnections"
+    },
+    {
+     "t": "li",
+     "html": "Upload the code on Arduino Uno through USB cable."
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of 9 volt to the Vin of Arduino"
+    },
+    {
+     "t": "li",
+     "html": "on bread board connect 5 V wire to Arduino to supply all components with required power."
+    },
+    {
+     "t": "li",
+     "html": "Connect wire from the GND of Arduino to bread board to generalize all grounds."
+    },
+    {
+     "t": "p",
+     "html": "Flame sensor connection"
+    },
+    {
+     "t": "li",
+     "html": "VCC to the 5 volt on the bread board and GND to the ground on the board."
+    },
+    {
+     "t": "li",
+     "html": "Signal pin is connected on pin 4."
+    },
+    {
+     "t": "p",
+     "html": "on-off switch connection"
+    },
+    {
+     "t": "li",
+     "html": "One terminal is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "second terminal is connected Arduino pin 9 and to resistor."
+    },
+    {
+     "t": "li",
+     "html": "resistor is connected to the GND."
+    },
+    {
+     "t": "p",
+     "html": "Bulb with relay connection:"
+    },
+    {
+     "t": "li",
+     "html": "Relay VCC is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay GND is connected to the GND on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay IN is connected to Arduino pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Relay NO is connected to bulb terminal"
+    },
+    {
+     "t": "li",
+     "html": "Relay C is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Bulb second terminal to GND on bread board"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer connection"
+    },
+    {
+     "t": "li",
+     "html": "Positive terminal to Arduino pin 8"
+    },
+    {
+     "t": "li",
+     "html": "Negative terminal to bread board GND"
+    },
+    {
+     "t": "p",
+     "html": "Step2: Fix the four captive nuts in the 4 sides"
+    },
+    {
+     "t": "p",
+     "html": "Step3: Fix the top plate on the four captive"
+    },
+    {
+     "t": "p",
+     "html": "Step4 : Mount and fix electronic componets on wooden base"
+    },
+    {
+     "t": "p",
+     "html": "A- I fixed Arduino UNO using screw"
+    },
+    {
+     "t": "p",
+     "html": "B- I fixed the relay using screw"
+    },
+    {
+     "t": "p",
+     "html": "C- I remove the cover from the sticky part of the breadboard and stick it to the wooden base"
+    },
+    {
+     "t": "p",
+     "html": "Step5 : Attach and fix base with the whole enclosure"
+    },
+    {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/05.webp",
+     "w": 800,
+     "h": 889
+    },
+    {
+     "t": "p",
+     "html": "Final Step : Integration Test"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- It was supposed to deliver my design without ceiling; but when I asked for feedback, it was recommended to have a cover sheet to protect the electronic components."
+    },
+    {
+     "t": "p",
+     "html": "2- The fixation method of the top sheet ; it was advised to use 3d printed captive nut as it is suitable to my design status."
+    },
+    {
+     "t": "p",
+     "html": "3- Fusion360 proper way to integrate files; its better to save the file first file then upload the others one by one and make save in between."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- When I face challenges and problems , I start with troubleshooting , then use Google, and finally if I failed to find answers, I ask my direct instructor, and if she is not available, I do to another instructors."
+    },
+    {
+     "t": "p",
+     "html": "2- I usually stop searching by myself , when it takes longer time that impacts the remaining activities. when I see that other activities will be postponed and delayed , I go directly to instructors and colleagues."
+    },
+    {
+     "t": "p",
+     "html": "3- I would advise my colleagues to explore more similar projects before starting their own project."
+    },
+    {
+     "t": "p",
+     "html": "Main Challenge:"
+    },
+    {
+     "t": "li",
+     "html": "Power from Arduino pin was not enough to power the bulbWhen I connected Bulb directly to the Arduino and activate the pin, the bulb did not operateI tried to connect the Arduino to the 9v adaptor instead of USB, howvere it did not work as well"
+    },
+    {
+     "t": "li",
+     "html": "When I connected Bulb directly to the Arduino and activate the pin, the bulb did not operate"
+    },
+    {
+     "t": "li",
+     "html": "I tried to connect the Arduino to the 9v adaptor instead of USB, howvere it did not work as well"
+    },
+    {
+     "t": "p",
+     "html": "Then I googled it and I found that I have to use relay and use different power source than Arduino INPUT/OUTPUT pins."
+    },
+    {
+     "t": "p",
+     "html": "The solution was :"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of 9 volt to the Vin of Arduino"
+    },
+    {
+     "t": "li",
+     "html": "On bread board connect 5 V wire to Arduino to supply all components with required power."
+    },
+    {
+     "t": "li",
+     "html": "Connect wire from the GND of Arduino to bread board to generalize all grounds."
+    },
+    {
+     "t": "p",
+     "html": "Bulb with relay connection:"
+    },
+    {
+     "t": "li",
+     "html": "Relay VCC is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay GND is connected to the GND on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Relay IN is connected to Arduino pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Relay NO is connected to bulb terminal"
+    },
+    {
+     "t": "li",
+     "html": "Relay C is connected to the 5 volt on the bread board"
+    },
+    {
+     "t": "li",
+     "html": "Bulb second terminal to GND on bread board"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As my project idea is to save life and reduce the impacts of fire disaster , I hope I could have time to add two more features:"
+    },
+    {
+     "t": "li",
+     "html": "Door lock opens to ease evacuation process"
+    },
+    {
+     "t": "li",
+     "html": "Suction fan to operate with the buzzer and bulb to reduce the impacts of the smoke"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "project code *ino"
+    },
+    {
+     "t": "p",
+     "html": "*dxf files"
+    },
+    {
+     "t": "p",
+     "html": "fusion files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch @ hsalah.one@gmail.com"
+    }
+   ]
+  }
+ ]
+}

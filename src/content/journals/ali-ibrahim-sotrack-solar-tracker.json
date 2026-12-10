@@ -1,0 +1,984 @@
+{
+ "slug": "ali-ibrahim-sotrack-solar-tracker",
+ "name": "Ali Ibrahim",
+ "project": "SOTRACK Solar Tracker",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Energy & Environment",
+ "type": "Solar Tracker",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/ali-ibrahim1/final-project-journal",
+ "site": "https://sites.google.com/view/ali-ibrahim1",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/ali-ibrahim1/home"
+  },
+  {
+   "title": "Week # 1 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-1-journal"
+  },
+  {
+   "title": "Week # 2 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-2-journal"
+  },
+  {
+   "title": "Week # 3 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-3-journal"
+  },
+  {
+   "title": "Week # 4 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-4-journal"
+  },
+  {
+   "title": "Week # 6 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-6-journal"
+  },
+  {
+   "title": "Week # 7 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-7-journal"
+  },
+  {
+   "title": "Week # 8 – Journal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/ali-ibrahim1/final-project-proposal"
+  },
+  {
+   "title": "Final Project showcasing",
+   "url": "https://sites.google.com/view/ali-ibrahim1/final-project-showcasing"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ali-ibrahim-sotrack-solar-tracker/cover.jpg",
+  "w": 1000,
+  "h": 649
+ },
+ "videos": [],
+ "words": 1760,
+ "thin": false,
+ "excerpt": "solar tracker is a mechanical-automatic device that through sensors it can understand the position of the Sun and moves according to this position and this happen by motors that can follow it so as…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "solar tracker is a mechanical-automatic device that through sensors it can understand the position of the Sun and moves according to this position and this happen by motors that can follow it so as to store more solar energy"
+    },
+    {
+     "t": "p",
+     "html": "Because this idea allows us to get as much solar energy as possible and thus get a great deal of electricity generated"
+    },
+    {
+     "t": "p",
+     "html": "I inspired this idea from online projects and i always wanted to make this project in college but i didn't have chance to make it"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/-f6FthqPwog\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dual Axis Solar Tracker</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/8BSJV13u-l4\" rel=\"nofollow ugc noopener\" target=\"_blank\">Single Axis Solar Tracker</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/2d-zdPHADgQ\" rel=\"nofollow ugc noopener\" target=\"_blank\">DIY SOLAR TRACKER ARDUINO ITA</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "in this project i used all i learned in diploma like the following :"
+    },
+    {
+     "t": "p",
+     "html": "1- i used fusion 360 to design the project Which contains 3 fils (project Base - servo places - solar base ) and after that i used grabcad website to download the electronics and put them in the drawing to increase the accuracy of their placement. like (bush button - LCD display - arduino - bread board- 2 Potentiometer )"
+    },
+    {
+     "t": "p",
+     "html": "2- i used also fritzing program to draw my electronics circuit"
+    },
+    {
+     "t": "p",
+     "html": "3- i used laser cutter software to prepare my design to cut and engrave in laser machine (the materials i used in laser cutter machine is plywood)"
+    },
+    {
+     "t": "p",
+     "html": "4- i used prusa slicer to convert STL format to Gcode and set some things on the design like layer height and adding supports or not and control choose the number of infill and choose print settings 0.2 mm or 0.3 mm and make sure of time and how much filament grams i used (the materials i used in 3D printer machine is black PLA filament)"
+    },
+    {
+     "t": "p",
+     "html": "5- i used also arduino software to write my code and use serial monitor"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-ibrahim-sotrack-solar-tracker/01.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "I used laser cutter machine to cut and engrave (project base &amp; solar base design)"
+    },
+    {
+     "t": "p",
+     "html": "After completing the design of the solar tracker on fusion 360 software, the design is saved in DXF format then we take this design and put on laser works program and adjust the settings for the cut - scan (cut speed is 25 power is 65 ,scan speed is 300 power is 25 ) then download of the file to laser cutter device but before"
+    },
+    {
+     "t": "p",
+     "html": "that must go to the laser cutter device and adjust some things on it"
+    },
+    {
+     "t": "p",
+     "html": "1.move the machine head to the"
+    },
+    {
+     "t": "p",
+     "html": "top-left corner of the machine."
+    },
+    {
+     "t": "p",
+     "html": "2.Checking machine focus by"
+    },
+    {
+     "t": "p",
+     "html": "pressing the Pulse button for less than a second."
+    },
+    {
+     "t": "p",
+     "html": "3.Set the effective cutting area"
+    },
+    {
+     "t": "p",
+     "html": "for your job. This can be done by moving the laser pointing nozzle to the"
+    },
+    {
+     "t": "p",
+     "html": "top-left point of the cut area you’ll be using and pressing Origin"
+    },
+    {
+     "t": "p",
+     "html": "4. Now We’ll make the machine move"
+    },
+    {
+     "t": "p",
+     "html": "like it’s cutting a rectangular piece of wood that can contain our design size"
+    },
+    {
+     "t": "p",
+     "html": "but without emitting a laser and this to make sure that the effective cutting"
+    },
+    {
+     "t": "p",
+     "html": "area will be capable of containing our design."
+    },
+    {
+     "t": "p",
+     "html": "5. You can also Calculate the"
+    },
+    {
+     "t": "p",
+     "html": "estimated working time for your job."
+    },
+    {
+     "t": "p",
+     "html": "6. Close the Laser Cutter lid door."
+    },
+    {
+     "t": "p",
+     "html": "and Now you can run the job"
+    },
+    {
+     "t": "p",
+     "html": "I used 3D printer to print (vertical and horizontal servo holder)"
+    },
+    {
+     "t": "p",
+     "html": "After completing the design of the solar tracker on fusion 360 software, the design is saved in STL format then we take this design and put on prusa slicer program and adjust the settings"
+    },
+    {
+     "t": "p",
+     "html": "After making sure of the previous setting I changed the filament to black PLA next i upload the design to memory card in GCODE format note: you should Make sure that the filament temperature range includes the 210°C"
+    },
+    {
+     "t": "p",
+     "html": "Steps:"
+    },
+    {
+     "t": "p",
+     "html": "1- Insert the memory card to the machine"
+    },
+    {
+     "t": "p",
+     "html": "2- wait for a second until “Card Inserted” message appear"
+    },
+    {
+     "t": "p",
+     "html": "3- Click the control knob to access the Main Menu Then Select your file name"
+    },
+    {
+     "t": "p",
+     "html": "4- During the printing process, you can increase the printer speed by rotating the control knob This should increase the feed rate percentage."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-ibrahim-sotrack-solar-tracker/02.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "my circuit components :"
+    },
+    {
+     "t": "p",
+     "html": "1- Arduino uno the controller"
+    },
+    {
+     "t": "p",
+     "html": "2- (2) Potentiometer will control of the direction of the 2 servo manually will connect to Arduino as analog INPUT Pin(A4-GND-5V) for vertical servo and (A5-GND-5V) pins for horizontal servo"
+    },
+    {
+     "t": "p",
+     "html": "3- Push button will change the mode of the circuit from manual to automatic and vice versa will connect to Arduino as digital INPUT Pin(2-GND)"
+    },
+    {
+     "t": "p",
+     "html": "4- (4) LDR sense the amount of sunlight falling on them. Four LDRs are divided into top, bottom, left , right and send date to Arduino as analog INPUT pin(A0-A1-A2-A3)"
+    },
+    {
+     "t": "p",
+     "html": "5- (4) 220 ohm resistor will connect between (GND) &amp; (LDR) &amp; (ANALOG INPUT OF ARDUINO)"
+    },
+    {
+     "t": "p",
+     "html": "6- Jumpers for Connections"
+    },
+    {
+     "t": "p",
+     "html": "7- Bread board"
+    },
+    {
+     "t": "p",
+     "html": "8- (2) servo one of them will control the vertical direction of solar panel pins (GND-5V- 9) and the second will control the horizontal direction pins (GND-5V-10) and connected as ACTION COMPONENTS"
+    },
+    {
+     "t": "p",
+     "html": "9- Power supply 9V will supply the Arduino and servo motors"
+    },
+    {
+     "t": "p",
+     "html": "10- Solar panel"
+    },
+    {
+     "t": "p",
+     "html": "11- LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "12-Voltage regulator l7805cv"
+    },
+    {
+     "t": "p",
+     "html": "Voltage regulator l7805c"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-ibrahim-sotrack-solar-tracker/03.webp",
+     "w": 800,
+     "h": 541
+    },
+    {
+     "t": "p",
+     "html": "to supply the motors and Arduino together I used 9V.2A adapter"
+    },
+    {
+     "t": "p",
+     "html": "arduino works on 5 volt using 5V pin as power input but servo motors some times need high currant than the Arduino could supply to them and this can make short circuit in Arduino so we will use a simple (l7805cv) voltage regulator to reduce the volt from 9V to 5V And prevent short circuit note : you have to connect all grounds together in the middle pin in (l7805cv)"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt; //First I include the library of servo motors"
+    },
+    {
+     "t": "p",
+     "html": "int mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int buttonState1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int prevButtonState1 = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int potpin = A4; // analog pin used to connect the potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "int potpin2 = A5; // analog pin used to connect the potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "int val; // variable to read the value from the analog pin"
+    },
+    {
+     "t": "p",
+     "html": "Servo servohori;"
+    },
+    {
+     "t": "p",
+     "html": "int servoh = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int servohLimitHigh = 120;"
+    },
+    {
+     "t": "p",
+     "html": "int servohLimitLow = 35;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servoverti;"
+    },
+    {
+     "t": "p",
+     "html": "int servov = 75;"
+    },
+    {
+     "t": "p",
+     "html": "int servovLimitHigh = 120;"
+    },
+    {
+     "t": "p",
+     "html": "int servovLimitLow = 35;"
+    },
+    {
+     "t": "p",
+     "html": "//Pin fotoresistenze"
+    },
+    {
+     "t": "p",
+     "html": "int ldrtopl = A2; //top left LDR"
+    },
+    {
+     "t": "p",
+     "html": "int ldrtopr = A1; //top right LDR"
+    },
+    {
+     "t": "p",
+     "html": "int ldrbotl = A3; // bottom left LDR"
+    },
+    {
+     "t": "p",
+     "html": "int ldrbotr = A0; // bottom right LDR"
+    },
+    {
+     "t": "p",
+     "html": "after that I integrated every variable I have like next:"
+    },
+    {
+     "t": "p",
+     "html": "push button-(2) Potentiometer - (4)LDR sensor – (2) servo"
+    },
+    {
+     "t": "p",
+     "html": "void setup ()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(2, INPUT_PULLUP); //Mode switch Button"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A1, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A2, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A3, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A4, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A5, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A6, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "servohori.attach(10); //Potentiometer for right-left movement"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(60);"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.attach(9); // Potentiometer for up-down movement"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(60);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "char Mode;"
+    },
+    {
+     "t": "p",
+     "html": "buttonState1 = digitalRead(2);"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonState1 != prevButtonState1) {"
+    },
+    {
+     "t": "p",
+     "html": "if (buttonState1 == HIGH) { //Change mode and light up the correct indicator"
+    },
+    {
+     "t": "p",
+     "html": "if (mode == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "mode = 1;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "prevButtonState1 = buttonState1;"
+    },
+    {
+     "t": "p",
+     "html": "delay(50); // Wait for 50 millisecond(s)"
+    },
+    {
+     "t": "p",
+     "html": "if (mode == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "Mode = 'M';"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(Mode); //send Mode \"Manual\" to serial port"
+    },
+    {
+     "t": "p",
+     "html": "manualsolartracker();"
+    },
+    {
+     "t": "p",
+     "html": "} else { // mode automatic"
+    },
+    {
+     "t": "p",
+     "html": "Mode = 'A';"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(Mode);"
+    },
+    {
+     "t": "p",
+     "html": "automaticsolartracker(); //send Mode \"Automatic\" to serial port"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void automaticsolartracker() {"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohori.read();"
+    },
+    {
+     "t": "p",
+     "html": "servov = servoverti.read();"
+    },
+    {
+     "t": "p",
+     "html": "int topl = analogRead(ldrtopl);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "int topr = analogRead(ldrtopr);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "int botl = analogRead(ldrbotl);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "int botr = analogRead(ldrbotr);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "int avgtop = (topl + topr) / 2 ; //average of top solar panel"
+    },
+    {
+     "t": "p",
+     "html": "int avgbot = (botl + botr) / 2 ; //average of bottom solar panel"
+    },
+    {
+     "t": "p",
+     "html": "int avgleft = (topl + botl) / 2 ; //average of left solar panel"
+    },
+    {
+     "t": "p",
+     "html": "int avgright = (topr + botr) / 2 ; //average of right solar panel"
+    },
+    {
+     "t": "p",
+     "html": "// calculate the average of every direction"
+    },
+    {
+     "t": "p",
+     "html": "if (avgtop &lt; avgbot)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov - 5);"
+    },
+    {
+     "t": "p",
+     "html": "if (servov &gt; servovLimitHigh)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servov = servovLimitHigh;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (avgbot &lt; avgtop)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov + 5);"
+    },
+    {
+     "t": "p",
+     "html": "if (servov &lt; servovLimitLow)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servov = servovLimitLow;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "// after that We'll compare the average of each direction and will move the servo motor in direction of the less LDR resistor"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (avgleft &gt; avgright)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh + 5);"
+    },
+    {
+     "t": "p",
+     "html": "if (servoh &gt; servohLimitHigh)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohLimitHigh;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (avgright &gt; avgleft)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh - 5);"
+    },
+    {
+     "t": "p",
+     "html": "if (servoh &lt; servohLimitLow)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohLimitLow;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void manualsolartracker() {"
+    },
+    {
+     "t": "p",
+     "html": "val = analogRead(potpin); // reads the value of the potentiometer (value between 0 and 1023)"
+    },
+    {
+     "t": "p",
+     "html": "val = map(val, 0, 1023, 35, 120); // scale it to use it with the servo (value between 35 and 120) To prevent the project base from colliding with the solar panel"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(val); // sets the servo position according to the scaled value"
+    },
+    {
+     "t": "p",
+     "html": "delay(15);"
+    },
+    {
+     "t": "p",
+     "html": "val = analogRead(potpin2);"
+    },
+    {
+     "t": "p",
+     "html": "val = map(val, 0, 1023, 35, 120);"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(val);"
+    },
+    {
+     "t": "p",
+     "html": "delay(15);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- I connected the physical components together in home and test them after a lot of debug I go to lab to ask my instructor to help me in code"
+    },
+    {
+     "t": "p",
+     "html": "2- cut &amp; printer the design I made on fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "3- integrate the 3D printed parts together and put in them the physical components of the manual mode the (2) Potentiometer &amp; push button"
+    },
+    {
+     "t": "p",
+     "html": "4- integrate the laser cut parts with 3D printer parts together and put in them the physical components that I tasted using a lot of Screws &amp; nuts"
+    },
+    {
+     "t": "p",
+     "html": "5- test the circuit again with the code"
+    },
+    {
+     "t": "p",
+     "html": "6- after some help from my instructor in code this time the code work well"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-ibrahim-sotrack-solar-tracker/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-ibrahim-sotrack-solar-tracker/05.webp",
+     "w": 800,
+     "h": 450
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "At the beginning of the project, I ask Sherif for his opinion and feedback and he told me to put a voltage sensor to read the voltage that comes from solar panel but it didn’t work because I need another analog pin because I used all analog pins in Arduino ."
+    },
+    {
+     "t": "p",
+     "html": "I helped shadi in his design &amp; integrate the parts together , and help gendy in his project of week 8"
+    },
+    {
+     "t": "p",
+     "html": "Shadi also help me by printing for me some things I needed in my project"
+    },
+    {
+     "t": "p",
+     "html": "Menna Elbadry and Ahmed Khaled and sherif helped me in my code and big thank for them"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i got some stuck in design and got to videos of week 2 and 3 to solve it and faced a problem in code that the servo was going in wrong direction i search in YouTube to solve the problem but it didn’t work so I ask the Instructor for help and it work well after that"
+    },
+    {
+     "t": "p",
+     "html": "and got stuck in wiring some components like how much resistor ohm need to put with LDR sensor so I search in google and find the solutions"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1b8egPwF44FMF-Dzc_pjf50kAoXdt0QEI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">ERROR 1 VIDEO</a>"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- I will change the Arduino uno to Arduino mega because he has more analog pins"
+    },
+    {
+     "t": "p",
+     "html": "2- I will make LCD screen work and display of the voltage sensor"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "CIRCUIT DIAGRAM"
+    },
+    {
+     "t": "p",
+     "html": "ARDUINO CODE"
+    },
+    {
+     "t": "p",
+     "html": "ALL DXF FILS.RAR"
+    },
+    {
+     "t": "p",
+     "html": "ALL STL FILS.RAR"
+    },
+    {
+     "t": "p",
+     "html": "THE FINAL PROJECT VIDEO"
+    },
+    {
+     "t": "p",
+     "html": "project base assemply F3D"
+    },
+    {
+     "t": "p",
+     "html": "VERTICAL SERVO HOLDER F3D"
+    },
+    {
+     "t": "p",
+     "html": "SOLAR BASE F3D"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [ali.elfakhrany1234@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

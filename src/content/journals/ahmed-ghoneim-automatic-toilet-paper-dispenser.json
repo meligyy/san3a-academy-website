@@ -1,0 +1,469 @@
+{
+ "slug": "ahmed-ghoneim-automatic-toilet-paper-dispenser",
+ "name": "Ahmed Ghoneim",
+ "project": "Automatic Toilet Paper Dispenser",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Smart Home & Automation",
+ "type": "Dispenser & Vending",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/home"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-8-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-7-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-6-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-5-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-3-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-2-journal"
+  },
+  {
+   "title": "Week #1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-1-journal"
+  },
+  {
+   "title": "Final Project Proposal (canceled)",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/final-project-proposal-canceled"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/cover.jpg",
+  "w": 1000,
+  "h": 1500
+ },
+ "videos": [
+  {
+   "yt": "_not1k_MgT0"
+  },
+  {
+   "yt": "Xe_bCsclBfo"
+  }
+ ],
+ "words": 1174,
+ "thin": false,
+ "excerpt": "My final project us an automatic toilet paper dispenser. I was inspired by paper towel dispensers found in public and restaurants' toilets. Its an efficient way to use toilet paper, reduces waste and…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My final project us an automatic toilet paper dispenser. I was inspired by paper towel dispensers found in public and restaurants' toilets. Its an efficient way to use toilet paper, reduces waste and also reduces the spread of infection."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had a rough idea about the design, so i decided to start sketching on Fusion 360 directly. First i designed the feed roller that holds the toilet paper roll. Then i designed the housing for the machine, which is a very basic design, yet very functional. Afterwards i designed the fork that snatched, cuts and rolls a piece of toilet paper. This fork will be attached to a 9V geared DC motor also via a special coupler that i designed."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 helped me design, assemble and check if my design had the potential to work when i fabricate it. I also used the Arduino IDE software to write the proper code for this machine."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1NVq3-fLuD1sLt6hh-0MZ9XX_rTmiuYGA/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dispenser housing in Fusion 360</a>"
+    },
+    {
+     "t": "p",
+     "html": "The housing consists of 6 parts which are connected to each other via nuts and screws:"
+    },
+    {
+     "t": "p",
+     "html": "top"
+    },
+    {
+     "t": "p",
+     "html": "side 1"
+    },
+    {
+     "t": "p",
+     "html": "side 2"
+    },
+    {
+     "t": "p",
+     "html": "side 3"
+    },
+    {
+     "t": "p",
+     "html": "front"
+    },
+    {
+     "t": "p",
+     "html": "back"
+    },
+    {
+     "t": "p",
+     "html": "Joining different components on Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Toilet paper fork in Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1jBxbei0k10rTsrD9pK_bUK4ygZ5ujqqN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Stepper motor coupler in Fusion 360.</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1lJjBRhikoRJcczdVjsRMXCcxC5QlKxwR/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Feed roller rings in Fusion 360.</a>"
+    },
+    {
+     "t": "p",
+     "html": "First, i fabricated the feed roller. I laser cut 50mm diameter circles and 30mm diameter circles in 3mm plywood and installed them on a 5mm stainless steel rod. This rod will be attached to the stepper motor via a coupler that i designed and 3d printed using PLA material."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/12voLbcgD-qaAj831wZypHZV-YiyugiKb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Machine housing and feed roller rings on laser work software.</a>"
+    },
+    {
+     "t": "p",
+     "html": "Stepper motor coupler on ultimaker cura software before printing."
+    },
+    {
+     "t": "p",
+     "html": "I also designed and 3d printed the toilet paper fork that will be attacted to the geared 9V DC motor."
+    },
+    {
+     "t": "p",
+     "html": "Toilet paper fork before 3D printing on Ultimaker cura software."
+    },
+    {
+     "t": "p",
+     "html": "After laser cutting the housing and the feed roller rings, and 3D printing the coupler and the fork, i assembled the machine, adding all the components to their designated locations. The components include an Arduino uno board, a dc motor, a stepper motor, a push button and a roll bearing."
+    },
+    {
+     "t": "p",
+     "html": "3D printing the fork and stepper motor coupler."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/12voLbcgD-qaAj831wZypHZV-YiyugiKb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser cutting</a> the housing and the feed roller rings."
+    },
+    {
+     "t": "p",
+     "html": "Testing the feed roller rings assembly on a 5mm stainless steel rod."
+    },
+    {
+     "t": "p",
+     "html": "Before assembling the housing made of 3mm plywood, i lightly sanded it then spray painted it in a matt black color."
+    },
+    {
+     "t": "p",
+     "html": "Front view of the dispenser without the front panel."
+    },
+    {
+     "t": "p",
+     "html": "The end result."
+    },
+    {
+     "t": "p",
+     "html": "Side view"
+    },
+    {
+     "t": "p",
+     "html": "Back view"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/02.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "Front view"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, i wrote down the general concept of the device, which is extremely basic. When you push the push button, the stepper motor holding the toilet paper roll rotates the roll slowly that it dispenses a certain length of tape, which fall down between the forks arms. Then the geared 9V DC motor holding the fork rotates quickly that it \"cuts\" and rolls the specific length of toilet paper."
+    },
+    {
+     "t": "p",
+     "html": "The components of this device are an Arduino uno board, a stepper motor with its drive and a dc motor with its drive too and a push button."
+    },
+    {
+     "t": "p",
+     "html": "The dc motor, the stepper motor and the push button are all connected to the Arduino board. Using the <a href=\"https://drive.google.com/file/d/1zY4CdW8UVx4CAS3dbYh-nSxuXKSJqwl1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">proper code</a> below, i can control the speed and timing of each motor after pushing the button."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/03.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "p",
+     "html": "The above illustration is the wiring diagram using the Fritzing software:"
+    },
+    {
+     "t": "p",
+     "html": "Its connected as follows:"
+    },
+    {
+     "t": "p",
+     "html": "*The stepper motor has 5 connections:"
+    },
+    {
+     "t": "p",
+     "html": "9V to 9V adapter."
+    },
+    {
+     "t": "p",
+     "html": "GND to GND on arduino."
+    },
+    {
+     "t": "p",
+     "html": "5V to 5Vpin on arduino."
+    },
+    {
+     "t": "p",
+     "html": "D to pin 4 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "S to pin 3 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "*The push button has 2 connections:"
+    },
+    {
+     "t": "p",
+     "html": "Positive to pin 2 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "Negative to GND on arduino."
+    },
+    {
+     "t": "p",
+     "html": "*The L298n dc motor driver has 8 connections:"
+    },
+    {
+     "t": "p",
+     "html": "VCC to 9V adapter"
+    },
+    {
+     "t": "p",
+     "html": "GND to GND on arduino."
+    },
+    {
+     "t": "p",
+     "html": "5V to 5V on arduino."
+    },
+    {
+     "t": "p",
+     "html": "IN3 to pin 8 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "IN4 to pin 7 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "ENA to pin 9 on arduino."
+    },
+    {
+     "t": "p",
+     "html": "OUT3 and OUT4 to the DC motor."
+    },
+    {
+     "t": "p",
+     "html": "Since both my stepper and dc motor need 9V DC, i chose a 9V adapter for this project."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1zY4CdW8UVx4CAS3dbYh-nSxuXKSJqwl1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The code</a> is very basic. First i identified my inputs and components in the void setup. Then in the void loop i started an If condition when the push button is pushed, first the stepper motor will rotate in a certain direction with a certain speed for a certain amount of time them it stops and then the dc motors also rotates with a certain speed for a certain amount of time and that's it."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The stepper motor and dc motor are connected through their drivers to the Arduino board. <a href=\"https://drive.google.com/file/d/1L5JXFG0X8LRTr2ln1oi7V5_ITfUq8QqM/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">This video</a> shows the first test. <a href=\"https://youtube.com/shorts/_not1k_MgT0?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">Also on Youtube.</a>"
+    },
+    {
+     "t": "video",
+     "yt": "_not1k_MgT0"
+    },
+    {
+     "t": "p",
+     "html": "Then after making sure everything works, i assembled everything and tried it again and it worked perfectly."
+    },
+    {
+     "t": "p",
+     "html": "E<a href=\"https://youtube.com/shorts/Xe_bCsclBfo?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">njoy the final product!</a>"
+    },
+    {
+     "t": "video",
+     "yt": "Xe_bCsclBfo"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/05.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Of course i asked my instructors for help and ideas. Amany and Ibrahim were kind enough to help through every obstacle i faced. One of the major ideas that's helped a lot was to change the locations of both the dc motor and stepper motor. My initial design had the dc motor dispensing the toilet paper and the stepper motor to snatch and cut it. But it was very difficult even impossible to control the amount of rotation of the dc motor and the stepper motor would pull the tape and not cut it because the dc motor doesn't have brakes like the stepper motor when its connected ti power. Then i changed their locations and the machine worked perfectly."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My biggest challenge was having to cancel my initial final project just 3 days before the deadline and start all over with an entirely new project. My initial project was also a dispenser but for adhesive tape rolls. It was a very interesting yet extremely challenging project, because it needs a lot of feed rollers and gears to work together in perfect harmony and the architectural aspect of the machine needed to be extremely accurate, more accuracy than the laser cutter and 3D printer can offer. So sadly i had to scratch this initial project and started on this project, which had to be a simple device to be able to finish it on time. I am still interested in fabricating my initial final project on my own time after the diploma, because i know its not impossible to make, i just need more time and more accurate means of fabrication."
+    },
+    {
+     "t": "p",
+     "html": "My lesson from this experience is to learn when to quit on a failing project, and to initially choose a simpler idea:)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/06.webp",
+     "w": 500,
+     "h": 500
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would love to change the aesthetic aspect a bit and also remove the push button and replace it with an motion sensor so that the machine becomes touch-less."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "stepper motor coupler"
+    },
+    {
+     "t": "p",
+     "html": "tp feed roller"
+    },
+    {
+     "t": "p",
+     "html": "dispenser housing"
+    },
+    {
+     "t": "p",
+     "html": "ino code"
+    },
+    {
+     "t": "p",
+     "html": "1st test on youtube"
+    },
+    {
+     "t": "p",
+     "html": "Final product on youtube"
+    },
+    {
+     "t": "p",
+     "html": "housing and feed roll rld file"
+    },
+    {
+     "t": "p",
+     "html": "side 1 .dxf"
+    },
+    {
+     "t": "p",
+     "html": "side 2 .dxf"
+    },
+    {
+     "t": "p",
+     "html": "back .dxf"
+    },
+    {
+     "t": "p",
+     "html": "front .dxf"
+    },
+    {
+     "t": "p",
+     "html": "side 3"
+    },
+    {
+     "t": "p",
+     "html": "top .dxf"
+    },
+    {
+     "t": "p",
+     "html": "File Name [FORMAT]"
+    },
+    {
+     "t": "h",
+     "text": "agthemaker@gmail.com"
+    }
+   ]
+  }
+ ]
+}

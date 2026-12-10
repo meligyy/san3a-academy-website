@@ -1,0 +1,664 @@
+{
+ "slug": "doaa-el-bess-morse-code-messenger",
+ "name": "Doaa El-Bess",
+ "project": "Morse Code Messenger",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Tools & Gadgets",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-doaael-bess/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-doaael-bess",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/doaa-el-bess-morse-code-messenger/cover.jpg",
+  "w": 1000,
+  "h": 799
+ },
+ "videos": [],
+ "words": 2095,
+ "thin": false,
+ "excerpt": "Last series I watched was stranger things where they used Morse Code sometimes to send messages securely. I was interested in learning it so I started searching for sources to learn it. The most…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Last series I watched was stranger things where they used Morse Code sometimes to send messages securely. I was interested in learning it so I started searching for sources to learn it. The most popular source is: <a href=\"https://morse.withgoogle.com/learn/\" rel=\"nofollow ugc noopener\" target=\"_blank\">morse with google</a>"
+    },
+    {
+     "t": "p",
+     "html": "I decided to make my project about morse code with many functions you'll see later. Stay tuned ;)..."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "All designs were made using Fusion 360. All parts included were downloaded from <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">grab cad</a>."
+    },
+    {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/01.webp",
+     "w": 800,
+     "h": 559
+    },
+    {
+     "t": "li",
+     "html": "Bottom Part"
+    },
+    {
+     "t": "h",
+     "text": "2. Top part"
+    },
+    {
+     "t": "h",
+     "text": "3. Power bank holder"
+    },
+    {
+     "t": "h",
+     "text": "Bottom part design process"
+    },
+    {
+     "t": "li",
+     "html": "sketch side of the part"
+    },
+    {
+     "t": "p",
+     "html": "2. editing the length of the sketch to make it longer to hold all the components"
+    },
+    {
+     "t": "p",
+     "html": "3. extruding the sketch to 97 mm to be wide enough for LCD and its wires"
+    },
+    {
+     "t": "p",
+     "html": "4. with shell tool I made a shell with 2 mm as a thickness of the part"
+    },
+    {
+     "t": "p",
+     "html": "5. I later deleted the faces of this circle that made a cylinder because I didn't need it. I should've drawn the circle after making my shell."
+    },
+    {
+     "t": "p",
+     "html": "6. using fillet I made a 5mm fillet for each edge to make my part smooth without sharp edges"
+    },
+    {
+     "t": "p",
+     "html": "7. I inserted a 3mm nut from insert --&gt; insert mcmaster-carr component. and placed it on the top edge then projected the inner circle on the back side of the part by clicking on \" P \" then use project tool. I made a construction line in the middle then mirrored the circle."
+    },
+    {
+     "t": "p",
+     "html": "8. I extruded cut the circles in this corner and the opposite corner also."
+    },
+    {
+     "t": "p",
+     "html": "9. I downloaded an <a href=\"https://grabcad.com/library/kcd1-on-off-switch-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">ON/OFF switch</a> from <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">grab cad</a> . Using project I projected the face I wanted to cut on the sketch to integrate the switch then extruded cut it."
+    },
+    {
+     "t": "p",
+     "html": "10. to mount the <a href=\"https://grabcad.com/library/half-breadboard-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">half breadboard</a> using project I projected the rectangles on the side of it on the inner face of the bottom part then extruded cut them."
+    },
+    {
+     "t": "h",
+     "text": "Top part design process"
+    },
+    {
+     "t": "li",
+     "html": "I sketched on top plane the top part with same dimensions of the bottom and made the same 5mm fillet."
+    },
+    {
+     "t": "p",
+     "html": "2. I then extruded it to 2mm."
+    },
+    {
+     "t": "p",
+     "html": "3. Using the M3 nut I placed it 2mm away from the edges for the thickness of the bottom part then projected it on the top face and made a rectangle wider than it."
+    },
+    {
+     "t": "p",
+     "html": "4. I extruded the bigger rectangle for 9mm."
+    },
+    {
+     "t": "p",
+     "html": "5. On the sketch of extrusion I projected the front face of the nut and made an offset of .1mm for each line to make tolerance for the nut to make it through after fabrication."
+    },
+    {
+     "t": "p",
+     "html": "6. I extruded cut the last sketch on the for corners"
+    },
+    {
+     "t": "p",
+     "html": "7. After adding LCD, Push buttons, Buzzer and measuring the diameter of led holder using caliper, I placed them in the design and added some details."
+    },
+    {
+     "t": "p",
+     "html": "8. More details for user interface to make the project user friendly."
+    },
+    {
+     "t": "p",
+     "html": "9. After final touches."
+    },
+    {
+     "t": "h",
+     "text": "Power bank holder design process"
+    },
+    {
+     "t": "li",
+     "html": "Using caliper to measure the main dimensions of the power bank I hand sketched the dimensions on the drawing."
+    },
+    {
+     "t": "p",
+     "html": "2. I sketched it on Fusion using construction lines in the middle then different arcs. I added the slider part with tolerance of .1 mm."
+    },
+    {
+     "t": "p",
+     "html": "3. I extruded the sketch to 4cm."
+    },
+    {
+     "t": "p",
+     "html": "4. In assembly I made a sliding joint. Check it out:"
+    },
+    {
+     "t": "p",
+     "html": "All fabrication was made using 3D printing machine \" Prusa i3 mk3 \".\nThe preparation for the fabrication was made using Ultimaker Cura 5.0.0 Software."
+    },
+    {
+     "t": "h",
+     "text": "Bottom"
+    },
+    {
+     "t": "p",
+     "html": "Layer height: 0.3 mm\nInfill: 0%\nwall line count: 3\ntop and bottom layers: 3\nsupports: everywhere , 10% density\nweight: 69 g\nestimated time: 4h 9mins"
+    },
+    {
+     "t": "h",
+     "text": "Top"
+    },
+    {
+     "t": "p",
+     "html": "Layer height: 0.3 mm\nInfill: 0%\nwall line count: 3\ntop and bottom layers: 3\nsupports: everywhere and block support\nweight: 27 g\nestimated time: 1h 57mins"
+    },
+    {
+     "t": "h",
+     "text": "Holder"
+    },
+    {
+     "t": "p",
+     "html": "Layer height: 0.3 mm\nInfill: 50%\nwall line count: 3\ntop and bottom layers: 3\nsupports: no supports\nweight: 10 g\nestimated time: 33mins"
+    },
+    {
+     "t": "h",
+     "text": "Bottom 3D printing"
+    },
+    {
+     "t": "p",
+     "html": "I had a problem during fabrication \" wrapping \" that the part went of bed at some points. I had a discussion with the fab lab specialist Roaa and we finally decided to leave it to finish printing and see. After some layers it started to print well again and the deformation didn't affect the functionality of the part, luckily."
+    },
+    {
+     "t": "h",
+     "text": "Top 3D printed part"
+    },
+    {
+     "t": "p",
+     "html": "It had a little deformation at the first layer because the air conditioner in the room was too cool and I forgot to higher the temperature of the bed to 70C."
+    },
+    {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/02.webp",
+     "w": 780,
+     "h": 1040
+    },
+    {
+     "t": "h",
+     "text": "Power Bank Holder"
+    },
+    {
+     "t": "p",
+     "html": "This one turned out very well and with perfect fit &lt;3 ^_^"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Arduino Nano (BRAIN ) + USB cable"
+    },
+    {
+     "t": "p",
+     "html": "3 Push buttons"
+    },
+    {
+     "t": "p",
+     "html": "RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "LCD I2C"
+    },
+    {
+     "t": "p",
+     "html": "Male - Male Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "Male - Female Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "Green LED"
+    },
+    {
+     "t": "p",
+     "html": "LED Holder 3mm"
+    },
+    {
+     "t": "p",
+     "html": "Half Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "male to terminal wires"
+    },
+    {
+     "t": "h",
+     "text": "Female DC Power (2.1mm)Plastic Connector for Box"
+    },
+    {
+     "t": "p",
+     "html": "Wiring diagram"
+    },
+    {
+     "t": "p",
+     "html": "wiring the power bank with on/off switch to power the components from power bank: red wire + to one leg of on/off switch and the other leg to 5v in arduino, white wire - to GND in arduino"
+    },
+    {
+     "t": "p",
+     "html": "The power source is: Power Bank 5v DC - 1A\nbecause all my components work fine on 5v and it consumes around 35mAh.\nAlso, I need the device to be portable to learn almost everywhere we could."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "It started with code one with the help of my great instructor, <a href=\"https://sites.google.com/san3atech.com/sherif-rashwan/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Sherif</a>. I couldn't have done it without him."
+    },
+    {
+     "t": "p",
+     "html": "We started by defining LCD and giving initial values for pins As:\nleft is left button connected to pin 2\nright is right button connected to pin 3\nmid is the middle button connected to pin 4\nbuz is buzzer connected to pin 5\nled is the red leg in RGB LED connected to pin 12\nledg is the green leg in RGB LED connected to pin 11\nledb is the red leg in RGB LED connected to pin 10\non is the green LED connected to pin 9"
+    },
+    {
+     "t": "p",
+     "html": "I set menu and screenNo to 1 at first"
+    },
+    {
+     "t": "p",
+     "html": "we made a state set to low at first\nand a string input to store our input using buttons in it"
+    },
+    {
+     "t": "p",
+     "html": "bool is to allow us to turn on the led and buzzer for the time needed without needing the if condition"
+    },
+    {
+     "t": "p",
+     "html": "we made a counter for every letter or word set at first to 0"
+    },
+    {
+     "t": "h",
+     "text": "void setup ()"
+    },
+    {
+     "t": "p",
+     "html": "starting LCD with backlight"
+    },
+    {
+     "t": "p",
+     "html": "pinModes are set up"
+    },
+    {
+     "t": "p",
+     "html": "make the green led on when the device is turned on as an indicator that the device is on."
+    },
+    {
+     "t": "p",
+     "html": "initialize update menu void"
+    },
+    {
+     "t": "h",
+     "text": "void updateMenu ()"
+    },
+    {
+     "t": "p",
+     "html": "using switch case check menu which is initialized to 1 at first"
+    },
+    {
+     "t": "p",
+     "html": "case 1: show \"&gt;learn letter \" in first column\nand \" practice letter\" in second column"
+    },
+    {
+     "t": "p",
+     "html": "case 2: show \" learn letter \" in first column\nand \"&gt;practice letter\" in second column"
+    },
+    {
+     "t": "p",
+     "html": "case 3: show \"&gt;practice word \" in first column\nand \" write sentence\" in second column"
+    },
+    {
+     "t": "p",
+     "html": "case 4: show \" practice word \" in first column\nand \"&gt;write sentence\" in second column"
+    },
+    {
+     "t": "p",
+     "html": "case 5: stay at case 4"
+    },
+    {
+     "t": "h",
+     "text": "void loop ()"
+    },
+    {
+     "t": "p",
+     "html": "we are at screenNo 1"
+    },
+    {
+     "t": "p",
+     "html": "when we click the left button it adds 1 to menu and execute the update menu in the case of menu and we move down in the list of modes"
+    },
+    {
+     "t": "p",
+     "html": "when we click the right button it minuses 1 from menu and execute the update menu in the case of menu and we move up in the list of modes"
+    },
+    {
+     "t": "p",
+     "html": "when we click the middle button it selects the mode and moves to ecexute action void"
+    },
+    {
+     "t": "h",
+     "text": "void executeAction ()"
+    },
+    {
+     "t": "p",
+     "html": "check menu"
+    },
+    {
+     "t": "p",
+     "html": "if we are at menu 1 execute action 1 which will be learn letters mode and this will be screenNo 2"
+    },
+    {
+     "t": "p",
+     "html": "if we are at menu 2 execute action 2 which will be practice letters mode and this will be screenNo 3"
+    },
+    {
+     "t": "p",
+     "html": "if we are at menu 3 execute action 3 which will be practice words mode and this will be screenNo 4"
+    },
+    {
+     "t": "p",
+     "html": "if we are at menu 4 execute action 4 which will be write sentence mode and this will be screenNo 5"
+    },
+    {
+     "t": "h",
+     "text": "void dot ()"
+    },
+    {
+     "t": "p",
+     "html": "this will be executed when we are in screenNo 2 or 3 or 4\nwhen we push the left button it will add \".\" to input and the led and buzzer will be on for 200 milliseconds which will be mentioned later in the actions voids"
+    },
+    {
+     "t": "h",
+     "text": "void dash ()"
+    },
+    {
+     "t": "p",
+     "html": "this will be executed when we are in screenNo 2 or 3 or 4\nwhen we push the left button it will add \"-\" to input and the led and buzzer will be on for 400 milliseconds which will be mentioned later in the actions voids"
+    },
+    {
+     "t": "p",
+     "html": "void action1 () --&gt; learn letters"
+    },
+    {
+     "t": "p",
+     "html": "void action2 () --&gt; practice letters"
+    },
+    {
+     "t": "p",
+     "html": "void action3 () --&gt; practice words"
+    },
+    {
+     "t": "p",
+     "html": "void action4 () --&gt; write sentences"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I integrated On/Off switch"
+    },
+    {
+     "t": "p",
+     "html": "perfect fit for power bank"
+    },
+    {
+     "t": "p",
+     "html": "running the cable of power bank into enclosure"
+    },
+    {
+     "t": "p",
+     "html": "first wiring integration test"
+    },
+    {
+     "t": "p",
+     "html": "using heat shrink to connect and protect exposed wires"
+    },
+    {
+     "t": "p",
+     "html": "connecting resistor to led"
+    },
+    {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "putting the power bank holder into the slider"
+    },
+    {
+     "t": "p",
+     "html": "wiring the power bank with on/off switch: red wire + to one leg of on/off switch and the other leg to 5v in arduino, white wire - to GND in arduino"
+    },
+    {
+     "t": "p",
+     "html": "connecting push buttons with terminals"
+    },
+    {
+     "t": "p",
+     "html": "after many heat shrinks I found it better to wrap the wire around the leg then bend the leg on it so it doesn't get loose"
+    },
+    {
+     "t": "p",
+     "html": "trying to seperate wires using tape"
+    },
+    {
+     "t": "p",
+     "html": "final wiring 3000 years later ='D"
+    },
+    {
+     "t": "p",
+     "html": "How we close our enclosure !? put your nut --&gt;"
+    },
+    {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/05.webp",
+     "w": 800,
+     "h": 767
+    },
+    {
+     "t": "p",
+     "html": "Close the top part, and screw your screw :'D It's that simple ^_^"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "See this!? integrating it wasn't that simple. Because of the printing problem the slider shrank and couldn't fit the holder =(\nbut luckily I have best peers and instructors ever, almost every one was helping me to make it wider using file sets, heater gun, and soldering station till it finally fit in. Special thanks to my lovely instructor, <a href=\"https://sites.google.com/san3atech.cohttps://sites.google.com/san3atech.com/esraa-rageh/profilem/esraa-rageh/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Esraa</a>, and my peers, <a href=\"https://sites.google.com/san3atech.com/md22s-ahmedfikry\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fikry</a> , <a href=\"https://sites.google.com/san3atech.com/md22s-rawanalleithy\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rawan</a> , and <a href=\"https://sites.google.com/san3atech.com/md22s-yasenelfeky/home\" rel=\"nofollow ugc noopener\" target=\"_blank\">Yasen</a> ^_^ couldn't have done it without their support and help &lt;3."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "There were a lot of challenges to be mentioned and I can't remember all of them but let's have a quick look:"
+    },
+    {
+     "t": "li",
+     "html": "It started with dealing with arduino nano as at first it didn't upload the code. I turned to google first to seek for more info and tried some solutions but none of them worked. Then I asked in slack if someone could help me and lucky me, <a href=\"https://sites.google.com/san3atech.com/md22s-yasenelfeky/home\" rel=\"nofollow ugc noopener\" target=\"_blank\">Yasen</a> offered his help and sent me a driver to install then try another processor and it worked great, thanks to him."
+    },
+    {
+     "t": "li",
+     "html": "Next problem was in the design as almost after I finished my design, I started to integrate the components and found out that they wouldn't fit well specially when I add wiring, So I resketched again with length of 15 cm not 13 cm."
+    },
+    {
+     "t": "li",
+     "html": "combining all codes was a real challenge but I over comed this by dividing my code:\nat first I had every mode in a seperate code so I opened a new file and made 3 tabs 1) global, 2) setup, and 3) loop\nI copied all the global variables from all codes to the global tab\nsame with void setup\nin void loop I copied the loop of modes selection\nthen added the loop of learn letters code in void action one and same with other codes\nat last I copied all of them in one tab"
+    },
+    {
+     "t": "li",
+     "html": "This moved me to the next problem which was error ( wasn't declared in the scope ) -_- , but HOW COME !! it's supposed to be declared it's here I can see it o-o... Run to google.. it told me that we should declare it before it's called.. OK, makes sense..\ncut every part not declared and paste it before it's called. TaDaaa, it works =D"
+    },
+    {
+     "t": "li",
+     "html": "Making one push button do more than one function was a big challenge to me.. it worked just as up and down but didn't enter dot and dash. After a lot of search on google and asking my peers on slack. I was talking to my father who led me to the solution :O\nscreenNo was the solution : when you are in screenNo 1 only go up and down\nand in void dot and dash execute them if you are in screen 2 or 3 or 4"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I would complete the write sentence mode"
+    },
+    {
+     "t": "li",
+     "html": "I would add a communication method to send data written by the device"
+    },
+    {
+     "t": "li",
+     "html": "I would make the long press on the middle button returns me back to to the main menu"
+    },
+    {
+     "t": "li",
+     "html": "I would make if the user gets the letter or word wrong for many times in practice modes the LCD shows the code to help him"
+    },
+    {
+     "t": "li",
+     "html": "I would solve the depouncing problem in hardware"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Bottom part. f3d"
+    },
+    {
+     "t": "p",
+     "html": "Bottom part.stl"
+    },
+    {
+     "t": "p",
+     "html": "Top part.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Top part.stl"
+    },
+    {
+     "t": "p",
+     "html": "Morse code.ino"
+    },
+    {
+     "t": "p",
+     "html": "Power bank holder.f3d"
+    },
+    {
+     "t": "p",
+     "html": "power bank holder.stl"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at doaaelbess00@outlook.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,686 @@
+{
+ "slug": "yousef-mahmoud-follow-the-eye",
+ "name": "Yousef Mahmoud",
+ "project": "Follow The Eye",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Robotics & Vehicles",
+ "type": "Companion & Social Robot",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud",
+ "pages": [
+  {
+   "title": "Yousef Ali",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/home"
+  },
+  {
+   "title": "Week 0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/weeks-journal/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-mahmoud/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yousef-mahmoud-follow-the-eye/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [
+  {
+   "yt": "1Ycl7f-HlmA"
+  },
+  {
+   "yt": "9s569sUI64s"
+  },
+  {
+   "yt": "bJUB1Xdlb7o"
+  },
+  {
+   "yt": "H4YRmZxgzYg"
+  },
+  {
+   "yt": "A3EryrWkpQQ"
+  }
+ ],
+ "words": 3159,
+ "thin": false,
+ "excerpt": "The idea of my project started about two years ago when I came across a YouTube video by the amazing Tomas Burns, where he showcased his little robot friend Alexatron. I was blown away by how alive…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of my project started about two years ago when I came across a YouTube video by the amazing Tomas Burns, where he showcased his little robot friend Alexatron. I was blown away by how alive the robot felt — the way it moved, “thought,” and especially the way it looked. The most captivating part for me was the animatronic eyes. Even though the eyes weren’t actually seeing anything, they looked so realistic that they gave the robot a sense of life. That left a big impression on me, and from that moment I knew I wanted to make something similar one day."
+    },
+    {
+     "t": "p",
+     "html": "Thomas Burns"
+    },
+    {
+     "t": "p",
+     "html": "When I joined the Maker Diploma, I immediately thought back to Alexatron. I couldn’t build the full robot, but I decided to focus on the animatronic eye. The challenge was figuring out how to implement it — I didn’t just want to build eyes and stop there, I wanted to integrate them into something meaningful."
+    },
+    {
+     "t": "p",
+     "html": "That’s when I stumbled upon another inspiring creator, Esser50k, and his amazing Halloween project. His idea of using just one animatronic eye on a pumpkin sparked a new direction for me. Instead of making a pair of eyes for a humanoid robot, I decided to use a single animatronic eye as the centerpiece of a game. That was the turning point, and from there my project “Follow the Eye” was born."
+    },
+    {
+     "t": "p",
+     "html": "Esser50K"
+    },
+    {
+     "t": "p",
+     "html": "To make it more fun and engaging, I gave the project an arcade-style twist. Rather than just building the eye for display, I designed a game called “Follow the Eye.” The idea was to blend the realistic animatronic movements with an interactive, arcade-themed experience that challenges players and makes the project feel like something you could actually walk up to and play."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The design process of my project began with shaping the game concept itself. The initial idea was to place the animatronic eye at the center, surrounded by eight LEDs representing eight different directions that the eye could look at. Between the eye and the LEDs, I wanted to add an LED matrix to give the whole project a retro arcade game feeling."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "p",
+     "html": "On paper, this looked simple. But once I calculated the actual requirements, it turned out to be very complex: the project would require 56 LEDs in total, in addition to the eye mechanism, an LCD display, and the game controller. This would have pushed the project far beyond the capabilities of the Arduino Uno."
+    },
+    {
+     "t": "p",
+     "html": "To keep the project feasible, I decided to simplify the design. Instead of eight directions, I reduced it to four sides. The matrix was also replaced with addressable RGB LED sticks, which gave me the same retro arcade effect with much fewer connections. With these changes, the project became much simpler while still fitting within the limitations of the Uno."
+    },
+    {
+     "t": "p",
+     "html": "Once the scale was settled, I moved to the CAD design in Fusion 360. I split the design into three phases:"
+    },
+    {
+     "t": "li",
+     "html": "The eye mechanism"
+    },
+    {
+     "t": "li",
+     "html": "The enclosure"
+    },
+    {
+     "t": "li",
+     "html": "Coloring and finishing"
+    },
+    {
+     "t": "p",
+     "html": "Eye Mechanism"
+    },
+    {
+     "t": "p",
+     "html": "At first, I thought this would be straightforward. I planned to take the STL designs from Esser50k’s open-source files, print them directly, and assemble. But I quickly realized I needed accurate dimensions to integrate the mechanism into the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "So, I imported each STL file into Fusion 360 as a mesh body, then used Face Groups to make the geometry easier for the software to understand. After that, I applied the Convert Mesh tool to turn the mesh into a solid body. Sometimes the conversion worked instantly, while other times I had to merge face groups or tinker with the geometry to get it right."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "This process was repeated for all eight parts of the eye assembly"
+    },
+    {
+     "t": "p",
+     "html": "Y Axis arm"
+    },
+    {
+     "t": "p",
+     "html": "Servo Horn"
+    },
+    {
+     "t": "p",
+     "html": "X Axis arm"
+    },
+    {
+     "t": "p",
+     "html": "Eyelid arm"
+    },
+    {
+     "t": "p",
+     "html": "Bottom eyelid"
+    },
+    {
+     "t": "p",
+     "html": "Eyelid frame"
+    },
+    {
+     "t": "p",
+     "html": "Top eyelid"
+    },
+    {
+     "t": "p",
+     "html": "Servos holder"
+    },
+    {
+     "t": "p",
+     "html": "Eyelid holder"
+    },
+    {
+     "t": "p",
+     "html": "Once I had them as solid bodies, I built the assembly in Fusion using different types of joints (revolute, as-built, etc.) until i noticed that there was an important part missing and that is the servo so i jumped into grab cad and downloaded it then assembled the mechanism until it worked properly. Only then did I export the parts for 3D printing. Now I had a functional eye assembly as a reference to design the enclosure around."
+    },
+    {
+     "t": "video",
+     "yt": "1Ycl7f-HlmA"
+    },
+    {
+     "t": "p",
+     "html": "Enclosure Design"
+    },
+    {
+     "t": "p",
+     "html": "For the enclosure, I initially debated between a regular square and a tilted diamond shape. I eventually chose the diamond because it gave the project a more “arcade machine” aesthetic. The enclosure consisted of 11 parts, all joined together with screws and nuts using T-slots."
+    },
+    {
+     "t": "p",
+     "html": "Sides → Six panels of equal height, with cutouts for the power input jack and main on/off switch. To ensure accuracy, I imported models of components from GrabCAD, which helped me size the cutouts perfectly for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Control panel → Designed at an inclined angle, holding the LCD, push button, and joystick. Again, I used GrabCAD models to make sure everything fit neatly."
+    },
+    {
+     "t": "p",
+     "html": "Top part → The most challenging part of the chassis. The LED sticks I used had unusual light output, so I needed a way to diffuse the light properly."
+    },
+    {
+     "t": "p",
+     "html": "I solved this by designing the top in three layers:"
+    },
+    {
+     "t": "p",
+     "html": "1.Base layer → Similar to the bottom panel but with cutouts for LED sticks, direction LEDs, and the eye hole."
+    },
+    {
+     "t": "p",
+     "html": "2.Mid diffuser layer → Originally planned with acrylic, but light didn’t diffuse well through colored sheets. Transparent acrylic also didn’t work, as it looked too raw. Here, our lab coordinator Dina suggested using colored file sheets as diffusers. These were thin, flexible, and vibrant enough to let the light pass through beautifully."
+    },
+    {
+     "t": "p",
+     "html": "3.Frame layer → A top frame designed to firmly hold the colored diffuser sheet in place."
+    },
+    {
+     "t": "p",
+     "html": "With this layered approach, the enclosure not only became practical but also achieved the retro arcade look I was aiming for."
+    },
+    {
+     "t": "p",
+     "html": "Coloring and Finishing"
+    },
+    {
+     "t": "p",
+     "html": "After finishing the structural design, it was time for the easiest and most fun part: coloring. I experimented with different material presets and colors in Fusion 360 until I finally settled on a gold and black color scheme. This combination gave the project a bold, striking, and professional arcade-style look that really made the design stand out."
+    },
+    {
+     "t": "p",
+     "html": "After finalizing the design and settling on the shape, joints, sizes, and colors, it was time to bring the project into the real world. That’s when the process became truly exciting."
+    },
+    {
+     "t": "p",
+     "html": "I began by exporting the enclosure parts from Fusion 360 using the DXF for Laser extension. Each part was then imported into LaserCAD, where I arranged them to fit on the wooden sheet and set the cutting parameters. Since I planned to paint the enclosure later, there was no need for engraving or special surface finishes. Once everything looked good, I sent the files to the machine and hit start."
+    },
+    {
+     "t": "p",
+     "html": "DXF for Laser extension"
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood"
+    },
+    {
+     "t": "p",
+     "html": "Malky ML64"
+    },
+    {
+     "t": "p",
+     "html": "LaserCad software"
+    },
+    {
+     "t": "p",
+     "html": "When the parts came out, I performed a quick fit test—and everything matched perfectly. With the structure ready, I moved on to coloring. The raw wooden look wasn’t convincing enough, so I applied a black and gold theme I had settled on earlier in Fusion. The first layer of paint didn’t meet my expectations, so I added a second coat, which looked amazing. To highlight the details, I used a metallic gold marker on the exposed edges and the tongues of the T-slots. This gave the enclosure a polished, arcade-inspired aesthetic."
+    },
+    {
+     "t": "p",
+     "html": "Next came the animatronic eye. I sliced the STL files in Cura, carefully setting the printing parameters to ensure rigidity since many parts would be moving and interacting. The full print time was around seven hours—too long—so I split it into two files."
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "Creality Ender 3 pro"
+    },
+    {
+     "t": "p",
+     "html": "Cura Software"
+    },
+    {
+     "t": "p",
+     "html": "Once the first batch was printed, I noticed the servo slots and ball socket joints were too tight. With the help of my peer Mustafa, I used a file and sandpaper for post-processing until the pieces fit smoothly. The assembly worked perfectly after this adjustment."
+    },
+    {
+     "t": "p",
+     "html": "To give the eye more realism, I added small details. The eyelashes were suggested by my peer Malak—an idea I initially doubted but which turned out to look fantastic."
+    },
+    {
+     "t": "p",
+     "html": "The eyeball itself was the real challenge. At first, I tried a ping pong ball, but it was too large. Then inspiration struck: I reused the roller ball from a deodorant bottle. After cleaning and cutting it, I found it fit perfectly!"
+    },
+    {
+     "t": "p",
+     "html": "Painting the eyeball was another key step. Although I had painted the cardboard prototype myself, I wasn’t fully satisfied. So, I collaborated with my peer Mohamed Hazem, an artist, to hand-paint the eye based on reference images I provided."
+    },
+    {
+     "t": "p",
+     "html": "He first tested his painting on a replica and then moved to the final eyeball."
+    },
+    {
+     "t": "p",
+     "html": "The result was hyper-realistic, but something was still missing—the glossy shine of a real eye. Resin was too expensive, so I used super glue with a spray activator, which dried clear and gave a perfect glossy finish. Once glued onto the 3D-printed holder, the eye looked alive and incredibly realistic."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I added a diffuser, originally cut from a simple plastic file sheet, an idea suggested by Dina. I fitted it between the frame and the top cover, trimming the excess until it looked clean and professional."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/02.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "In the end, the fabrication process transformed a digital design into a polished, arcade-themed animatronic eye game. Every step—laser cutting, 3D printing, painting, post-processing, and creative problem-solving—brought the project to life."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The electronic circuit of the game is relatively simple yet effective, designed to integrate all the interactive and visual elements into one cohesive system."
+    },
+    {
+     "t": "p",
+     "html": "At the core of the system is the Arduino Uno, which acts as the main controller. It processes inputs from the user and sends signals to the action components. To manage the multiple servos needed for the eye mechanism, I used a PCA9685 16-channel servo controller, which expands the Arduino’s PWM capabilities and ensures smooth and accurate servo movements."
+    },
+    {
+     "t": "p",
+     "html": "The four servos are responsible for the animatronic eye’s motion, allowing it to move realistically in different directions. User control is provided by a joystick (for directional movement) and a push button (for triggering actions in the game)."
+    },
+    {
+     "t": "p",
+     "html": "For visual feedback, the circuit includes:"
+    },
+    {
+     "t": "li",
+     "html": "Four individual LEDs, each connected through 220 Ω resistors to protect them from overcurrent."
+    },
+    {
+     "t": "li",
+     "html": "Three NeoPixel RGB LED sticks, which bring dynamic lighting effects and arcade-style visuals to the project."
+    },
+    {
+     "t": "li",
+     "html": "An LCD with I2C interface, used to display game information and feedback to the player."
+    },
+    {
+     "t": "p",
+     "html": "Power is supplied through a female DC jack connected to an adapter, with a switch included to turn the system on and off easily. A small breadboard and jumper wires were used for quick prototyping and connections between the components."
+    },
+    {
+     "t": "p",
+     "html": "Together, these components form a smart interactive system:"
+    },
+    {
+     "t": "li",
+     "html": "Inputs (joystick + push button) are read by the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino processes these inputs and outputs signals to the servos, LEDs, NeoPixels, and LCD."
+    },
+    {
+     "t": "li",
+     "html": "The servo controller ensures smooth motion of the animatronic eye."
+    },
+    {
+     "t": "li",
+     "html": "The lighting and display components provide real-time game feedback and create an arcade-themed experience."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/03.webp",
+     "w": 501,
+     "h": 508
+    },
+    {
+     "t": "p",
+     "html": "Circuit diagram/Steps"
+    },
+    {
+     "t": "p",
+     "html": "For the power source, I went with the simplest and most straightforward solution: a 5V DC adapter. Since the Arduino Uno can be powered directly from a 5V supply via the Vin/5V pin, I decided to design the entire power side of the circuit around this standard voltage."
+    },
+    {
+     "t": "p",
+     "html": "After evaluating the current requirements of all the components—four servos, the PCA9685 controller, NeoPixel LED sticks, the LCD, and other small peripherals—I calculated that the system would need a power supply capable of delivering around 2 amps to operate reliably without voltage drops or instability."
+    },
+    {
+     "t": "p",
+     "html": "Based on these calculations, a 5V 2A adapter was selected as the most suitable option. It provides a clean and stable power source for all components while staying within safe operating limits."
+    },
+    {
+     "t": "p",
+     "html": "This choice ensured that the project had a stable and sufficient power supply, making it both efficient and reliable without overcomplicating the design."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. Libraries &amp; Setup\nI used four key libraries:"
+    },
+    {
+     "t": "li",
+     "html": "Wire.h for I2C communication."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_PWMServoDriver.h to control the PCA9685 servo driver."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_NeoPixel.h to control the RGB LED sticks."
+    },
+    {
+     "t": "li",
+     "html": "LiquidCrystal_I2C.h to display game messages and scores on the LCD."
+    },
+    {
+     "t": "p",
+     "html": "In setup(), all components are initialized, including servos, LCD, joystick pins, LEDs, and NeoPixels. The LCD first shows “Eye Game Ready” before entering the menu."
+    },
+    {
+     "t": "p",
+     "html": "2. Servo Control Functions (Eye Movement)"
+    },
+    {
+     "t": "li",
+     "html": "safeAngle() and angleToPulse() keep servo angles within limits and map them to PCA9685 pulse widths."
+    },
+    {
+     "t": "li",
+     "html": "setServo() sends the pulse to the correct channel."
+    },
+    {
+     "t": "li",
+     "html": "shuteye(), openeye(), and blinkEye() simulate natural eyelid movement."
+    },
+    {
+     "t": "li",
+     "html": "randomEyeMovement() moves the eye randomly for 1.5 seconds before starting a round."
+    },
+    {
+     "t": "li",
+     "html": "lookDirection(int dir) makes the eye look in one of four fixed directions (North, East, South, West)."
+    },
+    {
+     "t": "p",
+     "html": "3. LED and NeoPixel Functions (Game Feedback)"
+    },
+    {
+     "t": "li",
+     "html": "showTargetLED(int dir) turns on one of the four direction LEDs to match the eye’s gaze."
+    },
+    {
+     "t": "li",
+     "html": "clearTargetLEDs() resets all LEDs."
+    },
+    {
+     "t": "li",
+     "html": "showPixels(color) fills the NeoPixel sticks with a chosen color."
+    },
+    {
+     "t": "li",
+     "html": "pixelFlash(color, times) flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
+    },
+    {
+     "t": "p",
+     "html": "4. Game Logic"
+    },
+    {
+     "t": "li",
+     "html": "startRound() begins a new round: the eye moves randomly, then settles in one of the four directions, the corresponding LED lights up, and a timer starts."
+    },
+    {
+     "t": "li",
+     "html": "checkJoystickDir(int dir) checks if the joystick is pushed toward the correct direction."
+    },
+    {
+     "t": "li",
+     "html": "playGameMode(int mode) manages the reaction time and scoring based on the selected difficulty. If the player reacts correctly and quickly, their score increases. If they are wrong or too slow, the score resets and a “Game Over” or “Wrong” message is shown."
+    },
+    {
+     "t": "p",
+     "html": "5. Menu System\nThe game starts in a menu (inMenu = true), where the player can:"
+    },
+    {
+     "t": "li",
+     "html": "Use the Mode Button (btnMode) to cycle through the three difficulty levels: Easy (3 seconds), Normal (2 seconds), and Hard (1 second)."
+    },
+    {
+     "t": "li",
+     "html": "Press the Joystick Switch (pinSW) to confirm and start the game."
+    },
+    {
+     "t": "p",
+     "html": "During gameplay, pressing the joystick switch again exits to the menu."
+    },
+    {
+     "t": "p",
+     "html": "6. Main Loop"
+    },
+    {
+     "t": "p",
+     "html": "The loop() function switches between menu mode and gameplay mode. In menu mode, the LCD shows the available difficulty. In gameplay mode, the program runs playGameMode() and continuously updates the eye, LEDs, NeoPixels, and LCD according to player input."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To integrate the modules of the project, I began with the mechanical part by assembling the eye mechanism and mounting it securely onto an L-shaped plywood piece fixed to the base of the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Once the structure was stable, I connected the servos to the PCA9685 servo driver and uploaded a simple test code. This allowed me to verify that each servo responded correctly, and the results were positive — the eye mechanism moved smoothly and precisely."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/04.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "video",
+     "yt": "9s569sUI64s"
+    },
+    {
+     "t": "p",
+     "html": "After confirming the mechanical side, I shifted to the electronics. I carefully wired the circuit components together, ensuring the layout was as neat and stable as possible to reduce loose connections. The Arduino Uno, servo driver, NeoPixel sticks, joystick, LEDs, push button, and LCD were all interconnected according to the design. I then uploaded the main code and ran small functional tests at each stage."
+    },
+    {
+     "t": "video",
+     "yt": "bJUB1Xdlb7o"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/05.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "The testing results showed that all modules — the eye mechanism, servos, LEDs, joystick, and display — worked in harmony as expected. The eye followed the intended directions, the feedback through LEDs and NeoPixels was clear, and the game logic ran smoothly. The setup not only functioned correctly but also looked polished and arcade-like inside the enclosure."
+    },
+    {
+     "t": "video",
+     "yt": "H4YRmZxgzYg"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Throughout the project, I actively asked for feedback from my peers and mentors, and many of their suggestions had a real impact on the final outcome. For example, the idea of adding eyelashes to the animatronic eye came from my peer Malak. At first, I thought it was unnecessary, but after trying it, I realized it gave the eye much more character and life — it turned out to be one of the best additions."
+    },
+    {
+     "t": "p",
+     "html": "Another major contribution came from our lab coordinator Dina, who suggested using colored file sheets as diffusers instead of acrylic. This solved the problem of the LED light not shining brightly enough through acrylic and gave the project a much cleaner and arcade-like look."
+    },
+    {
+     "t": "p",
+     "html": "I also collaborated with my peer Mohamed Hazem, who is an artist, to paint the eyeball. I initially tried painting it myself but wasn’t satisfied with the result. With his skills, we achieved a realistic, detailed, and glossy finish that brought the whole project to life."
+    },
+    {
+     "t": "p",
+     "html": "On my side, I supported my peers by helping with sanding and post-processing their 3D printed parts, as well as giving advice on Fusion 360 assembly techniques that I had learned while working on the eye mechanism."
+    },
+    {
+     "t": "p",
+     "html": "This back-and-forth exchange of feedback and help was one of the highlights of the project. It not only improved the quality of my own work but also created a collaborative environment where we all benefited from each other’s strengths."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "During the project, I faced several challenges that forced me to pause, research, and sometimes improvise solutions."
+    },
+    {
+     "t": "p",
+     "html": "One issue came up with the screws for the top enclosure part. I couldn’t find the exact length I needed in the lab or local stores, so I had to use longer screws and carefully cut them down to size using my Dremel tool. It was messy and time-consuming, but it worked in the end."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/06.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "NeoPixel LEDs Not Lighting Up"
+    },
+    {
+     "t": "li",
+     "html": "Problem: The NeoPixel strip did not respond to test code."
+    },
+    {
+     "t": "li",
+     "html": "Solution: The LEDs required a stable 5V supply with common ground shared with the Arduino. After correcting the wiring and ensuring sufficient power, the NeoPixel strip lit up correctly."
+    },
+    {
+     "t": "p",
+     "html": "Looking back, the biggest lesson is that you should always expect to iterate and adapt. Mistakes are part of the process, and being flexible enough to try different approaches (and sometimes unconventional solutions) is what keeps the project moving forward. My advice to others would be: double-check component sizing early, make sure power sources are common and stable, and always leave time for post-processing and adjustments."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time to develop this project further, I would integrate a sound system to provide audio feedback and make the overall experience more engaging. I would also add a free control mode that allows the player to move the eye freely, giving them more flexibility and interaction outside the structured game mode. Additionally, I would enhance the light matrix to make it more interactive with the game, such as using dynamic light patterns or animations that respond in real time to the player’s actions. These improvements would elevate the project from being purely functional to becoming more immersive and entertaining."
+    },
+    {
+     "t": "video",
+     "yt": "A3EryrWkpQQ"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion file"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "Cirkit Designer-Circuit Diagram"
+    },
+    {
+     "t": "p",
+     "html": "Dxf files"
+    },
+    {
+     "t": "p",
+     "html": "Stl files"
+    }
+   ]
+  }
+ ]
+}

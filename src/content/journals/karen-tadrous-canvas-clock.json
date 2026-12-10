@@ -1,0 +1,798 @@
+{
+ "slug": "karen-tadrous-canvas-clock",
+ "name": "Karen Tadrous",
+ "project": "Canvas Clock",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "Mechanical Linkages",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-karen-tadrous",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/karen-tadrous-canvas-clock/cover.jpg",
+  "w": 1000,
+  "h": 1096
+ },
+ "videos": [
+  {
+   "yt": "KoSKXEI5jus"
+  }
+ ],
+ "words": 2203,
+ "thin": false,
+ "excerpt": "Canvas Clock is an object I designed to sit on a desk. Right now, it has two modes: an ambient light mode that gives off a soft colourful glow, and a clock mode that shows the time on an RGB NeoPixel…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Magna Doodle"
+    },
+    {
+     "t": "p",
+     "html": "Ping Pong LED Clock <a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">(Instructables)</a>"
+    },
+    {
+     "t": "video",
+     "yt": "KoSKXEI5jus"
+    },
+    {
+     "t": "p",
+     "html": "Tilt-a-Sketch <a href=\"https://hackaday.com/2025/03/20/a-modern-take-on-the-etch-a-sketch/\" rel=\"nofollow ugc noopener\" target=\"_blank\">(Hackaday)</a>"
+    },
+    {
+     "t": "h",
+     "text": "Canvas Clock"
+    },
+    {
+     "t": "p",
+     "html": "Canvas Clock is an object I designed to sit on a desk. Right now, it has two modes: an ambient light mode that gives off a soft colourful glow, and a clock mode that shows the time on an RGB NeoPixel matrix. In the future, I want to add a drawing mode, where you can use a joystick to draw directly on the matrix and choose your own colors."
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by simple, analog drawing toys like the Etch A Sketch and Magna Doodle. I used to spend hours with a Magna Doodle as a kid, so I asked myself: how could I bring that feeling back into something I’d actually use today? This project is my way of reimagining those toys, keeping the tactile, hands-on part I loved, while turning it into something new that still gives that same wow factor."
+    },
+    {
+     "t": "p",
+     "html": "Etch-a-Sketch"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360: for sketching"
+    },
+    {
+     "t": "li",
+     "html": "GrabCad: to add electronics to the design"
+    },
+    {
+     "t": "li",
+     "html": "RD Works: preparing DXF for laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "1) I started by measuring all my components and deciding on the dimensions of my design accordingly"
+    },
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/01.webp",
+     "w": 800,
+     "h": 686
+    },
+    {
+     "t": "p",
+     "html": "2) Created a new component for the front and sketched it with the correct dimensions"
+    },
+    {
+     "t": "p",
+     "html": "3) Created a new component for the back and 'paste new' from the front. But I switched the directions of the x-slots"
+    },
+    {
+     "t": "p",
+     "html": "4) Created new component for the right and sketched it with the correct dimensions"
+    },
+    {
+     "t": "p",
+     "html": "5) Created a new component for the left and 'paste new' from the right. But I also switched the directions of the x-slots"
+    },
+    {
+     "t": "p",
+     "html": "6) Extruded all my faces to 3mm and added a 3mm fillet to the corners"
+    },
+    {
+     "t": "p",
+     "html": "7) Joined all the faces together"
+    },
+    {
+     "t": "p",
+     "html": "8) Browsed Grabcad to download files for my electronic components"
+    },
+    {
+     "t": "p",
+     "html": "9) Added them to my Assets on Fusion"
+    },
+    {
+     "t": "p",
+     "html": "10) Played around with their positioning"
+    },
+    {
+     "t": "p",
+     "html": "11) Placed them on the design"
+    },
+    {
+     "t": "p",
+     "html": "12) Created holes for the screws (3.2mm), and holes for the potentiometers, buttons and joystick"
+    },
+    {
+     "t": "p",
+     "html": "13) Created rectangular holes for each component"
+    },
+    {
+     "t": "p",
+     "html": "14) Projected the top and bottom faces"
+    },
+    {
+     "t": "p",
+     "html": "15) Final design (without components)"
+    },
+    {
+     "t": "p",
+     "html": "16) Final design (with components)"
+    },
+    {
+     "t": "p",
+     "html": "17) Created a blank sketch for each component to export as DXF"
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutter: El Malky ML149 CO2"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "li",
+     "html": "3mm plywood for laser cutting"
+    },
+    {
+     "t": "li",
+     "html": "M3 screws &amp; nuts"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the file for laser cutting:"
+    },
+    {
+     "t": "li",
+     "html": "Imported my 6 DXF files on RD Works and nested them as close as possible to each other on the workspace"
+    },
+    {
+     "t": "li",
+     "html": "Imported into RD Works:"
+    },
+    {
+     "t": "li",
+     "html": "Ensured the size and scale was correct"
+    },
+    {
+     "t": "li",
+     "html": "Adjusted the cut parameters: power and speed settings based on 3 mm plywood:Power 50% - Speed 30 mm/s"
+    },
+    {
+     "t": "li",
+     "html": "Power 50% - Speed 30 mm/s"
+    },
+    {
+     "t": "li",
+     "html": "Clicked CTRL + A select all and check the dimensions to make sure the total size will fit the plywood sheet"
+    },
+    {
+     "t": "li",
+     "html": "Ran a preview to ensure all lines were assigned correctly."
+    },
+    {
+     "t": "li",
+     "html": "Clicked \"download\" to send file to laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "Placing and fixing sheet"
+    },
+    {
+     "t": "p",
+     "html": "Adjusting focus"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting:"
+    },
+    {
+     "t": "li",
+     "html": "Placed and fixed 3mm plywood on bed."
+    },
+    {
+     "t": "li",
+     "html": "Selected my file by pressing “File” button on machine and ensured my parameters are correct"
+    },
+    {
+     "t": "li",
+     "html": "Set the correct laser height to ensure it is in focus"
+    },
+    {
+     "t": "li",
+     "html": "Moved lens to top corner of plywood"
+    },
+    {
+     "t": "li",
+     "html": "Pressed “origin” to set start point"
+    },
+    {
+     "t": "li",
+     "html": "Pressed “frame” to check cut fits within sheet limits"
+    },
+    {
+     "t": "li",
+     "html": "Closed door and started machine"
+    },
+    {
+     "t": "li",
+     "html": "Removed parts after cut, confirmed proper size and clean cut"
+    },
+    {
+     "t": "p",
+     "html": "Setting the parameters for the cut"
+    },
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/02.webp",
+     "w": 800,
+     "h": 667
+    },
+    {
+     "t": "p",
+     "html": "Finished cut"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/03.webp",
+     "w": 700,
+     "h": 700
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Mini breadboard"
+    },
+    {
+     "t": "p",
+     "html": "5v adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Female DC power adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Crocodile wires"
+    },
+    {
+     "t": "p",
+     "html": "Push button"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "SMPS 5Vdc (5A)"
+    },
+    {
+     "t": "p",
+     "html": "8x8 neopixel matrix (WS2812)"
+    },
+    {
+     "t": "p",
+     "html": "RTC module"
+    },
+    {
+     "t": "p",
+     "html": "For the circuit design"
+    },
+    {
+     "t": "li",
+     "html": "Input Components:ON/OFF switchButton to change between clock mode and ambient lighting modeRTC module to measure time"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF switch"
+    },
+    {
+     "t": "li",
+     "html": "Button to change between clock mode and ambient lighting mode"
+    },
+    {
+     "t": "li",
+     "html": "RTC module to measure time"
+    },
+    {
+     "t": "li",
+     "html": "Action Components: neopixel matrices to display the clock/colours"
+    },
+    {
+     "t": "li",
+     "html": "Circuit explanation: The Arduino's 5v and GND are connected to two rails on a breadboardThe positive rail is connected to the RTC's VCCThe negative rail is connected to the RTC, switch and button's GND pinsThe switch is connected to the Arduino's pin 4 and the button is connected to the Arduino's pin 3The first neopixel is connected to the Arduino's pin 9 and connected to an external power source of 5Vdc (5A) through both GND and VCCDOUT of the first neopixel &gt; DIN of the second neopixel"
+    },
+    {
+     "t": "li",
+     "html": "The Arduino's 5v and GND are connected to two rails on a breadboard"
+    },
+    {
+     "t": "li",
+     "html": "The positive rail is connected to the RTC's VCC"
+    },
+    {
+     "t": "li",
+     "html": "The negative rail is connected to the RTC, switch and button's GND pins"
+    },
+    {
+     "t": "li",
+     "html": "The switch is connected to the Arduino's pin 4 and the button is connected to the Arduino's pin 3"
+    },
+    {
+     "t": "li",
+     "html": "The first neopixel is connected to the Arduino's pin 9 and connected to an external power source of 5Vdc (5A) through both GND and VCC"
+    },
+    {
+     "t": "li",
+     "html": "DOUT of the first neopixel &gt; DIN of the second neopixel"
+    },
+    {
+     "t": "p",
+     "html": "I used an SMPS 5V DC, 5A power supply to power the two neopixel matrices. Each WS2812 LED can draw up to about 60mA at full brightness (white), so for 128 LEDs (2 8x8 matrices) the maximum current could be around 7.7A."
+    },
+    {
+     "t": "p",
+     "html": "The Arduino and the button/switch are powered directly from the Arduino’s 5V regulator."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Including the required libraries for RTC and WS2812 neopixel matrix."
+    },
+    {
+     "t": "li",
+     "html": "Matrices connected on pin 9"
+    },
+    {
+     "t": "li",
+     "html": "NUM_LEDS: total LEDs (2 8x8 matrices = 128 LEDs)"
+    },
+    {
+     "t": "li",
+     "html": "Button on pin 3,"
+    },
+    {
+     "t": "li",
+     "html": "on/off switch on pin 4"
+    },
+    {
+     "t": "li",
+     "html": "Brightness set to 120"
+    },
+    {
+     "t": "li",
+     "html": "Creating an array to hold the LED colors"
+    },
+    {
+     "t": "li",
+     "html": "timeMode decides if we’re showing the clock or rainbow."
+    },
+    {
+     "t": "li",
+     "html": "The other variables are for debouncing (ignoring noisy button presses): <a href=\"https://docs.arduino.cc/built-in-examples/digital/Debounce/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://docs.arduino.cc/built-in-examples/digital/Debounce/</a>"
+    },
+    {
+     "t": "li",
+     "html": "Rainbow speed and brightness. Taken from rainbow code: <a href=\"https://codebender.cc/sketch:80438#Neopixel%20Rainbow.ino\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://codebender.cc/sketch:80438#Neopixel%20Rainbow.ino</a>"
+    },
+    {
+     "t": "li",
+     "html": "Creating a font for the clock's numbers to be displayed"
+    },
+    {
+     "t": "li",
+     "html": "Translating x and y positions on the grid"
+    },
+    {
+     "t": "li",
+     "html": "ChatGPT helped me with this because when I tried displaying the time on both matrices, the numbers were scattered."
+    },
+    {
+     "t": "li",
+     "html": "ChatGPT gave me a test sketch that printed values to the Serial Monitor and let me check the mapping of the pixels. From the values taken from the serial monitor, it created a font for my two matrices."
+    },
+    {
+     "t": "li",
+     "html": "This was my prompt: \"Digits look scattered when I am using <a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">this</a> code and RTC library codes. I am connecting 2 WS2812 neopixel matrices. What is the problem?\""
+    },
+    {
+     "t": "li",
+     "html": "This was the test sketch it gave me:"
+    },
+    {
+     "t": "li",
+     "html": "This function talks to the RTC, reads the time registers, converts them from BCD to normal decimal numbers."
+    },
+    {
+     "t": "li",
+     "html": "It returns 'true' if worked and 'false' if there was an error"
+    },
+    {
+     "t": "li",
+     "html": "clearAll: turns off all LEDs (sets them to black) so old digits don’t stay visible"
+    },
+    {
+     "t": "li",
+     "html": "drawDigitAt: draws one digit (0–9) at a chosen position using the 3x5 font ChatGPT gave me; it checks each bit and lights up the right LED in the chosen colour"
+    },
+    {
+     "t": "li",
+     "html": "drawTime: splits the hour and minute into tens and ones, clears the screen, draws the four digits in the correct positions, and adds the two blinking colon dots that switch on/off every second like a real digital clock"
+    },
+    {
+     "t": "li",
+     "html": "drawRainbowFrame: creates one frame of the rainbow by looping through LEDs, assigning each a hue colour, showing it, then moving the rainbow forward"
+    },
+    {
+     "t": "li",
+     "html": "setup: runs once: starts serial monitor for RTC, sets button/switch pins, initializes FastLED with brightness, clears LEDs, and updates the matrices"
+    },
+    {
+     "t": "li",
+     "html": "loop: main program that repeats:Reads the on/off switch (SWITCH_PIN). If off, clears LEDs and stops everything. Handles button press with debounce. Each press toggles between clock mode and rainbow mode.In time mode: reads RTC every 600 ms, draws the current time with the custom font, and shows it.In rainbow mode: updates rainbow colours every RAINBOW_SPEED_MS."
+    },
+    {
+     "t": "li",
+     "html": "Reads the on/off switch (SWITCH_PIN). If off, clears LEDs and stops everything."
+    },
+    {
+     "t": "li",
+     "html": "Handles button press with debounce. Each press toggles between clock mode and rainbow mode."
+    },
+    {
+     "t": "li",
+     "html": "In time mode: reads RTC every 600 ms, draws the current time with the custom font, and shows it."
+    },
+    {
+     "t": "li",
+     "html": "In rainbow mode: updates rainbow colours every RAINBOW_SPEED_MS."
+    },
+    {
+     "t": "h",
+     "text": "Sources"
+    },
+    {
+     "t": "li",
+     "html": "Rainbow effect: <a href=\"https://codebender.cc/sketch:80438#Neopixel%20Rainbow.ino\" rel=\"nofollow ugc noopener\" target=\"_blank\">Adafruit NeoPixel Rainbow example</a>, adapted for FastLED."
+    },
+    {
+     "t": "li",
+     "html": "Clock + RTC reading: from<a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ping Pong Ball LED Clock</a>"
+    },
+    {
+     "t": "li",
+     "html": "Debounce and button logic: Arduino button example"
+    },
+    {
+     "t": "li",
+     "html": "FastLED setup: from FastLED library docs"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1) I began by testing parts of my project individually using libraries or code found on the internet:"
+    },
+    {
+     "t": "p",
+     "html": "Testing the rainbow effect using code I found on the internet"
+    },
+    {
+     "t": "p",
+     "html": "Testing the RTC displaying time on the matrices"
+    },
+    {
+     "t": "p",
+     "html": "2) After checking that both modes work properly, I integrated them using a button to change between modes and an ON/OFF switch:"
+    },
+    {
+     "t": "p",
+     "html": "Adding a button to change between both modes"
+    },
+    {
+     "t": "p",
+     "html": "Adding the switch..."
+    },
+    {
+     "t": "p",
+     "html": "this is the final version of the smart circuit before enclosing it"
+    },
+    {
+     "t": "p",
+     "html": "3) Assembling the enclosure:"
+    },
+    {
+     "t": "p",
+     "html": "Secured my components at the front face using screws &amp; nuts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "Wired them from the back. However, I did not wire all components that are for the drawing feature (nice-to have)"
+    },
+    {
+     "t": "p",
+     "html": "Secured the Arduino and sides using screws &amp; nuts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/05.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "Secured the top and bottom t-slots using screws &amp; nuts on each side"
+    },
+    {
+     "t": "p",
+     "html": "Final functioning smart device with minimum and complete features."
+    },
+    {
+     "t": "p",
+     "html": "minimum feature: ambient lighting"
+    },
+    {
+     "t": "p",
+     "html": "complete feature: displaying time"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Challenge #1:"
+    },
+    {
+     "t": "p",
+     "html": "Noise in the matrices:"
+    },
+    {
+     "t": "p",
+     "html": "When I was testing the matrices using the rainbow code from the internet, the matrices were behaving strangely. The code was supposed to show smooth changing colours, but it was showing fast, random colours (more like party lights than ambient lights). After hours of researching, editing the code and trying to troubleshoot, my instructor was helping me and he noticed that if you press on the back of the matrix firmly, the noise starts to lessen. He told me that the matrix is probably faulty. To confirm that it is faulty, we tried different connections such as adding a resistor, and connecting them to a common ground with the Arduino but it still did not work."
+    },
+    {
+     "t": "p",
+     "html": "By luck, he had a spare neopixel matrix which had only DIN connections and not DOUT, so we replaced one of the matrices and the code worked properly!"
+    },
+    {
+     "t": "p",
+     "html": "This was the code I had initially tested before the rainbow code. It seemed to function properly, so I did not think there was anything wrong with the matrices."
+    },
+    {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/06.webp",
+     "w": 800,
+     "h": 594
+    },
+    {
+     "t": "p",
+     "html": "Fabrication of design with missing holes and x slots"
+    },
+    {
+     "t": "h",
+     "text": "Challenge #2:"
+    },
+    {
+     "t": "p",
+     "html": "X-slots and holes missing from my design after fabrication:"
+    },
+    {
+     "t": "p",
+     "html": "When laser cutting and importing to RD Works, I noticed that some of my x-slots on the entire design and holes on the front face of the enclosure had disappeared. I was tight on time and did not have another fabrication slot so I decided to fabricate anyway and see how it would fit with the missing parts."
+    },
+    {
+     "t": "p",
+     "html": "Later, I got the chance to book another fabrication slot, so I booked it and fixed my design on Fusion. When trying to find the issue on Fusion, I noticed that some of the holes were done on different sketches in the main component, rather than the front face component. So when exporting the front face component, the holes were not visible. I fixed this by recreating the holes in the correct component. A similar issue was with the x-slots; they were not extruded in the first place. As a result, I only exported the extruded faces which did not include the x-slots."
+    },
+    {
+     "t": "h",
+     "text": "Challenge #3:"
+    },
+    {
+     "t": "p",
+     "html": "Sides are virtually impossible to assemble:"
+    },
+    {
+     "t": "p",
+     "html": "After fixing my earlier issue and redoing the fabrication correctly, I ran into another problem: the enclosure was impossible to assemble. I had mistakenly designed the x-slots on the right and left sides in opposite directions, which prevented the front from fitting (see image on the right)."
+    },
+    {
+     "t": "p",
+     "html": "Remembering my previous failed laser-cutting attempt where some x-slots were missing, I decided to cut off the front slots with a cutter and this time, it fit perfectly."
+    },
+    {
+     "t": "p",
+     "html": "Cutting off the x-slots"
+    },
+    {
+     "t": "p",
+     "html": "I was not able to slide the front face because the left and right x-slots were facing opposite directions."
+    },
+    {
+     "t": "p",
+     "html": "Front face with the x-slots cut off"
+    },
+    {
+     "t": "h",
+     "text": "Challenge #4:"
+    },
+    {
+     "t": "p",
+     "html": "Some holes are not the proper size for the components:"
+    },
+    {
+     "t": "p",
+     "html": "I had to sand some parts, manually drill holes for the Arduino and figure out another temporary way to mount one of the matrices:"
+    },
+    {
+     "t": "p",
+     "html": "The new matrix my instructor gave me was smaller than M3 screws"
+    },
+    {
+     "t": "p",
+     "html": "Switch did not fit its designated spot"
+    },
+    {
+     "t": "p",
+     "html": "Drilling holes for the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "I fixed it with a wire"
+    },
+    {
+     "t": "p",
+     "html": "Sanding to make it fit the switch"
+    },
+    {
+     "t": "p",
+     "html": "Holes are not the proper distance apart from each other"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would integrate my nice-to-have feature of being able to draw on the matrices and mix your own colours using the red, green and blue potentiometers and the joystick."
+    },
+    {
+     "t": "p",
+     "html": "I also want my physical enclosure to be more sleek and rounded using living hinges rather than the current boxy design."
+    },
+    {
+     "t": "p",
+     "html": "I actually started to re-design it with living hinges but I am still facing some problems with the measurements."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion f3z File"
+    },
+    {
+     "t": "p",
+     "html": "Code .ino File"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at karen.tadrous@gmail.com"
+    }
+   ]
+  }
+ ]
+}

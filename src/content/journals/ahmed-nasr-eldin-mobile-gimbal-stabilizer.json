@@ -1,0 +1,284 @@
+{
+ "slug": "ahmed-nasr-eldin-mobile-gimbal-stabilizer",
+ "name": "Ahmed Nasr Eldin",
+ "project": "Mobile Gimbal Stabilizer",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Tools & Gadgets",
+ "type": "Camera & Studio Gear",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/ahmednasr002/final-project-journal",
+ "site": "https://sites.google.com/view/ahmednasr002",
+ "pages": [
+  {
+   "title": "Ahmed's Journal",
+   "url": "https://sites.google.com/view/ahmednasr002/home"
+  },
+  {
+   "title": "Final Project Showcasing",
+   "url": "https://sites.google.com/view/ahmednasr002/final-project-showcasing"
+  },
+  {
+   "title": "Weeks",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-4-journal"
+  },
+  {
+   "title": "Week 6 – journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-6-journal"
+  },
+  {
+   "title": "Week 7 – journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-7-journal"
+  },
+  {
+   "title": "Week 8 – journal",
+   "url": "https://sites.google.com/view/ahmednasr002/weeks/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/ahmednasr002/final-project-proposal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/cover.jpg",
+  "w": 1000,
+  "h": 649
+ },
+ "videos": [],
+ "words": 749,
+ "thin": false,
+ "excerpt": "my idea was a mobile gimbal that can stabilize my phone, i really like photography and videography, i saw a YouTube video that inspired me to make one",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "my idea was a mobile gimbal that can stabilize my phone, i really like photography and videography, i saw a YouTube video that inspired me to make one"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used fusion 360 to design my project my design was mainly three parts"
+    },
+    {
+     "t": "p",
+     "html": "1) the handle (inside the handle the Arduino, the batteries, and the motor sit)"
+    },
+    {
+     "t": "p",
+     "html": "2) the shaft/motor it's the part that connects the handle with the phone holder and allows the motor to rotate"
+    },
+    {
+     "t": "p",
+     "html": "3) the phone holder (the part that holds my phone"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/01.webp",
+     "w": 459,
+     "h": 420
+    },
+    {
+     "t": "p",
+     "html": "then i projected all the body faces and imported them as dxf, and saved the phone holder and the bearing parts as stl files the"
+    },
+    {
+     "t": "p",
+     "html": "1) first i sketched the front face of the handle"
+    },
+    {
+     "t": "p",
+     "html": "5) then i extruded the side part and combined cut with the front to make gaps for the extended parts of the front parts"
+    },
+    {
+     "t": "p",
+     "html": "2) then i extruded it and made a rectangular pattern to copy the face"
+    },
+    {
+     "t": "p",
+     "html": "6) I uploaded the servo motor to fusion and created a part to hold it in place"
+    },
+    {
+     "t": "p",
+     "html": "8) i sketched the phone holder part with the shaft connected to it that will go through the bearing and connected to the servo"
+    },
+    {
+     "t": "p",
+     "html": "4) then i sketched the side part on the front body"
+    },
+    {
+     "t": "p",
+     "html": "7) i sketched a part to hold the bearing with the side face"
+    },
+    {
+     "t": "p",
+     "html": "10) i created a screw hole connected with the phone holder part to adjust for different phone heights"
+    },
+    {
+     "t": "p",
+     "html": "i couldn't make all of the parts 3D printed because i would have exceeded the limit so some parts were 3D printed (the shaft, bearing holder, phone holder), and some were wood (the handle). i used prusa slicer to slice my stl files and get the gcode, and laserworks to use my dxf files to cut the wood"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/02.webp",
+     "w": 800,
+     "h": 377
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "the input/sensing component is the gyroscope sensor it senses angular rotations and measures the angle of the tilt. the action component is the servo motor it receives the direction and moves to correct for the tilt. the Arduino to connect the input with the output and processes the values of the sensor to output the correct values for the motor, and lithium batteries as the power source"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/03.webp",
+     "w": 800,
+     "h": 452
+    },
+    {
+     "t": "p",
+     "html": "i chose the lithium batteries because i want the gimbal to be portable and rechargeable"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "my code is simple in principle because but hard in the implementation and it's divided into three parts"
+    },
+    {
+     "t": "p",
+     "html": "1) reading the gyroscope"
+    },
+    {
+     "t": "p",
+     "html": "2) processing those readings and doing calculations and turning the the gyroscope values into angles\n3) taking those angles and giving orders to the servo to move in the opposite direction with the same magnitude"
+    },
+    {
+     "t": "p",
+     "html": "first, define the different variables and settings the code was based on the MPU6050 library from the i2cdevlib library by Jeff Rowberg"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://github.com/jrowberg/i2cdevlib\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://github.com/jrowberg/i2cdevlib</a>"
+    },
+    {
+     "t": "p",
+     "html": "the settings for reading the MPU6050 were included in the library"
+    },
+    {
+     "t": "p",
+     "html": "The setup"
+    },
+    {
+     "t": "p",
+     "html": "First, you initialize the MPU6050 and check for errors before entering the loop attach the three axis servos but I'll only use one (the 9 servo the y axis servo)"
+    },
+    {
+     "t": "p",
+     "html": "The main loop"
+    },
+    {
+     "t": "p",
+     "html": "first, you make sure the MPU6050 is working then you read the error values after that you read the actual data and calculate the angles of rotations from them and input them in the Yaw pitch Roll variables"
+    },
+    {
+     "t": "p",
+     "html": "then you map these angles to the correct angles of the servo and you order the servo to move to them"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-nasr-eldin-mobile-gimbal-stabilizer/05.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "my instructor worked so hard with me staying up all night multiple times he helped me make the project work from start to finish I will always be grateful to him, he helped me understand the concepts of designing."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "designing was the most challenging part to it basically took away all my time because i had to redo my design from scratch three times the first time was because i was afraid that i would exceed my 3D printing quota then I switched my design to a wood model but my second had dimensional errors and wasn't well constrained so it all broke and the third time was when it finally worked, also the arduino nano didn't work on my computer so I had to switch to n arduino uno but it's hardly fitting in my design"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i will try to implement the the three axis of rotation and make my design 3D printed and more accurate"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "files"
+    },
+    {
+     "t": "p",
+     "html": "File Name [FORMAT]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch Ahmednasreldinfraah@gmail.com"
+    },
+    {
+     "t": "p",
+     "html": "facebook <a href=\"https://www.facebook.com/ahmednasr.fraah\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Nasr</a> - Twitter <a href=\"https://twitter.com/GWAAA_11\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed</a> - Tumblr <a href=\"https://moonflower-l.tumblr.com\" rel=\"nofollow ugc noopener\" target=\"_blank\">moon flower</a>"
+    }
+   ]
+  }
+ ]
+}

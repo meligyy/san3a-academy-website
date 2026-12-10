@@ -1,0 +1,306 @@
+{
+ "slug": "shadi-hegab-automatic-sanitizer-dispenser",
+ "name": "Shadi Hegab",
+ "project": "Automatic Sanitizer Dispenser",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Health & Assistive",
+ "type": "Dispenser & Vending",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/shadi-hegab/final-project-journal",
+ "site": "https://sites.google.com/view/shadi-hegab",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/shadi-hegab/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-3-journal"
+  },
+  {
+   "title": "Week #4 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-4-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/view/shadi-hegab/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/shadi-hegab/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcasing",
+   "url": "https://sites.google.com/view/shadi-hegab/final-project-showcasing"
+  }
+ ],
+ "cover": {
+  "src": "/journals/shadi-hegab-automatic-sanitizer-dispenser/cover.jpg",
+  "w": 1000,
+  "h": 648
+ },
+ "videos": [
+  {
+   "yt": "JliMiF2EQd8"
+  }
+ ],
+ "words": 1519,
+ "thin": false,
+ "excerpt": "My idea is to make a touch less Automatic dispenser for sanitizer hand gel or liquid soap. I want to make this project to fight Corona virus and reduce the risk of infection with that danger virus…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My idea is to make a touch less Automatic dispenser for sanitizer hand gel or liquid soap.\nI want to make this project to fight Corona virus and reduce the risk of infection with that danger virus and with any other virus or bacteria that can transmitted through the contact between the people and the surfaces"
+    },
+    {
+     "t": "p",
+     "html": "and I inspired by this project from the video that I attached here\n*when I searched about this Idea I found three main concepts\nthe first one use Servo Motor with a wire or with A simple gear box\n*the second Idea is by pump inside the bottle or container\n*The third on is like that using Stepper motor\nI see the third one is better than the other two because it is has more torque to bush on the bottle and it is more efficiency\nand also one of my reason to select this concept it is related to the Z-axis on the CNC or some 3d printers\nand i want to practice on this subject and make a useful things in my life\nalso I see the others who make this idea not make it perfect and I wish to be better than them ISA."
+    },
+    {
+     "t": "video",
+     "yt": "JliMiF2EQd8"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I worked in many different programs to finalize this project and to make the idea is real between or hand and the first program is Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "I was used it for make the design (CAD) I make the sketches then I make the extrude and other process for each part as it need to reach the best image of my imagination about it and also it is depended on measurements for component like Stepper motor and its driver and where I well put them in the project and I used GrabCad.com\nto get the designs for this parts (Arduino Uno-Stepper motor-driver A4988-Ultra sonic sensor-on/off switch -lead screw and its nut-linear bearings-coupling )"
+    },
+    {
+     "t": "p",
+     "html": "I was make a sketches for all parts separately in a new tab and I go in a Base part and I insert all of them and make a projections for some and joint each part with the related part and bulled the design as I want and here a Video for the sequence\nAlso I was used a\nmakercase.com\nto make a boxes as a cover for wiring and electronic component in back of the design and as a holder for the bottle of soap or sanitizer"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shadi-hegab-automatic-sanitizer-dispenser/01.webp",
+     "w": 800,
+     "h": 453
+    },
+    {
+     "t": "li",
+     "html": "After I finished my CAD design on Fusion 360 I export two types of files for fabrications"
+    },
+    {
+     "t": "li",
+     "html": "The First one it was with extension STL and that for 3D printed parts (4 Parts)\nand I was toke it to Prusa Slicer to print it on the 3D printer M/c (Prusa i3MK2S) that was in the Fab lab\nafter I put the parts on the program I change the print settings to 3.5mm &amp; infill to 15% then I click on Slice now to knw how much Grams and time they will toke and they toke as in the picture around 3 hours &amp; half and 66 Gram of filament then I click on Export G-code and the program gives me another file it was have the coordination for the m/c I put it on SD card with the m/c and I make the configurations for it like preheated the nozzle and the bed then select my file from the SD card to print it\nand for the material I chose the black PLA filament"
+    },
+    {
+     "t": "li",
+     "html": "the second files was with extension DXF and this extension is for the cutting parts on the laser cutter M/c and my design was needed to cut 14 parts\nI toke them on program called Laser Work V6\nby Importing them file by file and alline between them and make sure that each part is inside the working area boundary then I select all the parts and chose one color then go to the cut settings on the top right and make sure that is a cut not scan or something else then select Max power 65% and speed 22 or 23m/s\nand this sittings and values because I used a 3mm thickness plywood"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shadi-hegab-automatic-sanitizer-dispenser/02.webp",
+     "w": 800,
+     "h": 601
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In my circuits I used :"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno as a controller"
+    },
+    {
+     "t": "li",
+     "html": "Stepper motor as an output"
+    },
+    {
+     "t": "li",
+     "html": "ultra sonic sensor as input"
+    },
+    {
+     "t": "li",
+     "html": "Pushbutton as input"
+    },
+    {
+     "t": "li",
+     "html": "On/off switch"
+    },
+    {
+     "t": "li",
+     "html": "9v adaptor as a power source"
+    },
+    {
+     "t": "li",
+     "html": "Data cable for uploading code to the Arduino and also as source of power for Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Stepper motor driver A4988 With its expansion board"
+    },
+    {
+     "t": "li",
+     "html": "Mini bread board"
+    },
+    {
+     "t": "li",
+     "html": "Jumpers"
+    },
+    {
+     "t": "li",
+     "html": "Connector for power cable"
+    },
+    {
+     "t": "li",
+     "html": "I was wire between them like in the schematic in the picture\nand I cant't used tinker cad for wiring or simulation because it didn't have stepper motor or its driver"
+    },
+    {
+     "t": "li",
+     "html": "I used Arduino IDE for compiling the code and here it is like in the photos here and the code is in GP folder inside Assets"
+    },
+    {
+     "t": "li",
+     "html": "The device work when the user but his/her hand under the sensor to get the liquid from the bottle or he/she can use the device by clicking on the bush button on the left"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shadi-hegab-automatic-sanitizer-dispenser/03.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "I used the:"
+    },
+    {
+     "t": "li",
+     "html": "9v adaptor as a power source for motor and its driver after I added a connector for it in the design body"
+    },
+    {
+     "t": "li",
+     "html": "data cable for uploading code to the Arduino and also as source of power for Arduino"
+    },
+    {
+     "t": "li",
+     "html": "also I can use a 6V adaptor to feed the Arduino by power"
+    },
+    {
+     "t": "li",
+     "html": "I made an on/off switch to reduce consumption and to save the component in the emergency cases"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1\n*First I define the pins that I wire the sensor (11 for Triger \"as output\" &amp; 10 for echo as input\")\n*then define the pins between Arduino and stepper driver (13 for step pin &amp; 12 for direction pin \"the both are output\" )\n*and I define pin 2 as a push button will pull up later"
+    },
+    {
+     "t": "p",
+     "html": "3\nThis part is a condition that say if any opestcale pass in front of the ultra sonic sensor make the motor work and make the linear motion is down to push on the soap/sanitizer bottle\nthen\nthe device will stop for 1 Sec\nthen it will go up again to the same level/position it was on it before the sensor sense any thing"
+    },
+    {
+     "t": "p",
+     "html": "2\nThe second part is for configuration the Ultra sonic sensor and that part is related to the relation below"
+    },
+    {
+     "t": "p",
+     "html": "4"
+    },
+    {
+     "t": "p",
+     "html": "It is the same code as in a part 3 but here it toke its signal from the push button on pin 2 when it read the low signal (connected to Gnd) it the motor will work to make the linear motion go down and make the plate push on the sanitizer/soap bottle\nThen\nthe device will stop for 1 Sec\nthen it will go up again to the same level/position it was on it before the user push the button again"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "its work perfectly but some times the ultra sonic sensor doesn't respond to my hand moves and I need to go up and down with making my hand straight and its work good with a straight services like a ruler or a plate\nbut in another level it is response good with the push button without any lag or problems\nand I think the cover need to have more size in the future because the wires does not make any problems\nalso the push plate that are pushing the bottle need to be from PLA not wood"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes of curse and I want to thank every one helped me specially\nEng. Mohaned and its efforts with me in last two days in CAD and Fabrication and He was told me about makercase.com this site is like an automatic box maker just by given them the dimensions this site helped me a lot to reduce the design time because I was make the holes and tabs of the covers and the boxes in my design manually\nalso\nEng. Menna She helped me in a fabrication\nEng.A.Saeed ,Sherif &amp; Mego for your efforts and patience with me along this happy &amp; useful journey"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I stuck A lot of time with CAD\nAnd I Asked the specialist in the lab and Instructors and my peers and by see videos on Youtube\nI learned from every one in this diploma something new in each time\nAnd the mistakes was happened because I am work under pressure And with a little sleeping time in my day because of my work and the diploma are taking all my time.\nso I need to mange my time more and more to avoid any thing like this in the future."
+    },
+    {
+     "t": "img",
+     "src": "/journals/shadi-hegab-automatic-sanitizer-dispenser/04.webp",
+     "w": 800,
+     "h": 453
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will add a LCD and I will change the sensor to proximity sensor And I will make the plate that push on the bottle to a 3d printed part instead of plywood or may be to Acrylic part"
+    },
+    {
+     "t": "p",
+     "html": "And I will close the upper side of the design"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Graduation Project [Folder]"
+    },
+    {
+     "t": "p",
+     "html": "All related file are Inside Folder GP inside Assets folder"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at Shadi.hegab@gmail.com 0122767042801067633248"
+    }
+   ]
+  }
+ ]
+}

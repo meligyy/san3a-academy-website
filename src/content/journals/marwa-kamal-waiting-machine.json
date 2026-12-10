@@ -1,0 +1,464 @@
+{
+ "slug": "marwa-kamal-waiting-machine",
+ "name": "Marwa Kamal",
+ "project": "Waiting Machine",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Tools & Gadgets",
+ "type": "Dispenser & Vending",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-marwakamal/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-marwakamal",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/home"
+  },
+  {
+   "title": "Weeks",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks"
+  },
+  {
+   "title": "Week1 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week1-journal"
+  },
+  {
+   "title": "Week2 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week2-journal"
+  },
+  {
+   "title": "Week3 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week3-journal"
+  },
+  {
+   "title": "Week5 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week5-journal"
+  },
+  {
+   "title": "Week6# – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week6-journal"
+  },
+  {
+   "title": "Week7# – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week7-journal"
+  },
+  {
+   "title": "Week8# – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/weeks/week8-journal"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/final-project"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-marwakamal/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/marwa-kamal-waiting-machine/cover.jpg",
+  "w": 924,
+  "h": 1588
+ },
+ "videos": [],
+ "words": 1118,
+ "thin": false,
+ "excerpt": "After COVID19 events, there is a huge need for organizing crowds in vital governmental places I aim to build a project that helps in crowd management to provide ease of service access and more…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "After COVID19 events, there is a huge need for organizing crowds in vital governmental places\nI aim to build a project that helps in crowd management to provide ease of service access and more infection control."
+    },
+    {
+     "t": "p",
+     "html": "source of images: <a href=\"https://healthwatchgateshead.co.uk/news/nhs-waiting-times/\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>&amp; <a href=\"https://waitwhile.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.autodesk.com/products/fusion-360/overview?term=1-YEAR&amp;tab=subscription\" rel=\"nofollow ugc noopener\" target=\"_blank\">Autodesk Fusion 360</a> Educational license: Fusion 360 is the first and only integrated cloud CAD, CAM, CAE, and PCB software platform of its kind\nI used it for sketching 2d Parts, extruding them, making assembly, and exporting dxf file so that I can fabricate later."
+    },
+    {
+     "t": "img",
+     "src": "/journals/marwa-kamal-waiting-machine/01.webp",
+     "w": 800,
+     "h": 395
+    },
+    {
+     "t": "li",
+     "html": "I decided to start sketching (8 sketches) from scratch by imagining the components of the design. I used 'the Hit the number game' box as a reference for measurements taking in mind the dimensions of the electronic components I'll use (I got the dimensions from the real components I have)"
+    },
+    {
+     "t": "li",
+     "html": "After finishing sketching, I extruded them into new components with 3mm width, made rigid joints to make a 3d box, mounted the Arduino UNO model in the box to ensure the measurements, and exported the DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Extruding step"
+    },
+    {
+     "t": "p",
+     "html": "Editing appearance"
+    },
+    {
+     "t": "p",
+     "html": "Jointing, making assembly, and mounting Arduino UNO model"
+    },
+    {
+     "t": "li",
+     "html": "Machines:"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting machine: Malky Laser cutting ML64 Technical Specs: Working Area: 400mm x 600mm, Laser Power: 60 Watt,Max moving speed: 500mm/s\nI used it to cut and engrave the clock\nMaterials: Plywood"
+    },
+    {
+     "t": "li",
+     "html": "After editing on LaserCAD (speed 15%, power 75% ), I saved the files in a proper format (*.plt) link and transferred them to the lab computer that was connected to the Malky Laser cutting ML64 machine then sent the download order to get ready for cutting"
+    },
+    {
+     "t": "li",
+     "html": "I adjusted the placement of the 3mm plywood sheet into Malky Laser cutting ML64 machine and turned the machine on."
+    },
+    {
+     "t": "li",
+     "html": "Clicked on 'origin' then 'box' to ensure the working area then I clicked start."
+    },
+    {
+     "t": "li",
+     "html": "After cutting I joined the parts together and added screws."
+    },
+    {
+     "t": "li",
+     "html": "Softwares:"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD software :according to <a href=\"https://buildyourcnc\" rel=\"nofollow ugc noopener\" target=\"_blank\">buildyourcnc</a> website: LaserCAD is 'The software that allows communication between the computer and the laser cutter controller, but it also allows you to draw geometry, add text and images and download that file to the laser cutter controller. ' resource of informaton <a href=\"https://buildyourcnc.com/tutorials/tutorial-trocen-anywells-lasercad-install\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>"
+    },
+    {
+     "t": "p",
+     "html": "I used it to prepare DXF files ( definition power and speed values for cutting )"
+    },
+    {
+     "t": "img",
+     "src": "/journals/marwa-kamal-waiting-machine/02.webp",
+     "w": 800,
+     "h": 401
+    },
+    {
+     "t": "p",
+     "html": "Laser CAD interface with the box and its holder parts got prepared for fabrication"
+    },
+    {
+     "t": "p",
+     "html": "During laser cutting phase"
+    },
+    {
+     "t": "p",
+     "html": "photos during connecting the circuit and screwing"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software: I used Tinkercad to design and simulate the circuit before we use the real electronic components; To avoid any problems in the real circuit and avoid damage to the components. I tried to draw the circuit on TinkerCAD so I inserted the components ( Arduino UNO, pushbuttons, LCD, wires )"
+    },
+    {
+     "t": "p",
+     "html": "Electronics components"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "li",
+     "html": "LCD"
+    },
+    {
+     "t": "li",
+     "html": "2Pushbuttons"
+    },
+    {
+     "t": "li",
+     "html": "power supply"
+    },
+    {
+     "t": "li",
+     "html": "jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Inputs: pushbuttons: clients use a specific pushbutton for each service"
+    },
+    {
+     "t": "p",
+     "html": "Outputs: LCD display: displays the services and the client order (Action component)"
+    },
+    {
+     "t": "p",
+     "html": "Brain: Arduino UNO microcontroller: works as code carrier and microcontroller, the Arduino Uno takes orders through code"
+    },
+    {
+     "t": "p",
+     "html": "Power supply: Adaptor 5V to supply the circuit with an appropriate voltage and current."
+    },
+    {
+     "t": "p",
+     "html": "The circuit is connected as shown in simulation using Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Wiring as follow :"
+    },
+    {
+     "t": "p",
+     "html": "Pushbutton n.1:"
+    },
+    {
+     "t": "p",
+     "html": "one side on ground pin"
+    },
+    {
+     "t": "p",
+     "html": "another side on pin '2'"
+    },
+    {
+     "t": "p",
+     "html": "Pushbutton n.2:"
+    },
+    {
+     "t": "p",
+     "html": "one side on ground pin"
+    },
+    {
+     "t": "p",
+     "html": "another side on pin '4'"
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "VCC: connected to 5 v"
+    },
+    {
+     "t": "p",
+     "html": "ground: connected to ground"
+    },
+    {
+     "t": "p",
+     "html": "SCL: connected to A0"
+    },
+    {
+     "t": "p",
+     "html": "SDA: connected to A1"
+    },
+    {
+     "t": "img",
+     "src": "/journals/marwa-kamal-waiting-machine/03.webp",
+     "w": 800,
+     "h": 262
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/cDm15Mcrd61-magnificent-blad-bombul/editel?sharecode=2R8jj8S4BeZqhNr6Tvvmf4A-uMkucgaL4G41eKqiozY\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project wiring</a>"
+    },
+    {
+     "t": "p",
+     "html": "The device basic idea"
+    },
+    {
+     "t": "p",
+     "html": "when a user pushes the service button, he books an order with time interval between orders"
+    },
+    {
+     "t": "p",
+     "html": "I searched and decided to choose a 5 v adaptor to make the device work as LCD can work on 5v\nLCD VCC connected to 5 v pin on Arduino"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/max-current-lcd-with-i2c-backpack/514028/5\" rel=\"nofollow ugc noopener\" target=\"_blank\">Evidence</a>"
+    },
+    {
+     "t": "p",
+     "html": "During power testing"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used Arduino C Text to write the code"
+    },
+    {
+     "t": "p",
+     "html": "The code scenario\nBasically, when the device opens, LCD displays a Welcome message then the services selection window appear"
+    },
+    {
+     "t": "p",
+     "html": "if client uses pushbutton n.1, LCD shows the order of service n.1 and returns to services selection window."
+    },
+    {
+     "t": "p",
+     "html": "if client uses pushbutton n.2, LCD shows the order of service n.2 and returns to services selection window."
+    },
+    {
+     "t": "p",
+     "html": "if they reach ten in one service, LCD shows thanking message and returns to services selection window."
+    },
+    {
+     "t": "p",
+     "html": "orders decrease by time every 7 secs ( in real, we can make large time interval depends on service time estimation but for demo illustration purpose we make it shorter )"
+    },
+    {
+     "t": "p",
+     "html": "for this code, Millis function, blink without delay method and Liquidcrystal library for LCD are used."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I test each component if it works or not"
+    },
+    {
+     "t": "li",
+     "html": "LCD"
+    },
+    {
+     "t": "li",
+     "html": "Pushbuttons"
+    },
+    {
+     "t": "p",
+     "html": "then start to test:"
+    },
+    {
+     "t": "li",
+     "html": "LCD with pushbuttons"
+    },
+    {
+     "t": "p",
+     "html": "The smart device's physical parts/ chassis and electronic components are fully integrated in one assembly using screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "I started by attaching pushbuttons and LCD with frontal side then attaching Arduino with back sides through screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "After that, I connected the circuit and finished the integration of the box enclosure"
+    },
+    {
+     "t": "p",
+     "html": "finally, I used the power supply"
+    },
+    {
+     "t": "p",
+     "html": "The smart device performs the minimum features"
+    },
+    {
+     "t": "p",
+     "html": "photos during connecting the circuit and screwing"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "the feedback was so nice, especially in the fabrication phase"
+    },
+    {
+     "t": "li",
+     "html": "the ideas shared with me are digital touch screen usage rather than buttons"
+    },
+    {
+     "t": "li",
+     "html": "the idea that I built upon is the way I write the time interval code. it belongs to the instructor"
+    },
+    {
+     "t": "li",
+     "html": "I helped my peer to design and sketch for LCD part and holes for fixation"
+    },
+    {
+     "t": "li",
+     "html": "My peers helped me in the coding phase to build the statements logically correct, taking the components measurements, and mounting the Arduino in the box in the designing phase"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Design phase: it took me time to ensure the measurements"
+    },
+    {
+     "t": "li",
+     "html": "Assembly phase: it showed me that I need some adjustments to make rigid joints, So I returned to the design phase to make some adjustments. the problem was solved after revising the measurements"
+    },
+    {
+     "t": "li",
+     "html": "wiring phase: I forget LCD wiring, so I connected it wrongly and the result was that it didn't work. I found the wiring error by revisiting the wiring I did (TX rather than A0) and reconnected it correctly, the problem was solved by reconnecting the wires in the correct pins"
+    },
+    {
+     "t": "li",
+     "html": "coding phase: there was a challenge to write code that represents time interval, the problem was solved when the instructor asked me to search online and after searching he guided me to the solution which is the method 'blink without delay' (details shown in code above)"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'd work on nice to have features or add some extra features to the device\nfor example, I'd use an ultrasound sensor to make the LCD display a welcome message when a client comes nearer"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code [.ino]"
+    },
+    {
+     "t": "p",
+     "html": "Design[.plt]"
+    },
+    {
+     "t": "p",
+     "html": "Design[.DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Design[.F3D]"
+    }
+   ]
+  }
+ ]
+}

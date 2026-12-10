@@ -1,0 +1,754 @@
+{
+ "slug": "youssef-mohammed-sun-flower",
+ "name": "Youssef Mohammed",
+ "project": "Sun Flower",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Art & Kinetic Sculpture",
+ "type": "Kinetic Art & Installation",
+ "tech": "Light Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-youssefmohammed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/home"
+  },
+  {
+   "title": "Week-1",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-1"
+  },
+  {
+   "title": "Week-2",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-2"
+  },
+  {
+   "title": "Week-3",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-3"
+  },
+  {
+   "title": "Week-5",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-5"
+  },
+  {
+   "title": "Week-6",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-6"
+  },
+  {
+   "title": "Week-7",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-7"
+  },
+  {
+   "title": "Week-8",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-youssefmohammed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/youssef-mohammed-sun-flower/cover.jpg",
+  "w": 964,
+  "h": 917
+ },
+ "videos": [],
+ "words": 2044,
+ "thin": false,
+ "excerpt": "The idea of the project depends on the presence of sunlight in the day and the absence of presence at night in the presence of a group of units connected to each other, which are relaxed by the…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of the project depends on the presence of sunlight in the day and the absence of presence at night in the presence of a group of units connected to each other, which are relaxed by the presence of the sun on them and contract at night, in order to provide natural lighting during the day and reduce the heat of the sun at the lowest costs."
+    },
+    {
+     "t": "p",
+     "html": "What inspired me is how the leaves of flowers open and close with the presence of the sun and its disappearance and the exploitation of that idea by humans, meaning that there was a problem in hot countries because light in the day is associated with high heat, so that idea provides natural lighting while blocking the sun's high temperature."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, I figured out the number of units that I would manufacture, so I made a primary unit and tested it and tested the movement of the motor with it, and then I repeated the units with the available number, and then I made a wall to hold those units with a box at the bottom to carry the electronic parts."
+    },
+    {
+     "t": "li",
+     "html": "First, I started by determining the basic structure of the unit and that each of the surrounding triangles is identical in dimensions to the middle triangle. I first made a sketch and chose the plan view to draw on, then I determined the sizes and dimensions based on what the servo motor could withstand to perform its function. So I made an extrude for the middle triangle alone in a component."
+    },
+    {
+     "t": "li",
+     "html": "Secondly, I imported the servo motor file and made an installer to install the motor in the triangle during rotation in a new component, and then made a join for the installer and determined the places to install it in the triangle so that the motor is directly in the center of the triangle installer made extrude and fillet."
+    },
+    {
+     "t": "li",
+     "html": "Thirdly, I drew triangles around the middle triangle, where I made a new component and drew a triangle with the same dimensions as the middle triangle and determined the place of installation of the hinges, then I made an extrude for the shape and joined it with the rest of the triangles and I ironed the place of the catcher that connects the triangles and the middle triangle."
+    },
+    {
+     "t": "li",
+     "html": "Fourth, draw the middle circle that will connect the triangles to the motor, when you move it, the rest of the triangles move. First, the method of determining the diameter of that circle came by calculating the distance that the triangle moves when it is opened and mistaken, and from the base of Pythagoras, as that distance is calculated from the length of the side, which represents the base of the existing triangle in the opening and its height in the close, as in the picture, and that distance must be equal to half the circumference of the circle that is wrapped 180 degrees by the servo to ensure that the magnitude of The motion of the circle corresponds to the same amount of motion of the triangle in opening and closing after that I drew the circle with the dimensions, extruded it and joined it."
+    },
+    {
+     "t": "p",
+     "html": "Secondly, the design of the large wall that will hold these units, first, I repeated this unit four times, which is the number of available servers, and I drew a wall that holds these units and determined the places where the middle triangle is fixed, around which the rest of the triangles move, and I determined where to install the screen, the breadboard, and the place of the Arduino to install it, and I made an extruded for the shape after its work, and determined the installation places and the location of the screen."
+    },
+    {
+     "t": "p",
+     "html": "Then I drew the bottom box to install and protect the electronic components and draw the ribs, as well as the methods of fixing these members using brackets and interlocks, and I made two join for each piece and assembled the shape."
+    },
+    {
+     "t": "p",
+     "html": "For the laser cutting process,"
+    },
+    {
+     "t": "p",
+     "html": "first, a file was saved for each piece in DXF format, then it was opened using the laser work program, I specified criteria such as cutting speed and laser power, then the cutting was adjusted to the wood area, then the file was sent to the cutting machine, then the organ point was adjusted, and then the cutting process was started."
+    },
+    {
+     "t": "p",
+     "html": "laser cut parts for every unit"
+    },
+    {
+     "t": "p",
+     "html": "laser cut parts for the body."
+    },
+    {
+     "t": "p",
+     "html": "For the 3d printing process,"
+    },
+    {
+     "t": "p",
+     "html": "first, a file was saved for each piece in STL format, then it was opened using the Cura program, I specified criteria such as quality and in-fill, then the file G-code was sent to the machine by a memory card, then we made preheat to machine and the file was chosen and the material then it started working."
+    },
+    {
+     "t": "p",
+     "html": "printed pracket and bread board fixer"
+    },
+    {
+     "t": "p",
+     "html": "g code file"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/youssef-mohammed-sun-flower/01.webp",
+     "w": 800,
+     "h": 409
+    },
+    {
+     "t": "p",
+     "html": "components"
+    },
+    {
+     "t": "p",
+     "html": "components."
+    },
+    {
+     "t": "li",
+     "html": "lcd i2c. (output)"
+    },
+    {
+     "t": "li",
+     "html": "two of ldr sensors. (input)"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "four servo motors. (output)"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth module. (input)"
+    },
+    {
+     "t": "li",
+     "html": "on-off switch. (input)"
+    },
+    {
+     "t": "p",
+     "html": "The circuit consists of four servo motors linked to two light sensors, and there is an open and close switch to move between normal mode and automatic mode, and in automatic mode, the motors move based on the reading of the sensors, and in manual mode using Bluetooth, when you press a button in the mobile application, the motors move forward by 10 degrees, and another button when pressed, the motors move to the reverse with an LCD screen to display the percentage of the amount of light they read. Sensor."
+    },
+    {
+     "t": "p",
+     "html": "my power source is a 9v adaptor."
+    },
+    {
+     "t": "p",
+     "html": "the adaptor is suitable for servo motors because the Arduino board can`t give them enough current so I will give Arduino and servo motors power from nine volts by using voltage regulators to give servos only five volts and Arduino nine volt connecting Arduino by bin \"vin\""
+    },
+    {
+     "t": "p",
+     "html": "and I have to common ground to all."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;SoftwareSerial.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#define LDR1_PIN A0"
+    },
+    {
+     "t": "p",
+     "html": "#define LDR2_PIN A1"
+    },
+    {
+     "t": "p",
+     "html": "#define SERVO1_PIN 3"
+    },
+    {
+     "t": "p",
+     "html": "#define SERVO2_PIN 5"
+    },
+    {
+     "t": "p",
+     "html": "#define SERVO3_PIN 6"
+    },
+    {
+     "t": "p",
+     "html": "#define SERVO4_PIN 9"
+    },
+    {
+     "t": "p",
+     "html": "#define BT_RX 10"
+    },
+    {
+     "t": "p",
+     "html": "#define BT_TX 11"
+    },
+    {
+     "t": "p",
+     "html": "#define LCD_ADDR 0x27"
+    },
+    {
+     "t": "p",
+     "html": "#define LCD_COLS 16"
+    },
+    {
+     "t": "p",
+     "html": "#define LCD_ROWS 2"
+    },
+    {
+     "t": "p",
+     "html": "#define SWITCH_PIN 12"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo1;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo2;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo3;"
+    },
+    {
+     "t": "p",
+     "html": "Servo servo4;"
+    },
+    {
+     "t": "p",
+     "html": "SoftwareSerial bt(BT_RX, BT_TX);"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(LCD_ADDR, LCD_COLS, LCD_ROWS);"
+    },
+    {
+     "t": "p",
+     "html": "#define ROTATE_ANGLE 10"
+    },
+    {
+     "t": "p",
+     "html": "#define READ_INTERVAL 1000"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "servo1.attach(SERVO1_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "servo2.attach(SERVO2_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "servo3.attach(SERVO3_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "servo4.attach(SERVO4_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "bt.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(SWITCH_PIN, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(SWITCH_PIN) == HIGH) {"
+    },
+    {
+     "t": "p",
+     "html": "int ldr1 = analogRead(LDR1_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "int ldr2 = analogRead(LDR2_PIN);"
+    },
+    {
+     "t": "p",
+     "html": "int angle1 = map(ldr1, 0, 1023, 0, 180);"
+    },
+    {
+     "t": "p",
+     "html": "int angle2 = map(ldr2, 0, 1023, 0, 180);"
+    },
+    {
+     "t": "p",
+     "html": "servo1.write(angle1);"
+    },
+    {
+     "t": "p",
+     "html": "servo2.write(angle2);"
+    },
+    {
+     "t": "p",
+     "html": "int avg = (ldr1 + ldr2) / 2;"
+    },
+    {
+     "t": "p",
+     "html": "int angle3 = map(avg, 0, 1023, 0, 180);"
+    },
+    {
+     "t": "p",
+     "html": "servo3.write(angle3);"
+    },
+    {
+     "t": "p",
+     "html": "servo4.write(angle3);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Manual mode\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0,1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(avg * 100 / 1023);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"%\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(READ_INTERVAL);"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(SWITCH_PIN) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noBacklight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "if (bt.available()) {"
+    },
+    {
+     "t": "p",
+     "html": "char c = bt.read();"
+    },
+    {
+     "t": "p",
+     "html": "if (c == '1') {"
+    },
+    {
+     "t": "p",
+     "html": "servo1.write(servo1.read() + ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo2.write(servo2.read() + ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo3.write(servo3.read() + ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo4.write(servo4.read() + ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "} else if (c == '2') {"
+    },
+    {
+     "t": "p",
+     "html": "servo1.write(servo1.read() - ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo2.write(servo2.read() - ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo3.write(servo3.read() - ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "servo4.write(servo4.read() - ROTATE_ANGLE);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Automatic mode\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "Include the libraries for the LDR sensors, servo motors, Bluetooth module, and LCD screen"
+    },
+    {
+     "t": "li",
+     "html": "Define the pins for the LDR sensors, servo motors, Bluetooth module, LCD screen and switch"
+    },
+    {
+     "t": "li",
+     "html": "Create the objects for the servo motors, Bluetooth module and LCD screen"
+    },
+    {
+     "t": "li",
+     "html": "Define some constants for the task"
+    },
+    {
+     "t": "li",
+     "html": "The angle to rotate the servo motors in degrees in automatic mode"
+    },
+    {
+     "t": "li",
+     "html": "The interval to read the LDR sensors in milliseconds in manual mode"
+    },
+    {
+     "t": "li",
+     "html": "Initialize the servo motors, Bluetooth module, LCD screen and switch"
+    },
+    {
+     "t": "li",
+     "html": "Check the state of the switch"
+    },
+    {
+     "t": "li",
+     "html": "Manual mode: read the LDR sensors and rotate the servo motors accordingly"
+    },
+    {
+     "t": "li",
+     "html": "Read the values of the LDR sensors (0-1023)"
+    },
+    {
+     "t": "li",
+     "html": "Map the values of the LDR sensors to angles for the servo motors (0-180)"
+    },
+    {
+     "t": "li",
+     "html": "Rotate the first and second servo motors according to the first and second LDR sensors respectively"
+    },
+    {
+     "t": "li",
+     "html": "Calculate the average of the LDR sensor values"
+    },
+    {
+     "t": "li",
+     "html": "Map the average value to an angle for the other two servo motors (0-180)"
+    },
+    {
+     "t": "li",
+     "html": "Rotate the third and fourth servo motors according to the average value"
+    },
+    {
+     "t": "li",
+     "html": "Display the percentage of the average value on the LCD screen"
+    },
+    {
+     "t": "li",
+     "html": "Wait for READ_INTERVAL milliseconds before reading again"
+    },
+    {
+     "t": "li",
+     "html": "Turn off the LCD screen if the switch is turned off"
+    },
+    {
+     "t": "li",
+     "html": "Automatic mode: read the Bluetooth module and rotate all the servo motors accordingly"
+    },
+    {
+     "t": "li",
+     "html": "Check if there is data available from the Bluetooth module"
+    },
+    {
+     "t": "li",
+     "html": "Read a character from the Bluetooth module"
+    },
+    {
+     "t": "li",
+     "html": "Check if the character is '1' or '2'"
+    },
+    {
+     "t": "li",
+     "html": "Rotate all the servo motors forward by ROTATE_ANGLE degrees"
+    },
+    {
+     "t": "li",
+     "html": "Rotate all the servo motors backward by ROTATE_ANGLE degrees"
+    },
+    {
+     "t": "li",
+     "html": "Display a message on the LCD screen"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "2-We fix holders to hold sides on the other side."
+    },
+    {
+     "t": "p",
+     "html": "3-We fix two holders of the servo motor to fix it."
+    },
+    {
+     "t": "p",
+     "html": "1-We fixed the horn of the servo in a side."
+    },
+    {
+     "t": "p",
+     "html": "4-We fix the servo motor to become the servo`s head in the center."
+    },
+    {
+     "t": "p",
+     "html": "ALL COMPONENTS I USED."
+    },
+    {
+     "t": "p",
+     "html": "We fix the circle by the horn we installed."
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mohammed-sun-flower/02.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "We use brackets to link between the shape and the base."
+    },
+    {
+     "t": "p",
+     "html": "We fix ldr using escrow in a clear place to light."
+    },
+    {
+     "t": "p",
+     "html": "We fix the screen and button in the place we selected in the design."
+    },
+    {
+     "t": "p",
+     "html": "We fix every unit until we fix all units."
+    },
+    {
+     "t": "p",
+     "html": "we fix the board to connect electronic components."
+    },
+    {
+     "t": "p",
+     "html": "I used brackets and interlocks to fix sides."
+    },
+    {
+     "t": "p",
+     "html": "using holders to fix the breadboard."
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mohammed-sun-flower/03.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "fixing regulator."
+    },
+    {
+     "t": "p",
+     "html": "A demo video proving the functionality of the minimum features."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My initial idea was difficult to implement because of the mechanism of movement, and when I reached the new mechanics, the idea was a group of units that open and close based on the surrounding lighting, the Instructor suggested that I add an LCD screen to show user the percentage of light captured by the sensors, as well as I had four motors and two light sensors only, so his suggestion was for me to link the movement of the first motor to the reading of the first sensor and to link the movement of the second motor to the reading of the second sensor And to link the movement of the rest of the motors to the average reading of the two sensors together."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "When I had a problem, I first tried to search for a solution to it via the Internet, and then I made sure of the Instructor, and the biggest problem I faced at the beginning was determining the dimensions, and the Instructor suggested making a real prototype consisting of one unit and test it to know the ability of the servo motor to carry those units, or will it represent an overload on the motor."
+    },
+    {
+     "t": "p",
+     "html": "The second problem that appeared to me was that I had only two sensors against four motors, and the Instructor suggested that I connect two motors to the two sensors and the other two with the average reading of the two sensors."
+    },
+    {
+     "t": "p",
+     "html": "The last problem with the I2C LCD screen was that the variable resistance behind the screen was not well adjusted, when I sent it to the instructor, he asked me to first measure the voltage around the positive and negative ends of the screen and then check the variable resistance behind the screen."
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mohammed-sun-flower/04.webp",
+     "w": 741,
+     "h": 782
+    },
+    {
+     "t": "p",
+     "html": "dimensions after making the first prototype."
+    },
+    {
+     "t": "p",
+     "html": "Using average to servos and LCD screen."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Maybe if there was more time, I would have added some things, for example, the Ultrasonic Sensor is linked to the screen to open automatically when someone stands in front of it."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "arduino code file"
+    },
+    {
+     "t": "p",
+     "html": "f3z files"
+    },
+    {
+     "t": "p",
+     "html": "3d printed parts file stl."
+    },
+    {
+     "t": "p",
+     "html": "simulation link"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at yj58614@gmail.com"
+    }
+   ]
+  }
+ ]
+}

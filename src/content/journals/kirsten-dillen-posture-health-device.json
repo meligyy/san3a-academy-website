@@ -1,0 +1,592 @@
+{
+ "slug": "kirsten-dillen-posture-health-device",
+ "name": "Kirsten Dillen",
+ "project": "Posture Health Device",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Health & Assistive",
+ "type": "Wellness Device",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-kirstendillen/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-kirstendillen",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/home"
+  },
+  {
+   "title": "Journals",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/journals"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-kirstendillen/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/kirsten-dillen-posture-health-device/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [],
+ "words": 1813,
+ "thin": false,
+ "excerpt": "Many people around me working in an office have neck/shoulder/and or lower back pain. (Is this part of aging!? I don't think so.) When you sit longer than an hour, it is advised by many health…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "A general health complaint"
+    },
+    {
+     "t": "p",
+     "html": "Many people around me working in an office have neck/shoulder/and or lower back pain. (Is this part of aging!? I don't think so.) When you sit longer than an hour, it is advised by many health studies that you should stand up and do some stretches before sitting again."
+    },
+    {
+     "t": "p",
+     "html": "Many of us know that stretching is something we have to do to feel better. Yet why don't we do what is good for us?"
+    },
+    {
+     "t": "h",
+     "text": "The idea"
+    },
+    {
+     "t": "p",
+     "html": "With my prototype, I want to introduce a playful visual reminder in the office space to stretch. I care for this idea especially because many of my loved ones and friends in their thirties are currently struggling with these health issues. And although we all know (to varying extends) the importance of stretching and doing physical exercise, it is hard to include it in our daily lives and make it a habit."
+    },
+    {
+     "t": "p",
+     "html": "A crankie - illustration box which my project takes inspiration from."
+    },
+    {
+     "t": "h",
+     "text": "The inspiration"
+    },
+    {
+     "t": "p",
+     "html": "I was inspired for this project by 3 different occurrences happening in the same period:"
+    },
+    {
+     "t": "p",
+     "html": "1) Seeing family, friends and colleagues with unresolved long-lasting neck and back pain. Even though they have access to physiotherapy and exercising."
+    },
+    {
+     "t": "p",
+     "html": "2) Reading about <a href=\"https://www.charlesduhigg.com/the-power-of-habit\" rel=\"nofollow ugc noopener\" target=\"_blank\">the power of habit</a>. Also seeing this in practice working. My husband introduced stretching in his mourning routine, linking a 5 minute stretch while wating for the coffee maker to finish. I noticed it became a healthy habit that is still lasting 3 months later."
+    },
+    {
+     "t": "p",
+     "html": "3) Learning about <a href=\"https://www.techtarget.com/searchhrsoftware/definition/gamification\" rel=\"nofollow ugc noopener\" target=\"_blank\">gamification</a>. In my prototype I want to include aspects of gamification to make sure the users will be drawn to exercising and motivated to keep doing it until the power of habit kicks in."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Getting components from GRABCAD"
+    },
+    {
+     "t": "p",
+     "html": "I downloaded the drawings for the electronic components to include in my drawing from grabcad. This is an open source community platform. I download the drawings for the Arduino uno, the stepper motors, gears, buttons and adaptor for example."
+    },
+    {
+     "t": "p",
+     "html": "The files that are compatible with Fusion360 are STEP file or IGES files."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kirsten-dillen-posture-health-device/01.webp",
+     "w": 600,
+     "h": 122
+    },
+    {
+     "t": "h",
+     "text": "Drawing in Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "I started drawing a bit early to practice drawing in Fusion 360 again. It will be easier to actually start with the electronic components and the physical mechanism of the turning belt and then make the enclosure around that based on the actual dimensions. This to avoid having too much empty space or having to push in the electronic components to make them fit."
+    },
+    {
+     "t": "p",
+     "html": "In Fusion360 I started by creating a new component and saving it under the name stretch box. I used rectangular pattern and mirroring for the openings for the T-slots."
+    },
+    {
+     "t": "p",
+     "html": "Initially I decided to make the box 30 cm long by 12 cm width. After receiving the hardware and testing some things I can revise and adjust this."
+    },
+    {
+     "t": "h",
+     "text": "Adding components in Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "After downloading some of the components needed for my project in grabcad, I noticed it was already getting crowded on my base panel. I will be able to attach the arduino higher up on the back panel. Maybe some other parts will also find a better place higher in the box. I will collect all parts and measure them before continuing with the drawing."
+    },
+    {
+     "t": "h",
+     "text": "Drawing after receiving and measuring components"
+    },
+    {
+     "t": "p",
+     "html": "After downloading some of the components needed for my project in grabcad, I noticed it was already getting crowded on my base panel. I will be able to attach the arduino higher up on the back panel. Maybe some other parts will also find a better place higher in the box. I will collect all parts and measure them before continuing with the drawing."
+    },
+    {
+     "t": "h",
+     "text": "Final drawing"
+    },
+    {
+     "t": "p",
+     "html": "After drawing the enclosure I also drew the acrylic face. I added the nema 17 motors, brackets and buttons."
+    },
+    {
+     "t": "p",
+     "html": "Fusion drawing [f3z]"
+    },
+    {
+     "t": "p",
+     "html": "Front panel [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Side panels [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "top panel [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "bottom panel [dxf]"
+    },
+    {
+     "t": "h",
+     "text": "Laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "I used 3 sheets of 3 mm plywood."
+    },
+    {
+     "t": "p",
+     "html": "I fixed the sheet on the laserbed, set the focal lens and set the frame."
+    },
+    {
+     "t": "p",
+     "html": "After importing the file from the computer I started the laser. The 4 sheets only took around 18 minutes to cut/engrave."
+    },
+    {
+     "t": "p",
+     "html": "I used cutting with 45 speed and 50 power for all the outlines and slots."
+    },
+    {
+     "t": "p",
+     "html": "I used scanning for the illustrations and used tape to avoid burn marks and imit post process sanding. Scanning parameters were speed 250 and power 25."
+    },
+    {
+     "t": "h",
+     "text": "Machine/Software/materials"
+    },
+    {
+     "t": "p",
+     "html": "I imported the drawings in RD works and set the cutting parameters. Then I exported to .ai file."
+    },
+    {
+     "t": "p",
+     "html": "I transferred the drawings to the computer connected to the ML Elmalky laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "I added some tape to protect the wood around the scan area."
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
+    },
+    {
+     "t": "p",
+     "html": "I printed 2 brackets for the Nema 17. The file is from Thingiverse. I also made a disc to sit on top of the stepper motor connector, at the bottom of the metal rod. This to avoid the paper roll to fall down or shift while rolling or unrolling."
+    },
+    {
+     "t": "p",
+     "html": "Link: <a href=\"https://www.thingiverse.com/thing:1238311/makes\" rel=\"nofollow ugc noopener\" target=\"_blank\">Thingiverse motor mount</a>"
+    },
+    {
+     "t": "h",
+     "text": "Machine/Software/materials"
+    },
+    {
+     "t": "p",
+     "html": "I used purple PLA on the MK3 Prusa 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "The ring was made in Fusion360 and then exported as a mesh."
+    },
+    {
+     "t": "p",
+     "html": "Both stl files were opened in Curamaker, sliced and put on the SD card to be inserted in the Prusa."
+    },
+    {
+     "t": "p",
+     "html": "Temperature of printing 215 degrees."
+    },
+    {
+     "t": "p",
+     "html": "Base plate 60 degrees."
+    },
+    {
+     "t": "p",
+     "html": "The print took 2 hours and 6 minutes and used 15 grams of PLA. The infill was 20%. The cooling 20% as indicated by the lab specialist for this printer."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kirsten-dillen-posture-health-device/02.webp",
+     "w": 800,
+     "h": 1013
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Parts of the electronic circuit - divided in groups"
+    },
+    {
+     "t": "h",
+     "text": "2 stepper motors working synchronized"
+    },
+    {
+     "t": "p",
+     "html": "The 2 stepper motors are the most vital part of the circuit. One of the challenges is to make them work together and move in the same direction at the same speed. This to make the roll of illustrations move smoothly."
+    },
+    {
+     "t": "p",
+     "html": "Some useful links on this topic:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/how-to-move-2-stepper-motors-at-the-same-time/569561\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino forum</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.researchgate.net/post/How_to_synchronize_two_stepper_motors_most_optimally#:~:text=The%20first%20thing%20to%20achieve,motors%20with%20very%20tight%20tolerances.\" rel=\"nofollow ugc noopener\" target=\"_blank\">Online forum</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/kirsten-dillen-posture-health-device/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/trouble-controlling-two-stepper-motors-at-the-same-time/646452/3\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino forum - trouble shooting</a>"
+    },
+    {
+     "t": "h",
+     "text": "Helpful articles and links about making 2 stepper motors work simultaneously and move 2 ways:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/Driving-Multiple-Stepper-Motors-From-a-Single-Driv/\" rel=\"nofollow ugc noopener\" target=\"_blank\">2 stepper motors from single motor driver</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=qoejrZhn5XI\" rel=\"nofollow ugc noopener\" target=\"_blank\">2 way conveyor belt</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=d0ZgTT2Wi8M\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tutorial arduino + stepper motor</a>"
+    },
+    {
+     "t": "p",
+     "html": "Connections - <a href=\"https://www.instructables.com/Setup-External-Driver-on-Smoothieware-Sbase-12-Con/\" rel=\"nofollow ugc noopener\" target=\"_blank\">source</a>"
+    },
+    {
+     "t": "p",
+     "html": "Article: <a href=\"https://howtomechatronics.com/tutorials/arduino/stepper-motors-and-arduino-the-ultimate-guide/#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">How a stepper motor works</a>"
+    },
+    {
+     "t": "h",
+     "text": "mp3 mini player and speaker"
+    },
+    {
+     "t": "p",
+     "html": "The stretch box will play a relaxing background sound during the activity/stretching routine."
+    },
+    {
+     "t": "p",
+     "html": "On youtube I found this video explaining different options to use. <a href=\"https://www.youtube.com/watch?v=UN9XPWHamHw\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video: 3 ways to play audio on arduino</a>"
+    },
+    {
+     "t": "p",
+     "html": "First I looked for wav files, but the sounds were not so nice and often too short. So I downloaded an mp3 sound and converted it to a wav file."
+    },
+    {
+     "t": "p",
+     "html": "Relaxing music [WAV]"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code for mini mp3 [ino]"
+    },
+    {
+     "t": "p",
+     "html": "We will go with option 3"
+    },
+    {
+     "t": "p",
+     "html": "Wiring set up"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=P42ICrgAtS4\" rel=\"nofollow ugc noopener\" target=\"_blank\">step by step youtube guide</a>"
+    },
+    {
+     "t": "h",
+     "text": "A push button"
+    },
+    {
+     "t": "p",
+     "html": "The push button indicates the user is ready in front of the box and will be able to start the exercise. They will press the button to start the movement of the illustrations and play some relaxing music from the speaker."
+    },
+    {
+     "t": "h",
+     "text": "Powering components - 12 volt adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Initially I wanted to use a 5 volt adaptor for powering the arduino and the speaker and use a 12 volt adaptor for the stepper motors."
+    },
+    {
+     "t": "p",
+     "html": "This setup workedm but it was a hassle and not user friendly. Instructor Abdelrahman advised me to use only the 12 volt adaptor since arduino can take it."
+    },
+    {
+     "t": "p",
+     "html": "The 2 stepper motors and drivers need a lot of power as I tested them with 9 volt and they did not run smoothly. After moving to the 12 volt adaptor they both ran smoothly. Throughout the different tests I have used the avometer to test the actual voltage reaching the wires going to the motors."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used the libraries of the Accelstepper and the minimp3 player."
+    },
+    {
+     "t": "p",
+     "html": "The stepper motors have to move 2000 steps per cycle, for the test run I made it move 4 times to show 4 different illustrations. The speed of movement should be fast enough but not too fast to be stressful for the motor or the illustrations roll, so 500 steps is a smooth speed."
+    },
+    {
+     "t": "p",
+     "html": "Between the illustrations we need 10 seconds atleast, for the testphase I made it 1 second."
+    },
+    {
+     "t": "p",
+     "html": "I named the stepper and made the pins known to arduino for the step and the directions pins of both drivers."
+    },
+    {
+     "t": "p",
+     "html": "I named the button and the speaker and their respective pins on arduino."
+    },
+    {
+     "t": "p",
+     "html": "In the void setup I initially used the serial option to read and troubleshoot the push button and the speaker while connected to the computer."
+    },
+    {
+     "t": "p",
+     "html": "Void loop"
+    },
+    {
+     "t": "p",
+     "html": "I used the IF condition to activate the speaker and the stepper motors at the same time in case the button is pushed."
+    },
+    {
+     "t": "p",
+     "html": "The MiniMP3 will play the first song on the list of the sd mini card."
+    },
+    {
+     "t": "p",
+     "html": "The stepper motors will make the moves set above and return to their initial position afterwards until the button is pushed again."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Integrating the button with the speaker"
+    },
+    {
+     "t": "p",
+     "html": "After having 3 separate working codes for the push button, the speaker and the stepper motors, I started by integrating the push button to the speaker."
+    },
+    {
+     "t": "p",
+     "html": "After this worked successfully, I added the code of the stepper motors."
+    },
+    {
+     "t": "p",
+     "html": "The testing was mostly done at the end by adjusting the motor movement to the illustrations. I also increased the volume of the speaker again to 30 after hearing the motor's noise too much."
+    },
+    {
+     "t": "h",
+     "text": "Before adjusting the code to the drawings"
+    },
+    {
+     "t": "p",
+     "html": "First test run, to see how the movement of the motors reflects on the movement of the drawings. I changed it from 2000 to 3000 steps after this test run to show one illustration per movement. Check the final video in the final project proposal."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Suggestions of others"
+    },
+    {
+     "t": "p",
+     "html": "Instructor Abdelrahman saw I was using 2 different power sources. A 5 volt adaptor for my arduino and a 12 volt adaptor for my servo motors."
+    },
+    {
+     "t": "p",
+     "html": "He gave the tip to only use the 12 volt power source as it will work fine and it will make it easier to manage the cables and power sources overall."
+    },
+    {
+     "t": "h",
+     "text": "Helping others"
+    },
+    {
+     "t": "p",
+     "html": "2 other students had the same mp3 mini player and asked for help with the code. So I was happy to be able to help with that by sharing the code I had found online and the instruction video on youtube."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "New electronics"
+    },
+    {
+     "t": "p",
+     "html": "We didn't work with the stepper motors yet and these will be the vital parts of my circuit. So I researched online how to work with them."
+    },
+    {
+     "t": "p",
+     "html": "I found many useful instruction videos on youtube explaining how the stepper motor works with the motor driver and arduino."
+    },
+    {
+     "t": "h",
+     "text": "Troubles with stepper motor Nema17"
+    },
+    {
+     "t": "p",
+     "html": "I struggled with making the stepper motor work after following many tutorials. Instructor Eman shared a very nice instruction video on youtube: <a href=\"https://www.youtube.com/watch?v=fHAO7SW-SZI\" rel=\"nofollow ugc noopener\" target=\"_blank\">coordinated stepper motors</a>"
+    },
+    {
+     "t": "p",
+     "html": "But after following the video and using the code, the circuit still didn't work. So I left the Thursday session and tried again on Friday and Saturday. It still didn't work so I reached out on slack and coordinator Ahmed gave a good tip on setting the current limit."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Adding extra features"
+    },
+    {
+     "t": "p",
+     "html": "Next time, with more time and experience, I would add a timer and a reward distribution. These were some initial ideas I had, but after learning more about arduino and coding I wanted to simplify the design to be able to succeed with a low fidelity, working prototype"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Relaxing music [WAV]"
+    },
+    {
+     "t": "p",
+     "html": "Fusion drawing [f3z]"
+    },
+    {
+     "t": "p",
+     "html": "Motor bracket [stl]"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code - integrated [ino]"
+    },
+    {
+     "t": "p",
+     "html": "Front panel [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Side panels [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "top panel [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "bottom panel [dxf]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at kinkajouplay@gmail.com"
+    }
+   ]
+  }
+ ]
+}

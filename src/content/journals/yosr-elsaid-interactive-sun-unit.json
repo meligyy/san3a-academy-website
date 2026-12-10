@@ -1,0 +1,954 @@
+{
+ "slug": "yosr-elsaid-interactive-sun-unit",
+ "name": "Yosr Elsaid",
+ "project": "Interactive Sun Unit",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Furniture & Architecture",
+ "type": "Kinetic Facade",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-yosrelsaid",
+ "pages": [
+  {
+   "title": "Yosr Khatab",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-journal"
+  },
+  {
+   "title": "Week1 # Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week1-journal"
+  },
+  {
+   "title": "Week2 # Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week2-journal"
+  },
+  {
+   "title": "Week 3 # Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-3-journal"
+  },
+  {
+   "title": "Week 5 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-5-journal"
+  },
+  {
+   "title": "Week 6 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-6-journal"
+  },
+  {
+   "title": "Week 7 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-7-journal"
+  },
+  {
+   "title": "Week 8 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-yosrelsaid/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yosr-elsaid-interactive-sun-unit/cover.jpg",
+  "w": 960,
+  "h": 912
+ },
+ "videos": [
+  {
+   "yt": "bjkSqzLdjZM"
+  }
+ ],
+ "words": 1956,
+ "thin": false,
+ "excerpt": "The interactive unit that reacts to the sun's movement and climate changes can also use as a decoration unit",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The interactive unit that reacts to the sun's movement and climate changes can also use as a decoration unit"
+    },
+    {
+     "t": "p",
+     "html": "Double facade act as filters between the indoors and the outdoors, facilitating the users by providing appropriate shade, sunlight, ventilation, and a decorative element."
+    },
+    {
+     "t": "h",
+     "text": "Dynamic façade ,also known as a responsive façade"
+    },
+    {
+     "t": "li",
+     "html": "It is a building exterior that can change in response to its surrounding environment to maximize its performance. This can help control the interior environment within the building, and so minimize the energy consumption of building services systems."
+    },
+    {
+     "t": "li",
+     "html": "I care about this project as my major specifically about how to make a comfortable place for people, and also The dynamic facades act as filters between the indoors and the outdoors, facilitating the users by providing appropriate shade, sunlight, ventilation, and a decorative element."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Design process"
+    },
+    {
+     "t": "p",
+     "html": "I started the design process with the first part of my project which is the joint mechanism by:"
+    },
+    {
+     "t": "p",
+     "html": "Dividing the mechanism into parts to help me understand the mechanism."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/01.webp",
+     "w": 800,
+     "h": 1166
+    },
+    {
+     "t": "p",
+     "html": "For designing the project and sketching the mechanism parts, I used Fusion 360"
+    },
+    {
+     "t": "h",
+     "text": "1st the fixed disk part"
+    },
+    {
+     "t": "p",
+     "html": "I started with sketching a regular hexagon shape as a guideline for the project with a dimension of 15cm"
+    },
+    {
+     "t": "p",
+     "html": "Then sketching the disk of 10 cm as\" the servo will be fixed on it &amp; the servo will take a distance of 5cm from the center\" on the guidlines"
+    },
+    {
+     "t": "p",
+     "html": "Extrude the disk by -5cm and the tubes by 15 cm as then the 2 clips will be fixed on it"
+    },
+    {
+     "t": "p",
+     "html": "I downloaded the servo from the GRABCAD website for the electronics models."
+    },
+    {
+     "t": "p",
+     "html": "then I used the projection tool \" the shortcut is p\" the make a circle as a hole for the servo horn which to reach the movable disk and fix it with a joint"
+    },
+    {
+     "t": "h",
+     "text": "2nd The moving disk part"
+    },
+    {
+     "t": "p",
+     "html": "Then sketching the disk of 6 cm and the tubes with 5mm on the same guidelines of the fixed disk"
+    },
+    {
+     "t": "p",
+     "html": "Extrude the disk by +5cm and the tubes by 5 cm as then the moving clip will be fixed on it"
+    },
+    {
+     "t": "p",
+     "html": "Make a revolved joint for simulation."
+    },
+    {
+     "t": "p",
+     "html": "Then I used the projection tool the make the 2 holes for the screw to fix the servo to rotate the moving disk."
+    },
+    {
+     "t": "p",
+     "html": "Then extrude this part to reach the surface of the fixed part so the servo will rotate easily"
+    },
+    {
+     "t": "p",
+     "html": "To make sure the servo is fixed in the part , Download the nut to put it in the part"
+    },
+    {
+     "t": "p",
+     "html": "Then made combine ( cut)"
+    },
+    {
+     "t": "h",
+     "text": "3rd The clips parts"
+    },
+    {
+     "t": "p",
+     "html": "Making the moving clip with dimensions based on the distance between the two tubes, and the small fixed clip half the distance"
+    },
+    {
+     "t": "li",
+     "html": "Extrude the parts by +5cm"
+    },
+    {
+     "t": "li",
+     "html": "Make a revolved &amp; fixed joint for simulation."
+    },
+    {
+     "t": "li",
+     "html": "Then make the other 6 parts of the project"
+    },
+    {
+     "t": "li",
+     "html": "Making a hole in the clip to fix in it the wood band"
+    },
+    {
+     "t": "li",
+     "html": "Then for making sure the moving clips won't separate from the parts I made a cap and made a gap between both of them to make it rotate easily"
+    },
+    {
+     "t": "h",
+     "text": "Simulation"
+    },
+    {
+     "t": "p",
+     "html": "By using the contact set , I managed to simulate the motion"
+    },
+    {
+     "t": "h",
+     "text": "Simulation vedio"
+    },
+    {
+     "t": "h",
+     "text": "Frame"
+    },
+    {
+     "t": "h",
+     "text": "Electronics box (the enclosure box which will include the Arduino, wiring , buttons and beard board )"
+    },
+    {
+     "t": "p",
+     "html": "Front profile I used the axis of regular hexagon as guidelines for the frame and made holes for fixing the bands"
+    },
+    {
+     "t": "p",
+     "html": "The side profile with width 6 cm as I will put electronics in the box at the base and the beard board width is 5cm"
+    },
+    {
+     "t": "p",
+     "html": "top for fixing the servo i make that hole"
+    },
+    {
+     "t": "p",
+     "html": "Back side for fixing the servo I made a rectangle and use a projection tool to project the servo"
+    },
+    {
+     "t": "p",
+     "html": "Make to holes for fixing the servo with screws"
+    },
+    {
+     "t": "h",
+     "text": "Assemble"
+    },
+    {
+     "t": "h",
+     "text": "The back of the box"
+    },
+    {
+     "t": "h",
+     "text": "The front view"
+    },
+    {
+     "t": "h",
+     "text": "Fixing the bands ( shading device) in the Frame"
+    },
+    {
+     "t": "p",
+     "html": "2 parts like than main clip part"
+    },
+    {
+     "t": "p",
+     "html": "These parts will be fixed in the frame by screw"
+    },
+    {
+     "t": "h",
+     "text": "The assemble of all the parts together"
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
+    },
+    {
+     "t": "h",
+     "text": "The first part"
+    },
+    {
+     "t": "h",
+     "text": "Prepared the design:"
+    },
+    {
+     "t": "p",
+     "html": "To prepare the file, I exported the rod STL from fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "I opened it on Ultimaker Cura software &amp; I set up the settings ( 0.20mm Normal _ Filament: Generic PLA _ Printer: Prusa i3 MK2S _ Infill: 20% _ support: everywhere _ Adhesion: No, as it contains a cylinder with a flat surface )"
+    },
+    {
+     "t": "p",
+     "html": "Exported the G code file &amp; named it (44 g - white - 4hr 25min -0.2mm. g code ) and I transfer my G-code to the SD card and put it into the machine."
+    },
+    {
+     "t": "p",
+     "html": "I cleaned the 3D printer using alcohol, I turned on the 3d printer."
+    },
+    {
+     "t": "p",
+     "html": "I wanted to change the filament to a white one ( unloaded the filament then, we set the filament and go load the filament from the menu), I cut off the extra part of the PLA."
+    },
+    {
+     "t": "h",
+     "text": "Finally"
+    },
+    {
+     "t": "p",
+     "html": "Then Removing the supports"
+    },
+    {
+     "t": "h",
+     "text": "The second part Moving disk"
+    },
+    {
+     "t": "h",
+     "text": "Ultimate cura"
+    },
+    {
+     "t": "p",
+     "html": "Setting \\ Filament: Generic PLA _ Infill: 35% _ support: touching plate_ Adhesion: No, as it contains a cylinder with a flat surface )"
+    },
+    {
+     "t": "p",
+     "html": "Exported the G code file &amp; named it (44 g - white -1hr 14min -m. g code ) and I transfer my G-code to the SD card and put it into the machine."
+    },
+    {
+     "t": "h",
+     "text": "After fabrication"
+    },
+    {
+     "t": "h",
+     "text": "The third part clips fixing the rod parts in the frame"
+    },
+    {
+     "t": "h",
+     "text": "Ultimate cura"
+    },
+    {
+     "t": "p",
+     "html": "Setting \\Filament: Generic PLA _ Infill: 35% _ support: no"
+    },
+    {
+     "t": "p",
+     "html": "Exported the G code file &amp; named it (9 g - white -1hr 7min -m. g code ) and I transfer my G-code to the SD card and put it into the machine."
+    },
+    {
+     "t": "h",
+     "text": "Laser cutting"
+    },
+    {
+     "t": "h",
+     "text": "The frame"
+    },
+    {
+     "t": "h",
+     "text": "Prepared the design:"
+    },
+    {
+     "t": "p",
+     "html": "Imported the sketch from fusion 360 ad DXF file"
+    },
+    {
+     "t": "li",
+     "html": "I used the LaserCad software to prepare my design"
+    },
+    {
+     "t": "li",
+     "html": "This design contains the cut"
+    },
+    {
+     "t": "p",
+     "html": "Settings: for Cut - speed: 20- power: 70"
+    },
+    {
+     "t": "h",
+     "text": "LaserCad software"
+    },
+    {
+     "t": "p",
+     "html": "The frame exceeds the 60cm sheet so I decided to cut the frame into two parts"
+    },
+    {
+     "t": "h",
+     "text": "The Rods"
+    },
+    {
+     "t": "h",
+     "text": "Prepared the design:"
+    },
+    {
+     "t": "p",
+     "html": "It is a rod with live hinge"
+    },
+    {
+     "t": "p",
+     "html": "Imported the sketch from fusion 360 ad DXF file"
+    },
+    {
+     "t": "li",
+     "html": "I used the LaserCad software to prepare my design"
+    },
+    {
+     "t": "li",
+     "html": "This design contains the cut"
+    },
+    {
+     "t": "p",
+     "html": "Settings: for Cut - speed: 20- power: 70"
+    },
+    {
+     "t": "p",
+     "html": "I used 3.5mm wood for this rod to make sure it won't break"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/02.webp",
+     "w": 800,
+     "h": 467
+    },
+    {
+     "t": "p",
+     "html": "I made 12 parts"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project has two modes one for manual and the other for automatic mode for control."
+    },
+    {
+     "t": "p",
+     "html": "In the manual mode; the user will turn on or off the servo to rotate the shading device"
+    },
+    {
+     "t": "p",
+     "html": "The Automatic mode: Starts by taking input from the TEMP. and LIGHT sensors It will turn on or off the servo to rotate the shading device."
+    },
+    {
+     "t": "p",
+     "html": "To control the modes; there will be a slide switch to modify the modes and an on/off switch to open or close the whole device."
+    },
+    {
+     "t": "p",
+     "html": "In the nice to have Featured: The on/off switch will be transferred in its off mode to the graphical control via mobile app."
+    },
+    {
+     "t": "h",
+     "text": "The technical components:"
+    },
+    {
+     "t": "p",
+     "html": "Input component; The LIGHT &amp;Temp. sensor, on/off switch, and the slider switch"
+    },
+    {
+     "t": "p",
+     "html": "The output component: The action components (the servo will close or open the shading device according to the sensors readings )"
+    },
+    {
+     "t": "p",
+     "html": "The brain; is the Ardunio UNO,"
+    },
+    {
+     "t": "p",
+     "html": "power management: 2A 9V adapter for Arduino UNO &amp; 5V Power-supply or Adapters for the servo."
+    },
+    {
+     "t": "h",
+     "text": "Main component:"
+    },
+    {
+     "t": "p",
+     "html": "light sensor, Temp sensor, black servo, slide switch, on / off switch."
+    },
+    {
+     "t": "h",
+     "text": "Main component"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/03.webp",
+     "w": 800,
+     "h": 1098
+    },
+    {
+     "t": "h",
+     "text": "Wiring simulation on Tinker cad"
+    },
+    {
+     "t": "h",
+     "text": "wiring description"
+    },
+    {
+     "t": "p",
+     "html": "Parts ( LDR sensor , servo , temp sensor, slide switch , push button )"
+    },
+    {
+     "t": "p",
+     "html": "for the LDR &amp; temp. senor connecting the GND with the -ve on a breadboard, the VN with the +ve in the breadboard, and the third pin in Arduino."
+    },
+    {
+     "t": "p",
+     "html": "for the push button connecting one terminal with the +ve of the breadboard and the other with a pin in Arduino"
+    },
+    {
+     "t": "p",
+     "html": "for the slide switch connecting one terminal with the +ve, -ve of the breadboard and the other with pin in Arduino"
+    },
+    {
+     "t": "p",
+     "html": "for servo connecting the pin in Arduino and the other 2 in the breadboard"
+    },
+    {
+     "t": "h",
+     "text": "From the data sheet of each of the devices"
+    },
+    {
+     "t": "p",
+     "html": "black servo: 5v is used to be able to supply high current and voltage to the servos, as two motors' load current is 170 mA and one is 350 mA,"
+    },
+    {
+     "t": "p",
+     "html": "-IR sensor: 5VDC Operating voltage, 20mA supply current"
+    },
+    {
+     "t": "p",
+     "html": "-TEMP. sensor: 3.3V to 5V DC operating voltage, Operating Current: 15mA."
+    },
+    {
+     "t": "p",
+     "html": "In conclusion: The power is adaptor 5V externally and 9v for the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "The black servo not connecting directly to the arduino"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Sequence Diagram"
+    },
+    {
+     "t": "p",
+     "html": "The first thing was a switch to control the automatic &amp; manual modes according to the reading of sensors"
+    },
+    {
+     "t": "p",
+     "html": "\" if the automatic mode is on \""
+    },
+    {
+     "t": "li",
+     "html": "determine the sensor's reads"
+    },
+    {
+     "t": "li",
+     "html": "rotate the servo according to this read"
+    },
+    {
+     "t": "p",
+     "html": "\"if the manual mode is on \""
+    },
+    {
+     "t": "li",
+     "html": "neglect all the reads"
+    },
+    {
+     "t": "li",
+     "html": "rotate servo"
+    },
+    {
+     "t": "h",
+     "text": "Coding Arduino IDE"
+    },
+    {
+     "t": "h",
+     "text": "First:"
+    },
+    {
+     "t": "li",
+     "html": "Download the DHT11 library for temp. sensor and include it"
+    },
+    {
+     "t": "li",
+     "html": "Searching for <a href=\"https://docs.arduino.cc/learn/electronics/servo-motors\" rel=\"nofollow ugc noopener\" target=\"_blank\">The code of servo motor</a>"
+    },
+    {
+     "t": "h",
+     "text": "Second:"
+    },
+    {
+     "t": "li",
+     "html": "Define the servo (#include &lt;Servo.h&gt;) and DHT (#include &lt;DFRobot_DHT11.h&gt;) and their Arduino pins"
+    },
+    {
+     "t": "li",
+     "html": "The servo position"
+    },
+    {
+     "t": "li",
+     "html": "Define the pins for:"
+    },
+    {
+     "t": "p",
+     "html": "LDR"
+    },
+    {
+     "t": "p",
+     "html": "1 Slide switch"
+    },
+    {
+     "t": "p",
+     "html": "\" selector\" (Represents the Automation Switch)"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch \"servo Switch\""
+    },
+    {
+     "t": "h",
+     "text": "Third:"
+    },
+    {
+     "t": "li",
+     "html": "Void set up :"
+    },
+    {
+     "t": "p",
+     "html": "choose the pin mode ( input, output, pullup)"
+    },
+    {
+     "t": "h",
+     "text": "Fourth:"
+    },
+    {
+     "t": "li",
+     "html": "the sequence of the code as I showed in the Diagram"
+    },
+    {
+     "t": "li",
+     "html": "I used the IF condition for the modes first then for the LDR&amp; temp. sensor to rotate the servo"
+    },
+    {
+     "t": "h",
+     "text": "Fifth:"
+    },
+    {
+     "t": "h",
+     "text": "The Manual mode"
+    },
+    {
+     "t": "li",
+     "html": "I used the IF condition to check the servo switch \"push button switch\" and <a href=\"https://docs.arduino.cc/learn/electronics/servo-motors\" rel=\"nofollow ugc noopener\" target=\"_blank\">rotate the servo</a>"
+    },
+    {
+     "t": "h",
+     "text": "Sixth:"
+    },
+    {
+     "t": "li",
+     "html": "store the servo position"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The final simulation on fusion"
+    },
+    {
+     "t": "h",
+     "text": "First, I made the joint part"
+    },
+    {
+     "t": "p",
+     "html": "The main part parts before assembling"
+    },
+    {
+     "t": "p",
+     "html": "Assembling using the screw to make sure it will move from it's axis"
+    },
+    {
+     "t": "h",
+     "text": "finally"
+    },
+    {
+     "t": "p",
+     "html": "Test manually"
+    },
+    {
+     "t": "h",
+     "text": "finally"
+    },
+    {
+     "t": "p",
+     "html": "Test with the ldr sensor and servo"
+    },
+    {
+     "t": "h",
+     "text": "Second, The box and assembling all the parts together"
+    },
+    {
+     "t": "h",
+     "text": "Assemble the box"
+    },
+    {
+     "t": "p",
+     "html": "with screw and tabs"
+    },
+    {
+     "t": "h",
+     "text": "Fixing the main disk in the top of the box"
+    },
+    {
+     "t": "p",
+     "html": "assembled by screws"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/04.webp",
+     "w": 800,
+     "h": 1097
+    },
+    {
+     "t": "h",
+     "text": "Fixing the servo in the back of the box."
+    },
+    {
+     "t": "p",
+     "html": "assembled by screws"
+    },
+    {
+     "t": "h",
+     "text": "Fixing the servo in the back of the box."
+    },
+    {
+     "t": "p",
+     "html": "assembled by screws in fixed rod"
+    },
+    {
+     "t": "h",
+     "text": "Place for the circute"
+    },
+    {
+     "t": "p",
+     "html": "At the back of the box"
+    },
+    {
+     "t": "h",
+     "text": "Place for adaptor"
+    },
+    {
+     "t": "p",
+     "html": "At the side"
+    },
+    {
+     "t": "h",
+     "text": "Place for switches"
+    },
+    {
+     "t": "p",
+     "html": "At the other side"
+    },
+    {
+     "t": "h",
+     "text": "Finally ,All the parts are fully integrated as one assembly"
+    },
+    {
+     "t": "h",
+     "text": "final product"
+    },
+    {
+     "t": "h",
+     "text": "The fixed clips"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/05.webp",
+     "w": 800,
+     "h": 678
+    },
+    {
+     "t": "h",
+     "text": "The project worked"
+    },
+    {
+     "t": "p",
+     "html": "As the main idea was to turning on or off the shading device by servo"
+    },
+    {
+     "t": "h",
+     "text": "The manual mode"
+    },
+    {
+     "t": "p",
+     "html": "using push button"
+    },
+    {
+     "t": "h",
+     "text": "The automatic mode"
+    },
+    {
+     "t": "p",
+     "html": "sensing the light (LDR sensor) and turning on the louvers"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I asked for feedback and help a lot from my instructor Ahmed Khaled"
+    },
+    {
+     "t": "p",
+     "html": "I wanted to modify on geneva stop mechanism but He helped me choose the suitable mechanism for the project then we choose the snapping mechansim"
+    },
+    {
+     "t": "video",
+     "yt": "bjkSqzLdjZM"
+    },
+    {
+     "t": "p",
+     "html": "I asked for feedback on how to make sure the moving part will not separate from the device and he said we have to print the whole mechanism together and make a cap to fix it in it's position"
+    },
+    {
+     "t": "p",
+     "html": "My mate Mariam Mostafa suggested a notebook cover as a material for the simulation of the shading part and it was a good idea as I searched on google and found <a href=\"https://www.google.com/search?q=mylar+sheets&amp;sxsrf=ALiCzsYVOjuerB2k1-7C09Wva4LWFVvtsA:1664078487242&amp;source=lnms&amp;tbm=isch&amp;sa=X&amp;ved=2ahUKEwiR4_C4h6_6AhVSTsAKHSoKAXgQ_AUoAXoECAEQAw&amp;biw=1536&amp;bih=664&amp;dpr=1.25\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mylar sheets</a> \\<a href=\"https://www.google.com/search?q=Polyester+film+sheets&amp;tbm=isch&amp;ved=2ahUKEwjArfm6h6_6AhWGhc4BHenbA3UQ2-cCegQIABAA&amp;oq=Polyester+film+sheets&amp;gs_lcp=CgNpbWcQAzIECCMQJzIECCMQJzoFCAAQgAQ6BggAEB4QBzoHCCMQ6gIQJ1D4B1jaEWDzFmgBcAB4BIABiAGIAeYGkgEDMC43mAEAoAEBqgELZ3dzLXdpei1pbWewAQrAAQE&amp;sclient=img&amp;ei=m9IvY4D0IoaLur4P6bePqAc&amp;bih=664&amp;biw=1536\" rel=\"nofollow ugc noopener\" target=\"_blank\">Polyester film sheets</a> but i didn't know where to find it"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I wanted to print the rod part but when I tested it , it broke"
+    },
+    {
+     "t": "p",
+     "html": "so I decided to make the rode with flexible wood of 3.5mm"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosr-elsaid-interactive-sun-unit/06.webp",
+     "w": 800,
+     "h": 447
+    },
+    {
+     "t": "p",
+     "html": "I had i problem fixing the servo inside the moving disk so by making extrude and two holes and also making a place for a nut inside it to make sure it will be fixed finally I managed to fix it"
+    },
+    {
+     "t": "p",
+     "html": "I printed the mechanism part ( fixed disk and all the clips ) at the same time"
+    },
+    {
+     "t": "p",
+     "html": "As, the joint between the disk and the tube joining between the two clips was weak and the tube was 5mm radius it broke"
+    },
+    {
+     "t": "p",
+     "html": "Solution I decided to remove all the parts"
+    },
+    {
+     "t": "p",
+     "html": "Then fixing the parts with a screw but not fully fixed to work as a revolved hinge"
+    },
+    {
+     "t": "p",
+     "html": "The large scale project I had a problem that the wood sheet was 40 *60 and the frame of my project was 66 *58, so I decided to cut it in half to fit the sheet and connect them together used super glue as I didn't want to use screw because it will make the view not good"
+    },
+    {
+     "t": "p",
+     "html": "The frame was too light to stand the project so I decided to decrease the scale"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I will add a filter for the LDR sensor so the shadings device work according to how high the light intensity will be"
+    },
+    {
+     "t": "li",
+     "html": "I will add a white Along LED light strip along the band part."
+    },
+    {
+     "t": "p",
+     "html": "so, the light will be emitting especially at night, so it will be useful at day &amp; night and gives a better view at night."
+    },
+    {
+     "t": "li",
+     "html": "I wanted to change the flexible wood with hard PLA material for the 3D printing as Ultraviolet light can change wood's color and damage it , and it is not the suitable material used for shading"
+    },
+    {
+     "t": "h",
+     "text": "I would complete the project I made which was on a large scale"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Tinker cad simulation"
+    },
+    {
+     "t": "p",
+     "html": "Frame( dxf )"
+    },
+    {
+     "t": "p",
+     "html": "mechanism 1 (stl)"
+    },
+    {
+     "t": "p",
+     "html": "code ( Arduino)"
+    },
+    {
+     "t": "p",
+     "html": "flex rod ( dfx)"
+    },
+    {
+     "t": "p",
+     "html": "Revolved circle (stl)"
+    },
+    {
+     "t": "p",
+     "html": "Clips fixed in frame"
+    },
+    {
+     "t": "p",
+     "html": "snapping facade ( fusion )"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1250 @@
+{
+ "slug": "mohamed-abdelmoaty-gas-leak-detector",
+ "name": "Mohamed Abdelmoaty",
+ "project": "Gas Leak Detector",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Safety & Security",
+ "type": "Safety Detector",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-6-journal"
+  },
+  {
+   "title": "Week # 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-7-journal"
+  },
+  {
+   "title": "Week # 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-mohamedabdelmoaty/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 3410,
+ "thin": false,
+ "excerpt": "Make a gas leak detector to preserving lives from the threat of the silent killer (natural gas). It increases safety and security levels inside your home, as soon as the natural gas leaks from the…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Make a gas leak detector to preserving lives from the threat of the silent killer (natural gas).\nIt increases safety and security levels inside your home, as soon as the natural gas leaks from the pipes connected to the cookers or heaters and replaces the oxygen in the air, the lung is filled with carbon monoxide gas (CO) instead of oxygen and is saturated with it. This leads to suffocation without warning, as the gas is odorless - especially at the beginning of the leak - which makes it leak into the respiratory system quietly until it ends in death. My inspiration came from the idea of detecting water leakage, which is placed next to the water pipes to send an alert that there is water leakage in a specific place, and then repair the pipes before the damage extends to more places, and also to preserve water from waste. It's suitable for homes, office buildings, factories, schools, hotels, warehouses, entertainment areas, trains, and more."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used Fusion 360 to create the design."
+    },
+    {
+     "t": "p",
+     "html": "Software: RDWorksV6.\nMachine : El Malky ML1390 CO2 Laser Cutter.\nMaterial: Plywood sheet 0.3*30*50 cm."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/01.webp",
+     "w": 720,
+     "h": 262
+    },
+    {
+     "t": "p",
+     "html": "The Process of Design as fllow steps:-"
+    },
+    {
+     "t": "li",
+     "html": "Open Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Create new project and save it."
+    },
+    {
+     "t": "li",
+     "html": "create new assembly components.\nNote: Each part of the project shall be new assembly components so you can use Fusion 360 functions as show- hidden &amp; Join parts together ect..."
+    },
+    {
+     "t": "li",
+     "html": "Create sketch so you can start draw the part dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Create extrude of the part after finish sketch with 3mm as plywood dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Repeat the Up steps with the project 4 sides (Left - Right - Font - Back ) based on the project dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Create the base side after finish all project sides by create sketch with the dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Create project from tools and select the sides slots so it will draw as it is on the base side to make sure it will fit the slot space in the base."
+    },
+    {
+     "t": "li",
+     "html": "Create extrude of the part after finish sketch with 3mm as plywood dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Create the top side the same as you create the base side by use project tool."
+    },
+    {
+     "t": "li",
+     "html": "Download the project components from website <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/</a>"
+    },
+    {
+     "t": "li",
+     "html": "Import the project components into FUSION 360 such as ( Arduino uno board, mini bread board, Green &amp; Red led, ON-OFF switch, Buzzer, LCD screen and Gas sensor MQ6)"
+    },
+    {
+     "t": "li",
+     "html": "Add each part of the project components in the Fusion 360 work space."
+    },
+    {
+     "t": "li",
+     "html": "Do join to add Arduino board inside the project box."
+    },
+    {
+     "t": "li",
+     "html": "Select the left side of the project and open it as sketch so you can use project tool to create open slot of the Arduino data &amp; power, then do extrude to cut the space to the part to fit it inside then do join of the part into the cut space."
+    },
+    {
+     "t": "li",
+     "html": "Select the front side of the project and open it as sketch so you can use project tool to create open slot of the LCD screen &amp; Green and Red Leds, then do extrude to cut the space to the part to fit it inside then do join of the part into the cut space."
+    },
+    {
+     "t": "li",
+     "html": "Select the Right side of the project and open it as sketch so you can use project tool to create open slot of the ON-OFF switch, then do extrude to cut the space to the part to fit it inside then do join of the part into the cut space."
+    },
+    {
+     "t": "li",
+     "html": "Select the Top side of the project and open it as sketch so you can use project tool to create open slot of the Gas sensor, then do extrude to cut the space to the part to fit it inside then do join of the part into the cut space."
+    },
+    {
+     "t": "li",
+     "html": "Change the Project sides appearance to wood so you can imagine it after final cutting on laser cut machine."
+    },
+    {
+     "t": "li",
+     "html": "Save each side of the project as DXF file by using Fuion 360 \" Save DXF for Laser cutting\" this tool help to save the project for laser cutting with the main drawing lines to avoid any wrong line mistakes for cutting process."
+    },
+    {
+     "t": "p",
+     "html": "Fabricate the project by using below :-"
+    },
+    {
+     "t": "p",
+     "html": "Software : RDWorksV6.\nMachine : El Malky ML1390 CO2 Laser Cutter.\nMaterial : Plywood sheet 0.3*30*50 cm."
+    },
+    {
+     "t": "p",
+     "html": "Fabrication process came as steps:-"
+    },
+    {
+     "t": "li",
+     "html": "Open RDwork on the computer linked with the laser machine."
+    },
+    {
+     "t": "li",
+     "html": "Select open file from the File in menu bar."
+    },
+    {
+     "t": "li",
+     "html": "Identify the cutting power 50% and speed 30mm/s."
+    },
+    {
+     "t": "li",
+     "html": "Identify the scan power 15% speed 250mm/s."
+    },
+    {
+     "t": "li",
+     "html": "Do simulation to stand on the cutting process."
+    },
+    {
+     "t": "li",
+     "html": "Click on the download to download file into the laser machine."
+    },
+    {
+     "t": "li",
+     "html": "Write file name without space on the displayed window."
+    },
+    {
+     "t": "li",
+     "html": "Select file on the machine."
+    },
+    {
+     "t": "li",
+     "html": "Put plywood sheet on the laser machine and make it fixed by using tape."
+    },
+    {
+     "t": "li",
+     "html": "Move the Laser cutting pen to the top right of the plywood sheet."
+    },
+    {
+     "t": "li",
+     "html": "Select origin point to identify the cutting start point."
+    },
+    {
+     "t": "li",
+     "html": "Press on the origin button on the laser machine to identify it."
+    },
+    {
+     "t": "li",
+     "html": "Press on frame button on the laser machine to figure out the cutting space on the sheet."
+    },
+    {
+     "t": "li",
+     "html": "Everything is ok, so press on enter button to start the cutting process. Enjoy watchine it :)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/02.webp",
+     "w": 800,
+     "h": 520
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The project inputs as following:-"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO board."
+    },
+    {
+     "t": "li",
+     "html": "Mini breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Gas sensor MQ6."
+    },
+    {
+     "t": "li",
+     "html": "ON - OFF Switch."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer 10mm."
+    },
+    {
+     "t": "li",
+     "html": "Green Led 5mm."
+    },
+    {
+     "t": "li",
+     "html": "Red Led 5mm."
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen."
+    },
+    {
+     "t": "li",
+     "html": "Relay."
+    },
+    {
+     "t": "li",
+     "html": "Fan 5V."
+    },
+    {
+     "t": "li",
+     "html": "Resistors 220 Ohm * 2."
+    },
+    {
+     "t": "li",
+     "html": "Wires Male to Male."
+    },
+    {
+     "t": "li",
+     "html": "Wires Male to Female"
+    },
+    {
+     "t": "li",
+     "html": "Power supply 9V."
+    },
+    {
+     "t": "p",
+     "html": "The Project action as following:-"
+    },
+    {
+     "t": "p",
+     "html": "A- when sensor detect gas :"
+    },
+    {
+     "t": "li",
+     "html": "Red Led turn on."
+    },
+    {
+     "t": "li",
+     "html": "Green led turn off."
+    },
+    {
+     "t": "li",
+     "html": "Display message on LCD screen with \"Gas Level\""
+    },
+    {
+     "t": "li",
+     "html": "Buzzer play sound."
+    },
+    {
+     "t": "li",
+     "html": "Fan Turn on."
+    },
+    {
+     "t": "p",
+     "html": "B- when sensor not detect gas :"
+    },
+    {
+     "t": "li",
+     "html": "Green Led turn on."
+    },
+    {
+     "t": "li",
+     "html": "Red Led turn off."
+    },
+    {
+     "t": "li",
+     "html": "Display message on LCD screen \" No Gas Leakage\"."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer stop sound."
+    },
+    {
+     "t": "li",
+     "html": "Fan Turn off ."
+    },
+    {
+     "t": "p",
+     "html": "The function of each components."
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO board is the brain of controlling."
+    },
+    {
+     "t": "li",
+     "html": "Leds to do Visual alert."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer to do hearing alert."
+    },
+    {
+     "t": "li",
+     "html": "LCD screen to show the gas level as situation is."
+    },
+    {
+     "t": "li",
+     "html": "Fan to clean the air in area from gas."
+    },
+    {
+     "t": "p",
+     "html": "I used Tinker cad to draw the circuit by adding the components together and the Code as below picture and link"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/03.webp",
+     "w": 800,
+     "h": 333
+    },
+    {
+     "t": "h",
+     "text": "The components integrate together to form smart system as following:-"
+    },
+    {
+     "t": "li",
+     "html": "ON - OFF switch to power the circuits. then"
+    },
+    {
+     "t": "li",
+     "html": "When Gas sensor detect gas in the air, send signal to the Arduino board with the Gas reading level. then"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO do calculation based on the programming code. then"
+    },
+    {
+     "t": "li",
+     "html": "When Gas level is high send signal to Green led to turn off, Red led to turn on, display message on the screen, Buzzer play sound and Fan turn on. then"
+    },
+    {
+     "t": "li",
+     "html": "When Gas level be under risk level send signal to Green led to turn on, Red led to turn off, display message on the screen, Buzzer stop sound and Fan turn off."
+    },
+    {
+     "t": "p",
+     "html": "Power source will be power supply 9-V to be suitable with Arduino UNO board, it will be very good to supply power to all components"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "// C++ code"
+    },
+    {
+     "t": "p",
+     "html": "//"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
+    },
+    {
+     "t": "p",
+     "html": "// Identify the pin number for each output components."
+    },
+    {
+     "t": "p",
+     "html": "int ledG = 8; // Identify the pin 8 for Green Led."
+    },
+    {
+     "t": "p",
+     "html": "int ledR = 7; // Identify the pin 7 for Red Led."
+    },
+    {
+     "t": "p",
+     "html": "int buzz = 4; // Identify the pin 4 for Buzzer."
+    },
+    {
+     "t": "p",
+     "html": "int fan = 12; // Identify the pin 12 for Fan relay which will control ther fan."
+    },
+    {
+     "t": "p",
+     "html": "float gas; // Identify the gas as floating data with decimal."
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init(); // initialize the lcd"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight(); // Identify the backlight of the screen"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the start place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ledR, OUTPUT); // Identify the Red Led as output to do action lighting."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ledG, OUTPUT); // Identify the Green Led as output to do action lighting."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzz, OUTPUT); // Identify the buzzer as output to do action play sound."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(fan, OUTPUT); // Identify the Fan as output to do action run."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(A1, INPUT); // Identify the A1 for Gas sensor as Input to receive data."
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600); // Identify the serial data to display reading of data as serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "float gas = (analogRead(A1)); // Identify word gas as reading from gas sensor data."
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Gas Leak= \"); // print \"Gas leak = \" as word on the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(gas); // print gas value data after word \"Gas leak = \" in the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(); // print all above data on the serial monitor to see the gas sensor reading data on the PC screen."
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(A1) &gt;= 1000) { // Logical condition mean when gas value is bigger than 1000 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 10\"); // Display \"Gas Level . 10 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 1000, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 900 &amp;&amp; analogRead(A1) &lt; 1000) {\n// Logical condition when gas value is bigger than 900 and less than 1000 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 09\"); // Display \"Gas Level . 09 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 1000, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 800 &amp;&amp; analogRead(A1) &lt; 900) {\n// Logical condition when gas value is bigger than 800 and less than 900 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 08\"); // Display \"Gas Level . 08 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 1000, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 700 &amp;&amp; analogRead(A1) &lt; 800) {\n// Logical condition when gas value is bigger than 700 and less than 800 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 07\"); // Display \"Gas Level . 07 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 1000, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 600 &amp;&amp; analogRead(A1) &lt; 700) {\n// Logical condition when gas value is bigger than 600 and less than 700 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 06\"); // Display \"Gas Level . 06 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 1000, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 500 &amp;&amp; analogRead(A1) &lt; 600) {\n// Logical condition when gas value is bigger than 500 and less than 6000 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 05\"); // Display \"Gas Level . 05 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 500, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 400 &amp;&amp; analogRead(A1) &lt; 500) {\n// Logical condition when gas value is bigger than 400 and less than 500 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, HIGH); // Turn on the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 04\"); // Display \"Gas Level . 04 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 300, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 300 &amp;&amp; analogRead(A1) &lt; 400) {\n// Logical condition when gas value is bigger than 300 and less than 400 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, HIGH); // Turn on the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, LOW); // Turn off the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 03\"); // Display \"Gas Level . 03 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "tone(4, 100, 100); // Tune of the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 200 &amp;&amp; analogRead(A1) &lt; 300) {\n// Logical condition when gas value is bigger than 200 and less than 300 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, LOW); // Turn off the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, LOW); // Turn off the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 02\"); // Display \"Gas Level . 02 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "} else if (analogRead(A1) &gt;= 100 &amp;&amp; analogRead(A1) &lt; 200) {\n// Logical condition when gas value is bigger than 100 and less than 200 do as below"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, HIGH); // Turn on the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, LOW); // Turn off the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, LOW); // Turn off the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, LOW); // Turn off the green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GAS LEVEL . 01\"); // Display \"Gas Level . 01 \" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Reading\"); // Display \"Reading\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(analogRead(A1)); // Display Gas value as data on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledR, LOW); // Turn off the Red Led"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fan, LOW); // Turn off the Fan"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzz, LOW); // Turn off the buzzer sound"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledG, HIGH); // Turn on the Green Led"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0); // Identify the place of display data on LCD screen as from cell 0 in row 0"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"NO GAS LEAKAGE\"); // Display \"NO GAS LEAKAGE\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1); // Identify the place of display data on LCD screen as from cell 1 in row 1"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"You are safe\"); // Display \"You are safe\" as word on the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "A- Green &amp; Red led's"
+    },
+    {
+     "t": "li",
+     "html": "Put the led pins in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put resistor 220ohm in the line of ground pin so they are connected together."
+    },
+    {
+     "t": "li",
+     "html": "Put the positive led pin in the positive line in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "connect positive line to 5v pin in Arduino &amp; Ground line to GND pin in Arduino."
+    },
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "B- Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Put the Ground pin in Ground hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the positive + pin in the Arduino digital pin no. 4."
+    },
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "C- MQ6 Gas Sensor"
+    },
+    {
+     "t": "li",
+     "html": "Put the Ground pin in Ground - hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the Positive pin in Positive + hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the AO pin in the Arduino analog pin no. A1."
+    },
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "D- Relay"
+    },
+    {
+     "t": "li",
+     "html": "Put the Ground pin in Ground - hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the Positive 5v pin in Positive + hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the NO pin in the Arduino digital pin no. 12."
+    },
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "E- Fan"
+    },
+    {
+     "t": "li",
+     "html": "Put the Ground pin in NO hole in the Relay."
+    },
+    {
+     "t": "li",
+     "html": "Put the Positive pin in Positive + hole in the barrel jack adapter female."
+    },
+    {
+     "t": "li",
+     "html": "Connect the Ground in the barrel jack adapter female to the CMM or general hole in the Relay."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/04.webp",
+     "w": 800,
+     "h": 533
+    },
+    {
+     "t": "h",
+     "text": "Integrate the project’s modules together as below:-"
+    },
+    {
+     "t": "p",
+     "html": "E- LCD I2C"
+    },
+    {
+     "t": "li",
+     "html": "Put the Ground pin in Ground - hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Put the Positive 5v pin in Positive + hole in the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Connect the Analog 4 &amp; 5 to the Analog pin 4 &amp; 5 or last 2 pins in digital pins as picture below."
+    },
+    {
+     "t": "p",
+     "html": "The testing result came very well by running the Arduino code as video below:\nWhen the Gas sensor detect Gas --&gt; the red led turn on &amp; Fan turn on &amp; buzzer play sound &amp; Gas level display on the LCD screen."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/05.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My peers and instructors feedback came as awesome, they are really amazed the project result. Ahmed mokhtar suggested to use GSM to send message on mobile or smart watch. but unfortunately the GSM module is not available currently."
+    },
+    {
+     "t": "p",
+     "html": "I helped my peer Fatma to use project tool on FUSION360 for her project.\nMy peers helped me by support to finish project quickly as i am hero of the team :D"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I faced a challenge when i started to test the gas sensor during week 9, after i wrote the code and started to do testing, i found that serial monitor display the data as Q.Mark?????\nI didn't understand why that happen, first of thought was there a problem with the gas sensor MQ6."
+    },
+    {
+     "t": "p",
+     "html": "I did review on the code step by step i discovered that i did mistake in the code which i put Serial.begin(9600); inside the void loop() but the correct place is inside the void setup()"
+    },
+    {
+     "t": "p",
+     "html": "I did the change and Gas sensor data displayed normally."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/06.webp",
+     "w": 486,
+     "h": 315
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would add Mobile GSM module to send message alert to device owner mobile in case there is a gas leakage.\nAs in below link:-"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://randomnerdtutorials.com/sim900-gsm-gprs-shield-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://randomnerdtutorials.com/sim900-gsm-gprs-shield-arduino/</a>"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "‘Front Side .dxf’"
+    },
+    {
+     "t": "p",
+     "html": "Base .dxf"
+    },
+    {
+     "t": "p",
+     "html": "Left Side .dxf"
+    },
+    {
+     "t": "p",
+     "html": "Back Side .dxf"
+    },
+    {
+     "t": "p",
+     "html": "Top Side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Right Side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "‘GAS LEAK DETECTOR.rld’"
+    },
+    {
+     "t": "p",
+     "html": "Gas sensor Arduino Code.ino"
+    },
+    {
+     "t": "p",
+     "html": "Final Project Nice v10.step"
+    },
+    {
+     "t": "p",
+     "html": "Final Project Nice v11.f3z"
+    },
+    {
+     "t": "h",
+     "text": "Abdelmoaty.mohamed.23@Gmail.com"
+    }
+   ]
+  }
+ ]
+}

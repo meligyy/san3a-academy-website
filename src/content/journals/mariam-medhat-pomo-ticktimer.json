@@ -1,0 +1,570 @@
+{
+ "slug": "mariam-medhat-pomo-ticktimer",
+ "name": "Mariam Medhat",
+ "project": "POMO-TICKTIMER",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Time & Productivity",
+ "type": "Timer & Focus Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mariammedhat/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mariammedhat",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/home"
+  },
+  {
+   "title": "Week 0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-1-journal"
+  },
+  {
+   "title": "week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-2-journal"
+  },
+  {
+   "title": "week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-3-journal"
+  },
+  {
+   "title": "week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-5-journal"
+  },
+  {
+   "title": "week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-6-journal"
+  },
+  {
+   "title": "week 7 Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-7-journal"
+  },
+  {
+   "title": "week 8 Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mariammedhat/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mariam-medhat-pomo-ticktimer/cover.jpg",
+  "w": 1000,
+  "h": 1296
+ },
+ "videos": [],
+ "words": 1532,
+ "thin": false,
+ "excerpt": "The idea of the project inspired by the timer used for time management according to Pomodoro technique.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of the project inspired by the timer used for time management according to Pomodoro technique."
+    },
+    {
+     "t": "p",
+     "html": "I used to use it on a mobile application named (focus to do) , so I decided to make it in a device with the shape of an hour glass shown in the following sections."
+    },
+    {
+     "t": "p",
+     "html": "The device will take the number of tasks to be done and either give each task (25 mins) or you can enter the required time for all tasks to be accomplished by the mode switch. The device contains a wheel that have wood sheets and by the end of each tasks the wheel will move to drop one sheet from the upper side to the lower side and produce a sound to assure the end of the task at the given time."
+    },
+    {
+     "t": "p",
+     "html": "I care about this idea since at most time I have many projects to be finalized in a small time interval, so I used it to help me to organize my tasks in a definite time."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used many software to design the device, each is used for a specific requirement as the following:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360: used to design the shape of the device which consists of both pieces designed for laser cut and another pieces designed for 3D printing."
+    },
+    {
+     "t": "li",
+     "html": "RD works: used to check the parameters and adjust pieces to be laser cut."
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker cura: used to check the parameters and adjust pieces to be 3D printed."
+    },
+    {
+     "t": "p",
+     "html": "1.Fusion 360:"
+    },
+    {
+     "t": "li",
+     "html": "design the 4 sides of the device to have the shape of hourglass."
+    },
+    {
+     "t": "li",
+     "html": "make a circle at 2 sides of them to make a place for wheel fixing."
+    },
+    {
+     "t": "li",
+     "html": "design the upper and the lower base for the sides"
+    },
+    {
+     "t": "li",
+     "html": "design a box to include the circuit and to have the electronic input and output components."
+    },
+    {
+     "t": "li",
+     "html": "make joints to fix all parts together by T-slots, X-slots and brackets."
+    },
+    {
+     "t": "li",
+     "html": "design the shape of wheel such that it can make its required function."
+    },
+    {
+     "t": "p",
+     "html": "2.RD works:"
+    },
+    {
+     "t": "li",
+     "html": "import the sides and the box to RD works as dxf files."
+    },
+    {
+     "t": "li",
+     "html": "write the text (tasks/time/enter/ mariam) on the box sides."
+    },
+    {
+     "t": "li",
+     "html": "adjust the parameters (power and speed) for the cut to be (30-55) and the engrave to be (300-65)."
+    },
+    {
+     "t": "p",
+     "html": "3. Ultimaker cura:"
+    },
+    {
+     "t": "li",
+     "html": "save the brackets and the wheel as stl files."
+    },
+    {
+     "t": "li",
+     "html": "open them on cura and adjust the parameters to be with:"
+    },
+    {
+     "t": "li",
+     "html": "brim for the adhesion to plate."
+    },
+    {
+     "t": "li",
+     "html": "the infill: 10%- grid - extra fast 0.3"
+    },
+    {
+     "t": "li",
+     "html": "adjust temp. to 215 and choose type of prusa to be printed on."
+    },
+    {
+     "t": "li",
+     "html": "save as g.code to all take about 5.5 - 6 hours."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-medhat-pomo-ticktimer/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-medhat-pomo-ticktimer/02.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "li",
+     "html": "Malky design: used to laser-cut the PLY-wood pieces."
+    },
+    {
+     "t": "li",
+     "html": "Prusa MK2/MK3: used to fabricate the 3D printed parts with PLA filaments."
+    },
+    {
+     "t": "li",
+     "html": "cardboards/scissors/wax gun: to make a prototype for the device before design."
+    },
+    {
+     "t": "p",
+     "html": "Device components:"
+    },
+    {
+     "t": "p",
+     "html": "a. PLY wood sheets"
+    },
+    {
+     "t": "p",
+     "html": "b. screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "c.movable joint"
+    },
+    {
+     "t": "p",
+     "html": "d.PLA filaments for 3D printed parts."
+    },
+    {
+     "t": "p",
+     "html": "1.make a cardboard prototype to adjust the dimensions and construction."
+    },
+    {
+     "t": "p",
+     "html": "2. Laser cut the wood: download the files prepared on laser works, adjust origin, focus and frame and start cutting."
+    },
+    {
+     "t": "p",
+     "html": "3. 3D print the wheel and the brackets on prusa by adding the g.code file extracted from ultimaker cura, after printing remove the brim."
+    },
+    {
+     "t": "p",
+     "html": "4.fix all parts together using brackets, screws and nuts , x-lots, and the movable joint"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Tinker CAD: used to make the simulation and wiring diagram used in the circuit in the device."
+    },
+    {
+     "t": "p",
+     "html": "2.electronic components which are:"
+    },
+    {
+     "t": "p",
+     "html": "( breadboard-buzzer-push buttons-servo motor-LCD I2C- on/off switch-slide_switch-Arduino-Rosetta-jumper wires-wires with terminals-adapter 5V)."
+    },
+    {
+     "t": "p",
+     "html": "3.Avometer is used to check truobleshooting in the circuit"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-medhat-pomo-ticktimer/03.webp",
+     "w": 800,
+     "h": 440
+    },
+    {
+     "t": "li",
+     "html": "The device contain input components (pushbuttons- switches) and output components (LCD I2C- servo motor- buzzer)and the brain of the device which is the Arduino, and the power source."
+    },
+    {
+     "t": "li",
+     "html": "They are connected as the following:"
+    },
+    {
+     "t": "li",
+     "html": "connect the power supply to +ve and -ve rails."
+    },
+    {
+     "t": "li",
+     "html": "connect GND of push buttons / servo/LCD/ switches/buzzer/ Arduino GND to the -ve rail of breadboard."
+    },
+    {
+     "t": "li",
+     "html": "connect the +ve terminal of servo/LCD/ switch to the +ve rail."
+    },
+    {
+     "t": "p",
+     "html": "connect the following to Arduino pins:"
+    },
+    {
+     "t": "p",
+     "html": "# push button 1 (tasks up) to pin 2"
+    },
+    {
+     "t": "p",
+     "html": "# push button 2 (tasks down) to pin 4"
+    },
+    {
+     "t": "p",
+     "html": "# push button 3 (time up) to pin 9"
+    },
+    {
+     "t": "p",
+     "html": "# push button 4 (time down to pin 10"
+    },
+    {
+     "t": "p",
+     "html": "#push button (enter) to pin 7"
+    },
+    {
+     "t": "p",
+     "html": "# buzzer to pin 13"
+    },
+    {
+     "t": "p",
+     "html": "#LCD to pins A5 &amp; A4"
+    },
+    {
+     "t": "p",
+     "html": "# switch of (begin) to pin 8"
+    },
+    {
+     "t": "p",
+     "html": "#switch of (mode) to pin 12"
+    },
+    {
+     "t": "p",
+     "html": "The power source used is adapter 5V, because the powering of main components (servo, LCD) is 5V and the other components (push buttons and switches) doesn't rely on a specific voltage, it is also used to power the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Arduino IDE: used to write the code uploaded at the Arduino that makes the device work."
+    },
+    {
+     "t": "li",
+     "html": "add libraries of servo and LCD I2C"
+    },
+    {
+     "t": "li",
+     "html": "define pins of each component and if they are inputs or outputs."
+    },
+    {
+     "t": "li",
+     "html": "add integers to have the data to be entered and calculations."
+    },
+    {
+     "t": "li",
+     "html": "write the code of push buttons that increase and decrease tasks."
+    },
+    {
+     "t": "li",
+     "html": "write the code to show last no. of tasks and start."
+    },
+    {
+     "t": "li",
+     "html": "write the code of the switch to start."
+    },
+    {
+     "t": "li",
+     "html": "write the code of counting and its relation to the motion of the servo motor and the buzzer."
+    },
+    {
+     "t": "li",
+     "html": "write the code of switching between 2 modes."
+    },
+    {
+     "t": "li",
+     "html": "write the code of push button 3 &amp; 4 to increase and decrease the time for tasks."
+    },
+    {
+     "t": "li",
+     "html": "write the code of what is shown on LCD after each code."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project integration is done across many steps:"
+    },
+    {
+     "t": "li",
+     "html": "joint the sides together by brackets"
+    },
+    {
+     "t": "li",
+     "html": "attach the upper and lower base to sides by t-slots"
+    },
+    {
+     "t": "li",
+     "html": "fix the Arduino, breadboard with buzzer to the upper base before adding the box."
+    },
+    {
+     "t": "li",
+     "html": "integrate the push buttons- LCD- switches in their places before building the box."
+    },
+    {
+     "t": "li",
+     "html": "add the sides of the box to the upper base and joint them with brackets and x-slots."
+    },
+    {
+     "t": "li",
+     "html": "connect the circuit wires together and attach them to Arduino pins."
+    },
+    {
+     "t": "li",
+     "html": "add the upper face that include LCD and push buttons and fix it with T-slots."
+    },
+    {
+     "t": "li",
+     "html": "test the device functionality before adding the upper face then after full integration test it again."
+    },
+    {
+     "t": "p",
+     "html": "Video showing all the device features (minimum, maximum &amp; nice to have features)."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I asked for feedback about the shape of wheel which was at first moving balls not sheets and the feedback I've got was negative about the functionality that induced me to change the idea of wheel (shown at overcoming challenges)."
+    },
+    {
+     "t": "li",
+     "html": "after fabrication, I was facing a problem that there are some openings for screws that I didn't take it into account at the fabrication but my peers helped me how to use the drill to fix this problem, and after that I saw others that are facing the same problem and I helped them to take the dimensions of those openings and do it use the drill too which was a very good solution."
+    },
+    {
+     "t": "li",
+     "html": "I also was facing a problem on how to fix the servo motor to the wheel, which I found one of my colleagues make a similar ides, so they helped to develop an idea on fixation."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I got stuck at designing the wheel that after the new design, I found the wheel to take a double quota of grams, so I reduced the wheel to be just half of its shape and to rotate just for 180 degrees, that was by the help of my direct instructor."
+    },
+    {
+     "t": "li",
+     "html": "after fabrication, the instructor reminded me that I didn't take a place in the box for the power source, so I redesign it and refabricate it again."
+    },
+    {
+     "t": "li",
+     "html": "when connecting the final circuit, I couldn't connect the terminals to push buttons as they are larger in size, so I used a plier to reduce the size of the terminals to get into push buttons."
+    },
+    {
+     "t": "li",
+     "html": "after forming the circuit it wasn't working, so I used the Avometer to check the voltage overall the circuit till I realized that the problem was at the breadboard, then I change it and used breadboard mini and it worked."
+    },
+    {
+     "t": "li",
+     "html": "I was facing a problem at writing the code of push buttons and the instructors helped me in writing their conditions."
+    },
+    {
+     "t": "li",
+     "html": "Also there was a problem at writing the code of switching between 2 modes that required an extra research to write it correctly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-medhat-pomo-ticktimer/04.webp",
+     "w": 800,
+     "h": 741
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1.I would like to change the design of the sides of the device to fit the presence of servo motor and to fabricate and fix enclosures within each side such that the device motion will be more easily."
+    },
+    {
+     "t": "p",
+     "html": "2. If there is more time for extra features, I could make a mobile application to be connected to the device such that I can enter any input tasks no. and time, also start the device using input by GUI."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Tinker CAD wiring"
+    },
+    {
+     "t": "p",
+     "html": "fusion 360 file"
+    },
+    {
+     "t": "p",
+     "html": "main side 1. dxf"
+    },
+    {
+     "t": "p",
+     "html": "main side 2 .dxf"
+    },
+    {
+     "t": "p",
+     "html": "switch side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "base 1 . dxf"
+    },
+    {
+     "t": "p",
+     "html": "base 2.dxf"
+    },
+    {
+     "t": "p",
+     "html": "box side 1. dxf"
+    },
+    {
+     "t": "p",
+     "html": "power side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "servo circle.dxf"
+    },
+    {
+     "t": "p",
+     "html": "device parts and integration"
+    },
+    {
+     "t": "p",
+     "html": "Device description"
+    },
+    {
+     "t": "p",
+     "html": "mode 1 functionality"
+    },
+    {
+     "t": "p",
+     "html": "mode 2 functionality"
+    },
+    {
+     "t": "p",
+     "html": "servo functionality"
+    },
+    {
+     "t": "p",
+     "html": "wheel + brackets.stl"
+    },
+    {
+     "t": "p",
+     "html": "INO file"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [mariammedhat142@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

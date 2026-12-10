@@ -1,0 +1,1236 @@
+{
+ "slug": "eslam-salah-math-quiz-game",
+ "name": "Eslam Salah",
+ "project": "Math Quiz Game",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-eslamsalah/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-eslamsalah",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/weeks-journal/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-eslamsalah/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/eslam-salah-math-quiz-game/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 2226,
+ "thin": false,
+ "excerpt": "",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I got the idea from many mobile applications that display different math problems and answer them with yes or no and collect points from the correct answers."
+    },
+    {
+     "t": "li",
+     "html": "The goal of creating the game is to activate the memory in solving the math problems that confront us in our daily lives, whether when buying something or reviewing the month’s budget or other daily transactions, which helped the development that we are witnessing today to neglect the mind and memory, which led to weakening its power to calculate and remember"
+    },
+    {
+     "t": "li",
+     "html": "So I tried to employ it in a simple interface and design that the user accepts, as well as being practical in our daily lives"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.autodesk.com/products/fusion-360/free-trial\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360</a>"
+    },
+    {
+     "t": "p",
+     "html": "I relied on this program because it is easy to use and has a simple interface and fulfills all the design tasks required of it, such as"
+    },
+    {
+     "t": "li",
+     "html": "Design the parts to the required dimensions"
+    },
+    {
+     "t": "li",
+     "html": "Assemble the parts and make sure they can be assembled"
+    },
+    {
+     "t": "li",
+     "html": "Exporting parts in DXF format for laser cutting"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eslam-salah-math-quiz-game/01.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "Top Part"
+    },
+    {
+     "t": "h",
+     "text": "Part.1"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "3 Hole for t-slots"
+    },
+    {
+     "t": "li",
+     "html": "4 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "a space for sound Speaker"
+    },
+    {
+     "t": "li",
+     "html": "a space for LED"
+    },
+    {
+     "t": "li",
+     "html": "a space for LCD with 4 Hole to install"
+    },
+    {
+     "t": "li",
+     "html": "Two Hole for push Button"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame and LCD area"
+    },
+    {
+     "t": "li",
+     "html": "use fillet tool to smooth edges"
+    },
+    {
+     "t": "li",
+     "html": "use circle tool to draw 3 Hole for t-slots"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw guiding tabs for assembly and mirror it"
+    },
+    {
+     "t": "li",
+     "html": "use slots &amp; circle to draw Hole and area for ( push buttons , LED , Sound Speaker )"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "h",
+     "text": "Part.2"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "3 Hole for t-slots"
+    },
+    {
+     "t": "li",
+     "html": "4 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "a space for LCD with 4 Hole to install"
+    },
+    {
+     "t": "li",
+     "html": "2 Hole for power cables mounter"
+    },
+    {
+     "t": "p",
+     "html": "Base Part"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "use fillet tool to smooth edges"
+    },
+    {
+     "t": "li",
+     "html": "use circle tool to draw 3 Hole for t-slots"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw guiding tabs for assembly and mirror it"
+    },
+    {
+     "t": "li",
+     "html": "use circle &amp; rectangle tools to draw 2 Hole 1 guiding tab for power cables mounter"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "p",
+     "html": "Front Part"
+    },
+    {
+     "t": "h",
+     "text": "Part.3"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "1 t-slot"
+    },
+    {
+     "t": "li",
+     "html": "2 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "2 U-Slots for assembly"
+    },
+    {
+     "t": "li",
+     "html": "The area of a semicircle for IR sensor"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool for drawing guiding tabs &amp; U-Slots"
+    },
+    {
+     "t": "li",
+     "html": "use circle tool to draw semicircle for IR sensor"
+    },
+    {
+     "t": "li",
+     "html": "Use the line tool for drawing t-slot"
+    },
+    {
+     "t": "li",
+     "html": "use fillet tool to smooth edges between outer frame and circle"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "h",
+     "text": "Part.4"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "1 t-slots"
+    },
+    {
+     "t": "li",
+     "html": "2 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "2 U-Slots for assembly"
+    },
+    {
+     "t": "li",
+     "html": "The area for power cable"
+    },
+    {
+     "t": "li",
+     "html": "square hole for on/off switch"
+    },
+    {
+     "t": "p",
+     "html": "Back Part"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool for drawing guiding tabs &amp; U-Slots"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw area for power cable &amp; square hole for on/off switch"
+    },
+    {
+     "t": "li",
+     "html": "copy t-slot of last part"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "p",
+     "html": "Right side part"
+    },
+    {
+     "t": "h",
+     "text": "Part.5"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "2 t-slots"
+    },
+    {
+     "t": "li",
+     "html": "2 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "2 U-Slots for assembly"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool for drawing guiding tabs &amp; U-Slots"
+    },
+    {
+     "t": "li",
+     "html": "copy t-slot of last part"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "h",
+     "text": "Part.6"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "2 t-slots"
+    },
+    {
+     "t": "li",
+     "html": "2 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "2 U-Slots for assembly"
+    },
+    {
+     "t": "li",
+     "html": "4 hole for Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "left side part"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool for drawing guiding tabs &amp; U-Slots"
+    },
+    {
+     "t": "li",
+     "html": "use circle tool for drawing Arduino holes"
+    },
+    {
+     "t": "li",
+     "html": "copy t-slot of last part"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "p",
+     "html": "power cables mounter part"
+    },
+    {
+     "t": "h",
+     "text": "Part.7"
+    },
+    {
+     "t": "p",
+     "html": "Design considerations"
+    },
+    {
+     "t": "li",
+     "html": "2 t-slots"
+    },
+    {
+     "t": "li",
+     "html": "1 guiding tabs for assembly"
+    },
+    {
+     "t": "li",
+     "html": "a square hole for power cables"
+    },
+    {
+     "t": "h",
+     "text": "Dimensions & steps"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle &amp; line tools to draw the outer frame"
+    },
+    {
+     "t": "li",
+     "html": "Use the rectangle tool for drawing guiding tab"
+    },
+    {
+     "t": "li",
+     "html": "copy t-slot of last part"
+    },
+    {
+     "t": "li",
+     "html": "Remove extra lines with the Trim tool"
+    },
+    {
+     "t": "p",
+     "html": "All dimensions of the image are in one unit (mm)"
+    },
+    {
+     "t": "h",
+     "text": "Assembly test"
+    },
+    {
+     "t": "li",
+     "html": "Test that all parts are able to assemble together"
+    },
+    {
+     "t": "li",
+     "html": "the locations of the screws are drawn correctly to connect the parts together"
+    },
+    {
+     "t": "li",
+     "html": "And that there is a suitable space inside the design enough to contain all the electrical component of the game"
+    },
+    {
+     "t": "li",
+     "html": "After making sure everything is OK , I exported the drawings for each part in dxf format for use in the laser cutting process"
+    },
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/14iFXfhU6lU02JweYFSR6iFYYLkh0e7RI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">RDWorks</a>"
+    },
+    {
+     "t": "h",
+     "text": "machines"
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "(El Malky ML1390 CO2 Laser Cutter)"
+    },
+    {
+     "t": "h",
+     "text": "Materials"
+    },
+    {
+     "t": "li",
+     "html": "Plywood 3mm"
+    },
+    {
+     "t": "li",
+     "html": "M3 screw(s)"
+    },
+    {
+     "t": "li",
+     "html": "nut(s)"
+    },
+    {
+     "t": "li",
+     "html": "screwdriver"
+    },
+    {
+     "t": "h",
+     "text": "1.Cutting Parameters & Export"
+    },
+    {
+     "t": "li",
+     "html": "import DXF file"
+    },
+    {
+     "t": "li",
+     "html": "import flat icon for better user interface i download them"
+    },
+    {
+     "t": "li",
+     "html": "set parameters (power-Speed) for every color as shown"
+    },
+    {
+     "t": "li",
+     "html": "after sett all parameters and finish export it"
+    },
+    {
+     "t": "li",
+     "html": "you can export file by press Save to U file"
+    },
+    {
+     "t": "li",
+     "html": "then choose save location and save it"
+    },
+    {
+     "t": "li",
+     "html": "copy rd file to USB flash memory for Fabricating design"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eslam-salah-math-quiz-game/02.webp",
+     "w": 800,
+     "h": 490
+    },
+    {
+     "t": "h",
+     "text": "2. Cutting & assembly parts"
+    },
+    {
+     "t": "li",
+     "html": "first of all cutting file by laser cutter"
+    },
+    {
+     "t": "li",
+     "html": "Organizing and arranging parts"
+    },
+    {
+     "t": "li",
+     "html": "I assembled the base with the power cables mounter first"
+    },
+    {
+     "t": "li",
+     "html": "Then I installed the front &amp; back parts with base"
+    },
+    {
+     "t": "li",
+     "html": "Then I attached the sides to the front &amp; back parts"
+    },
+    {
+     "t": "li",
+     "html": "Finally, I installed the upper part of the design"
+    },
+    {
+     "t": "p",
+     "html": "After making sure that all the parts can be assembled together, we move on to the next stage"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/eslam-salah-math-quiz-game/03.webp",
+     "w": 800,
+     "h": 447
+    },
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.tinkercad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">TinkerCad</a>"
+    },
+    {
+     "t": "p",
+     "html": "We will use the program to configure the electrical circuit and simulate the desired function in order to"
+    },
+    {
+     "t": "li",
+     "html": "Ensure proper delivery method"
+    },
+    {
+     "t": "li",
+     "html": "Ensure that the sensors and screen are connected correctly with the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Ensure that the components are safe from burning"
+    },
+    {
+     "t": "li",
+     "html": "Full circuit control by power button"
+    },
+    {
+     "t": "h",
+     "text": "1. Insert circuit components"
+    },
+    {
+     "t": "li",
+     "html": "1 Bread Board"
+    },
+    {
+     "t": "li",
+     "html": "1 Arduino UNO"
+    },
+    {
+     "t": "li",
+     "html": "1 IR sensor"
+    },
+    {
+     "t": "li",
+     "html": "1 LCD 1602"
+    },
+    {
+     "t": "li",
+     "html": "1 green Led"
+    },
+    {
+     "t": "li",
+     "html": "1 Resistor 330 Ohm"
+    },
+    {
+     "t": "li",
+     "html": "1 Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "2 Push button"
+    },
+    {
+     "t": "li",
+     "html": "1 on/off switch"
+    },
+    {
+     "t": "li",
+     "html": "power supply 9V"
+    },
+    {
+     "t": "h",
+     "text": "2. Connect circuit components together"
+    },
+    {
+     "t": "p",
+     "html": "Make sure that the components of the device are connected properly as shown in the picture"
+    },
+    {
+     "t": "li",
+     "html": "First, connect LCD with Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Then, Connect IR with Arduino"
+    },
+    {
+     "t": "li",
+     "html": "After that, connect the LED &amp; buzzer with the Arduino as shown in the picture"
+    },
+    {
+     "t": "li",
+     "html": "connect 2 push buttons to answer the question by press it"
+    },
+    {
+     "t": "li",
+     "html": "connect power supply 9V to power Arduino"
+    },
+    {
+     "t": "li",
+     "html": "make on/off switch controls the power output from the power supply"
+    },
+    {
+     "t": "p",
+     "html": "When you press the button, if the answer is correct, the green LED lights up, and if it is wrong, the buzzer rings"
+    },
+    {
+     "t": "h",
+     "text": "Tools & Components"
+    },
+    {
+     "t": "p",
+     "html": "We bring the following electrical components"
+    },
+    {
+     "t": "li",
+     "html": "1 Arduino UNO"
+    },
+    {
+     "t": "li",
+     "html": "1 LCD 1602"
+    },
+    {
+     "t": "li",
+     "html": "IR sensor"
+    },
+    {
+     "t": "li",
+     "html": "1 Bread Board (Mini-Size)"
+    },
+    {
+     "t": "li",
+     "html": "1 green Led &amp; 1 Resistor 330 Ohm"
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires (Male - Male)"
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires (Male - Female)"
+    },
+    {
+     "t": "li",
+     "html": "2 Push button"
+    },
+    {
+     "t": "li",
+     "html": "1 Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "1 DC Power Adapter 9V"
+    },
+    {
+     "t": "li",
+     "html": "1 Arduino UNO Cable"
+    },
+    {
+     "t": "li",
+     "html": "on/off switch"
+    },
+    {
+     "t": "li",
+     "html": "DC Jack to terminal block converter"
+    },
+    {
+     "t": "li",
+     "html": "screwdriver"
+    },
+    {
+     "t": "h",
+     "text": "circuit assembly"
+    },
+    {
+     "t": "p",
+     "html": "assemble the electrical circuit as we did in the program"
+    },
+    {
+     "t": "li",
+     "html": "first,I connected the Arduino with bread board"
+    },
+    {
+     "t": "li",
+     "html": "After that, connect the LED with the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Then I connected the buzzer to the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "then, I connected the LCD wires to the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "I connected a button to enter an electrical signal on the Arduino when pressed"
+    },
+    {
+     "t": "li",
+     "html": "I connected the IR sensor to the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "in the end, DC Jack to terminal block converter connect with Arduino via on/off switch"
+    },
+    {
+     "t": "p",
+     "html": "I used Bread Board to make connection easier and reduce wires"
+    },
+    {
+     "t": "h",
+     "text": "power source"
+    },
+    {
+     "t": "p",
+     "html": "At first, I was going to use the battery in the project, but I encountered some shortcomings in employing it, such as"
+    },
+    {
+     "t": "li",
+     "html": "Low voltage coming out of it and its inability to operate the circuit"
+    },
+    {
+     "t": "li",
+     "html": "If the battery is used, there will be no button to start and stop the game"
+    },
+    {
+     "t": "li",
+     "html": "Increase the size of the game design to contain the battery"
+    },
+    {
+     "t": "p",
+     "html": "After all these things and taking the opinion of instructor menna , I designed the game based on the adapter as power source"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.arduino.cc/en/software\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino IDE</a>"
+    },
+    {
+     "t": "p",
+     "html": "At the stage of writing the code, I used the Arduino program and followed the following steps to write the code correctly and in order of priority of commands"
+    },
+    {
+     "t": "li",
+     "html": "First, write the screen code to print the arithmetic problem and the countdown"
+    },
+    {
+     "t": "li",
+     "html": "Then I inserted a button to press to answer"
+    },
+    {
+     "t": "li",
+     "html": "Then I added the LED and Buzzer code as a reaction to the entered answer"
+    },
+    {
+     "t": "li",
+     "html": "In the end, I used the IR sensor to control the operation of the device when the user approaches it"
+    },
+    {
+     "t": "h",
+     "text": "1. Define constants and libraries"
+    },
+    {
+     "t": "p",
+     "html": "Before you start writing the code, you must define the variables used within the code in arithmetic operations and libraries such as :"
+    },
+    {
+     "t": "li",
+     "html": "Screen definition library"
+    },
+    {
+     "t": "li",
+     "html": "Define questions and their answers"
+    },
+    {
+     "t": "li",
+     "html": "Define (score , i , input) variables"
+    },
+    {
+     "t": "li",
+     "html": "Define two push buttons pins 3,4"
+    },
+    {
+     "t": "li",
+     "html": "Define Buzzer, led , IR sensor pins 9,8,2"
+    },
+    {
+     "t": "li",
+     "html": "Define timer variables"
+    },
+    {
+     "t": "h",
+     "text": "2. Define the input and output of the code"
+    },
+    {
+     "t": "p",
+     "html": "The use of electrical components inside the code must first define whether they are inputs or outputs"
+    },
+    {
+     "t": "li",
+     "html": "Defining number 3 as input for (False) push button signal"
+    },
+    {
+     "t": "li",
+     "html": "Defining number 4 as input for (True) push button signal"
+    },
+    {
+     "t": "li",
+     "html": "Defining number 8 in Arduino as an output for the LED"
+    },
+    {
+     "t": "li",
+     "html": "Defining number 9 in Arduino as an output for the bazaar"
+    },
+    {
+     "t": "li",
+     "html": "Define sensor as input pin 2"
+    },
+    {
+     "t": "li",
+     "html": "start with (display Question) function"
+    },
+    {
+     "t": "h",
+     "text": "3. (Display Question & Timer) functions"
+    },
+    {
+     "t": "li",
+     "html": "display Question"
+    },
+    {
+     "t": "p",
+     "html": "In this function, the screen is cleared of previous questions and the next question is displayed"
+    },
+    {
+     "t": "li",
+     "html": "Timer"
+    },
+    {
+     "t": "p",
+     "html": "This function prints a time word in the second line of the LCD with a countdown timer"
+    },
+    {
+     "t": "p",
+     "html": "When the counter reaches zero, it sets the input variable equal 3 and go to (validateAnswer) function"
+    },
+    {
+     "t": "h",
+     "text": "4. Loop function"
+    },
+    {
+     "t": "li",
+     "html": "This function starts when the sensor is sensed and gives an Arduino signal that lights up the screen &amp; The counter starts"
+    },
+    {
+     "t": "li",
+     "html": "If the user presses the (True) button, the variable (input) will be the value 1 and start (validateAnswer) function"
+    },
+    {
+     "t": "li",
+     "html": "If the user presses the (False) button, the variable (input) will be the value 0 and start (validateAnswer) function"
+    },
+    {
+     "t": "h",
+     "text": "5. (validateAnswer) function"
+    },
+    {
+     "t": "p",
+     "html": "This function compares the answer entered by the user with the answer previously recorded."
+    },
+    {
+     "t": "li",
+     "html": "If the answer is correct, the word “Correct” appears on the LCD and the LED lights up for a second and turns off and the score increases by one and then moves to the (Display Question) function to show the next question"
+    },
+    {
+     "t": "li",
+     "html": "If the answer is wrong, the buzzer rings more than once within a second and the word “Wrong” appears on the LCD and the player’s score appears"
+    },
+    {
+     "t": "li",
+     "html": "If the time 's up and the user has not finished answering all the questions, \"Time 's up\" sentence appears with a buzzer sound and the user's score appears"
+    },
+    {
+     "t": "h",
+     "text": "Upload and test the code"
+    },
+    {
+     "t": "h",
+     "text": "Time 's up"
+    },
+    {
+     "t": "h",
+     "text": "Function"
+    },
+    {
+     "t": "h",
+     "text": "Level Complete"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "integrate the project 's parts"
+    },
+    {
+     "t": "h",
+     "text": "Final showcase"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eslam-salah-math-quiz-game/04.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "h",
+     "text": "Time 's up"
+    },
+    {
+     "t": "h",
+     "text": "Function"
+    },
+    {
+     "t": "h",
+     "text": "Level Complete"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Code writing stage"
+    },
+    {
+     "t": "p",
+     "html": "Writing the code was the most difficult task for me in the project, because I did not have previous experience, and the project is based on more information than what I obtained with the diploma, and that was the reason for choosing this project to learn more about writing code."
+    },
+    {
+     "t": "p",
+     "html": "I tried to write the code in my own way, but I encountered many problems such as:"
+    },
+    {
+     "t": "li",
+     "html": "Not knowing how to stop the repeating Loop when displaying the math problem"
+    },
+    {
+     "t": "li",
+     "html": "The method of making the Arduino receive the answer from the user during the continuous countdown"
+    },
+    {
+     "t": "h",
+     "text": "Ayah Abdeen"
+    },
+    {
+     "t": "li",
+     "html": "One of my great team in diploma and I had good luck having her in my team"
+    },
+    {
+     "t": "li",
+     "html": "She had an excellent background in writing code and she is in advanced stages of programming and she is great in her field"
+    },
+    {
+     "t": "p",
+     "html": "She offered to help and was able to solve many of the previous problems and helped me organize and rewrite the code professionally, she is really awesome"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Multitasking"
+    },
+    {
+     "t": "p",
+     "html": "While writing the code, I needed to have a specific time to answer in the form of a countdown timer that appears on the LCD"
+    },
+    {
+     "t": "p",
+     "html": "While writing the code, I needed to have a specific time to answer in the form of a countdown timer that appears on the screen. At first, I used the for() function with delay , but some problems appeared."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino does not read any signal from the push buttons or IR sensor"
+    },
+    {
+     "t": "p",
+     "html": "The reason for this was that when it starts in the for() function, it does not do any other action until it is finished"
+    },
+    {
+     "t": "p",
+     "html": "I looked for ways to make the Arduino perform more than one action at the same time and found two ways ( metro , millis() )"
+    },
+    {
+     "t": "p",
+     "html": "I asked instructor Menna about her opinion on the problem and he suggested using millis() function"
+    },
+    {
+     "t": "p",
+     "html": "In the end, using the function solved the problem, and I was able to display a counter, and at the same time, the Arduino received the answer from the user"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eslam-salah-math-quiz-game/05.webp",
+     "w": 800,
+     "h": 447
+    },
+    {
+     "t": "h",
+     "text": "the wrong way"
+    },
+    {
+     "t": "h",
+     "text": "the right way"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "advanced features"
+    },
+    {
+     "t": "li",
+     "html": "That there are two levels of difficulty, one easy and the other difficult, the difficulty lies in a shorter period of time for each question in the game"
+    },
+    {
+     "t": "li",
+     "html": "That there is a motivational prize that the user gets when the level is completed, such as a musical tones performed by the buzzer for completing all the questions correctly"
+    },
+    {
+     "t": "li",
+     "html": "The game creates questions at random without being pre-recorded, so that each session differs from the one before it in the order and diversity of questions"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "3D Design [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Project Parts [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Project Code [ino]"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting [rd]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    }
+   ]
+  }
+ ]
+}

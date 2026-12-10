@@ -1,0 +1,384 @@
+{
+ "slug": "kholoud-nageh-arachne",
+ "name": "Kholoud Nageh",
+ "project": "Arachne",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Art & Kinetic Sculpture",
+ "type": "Kinetic Art & Installation",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-kholoudnageh/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-kholoudnageh",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-kholoudnageh/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-kholoudnageh/week-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-kholoudnageh/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-kholoudnageh/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/kholoud-nageh-arachne/cover.jpg",
+  "w": 1000,
+  "h": 620
+ },
+ "videos": [],
+ "words": 993,
+ "thin": false,
+ "excerpt": "I was inspired by the Greek mythology of Arachne, I really wanted to merge between too many things, but there was real limited time, and growing up, is realizing that You can't always get what you…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was inspired by the Greek mythology of Arachne, I really wanted to merge between too many things, but there was real limited time, and growing up, is realizing that You can't always get what you want, so anyways I made an obstacle avoiding car. and this photo of it the very first time it all came together."
+    },
+    {
+     "t": "p",
+     "html": "p.s. that's not her final look"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was attempting to use Blender as a sculpting software beside using Fusion 360, but It was really challenging mixing between the very hard geometric shapes i get out of fusion with the organic nature of sculpture I wanted, so it took me sooooo much time to finally do all of the design in Fusion, I still hate how it turned out tho."
+    },
+    {
+     "t": "p",
+     "html": "+ It was the most time consuming operation of any phase in the project."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-nageh-arachne/01.webp",
+     "w": 512,
+     "h": 340
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "to sketch my desgin"
+    },
+    {
+     "t": "h",
+     "text": "Design process"
+    },
+    {
+     "t": "p",
+     "html": "1.In fusion I started by inserting canvas to start draw on as a reference ."
+    },
+    {
+     "t": "p",
+     "html": "2..then i defined every part of it with it's dimensions."
+    },
+    {
+     "t": "p",
+     "html": "3. and finally extruded parts to get a good look on how it will appear IRL, and i continued this in every component till i got my final look"
+    },
+    {
+     "t": "p",
+     "html": "the very startof desgin process."
+    },
+    {
+     "t": "p",
+     "html": "the final desgin process."
+    },
+    {
+     "t": "h",
+     "text": "save dxf for laser cutting extension"
+    },
+    {
+     "t": "p",
+     "html": "to export every face to laser cut it"
+    },
+    {
+     "t": "h",
+     "text": "AlMalky ML149 laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "for fabricating 2d parts"
+    },
+    {
+     "t": "h",
+     "text": "laser work"
+    },
+    {
+     "t": "p",
+     "html": "to prepare DXF. file to be cut using laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "and my settings for cut power was 65| speed 30"
+    },
+    {
+     "t": "h",
+     "text": "3mm plywood"
+    },
+    {
+     "t": "p",
+     "html": "to fabricate on"
+    },
+    {
+     "t": "h",
+     "text": "fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "while saving body as mesh you can choose to take it to 3D print utility so that it opens in Cura"
+    },
+    {
+     "t": "h",
+     "text": "MK2 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "for fabricating 3d parts"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker cura"
+    },
+    {
+     "t": "p",
+     "html": "to prepare STL. file to be 3D printed."
+    },
+    {
+     "t": "p",
+     "html": "my printing settings was 0.3 mm layer height with 10% infill"
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-nageh-arachne/02.webp",
+     "w": 800,
+     "h": 425
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "circuit parts"
+    },
+    {
+     "t": "h",
+     "text": "Input parts"
+    },
+    {
+     "t": "li",
+     "html": "ultrasonic sensor to measure an object's distance and velocity."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-nageh-arachne/03.webp",
+     "w": 474,
+     "h": 303
+    },
+    {
+     "t": "p",
+     "html": "2. On\\Off switch to open or close an electrical circuit in a stable manner"
+    },
+    {
+     "t": "h",
+     "text": "Inputs\\ outputs all integrated together in the final circuit."
+    },
+    {
+     "t": "p",
+     "html": "That was my final circuit look using the LM317 dc- dc liner convertor to save Arduino nano from the 8 voltage battery power, what helped a lot with wiring, as it kinda was the one of the easiset parts that I've done the curcit before."
+    },
+    {
+     "t": "h",
+     "text": "output parts"
+    },
+    {
+     "t": "li",
+     "html": "Dc geared motor to move or rotate the wheels at a required RPM slower than the motor."
+    },
+    {
+     "t": "p",
+     "html": "2.servo motor to simulate legs motion"
+    },
+    {
+     "t": "h",
+     "text": "LM317 dc- dc liner convertor"
+    },
+    {
+     "t": "p",
+     "html": "I used a 8v battery as a power source and a stepdown to make it a fit for my circuit- thanks to Abdalrahman-, as i used an Arduino nano so i only could use 5volts, but i needed 8 volts battery for the DC motors."
+    },
+    {
+     "t": "h",
+     "text": "8 voltage rechargeable lithium battery"
+    },
+    {
+     "t": "p",
+     "html": "I had only one problem with it as it kept stopped giving voltage as it left on its own, so i had to give it voltage by using 9 voltage adaptor."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I started with minimum feature as it only be moving and avoiding any obstacles using ultrasonic sensor, but again it's not the very final look as it will be have a feature of an RC car using Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "but the process actually wasn't that hard as I used my last few weeks codes."
+    },
+    {
+     "t": "p",
+     "html": "This code though had a very huge problem and it caused the sensor read delays as I included servo delays within the void loop so I looked up how to combine two loops without it interrupting each other and i found this article :"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/how-to-run-two-void-loop-in-one-arduino-code/697369/5\" rel=\"nofollow ugc noopener\" target=\"_blank\">how-to-run-two-void-loop-in-one-arduino.</a>"
+    },
+    {
+     "t": "h",
+     "text": "And this was my final code."
+    },
+    {
+     "t": "li",
+     "html": "start by including libraries that you need for coding in my case it was the servo motor, so I include it in the first line then i defined its place on Arduino in the third line, all my other integers for motors and the time and distance for ultrasonic sensor."
+    },
+    {
+     "t": "p",
+     "html": "2. I set up every pin and got servos to start from 0"
+    },
+    {
+     "t": "p",
+     "html": "3. defined my two loops one for the sevvos that will keep it moving and the other for sensors that will move motors."
+    },
+    {
+     "t": "p",
+     "html": "4. here comes the if condition that will control the wheels to move in other direction to avoid obstacle"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Mounting components already in fusion make it way easier and gave a real final outcome, thanks to <a href=\"https://grabcad.com/library?page=1&amp;per_page=48&amp;time=all_time&amp;sort=recent&amp;query=metal%20caster%20wheel\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> i got most of my components."
+    },
+    {
+     "t": "p",
+     "html": "the first test of the minimum feature"
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-nageh-arachne/04.webp",
+     "w": 672,
+     "h": 436
+    },
+    {
+     "t": "p",
+     "html": "the first time it all started getting togerher"
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-nageh-arachne/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "h",
+     "text": "Demo video"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yup, so many times, it was a very long and exhausting journey, one of really good feedbacks was my peer telling me that the delay in motion is clearly due to the order of my code."
+    },
+    {
+     "t": "p",
+     "html": "+ there was may changes that kept happening, in the design process mainly, I got so many help getting it all together especially by learning more and about mounting every component right from my instructors and peers."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I got stuck so many times, the one time with coding me and my peer figured out the problem but didn't know how to actually fixing it, so thanks to open source community I found a very useful article about integrating void loops together."
+    },
+    {
+     "t": "p",
+     "html": "+ in the process of wiring all the things up, If it weren't for Abdelrahman i properly would've been burnt the Arduino, as he was the one telling me about the LM317 dc- dc liner convertor."
+    },
+    {
+     "t": "p",
+     "html": "+ I've done sooooo many mistakes, starting with the balance of the car and the amount of components on it, as it's really to much for it, pulse I was aiming for something really artistic in the first place, which was not the very right thing to do while dealing with all of this new components, that's why I'm aiming for making a less artistic, more functioning encloser."
+    },
+    {
+     "t": "p",
+     "html": "+ I knew too late that the battery is kind of weak for my project it always functions better using DC directly."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "change the encloser entirely, hoping that it all function more better."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "the code .ino"
+    },
+    {
+     "t": "p",
+     "html": "Design in fusion 360 . f3d"
+    },
+    {
+     "t": "p",
+     "html": "the 3D printed joint. STL"
+    },
+    {
+     "t": "p",
+     "html": "the laser cut parts .DXF"
+    },
+    {
+     "t": "p",
+     "html": "tinker cad circuit"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at khlood.nagh00@gmail.com"
+    }
+   ]
+  }
+ ]
+}

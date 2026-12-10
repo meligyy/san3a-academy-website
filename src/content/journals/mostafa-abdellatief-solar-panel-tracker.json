@@ -1,0 +1,850 @@
+{
+ "slug": "mostafa-abdellatief-solar-panel-tracker",
+ "name": "Mostafa Abdellatief",
+ "project": "Solar Panel Tracker",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Energy & Environment",
+ "type": "Solar Tracker",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/home"
+  },
+  {
+   "title": "Week 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-1-journal"
+  },
+  {
+   "title": "Week 2- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mostafa-abdellatief-solar-panel-tracker/cover.jpg",
+  "w": 792,
+  "h": 1199
+ },
+ "videos": [],
+ "words": 1368,
+ "thin": false,
+ "excerpt": "To use the most amount of light from the sun for the solar plate system.. because it was my graduation project as a fixed solar panel and i won't to modify this modification to increase the…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To use the most amount of light from the sun for the solar plate system.. because it was my graduation project as a fixed solar panel and i won't to modify this modification to increase the effeciency but i couldn't because of the time and stresses"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/T1L_EjuFav4\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/T1L_EjuFav4</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/_6QIutZfsFs\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/_6QIutZfsFs</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/01.webp",
+     "w": 800,
+     "h": 104
+    },
+    {
+     "t": "p",
+     "html": "Simply it's a tracing system for the sun position.. it will follow the light from east to west ..buy using a servo motor controlled by Arduino and take a signal from a light sensor"
+    },
+    {
+     "t": "p",
+     "html": "cura for 3d printing slicing and 3D printer to print"
+    },
+    {
+     "t": "p",
+     "html": "RD for laser cutting to cut the wood"
+    },
+    {
+     "t": "p",
+     "html": "arduino for control programming"
+    },
+    {
+     "t": "h",
+     "text": "Design Process"
+    },
+    {
+     "t": "p",
+     "html": "Firstly, I started to draw sketches of 6 sides of the design, so I started my design process by, by using the dimensions of the card board which i did in the previous step , I started with the base enclosure"
+    },
+    {
+     "t": "p",
+     "html": "In this sketch I was drawing by following the following methodology:"
+    },
+    {
+     "t": "p",
+     "html": "Drawing: using the following commands:"
+    },
+    {
+     "t": "li",
+     "html": "Line (L)"
+    },
+    {
+     "t": "li",
+     "html": "Rectangle (R)"
+    },
+    {
+     "t": "li",
+     "html": "Mirror"
+    },
+    {
+     "t": "li",
+     "html": "Circle"
+    },
+    {
+     "t": "p",
+     "html": "Modification: using the following commands:"
+    },
+    {
+     "t": "li",
+     "html": "fillet"
+    },
+    {
+     "t": "li",
+     "html": "Trim"
+    },
+    {
+     "t": "p",
+     "html": "Fully defining: using the following tools"
+    },
+    {
+     "t": "li",
+     "html": "Dimensions"
+    },
+    {
+     "t": "li",
+     "html": "Constraints"
+    },
+    {
+     "t": "p",
+     "html": "here i sketched the base part which the horizontal servo stand on it by 4 spacers"
+    },
+    {
+     "t": "p",
+     "html": "this the side part for the electronics enclosure and of course the T slots up and down"
+    },
+    {
+     "t": "p",
+     "html": "i sketched here the front side for the base i sketched a place for the LCD/ place for powering Arduino with the 2 sockets"
+    },
+    {
+     "t": "li",
+     "html": "circular socket for the adaptor r= 6"
+    },
+    {
+     "t": "li",
+     "html": "on /off switch 14*20"
+    },
+    {
+     "t": "p",
+     "html": "here i sketched the horizontal plate which the servo move to have a horizontal rotation"
+    },
+    {
+     "t": "p",
+     "html": "i sketched here the place which i can mount the horizontal servo"
+    },
+    {
+     "t": "p",
+     "html": "here i sketched the side bracket for the vertical servo motor"
+    },
+    {
+     "t": "p",
+     "html": "i sketched here the bracked which mounted under the plate carries the solar panel"
+    },
+    {
+     "t": "p",
+     "html": "here i sketched the plate carried the solar panel considering 2 slots for the 2 brackets under it and the small plate up to divide the 4 LDR sensors..its an important part which make each sensor detect one direction"
+    },
+    {
+     "t": "p",
+     "html": "by using joints and could make a good assembly for the all parts to make my project"
+    },
+    {
+     "t": "p",
+     "html": "and this the fusion file"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/13xI0j9w9y8FnZBeqxFUJUgO7dOwVA1Vb/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/13xI0j9w9y8FnZBeqxFUJUgO7dOwVA1Vb/view?usp=share_link</a>"
+    },
+    {
+     "t": "p",
+     "html": "and this is the DXf file as ai file"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1MRGXAejyRTWi-2PRSyE23wqRPQfGYXwr?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/drive/folders/1MRGXAejyRTWi-2PRSyE23wqRPQfGYXwr?usp=share_link</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/02.webp",
+     "w": 800,
+     "h": 697
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I started to build my circuit on Tinker CAD which is composed of"
+    },
+    {
+     "t": "p",
+     "html": "Brain:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO."
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "4 LDR Sensors"
+    },
+    {
+     "t": "p",
+     "html": "Action Components:"
+    },
+    {
+     "t": "li",
+     "html": "2 Servo Motors."
+    },
+    {
+     "t": "li",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "Power Management:"
+    },
+    {
+     "t": "li",
+     "html": "5v Adaptor is suitable for the 2 servos and the 4 LDR sensors"
+    },
+    {
+     "t": "p",
+     "html": "Connections:"
+    },
+    {
+     "t": "li",
+     "html": "The horizontal Servo goes to Pin 7."
+    },
+    {
+     "t": "li",
+     "html": "The vertical Servo goes to Pin 8."
+    },
+    {
+     "t": "li",
+     "html": "TR goes to Pin A0"
+    },
+    {
+     "t": "li",
+     "html": "TL goes to Pin A1"
+    },
+    {
+     "t": "li",
+     "html": "BR goes to Pin A2"
+    },
+    {
+     "t": "li",
+     "html": "BL goes to Pin A3"
+    },
+    {
+     "t": "li",
+     "html": "Common Negative (from the Breadboard) can go to any of the GND (Ground) pins."
+    },
+    {
+     "t": "li",
+     "html": "Common Positive (from the Breadboard) can go to the 5V pin."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/f8J2gxA6PLf-neat-waasa/editel?sharecode=z_wqrbv8zHAwvDBlscaovoPgceAuwEf-OaKiQuFAV_4\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.tinkercad.com/things/f8J2gxA6PLf-neat-waasa/editel?sharecode=z_wqrbv8zHAwvDBlscaovoPgceAuwEf-OaKiQuFAV_4</a>"
+    },
+    {
+     "t": "p",
+     "html": "i have 3 components need power in my project"
+    },
+    {
+     "t": "p",
+     "html": "1- arduino needs 5 volt and from its 5V pin"
+    },
+    {
+     "t": "p",
+     "html": "2- servomotors need 5 volt"
+    },
+    {
+     "t": "p",
+     "html": "3- LDR sensors need 5 volt"
+    },
+    {
+     "t": "p",
+     "html": "I used a 5 volt adaptor and it was fine with servo motors and the LDR sensors"
+    },
+    {
+     "t": "p",
+     "html": "the servo motor works on 5 volts from the data sheet and the LDR sensors too"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "first, I started by defining the variables and including the libraries of the servos, then I started writing the code for the intensity of the lighting, and finally, I wrote the servo movement code according to the average of LDRs values as shown in the embedded code"
+    },
+    {
+     "t": "li",
+     "html": "the 2 servos stay at 45 degrees in the beginning and calculate the average of top/bottom /left /right LDRS"
+    },
+    {
+     "t": "li",
+     "html": "and if the difference between average top/left is more than the tolerance of the vertical servo motor then move one degree more until it will be equal the Limit high of the motor (160)"
+    },
+    {
+     "t": "li",
+     "html": "or if difference between average top/left is less than the tolerancethen move one degree back in the negative direction"
+    },
+    {
+     "t": "p",
+     "html": "and the same sequence with the horizontal servo motor"
+    },
+    {
+     "t": "p",
+     "html": "we will calculate the average of"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt; to call the library for the servos"
+    },
+    {
+     "t": "p",
+     "html": "#define TOLERANCE 10"
+    },
+    {
+     "t": "p",
+     "html": "#define STEP_DELAY 7"
+    },
+    {
+     "t": "p",
+     "html": "Servo servohori;"
+    },
+    {
+     "t": "p",
+     "html": "int servoh = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int servohLimitHigh = 160;"
+    },
+    {
+     "t": "p",
+     "html": "int servohLimitLow = 20;"
+    },
+    {
+     "t": "p",
+     "html": "defining the variables"
+    },
+    {
+     "t": "p",
+     "html": "Servo servoverti;"
+    },
+    {
+     "t": "p",
+     "html": "int servov = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int servovLimitHigh = 160;"
+    },
+    {
+     "t": "p",
+     "html": "int servovLimitLow = 20;"
+    },
+    {
+     "t": "p",
+     "html": "//Assigning LDRs"
+    },
+    {
+     "t": "p",
+     "html": "int ldrtopl = A0;"
+    },
+    {
+     "t": "p",
+     "html": "int ldrtopr = A3;"
+    },
+    {
+     "t": "p",
+     "html": "int ldrbotl = A1;"
+    },
+    {
+     "t": "p",
+     "html": "int ldrbotr = A2;"
+    },
+    {
+     "t": "p",
+     "html": "void setup ()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.attach(8);"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(45);"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.attach(7);"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(45);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohori.read();"
+    },
+    {
+     "t": "p",
+     "html": "servov = servoverti.read();"
+    },
+    {
+     "t": "p",
+     "html": "//capturing analog values of each LDR"
+    },
+    {
+     "t": "p",
+     "html": "int topl = analogRead(ldrtopl);"
+    },
+    {
+     "t": "p",
+     "html": "int topr = analogRead(ldrtopr);"
+    },
+    {
+     "t": "p",
+     "html": "int botl = analogRead(ldrbotl);"
+    },
+    {
+     "t": "p",
+     "html": "int botr = analogRead(ldrbotr);"
+    },
+    {
+     "t": "p",
+     "html": "calculating average"
+    },
+    {
+     "t": "p",
+     "html": "int avgtop = (topl + topr) / 2; //average of top LDRs"
+    },
+    {
+     "t": "p",
+     "html": "int avgbot = (botl + botr) / 2; //average of bottom LDRs"
+    },
+    {
+     "t": "p",
+     "html": "int avgleft = (topl + botl) / 2; //average of left LDRs"
+    },
+    {
+     "t": "p",
+     "html": "int avgright = (topr + botr) / 2; //average of right LDRs"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(avgtop);"
+    },
+    {
+     "t": "p",
+     "html": "comparing the tolernace of the servo by the average between top and botton"
+    },
+    {
+     "t": "p",
+     "html": "if (TOLERANCE &lt; avgbot - avgtop)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov + 1);"
+    },
+    {
+     "t": "p",
+     "html": "if (servov &gt; servovLimitHigh)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servov = servovLimitHigh;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(STEP_DELAY);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (TOLERANCE &lt; avgtop - avgbot)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov - 1);"
+    },
+    {
+     "t": "p",
+     "html": "if (servov &lt; servovLimitLow)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servov = servovLimitLow;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(STEP_DELAY);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoverti.write(servov);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (avgleft - avgright &gt; TOLERANCE)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh + 1);"
+    },
+    {
+     "t": "p",
+     "html": "if (servoh &gt; servohLimitHigh)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohLimitHigh;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(STEP_DELAY);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (avgright - avgleft &gt; TOLERANCE)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh - 1);"
+    },
+    {
+     "t": "p",
+     "html": "if (servoh &lt; servohLimitLow)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servoh = servohLimitLow;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(STEP_DELAY);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "servohori.write(servoh);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(STEP_DELAY);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "With t slot I put the bolt and nut to fix the side part of the electronics enclosure part"
+    },
+    {
+     "t": "p",
+     "html": "Here i put the base plate to build all components on it by using the slots ( T slot/ x slots"
+    },
+    {
+     "t": "p",
+     "html": "Here i used the driller to open 2 holes for fixing the Arduino on the base plate"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the front side with t slots also on the base"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "the opposit bracket for the vertical servo motor should move also the same rotation so i put bolt M3 with self locking nut to avoid disassembly and allow rotation"
+    },
+    {
+     "t": "p",
+     "html": "I used nuts for the M3 spacers to mount it on the top plate of the electronics enclosure part"
+    },
+    {
+     "t": "p",
+     "html": "and M3 bolt to fix the horizontal servo"
+    },
+    {
+     "t": "p",
+     "html": "i used blot M3 to fix the virtical servo motor with the bracket"
+    },
+    {
+     "t": "p",
+     "html": "in the final step i checked every thing goes well the sevrvo motors moving horizontal and vertical accordoing to the average of the LDR light sensing"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Here i used the driller to open a hole for wires to make the rotational movement simply without touching that amount of wires"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "actually i wanted this solar system to power at least the Arduino but unfortunately Esraa ( instructor ) has explained to me ( the power comes from the panel is too small .. i need at least 10 panels to get 10 watt ( 5 v /2A)"
+    },
+    {
+     "t": "p",
+     "html": "i used just led to detect if there is apower comes from the solar panel or not"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "when this bracked moves up and down by the force of the other bracket of servo motor . the bolt rotate also and get disassembled always"
+    },
+    {
+     "t": "p",
+     "html": "i asked Amany ( instructor ) she suggested to me to use self locking nut better than normal nut it alow the bolt to rotate and nut stay fixed and just rotate with the bolt"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/06.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "i fabricated 2 times on the laser cutting machine because in the first time the dimensions of each part wasn't fit to assembly"
+    },
+    {
+     "t": "p",
+     "html": "it would be that all dimensions must be carefully checked and made sure that they fit together by simulating their assembly on Fusion360 and also taking into account the wires and electronics passage holes before cutting them on the laser cutting machine."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i will put more panels to power the arduino and charge battery to use it for more applications like mobile or fan"
+    },
+    {
+     "t": "p",
+     "html": "LCD to shows the intensity of the light along the day"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1aEpfqrtiPygK0HapnIC4UuUWsrMphaL3?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/drive/folders/1aEpfqrtiPygK0HapnIC4UuUWsrMphaL3?usp=share_link</a>"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [mostafaabdellatief9@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

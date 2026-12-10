@@ -1,0 +1,375 @@
+{
+ "slug": "youssef-abdelmaksoud-automated-kitchen-tool",
+ "name": "Youssef Abdelmaksoud",
+ "project": "Automated Kitchen Tool",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Kitchen & Food",
+ "type": "Kitchen Gadget",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/final-project-proposal",
+ "site": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/home"
+  },
+  {
+   "title": "Weekly Journals",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/Week1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/week2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/week3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/week5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/week6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-youssefabdelmaksoud/Weeks/week7"
+  }
+ ],
+ "cover": {
+  "src": "/journals/youssef-abdelmaksoud-automated-kitchen-tool/cover.jpg",
+  "w": 1000,
+  "h": 1283
+ },
+ "videos": [],
+ "words": 731,
+ "thin": false,
+ "excerpt": "If you're someone who enjoys cooking, or who is a professional chef (just like me), you won't be able to imagine preparing meals using only traditional cookware and tools.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If you're someone who enjoys cooking, or who is a professional chef (just like me), you won't be able to imagine preparing meals using only traditional cookware and tools."
+    },
+    {
+     "t": "p",
+     "html": "Today's kitchens are full of automated modern machines. Research laboratories are similar in so many ways to kitchens, with essential tools like fridges, microwaves, and stoves being crucial in various fields, such as Biology. While kitchens have benefited greatly from technological advancements, featuring smart and accessible equipment, many lab tools remain outdated."
+    },
+    {
+     "t": "p",
+     "html": "Laboratories are basically kitchens, with longer product life cycles! Source: <a href=\"https://twitter.com/sketchscience/status/1705314629675610114/photo/1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Sketching Sciecne</a>"
+    },
+    {
+     "t": "p",
+     "html": "As a molecular biologist by training, I have a particular interest in laboratory automation. Dealing extensively with pipettes, I found the lack of automation frustrating, to the extent that I have a laptop sticker proclaiming my aversion to pipettes. More importantly, I wrote the grant application and <a href=\"https://opentrons.com/customer-stories/opentrons-supports-first-all-egyptian-igem-team/\" rel=\"nofollow ugc noopener\" target=\"_blank\">won a state-of-the-art liquid-handling robot</a> for my university back in 2019."
+    },
+    {
+     "t": "p",
+     "html": "OT-2 pipetting robot, the one we won in 2019\nSource: <a href=\"https://opentrons.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Opentrons</a>"
+    },
+    {
+     "t": "p",
+     "html": "My passion for this topic led me to consider contributing to lab automation, either purely for streamlining laboratory tasks or as an educational tool."
+    },
+    {
+     "t": "p",
+     "html": "Originally, I planned to develop a liquid-handling robot. However, as pipetting is just an example of gaps in laboratory automation, and considering time constraints and resource availability for my diploma project, I opted for what I assume to be a less demanding endeavor: a Smart DIY Spectrophotometer."
+    },
+    {
+     "t": "h",
+     "text": "2- Describe the project idea and general features. How would it work?"
+    },
+    {
+     "t": "p",
+     "html": "Spectrophotometers are typically bulky, require power connections, and come with a hefty price tag. My idea is to create an affordable and portable smart spectrophotometer that allows for determining the quantity of a known chemical substance."
+    },
+    {
+     "t": "p",
+     "html": "The goal is to create a compact, smart modular spectrophotometer that matches the accuracy of commercial counterparts. Not only should it be portable and cost-effective, but it should also simplify the process for researchers. Unlike traditional devices with small screens requiring manual calculations, this smart spectrophotometer aims to automate calculations, enhancing user convenience based on insights gathered from discussions with a researcher friend."
+    },
+    {
+     "t": "p",
+     "html": "My plan is to work with modularity as a goal, allowing seamless addition of functionalities in the future and making it easy to repair. Additionally, it’ll be designed to integrate seamlessly with existing laboratory equipment, including widely used tools like the OT-2 robot, making it adaptable and compatible with various setups in biology research labs, and for educational purposes."
+    },
+    {
+     "t": "p",
+     "html": "Useful resources:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.instructables.com/A-simple-DIY-spectrophotometer/\" rel=\"nofollow ugc noopener\" target=\"_blank\">A Simple DIY Spectrophotometer</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.instructables.com/Shoe-Box-Spectrophotometer/https://www.instructables.com/Shoe-Box-Spectrophotometer/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Student Spectrophotometer</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://users.pfw.edu/grovet/Building%20and%20using%20spectrographs.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">Shoebox Spectrophotometer</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/md23w-fatmaelweshahy/final-project-journal\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://sites.google.com/san3atech.com/md23w-fatmaelweshahy/final-project-journal</a>"
+    },
+    {
+     "t": "li",
+     "html": "Lux sensor"
+    },
+    {
+     "t": "h",
+     "text": "3- Sketch your project: You may use pen and paper or a simple sketching tool like Microsoft Paint or Photoshop"
+    },
+    {
+     "t": "h",
+     "text": "Project Planning"
+    },
+    {
+     "t": "p",
+     "html": "Construction Parts"
+    },
+    {
+     "t": "p",
+     "html": "3D-printed modular chassis"
+    },
+    {
+     "t": "p",
+     "html": "Input"
+    },
+    {
+     "t": "p",
+     "html": "(Sensing, Tactile Input, and/or Graphical Input)"
+    },
+    {
+     "t": "li",
+     "html": "Measurement will start with a click of a button or closing the lid."
+    },
+    {
+     "t": "li",
+     "html": "User will be responsible for placing and removing the sample."
+    },
+    {
+     "t": "p",
+     "html": "Action"
+    },
+    {
+     "t": "p",
+     "html": "(Physical and/or Graphic)"
+    },
+    {
+     "t": "p",
+     "html": "Measuring light intensity using a photoresistor (LDR)"
+    },
+    {
+     "t": "p",
+     "html": "Brain"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Power Management"
+    },
+    {
+     "t": "p",
+     "html": "Battery"
+    },
+    {
+     "t": "p",
+     "html": "A work in progress!"
+    },
+    {
+     "t": "li",
+     "html": "Minimum Features: are the least amount of features that would demonstrate the coverage of all the technical modules and their complete integration"
+    },
+    {
+     "t": "li",
+     "html": "Complete Features: are the set of features that will complete your original project objective and vision"
+    },
+    {
+     "t": "li",
+     "html": "Nice-to-have Features: are the extra set of features that will make the project cooler, yet they need extra time, effort, and/or resources to finish"
+    },
+    {
+     "t": "p",
+     "html": "Minimum User Features"
+    },
+    {
+     "t": "li",
+     "html": "Ability to measure the difference in resistance between two samples.Sensing: LDRUser Input: change sample."
+    },
+    {
+     "t": "li",
+     "html": "Sensing: LDR"
+    },
+    {
+     "t": "li",
+     "html": "User Input: change sample."
+    },
+    {
+     "t": "p",
+     "html": "Complete User Features"
+    },
+    {
+     "t": "li",
+     "html": "Ability to measure resistance at different points in the light spectrumAction: Moter moving the light source/ Diffraction Grating. Sensing: LDR"
+    },
+    {
+     "t": "li",
+     "html": "Action: Moter moving the light source/ Diffraction Grating."
+    },
+    {
+     "t": "li",
+     "html": "Sensing: LDR"
+    },
+    {
+     "t": "p",
+     "html": "Nice-to-have User Features"
+    },
+    {
+     "t": "li",
+     "html": "Ability to provide reading at a certain wavelength.Action: move the Diffraction Grating to a certain wavelength.User Input: Wavelength value."
+    },
+    {
+     "t": "li",
+     "html": "Action: move the Diffraction Grating to a certain wavelength."
+    },
+    {
+     "t": "li",
+     "html": "User Input: Wavelength value."
+    },
+    {
+     "t": "p",
+     "html": "Task"
+    },
+    {
+     "t": "p",
+     "html": "Sub-Tasks"
+    },
+    {
+     "t": "p",
+     "html": "From:"
+    },
+    {
+     "t": "p",
+     "html": "To:"
+    },
+    {
+     "t": "p",
+     "html": "Project Research"
+    },
+    {
+     "t": "p",
+     "html": "Complete project search, and finalize the initial design"
+    },
+    {
+     "t": "p",
+     "html": "Testing"
+    },
+    {
+     "t": "p",
+     "html": "Test the idea with the sensor, Test variations of it, calibration, etc"
+    },
+    {
+     "t": "p",
+     "html": "Coding"
+    },
+    {
+     "t": "p",
+     "html": "Write the code, and test it with the full circuit"
+    },
+    {
+     "t": "p",
+     "html": "Designing"
+    },
+    {
+     "t": "p",
+     "html": "Design the chassis, and design the different compartments."
+    },
+    {
+     "t": "p",
+     "html": "Finalize the project"
+    },
+    {
+     "t": "p",
+     "html": "Assemble and test the final design, troubleshooting"
+    },
+    {
+     "t": "p",
+     "html": "Component/Material"
+    },
+    {
+     "t": "p",
+     "html": "Amount"
+    },
+    {
+     "t": "p",
+     "html": "Link"
+    },
+    {
+     "t": "p",
+     "html": "Battery"
+    },
+    {
+     "t": "p",
+     "html": "Button"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "1"
+    },
+    {
+     "t": "p",
+     "html": "Servo motor"
+    },
+    {
+     "t": "p",
+     "html": "1-2"
+    },
+    {
+     "t": "p",
+     "html": "3D printing filaments"
+    },
+    {
+     "t": "p",
+     "html": "Nuts and screws"
+    },
+    {
+     "t": "p",
+     "html": "LDR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "1-2"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "LCD Screen"
+    }
+   ]
+  }
+ ]
+}

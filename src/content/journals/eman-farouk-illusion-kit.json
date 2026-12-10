@@ -1,0 +1,637 @@
+{
+ "slug": "eman-farouk-illusion-kit",
+ "name": "Eman Farouk",
+ "project": "Illusion Kit",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Education & Kids",
+ "type": "STEM & Coding Kit",
+ "tech": "LED & Display",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-emanfarouk/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-emanfarouk",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-emanfarouk/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/eman-farouk-illusion-kit/cover.jpg",
+  "w": 960,
+  "h": 595
+ },
+ "videos": [
+  {
+   "yt": "fSy2JYkdn-c"
+  },
+  {
+   "yt": "HXuWQbF-n8s"
+  }
+ ],
+ "words": 1327,
+ "thin": false,
+ "excerpt": "Creating an educational kits that simplifying the scientific idea which will help the kids to get the knowledge, have fun and power their mindset.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "fSy2JYkdn-c"
+    },
+    {
+     "t": "p",
+     "html": "Creating an educational kits that simplifying the scientific idea which will help the kids to get the knowledge, have fun and power their mindset."
+    },
+    {
+     "t": "p",
+     "html": "I do care about this idea because I love science and I wanna give the kids the chance to see the Magic power of science"
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by receiving a gift that a Ferris wheel (laser cut)."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Design:"
+    },
+    {
+     "t": "li",
+     "html": "first I sketched the design on a paper to estimate the dimensions"
+    },
+    {
+     "t": "li",
+     "html": "choosing the design of the characters that is attached to the disc from <a href=\"https://www.thingiverse.com/thing:1822193\" rel=\"nofollow ugc noopener\" target=\"_blank\">thingiverse</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "start to design on fusion 360:"
+    },
+    {
+     "t": "p",
+     "html": "Start with the sides then the base then the top, then I start to design the coupler -that is attached to the motor - jointed to the disc."
+    },
+    {
+     "t": "li",
+     "html": "I started to design with 2D on fusion360 the front side 200x 100mm and adding t-slot and X-slot"
+    },
+    {
+     "t": "li",
+     "html": "I made copy from the front making new component \"paste new\""
+    },
+    {
+     "t": "li",
+     "html": "designing the side part 200x100mm and adding X-slot, T slot to fix the parts together"
+    },
+    {
+     "t": "li",
+     "html": "To create a T-slot:Draw a rectangle representing the slot. (5 X 2.4)Draw a smaller rectangle at middle of the first rectangle to create the T-shape.(8X3)using constrain tool to put the slot in its preferable positionExtrude the sketch to create the slot."
+    },
+    {
+     "t": "li",
+     "html": "Draw a rectangle representing the slot. (5 X 2.4)"
+    },
+    {
+     "t": "li",
+     "html": "Draw a smaller rectangle at middle of the first rectangle to create the T-shape.(8X3)"
+    },
+    {
+     "t": "li",
+     "html": "using constrain tool to put the slot in its preferable position"
+    },
+    {
+     "t": "li",
+     "html": "Extrude the sketch to create the slot."
+    },
+    {
+     "t": "li",
+     "html": "I made copy from the side by making new component \"paste new\""
+    },
+    {
+     "t": "li",
+     "html": "I sketched the bottom and the top parts to fit with the previous parts."
+    },
+    {
+     "t": "li",
+     "html": "I added the ports positions of the electronics components."
+    },
+    {
+     "t": "li",
+     "html": "I made all the sketches fully defined."
+    },
+    {
+     "t": "li",
+     "html": "extrude all the parts to give them thickness 3mm"
+    },
+    {
+     "t": "li",
+     "html": "Extruding:Once the sketch is ready, select \"Finish Sketch.\"Click on the \"Create\" dropdown menu and select \"Extrude.\" or from the tool bar select \"Extrude\".Select the parts that want to extrude by clicking on them.Enter the extrusion distance in the dialog box or use the drag handles to adjust the extrusion depth.(3mm)Click \"OK\" to apply the extrusion."
+    },
+    {
+     "t": "li",
+     "html": "Once the sketch is ready, select \"Finish Sketch.\""
+    },
+    {
+     "t": "li",
+     "html": "Click on the \"Create\" dropdown menu and select \"Extrude.\" or from the tool bar select \"Extrude\"."
+    },
+    {
+     "t": "li",
+     "html": "Select the parts that want to extrude by clicking on them."
+    },
+    {
+     "t": "li",
+     "html": "Enter the extrusion distance in the dialog box or use the drag handles to adjust the extrusion depth.(3mm)"
+    },
+    {
+     "t": "li",
+     "html": "Click \"OK\" to apply the extrusion."
+    },
+    {
+     "t": "li",
+     "html": "assembling all the parts to fit together and preview them"
+    },
+    {
+     "t": "li",
+     "html": "Select the sketch you want to export as a DXF."
+    },
+    {
+     "t": "li",
+     "html": "Press the right-click button and choose (save as DXF).(Chose the part that I wanna save, click create, save as dxf, then choose the file where I wanna save it, and repeat that step with each part to save the whole model)"
+    },
+    {
+     "t": "li",
+     "html": "After exporting my parts to dxf files, I moved to laserwork to prepare my files for printing."
+    },
+    {
+     "t": "li",
+     "html": "I adjust the speed and power of the machine to be ready for cutting."
+    },
+    {
+     "t": "p",
+     "html": "Sketching T-slot"
+    },
+    {
+     "t": "p",
+     "html": "Sketching the sides"
+    },
+    {
+     "t": "p",
+     "html": "to save file as f3d:"
+    },
+    {
+     "t": "p",
+     "html": "click file then export it will show a window to select the f3d format and the location in your pc of laptop"
+    },
+    {
+     "t": "p",
+     "html": "note: make sure to break any linked components before this step"
+    },
+    {
+     "t": "p",
+     "html": "as shown in the following pic. you also can find it in the following <a href=\"https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Unable-to-export-Fusion-360-model-in-f3d-format-when-only-f3z-file-format-is-offered.html\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>"
+    },
+    {
+     "t": "p",
+     "html": "the box"
+    },
+    {
+     "t": "p",
+     "html": "Joining 2 sides together"
+    },
+    {
+     "t": "p",
+     "html": "the disc"
+    },
+    {
+     "t": "p",
+     "html": "using extrude option to all the openings for the ports of the electronic parts"
+    },
+    {
+     "t": "p",
+     "html": "Designing the coupler"
+    },
+    {
+     "t": "p",
+     "html": "After designing the parts on fusion 360and saving files with .stl for 3D printing and .dxf for laser cut."
+    },
+    {
+     "t": "p",
+     "html": "for 3D printing:(coupler)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/02.webp",
+     "w": 800,
+     "h": 434
+    },
+    {
+     "t": "p",
+     "html": "open Ultimaker Cura software to prepare the model and adjusting the parameters as following:"
+    },
+    {
+     "t": "p",
+     "html": "Scale: 100%"
+    },
+    {
+     "t": "p",
+     "html": "Resolution: 0.2 mm"
+    },
+    {
+     "t": "p",
+     "html": "Strength : 20 % Infill"
+    },
+    {
+     "t": "p",
+     "html": "Time: 13min."
+    },
+    {
+     "t": "p",
+     "html": "Weight: 1.43 g."
+    },
+    {
+     "t": "p",
+     "html": "Machine:"
+    },
+    {
+     "t": "p",
+     "html": "download file on SD card then placed it in the 3D printer, chose the file, started printing."
+    },
+    {
+     "t": "p",
+     "html": "For laser cut:"
+    },
+    {
+     "t": "p",
+     "html": "using laserwork software, I imported the dxf file to prepare it for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "All the parts were for cut (black color, speed:30- power:50)."
+    },
+    {
+     "t": "p",
+     "html": "saving the file in .rld and open it on the PC connected to the machine, making sure that all parameters were right then download to the machine."
+    },
+    {
+     "t": "p",
+     "html": "Machine:"
+    },
+    {
+     "t": "p",
+     "html": "checking the nozzle, origin, and framing to check fitting the part with wood sheet, then start."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "The action components: Motor-LED"
+    },
+    {
+     "t": "li",
+     "html": "Input : slide switch - LDR sensor"
+    },
+    {
+     "t": "p",
+     "html": "slide switch will open the circuit and the LDR will sense the light to work and if there is no light the motor will turned off."
+    },
+    {
+     "t": "li",
+     "html": "output: motor"
+    },
+    {
+     "t": "li",
+     "html": "tools: dc gearmotor-motor driver-Arduino Uno-breadboard-LDR sensor-jumper wire-slide switch-resistor"
+    },
+    {
+     "t": "li",
+     "html": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad</a>- <a href=\"https://www.arduino.cc/en/software\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino IDE</a>"
+    },
+    {
+     "t": "p",
+     "html": "Simulating the electric circuit using tinkercad"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/03.webp",
+     "w": 800,
+     "h": 474
+    },
+    {
+     "t": "p",
+     "html": "Wiring all the components together:"
+    },
+    {
+     "t": "p",
+     "html": "wiring the motor driver :"
+    },
+    {
+     "t": "li",
+     "html": "two sides (blue and green wires for the motors)"
+    },
+    {
+     "t": "li",
+     "html": "the red and orange wires for the power source"
+    },
+    {
+     "t": "p",
+     "html": "(red wire--positive/ orange -- ground)"
+    },
+    {
+     "t": "p",
+     "html": "wiring the motor driver :"
+    },
+    {
+     "t": "li",
+     "html": "two sides (blue and green wires for the motors)"
+    },
+    {
+     "t": "li",
+     "html": "the red and orange wires for the power source"
+    },
+    {
+     "t": "p",
+     "html": "(red wire--positive/ orange -- ground)"
+    },
+    {
+     "t": "p",
+     "html": "connecting the LDR sensor with Arduino"
+    },
+    {
+     "t": "p",
+     "html": "we have 4 terminals on LDR(Analog - digital-ground-VCC)"
+    },
+    {
+     "t": "p",
+     "html": "the ground with the common ground on the breadboard- digital with pin11 on Arduino-VCC with the common positive on breadboard"
+    },
+    {
+     "t": "p",
+     "html": "connecting the Arduino with breadboard"
+    },
+    {
+     "t": "p",
+     "html": "(red wire connecting between pin (5V) and common positive on breadboard)"
+    },
+    {
+     "t": "p",
+     "html": "(purple wire connecting between ground on Arduino and common ground on bread board )"
+    },
+    {
+     "t": "p",
+     "html": "connecting slide switch to the breadboard and Arduino"
+    },
+    {
+     "t": "p",
+     "html": "(the grey wire to common ground on breadboard-orange wire to pin 6 on Arduino-brown wire to common positive)"
+    },
+    {
+     "t": "p",
+     "html": "connecting Screw terminal block to the breadboard to power the circuit"
+    },
+    {
+     "t": "p",
+     "html": "(red wire common positive-black wire common negative)"
+    },
+    {
+     "t": "p",
+     "html": "by plug in the 9V adaptor the circuit will get the needed power"
+    },
+    {
+     "t": "p",
+     "html": "all components together"
+    },
+    {
+     "t": "li",
+     "html": "voltage source: 9V adaptor"
+    },
+    {
+     "t": "p",
+     "html": "I searched for the Data sheet of the dc motor to identify the amount of voltage needed to power the circuit and I found that we can power it with adaptor"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "started to simulate the circuit using tinkercad."
+    },
+    {
+     "t": "li",
+     "html": "building the electronic components together."
+    },
+    {
+     "t": "li",
+     "html": "coding the circuit using \"Arduino software C\""
+    },
+    {
+     "t": "li",
+     "html": "define the pins first which one is input and which is output."
+    },
+    {
+     "t": "li",
+     "html": "adding the condition \"if-else\" to control the LRD sensor :"
+    },
+    {
+     "t": "li",
+     "html": "If"
+    },
+    {
+     "t": "li",
+     "html": "else--if the slide switch is high then pin in1-in2 and pin for LED all are going to e high"
+    },
+    {
+     "t": "li",
+     "html": "else all pins are going to e low"
+    },
+    {
+     "t": "li",
+     "html": "testing the circuit first before being added the cardboard."
+    },
+    {
+     "t": "li",
+     "html": "adding the circuit to the cardboard enclosure."
+    },
+    {
+     "t": "li",
+     "html": "connecting the machine with the power source."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Integrating all the components(Electronics and the Fabricated parts) together with nails and nuts:"
+    },
+    {
+     "t": "p",
+     "html": "1- Attaching the coupler with the disc"
+    },
+    {
+     "t": "p",
+     "html": "3- Attaching all the characters to the disc"
+    },
+    {
+     "t": "p",
+     "html": "5-Attaching the motor to the upper surface of the box"
+    },
+    {
+     "t": "p",
+     "html": "2-Attaching the parts of each character together"
+    },
+    {
+     "t": "p",
+     "html": "4-testing that the motor and the coupler are jointed together"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "6- Attaching all the electric parts to the base of the box and also the sides."
+    },
+    {
+     "t": "p",
+     "html": "7-Finall attaching all the components together"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/05.webp",
+     "w": 691,
+     "h": 921
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes, when I was designing the coupler the instructor Suggested to add an open from the side of the coupler so we can attach the motor to the coupler, I added to my design and It was helpful"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "While designing the base of the box the parts that will be attached to the 4 sides were as shown in the pic. below( I didn’t leave a space between the openings and the boundaries)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-farouk-illusion-kit/06.webp",
+     "w": 404,
+     "h": 448
+    },
+    {
+     "t": "p",
+     "html": "Solution:"
+    },
+    {
+     "t": "p",
+     "html": "I edited on laser work application then edited on fusion to assemble all the parts together"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would try to design advanced types of Zoetrope"
+    },
+    {
+     "t": "video",
+     "yt": "HXuWQbF-n8s"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut files"
+    },
+    {
+     "t": "p",
+     "html": "3D printing file"
+    },
+    {
+     "t": "p",
+     "html": ".f3d file"
+    },
+    {
+     "t": "p",
+     "html": "assembly"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "slug": "ahmed-reda-vending-machine-photo-booth",
+ "name": "Ahmed Reda",
+ "project": "Vending Machine + Photo Booth",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Tools & Gadgets",
+ "type": "Dispenser & Vending",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ahmedreda/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ahmedreda",
+ "pages": [
+  {
+   "title": "Ahmed Mo. Reda",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/home"
+  },
+  {
+   "title": "Week 0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedreda/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-reda-vending-machine-photo-booth/cover.jpg",
+  "w": 1000,
+  "h": 1285
+ },
+ "videos": [
+  {
+   "yt": "hMMYhJOeyHs"
+  },
+  {
+   "yt": "58ptGBNZ8mA"
+  },
+  {
+   "yt": "JEUlVtcDSmo"
+  },
+  {
+   "yt": "84mEdhGx5U0"
+  }
+ ],
+ "words": 1232,
+ "thin": false,
+ "excerpt": "The project is \"Vending machine + Photo Booth\" that is used in the events. The guests can take a gift and picture during the registration. it will make the event more professional and fantastic.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "The project is \"Vending machine + Photo Booth\" that is used in the events. The guests can take a gift and picture during the registration. it will make the event more professional and fantastic."
+    },
+    {
+     "t": "p",
+     "html": "I am working at company that makes events in medical field, So I want to add this feature in the events."
+    },
+    {
+     "t": "p",
+     "html": "Regarding photo booth, I was inspired by this idea from a big event I attended, our supplier was an Indian company that brought this photo booth. But for the machine, I searched on <a href=\"https://www.instructables.com/circuits/\" rel=\"nofollow ugc noopener\" target=\"_blank\">instructables</a>about ideas related to the events and found <a href=\"https://www.instructables.com/Smart-Vendor/\" rel=\"nofollow ugc noopener\" target=\"_blank\">this idea</a> and it is very creative idea."
+    },
+    {
+     "t": "p",
+     "html": "I will call this project \"Umut Kalir\"."
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "I used Fusion 360 for creating and assembling the design."
+    },
+    {
+     "t": "li",
+     "html": "I divided the design into 2 parts, head and body of the machine."
+    },
+    {
+     "t": "li",
+     "html": "I made holes in the front side of the body for the ultrasonic sensor and push button in addition to a part for acrylic."
+    },
+    {
+     "t": "li",
+     "html": "I made holes in the back side of body for the powers."
+    },
+    {
+     "t": "li",
+     "html": "I made holes in the base side for 2 H-Bridge."
+    },
+    {
+     "t": "li",
+     "html": "I designed the parts inside the vending machine as the base of gift and separators between the gifts."
+    },
+    {
+     "t": "li",
+     "html": "I included the LCD screen into the front side of the head as the mouth, and 2 RGB LEDs into the same side as eyes of the machine."
+    },
+    {
+     "t": "li",
+     "html": "I made a circle in the base of the head to pass the wires through it, and made a neck using a set of circles."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I made an extrude and assembling for all the components and connected the parts of the design together to fit each side with the other one."
+    },
+    {
+     "t": "li",
+     "html": "For making the holes, I used a projection after inserting all the components to get their dimensions."
+    },
+    {
+     "t": "video",
+     "yt": "hMMYhJOeyHs"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cad"
+    },
+    {
+     "t": "p",
+     "html": "Machine"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting Machine"
+    },
+    {
+     "t": "h",
+     "text": "Tools"
+    },
+    {
+     "t": "h",
+     "text": "MDF wood"
+    },
+    {
+     "t": "li",
+     "html": "I used 6 sheets of MDF wood, and a part of acrylic sheet for the front side."
+    },
+    {
+     "t": "li",
+     "html": "I started the fabrication process by importing all the dxf sketches of my design into laser cad."
+    },
+    {
+     "t": "li",
+     "html": "I made the speed=18, and the power=70."
+    },
+    {
+     "t": "li",
+     "html": "Then, I connected the laptop with the machine."
+    },
+    {
+     "t": "li",
+     "html": "I checked the focus to define the origin point."
+    },
+    {
+     "t": "li",
+     "html": "I clicked on the box button to make sure it will cut inside the wood."
+    },
+    {
+     "t": "li",
+     "html": "I pressed on the start button"
+    },
+    {
+     "t": "li",
+     "html": "I wrote the name of the vending machine \"Umut Kalir\" using the laser cad in the front side and another sentence \"Take Your Gift\" in the acrylic part, I made the speed = 300, and the power =18."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cad"
+    },
+    {
+     "t": "video",
+     "yt": "58ptGBNZ8mA"
+    },
+    {
+     "t": "video",
+     "yt": "JEUlVtcDSmo"
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "for drawing the circuit diagram."
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "h",
+     "text": "Bluetooth Control android application"
+    },
+    {
+     "t": "p",
+     "html": "for controlling in the circuit"
+    },
+    {
+     "t": "p",
+     "html": "I used Fritzing for drawing my circuit diagram before starting in wiring."
+    },
+    {
+     "t": "p",
+     "html": "My components are:"
+    },
+    {
+     "t": "li",
+     "html": "Input components:"
+    },
+    {
+     "t": "li",
+     "html": "Push Button."
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic Sensor Module."
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Module."
+    },
+    {
+     "t": "li",
+     "html": "Output components:"
+    },
+    {
+     "t": "li",
+     "html": "DC Motor."
+    },
+    {
+     "t": "li",
+     "html": "LCD screen."
+    },
+    {
+     "t": "li",
+     "html": "RGB LEDs."
+    },
+    {
+     "t": "li",
+     "html": "Additional components:"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "2 H-Bridge (Motor Driver)."
+    },
+    {
+     "t": "li",
+     "html": "Wires."
+    },
+    {
+     "t": "li",
+     "html": "Adapter 12V."
+    },
+    {
+     "t": "li",
+     "html": "Adapter 5V."
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "DC motor"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "H-bridge (motor driver)"
+    },
+    {
+     "t": "p",
+     "html": "RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "Push button"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "USB cablr"
+    },
+    {
+     "t": "p",
+     "html": "I used 2 adapter, One of them with 5V for all the components, and the other one with 9V for H-bridge (Motor Driver)."
+    },
+    {
+     "t": "p",
+     "html": "Adapter 12V"
+    },
+    {
+     "t": "p",
+     "html": "Adapter 9V"
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino for writing the code and uploading it on the Arduino uno using USB cable."
+    },
+    {
+     "t": "li",
+     "html": "I divided my code into 3 parts to be more simple and tested every code alone then collected the 3 parts in one part."
+    },
+    {
+     "t": "li",
+     "html": "the first part will show message in LCD screen with the name of the project, and another one when the guest be near to the machine, he will see a welcome message using the ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "The second part is the movement of motors when the user click on the push button."
+    },
+    {
+     "t": "li",
+     "html": "The third part is RGB LEDs connected with Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "At first, I added a library for LCD screen"
+    },
+    {
+     "t": "li",
+     "html": "Then, I declared the trig and echo of LCD and distance to use it un the ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "I declared the 4 motors with 2 directions."
+    },
+    {
+     "t": "li",
+     "html": "Then, I declared the RGB LEDs, I used 3 pins only because the Arduino pins were completed."
+    },
+    {
+     "t": "li",
+     "html": "I declared character variable with initial value = 0 for Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "In the setup part, I defined the outputs and inputs and used randomseed for randomise part between dc motors when the user click on the push button."
+    },
+    {
+     "t": "p",
+     "html": "At the void loop, I used equation for making the distance be with cm, and used if condition, if the distance &gt;= 20, the LCD will print msg \"Umut Kalir\""
+    },
+    {
+     "t": "p",
+     "html": "and the second line will show \"maker diploma s22\""
+    },
+    {
+     "t": "p",
+     "html": "While the distance &lt; 20, the LCD will show a welcome msg \"Hello, take your gift\"."
+    },
+    {
+     "t": "li",
+     "html": "I defined the speed of the motors = 130."
+    },
+    {
+     "t": "li",
+     "html": "Then declared the push button with integer type."
+    },
+    {
+     "t": "li",
+     "html": "I used if condition, in case the button&gt;800 that means that the button is off, nothing will happen, while button&lt;800, I declared randomise variable to make a random choise from the 4 motors once the guest press on the push button."
+    },
+    {
+     "t": "li",
+     "html": "And here I used If condition to use one of 4 motors and made randnumber equal the pins number for motors."
+    },
+    {
+     "t": "li",
+     "html": "Here the part of RGB LEDs with Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "if incoming data==1 that is mean you press on the button no.1, the red color with blue one will show."
+    },
+    {
+     "t": "li",
+     "html": "When you click on button no.2, red with green will show."
+    },
+    {
+     "t": "li",
+     "html": "When you click on button no.3, red with another color that is mix between green and blue will show."
+    },
+    {
+     "t": "li",
+     "html": "When you click on button no.4, green with blue will show."
+    },
+    {
+     "t": "li",
+     "html": "When you click on button no.5, both of eyes will be green."
+    },
+    {
+     "t": "li",
+     "html": "When you click on button no.6, the eyes colored will disappear."
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "Firstly, I connected the LCD screen with Ultrasonic sensor to show msg in the screen when you near to the sensor"
+    },
+    {
+     "t": "p",
+     "html": "Then, connected the 4 motors together with push button. When you click on the button. it will move one of 4 motors randomly."
+    },
+    {
+     "t": "p",
+     "html": "Then, I collected the components together before putting them inside the body"
+    },
+    {
+     "t": "li",
+     "html": "I collected the MDF parts (Front side, right and left side, and the base) and acrylic part together., then I used the nails to be stable."
+    },
+    {
+     "t": "li",
+     "html": "Then, I collected the inside parts (Base of gift and separator) with the back side."
+    },
+    {
+     "t": "p",
+     "html": "Then connected the springs with the motors."
+    },
+    {
+     "t": "p",
+     "html": "Then put my components inside the body."
+    },
+    {
+     "t": "video",
+     "yt": "84mEdhGx5U0"
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "I didn't found springs, so Eng. Saeed told me to use tv wire \"سلك دش\" and make it a spring."
+    },
+    {
+     "t": "p",
+     "html": "My team mate Abd elrahman helped me to weld the wires that connect with RGB LEDs using welding machine."
+    },
+    {
+     "t": "p",
+     "html": "I helped my team mate Khodary to make the back side in her design."
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "As usual, I asked Eng. Menna a lot :D, and I want to thank her because she helped me alot in this journey and she really smart instructor and experienced in the electronics particularly."
+    },
+    {
+     "t": "p",
+     "html": "She sent <a href=\"https://www.arduino.cc/reference/en/language/functions/random-numbers/random/\" rel=\"nofollow ugc noopener\" target=\"_blank\">an article</a> to help me make the randomise part because I tried a lot but there was a line that I missed it, It was using randomSeed that it was the first time I know it randomSeed(analogRead(0));"
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "li",
+     "html": "I will add the photo booth part to be more attractive for guests as I said before."
+    },
+    {
+     "t": "li",
+     "html": "I will add QR code for registration."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Vending Machine Code [.ino]"
+    },
+    {
+     "t": "p",
+     "html": "DXF files [.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Fusion Files[.f3z]"
+    },
+    {
+     "t": "p",
+     "html": "Fusion file"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    }
+   ]
+  }
+ ]
+}

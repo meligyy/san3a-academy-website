@@ -1,0 +1,786 @@
+{
+ "slug": "omar-bouh-helper-robot",
+ "name": "Omar Bouh",
+ "project": "Helper Robot",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Robotics & Vehicles",
+ "type": "Service Robot",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-omar-bouh/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-omar-bouh",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/omar-bouh-helper-robot/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 2983,
+ "thin": false,
+ "excerpt": "I imagined what it would be like to have a small robot by my side something that could move around safely, avoid obstacles, and even help carry things when I needed an extra hand. I care about this…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I imagined what it would be like to have a small robot by my side something that could move around safely, avoid obstacles, and even help carry things when I needed an extra hand. I care about this project because I believe technology should feel like a friend, not just a tool, and SamaBot is my way of making that happen. I was inspired by rescue robots and smart cars, but I wanted to create something more personal something simple yet meaningful that could make everyday life a little easier and more supportive."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/01.webp",
+     "w": 247,
+     "h": 234
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components that are mounted into the design."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360: the software used for designing and preparing the file stl/dxf"
+    },
+    {
+     "t": "p",
+     "html": "I wanted my car to look like a Mercedes G-Wagon because it is the kind of car that feels powerful and dependable.\nGiving SamaBot that same boxy, stylish look makes it feel more like a real little car I can be proud of, It is not just about function anymore it is about creating something that has personality and feels special to me."
+    },
+    {
+     "t": "p",
+     "html": "Open fusion 360, started the project by making a new component"
+    },
+    {
+     "t": "p",
+     "html": "Made a component to each side"
+    },
+    {
+     "t": "p",
+     "html": "The Project's Side"
+    },
+    {
+     "t": "p",
+     "html": "Then copied the side 1 and pasted it."
+    },
+    {
+     "t": "p",
+     "html": "First i activated the side 1, sketched the left side and did the T-slots. Then, I made rectangles for the tabs to each parts(base1, base 2, base 3, back1, back2 and the front ) and some for decoration as also some lines."
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this side 3mm according to the thickness of the wood and made sure that the T-slots parts are not being selected."
+    },
+    {
+     "t": "p",
+     "html": "Then copied the side 1 and pasted it, named it side 2."
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the base, sketched the side 1, then projected, after I drew a rectangle 320*150mm using sketch dimension, made holes for arduino and 2 motor driver L298N, 8 rectangles for holding the 4 dc yellow gear motors and did the T-slots using Mid-plane to make it fully-defined and tabs to attach in the 2 sides using Miror tool."
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this base 3mm according to the thickness of the wood and made sure that the T-slots parts, the holes and the rectangles are not being selected."
+    },
+    {
+     "t": "p",
+     "html": "Then i used joint that the base assemble with the 2 sides."
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the back1, sketched the ground then projected to the two sides, drew a rectangle 150*130mm using sketch dimension, did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time"
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood and made sure that the T-slots parts are not being selected."
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the back2, sketched the ground then projected to the two sides, drew a rectangle 150*100mm using sketch dimension, did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time"
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood and made sure that the T-slots parts are not being selected."
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the Top, sketched the ground then projectde to the two sides, drew a big rectangle 72*156mm using sketch dimensionand another rectangle inside 60*60mm , and did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time"
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood and made sure to not select the rectangle inside."
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the face, sketched the ground, then projected to the two sides, after drew a rectangle 150*120mm using sketch dimensionand did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time."
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood"
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the front, sketched the ground, then projected to the two sides, after I drew a rectangle 150*120mm using sketch dimensionand did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time."
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood"
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Next, I activated the base3, sketched the ground then projected to the two sides, after I drew a rectangle 320*150mm using sketch dimension, made holes for arduino and 1 motor driver L298N, 4 rectangles to hold the 4 dc yellow gear motor and did the T-slots and tabs to attach in one side then miror it so that be fully-defined and gain time."
+    },
+    {
+     "t": "p",
+     "html": "Then extruted this back 3mm according to the thickness of the wood and made sure the 4 rectangles inside and the holes are being cut."
+    },
+    {
+     "t": "p",
+     "html": "Then assembled with the ohter parts using joint"
+    },
+    {
+     "t": "p",
+     "html": "Final Look"
+    },
+    {
+     "t": "h",
+     "text": "Used Software"
+    },
+    {
+     "t": "h",
+     "text": "Used material"
+    },
+    {
+     "t": "h",
+     "text": "Used Machine"
+    },
+    {
+     "t": "p",
+     "html": "Exported all the faces as \"dxf\" format using \"DXF for laser cutting\""
+    },
+    {
+     "t": "p",
+     "html": "Imported all the parts in \"Laser Cad\", set The machine adjustments and download it to the machine. I chose the outer parts and components to be cut and colored them black, and I chose the pattern I drew to be engraved and colored it blue and green for speed cut. I marked the pieces in black, set the power to 45 and the speed to 40, gave the engraving the color blue, set the power to 20 and the speed to 330,and set the power to 12 and the speed to 400 fro speed cut."
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting process:"
+    },
+    {
+     "t": "li",
+     "html": "Load Your Design\nCopy your .AI file to the machine and select it."
+    },
+    {
+     "t": "li",
+     "html": "Place the Plywood (3mm)\nSet the sheet flat.use holders if it’s warped."
+    },
+    {
+     "t": "li",
+     "html": "Adjust Focus\nSet the focal length for a clean cut."
+    },
+    {
+     "t": "li",
+     "html": "Position &amp; Set Origin\nMove the laser to your starting point and set origin."
+    },
+    {
+     "t": "li",
+     "html": "Preview the Area\nClick “frame” to check if your design fits."
+    },
+    {
+     "t": "li",
+     "html": "Start Cutting\nHit “Start” and let the laser do the magic!"
+    },
+    {
+     "t": "li",
+     "html": "3D printing Design/preparation process"
+    },
+    {
+     "t": "p",
+     "html": "First, I used Thingiverse to find an open-source design of the HC-SR04 Casing + Angle Adjustable Cradle and servo mount for ultrasonic sensor. After downloading the design in STL format, I opened it in Cura, selected the machine, and adjusted the size and print settings to fit my target."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.thingiverse.com/thing:3235151\" rel=\"nofollow ugc noopener\" target=\"_blank\">Thingiverse the used open source library for the design</a> stl"
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura : The software used for slicing and preparing the file to be printed"
+    },
+    {
+     "t": "p",
+     "html": "the used fab-lab machine - PRUSA i3- mk2"
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament: The filament that the machine use to print it"
+    },
+    {
+     "t": "h",
+     "text": "HC-SR04 Casing + Angle Adjustable Cradle"
+    },
+    {
+     "t": "h",
+     "text": "Servo Mount for Ultrasonic (Sonar) Sensor"
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/02.webp",
+     "w": 800,
+     "h": 574
+    },
+    {
+     "t": "p",
+     "html": "I opened cura, placed the two file stl together and set lthe ayer height 0.2 for high quality.Because the piece was small and the contact surface area was large and because of its shape I did not need any Support and made the Infill 20%"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing, Simple Steps to Bring Ideas to Life"
+    },
+    {
+     "t": "p",
+     "html": "How I used it?"
+    },
+    {
+     "t": "li",
+     "html": "Load Your File\nSave your G-code file to the printer’s SD card."
+    },
+    {
+     "t": "li",
+     "html": "Prepare the Printer\nEnsure the build plate is clean and ready."
+    },
+    {
+     "t": "li",
+     "html": "Preheat the Nozzle\nHeat the nozzle to the proper temperature."
+    },
+    {
+     "t": "li",
+     "html": "Insert the Filament\nChange the filament if needed, make sure it's sharp and smooth, not tangled."
+    },
+    {
+     "t": "li",
+     "html": "Start the Print\nSelect your file on the screen…"
+    },
+    {
+     "t": "li",
+     "html": "And let the magic begin!"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "TinkerCad Project : Arduino, L293D motor driver, Ultrasonic sensor, servo motor, Bluetooth, DC yellow gear motor and LED"
+    },
+    {
+     "t": "p",
+     "html": "What the circuit does:"
+    },
+    {
+     "t": "p",
+     "html": "The circuit uses an Arduino with a motor driver L293D to drive four DC motors for SamaBot locomotion in forward, reverse, left, and right directions with speed regulation. An ultrasonic sensor mounted on a servo motor searches for obstacles, and a Bluetooth module (HC-05) receives wireless commands from a smartphone. Status LEDs provide indication, and a switch is used to power the system ON/OFF. There is also a toggle switch to toggle operating modes (between manual Bluetooth control and autonomous obstacle avoidance). The entire circuit is powered from a battery."
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/03.webp",
+     "w": 510,
+     "h": 394
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad Simulation"
+    },
+    {
+     "t": "p",
+     "html": "First, i placed aduino, breadboard, battery 9v, switch ON/OFF and L293D motor driver beacause the L293D motor driver requires two power inputs: one for the logic (5V) to communicate with arduino and another (7v) to supply enough current for the motors. The on/off switch connects the battery to the circuit allowing afe control for power"
+    },
+    {
+     "t": "p",
+     "html": "Second, I started putting L293D the motor driver(similar role to the L298N in the breadboard) to control two motors per one. Then connecting its inputs in the pins of arduino (input 1&amp;2 from L293D to pin 2&amp;3, input 3&amp;4 to pin 4&amp;5 ), its outputs (output 1&amp;2 from L293D controlling the first 2 motors, output 3&amp;4 controlling the 2 other motor),for speed control i connected the enable 1&amp;2 to pin A0 and its enable 3&amp;4 to pin A1. Finally, I connected the power supply pins of the L293D: the positive and negative terminals to the corresponding positive and negative rails on the breadboard, shared with the Arduino and battery."
+    },
+    {
+     "t": "p",
+     "html": "After i placed the ultrasonic sensor next to the servo motor so that the servo is used to rotate the ultrasonic for scanning, and plugged the ultrasonic sensor's Echo and Trig to digital pin A4 and A5 and servo's signal into digital pin 10. And in the last i connected their negative and positive terminals to the negative and positive terminals on the board"
+    },
+    {
+     "t": "p",
+     "html": "Next, I connected the Bluetooth device's RX to TX's Arduino, TX's Bluetooth to RX's Arduino, and Bluetooth's Vcc to the positive wire and ground to ground. after i palced the leds, two leds per pin, red leds's anodhe to pin 11 and the two cathodes to the ground using resistor 220 ohm to protect from the damage."
+    },
+    {
+     "t": "p",
+     "html": "Inputs Components :"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic sensor (HC-SR04): detects obstacles in front/around the car."
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module HC-05: receives movement commands from the phone."
+    },
+    {
+     "t": "li",
+     "html": "Toggle switch: to change modes (Auto or Bluetooth)"
+    },
+    {
+     "t": "li",
+     "html": "Switch ON/OFF: to power ON/OF the circuit."
+    },
+    {
+     "t": "h",
+     "text": "Outputs components"
+    },
+    {
+     "t": "li",
+     "html": "DC Motors (x4) : movement (forward, backward, left, right) via L298N driver."
+    },
+    {
+     "t": "li",
+     "html": "Servo motor : used for ultrasonic scanning; rotates the ultasonic to left/rigth for measuring the distance"
+    },
+    {
+     "t": "li",
+     "html": "LED : alerts indicators White led lights up when the car moves forward.Red led lights up when the car moves backward"
+    },
+    {
+     "t": "li",
+     "html": "White led lights up when the car moves forward."
+    },
+    {
+     "t": "li",
+     "html": "Red led lights up when the car moves backward"
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "Resistor 220ohm"
+    },
+    {
+     "t": "p",
+     "html": "Servo motor :"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor (HC-SR04)"
+    },
+    {
+     "t": "p",
+     "html": "Motor driver L298N"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Cable for Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "DC power jack"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth HC-05"
+    },
+    {
+     "t": "p",
+     "html": "dc Yellow gear motor"
+    },
+    {
+     "t": "p",
+     "html": "Wheel 70mm"
+    },
+    {
+     "t": "p",
+     "html": "Adaptor 9V"
+    },
+    {
+     "t": "p",
+     "html": "Motor driver L298N"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "h",
+     "text": "Battery 7V"
+    },
+    {
+     "t": "p",
+     "html": "I used a 7V battery to provide an external power source for the motor driver L298N, as it required more current than the Arduino could supply. Because it makes the car portable and free to move without being tied to a wire. But i didn't find so i used an adaptor instead."
+    },
+    {
+     "t": "p",
+     "html": "DC Power Jack"
+    },
+    {
+     "t": "p",
+     "html": "To connect the motor driver L298N to the battery, I incorporated a DC power jack. This allowed for a secure and stable connection, ensuring consistent power delivery to the motor."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Code explanation"
+    },
+    {
+     "t": "p",
+     "html": "I googled how to join obstacle avoidance using ultrasonic sensor + servo with Bluetooth control and found some <a href=\"https://srituhobby.com/how-to-make-a-multi-function-arduino-robot/\" rel=\"nofollow ugc noopener\" target=\"_blank\">website</a> that gave me a sample code. Once I understood it, I extracted the parts I needed, modified them, and rewrote the code in my own way."
+    },
+    {
+     "t": "p",
+     "html": "Firstly, library is included."
+    },
+    {
+     "t": "p",
+     "html": "Secondly, ultrasonic sensor pins, servo motor pins, motor speed, servo motor starting point, toogle pin, leds pins, the inputs and its enable of the L298N motor driver are defined."
+    },
+    {
+     "t": "p",
+     "html": "Thirdly, some variables have been created to help the program."
+    },
+    {
+     "t": "p",
+     "html": "In the setup function, Start serial communication at 9600 baud for debugging, Ultrasonic pins are set to INPUT and OUTPUT. Also, the toogle pin set as INPUT_PULLUP, the inputs and its enable of the L298N motor driver are set as OUTPUT. And lastly Set initial speed for left motor and right motor and Attach servo to its control pin"
+    },
+    {
+     "t": "p",
+     "html": "In the loop function, the two main functions are included. we can run these functions using the toogle. if tooglestate is 1, the car runs in autonomous obstacle-avoidance mode using the ultrasonic sensor + servo, else which means if tooglestate is not 1 but 0, the car takes the command from bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "This function includes the Bluetooth control code."
+    },
+    {
+     "t": "li",
+     "html": "void Bluetoothcontrol() { gets the serial communication values and puts them into the char variable."
+    },
+    {
+     "t": "li",
+     "html": "if (Serial.available() &gt; 0) { value = Serial.read(); Serial.println(value); } : Next, these values are checked using the IF condition. Then, if the char value is 'F', the car moves forward. if (value == 'F') forward(),"
+    },
+    {
+     "t": "li",
+     "html": "else if (value == 'B') { backward() : If the char value is B, the car moves backward."
+    },
+    {
+     "t": "li",
+     "html": "else if (value == 'L') { left() : If the char value is L, the car moves left."
+    },
+    {
+     "t": "li",
+     "html": "else if (value == 'R') { right(): If the char value is R, the car moves right."
+    },
+    {
+     "t": "li",
+     "html": "else if (value == 'S') { Stop() : If the char value is S, the car is stopped."
+    },
+    {
+     "t": "li",
+     "html": "void Obstacle() { distance = ultrasonic(); : gets the ultrasonic sensor reading and puts it into the variable."
+    },
+    {
+     "t": "li",
+     "html": "if (distance &lt;= 30) { Stop(); backward(); delay(100); Stop(); L = leftsee(); servo.write(spoint); delay(800); R = rightsee(); servo.write(spoint); :"
+    },
+    {
+     "t": "p",
+     "html": "Then, these values are checked using the IF condition. If the value is less than or equal to 30, the robot is stopped and the servo motor rotate left and right. Also, gets both side distance."
+    },
+    {
+     "t": "li",
+     "html": "if (L &lt; R) { right(); delay(500); Stop(); delay(200); : After, if the left side distance less than the right side distance. The robot turns right."
+    },
+    {
+     "t": "li",
+     "html": "else if (L &gt; R) { left(); delay(500); Stop(); delay(200); } : After, if the left side distance more than the right side distance. The robot turns left."
+    },
+    {
+     "t": "li",
+     "html": "else { forward(); } } : Otherwise, the robot moves forward."
+    },
+    {
+     "t": "p",
+     "html": "This function makes the Arduino send a short pulse to the ultrasonic sensor to trigger a sound wave. Then it calculates the time it takes for the wave to come back using the Echo pin. Finally, it converts the time into distance (centimeters) and returns it."
+    },
+    {
+     "t": "p",
+     "html": "These functions control the motors through the L298N to move the car forward, backward, left, or right. At the same time, they switch on the LEDs to indicate direction: the white LED lights for forward, the red LED lights for backward, and both LEDs light up when turning. This way, the LEDs act as visual signals while the car moves."
+    },
+    {
+     "t": "p",
+     "html": "The Stop() function stops all motors and turns off both LEDs.\nThe rightsee() function moves the servo to the right and uses the ultrasonic sensor to measure the distance.\nThe leftsee() function does the same but turns the servo left to check for obstacles."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Integration"
+    },
+    {
+     "t": "p",
+     "html": "Using Fusion 360's joint feature, measuring all the components to make sure that they'll be mounted easily, and finally mounting them after fabrication, solving the problems."
+    },
+    {
+     "t": "p",
+     "html": "First, I mounted the four yellow DC gear motors onto the base using laser-cut brackets."
+    },
+    {
+     "t": "p",
+     "html": "Secondly; I placed the L298N motor drivet with arduino in the base and connected to the gear motors."
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/04.webp",
+     "w": 768,
+     "h": 799
+    },
+    {
+     "t": "p",
+     "html": "After, I assembled the parts and closed it using M3 screws and nuts."
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "h",
+     "text": "Mounting"
+    },
+    {
+     "t": "p",
+     "html": "Using:"
+    },
+    {
+     "t": "li",
+     "html": "T-slots"
+    },
+    {
+     "t": "li",
+     "html": "3mm screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "Functionality of features:"
+    },
+    {
+     "t": "li",
+     "html": "The device is performing minimum, complete, and nice to have featu"
+    },
+    {
+     "t": "p",
+     "html": "Mode autonomous"
+    },
+    {
+     "t": "p",
+     "html": "Mode Bluetooth"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ali and Said supported me throughout the project by brainstorming ideas related to my design and functionality."
+    },
+    {
+     "t": "p",
+     "html": "They assisted with the Samabot's design and helped me to use 4 wheel different to a simple rc car using 2 wheel with a castel."
+    },
+    {
+     "t": "h",
+     "text": "How did your peers help you"
+    },
+    {
+     "t": "p",
+     "html": "Ali gave me an idea about my design rc car by making it a mercedes car G-wagon and add in my code arduino voice control to look a developped rc car avoiding obstacles as a bluetooth control and not simple rc car.."
+    },
+    {
+     "t": "h",
+     "text": "How did you help your peers"
+    },
+    {
+     "t": "p",
+     "html": "I shared useful resources with Sara, she was working on the same electronics components as me, i insisted her helping wiring the electronics components, as the code arduino also. ."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was working on the circuit, but things weren’t going as planned."
+    },
+    {
+     "t": "p",
+     "html": "The only thing that seemed to work was the bluetooth, which kept blinking."
+    },
+    {
+     "t": "p",
+     "html": "The 4 dc yellow gear motor motor weren’t moving at all, altough they were taking the power from the motor driver whom working and after checking, I realized it was because the wiring was incorrect according the code i writed."
+    },
+    {
+     "t": "p",
+     "html": "To make matters worse, the servo motor wasn’t moving at all either, the ultrasonic worked."
+    },
+    {
+     "t": "p",
+     "html": "How I Solved It:"
+    },
+    {
+     "t": "p",
+     "html": "I started by carefully rechecking the connections for the driver motor. It turned out that some wires were connected to the wrong pins. I rewired the motor correctly, ensuring each connection matched the circuit diagram."
+    },
+    {
+     "t": "p",
+     "html": "The curve of the laser machine made the holes of the t-slot smaller than the design, and also I added new components that I wasn't mounting holes for, so I used a drill to adjust the design."
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/06.webp",
+     "w": 368,
+     "h": 280
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Pehaps in the future, i would like to use an ESP32-CAM module (cheap, small, has Wi-Fi, and can stream video to a phone or PC), mount it at the front of SamaBot so it has a clear view.\nI can control SamaBot with Bluetooth and watch the camera feed over Wi-Fi at the same time."
+    },
+    {
+     "t": "p",
+     "html": "And add a GPS to Samabot opens up new location like location tracking (as Uber) go there to there, controlling as a game."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Code Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Front Ultrasonic 'stl'"
+    },
+    {
+     "t": "p",
+     "html": "Servo holder 'stl'"
+    },
+    {
+     "t": "p",
+     "html": "All files DXF"
+    },
+    {
+     "t": "p",
+     "html": "Design file format 'F3D'"
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad Simulation"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at omarmairaneh14@gmail.com"
+    }
+   ]
+  }
+ ]
+}

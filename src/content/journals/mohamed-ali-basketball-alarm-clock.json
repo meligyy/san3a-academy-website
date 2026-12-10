@@ -1,0 +1,3241 @@
+{
+ "slug": "mohamed-ali-basketball-alarm-clock",
+ "name": "Mohamed Ali",
+ "project": "Basketball Alarm Clock",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mohamedali/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mohamedali",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/home"
+  },
+  {
+   "title": "Weeks – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal"
+  },
+  {
+   "title": "Week1",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-3"
+  },
+  {
+   "title": "Week 4",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-4"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-ali-basketball-alarm-clock/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 4458,
+ "thin": false,
+ "excerpt": "Usually, I have a hard time waking up in the morning, So I thought of a solution to help me with this problem. Imagine an alarm clock shaped like a basketball hoop, And the alarm doesn't stop until…",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "Usually, I have a hard time waking up in the morning, So I thought of a solution to help me with this problem.\nImagine an alarm clock shaped like a basketball hoop, And the alarm doesn't stop until you shoot some shots to ensure you're awake.\nSo that's how the idea came to be, And I got inspired by <a href=\"https://www.youtube.com/shorts/pASgH7VHOTc\" rel=\"nofollow ugc noopener\" target=\"_blank\">this</a>."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I've decided to name the project DunkTime"
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "h",
+     "text": "Design"
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 for creating and assembling the 2D design and the enclosure of the basket, Also I used it to build the 3D model of the Hoop and the brackets."
+    },
+    {
+     "t": "h",
+     "text": "Websites"
+    },
+    {
+     "t": "p",
+     "html": "I used <a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components that I mounted into the design."
+    },
+    {
+     "t": "p",
+     "html": "The basket has 6 parts, I started by drawing the front face with both The Hoop and the LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "I had to ensure the LCD and the Hoop were in the middle of the front face.\nThe back is a copy from the front with two holes for the Arduino power and USB and a Hanger hole."
+    },
+    {
+     "t": "p",
+     "html": "I used Project &amp; Hole to be able to cut Arduino holes in the back and LCD holes and screws in the front."
+    },
+    {
+     "t": "p",
+     "html": "The next part is the base."
+    },
+    {
+     "t": "p",
+     "html": "This is the ground for my design, Every other part will be joined to it using T slots."
+    },
+    {
+     "t": "p",
+     "html": "I made sure that the base was big enough for all the breadboard and the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "The top is a copy of the base but it has the holes for the angle brackets and also has press tabs fitting with the other four sides"
+    },
+    {
+     "t": "p",
+     "html": "I used project &amp; hole for both the Arduino to be able to cut its screws"
+    },
+    {
+     "t": "p",
+     "html": "The last parts are the sides, I started by drawing the sides adding tabs and press fittings with the other sides to make sure it's strong and used a T slot so it can be held to the base also it has an angel bracket to close the top."
+    },
+    {
+     "t": "p",
+     "html": "The first side will have the Joystick and Barrel jack on it."
+    },
+    {
+     "t": "p",
+     "html": "The second side is just a copy of the first side but it'll have the speaker on it."
+    },
+    {
+     "t": "p",
+     "html": "I used project &amp; hole for both the speaker and joystick to be able to cut its shape and screws."
+    },
+    {
+     "t": "p",
+     "html": "Lastly, I used <a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components I needed and then uploaded them to Fusion360."
+    },
+    {
+     "t": "p",
+     "html": "Then after sketching I extruded each sketch 3mm and assembled them using joints."
+    },
+    {
+     "t": "h",
+     "text": "Hoop Design"
+    },
+    {
+     "t": "h",
+     "text": "LASER Cutting"
+    },
+    {
+     "t": "p",
+     "html": "We use Malky ML64 CO2 for laser cutting with PLY wood with LaserCAD software for adjusting the design orientation and preparing the 2D design for cutting and exporting the DXF file."
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
+    },
+    {
+     "t": "p",
+     "html": "We use Prusa i3 mk3 with PLA filaments to 3D print objects using the Ultimaker Cura program for slicing and preparing the 3D designs to be printed and exporting the g-code."
+    },
+    {
+     "t": "h",
+     "text": "LASER Cutting Process"
+    },
+    {
+     "t": "p",
+     "html": "On LaserCad, I added all the dxf files that are to be cut using the parameters as following:"
+    },
+    {
+     "t": "li",
+     "html": "Cutting: speed 15 &amp; power 70"
+    },
+    {
+     "t": "li",
+     "html": "Cutting : speed 8 &amp; power 70 for the Aclyric hoop"
+    },
+    {
+     "t": "p",
+     "html": "At the lab, I downloaded the files into the machine and started cutting on the plywood and the Aclyric sheet"
+    },
+    {
+     "t": "h",
+     "text": "3D Printing Process"
+    },
+    {
+     "t": "p",
+     "html": "For 3D printing, I opened Cura to slice the Brackets, I didn't use supports or adhesion but they took 9 gm 58 mins to print"
+    },
+    {
+     "t": "p",
+     "html": "There were two printer settings to make sure that the hoop bracket was strong enough to hold it."
+    },
+    {
+     "t": "li",
+     "html": "The first was: 10% infill with a .2 mm profile."
+    },
+    {
+     "t": "li",
+     "html": "The second was: 30% infill with a .15 mm profile."
+    },
+    {
+     "t": "p",
+     "html": "At the lab, I uploaded the G-code to SD-Card and then chose the files, And started printing."
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino IDE to write the code for the project and used Wokwi to build the circuit and simulate it, And finally, I used MIT APP INVENTOR to build a mobile app for this project."
+    },
+    {
+     "t": "h",
+     "text": "Electronics"
+    },
+    {
+     "t": "p",
+     "html": "These are the hardware components used to make this project with the number you need for each component. Make sure you're using the same components for the same output"
+    },
+    {
+     "t": "p",
+     "html": "So You want to build this project?"
+    },
+    {
+     "t": "p",
+     "html": "You will need to use Wokwi to simulate it."
+    },
+    {
+     "t": "p",
+     "html": "You will need the following components."
+    },
+    {
+     "t": "p",
+     "html": "You won't find an IR in Wokwi, So I used a Pushbutton instead."
+    },
+    {
+     "t": "p",
+     "html": "There are some missing components like the mp3 and speaker but we will see how they work in the hardware section"
+    },
+    {
+     "t": "p",
+     "html": "Here's a step by step for building this circuit."
+    },
+    {
+     "t": "p",
+     "html": "Caution!! Make sure you're using the same pins or you'll have to change the code later."
+    },
+    {
+     "t": "h",
+     "text": "Simulation Video"
+    },
+    {
+     "t": "p",
+     "html": "This video shows the two control methods (Manual, Wireless)"
+    },
+    {
+     "t": "p",
+     "html": "I used a 5V adapter since all of my components require no more than 5V."
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "p",
+     "html": "So you've made it this far, You must be serious about building this project\nFor the next step, You will need to build a mobile application that follows this flow chart"
+    },
+    {
+     "t": "p",
+     "html": "I used MIT APP Inventor To make it but you can use any way you want.\nBut make sure that it uses Bluetooth clients"
+    },
+    {
+     "t": "p",
+     "html": "We are down to my favorite part the coding"
+    },
+    {
+     "t": "p",
+     "html": "First part are the libraries you need to build this project"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include \"RTClib.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include \"Arduino.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include \"DFRobotDFPlayerMini.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;SoftwareSerial.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Next up are the global variables\nI used a lot of global variables because there were a lot of state changes and a lot of variables that need to retain its values"
+    },
+    {
+     "t": "p",
+     "html": "The int variables are either pins or some global variables that I needed later in my code that need to retain their value during more than one while loop."
+    },
+    {
+     "t": "p",
+     "html": "The bool variables are just flags to keep track of whether the alarm is on or not and to see if we reached the alarm point and if we connected to Bluetooth or not."
+    },
+    {
+     "t": "p",
+     "html": "The char variables are for the Cursor of the LCD or the coming reading from the Bluetooth Module."
+    },
+    {
+     "t": "p",
+     "html": "Finally, the long values are used to handle delays and debouncing."
+    },
+    {
+     "t": "p",
+     "html": "/************* Object instances *************/"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27, 20, 4);"
+    },
+    {
+     "t": "p",
+     "html": "RTC_DS1307 rtc;"
+    },
+    {
+     "t": "p",
+     "html": "SoftwareSerial FPSerial( /*rx =*/ 5, /*tx =*/ 6);"
+    },
+    {
+     "t": "p",
+     "html": "DFRobotDFPlayerMini myDFPlayer;"
+    },
+    {
+     "t": "p",
+     "html": "/*********** Global int variables ***********/"
+    },
+    {
+     "t": "p",
+     "html": "int mode = 0, x = A1, y = A0, sw = 2, navigateX = 0, navigateY = 0, timeH = 0,"
+    },
+    {
+     "t": "p",
+     "html": "timeHH = 0, timeM = 0, timeMM = 0, timeS = 0, timeSS = 0, buzzer = 3,"
+    },
+    {
+     "t": "p",
+     "html": "alarmH = 0, alarmHH = 0, alarmM = 0, alarmMM = 0, alarmHours = 0, alarmMinutes = 0,"
+    },
+    {
+     "t": "p",
+     "html": "alarmState = 0, ballCount = 1, ballsEntered = 0, IR = 4, tempBall = 1, bestScore = 0,"
+    },
+    {
+     "t": "p",
+     "html": "score = 0, song = 5, volume = 20, tempSong = 1, stopWatchH = 0, stopWatchHH = 0, stopWatchM = 0, stopWatchMM = 0, stopWatchHours = 0, stopWatchMinutes = 0;"
+    },
+    {
+     "t": "p",
+     "html": "/********** Global boolean variables **********/"
+    },
+    {
+     "t": "p",
+     "html": "bool alarmOn = false, alarmBuzzer = false, ble = false, stopWatchOn = false;"
+    },
+    {
+     "t": "p",
+     "html": "/******** Global String variables *************/"
+    },
+    {
+     "t": "p",
+     "html": "String time, date, secondsString, minutesString,hoursString;"
+    },
+    {
+     "t": "p",
+     "html": "/********** Global char variables *************/"
+    },
+    {
+     "t": "p",
+     "html": "char timeChar[9] = {"
+    },
+    {
+     "t": "p",
+     "html": "0"
+    },
+    {
+     "t": "p",
+     "html": "}, cursor = 0, reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "char * songNames[] = {"
+    },
+    {
+     "t": "p",
+     "html": "\"SonoChinoSadame\","
+    },
+    {
+     "t": "p",
+     "html": "\"BloodyStream\","
+    },
+    {
+     "t": "p",
+     "html": "\"StandProud\","
+    },
+    {
+     "t": "p",
+     "html": "\"EndOfTheWorld\","
+    },
+    {
+     "t": "p",
+     "html": "\"CrazyNoisyTown\","
+    },
+    {
+     "t": "p",
+     "html": "\"Chase\","
+    },
+    {
+     "t": "p",
+     "html": "\"GreatDays\","
+    },
+    {
+     "t": "p",
+     "html": "\"FightingGold\","
+    },
+    {
+     "t": "p",
+     "html": "\"BetrayerRequiem\","
+    },
+    {
+     "t": "p",
+     "html": "\"StoneOcean\""
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "/********* Global timing variables *******/"
+    },
+    {
+     "t": "p",
+     "html": "unsigned long previousMillis = 0, currentMillis = 0, alarmPrevMillis = 0,"
+    },
+    {
+     "t": "p",
+     "html": "alarmCurrentMillis = 0, navigateCurrent = 0, navigatePrev = 0, stopWatchCurrent = 0,"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchPrev = 0;"
+    },
+    {
+     "t": "p",
+     "html": "This upcoming section is for the Custom character on the LCD, I built it using <a href=\"https://maxpromer.github.io/LCD-Character-Creator/\" rel=\"nofollow ugc noopener\" target=\"_blank\">THIS</a>.\nyou can see the custom shape right below."
+    },
+    {
+     "t": "p",
+     "html": "byte right[] = {"
+    },
+    {
+     "t": "p",
+     "html": "B00000,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00010,"
+    },
+    {
+     "t": "p",
+     "html": "B11111,"
+    },
+    {
+     "t": "p",
+     "html": "B00010,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00000"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "byte left[] = {"
+    },
+    {
+     "t": "p",
+     "html": "B00000,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B01000,"
+    },
+    {
+     "t": "p",
+     "html": "B11111,"
+    },
+    {
+     "t": "p",
+     "html": "B01000,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00000"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "byte buzz[] = {"
+    },
+    {
+     "t": "p",
+     "html": "B00000,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B01110,"
+    },
+    {
+     "t": "p",
+     "html": "B11111,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00000"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "byte bluetooth[] = {"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00110,"
+    },
+    {
+     "t": "p",
+     "html": "B10111,"
+    },
+    {
+     "t": "p",
+     "html": "B01110,"
+    },
+    {
+     "t": "p",
+     "html": "B01111,"
+    },
+    {
+     "t": "p",
+     "html": "B10110,"
+    },
+    {
+     "t": "p",
+     "html": "B00100,"
+    },
+    {
+     "t": "p",
+     "html": "B00000"
+    },
+    {
+     "t": "p",
+     "html": "};"
+    },
+    {
+     "t": "p",
+     "html": "Now we start the real talk, Up first we have the setup() function.\nThis function begins by initializing the RTC and the LCD and turning its backlight on.\nAfter that, I saved the memory locations 0,1,2,3 for the custom shapes that I made above.\nNext up, We have the pins' direction, I set them as INPUT / OUTPUT based on its functionality.\nIf it's a Sensor/Action component then it's an INPUT.\nIf it's a Speaker then it's an OUTPUT"
+    },
+    {
+     "t": "p",
+     "html": "Then I started the serial communication with the Arduino for the Bluetooth Module.\nThe next part is just the login page\nYou can't move pass it unless you press the button on your joystick or you connect using the application which will send the letter 'z' meaning you're now connected to Bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "rtc.begin(); //RTC Start"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init(); //LCD initalization"
+    },
+    {
+     "t": "p",
+     "html": "FPSerial.begin(9600); //Software Serail for the MP# player"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.begin(FPSerial, /*isACK = */ true, /*doReset = */ true);"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volume(volume); //Set volume value. From 0 to 30"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight(); // LCD backlight on"
+    },
+    {
+     "t": "p",
+     "html": "/******** Creating custom charcters *********/"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(0, right);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(1, left);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(2, buzz);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(3, bluetooth);"
+    },
+    {
+     "t": "p",
+     "html": "/************* Pin Directions *************/"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(y, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(x, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(sw, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzzer, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IR, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "/******* Normal Serial for bluetooth *******/"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "/************* Program start *************/"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Press the joystick\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Connect To BLuetooth\");"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(11);"
+    },
+    {
+     "t": "p",
+     "html": "//Wait untill the joystick is pressed or untill you connect to the app"
+    },
+    {
+     "t": "p",
+     "html": "while (digitalRead(sw) == HIGH &amp;&amp; Serial.available() == 0);"
+    },
+    {
+     "t": "p",
+     "html": "reading = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "if (reading == 'z') {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(12);"
+    },
+    {
+     "t": "p",
+     "html": "ble = true;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "/******* Store inital timing variables *******/"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "alarmPrevMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "navigatePrev = millis();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "showItems(); //Show the menu"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The second function is the loop() function."
+    },
+    {
+     "t": "p",
+     "html": "This function is controlled via the mode variable."
+    },
+    {
+     "t": "p",
+     "html": "If you change the mode you change what will happen in the game."
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "if (mode == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "homeScreen();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "setClk();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 2) {"
+    },
+    {
+     "t": "p",
+     "html": "setAlarm();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 3) {"
+    },
+    {
+     "t": "p",
+     "html": "setBalls();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 4) {"
+    },
+    {
+     "t": "p",
+     "html": "highScoreMode();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 5) {"
+    },
+    {
+     "t": "p",
+     "html": "setCustomRingtone();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 6) {"
+    },
+    {
+     "t": "p",
+     "html": "stopWatch();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Up next you have the showItems() functions."
+    },
+    {
+     "t": "p",
+     "html": "This one is so basic it just shows you the menu on the LCD."
+    },
+    {
+     "t": "p",
+     "html": "And shows the Bluetooth Icon if you're connected to the Bluetooth Module."
+    },
+    {
+     "t": "p",
+     "html": "void showItems() {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"CLK\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Alarm\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Balls:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(ballCount);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(1, 3);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Highscore\");"
+    },
+    {
+     "t": "p",
+     "html": "if (ble) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(3);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(16, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Ring\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(16, 3);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Stop\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The navigate()function is pretty simple."
+    },
+    {
+     "t": "p",
+     "html": "We check if the Joystick readings have changed or not.\nIf we took the reading and it's less than 100 then it's going right or down based on what we are reading right now.\nIf it's more than 900 then he has to go left or up."
+    },
+    {
+     "t": "p",
+     "html": "I've shown you here the code for X and Y is the same.\nExcept you need to change the value of X also when you change the value of Y."
+    },
+    {
+     "t": "p",
+     "html": "The next part to read is if there's a message from the Bluetooth."
+    },
+    {
+     "t": "p",
+     "html": "The last part of this function is to check if there's a message or if I press the Joystick button.\nDepending on the location of the Arrow we will change the mode and make some adjustments to some variables."
+    },
+    {
+     "t": "p",
+     "html": "I'm showing the code for only getting into the setClk(); Function the rest of the functions uses the same logic but we make another variables equals 0."
+    },
+    {
+     "t": "p",
+     "html": "Caution!! Make sure that you set the reading back to 0 as it's used to navigate inside the other modes as well."
+    },
+    {
+     "t": "p",
+     "html": "void navigate() {"
+    },
+    {
+     "t": "p",
+     "html": "//Read the bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "if (Serial.available() &gt; 0) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//check the analog and the bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(x) &lt; 100 || reading == 'a') {"
+    },
+    {
+     "t": "p",
+     "html": "navigateCurrent = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (navigateCurrent - navigatePrev &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "navigatePrev = navigateCurrent;"
+    },
+    {
+     "t": "p",
+     "html": "//clear the reading so you don't keep going in the same direction if the reading is 0"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(navigateX, navigateY);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \"); //to clear the arrow"
+    },
+    {
+     "t": "p",
+     "html": "if (navigateY == 0 || navigateY == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 15;"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (navigateY == 3 || navigateY == 2) {"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 15;"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 3;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(navigateX, navigateY);"
+    },
+    {
+     "t": "p",
+     "html": "//to show the arrow after calculations"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(x) &gt; 900 || reading == 'd') {"
+    },
+    {
+     "t": "p",
+     "html": "navigateCurrent = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (navigateCurrent - navigatePrev &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "navigatePrev = navigateCurrent;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(navigateX, navigateY);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(navigateX, navigateY);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//If you pressed enter"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "//show the arrow back"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Back\");"
+    },
+    {
+     "t": "p",
+     "html": "//depndeing on the location of the cursor we will choose what mode to change into"
+    },
+    {
+     "t": "p",
+     "html": "if ((navigateX == 0 &amp;&amp; navigateY == 0)) {"
+    },
+    {
+     "t": "p",
+     "html": "mode = 1;"
+    },
+    {
+     "t": "p",
+     "html": "//making some global vars to 0 to start from the beginning"
+    },
+    {
+     "t": "p",
+     "html": "timeH = 0;"
+    },
+    {
+     "t": "p",
+     "html": "timeHH = 0;"
+    },
+    {
+     "t": "p",
+     "html": "timeM = 0;"
+    },
+    {
+     "t": "p",
+     "html": "timeMM = 0;"
+    },
+    {
+     "t": "p",
+     "html": "timeS = 0;"
+    },
+    {
+     "t": "p",
+     "html": "timeSS = 0;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.cursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Set:00:00:00\");"
+    },
+    {
+     "t": "p",
+     "html": "cursor = 6;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The first function that you see is the homeScreen()."
+    },
+    {
+     "t": "p",
+     "html": "It basically gets the time from the RTC and shows it after formatting it in the format \"HH:MM:SS\"."
+    },
+    {
+     "t": "p",
+     "html": "Then we check for the alarm and navigation changes."
+    },
+    {
+     "t": "p",
+     "html": "void homeScreen() {"
+    },
+    {
+     "t": "p",
+     "html": "//Every second show the new clock"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 1000) {"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "DateTime now = rtc.now();"
+    },
+    {
+     "t": "p",
+     "html": "//Some string formatting to have the clock as 00:00:00"
+    },
+    {
+     "t": "p",
+     "html": "if (now.second() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "secondsString = '0' + String(now.second());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "secondsString = String(now.second());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (now.minute() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "minutesString = '0' + String(now.minute());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "minutesString = String(now.minute());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (now.hour() &lt; 10) {"
+    },
+    {
+     "t": "p",
+     "html": "hoursString = '0' + String(now.hour());"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "hoursString = String(now.hour());"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Compine the strings"
+    },
+    {
+     "t": "p",
+     "html": "time = hoursString + ':' + minutesString + ':' + secondsString;"
+    },
+    {
+     "t": "p",
+     "html": "//Turn them into a char array to print them into LCD"
+    },
+    {
+     "t": "p",
+     "html": "time.toCharArray(timeChar, 9);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(timeChar);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Checking on the alarm"
+    },
+    {
+     "t": "p",
+     "html": "alarm();"
+    },
+    {
+     "t": "p",
+     "html": "//Checking on the navigation"
+    },
+    {
+     "t": "p",
+     "html": "navigate();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The next function that you see is the alarm()."
+    },
+    {
+     "t": "p",
+     "html": "This function just checks if the alarm is on and we haven't played the songs yet.\nIf this is true we play the song and wait until a ball is entered."
+    },
+    {
+     "t": "p",
+     "html": "If a ball is entered then we check if it's the same as the set number of balls."
+    },
+    {
+     "t": "p",
+     "html": "If we have the same number of balls we just turn off the alarm."
+    },
+    {
+     "t": "p",
+     "html": "void alarm() {"
+    },
+    {
+     "t": "p",
+     "html": "//If the alarm is set and we haven't played the buzzer"
+    },
+    {
+     "t": "p",
+     "html": "if (alarmOn &amp;&amp; !alarmBuzzer) {"
+    },
+    {
+     "t": "p",
+     "html": "//Show the alarm icon"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(9, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(2);"
+    },
+    {
+     "t": "p",
+     "html": "//Take the current time"
+    },
+    {
+     "t": "p",
+     "html": "DateTime now = rtc.now();"
+    },
+    {
+     "t": "p",
+     "html": "//Compare it with the alarm"
+    },
+    {
+     "t": "p",
+     "html": "if (alarmHours == int(now.hour()) &amp;&amp; alarmMinutes == int(now.minute())) {"
+    },
+    {
+     "t": "p",
+     "html": "//just turn the alarm on"
+    },
+    {
+     "t": "p",
+     "html": "alarmBuzzer = true;"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(song);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//IR sensor reading and the buzzer is on"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(IR) == LOW &amp;&amp; alarmBuzzer) {"
+    },
+    {
+     "t": "p",
+     "html": "//wait a small amount for the ball to fall"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 250) {"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "//Calculate the balls entered"
+    },
+    {
+     "t": "p",
+     "html": "ballsEntered++;"
+    },
+    {
+     "t": "p",
+     "html": "//Show how many are in"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"IN:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(ballsEntered);"
+    },
+    {
+     "t": "p",
+     "html": "//Check if you can turn off the alarm"
+    },
+    {
+     "t": "p",
+     "html": "if (ballsEntered == ballCount) {"
+    },
+    {
+     "t": "p",
+     "html": "alarmOn = false;"
+    },
+    {
+     "t": "p",
+     "html": "alarmBuzzer = false;"
+    },
+    {
+     "t": "p",
+     "html": "alarmState = 0;"
+    },
+    {
+     "t": "p",
+     "html": "alarmHours = 0;"
+    },
+    {
+     "t": "p",
+     "html": "alarmMinutes = 0;"
+    },
+    {
+     "t": "p",
+     "html": "ballsEntered = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopSongs();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(9, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The first mode function that you see is the setClk()."
+    },
+    {
+     "t": "p",
+     "html": "Basically, This function checks if you moved the Joystick right or sent the letter 'a'."
+    },
+    {
+     "t": "p",
+     "html": "If this is true we move the LCD cursor."
+    },
+    {
+     "t": "p",
+     "html": "And depending on the position of the cursor if we sent 'b' or moved the Joystick up we then increased that number by 1."
+    },
+    {
+     "t": "p",
+     "html": "The modulus is so we loop back to 0."
+    },
+    {
+     "t": "p",
+     "html": "After that, We checked if we sent 'e' or pressed the Joystick switch."
+    },
+    {
+     "t": "p",
+     "html": "If this is true we save the current time and go to the backPage()function."
+    },
+    {
+     "t": "p",
+     "html": "If we move the Joystick to the left or send 'd' then we go back and don't save anything."
+    },
+    {
+     "t": "p",
+     "html": "void setClk() {"
+    },
+    {
+     "t": "p",
+     "html": "if (Serial.available() &gt; 0) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//We move the cursor with every right movment"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(x) &lt; 100 || reading == 'a') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "cursor++;"
+    },
+    {
+     "t": "p",
+     "html": "//Set the cursor back to 6 if it goes bigger than 13 (which is max cursor for the 00:00:00)"
+    },
+    {
+     "t": "p",
+     "html": "if (cursor &gt; 13) {"
+    },
+    {
+     "t": "p",
+     "html": "cursor = 6;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Move the cursor one more step after it's at the ':'"
+    },
+    {
+     "t": "p",
+     "html": "if (cursor == 8 || cursor == 11) {"
+    },
+    {
+     "t": "p",
+     "html": "cursor++;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//Depnding on the cursor place if you moved the joystick up you can set the clock"
+    },
+    {
+     "t": "p",
+     "html": "switch (cursor) {"
+    },
+    {
+     "t": "p",
+     "html": "case 6:"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(y) &gt; 900 || reading == 'b') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "timeH = (timeH + 1) % 3;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(timeH);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//If you pressed enter you will save the time"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "backPage();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//If you moved the joystick backwards you will not save the time"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(x) &gt; 900 || reading == 'd') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The next function is the backPage()."
+    },
+    {
+     "t": "p",
+     "html": "So this function only gets called when you want to save changes."
+    },
+    {
+     "t": "p",
+     "html": "depending on the mode variable."
+    },
+    {
+     "t": "li",
+     "html": "If you were in mode 1 then you want to change the RTC clock"
+    },
+    {
+     "t": "li",
+     "html": "If you were in mode 2 then you want to set the alarm"
+    },
+    {
+     "t": "li",
+     "html": "If you were in mode 3 then you want to set the balls"
+    },
+    {
+     "t": "li",
+     "html": "If you were in mode 4 then you want to set the high score"
+    },
+    {
+     "t": "li",
+     "html": "If you were in mode 5 then you want to set the custom ringtone"
+    },
+    {
+     "t": "p",
+     "html": "void backPage() {"
+    },
+    {
+     "t": "p",
+     "html": "//If you're coming from the set clock method you need to set te clock"
+    },
+    {
+     "t": "p",
+     "html": "if (mode == 1) {"
+    },
+    {
+     "t": "p",
+     "html": "//Calculated the Hours minutes and seconds"
+    },
+    {
+     "t": "p",
+     "html": "int hoursAdjust = timeH * 10 + timeHH;"
+    },
+    {
+     "t": "p",
+     "html": "int minutesAdjust = timeM * 10 + timeMM;"
+    },
+    {
+     "t": "p",
+     "html": "int secondsAdjust = timeS * 10 + timeSS;"
+    },
+    {
+     "t": "p",
+     "html": "//Get the current date"
+    },
+    {
+     "t": "p",
+     "html": "DateTime now = rtc.now();"
+    },
+    {
+     "t": "p",
+     "html": "//set the clock with current date and the new time;"
+    },
+    {
+     "t": "p",
+     "html": "rtc.adjust(DateTime(now.year(), now.month(), now.day(), hoursAdjust, minutesAdjust, secondsAdjust));"
+    },
+    {
+     "t": "p",
+     "html": "//return home"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 2) {"
+    },
+    {
+     "t": "p",
+     "html": "//Calculated the Hours minutes"
+    },
+    {
+     "t": "p",
+     "html": "alarmHours = alarmH * 10 + alarmHH;"
+    },
+    {
+     "t": "p",
+     "html": "alarmMinutes = alarmM * 10 + alarmMM;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "//Show the bell icon and the arrow"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(9, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(2);"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 3) {"
+    },
+    {
+     "t": "p",
+     "html": "//Change the ball count"
+    },
+    {
+     "t": "p",
+     "html": "ballCount = tempBall;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 4) {"
+    },
+    {
+     "t": "p",
+     "html": "//Change the HighScore"
+    },
+    {
+     "t": "p",
+     "html": "if (score &gt;= bestScore) {"
+    },
+    {
+     "t": "p",
+     "html": "bestScore = score;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "score = 0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (mode == 5) {"
+    },
+    {
+     "t": "p",
+     "html": "//Change the song of the alarm;"
+    },
+    {
+     "t": "p",
+     "html": "song = tempSong + 1;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "showItems();"
+    },
+    {
+     "t": "p",
+     "html": "navigateY = 0;"
+    },
+    {
+     "t": "p",
+     "html": "navigateX = 0;"
+    },
+    {
+     "t": "p",
+     "html": "mode = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The setAlarm() function is a copy of setClk()."
+    },
+    {
+     "t": "p",
+     "html": "So I'll only show the difference between them."
+    },
+    {
+     "t": "p",
+     "html": "The first difference is that we use different variables to store the alarm values."
+    },
+    {
+     "t": "p",
+     "html": "and then when we press the Joystick switch we set the alarmOn = true."
+    },
+    {
+     "t": "p",
+     "html": "void setAlarm() {"
+    },
+    {
+     "t": "p",
+     "html": "switch (cursor) {"
+    },
+    {
+     "t": "p",
+     "html": "case 8:"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(y) &gt; 900 || reading == 'b') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "alarmH = (alarmH + 1) % 3;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(alarmH);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "alarmOn = true;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "backPage();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The setBalls()function uses the same slection method of setClk()."
+    },
+    {
+     "t": "p",
+     "html": "So you'll have to move the Joystick up to increase the number of balls."
+    },
+    {
+     "t": "p",
+     "html": "void setBalls() {"
+    },
+    {
+     "t": "p",
+     "html": "if (Serial.available() &gt; 0) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(y) &gt; 900 || reading == 'b') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "tempBall = ((tempBall + 1) % 10);"
+    },
+    {
+     "t": "p",
+     "html": "if (tempBall == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "tempBall = 1;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(tempBall);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The highScoreMode()function is pretty simple."
+    },
+    {
+     "t": "p",
+     "html": "All that's doing is waiting for the IR sensor to read after that it increases the score and shows the current score."
+    },
+    {
+     "t": "p",
+     "html": "And if you press enter or back it checks if your score is bigger than the best score and then it'll check if you have a high score or not."
+    },
+    {
+     "t": "p",
+     "html": "void highScoreMode() {"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(IR) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "if (score &gt;= bestScore) {"
+    },
+    {
+     "t": "p",
+     "html": "bestScore = score;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "score = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(bestScore);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The setCustomRingtone() function uses the same selection method of setClk()."
+    },
+    {
+     "t": "p",
+     "html": "So you'll have to move the Joystick up to move to the next song."
+    },
+    {
+     "t": "p",
+     "html": "We have to stop the songs when we press enter and when we hit back not only pause the songs."
+    },
+    {
+     "t": "p",
+     "html": "So this is done via stopSongs()."
+    },
+    {
+     "t": "p",
+     "html": "void setCustomRingtone() {"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(y) &gt; 900 || reading == 'b') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "//increase the temp song number by one and have it mod the number of elements of the songs array to loop"
+    },
+    {
+     "t": "p",
+     "html": "tempSong = ((tempSong + 1) % (sizeof(songNames) / sizeof(songNames[0])));"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\" \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(songNames[tempSong]);"
+    },
+    {
+     "t": "p",
+     "html": "//array starts @ index 0 and songs is @ index 1"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(tempSong + 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(4, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopSongs();"
+    },
+    {
+     "t": "p",
+     "html": "backPage();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The stopSongs() function is pretty simple it only moves next then back to the song and pauses the song."
+    },
+    {
+     "t": "p",
+     "html": "void stopSongs() {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.next(); //Play next mp3"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.previous(); //Play previous mp3"
+    },
+    {
+     "t": "p",
+     "html": "delay(200);"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.pause(); //pause the mp3"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "The stopWatch() function is the same as setClk()."
+    },
+    {
+     "t": "p",
+     "html": "But you will need to do everything on the same screen that's it."
+    },
+    {
+     "t": "p",
+     "html": "So you just select the time you want the stopwatch to count."
+    },
+    {
+     "t": "p",
+     "html": "Then you press enter."
+    },
+    {
+     "t": "p",
+     "html": "When this time is reached the stopwatch will use the same song as the alarm."
+    },
+    {
+     "t": "p",
+     "html": "You can press enter again to stop it."
+    },
+    {
+     "t": "p",
+     "html": "void stopWatch() {"
+    },
+    {
+     "t": "p",
+     "html": "//if there's no stop watch you can set the stopwatch"
+    },
+    {
+     "t": "p",
+     "html": "if (!stopWatchOn) {"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(x) &lt; 100 || reading == 'a') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "cursor++;"
+    },
+    {
+     "t": "p",
+     "html": "if (cursor &gt; 12) {"
+    },
+    {
+     "t": "p",
+     "html": "cursor = 8;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (cursor == 10) {"
+    },
+    {
+     "t": "p",
+     "html": "cursor++;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "switch (cursor) {"
+    },
+    {
+     "t": "p",
+     "html": "case 8:"
+    },
+    {
+     "t": "p",
+     "html": "if (analogRead(y) &gt; 900 || reading == 'b') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchH = (stopWatchH + 1) % 10;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(stopWatchH);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//if the stopwatch is running"
+    },
+    {
+     "t": "p",
+     "html": "else if (stopWatchOn) {"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchCurrent = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (stopWatchCurrent - stopWatchPrev &gt;= 60000) {"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchPrev = stopWatchCurrent;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMinutes--;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMinutes = max(0, stopWatchMinutes);"
+    },
+    {
+     "t": "p",
+     "html": "if (stopWatchMinutes == 0 &amp;&amp; stopWatchHours &gt; 0) {"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMinutes = 59;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchHours--;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchHours = max(0, stopWatchHours);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (stopWatchHours == 0 &amp;&amp; stopWatchMinutes == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.play(song);"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchOn = false;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(stopWatchHours / 10);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(9, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(stopWatchHours % 10);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(11, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(stopWatchMinutes / 10);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(12, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(stopWatchMinutes % 10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//you can switch the stopwatch state by pressing enter"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(sw) == LOW || reading == 'e') {"
+    },
+    {
+     "t": "p",
+     "html": "currentMillis = millis();"
+    },
+    {
+     "t": "p",
+     "html": "if (currentMillis - previousMillis &gt;= 500) {"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 300, 20);"
+    },
+    {
+     "t": "p",
+     "html": "previousMillis = currentMillis;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchOn = !stopWatchOn;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchHours = stopWatchH * 10 + stopWatchHH;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMinutes = stopWatchM * 10 + stopWatchMM;"
+    },
+    {
+     "t": "p",
+     "html": "stopSongs();"
+    },
+    {
+     "t": "p",
+     "html": "if (stopWatchOn) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noCursor();"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchH = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchHH = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchM = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMM = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (!stopWatchOn) {"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchHours = 0;"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchMinutes = 0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(8, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"00:00\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.cursor();"
+    },
+    {
+     "t": "p",
+     "html": "cursor = 8;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(cursor, 1);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "stopWatchPrev = millis();"
+    },
+    {
+     "t": "p",
+     "html": "reading = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "So, If you want to build this project, You will need the following components."
+    },
+    {
+     "t": "li",
+     "html": "LCD 20x4"
+    },
+    {
+     "t": "li",
+     "html": "RTC DS 1304"
+    },
+    {
+     "t": "li",
+     "html": "Joystick module"
+    },
+    {
+     "t": "li",
+     "html": "IR sensor"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires"
+    },
+    {
+     "t": "li",
+     "html": "Mp3 module"
+    },
+    {
+     "t": "li",
+     "html": "Speaker 4 Ohm 10 watts"
+    },
+    {
+     "t": "p",
+     "html": "First we got to test the components, Up first we have the LCD."
+    },
+    {
+     "t": "p",
+     "html": "You can get the address of the LCD from the A0 A1 A2 on the back of the I2C module."
+    },
+    {
+     "t": "p",
+     "html": "The default address is 0x27 but you can change it by shortening these points together"
+    },
+    {
+     "t": "p",
+     "html": "Next up we have the IR sensor, Its a simple sensor really if there's an object infront of it it returns LOW otherwise it returns HIGH."
+    },
+    {
+     "t": "p",
+     "html": "Here's a video testing it"
+    },
+    {
+     "t": "p",
+     "html": "Now we have the Joystick module, It is made up of two potentiometers working in the x-axis and the y-axis and a push button."
+    },
+    {
+     "t": "p",
+     "html": "Here's a video testing it:"
+    },
+    {
+     "t": "p",
+     "html": "Up next we have the RTC module. It uses the DS1307 IC with a 32.768kHZ crystal oscillator, It uses a range or predefined addresses to tell you the time and date using I2C bus serial communication."
+    },
+    {
+     "t": "p",
+     "html": "Here's a video testing it:"
+    },
+    {
+     "t": "p",
+     "html": "For the next component, we have the Buzzer."
+    },
+    {
+     "t": "p",
+     "html": "The Buzzer uses a Piezoelectric martial that produces sounds when it's hit with different levels of electricity."
+    },
+    {
+     "t": "p",
+     "html": "For the next component, we have the Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "This component has Bluetooth chip built inside of it that you can communicate with it using Serial communication."
+    },
+    {
+     "t": "p",
+     "html": "For the last components, We have the Speaker and the Mp3 Module."
+    },
+    {
+     "t": "p",
+     "html": "The Mp3 Module is a simple microcontroller that uses serial communication to communicate and depending on the address you send to it it does a specific action."
+    },
+    {
+     "t": "p",
+     "html": "Here's a video testing them:"
+    },
+    {
+     "t": "p",
+     "html": "Now i just uploaded the .ino file and tested everything in the System and it worked out Great."
+    },
+    {
+     "t": "p",
+     "html": "And now for the Grand final mounting the components into the Enclosure"
+    },
+    {
+     "t": "p",
+     "html": "And boom there you have it one Dunk Time for you."
+    },
+    {
+     "t": "p",
+     "html": "Here it's after some touches (Thanks ✨Dina✨ and ❇️Israa❇️)."
+    },
+    {
+     "t": "p",
+     "html": "🥁 And now with the grand finale wit the project showcase. 🥁"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hady Told me to add a sound to indicate that you can connect to Bluetooth and it made the project 10x better."
+    },
+    {
+     "t": "p",
+     "html": "Also, Mego told me that the design was to THICC and I needed to narrow it down more and that advice was quite helpful so that we don't waste any material."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I didn't understand how to work with the MP3 module and when I got it Hady helped me with some links like this <a href=\"https://forum.arduino.cc/t/anyone-got-an-mp3-player-code-that-works/984488\" rel=\"nofollow ugc noopener\" target=\"_blank\">one</a>."
+    },
+    {
+     "t": "p",
+     "html": "Also, I had to redesign the sides base, And top because it was too THICC so I would advise anyone to make their design smaller."
+    },
+    {
+     "t": "p",
+     "html": "And also i had to cut a hole in the back and in the side for the rosetta for the power of the arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-basketball-alarm-clock/01.webp",
+     "w": 564,
+     "h": 584
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would add that you can select the Date also for the alarm so you can set it on a specific day and a specific time."
+    },
+    {
+     "t": "p",
+     "html": "Also, I would add the ability to set multiple alarms at once."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Simulation"
+    },
+    {
+     "t": "p",
+     "html": "Application [APK]"
+    },
+    {
+     "t": "p",
+     "html": "Top [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Side Speaker[DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Top Bottom And Sides [PLT]"
+    },
+    {
+     "t": "p",
+     "html": "Side joystick [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Hoop [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Front [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "BB Bracket [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Bottom [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Code [INO]"
+    },
+    {
+     "t": "p",
+     "html": "Full Design [F3Z]"
+    },
+    {
+     "t": "p",
+     "html": "Back [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Angle Bracket [STL]"
+    }
+   ]
+  }
+ ]
+}

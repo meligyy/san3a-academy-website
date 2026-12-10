@@ -1,0 +1,646 @@
+{
+ "slug": "yasmeen-mahmoud-classroom-assistant-robot",
+ "name": "Yasmeen Mahmoud",
+ "project": "Classroom Assistant Robot",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Education & Kids",
+ "type": "Classroom & Study Aid",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-yasmeenmahmoud/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/cover.jpg",
+  "w": 1000,
+  "h": 1229
+ },
+ "videos": [],
+ "words": 1780,
+ "thin": false,
+ "excerpt": "",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I got inspired by someone's finale project of Maker diploma Omnia Ismail."
+    },
+    {
+     "t": "li",
+     "html": "I had the same idea at first but then I thought if making a robot to make students more engaging during the session and paying more attention in a fun way."
+    },
+    {
+     "t": "li",
+     "html": "My project idea revolves around creating a smart robot named Momo, designed to enhance student engagement during learning sessions. Momo will feature an LCD screen that incorporates a randomizer, making each interaction unpredictable and exciting."
+    },
+    {
+     "t": "li",
+     "html": "In addition to the randomizer, Momo will be equipped with a Neo Pixel for colorful visual effects and a speaker to provide responses to students' answers in a fun and dynamic way."
+    },
+    {
+     "t": "li",
+     "html": "The playful responses, combined with the element of surprise from the randomizer, will help maintain students' attention throughout the session. This approach is intended to create an interactive learning environment where students are more focused and less likely to feel bored. By incorporating these features."
+    },
+    {
+     "t": "li",
+     "html": "Momo aims to make learning more enjoyable and stimulating, ultimately fostering a more engaging classroom experience."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "I used fusion 360 for the CAD process by sketching every part of the project with specific dimensions then added components using Grab CAD site to mount them in the robot body."
+    },
+    {
+     "t": "li",
+     "html": "The robot has 5 Parts:"
+    },
+    {
+     "t": "li",
+     "html": "Head"
+    },
+    {
+     "t": "li",
+     "html": "Body &amp; Legs"
+    },
+    {
+     "t": "li",
+     "html": "Box for candies or question paper."
+    },
+    {
+     "t": "li",
+     "html": "Hands"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/01.webp",
+     "w": 600,
+     "h": 600
+    },
+    {
+     "t": "h",
+     "text": "1.Head:"
+    },
+    {
+     "t": "p",
+     "html": "I made it in box shape and attached it to the rest of robot body by making base for it."
+    },
+    {
+     "t": "h",
+     "text": "Head sketches"
+    },
+    {
+     "t": "p",
+     "html": "Front part of the Head I made an rectangular opening in it for the Neo pixel matrix 65*65mm and made opening for the sides taps and T-slot to be attached to the base bottom"
+    },
+    {
+     "t": "p",
+     "html": "Support for the Neo pixel and it will be attached to the pixel from the back and made opening for screw and nuts to be mounted on the front face"
+    },
+    {
+     "t": "p",
+     "html": "Side part of the head, made taps on the sides to be attached to the front and the back parts of the head"
+    },
+    {
+     "t": "p",
+     "html": "Back part of the Head I made an rectangular opening in it for the Neo pixel matrix with T-slot and taps openings."
+    },
+    {
+     "t": "p",
+     "html": "Top part of the head and it will be attached to the pixel from the back with taps."
+    },
+    {
+     "t": "h",
+     "text": "2.Body & Legs:"
+    },
+    {
+     "t": "li",
+     "html": "I made a front panel with legs that are intended to be attached to the main body of the structure. The legs are flared at the bottom for added stability and are integrated into the overall structure, with a central arch providing clearance."
+    },
+    {
+     "t": "li",
+     "html": "Added some openings for the speaker, LCD screen and push buttons"
+    },
+    {
+     "t": "li",
+     "html": "Used grabcad website to get the components for mounting in the design."
+    },
+    {
+     "t": "h",
+     "text": "Body & Legs sketches"
+    },
+    {
+     "t": "p",
+     "html": "Front &amp; Back part of the body:"
+    },
+    {
+     "t": "li",
+     "html": "Started by drawing a rectangle from origin point to be fully defined 170*190mm."
+    },
+    {
+     "t": "li",
+     "html": "Then drawn another two rectangles from down 100*70mm (legs) and added lines to make its base looks like a feet to give the robot support."
+    },
+    {
+     "t": "li",
+     "html": "Added openings for the tabs and t-slots and the speaker."
+    },
+    {
+     "t": "li",
+     "html": "Made a project for the LCD rectangular opening and the push button."
+    },
+    {
+     "t": "li",
+     "html": "Back part: sketched as the front body part with the same dimensions but without the LCD and speaker openings."
+    },
+    {
+     "t": "li",
+     "html": "extrude the whole plan 3mm then made extrude cut for the openings of the tabs and the components 3mm."
+    },
+    {
+     "t": "p",
+     "html": "Base part of the body:"
+    },
+    {
+     "t": "li",
+     "html": "Started by drawing a rectangle from origin point to be fully defined 100*190mm."
+    },
+    {
+     "t": "li",
+     "html": "Added tabs and t-slots."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3mm , then made extrude cut for the openings of the tabs and the t-slot 3mm ."
+    },
+    {
+     "t": "li",
+     "html": "added the Arduino the breadboard for mounting."
+    },
+    {
+     "t": "li",
+     "html": "made four circular opening for the Arduino by making project."
+    },
+    {
+     "t": "p",
+     "html": "Side part of the body:"
+    },
+    {
+     "t": "li",
+     "html": "Started by drawing a rectangle from origin point to be fully defined 100*158."
+    },
+    {
+     "t": "li",
+     "html": "Added tabs and t-slots."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3mm , then made extrude cut for the openings of the tabs and the t-slot 3mm ."
+    },
+    {
+     "t": "li",
+     "html": "then made copy of the side."
+    },
+    {
+     "t": "h",
+     "text": "3.Box:"
+    },
+    {
+     "t": "li",
+     "html": "sketched the front part in rectangular shape 65*190mm."
+    },
+    {
+     "t": "li",
+     "html": "sketched side part 60*65mm. and made copy of it."
+    },
+    {
+     "t": "li",
+     "html": "sketched base part 60*155mm."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3mm for all parts and extrude cut to the tap openings."
+    },
+    {
+     "t": "li",
+     "html": "used fillet feature for the front part (7.5mm for each edge)."
+    },
+    {
+     "t": "h",
+     "text": "4.Hands:"
+    },
+    {
+     "t": "li",
+     "html": "sketched the arm in rectangular shape 33*118mm."
+    },
+    {
+     "t": "li",
+     "html": "sketched an arc and t-slot."
+    },
+    {
+     "t": "li",
+     "html": "sketched the hand inn arc shape with two squares in 20*20mm dimension and used offset to make the inner arc."
+    },
+    {
+     "t": "li",
+     "html": "made copy of the arm and the hand."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3mm for all parts and extrude cut to the t-slot."
+    },
+    {
+     "t": "p",
+     "html": "After finishing the sketch and mounting the components I saved each part as dxf for laser cut"
+    },
+    {
+     "t": "h",
+     "text": "Software, Material and Machines:"
+    },
+    {
+     "t": "h",
+     "text": "RD works : is a software used for preparing the laser cut design."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/02.webp",
+     "w": 266,
+     "h": 266
+    },
+    {
+     "t": "p",
+     "html": "fab-lab machine - El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood, screws and nuts"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication process:"
+    },
+    {
+     "t": "li",
+     "html": "took the design dxf files on RDworks to check the paprmeters and start implemntation."
+    },
+    {
+     "t": "li",
+     "html": "added the robot name on the RDworks."
+    },
+    {
+     "t": "li",
+     "html": "adjusted the parameters (cut - power of 40 with 45 speed) then uploaded the file on the machine and added 3mm plywood on the machine and set the origin point ,the frame and checked the focus point before cutting."
+    },
+    {
+     "t": "li",
+     "html": "got the bow from 3axis website <a href=\"https://3axis.co/download/qommpxpo/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bow</a> then added it the RDworks during fabrication process."
+    },
+    {
+     "t": "li",
+     "html": "implemented the robot body before mounting the components to make sure that the size of the taps and the design were fabricated correctly."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Components:"
+    },
+    {
+     "t": "p",
+     "html": "An LCD I2C screen can display text or graphics, while a Neo Pixel 64 RGB LED matrix creates colorful lighting effects, both controlled by Arduino for interactive projects."
+    },
+    {
+     "t": "p",
+     "html": "A 4 Ohm, 10W speaker provides clear audio output, ideal for small projects. Paired with an MP3 module, it can play audio files like music or voice prompts, controlled by microcontrollers such as Arduino."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/03.webp",
+     "w": 404,
+     "h": 316
+    },
+    {
+     "t": "p",
+     "html": "A Bluetooth module allows wireless communication between devices, enabling data exchange and control via smartphones, computers, or other Bluetooth-enabled devices in Arduino projects."
+    },
+    {
+     "t": "p",
+     "html": "Breadboard allows you to easily connect electronic components without soldering."
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno is a microcontroller board"
+    },
+    {
+     "t": "p",
+     "html": "Jumber wires Easily link different parts on a breadboard."
+    },
+    {
+     "t": "h",
+     "text": "Building the circuit:"
+    },
+    {
+     "t": "p",
+     "html": "Used <a href=\"https://wokwi.com/projects/new/arduino-uno\" rel=\"nofollow ugc noopener\" target=\"_blank\">Wokwi</a> online software for building the circuit and added most of the neo pixel, mp3 module , speaker and Bluetooth module pictures to make the circuit as following:"
+    },
+    {
+     "t": "li",
+     "html": "connected the GND and 5V pins of the Arduino to the +ve and -ve rails on the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "connected the VCC and GND of each components to the +ve and -ve rail of the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "connected the signal pin of the neo pixel to pin 5 on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "connected the SCL and SDA of the LCD screen to A4 and A5 pins on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "connected the TX and RX of the mp3 module to pin 10 and 11 on Arduino also added 10K resistor for each and two speaker terminals that are on each side of the GND terminal to the speaker."
+    },
+    {
+     "t": "li",
+     "html": "connected the TX and RX of the Bluetooth module to the RX and TX pins of Arduino."
+    },
+    {
+     "t": "h",
+     "text": "For powering:"
+    },
+    {
+     "t": "li",
+     "html": "used 9v adaptor for the Arduino and connected it directly to the Arduino which supplies power to most of the components."
+    },
+    {
+     "t": "li",
+     "html": "used 5v adaptor as an additional power source for the Neo pixel due to the high current draw of the other components."
+    },
+    {
+     "t": "li",
+     "html": "used DC power connector to stabilize the 5V power input into the design."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software:"
+    },
+    {
+     "t": "h",
+     "text": "Code logic / pseudocode:"
+    },
+    {
+     "t": "p",
+     "html": "Include libraries of the components:"
+    },
+    {
+     "t": "li",
+     "html": "Include Liquidcrystal I2c library."
+    },
+    {
+     "t": "li",
+     "html": "Include Adafruit Neo pixel library."
+    },
+    {
+     "t": "li",
+     "html": "Include DF player mini library ( for mp3 module)."
+    },
+    {
+     "t": "p",
+     "html": "Defining:"
+    },
+    {
+     "t": "li",
+     "html": "defining neo pixel pin to pin 6."
+    },
+    {
+     "t": "li",
+     "html": "defining number of pixels in the neo pixel (64)."
+    },
+    {
+     "t": "li",
+     "html": "defining the MP3 RX to pin 10 and TX yo 11."
+    },
+    {
+     "t": "li",
+     "html": "defining the two arrays named smiley and sad using binary notation for the what should be shown on the neo pixel. Each array contains a series of 32-bit unsigned integers (uint32_t) that likely represent binary data for patterns."
+    },
+    {
+     "t": "p",
+     "html": "Initialization in void setup:"
+    },
+    {
+     "t": "li",
+     "html": "initialized the LCD."
+    },
+    {
+     "t": "li",
+     "html": "initialize the neo pixel."
+    },
+    {
+     "t": "li",
+     "html": "initialize the DF or MP3 player."
+    },
+    {
+     "t": "li",
+     "html": "setting neo pixel brightness to 30."
+    },
+    {
+     "t": "li",
+     "html": "setting player volume to 30."
+    },
+    {
+     "t": "p",
+     "html": "Initialization the randomizer."
+    },
+    {
+     "t": "p",
+     "html": "setting the colors of the neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "void loop or main loop:"
+    },
+    {
+     "t": "p",
+     "html": "if the incoming data (1) from the Bluetooth module the randomizer start and neo pixel show smiley face. ( to choose the students randomly to participate in activities or answer the questions)"
+    },
+    {
+     "t": "p",
+     "html": "if the incoming data (2) from the Bluetooth module the neo pixel show smiley face and MP3 play folder 1 (in case the student answered on the questions right)"
+    },
+    {
+     "t": "p",
+     "html": "if the incoming data (3) from the Bluetooth module the neo pixel show sad face and MP3 play folder 2 (in case the student answered on the questions wrong)"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1st integrated the components on fusion 360 to make sure that the openings and dimensions are correct."
+    },
+    {
+     "t": "p",
+     "html": "2nd integrated the circuit and tested it after uploading the code on Arduino and worked."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/04.webp",
+     "w": 800,
+     "h": 957
+    },
+    {
+     "t": "p",
+     "html": "3rd mounted the components on the design after fabrication then tried each component."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/05.webp",
+     "w": 800,
+     "h": 957
+    },
+    {
+     "t": "p",
+     "html": "4th mounted the neo pixel and tried it after adding 5v power for it separatly."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I had a lot of support and help from my great instructors Menna Elbadry and Ahmed Sami as they helped in codding process of my project , designing process as Menna gave me the idea of the leg design which made it much easier to me also in the powering process of the project, also Abdelrahaman Orabi who helped me a lot in fixing the problems i faced while testing the speaker and mp3 module and the problems I faced after mounting the neo pixel and testing it. big thank you to all of them. ✨"
+    },
+    {
+     "t": "li",
+     "html": "Also one of my lovely peers Omnia Anas helped me in settling down to the features I needed to make in the project."
+    },
+    {
+     "t": "li",
+     "html": "Fun fact the above picture of us has been taken by using my robot as mobile holder after finishing it at the last offline session 😂"
+    },
+    {
+     "t": "p",
+     "html": "by Mohamed's phone."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "on of my biggest challenges was the neo pixel as after i already tested the whole circuit twice before mounting it on the design it didn't work and almost ruined an Arduino so I asked Abdelrahaman Orabi and he exchanged my Arduino and then tried it again and then Menna told me to give the neo pixel an additional 5V power separately."
+    },
+    {
+     "t": "li",
+     "html": "from this challenge I think we should calculate the current that each components will use so we avoid this problem by giving each component its suitable power."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-mahmoud-classroom-assistant-robot/06.webp",
+     "w": 800,
+     "h": 521
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- Add questions to the screen and let the students use the push buttons to answer this questions and according to the answer the robot will do the response automatically."
+    },
+    {
+     "t": "p",
+     "html": "2- Add dc motor to the robot to make it move and go to student whose number appeared on the screen to answer the question and take his/ her own candy."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Robot body [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code [ino]"
+    },
+    {
+     "t": "p",
+     "html": "Bow tie [dxf]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at (yasmeenmahmoud243@gmail.com)"
+    }
+   ]
+  }
+ ]
+}

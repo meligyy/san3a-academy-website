@@ -1,0 +1,694 @@
+{
+ "slug": "alaa-wahba-one-octave-piano",
+ "name": "Alaa Wahba",
+ "project": "One-Octave Piano",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Music & Audio",
+ "type": "Audio & Music Device",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-alaawahba/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-alaawahba",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-1-journal"
+  },
+  {
+   "title": "Week 2 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-2-journal"
+  },
+  {
+   "title": "Week 3 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-3-journal"
+  },
+  {
+   "title": "Week 5 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-5-journal"
+  },
+  {
+   "title": "Week 6 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-6-journal"
+  },
+  {
+   "title": "Week 7 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-7-journal"
+  },
+  {
+   "title": "Week 8 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/alaa-wahba-one-octave-piano/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 2303,
+ "thin": false,
+ "excerpt": "I wanted to make a project that I'd love and enjoy, this is why I choose music since I've been playing guitar from a young age.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I wanted to make a project that I'd love and enjoy, this is why I choose music since I've been playing guitar from a young age."
+    },
+    {
+     "t": "p",
+     "html": "I choose to make a one octave piano that you could easily learn piano on it, with a UI that helps you to learn and visualion of your mistakes, I found the idea <a href=\"https://github.com/Roshan-Baig/Piano-Arduino-Library\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/01.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 software for creating and assembling 2D design for the enclosure of the piano."
+    },
+    {
+     "t": "p",
+     "html": "While for the keys I got a the STL files from <a href=\"https://www.myminifactory.com/object/3d-print-nintendo-labo-piano-keys-improvements-66791#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>."
+    },
+    {
+     "t": "p",
+     "html": "I also used GrabCad website to download some components."
+    },
+    {
+     "t": "p",
+     "html": "The body has 6 parts. I started sketching with the base, its width has to fit the breadboard width and the length would fit two breadboard &amp; arduino mega, I made a curve at the end trying to replicate a real piano."
+    },
+    {
+     "t": "p",
+     "html": "The top part was almost a copy of the base except that its length is smaller to leave space in the front for the keys, it also has a small hinge for the curvature of the side."
+    },
+    {
+     "t": "p",
+     "html": "The two sides are also the same, except that one would have the speaker mounted on it and the other has the arduino power socket cut from it."
+    },
+    {
+     "t": "p",
+     "html": "It also has a lot of press fit tabs &amp; t-slots to join with the base, front &amp; back parts."
+    },
+    {
+     "t": "p",
+     "html": "The height was flexible but I made sure it wasn't too short to fit the speaker height also the jumper wires."
+    },
+    {
+     "t": "p",
+     "html": "The front was basically to hold everything together."
+    },
+    {
+     "t": "p",
+     "html": "While the back had a straight pattern to make the wood flexible for bending to shape the curve of the base."
+    },
+    {
+     "t": "p",
+     "html": "Note that the lines that are outside the rectangle should've been trimmed but I had fusion 360 crashing every time I tried to trim it so I edited it on lasercad instead."
+    },
+    {
+     "t": "p",
+     "html": "We had another sketch for supporting the part that holds all the piano keys, this part was sketched after printing the keys since it was needed only because the octave length wasn't the same as the breadboard so I had to make supports to hold it from both sides."
+    },
+    {
+     "t": "p",
+     "html": "After sketching each part I had to import each electronic component from GradCad then uploaded them on fusion 360, after that I extruded each sketch 3mm &amp; assembled each part together using joints."
+    },
+    {
+     "t": "p",
+     "html": "Some parts needed to be sketched over the component using the project option, I had to take in consideration where to place each component, so for the right side I had mounted the speaker and made 4 holes for it while the left side I had to make an opening for the arduino power socket and lastly the base has 4 holes for fixing the arduino."
+    },
+    {
+     "t": "p",
+     "html": "Both top &amp; back parts that had flexible straight pattern didn't give the required flexibility on fusion this is why I didn't extrude them."
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting"
+    },
+    {
+     "t": "p",
+     "html": "At first I used inkscape to convert some images to dxf using the trace bitmap option."
+    },
+    {
+     "t": "p",
+     "html": "Then on laser cad, I added all the dxf files to be cut using the parameters as following:"
+    },
+    {
+     "t": "li",
+     "html": "Cutting : speed 20 &amp; power 70"
+    },
+    {
+     "t": "li",
+     "html": "Engraving : speed 300 &amp; power 25"
+    },
+    {
+     "t": "p",
+     "html": "."
+    },
+    {
+     "t": "p",
+     "html": "Then at the lab, I downloaded the files to the machine and started cutting on MDF sheets and here's how the process went."
+    },
+    {
+     "t": "h",
+     "text": "3D Printing"
+    },
+    {
+     "t": "p",
+     "html": "For the black keys, the files I found had some hole but I didn't want that so instead I tried to sketch the same key on fusion 360 and extruded it before printing it."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/02.webp",
+     "w": 800,
+     "h": 569
+    },
+    {
+     "t": "p",
+     "html": "For 3D printing, I opened cura to slice the keys I didn't use supports or adhesion but I scaled down the keys to 75% it took 7gm 38mins to print one white key with 10% infill &amp; 2gm 15mins to print one black key with 20% infill."
+    },
+    {
+     "t": "p",
+     "html": "I printed 7 white keys, 5 black keys &amp; support keys that's used to hold all the keys together."
+    },
+    {
+     "t": "p",
+     "html": "The process of printing took a lot of time this is why I printed them on separate days."
+    },
+    {
+     "t": "p",
+     "html": "Printing the support"
+    },
+    {
+     "t": "p",
+     "html": "Printing the first Black key"
+    },
+    {
+     "t": "p",
+     "html": "Printing the first White key"
+    },
+    {
+     "t": "p",
+     "html": "Printing the other Black keys"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/03.webp",
+     "w": 768,
+     "h": 768
+    },
+    {
+     "t": "p",
+     "html": "Fritzing for drawing the circuit diagram."
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE for uploading the code on the board."
+    },
+    {
+     "t": "p",
+     "html": "Arduino mega to take inputs and perform action."
+    },
+    {
+     "t": "p",
+     "html": "2 Breadboards for wiring all the components."
+    },
+    {
+     "t": "p",
+     "html": "Speaker."
+    },
+    {
+     "t": "p",
+     "html": "RGB leds."
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module to commuincate with Processing."
+    },
+    {
+     "t": "p",
+     "html": "12 Limit switches representing the piano keys."
+    },
+    {
+     "t": "p",
+     "html": "Processing for UI"
+    },
+    {
+     "t": "p",
+     "html": "The project has two main inputs, one from the UI representing the user choice of mode &amp; songs while the other is from limit switches."
+    },
+    {
+     "t": "p",
+     "html": "We have 7 limit switches that represent the 7 white keys from the piano and 7 rgb leds that corresponds to each button, The blue light is to indicate that a button is pressed in basic mode while in learning mode it indicates a correct note and red light indicates wrong one. Whenever you press on a button a note sound is generated on a speaker. There are another 5 limit switches presenting the black keys."
+    },
+    {
+     "t": "p",
+     "html": "I used a bluetooth module to communicate with processing wirelessly. Arduino mega was needed since it has more I/O pins than arduino uno."
+    },
+    {
+     "t": "p",
+     "html": "Honestly, the whole circuit diagram is kind of a mess :)"
+    },
+    {
+     "t": "p",
+     "html": "This is a small part of the circuit and the rest is repeated."
+    },
+    {
+     "t": "p",
+     "html": "We have the limit switches from 2 to 13 digital output pins."
+    },
+    {
+     "t": "p",
+     "html": "Blue rgb leds are from 14 to 20 while red rgb leds from 21 to 27 and finally the speaker is on 28."
+    },
+    {
+     "t": "p",
+     "html": "I used 5v adapter since all of my components require no more than 5V."
+    },
+    {
+     "t": "p",
+     "html": "I also read this <a href=\"https://www.open-electronics.org/the-power-of-arduino-this-unknown/\" rel=\"nofollow ugc noopener\" target=\"_blank\">article</a>to help me understand more."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Processing"
+    },
+    {
+     "t": "p",
+     "html": "I wanted to make a GUI to interface with the player and help them learn some simple songs, I used processing which is very simple to program."
+    },
+    {
+     "t": "p",
+     "html": "For communicating processing with arduino I used a Bluetooth module, to send characters to the arduino."
+    },
+    {
+     "t": "p",
+     "html": "I used a library called controlP5 you can find the documentation <a href=\"https://www.sojamo.de/libraries/controlP5/\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>, this library helps in drawing many controllers such as Buttons, labels, ListBox, etc."
+    },
+    {
+     "t": "p",
+     "html": "Since processing was basically java I wasn't so familiar with it, so the way I coded was opening the documentation for each controller and copying the parts I needed in my code."
+    },
+    {
+     "t": "p",
+     "html": "The very first Scene!"
+    },
+    {
+     "t": "p",
+     "html": "it makes the user choose between the two modes that the piano has, if they choose basic mode, a new scene appears that tells them to play freely, it also sends a certain character for the arduino."
+    },
+    {
+     "t": "p",
+     "html": "But if they choose the Learning mode, this Scene appears to clarify some information on the piano before starting to learn some songs."
+    },
+    {
+     "t": "p",
+     "html": "This takes us to the last and final scene!"
+    },
+    {
+     "t": "p",
+     "html": "Here you can choose a song to play and you can also show /hide the notes of each song, or go back to the main menu."
+    },
+    {
+     "t": "p",
+     "html": "In this scene processing sends the chosen song index to the arduino."
+    },
+    {
+     "t": "h",
+     "text": "Arduino C"
+    },
+    {
+     "t": "p",
+     "html": "I used a library called \"piano\" to get the sound of each note, which I found on <a href=\"https://github.com/Roshan-Baig/Piano-Arduino-Library\" rel=\"nofollow ugc noopener\" target=\"_blank\">github</a>."
+    },
+    {
+     "t": "p",
+     "html": "Then I made an object from the piano class that takes speakerPin as an argument."
+    },
+    {
+     "t": "p",
+     "html": "After that I defined all the seven white keys, five black keys and 7 RGB leds, I only used the blue and red colors."
+    },
+    {
+     "t": "p",
+     "html": "This is an array of the songs that are avaliable for the user, each row represents the song index while columns represent the buttons sequence"
+    },
+    {
+     "t": "p",
+     "html": "Then I defined some variables that I'll use later."
+    },
+    {
+     "t": "p",
+     "html": "In void setup() I defined all the buttons as an input, while the leds as outputs."
+    },
+    {
+     "t": "p",
+     "html": "speaker.init() is a function used with the piano library to initialize the speaker."
+    },
+    {
+     "t": "p",
+     "html": "In void loop(), the code waits for processing to send a character aka the user chooses a mode to play in. Arduino receives a character representing the mode and saves it in data variable."
+    },
+    {
+     "t": "p",
+     "html": "Data:"
+    },
+    {
+     "t": "li",
+     "html": "if it's zero, we're in the basic mode, which means call these two functions, getIndex() which returns the index of the key pressed, notes(key) which plays the corresponding note sound on the speaker. In addition to emitting blue light from rgb leds whenever any white key is pressed."
+    },
+    {
+     "t": "li",
+     "html": "if it's one, means we're in the learning mode, which calls the same two functions of the basic mode in addition to receiving an int (song) that represents the chosen song index and then call the detectSequence(song, key ) which compares the notes pressed to the correct ones and lights the rgb leds accordingly."
+    },
+    {
+     "t": "p",
+     "html": "The detectSequence(), this function is used to compare the pressed key by the player with the correct key for a certain song."
+    },
+    {
+     "t": "p",
+     "html": "The function takes two arrguments, the songRow : song index, key which is the key returned from getIndex() function."
+    },
+    {
+     "t": "p",
+     "html": "If the key is correct the coressponding led emits blue light, if it's a wrong note, it emits red."
+    },
+    {
+     "t": "p",
+     "html": "The getIndex() function is used to return the index of the pressed key to be used in other functions."
+    },
+    {
+     "t": "p",
+     "html": "Note that I'm returning the pin number for each key which for the whitekeys starts from 2 and ends at 8, this is why the array index starts from i-2."
+    },
+    {
+     "t": "p",
+     "html": "I also turned off all the leds if no white key is pressed."
+    },
+    {
+     "t": "p",
+     "html": "keyPressed is a variable - could be considered as a flag- to be used in the detectSequence function."
+    },
+    {
+     "t": "p",
+     "html": "Last function, void notes(key), which is used to call the function of each note corresponding to the pressed key from the piano class."
+    },
+    {
+     "t": "p",
+     "html": "The default case is to stop the speaker, if no key is pressed."
+    },
+    {
+     "t": "p",
+     "html": "After uploading the code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "So first I wanted to test how the Key would hit the buttons and I figured out we needed an extra part (length) to make sure that when you press the button it press the limit switch."
+    },
+    {
+     "t": "p",
+     "html": "After that I realized that the jumper wires were too long so I decided to use smaller electric wires."
+    },
+    {
+     "t": "p",
+     "html": "Testing The basic mode"
+    },
+    {
+     "t": "p",
+     "html": "Testing The learning mode"
+    },
+    {
+     "t": "p",
+     "html": "I'm not gonna lie but this was the HARDEST part, the part where you use rubber bands to fix the keys on the support keys, it took me more than an hour to just mount these keys and it needed so much patience."
+    },
+    {
+     "t": "p",
+     "html": "After I'm done testing the circuit &amp; mounting all the keys, I started assembling all the parts together."
+    },
+    {
+     "t": "p",
+     "html": "First mounting the breadboards using tape, then the arduino on the base &amp; the speaker on the side using screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "After that I assembled the rest of the parts, top &amp; the back."
+    },
+    {
+     "t": "p",
+     "html": "then I added the extra length for the piano keys."
+    },
+    {
+     "t": "p",
+     "html": "Testing the basic mode."
+    },
+    {
+     "t": "p",
+     "html": "Sequence detection of \"married life\""
+    },
+    {
+     "t": "p",
+     "html": "Sequence detection of \"Happy birthday\""
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had feedback from my friends about the UI background and scenes, They told me to change the background that I was using first."
+    },
+    {
+     "t": "p",
+     "html": "Also Menna told me to add another scene to let the player know the notes names before playing songs."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Programming"
+    },
+    {
+     "t": "li",
+     "html": "At first I wanted to make an array of functions and each index would represent the function note, but that didn't work as the arduino C dosen't support array of pointers to function concept."
+    },
+    {
+     "t": "p",
+     "html": "Mego helped me to write this function that calls each note function according to the argument it takes."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "I came to this solution, It's to find to conditions that occur together only once, the conditions represent when the player releases their hand off the key."
+    },
+    {
+     "t": "p",
+     "html": "key==0 means currently no keyPressed while keyPressed== true means there was a key pressed before."
+    },
+    {
+     "t": "p",
+     "html": "I had another problem with detecting the sequence, which was I wanted to increase the index of the array each time the key is pressed, theoretically writing index++ is correct but actually the code gets executed very quickly, which made index increase by a lot in each press."
+    },
+    {
+     "t": "p",
+     "html": "I had so many problems with processing, I wasn't very familiar with the syntax or the functions for each Controller, so at first every text was capitalized."
+    },
+    {
+     "t": "p",
+     "html": "From the <a href=\"http://www.google.com/url?q=http%3A%2F%2Fedge.rit.edu%2Fedge%2FP14215%2Fpublic%2FSoftware%2FP14215_Nick%2FCode%2FProcessing%2520Library%2520Folder%2FcontrolP5%2Freference%2FcontrolP5%2FListBox.html&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw2pgPV3rffSxWrSHSgorfdu\" rel=\"nofollow ugc noopener\" target=\"_blank\">documentation</a>I found a function called toUpperCase() that takes an argument false to lower case the text."
+    },
+    {
+     "t": "p",
+     "html": "Circuit &amp; Electronics"
+    },
+    {
+     "t": "p",
+     "html": "The circuit was very simple but I had a problem with the long jumpers when I tried to enclosure the project."
+    },
+    {
+     "t": "p",
+     "html": "I got a wire and I used this tool to cut the wire with the length I wanted."
+    },
+    {
+     "t": "p",
+     "html": "I think it's called wire stripper"
+    },
+    {
+     "t": "p",
+     "html": "Before"
+    },
+    {
+     "t": "p",
+     "html": "After"
+    },
+    {
+     "t": "p",
+     "html": "Design &amp; Fabrication"
+    },
+    {
+     "t": "li",
+     "html": "When fabricating the flexible hinge on the top part, it broke every time:("
+    },
+    {
+     "t": "p",
+     "html": "Sara, The lab specialist told me that I should've used plywood instead of MDF because the curvature was small and it won't hold."
+    },
+    {
+     "t": "p",
+     "html": "I had struggles assembling the keys with the support keys using rubber bands, luckily sara helped me and we used a tweezer to stretch the rubber band."
+    },
+    {
+     "t": "li",
+     "html": "Also the back part I made a mistake with it, which was that I had to leave a certain length between the slot and the start of the pattern, which I unknowingly didn't."
+    },
+    {
+     "t": "p",
+     "html": "Mego helped me fixed this part by removing the tab &amp; it fits as shown."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would print all the project on a larger scale, because the small scale had the black buttons not reaching the other breadboard."
+    },
+    {
+     "t": "p",
+     "html": "In addition to increasing the number of octaves to give me the capability of playing more songs and each octave would be separate and <a href=\"https://create.arduino.cc/projecthub/pianodevoyage/portable-midi-ble-keyboard-9d2a32?ref=search&amp;ref_id=portable%20%20piano&amp;offset=1\" rel=\"nofollow ugc noopener\" target=\"_blank\">portable</a>."
+    },
+    {
+     "t": "p",
+     "html": "Also I would add button for changing the volume."
+    },
+    {
+     "t": "p",
+     "html": "Finally, adding SD card and its module to play each song before The player try to learn them."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "piano[.ino]"
+    },
+    {
+     "t": "p",
+     "html": "GUI [.pde]"
+    },
+    {
+     "t": "p",
+     "html": "Piano Library [GitHub]"
+    },
+    {
+     "t": "p",
+     "html": "base[.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "front [.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "back[.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "top[.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "top [.plt]"
+    },
+    {
+     "t": "p",
+     "html": "support [.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Side [.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Side with speaker [.plt]"
+    },
+    {
+     "t": "p",
+     "html": "Side with arduino[.plt]"
+    },
+    {
+     "t": "p",
+     "html": "Do[.STL]"
+    },
+    {
+     "t": "p",
+     "html": "re [.STL]"
+    },
+    {
+     "t": "p",
+     "html": "SupportKeys [.STL]"
+    },
+    {
+     "t": "p",
+     "html": "Black key with hole [.STL]"
+    },
+    {
+     "t": "p",
+     "html": "Black key without hole [.STL]"
+    }
+   ]
+  }
+ ]
+}

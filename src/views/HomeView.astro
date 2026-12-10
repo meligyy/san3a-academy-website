@@ -269,17 +269,17 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
                   {sl.badge && <span class="hwt-badge"><Icon name="tool" />{t(sl.badge, lang)}</span>}
                 </div>
               )}
-              {/* real Maker Journals (feedback, 2026-12), each opening the alumna's public journal */}
+              {/* real Maker Journals (feedback, 2026-12), each opening that graduate's journal page in the blog (Maker Journals) */}
               {sl.journals && (
                 <div class="hwt-vis hwt-journal">
                   <div class="hj-bar" aria-hidden="true"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
                   <ul class="hj-real">
                     {sl.journals.map((j) => (
                       <li>
-                        <a class="hj-shot" href={j.url} target="_blank" rel="noopener">
+                        <a class="hj-shot" href={j.journal ? lp(lang, `/blog/journals/${j.journal}/`) : j.url} {...(j.journal ? {} : { target: '_blank', rel: 'noopener' })}>
                           <Img src={j.image} alt="" sizes="(max-width: 760px) 42vw, 220px" loading="lazy" decoding="async" />
                           <span class="hj-cap"><b>{t(j.name, lang)}</b><span>{t(j.project, lang)}</span></span>
-                          <span class="sr-only"> ({L.new_tab})</span>
+                          {!j.journal && <span class="sr-only"> ({L.new_tab})</span>}
                         </a>
                       </li>
                     ))}

@@ -1,0 +1,1026 @@
+{
+ "slug": "nadeen-ashraf-smart-enclosed-outdoor-space",
+ "name": "Nadeen Ashraf",
+ "project": "Smart Enclosed Outdoor Space",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Furniture & Architecture",
+ "type": "Outdoor Structure",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/nadeenashraf/final-project-journal",
+ "site": "https://sites.google.com/view/nadeenashraf",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/nadeenashraf/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/view/nadeenashraf/week-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/view/nadeenashraf/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/view/nadeenashraf/week-3-journal"
+  },
+  {
+   "title": "Week #4",
+   "url": "https://sites.google.com/view/nadeenashraf/week-4"
+  },
+  {
+   "title": "Week #6",
+   "url": "https://sites.google.com/view/nadeenashraf/week-6"
+  },
+  {
+   "title": "Week #7",
+   "url": "https://sites.google.com/view/nadeenashraf/week-7"
+  },
+  {
+   "title": "week#8",
+   "url": "https://sites.google.com/view/nadeenashraf/week8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/nadeenashraf/final-project-proposal"
+  },
+  {
+   "title": "Final Project showcasing",
+   "url": "https://sites.google.com/view/nadeenashraf/final-project-showcasing"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/cover.jpg",
+  "w": 1000,
+  "h": 1000
+ },
+ "videos": [],
+ "words": 2367,
+ "thin": false,
+ "excerpt": "The main idea of the project is to make an enclosed multifunctional open space ( seat , table, shading and kids area ) that can be used as : outdoor pergola or as a open area in parks , or even as a…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The main idea of the project is to make an enclosed multifunctional open space ( seat , table, shading and kids area ) that can be used as : outdoor pergola or as a open area in parks , or even as a bus stop ."
+    },
+    {
+     "t": "p",
+     "html": "but to make it with a reasonable size so I made the project with scale 1:10 to be as a maquette for the realistic project ."
+    },
+    {
+     "t": "p",
+     "html": "The user will enjoy the different shapes of the same piece of furniture that could be used for more than one purpose ."
+    },
+    {
+     "t": "p",
+     "html": "This type of urban furniture will be interactive with the users (seats can be converted to a table , shading could be changed according to their needs this will be described in details later ) and it also will be changed according to the sun direction ., with another thing is that it contains a fixed space to be used as a kids area inside the enclosed open space ."
+    },
+    {
+     "t": "p",
+     "html": "Inspired by smart outdoor furniture which is a trend nowadays and more flexible in usage ."
+    },
+    {
+     "t": "h",
+     "text": "Shade mode"
+    },
+    {
+     "t": "p",
+     "html": "Seat Mode"
+    },
+    {
+     "t": "h",
+     "text": "Shade mode"
+    },
+    {
+     "t": "p",
+     "html": "Table mode"
+    },
+    {
+     "t": "h",
+     "text": "Open shade"
+    },
+    {
+     "t": "p",
+     "html": "seat mode"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "programs used for the designing process : AutoCAD , fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "-Firstly I started my drawing on AutoCAD as it's more easier for me to use than fusion 360 , so I designed the 2D parts the scaled them to 1:10 and then imported it to fusion 360 ."
+    },
+    {
+     "t": "p",
+     "html": "-On fusion 360 :"
+    },
+    {
+     "t": "p",
+     "html": "I started with the (seat and shading part ) , steps of drawing :"
+    },
+    {
+     "t": "li",
+     "html": "after selecting the plane I extruded the drawn parts on AutoCAD , (the two parts of the seat , main column that holds them and the shading part ."
+    },
+    {
+     "t": "li",
+     "html": "Then I started joining these parts together to see the whole shape ,"
+    },
+    {
+     "t": "li",
+     "html": "To add motion to these parts I needed to make a rod that holds them to rotate with the specific motion of each part :"
+    },
+    {
+     "t": "p",
+     "html": "-seat part moves 90 degrees"
+    },
+    {
+     "t": "p",
+     "html": "-Shading part moves 90 degrees"
+    },
+    {
+     "t": "li",
+     "html": "After this when I checked that the first one worked"
+    },
+    {
+     "t": "li",
+     "html": "I copied these parts and started joining the seats to the same rod with the same type of motion , and the same goes to the shading part with the shade rod"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/01.webp",
+     "w": 800,
+     "h": 429
+    },
+    {
+     "t": "p",
+     "html": "To be more close to the physical model that will be designed : I added the servo motors which will move these rods and allow their rotation . which needs a stand to be fixed on it , so to make this stand I copied one of the columns of the project , and projected on it the holes of the servo motor to make it's holes on it , each with diameter 3mm , and then I projected the holes of the servo horn on the rod which holds the wooden strips with a diameter 3mm ."
+    },
+    {
+     "t": "p",
+     "html": "One wooden strip movement"
+    },
+    {
+     "t": "p",
+     "html": "The whole shape movement"
+    },
+    {
+     "t": "p",
+     "html": "The rod with holes"
+    },
+    {
+     "t": "p",
+     "html": "After the construction of this part the same steps was done for the other side of the project :"
+    },
+    {
+     "t": "p",
+     "html": "-2D on cad"
+    },
+    {
+     "t": "p",
+     "html": "-Extrusion and join on fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "-Then addinf the rotation motion to it"
+    },
+    {
+     "t": "p",
+     "html": "-Servo connection to the rod"
+    },
+    {
+     "t": "p",
+     "html": "The last part was the enclosure box , which will include the Arduino , wiring , buttons and the LCD"
+    },
+    {
+     "t": "li",
+     "html": "so I drew it 2D on AutoCAD with the dimensions for holes , and screws and then imported it to fusion 360 , the last step was to join these parts together to make sure they are with the right dimensions"
+    },
+    {
+     "t": "p",
+     "html": "-Software's used : Laser works , prusa slicer"
+    },
+    {
+     "t": "p",
+     "html": "-Materials used : ply wood"
+    },
+    {
+     "t": "p",
+     "html": "mainly the project was done by laser cutting and only the rod that holds the wooden strips fabricated by 3D printing"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting : laser works"
+    },
+    {
+     "t": "p",
+     "html": "-Firstly I prepared the file on AutoCAD and fusion 360 then exported it as a DXF"
+    },
+    {
+     "t": "p",
+     "html": "-The next step was to import the files to laser works"
+    },
+    {
+     "t": "p",
+     "html": "-on laser works I adjusted the cutting speed to 25mm/s and the power 65%"
+    },
+    {
+     "t": "p",
+     "html": "for engraving , 300mm/s"
+    },
+    {
+     "t": "p",
+     "html": "- After this I downloaded the file to the laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "On the laser cutter :"
+    },
+    {
+     "t": "p",
+     "html": "-Adjusting the origin and checking it with pulse"
+    },
+    {
+     "t": "p",
+     "html": "-Then Selecting the file from the memory files tab , after this I checked it's workframe and the working time"
+    },
+    {
+     "t": "p",
+     "html": "-After checking all of this the last step was to click on Run"
+    },
+    {
+     "t": "p",
+     "html": "3D printing : prusa slicer"
+    },
+    {
+     "t": "p",
+     "html": "the only part 3d printed is the rod that holds the wooden strips ,"
+    },
+    {
+     "t": "p",
+     "html": "-To prepare the file , I exported the rod STL from fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "-On prusa slicer , I imported the file to it , and started to see the best orientation with the least supports , after this I made the infill 5% ,"
+    },
+    {
+     "t": "p",
+     "html": "-and the last step was to check the grams and time and then I exported the G-code file"
+    },
+    {
+     "t": "p",
+     "html": "-Adding the file on the SD card"
+    },
+    {
+     "t": "p",
+     "html": "On the 3D printer :"
+    },
+    {
+     "t": "p",
+     "html": "-The existing color of the wire was black and I already wanted this color ,"
+    },
+    {
+     "t": "p",
+     "html": "So I started printing directly and it took 39 min."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/02.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Programs used : Tinker cad for code simulation ."
+    },
+    {
+     "t": "p",
+     "html": "Main input and action components :"
+    },
+    {
+     "t": "p",
+     "html": "1.Input components :"
+    },
+    {
+     "t": "p",
+     "html": "-User input : -Buttons to make the shading open and close , (one Toggle button) ."
+    },
+    {
+     "t": "p",
+     "html": "-Button to change the seat area to be a table (one slider button) ."
+    },
+    {
+     "t": "p",
+     "html": "-Sensing : a sensor ( LDR ) will be placed at the upper part that will change the direction of the wooden strips according to the light source( Sun ) , I will add another sensor also to the shading column , which will automatically sense when someone passes and turns into a seat (IR sensor )"
+    },
+    {
+     "t": "p",
+     "html": "2.Action components :"
+    },
+    {
+     "t": "p",
+     "html": "-The wooden strips will start to move according to the sensors and user input when they press on the toggle button (this changes between the automatic mode or manual mode with buttons )"
+    },
+    {
+     "t": "p",
+     "html": "This movement will be with the help of a Servo motor placed at each part the seat and the shading ."
+    },
+    {
+     "t": "p",
+     "html": "-An LCD screen to notify the user with the mode whether it's shade , seat or table mode ."
+    },
+    {
+     "t": "p",
+     "html": "3.Brain :"
+    },
+    {
+     "t": "p",
+     "html": "The enclosed box will be supplied with Arduino ."
+    },
+    {
+     "t": "p",
+     "html": "5.Power management :"
+    },
+    {
+     "t": "p",
+     "html": "In the same enclosed box an adapter will be added for power supply (5v) 5A adapter"
+    },
+    {
+     "t": "p",
+     "html": "All components are :"
+    },
+    {
+     "t": "p",
+     "html": "-3 servo motors ( two for the shading and one for the seat part )"
+    },
+    {
+     "t": "p",
+     "html": "-1 LDR"
+    },
+    {
+     "t": "p",
+     "html": "-1 IR sensor"
+    },
+    {
+     "t": "p",
+     "html": "-1 LCD"
+    },
+    {
+     "t": "p",
+     "html": "-buttons"
+    },
+    {
+     "t": "p",
+     "html": "-power supply"
+    },
+    {
+     "t": "p",
+     "html": "circuit description :"
+    },
+    {
+     "t": "p",
+     "html": "The project consists of two modes automatic and manual mode :"
+    },
+    {
+     "t": "p",
+     "html": "In the automatic mode :"
+    },
+    {
+     "t": "p",
+     "html": "-shading elements moves according to the sun direction this is through the two servos connected on pins 7 &amp; 10 that rotate according to the values of the LDR )"
+    },
+    {
+     "t": "p",
+     "html": "-The seat part changes to be a table or a seat (Servo connected on pin9 rotates according to the IR sensor )"
+    },
+    {
+     "t": "p",
+     "html": "-LCD writes the text of different modes"
+    },
+    {
+     "t": "p",
+     "html": "In the manual mode : (slider button changes the mode on pin 12 )"
+    },
+    {
+     "t": "p",
+     "html": "-Buttons turns the shading to open or close (button on pin 13)"
+    },
+    {
+     "t": "p",
+     "html": "-Buttons opens the seat or make it as a table (button on pin 11)"
+    },
+    {
+     "t": "p",
+     "html": "-LCD writes the text of different modes"
+    },
+    {
+     "t": "p",
+     "html": "Details of how it works will be described in the coding section"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/03.webp",
+     "w": 791,
+     "h": 594
+    },
+    {
+     "t": "h",
+     "text": "Tinker cad code"
+    },
+    {
+     "t": "p",
+     "html": "From the data sheet of each of the devices"
+    },
+    {
+     "t": "p",
+     "html": "-Each one of the servo motors needs from 7.2 mA – 8 mA , torque and speed : from 4.8V to 6.0V"
+    },
+    {
+     "t": "p",
+     "html": "-LCD I2C needs to be powered by 5V"
+    },
+    {
+     "t": "p",
+     "html": "-IR sensor : 5VDC Operating voltage , 20mA supply current"
+    },
+    {
+     "t": "p",
+     "html": "-LDR sensor : 3.3V to 5V DC operating voltage , Operating Current: 15mA ."
+    },
+    {
+     "t": "p",
+     "html": "Therefore at the end to supply all of these devices , I used a power supply that supplies 5v and 5A"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Programs used : Tinker cad for code simulation , and Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Coding"
+    },
+    {
+     "t": "p",
+     "html": "To start coding firstly I defined the libraries I used servo.h for the servos"
+    },
+    {
+     "t": "p",
+     "html": "Then I named each servo with a name to be more easier"
+    },
+    {
+     "t": "p",
+     "html": "-In the void setup , I defined the sensors as inputs : A0 &amp; pin 8"
+    },
+    {
+     "t": "p",
+     "html": ", and defined each servo with it's pin ."
+    },
+    {
+     "t": "p",
+     "html": "Shading part"
+    },
+    {
+     "t": "p",
+     "html": "I started coding with the shading part servo motor working with the LDR sensor :"
+    },
+    {
+     "t": "p",
+     "html": "-which is to make the servo motors rotates according to the readings of the LDR sensor"
+    },
+    {
+     "t": "p",
+     "html": "to make this I used mapping in the code : map the LDR values to be from 0 to 180 (servo angles )"
+    },
+    {
+     "t": "p",
+     "html": "the servo was connected to pin7 and the LDR to the A0 pin"
+    },
+    {
+     "t": "p",
+     "html": "The same steps was done in the second servo as they are required to move together ."
+    },
+    {
+     "t": "p",
+     "html": "Seat and Table part"
+    },
+    {
+     "t": "p",
+     "html": "-Servo rotates according the microwave is High or low"
+    },
+    {
+     "t": "p",
+     "html": "-For this part I used the if condition : when the microwave sensor is high , the servo motor rotates 90 degrees to be a seat"
+    },
+    {
+     "t": "p",
+     "html": "rather than this the servo keeps at 0 , which is the table mode"
+    },
+    {
+     "t": "p",
+     "html": "microwave sensor is connected to pin 8 , the servo motor connected to pin 9 ."
+    },
+    {
+     "t": "p",
+     "html": "Manual and automatic mode"
+    },
+    {
+     "t": "p",
+     "html": "To add the manual and automatic mode to the device I used two toggle buttons and one slider button :"
+    },
+    {
+     "t": "p",
+     "html": "-In the void setup I defined the three buttons as input pull up ."
+    },
+    {
+     "t": "p",
+     "html": "- Slider button ( selector ) is connected to pin 12 works as follows : if condition , when the selector is HIGH (automatic mode )"
+    },
+    {
+     "t": "p",
+     "html": "--all the pervious steps will happen"
+    },
+    {
+     "t": "p",
+     "html": "else (manual mode ) :"
+    },
+    {
+     "t": "p",
+     "html": "-first if condition : is when the first on off button is High , then the servo which is on pin 9 will move 90 degrees , else : the servo is on the 0 degrees"
+    },
+    {
+     "t": "p",
+     "html": "-Second if condition : Is when the second on off button is high , then the two servos on pin7 will rotate 90 degrees , else : they will stay at 0 degrees"
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "For adding the LCD , there was a problem for uploading it's library on tinker cad ,"
+    },
+    {
+     "t": "p",
+     "html": "So I took the code and copied it on arduino to add it ."
+    },
+    {
+     "t": "p",
+     "html": "Firstly I defined the LCD library (liquid crystal I2C) ,"
+    },
+    {
+     "t": "p",
+     "html": "then I started to add text according to the different states :"
+    },
+    {
+     "t": "p",
+     "html": "when the servo that moves according to the microwave sensor the text on LCD \"seat mode \" , and when it's on angle 0 the text is \"table mode \"."
+    },
+    {
+     "t": "p",
+     "html": "For the two servos that move according to light , when it's zero degrees , the text is \"shade mode \" . but in the second row of the LCD ."
+    },
+    {
+     "t": "p",
+     "html": "Final Arduino Coding"
+    },
+    {
+     "t": "h",
+     "text": "1"
+    },
+    {
+     "t": "h",
+     "text": "2"
+    },
+    {
+     "t": "h",
+     "text": "3"
+    },
+    {
+     "t": "h",
+     "text": "4"
+    },
+    {
+     "t": "h",
+     "text": "5"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "After cutting all the project parts ,"
+    },
+    {
+     "t": "p",
+     "html": "I started the connection of the seat parts together , with nuts and screws"
+    },
+    {
+     "t": "li",
+     "html": "then I connected the main shade column to the base of the project"
+    },
+    {
+     "t": "p",
+     "html": "After the assembly of the column part I started to test the movement of the seat and shade part manually without servos , and I found that the holes inside the seat and shade are wider than rod that holds them ."
+    },
+    {
+     "t": "p",
+     "html": "So I thought of wrapping the rod with a piece of cloth to increase it's thickness"
+    },
+    {
+     "t": "p",
+     "html": "Movement of the seat"
+    },
+    {
+     "t": "p",
+     "html": "movement of the shade"
+    },
+    {
+     "t": "p",
+     "html": "Rod before adding the cloth"
+    },
+    {
+     "t": "p",
+     "html": "Rod after adding the piece of cloth"
+    },
+    {
+     "t": "p",
+     "html": "After fininshing this and checking the motion manually"
+    },
+    {
+     "t": "p",
+     "html": "-I started to check the wiring before adding it to the project"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen testing"
+    },
+    {
+     "t": "p",
+     "html": "sensors testing"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Arduino connections"
+    },
+    {
+     "t": "p",
+     "html": "-After checking all the parts in the circuit and solving the problems that were :"
+    },
+    {
+     "t": "p",
+     "html": "- power supply was not efficient with the components so I changed it"
+    },
+    {
+     "t": "p",
+     "html": "-Some problems were in the wiring"
+    },
+    {
+     "t": "p",
+     "html": "-Microwave sensor was not efficient so I changed it with an IR sensor"
+    },
+    {
+     "t": "p",
+     "html": "( problems will be described in details later in the last section )"
+    },
+    {
+     "t": "p",
+     "html": "-I used another power supply 5v 5A and another breadboard"
+    },
+    {
+     "t": "p",
+     "html": "-So I started connecting the wires and adding it inside the enclosure with the Arduino board"
+    },
+    {
+     "t": "p",
+     "html": "-Keeping the buttons on the top of the enclosure and the sensors outside of it"
+    },
+    {
+     "t": "p",
+     "html": "-After this I started connecting the servo motors to the holders with screws and nuts and the last step was to connect the power supply ."
+    },
+    {
+     "t": "p",
+     "html": "After this I started testing the shade and seat if the are working right"
+    },
+    {
+     "t": "h",
+     "text": "The whole project integration"
+    },
+    {
+     "t": "p",
+     "html": "After I finished editing I found that the video is with a watermark , so I added the original version and the edited one"
+    },
+    {
+     "t": "h",
+     "text": "shade closed"
+    },
+    {
+     "t": "h",
+     "text": "shade opened"
+    },
+    {
+     "t": "h",
+     "text": "Enclosure box with the buttons and LCD"
+    },
+    {
+     "t": "h",
+     "text": "sensors box"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/05.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "h",
+     "text": "servo holder"
+    },
+    {
+     "t": "h",
+     "text": "Shade mode"
+    },
+    {
+     "t": "p",
+     "html": "Seat Mode"
+    },
+    {
+     "t": "h",
+     "text": "Shade mode"
+    },
+    {
+     "t": "p",
+     "html": "Table mode"
+    },
+    {
+     "t": "h",
+     "text": "Open shade"
+    },
+    {
+     "t": "p",
+     "html": "seat mode"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-Every week I had a feedback from my instructor regarding the project ."
+    },
+    {
+     "t": "p",
+     "html": "-one of my peers helped me during the fabrication"
+    },
+    {
+     "t": "p",
+     "html": "-In the electronic circuits I had some problems so I asked the instructors and they helped me solving it ."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Design challenges"
+    },
+    {
+     "t": "p",
+     "html": "challenges during the design was how to think about the seat part that it closes and opens while there is a rod holding it , So I solved this problem by making it with two parts the second part is with a missing part which includes the rod ."
+    },
+    {
+     "t": "p",
+     "html": "Electronic circuits challenges :"
+    },
+    {
+     "t": "p",
+     "html": "-I had a problem firstly when connecting the 3 servos on the Arduino with 9v power supply , So I replaced the power supply with a 5v 5 A power supply and it worked great .( I should have tested this before starting to know the current and voltage needed )"
+    },
+    {
+     "t": "p",
+     "html": "-The second problem was in one of the shading servo angles , As they should rotate in opposite directions , but they were on the same pin so they rotated in the same direction , I solved this by separating both servos on two different pins and adjusting the angle of each one ."
+    },
+    {
+     "t": "p",
+     "html": "-LCD wasn't writing the correct text or when it writes it it doesn't change to the second text"
+    },
+    {
+     "t": "p",
+     "html": "this problem was solved by adding this to the code :"
+    },
+    {
+     "t": "p",
+     "html": "LCD. set cursor (0,0)"
+    },
+    {
+     "t": "p",
+     "html": "LCD.print (\" \")"
+    },
+    {
+     "t": "p",
+     "html": "this code means that before writing the next text it should erase the first one ."
+    },
+    {
+     "t": "p",
+     "html": "-some problems were in the wiring on Arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nadeen-ashraf-smart-enclosed-outdoor-space/06.webp",
+     "w": 800,
+     "h": 800
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will add a speaker to the project to make it more interactive with the users ,"
+    },
+    {
+     "t": "p",
+     "html": "when the IR sensor senses when someone passes by the speaker makes a sound ( Have a seat please ) , this will be more interactive with the users"
+    },
+    {
+     "t": "p",
+     "html": "and to be an option when someone is sitting to turn the speaker on with a button and listens to music ."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "h",
+     "text": "DXF files"
+    },
+    {
+     "t": "p",
+     "html": "part 1 .DXF"
+    },
+    {
+     "t": "p",
+     "html": "part 2.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 3.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 4.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 5.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 6.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 7.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Part 8.DXF"
+    },
+    {
+     "t": "p",
+     "html": "enclosure.DXF"
+    },
+    {
+     "t": "p",
+     "html": "laseredit1 .DXF"
+    },
+    {
+     "t": "p",
+     "html": "laseredit 2.DXF"
+    },
+    {
+     "t": "h",
+     "text": "RLD files"
+    },
+    {
+     "t": "p",
+     "html": "part 1 .rld"
+    },
+    {
+     "t": "p",
+     "html": "part 2.rld"
+    },
+    {
+     "t": "p",
+     "html": "Part 3.rld"
+    },
+    {
+     "t": "p",
+     "html": "Part 4.rld"
+    },
+    {
+     "t": "p",
+     "html": "Part 5.rld"
+    },
+    {
+     "t": "p",
+     "html": "Part 6.rld"
+    },
+    {
+     "t": "p",
+     "html": "Part 7.rld"
+    },
+    {
+     "t": "p",
+     "html": "laser edit.rld"
+    },
+    {
+     "t": "p",
+     "html": "laser edit2.rld"
+    },
+    {
+     "t": "h",
+     "text": "Gcode & STL files"
+    },
+    {
+     "t": "p",
+     "html": "rod .3mf"
+    },
+    {
+     "t": "p",
+     "html": "Rod. stl"
+    },
+    {
+     "t": "p",
+     "html": "Rod.Gcode"
+    },
+    {
+     "t": "p",
+     "html": "Rod.png"
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "There was a problem in exporting the file. f3d so I exported it to obj and f3z files"
+    },
+    {
+     "t": "p",
+     "html": "final project.obj"
+    },
+    {
+     "t": "p",
+     "html": "final project.f3z"
+    },
+    {
+     "t": "h",
+     "text": "Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "Final project.ino"
+    },
+    {
+     "t": "h",
+     "text": "nadeenashraf20@gmail.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "slug": "mostafa-kamal-smart-chess-clock",
+ "name": "Mostafa Kamal",
+ "project": "Smart Chess Clock",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Games & Toys",
+ "type": "Timer & Focus Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-mostafakamal/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-mostafakamal",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/home"
+  },
+  {
+   "title": "week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-1"
+  },
+  {
+   "title": "week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-2"
+  },
+  {
+   "title": "week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-3"
+  },
+  {
+   "title": "week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-5"
+  },
+  {
+   "title": "week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-6"
+  },
+  {
+   "title": "week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-7"
+  },
+  {
+   "title": "week 8",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mostafa-kamal-smart-chess-clock/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 1364,
+ "thin": false,
+ "excerpt": "is used to limit the total time of every chess game, so that there is no need to end up spending days finishing chess games. With a chess clock, players have a set amount of time for all their moves…",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "Smart chess clock"
+    },
+    {
+     "t": "p",
+     "html": "is used to limit the total time of every chess game, so that there is no need to end up spending days finishing chess games. With a chess clock, players have a set amount of time for all their moves they make. This encourages them to think quickly and make strategic decisions, as they know they don't have time to waste. Additionally, it prevents players from taking too long to think, which can help speed up the game and reduce the amount of time it takes to finish."
+    },
+    {
+     "t": "p",
+     "html": "by searching i've found number of similar project which helped me to guess my finial project future"
+    },
+    {
+     "t": "p",
+     "html": "Chess clock SteveOst"
+    },
+    {
+     "t": "p",
+     "html": "Simple-Arduino-Chess-Clock"
+    },
+    {
+     "t": "p",
+     "html": "Arduino-Nano-Chess-Clock"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "p",
+     "html": "software i used"
+    },
+    {
+     "t": "h",
+     "text": "ultimaker cura"
+    },
+    {
+     "t": "p",
+     "html": "for preparing the stl files for printing"
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "for designing process and exporting files for fabrication"
+    },
+    {
+     "t": "h",
+     "text": "LaserWorkV6"
+    },
+    {
+     "t": "p",
+     "html": "fo preparing the dxf files for laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "materials and machine"
+    },
+    {
+     "t": "h",
+     "text": "prusa i3 MK3"
+    },
+    {
+     "t": "p",
+     "html": "3D printing by using PLA materials"
+    },
+    {
+     "t": "h",
+     "text": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "cutting plywood"
+    },
+    {
+     "t": "h",
+     "text": "plywood"
+    },
+    {
+     "t": "p",
+     "html": "3 mm thickness"
+    },
+    {
+     "t": "p",
+     "html": "i'd like to make my chess clock portable so you can separate between clock and board and take the clock in your bag easily,"
+    },
+    {
+     "t": "p",
+     "html": "---&gt; So my designs should divide into there parts ( main clock - board - chess pieces )"
+    },
+    {
+     "t": "p",
+     "html": "Main part clock:"
+    },
+    {
+     "t": "li",
+     "html": "first sketch base part"
+    },
+    {
+     "t": "p",
+     "html": "i sketch right side then mirror it about center line"
+    },
+    {
+     "t": "p",
+     "html": "ground base part before new sketch"
+    },
+    {
+     "t": "li",
+     "html": "sketch back part"
+    },
+    {
+     "t": "p",
+     "html": "Note that we usually make tab with slot 3mm which equal to plywood thickness but this tab's length is 10 mm which larger than usually one cause it will pass through over than two plywood."
+    },
+    {
+     "t": "p",
+     "html": "rule number 1 : create new component before new sketch"
+    },
+    {
+     "t": "p",
+     "html": "use rectangular pattern for regular repeat define rectangle to make good shape at the edge"
+    },
+    {
+     "t": "li",
+     "html": "sketch front part by projection back and base parts"
+    },
+    {
+     "t": "p",
+     "html": "drag and drop Arduino uno in fusion file then joint it with base"
+    },
+    {
+     "t": "li",
+     "html": "sketch side part by projection back, base, front and Arduino slots"
+    },
+    {
+     "t": "li",
+     "html": "right side will create by mirror tool"
+    },
+    {
+     "t": "p",
+     "html": "remove useless slots in mirror side"
+    },
+    {
+     "t": "li",
+     "html": "sketch top part by projection also, i make this suitable holes for push buttons and led holder i'll use."
+    },
+    {
+     "t": "li",
+     "html": "sketch the holder part for hold screen, this part will incline by angle 45"
+    },
+    {
+     "t": "p",
+     "html": "now clock main parts is ready"
+    },
+    {
+     "t": "p",
+     "html": "Board"
+    },
+    {
+     "t": "li",
+     "html": "sketch stand right side by projection also."
+    },
+    {
+     "t": "p",
+     "html": "here two holes are used to fix board's stand and clock part without unfasten or disassemble the main clock part, only you flip the board then unscrew two bolts"
+    },
+    {
+     "t": "li",
+     "html": "Note that it has two slot, the rectangle one is used to let wire pass through it to connect board sensor and the main clock part and circular one to avoid fraction between the bolt's head and right stand board"
+    },
+    {
+     "t": "li",
+     "html": "mirror right stand without specfic slots and holes that was used."
+    },
+    {
+     "t": "li",
+     "html": "sketch board with dimension 300 * 280"
+    },
+    {
+     "t": "li",
+     "html": "sketch simple in front stand and mirror it to back one to finish four stand board."
+    },
+    {
+     "t": "p",
+     "html": "make one 3 mm hole in the center of board to easy fix sensor."
+    },
+    {
+     "t": "p",
+     "html": "chess pieces"
+    },
+    {
+     "t": "p",
+     "html": "i got chess pieces from this site ⬇️\nthey have simple and awesome shapes, I've chosen the one with 30 mm squares."
+    },
+    {
+     "t": "p",
+     "html": "chess pieces"
+    },
+    {
+     "t": "li",
+     "html": "3d printing chess pieces with setting as shown in ultimaker Cura program, it printed on Prusa i3Mk3"
+    },
+    {
+     "t": "li",
+     "html": "start to print 16 black pieces they have taken about two hours and 22 grams then i've change the filament to white and repeat all pervious process."
+    },
+    {
+     "t": "li",
+     "html": "for laser cutting i've used Laserwork program to adjust cutting setting, i've exported every component as dxf files from Fusion with dxf extension."
+    },
+    {
+     "t": "p",
+     "html": "cutting setting"
+    },
+    {
+     "t": "p",
+     "html": "some edit with Laserwork, here write text speed cut on part and scan for png file"
+    },
+    {
+     "t": "p",
+     "html": "cut, speed cut and scan setting"
+    },
+    {
+     "t": "p",
+     "html": "i ve gotten this png file from here⬇️"
+    },
+    {
+     "t": "p",
+     "html": "chess board"
+    },
+    {
+     "t": "p",
+     "html": "i ve gotten this png file from here⬇️"
+    },
+    {
+     "t": "p",
+     "html": "chess knight"
+    },
+    {
+     "t": "p",
+     "html": "chess board scan and cut"
+    },
+    {
+     "t": "p",
+     "html": "Note that it is important to rotate the PNG file by an angle of 90 cause the chess board's right corner square must be a white square for two players."
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "Electric components"
+    },
+    {
+     "t": "p",
+     "html": "LCD i2c"
+    },
+    {
+     "t": "p",
+     "html": "bread board"
+    },
+    {
+     "t": "p",
+     "html": "5 small push buttons"
+    },
+    {
+     "t": "p",
+     "html": "vibration sensor module (801s)"
+    },
+    {
+     "t": "p",
+     "html": "two big push buttons"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "this project circuit is required to have LCD screen and at least 7 push buttons,"
+    },
+    {
+     "t": "p",
+     "html": "i've simulate this simple circuit on TinkerCad as shown"
+    },
+    {
+     "t": "p",
+     "html": "here is Tinkercad's link for project ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "later I've added and organized wiring to be easier to understand as shown"
+    },
+    {
+     "t": "p",
+     "html": "as this project doesn't have any types of motor or other components which requiring high voltage,"
+    },
+    {
+     "t": "p",
+     "html": "So it will work with 5V by Arduino pins."
+    },
+    {
+     "t": "p",
+     "html": "I've used 9V power adapter to plug in Arduino."
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "p",
+     "html": "code is based on #Ronald Rezende code, i start to build my code on his one, he had made great one but I've edited and added a lot of lines on it to serve my own feature."
+    },
+    {
+     "t": "p",
+     "html": "Ronald_Rezende_code_github"
+    },
+    {
+     "t": "li",
+     "html": "first i check his code in reality, i determined some points it have to change first one is that he was use LCD screen without i2c so i have to exchange these lines to work with my I2C screen"
+    },
+    {
+     "t": "p",
+     "html": "⬇️ ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "define variables for five push button"
+    },
+    {
+     "t": "p",
+     "html": "➡️"
+    },
+    {
+     "t": "li",
+     "html": "second i figure out that i should change the method reading push LCD buttons which control time for play he was using one analog pin connected with 5 push buttons and vary resistors, it was great idea to run 5 push button with one pin but the problem was in it's not accurate, this signal has gotten distracted alone and read wrong value also it required many complex wiring and resistors . ➡️"
+    },
+    {
+     "t": "p",
+     "html": "if black time has done."
+    },
+    {
+     "t": "p",
+     "html": "smart detectable board code:"
+    },
+    {
+     "t": "p",
+     "html": "to change roles between white and black by smart way i put vibration sensor to sense pieces movement. here is code for it, also when you put automatic mode on the sensor run and players push buttons are working together."
+    },
+    {
+     "t": "p",
+     "html": "put this if condition first"
+    },
+    {
+     "t": "p",
+     "html": "how LCD buttons work"
+    },
+    {
+     "t": "p",
+     "html": "so to solve this problem i've separeted every push button with only one pin"
+    },
+    {
+     "t": "p",
+     "html": "add some conditions to make sure that when sensor is high whose had played white or black."
+    },
+    {
+     "t": "p",
+     "html": "opposite it for another player"
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "assemble board parts was easily and quickly."
+    },
+    {
+     "t": "p",
+     "html": "knowing how vibration sensor and wire."
+    },
+    {
+     "t": "p",
+     "html": "wiring and fix the sensor uder the board"
+    },
+    {
+     "t": "p",
+     "html": "assemble clock main part with electronic parts"
+    },
+    {
+     "t": "p",
+     "html": "test sensor reading"
+    },
+    {
+     "t": "p",
+     "html": "test minimum feature for clock part and assemble them together, \"which have to count descending for one player and stop another player counter\"."
+    },
+    {
+     "t": "p",
+     "html": "interesting for more pictures, videos and see how it works visit showcase ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "Showcase"
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "I've asked my instructors <a href=\"https://sites.google.com/san3atech.com/menna-allah-galal/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Menna allah Galal</a> and <a href=\"https://sites.google.com/san3atech.com/ahmed-sami-/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Sami</a> also my peer <a href=\"http://sites.google.com/san3atech.com/md24w-rowanmabrouk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rowan Mabrouk</a> many times in coding. So thanks for all of you."
+    },
+    {
+     "t": "p",
+     "html": "while testing the code i was struggling cause i couldn't fully understand why Ronald used keypad buttons with one pin in his code."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/ahmed-sami-/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Sami</a> advised me that i have to read and understand all of Ronald's code if i decided to use his code and he helped me to exchange the combined keypad to separate push buttons with pull_up input."
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "after I've assembled main clock parts i figure out that there are some parts not fit well as it required to mount by two bolts and nuts and actually one bolt is not good enough."
+    },
+    {
+     "t": "p",
+     "html": "Don't use only tab slots to fix parts."
+    },
+    {
+     "t": "p",
+     "html": "the main part is not stable at all."
+    },
+    {
+     "t": "p",
+     "html": "forget to make slot for screen."
+    },
+    {
+     "t": "p",
+     "html": "one bolt is not good enough."
+    },
+    {
+     "t": "p",
+     "html": "so I came back with Fusion to edit these mistakes step by step and the final main clock became stronger."
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "p",
+     "html": "if i have more time later, i will work on detecting movements on every single square to be more precise and turn the physical board into a digital board so you can watch live matches from away city or country."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "clock main part Fusion"
+    },
+    {
+     "t": "p",
+     "html": "smart chess clock Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "chess pieces STL"
+    },
+    {
+     "t": "p",
+     "html": "LCD holder part DXF"
+    },
+    {
+     "t": "p",
+     "html": "side part for clock DXF"
+    },
+    {
+     "t": "p",
+     "html": "board DXF"
+    },
+    {
+     "t": "p",
+     "html": "board Fusion"
+    },
+    {
+     "t": "p",
+     "html": "chess pieces gcode"
+    },
+    {
+     "t": "p",
+     "html": "interesting for more pictures, videos and see how it works visit showcase ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "Showcase"
+    },
+    {
+     "t": "p",
+     "html": "I appreciate your feedback 🤍"
+    },
+    {
+     "t": "p",
+     "html": "it'll take less than 1 minute ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "feedback"
+    }
+   ]
+  }
+ ]
+}

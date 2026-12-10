@@ -1,0 +1,977 @@
+{
+ "slug": "enas-shanab-stroop-effect-game",
+ "name": "Enas Shanab",
+ "project": "Stroop Effect Game",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-enas-shanab/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-enas-shanab",
+ "pages": [
+  {
+   "title": "ENAS | CREATIVE TECH SPACE",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/home"
+  },
+  {
+   "title": "week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-1"
+  },
+  {
+   "title": "week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-2"
+  },
+  {
+   "title": "week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-3"
+  },
+  {
+   "title": "week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-5"
+  },
+  {
+   "title": "week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-6"
+  },
+  {
+   "title": "week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-7"
+  },
+  {
+   "title": "week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-enas-shanab/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/enas-shanab-stroop-effect-game/cover.jpg",
+  "w": 721,
+  "h": 788
+ },
+ "videos": [
+  {
+   "yt": "Y4HGUWuxVDo"
+  }
+ ],
+ "words": 2721,
+ "thin": false,
+ "excerpt": "The Stroop effect is the delay in reaction time that occurs when people are asked to name the ink color of a word that spells out a different color, for example, the word \"BLUE\" written in red ink.…",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "The Stroop effect is the delay in reaction time that occurs when people are asked to name the ink color of a word that spells out a different color, for example, the word \"BLUE\" written in red ink. This phenomenon, named after psychologist <a href=\"https://www.google.com/search?sca_esv=9349b9a2334e1130&amp;sxsrf=AE3TifPVoV7lQcL9sBxIb3vzewqEYS2rhQ%3A1758705057049&amp;q=John+Ridley+Stroop&amp;sa=X&amp;ved=2ahUKEwihq8LxhvGPAxUvKvsDHZNdLcIQxccNegQIKhAB&amp;mstk=AUtExfCsZus3GUmm4uVuJAntLH5t2nCATV0Mgjlk-houniNyV49EXWlcZNzuM2AJmrT_EARR3oniWMccAtujCxexniY8vC9SyNJLTZjKJ7aPYRpYsG30NGtwLXbGKuaRoKjuDom8VdEq2BAJGaCtvlpKdxSFxTyEYeLAAwEdTy3JiKSQXiw&amp;csui=3\" rel=\"nofollow ugc noopener\" target=\"_blank\">John Ridley Stroop</a>, demonstrates interference between automatic processes, like reading, and controlled tasks, like color naming. It's a widely used tool in psychology to measure attentional control, cognitive flexibility, and the ability to inhibit irrelevant information."
+    },
+    {
+     "t": "p",
+     "html": "Based on this, I decided to create a Stroop Effect game using an OLED screen and 4 colored buttons connected to an Arduino. The game will help players test their reaction time and attentional control by pressing the button that matches the color of the word, not the word itself."
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Front side :"
+    },
+    {
+     "t": "img",
+     "src": "/journals/enas-shanab-stroop-effect-game/01.webp",
+     "w": 646,
+     "h": 646
+    },
+    {
+     "t": "p",
+     "html": "For the front-side sketch, the first thing I did was download my screen model from GrabCAD ( I don't recommend it cuz the dimensions were not real ) and created a project on it to adjust its dimensions and screw positions. Then, I drew my rectangle with a length of 140 mm and a width of 100 mm."
+    },
+    {
+     "t": "p",
+     "html": "After that, I created another sketch on top of the screen to place my buttons. I kept a distance of 15 mm between the buttons and positioned them 25 mm away from the screen."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
+     "t": "h",
+     "text": "Back side :"
+    },
+    {
+     "t": "p",
+     "html": "For the back part, I used the same dimensions: length 140 mm and width 100 mm. I created tabs with a length of 10 mm and a height of 3 mm, keeping a distance of 15 mm between each tab. The distance from the top and bottom was 26.667 mm because I only drew two tabs there."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
+     "t": "h",
+     "text": "Left and right side :"
+    },
+    {
+     "t": "p",
+     "html": "For the right side, I kept the height at 140 mm and the width at 60 mm. I created 4 T-slot holes on the sides, with one at the top and one at the bottom, to ensure the box fits securely."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
+     "t": "p",
+     "html": "For the other side, I used the same dimensions, but I created a project for the Arduino adapter and cable to mark the positions of the openings where they will be installed."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
+     "t": "h",
+     "text": "Top and bottom side :"
+    },
+    {
+     "t": "p",
+     "html": "For the top side, I drew a sketch with a length of 60 mm and a width of 100 mm so it would fit the box properly. I also created a project for the Arduino screw holes from the bottom, because I was unsure whether to place the Arduino on the top or the bottom, so I did the same for both sides."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
+     "t": "h",
+     "text": "JOINTS & APPERANCE :"
+    },
+    {
+     "t": "p",
+     "html": "After everything was prepared and extruded, with the Arduino and screen fixed in their places, I started creating joints between the right side and the bottom."
+    },
+    {
+     "t": "p",
+     "html": "Then, I completed the joints for the back side, left side, and the front with the top, and so on."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I chose my apertures from the Appearance menu, selecting the wood type called Oak."
+    },
+    {
+     "t": "p",
+     "html": "After saving the files as DXF, I used Laser Work to adjust the parameters for the edges so they would be cut smoothly with the laser."
+    },
+    {
+     "t": "p",
+     "html": "3MM PLYWOOD"
+    },
+    {
+     "t": "p",
+     "html": "ELMALKY LASER CUTTING MACHINE"
+    },
+    {
+     "t": "p",
+     "html": "I arranged the entire file in order and marked that everything should be cut, except for the word “Stroop Game”, which I set to engrave."
+    },
+    {
+     "t": "p",
+     "html": "Then, I adjusted the cutting parameters: speed 20 and power 50 for cutting properly, and for engraving, I set power 20 and speed 330."
+    },
+    {
+     "t": "p",
+     "html": "After exporting the file in . ai format from LaserWork, we save it to a flash drive to transfer the data to the laptop connected to the machine, where we fine-tune the parameters further."
+    },
+    {
+     "t": "p",
+     "html": "After downloading the file from the computer, we go to the machine, load the file, and adjust our origin and frame."
+    },
+    {
+     "t": "p",
+     "html": "we need to secure the wood so it doesn’t move during the cutting process."
+    },
+    {
+     "t": "p",
+     "html": "Then we start adjusting the focus, since it wasn’t set properly."
+    },
+    {
+     "t": "p",
+     "html": "VOILA"
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "The screen I used was a TFT ST7789V, 1.14 inch, color display with 8 pins. I chose this screen because it is compact, easy to connect with Arduino, and supports fast updates, which is perfect for a color-based reaction game like the Stroop Effect."
+    },
+    {
+     "t": "p",
+     "html": "For the buttons, I used 4 buttons with different colors: red, yellow, orange, and green. I chose them because they are easy to connect to the Arduino and work well for the Stroop Effect game, allowing players to quickly react by pressing the button that matches the color of the word."
+    },
+    {
+     "t": "p",
+     "html": "In Tinkercad, I connected 5 push buttons to pins 2, 3, 4, 5, and 6. Since I couldn't find my exact screen module, I used a regular I2C LCD for the simulation instead."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "video",
+     "yt": "Y4HGUWuxVDo"
+    },
+    {
+     "t": "p",
+     "html": "the player would speak the answer and the code was handling voice input (with an extra library for speech recognition)."
+    },
+    {
+     "t": "p",
+     "html": "Instead of voice input, I replaced it with buttons. So wherever the original code was checking for a voice command, I used:"
+    },
+    {
+     "t": "li",
+     "html": "pinMode(..., INPUT_PULLUP) → to set the buttons as inputs."
+    },
+    {
+     "t": "li",
+     "html": "digitalRead(...) → to read which button was pressed."
+    },
+    {
+     "t": "p",
+     "html": "The rest of the flow stayed the same:"
+    },
+    {
+     "t": "li",
+     "html": "Start screen → shows \"PRESS TO START\"."
+    },
+    {
+     "t": "li",
+     "html": "Game loop → displays a color word in a random ink color."
+    },
+    {
+     "t": "li",
+     "html": "Player input → now handled with physical buttons instead of voice."
+    },
+    {
+     "t": "li",
+     "html": "Answer check → shows \"Correct!\" or \"Wrong\"."
+    },
+    {
+     "t": "li",
+     "html": "End screen → displays \"GAME OVER\" and the score out of 100."
+    },
+    {
+     "t": "p",
+     "html": "So basically, I adapted the same logic but switched the input method from voice recognition to button presses, which made it simpler and more suitable for my Arduino project."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_GFX → general graphics functions for drawing text, shapes, etc.Adafruit_ST7789 → driver library for the ST7789 TFT display (135x240).SPI → handles SPI communication protocol between Arduino and the display."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_GFX → general graphics functions for drawing text, shapes, etc."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_ST7789 → driver library for the ST7789 TFT display (135x240)."
+    },
+    {
+     "t": "li",
+     "html": "SPI → handles SPI communication protocol between Arduino and the display."
+    },
+    {
+     "t": "li",
+     "html": "I defined the TFT pins:CS (10) → Chip Select pin for the display.RST (9) → Reset pin to restart the display.DC (8) → Data/Command pin to tell the display if I’m sending data or commands."
+    },
+    {
+     "t": "li",
+     "html": "CS (10) → Chip Select pin for the display."
+    },
+    {
+     "t": "li",
+     "html": "RST (9) → Reset pin to restart the display."
+    },
+    {
+     "t": "li",
+     "html": "DC (8) → Data/Command pin to tell the display if I’m sending data or commands."
+    },
+    {
+     "t": "li",
+     "html": "I defined button pins:Green → 2Red → 3Yellow → 4Orange → 5Start → 6"
+    },
+    {
+     "t": "li",
+     "html": "Green → 2"
+    },
+    {
+     "t": "li",
+     "html": "Red → 3"
+    },
+    {
+     "t": "li",
+     "html": "Yellow → 4"
+    },
+    {
+     "t": "li",
+     "html": "Orange → 5"
+    },
+    {
+     "t": "li",
+     "html": "Start → 6"
+    },
+    {
+     "t": "li",
+     "html": "I created the display object:\nAdafruit_ST7789 tft = Adafruit_ST7789(TFT_CS, TFT_DC, TFT_RST);"
+    },
+    {
+     "t": "li",
+     "html": "This object lets me use all the functions from the ST7789 library, like tft.init(), tft.setRotation(), and tft.print()."
+    },
+    {
+     "t": "li",
+     "html": "So far:I imported the libraries.I set up the pins for the TFT and the buttons.I created the display object.Next step will be to write the setup() function to initialize the display and buttons, then add the game logic inside loop()."
+    },
+    {
+     "t": "li",
+     "html": "I imported the libraries."
+    },
+    {
+     "t": "li",
+     "html": "I set up the pins for the TFT and the buttons."
+    },
+    {
+     "t": "li",
+     "html": "I created the display object."
+    },
+    {
+     "t": "li",
+     "html": "Next step will be to write the setup() function to initialize the display and buttons, then add the game logic inside loop()."
+    },
+    {
+     "t": "img",
+     "src": "/journals/enas-shanab-stroop-effect-game/02.webp",
+     "w": 778,
+     "h": 343
+    },
+    {
+     "t": "li",
+     "html": "I created arrays:colors[] → text labels (\"RED\", \"GREEN\", \"YELLOW\", \"ORANGE\").colorValues[] → actual TFT color values (using constants from Adafruit_ST7789).buttons[] → an array of button pins to make checking them easier."
+    },
+    {
+     "t": "li",
+     "html": "colors[] → text labels (\"RED\", \"GREEN\", \"YELLOW\", \"ORANGE\")."
+    },
+    {
+     "t": "li",
+     "html": "colorValues[] → actual TFT color values (using constants from Adafruit_ST7789)."
+    },
+    {
+     "t": "li",
+     "html": "buttons[] → an array of button pins to make checking them easier."
+    },
+    {
+     "t": "li",
+     "html": "In setup() I did:Used Arduino core functions:pinMode(..., INPUT_PULLUP) → configured all buttons as inputs with pull-up resistors.randomSeed(analogRead(A0)) → initialized the random number generator.Used Adafruit_ST7789 library functions:tft.init(135, 240) → initialized the display with 135x240 resolution.tft.setRotation(3) → set display orientation.tft.fillScreen(ST77XX_BLACK) → cleared the screen with black color.tft.setTextWrap(false) → disabled text wrapping.Finally called showStartScreen() → (custom function to display the start message)."
+    },
+    {
+     "t": "li",
+     "html": "Used Arduino core functions:pinMode(..., INPUT_PULLUP) → configured all buttons as inputs with pull-up resistors.randomSeed(analogRead(A0)) → initialized the random number generator."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(..., INPUT_PULLUP) → configured all buttons as inputs with pull-up resistors."
+    },
+    {
+     "t": "li",
+     "html": "randomSeed(analogRead(A0)) → initialized the random number generator."
+    },
+    {
+     "t": "li",
+     "html": "Used Adafruit_ST7789 library functions:tft.init(135, 240) → initialized the display with 135x240 resolution.tft.setRotation(3) → set display orientation.tft.fillScreen(ST77XX_BLACK) → cleared the screen with black color.tft.setTextWrap(false) → disabled text wrapping."
+    },
+    {
+     "t": "li",
+     "html": "tft.init(135, 240) → initialized the display with 135x240 resolution."
+    },
+    {
+     "t": "li",
+     "html": "tft.setRotation(3) → set display orientation."
+    },
+    {
+     "t": "li",
+     "html": "tft.fillScreen(ST77XX_BLACK) → cleared the screen with black color."
+    },
+    {
+     "t": "li",
+     "html": "tft.setTextWrap(false) → disabled text wrapping."
+    },
+    {
+     "t": "li",
+     "html": "Finally called showStartScreen() → (custom function to display the start message)."
+    },
+    {
+     "t": "li",
+     "html": "Game score variable:\nint correctAnswers = 0; Keeps track of how many correct answers the player gets.Game rounds:\nfor (int i = 0; i &lt; 10; i++) { ... } The game runs for 10 rounds.Random word &amp; color:\nint wordIndex = random(4);int inkColorIndex = random(4);wordIndex → which word to display (\"RED\", \"GREEN\", etc.).inkColorIndex → what color the word will be drawn in.(This creates the Stroop effect: text and color may not match).Display the word:\ntft.fillScreen(ST77XX_BLACK);showCenteredText(colors[wordIndex], colorValues[inkColorIndex], 3); Clears the screen and shows the word in the chosen ink color, using Adafruit_GFX functions through showCenteredText.Wait for player input:\nint userAnswer = -1;while (userAnswer == -1) { for (int j = 0; j &lt; 4; j++) { if (digitalRead(buttons[j]) == LOW) { userAnswer = j; } }}Loops until the player presses one of the 4 color buttons.\ndigitalRead() comes from the Arduino core library.\nCheck correctness:\nif (userAnswer == inkColorIndex) { showCenteredText(\"Correct!\", ST77XX_GREEN, 2); correctAnswers++;} else { showCenteredText(\"Wrong\", ST77XX_RED, 2);}delay(1000);If the chosen button matches the ink color → show \"Correct!\" in green and increase score.Else → show \"Wrong\" in red.Wait 1 second before moving to the next round."
+    },
+    {
+     "t": "li",
+     "html": "Game score variable:\nint correctAnswers = 0;"
+    },
+    {
+     "t": "li",
+     "html": "Keeps track of how many correct answers the player gets."
+    },
+    {
+     "t": "li",
+     "html": "Game rounds:\nfor (int i = 0; i &lt; 10; i++) { ... }"
+    },
+    {
+     "t": "li",
+     "html": "The game runs for 10 rounds."
+    },
+    {
+     "t": "li",
+     "html": "Random word &amp; color:\nint wordIndex = random(4);"
+    },
+    {
+     "t": "li",
+     "html": "int inkColorIndex = random(4);wordIndex → which word to display (\"RED\", \"GREEN\", etc.).inkColorIndex → what color the word will be drawn in.(This creates the Stroop effect: text and color may not match)."
+    },
+    {
+     "t": "li",
+     "html": "wordIndex → which word to display (\"RED\", \"GREEN\", etc.)."
+    },
+    {
+     "t": "li",
+     "html": "inkColorIndex → what color the word will be drawn in."
+    },
+    {
+     "t": "li",
+     "html": "(This creates the Stroop effect: text and color may not match)."
+    },
+    {
+     "t": "li",
+     "html": "Display the word:\ntft.fillScreen(ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(colors[wordIndex], colorValues[inkColorIndex], 3);"
+    },
+    {
+     "t": "li",
+     "html": "Clears the screen and shows the word in the chosen ink color, using Adafruit_GFX functions through showCenteredText."
+    },
+    {
+     "t": "li",
+     "html": "Wait for player input:\nint userAnswer = -1;"
+    },
+    {
+     "t": "li",
+     "html": "while (userAnswer == -1) {"
+    },
+    {
+     "t": "li",
+     "html": "for (int j = 0; j &lt; 4; j++) {"
+    },
+    {
+     "t": "li",
+     "html": "if (digitalRead(buttons[j]) == LOW) {"
+    },
+    {
+     "t": "li",
+     "html": "userAnswer = j;"
+    },
+    {
+     "t": "li",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "}Loops until the player presses one of the 4 color buttons.\ndigitalRead() comes from the Arduino core library."
+    },
+    {
+     "t": "li",
+     "html": "Loops until the player presses one of the 4 color buttons."
+    },
+    {
+     "t": "li",
+     "html": "digitalRead() comes from the Arduino core library."
+    },
+    {
+     "t": "li",
+     "html": "Check correctness:\nif (userAnswer == inkColorIndex) {"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(\"Correct!\", ST77XX_GREEN, 2);"
+    },
+    {
+     "t": "li",
+     "html": "correctAnswers++;"
+    },
+    {
+     "t": "li",
+     "html": "} else {"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(\"Wrong\", ST77XX_RED, 2);"
+    },
+    {
+     "t": "li",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "delay(1000);If the chosen button matches the ink color → show \"Correct!\" in green and increase score.Else → show \"Wrong\" in red.Wait 1 second before moving to the next round."
+    },
+    {
+     "t": "li",
+     "html": "If the chosen button matches the ink color → show \"Correct!\" in green and increase score."
+    },
+    {
+     "t": "li",
+     "html": "Else → show \"Wrong\" in red."
+    },
+    {
+     "t": "li",
+     "html": "Wait 1 second before moving to the next round."
+    },
+    {
+     "t": "p",
+     "html": "👉 Libraries used here:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino core: random(), digitalRead(), delay()."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_ST7789 + Adafruit_GFX: fillScreen(), text drawing through showCenteredText()."
+    },
+    {
+     "t": "h",
+     "text": "End of game (inside loop())"
+    },
+    {
+     "t": "li",
+     "html": "tft.fillScreen(ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(\"GAME OVER\", ST77XX_WHITE, 2);"
+    },
+    {
+     "t": "li",
+     "html": "delay(1500);"
+    },
+    {
+     "t": "li",
+     "html": "Clears the screen."
+    },
+    {
+     "t": "li",
+     "html": "Displays \"GAME OVER\" in the center."
+    },
+    {
+     "t": "li",
+     "html": "Waits 1.5 seconds."
+    },
+    {
+     "t": "li",
+     "html": "char scoreBuffer[40];"
+    },
+    {
+     "t": "li",
+     "html": "sprintf(scoreBuffer, \"Score: %d / 100\", correctAnswers * 10);"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(scoreBuffer, ST77XX_YELLOW, 2);"
+    },
+    {
+     "t": "li",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "li",
+     "html": "Creates a string (scoreBuffer) that shows the player’s score out of 100."
+    },
+    {
+     "t": "li",
+     "html": "Uses sprintf (from the C standard library) to format text."
+    },
+    {
+     "t": "li",
+     "html": "Displays the score in yellow for 3 seconds."
+    },
+    {
+     "t": "li",
+     "html": "showStartScreen();"
+    },
+    {
+     "t": "li",
+     "html": "After showing the score, the game returns to the start screen so the player can restart."
+    },
+    {
+     "t": "h",
+     "text": "Start screen function"
+    },
+    {
+     "t": "li",
+     "html": "tft.fillScreen(ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(\"PRESS TO START\", ST77XX_WHITE, 2);"
+    },
+    {
+     "t": "li",
+     "html": "Clears the screen and shows \"PRESS TO START\" in the center."
+    },
+    {
+     "t": "li",
+     "html": "while (digitalRead(BTN_START) == HIGH) {"
+    },
+    {
+     "t": "li",
+     "html": "delay(10);"
+    },
+    {
+     "t": "li",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "Waits until the Start button is pressed (button pin goes LOW)."
+    },
+    {
+     "t": "li",
+     "html": "tft.fillScreen(ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "showCenteredText(\"Stroop Test\", ST77XX_WHITE, 3);"
+    },
+    {
+     "t": "li",
+     "html": "delay(1500);"
+    },
+    {
+     "t": "li",
+     "html": "After pressing start: clears the screen."
+    },
+    {
+     "t": "li",
+     "html": "Shows \"Stroop Test\" title for 1.5 seconds before the game begins."
+    },
+    {
+     "t": "p",
+     "html": "Libraries used in this part:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino core: digitalRead(), delay()."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_ST7789 + Adafruit_GFX: fillScreen(), text drawing via showCenteredText()."
+    },
+    {
+     "t": "li",
+     "html": "C stdlib: sprintf() for formatting score text."
+    },
+    {
+     "t": "h",
+     "text": "showCenteredText() function"
+    },
+    {
+     "t": "li",
+     "html": "void showCenteredText(const char* text, uint16_t color, uint8_t size) {"
+    },
+    {
+     "t": "li",
+     "html": "Takes three parameters:text → the string to display.color → text color (from ST77XX color constants).size → text size multiplier."
+    },
+    {
+     "t": "li",
+     "html": "text → the string to display."
+    },
+    {
+     "t": "li",
+     "html": "color → text color (from ST77XX color constants)."
+    },
+    {
+     "t": "li",
+     "html": "size → text size multiplier."
+    },
+    {
+     "t": "li",
+     "html": "tft.setTextSize(size);tft.setTextColor(color, ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "tft.setTextSize(size);"
+    },
+    {
+     "t": "li",
+     "html": "tft.setTextColor(color, ST77XX_BLACK);"
+    },
+    {
+     "t": "li",
+     "html": "Sets text size."
+    },
+    {
+     "t": "li",
+     "html": "Sets text color with black background."
+    },
+    {
+     "t": "li",
+     "html": "int16_t x1, y1;uint16_t w, h;tft.getTextBounds((char*)text, 0, 0, &amp;x1, &amp;y1, &amp;w, &amp;h);"
+    },
+    {
+     "t": "li",
+     "html": "int16_t x1, y1;"
+    },
+    {
+     "t": "li",
+     "html": "uint16_t w, h;"
+    },
+    {
+     "t": "li",
+     "html": "tft.getTextBounds((char*)text, 0, 0, &amp;x1, &amp;y1, &amp;w, &amp;h);"
+    },
+    {
+     "t": "li",
+     "html": "Uses Adafruit_GFX function getTextBounds() to calculate:w and h → width and height of the text in pixels.x1, y1 → coordinates of the bounding box (not really needed here)."
+    },
+    {
+     "t": "li",
+     "html": "w and h → width and height of the text in pixels."
+    },
+    {
+     "t": "li",
+     "html": "x1, y1 → coordinates of the bounding box (not really needed here)."
+    },
+    {
+     "t": "li",
+     "html": "int16_t x = (tft.width() - w) / 2;int16_t y = (tft.height() - h) / 2;"
+    },
+    {
+     "t": "li",
+     "html": "int16_t x = (tft.width() - w) / 2;"
+    },
+    {
+     "t": "li",
+     "html": "int16_t y = (tft.height() - h) / 2;"
+    },
+    {
+     "t": "li",
+     "html": "Calculates the position so the text is centered:Horizontal center = screen width − text width / 2.Vertical center = screen height − text height / 2."
+    },
+    {
+     "t": "li",
+     "html": "Horizontal center = screen width − text width / 2."
+    },
+    {
+     "t": "li",
+     "html": "Vertical center = screen height − text height / 2."
+    },
+    {
+     "t": "li",
+     "html": "tft.setCursor(x, y);tft.print(text);"
+    },
+    {
+     "t": "li",
+     "html": "tft.setCursor(x, y);"
+    },
+    {
+     "t": "li",
+     "html": "tft.print(text);"
+    },
+    {
+     "t": "li",
+     "html": "Moves the cursor to the calculated position."
+    },
+    {
+     "t": "li",
+     "html": "Prints the text in the center."
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "ST7789 Display connections (to Arduino UNO):"
+    },
+    {
+     "t": "p",
+     "html": "VCC → 5V"
+    },
+    {
+     "t": "p",
+     "html": "GND → GND"
+    },
+    {
+     "t": "p",
+     "html": "SCL (Clock) → Pin 13"
+    },
+    {
+     "t": "p",
+     "html": "SDA (MOSI) → Pin 11"
+    },
+    {
+     "t": "p",
+     "html": "RES (Reset) → Pin 9"
+    },
+    {
+     "t": "p",
+     "html": "DC (Data/Command) → Pin 8"
+    },
+    {
+     "t": "p",
+     "html": "CS (Chip Select) → Pin 10"
+    },
+    {
+     "t": "p",
+     "html": "Push Buttons connections:"
+    },
+    {
+     "t": "p",
+     "html": "Button 1 → Pin 2"
+    },
+    {
+     "t": "p",
+     "html": "Button 2 → Pin 3"
+    },
+    {
+     "t": "p",
+     "html": "Button 3 → Pin 4"
+    },
+    {
+     "t": "p",
+     "html": "Button 4 → Pin 5"
+    },
+    {
+     "t": "p",
+     "html": "Button 5 → Pin 6"
+    },
+    {
+     "t": "p",
+     "html": "I connected the Arduino side( bottom) with the right side which shows' the adapter whole"
+    },
+    {
+     "t": "p",
+     "html": "then I added the back side which contains the breadboard ."
+    },
+    {
+     "t": "p",
+     "html": "After that I put all my buttons and connected the OLED with the Arduino and breadboard ."
+    },
+    {
+     "t": "p",
+     "html": "Everything was neatly fitted inside the box, the wiring was perfect, and everything worked as expected — this is the final product."
+    },
+    {
+     "t": "p",
+     "html": "This project is a Stroop Test game built with an Arduino, a 135x240 ST7789 TFT display, and five buttons (four for colors and one for start)."
+    },
+    {
+     "t": "li",
+     "html": "Used Adafruit_GFX and Adafruit_ST7789 libraries to control the display."
+    },
+    {
+     "t": "li",
+     "html": "Game flow:Start screen → \"PRESS TO START\".10 rounds → display a random color word in a random ink color.Player selects the ink color using buttons.Correct/Wrong feedback shown after each round.End screen → \"GAME OVER\" + player score out of 100."
+    },
+    {
+     "t": "li",
+     "html": "Start screen → \"PRESS TO START\"."
+    },
+    {
+     "t": "li",
+     "html": "10 rounds → display a random color word in a random ink color."
+    },
+    {
+     "t": "li",
+     "html": "Player selects the ink color using buttons."
+    },
+    {
+     "t": "li",
+     "html": "Correct/Wrong feedback shown after each round."
+    },
+    {
+     "t": "li",
+     "html": "End screen → \"GAME OVER\" + player score out of 100."
+    },
+    {
+     "t": "li",
+     "html": "All components were wired and placed neatly inside a box, resulting in a working final product."
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "The screen’s mounting holes were 2 mm, which made it difficult to secure. My instructor suggested making a bridge with standard 3 mm holes and placing it behind the screen to hold it firmly. So, I designed the model in Fusion with a thickness of 2 mm and a length of 79 mm."
+    },
+    {
+     "t": "p",
+     "html": "THIS IS HOW IT LOOKS , THE SCREEN IS SECURED AND FIXED IN IT PLACE"
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "p",
+     "html": "If I had more time, I would have 3D-printed the word “Stroop Game” as letters, and I would have made the game with multiple levels — each one harder than the previous — with a set timer for added challenge."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": ".ino"
+    },
+    {
+     "t": "p",
+     "html": "DXF FOLDER"
+    },
+    {
+     "t": "p",
+     "html": ".F3Z"
+    }
+   ]
+  }
+ ]
+}

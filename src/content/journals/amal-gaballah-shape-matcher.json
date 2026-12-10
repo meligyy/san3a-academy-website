@@ -1,0 +1,791 @@
+{
+ "slug": "amal-gaballah-shape-matcher",
+ "name": "Amal Gaballah",
+ "project": "Shape Matcher",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-amalgaballah/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-amalgaballah",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-3-journal"
+  },
+  {
+   "title": "ًWeek 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/amal-gaballah-shape-matcher/cover.jpg",
+  "w": 940,
+  "h": 528
+ },
+ "videos": [
+  {
+   "yt": "HP9icMU87AM"
+  },
+  {
+   "yt": "I2RwVyWc4eA"
+  }
+ ],
+ "words": 2134,
+ "thin": false,
+ "excerpt": "In early childhood, it's important to learn child basic geometric shapes and do many activities to enforce this knowledge. Matching activity is a major activity used for this purpose. My project will…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In early childhood, it's important to learn child basic geometric shapes and do many activities to enforce this knowledge. Matching activity is a major activity used for this purpose. My project will consist of LCD screen to show shapes and 4 pushbuttons. Each pushbutton will belong to one of main geometric shapes (square, rectangle, triangle and circle). Different shapes will appear on the screen and the child will be required to press the pushbutton of the matched shape."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "After I received the components of my project, I determined the dimensions of each component and designed another cardboard model to determine the suitable dimensions of the project enclosure. I decided to make the enclosure in form of a box with dimensions 120*90*70mm. I made the design on Fusion 360. I started with design of sides."
+    },
+    {
+     "t": "li",
+     "html": "The front and back faces were identical, their dimensions are 120*70 mm and I added 2 tabs in and one t-slot in their bottoms for joining and side joining parts. I extruded them at 3mm."
+    },
+    {
+     "t": "li",
+     "html": "The right side is 70*90 mm and I added 2 tabs and t-slot in its upper and lower sides in addition to side joining parts in its both sides. I extruded it at 3mm."
+    },
+    {
+     "t": "li",
+     "html": "The left side is like the right side in addition to 2 openings in its bottom for USP and power ports of Arduino UNO. I extruded it at 3mm."
+    },
+    {
+     "t": "li",
+     "html": "I joined the four sides together then I draw the upper face using project option on the tabs of the sides.On the upper face, I draw a rectangle for LCD screen, 2 circles on its right side for LED lamps and four 12mm openings at equal distances for push buttons. I extruded it at 3mm."
+    },
+    {
+     "t": "li",
+     "html": "I added Arduino UNO to my sketch and I draw the base of enclosure using project option on both base of sides and Arduino UNO to creates openings needed to join the base with the rest of enclosure and join the base with Arduino. I extruded it at 3mm."
+    },
+    {
+     "t": "p",
+     "html": "Also I included LCD I2C screen and pushbutton in my design."
+    },
+    {
+     "t": "p",
+     "html": "I used option \"Save as DXF for laser cutting\" with laser Kerf 0.15mm for all faces."
+    },
+    {
+     "t": "p",
+     "html": "Dimensions of faces"
+    },
+    {
+     "t": "p",
+     "html": "My project enclosure was totally from wood, so I needed only to use laser cutting machine."
+    },
+    {
+     "t": "p",
+     "html": "Software: I used LaserCad V7.90.5 program to import dxf of all faces and prepare them for laser cutting. The power was adjusted to 70 and the speed to 30."
+    },
+    {
+     "t": "p",
+     "html": "Machine: I used El-Malky Laser cutter to implement the design."
+    },
+    {
+     "t": "p",
+     "html": "Material: I used sheet of 3mm plywood sheet in cutting."
+    },
+    {
+     "t": "img",
+     "src": "/journals/amal-gaballah-shape-matcher/01.webp",
+     "w": 800,
+     "h": 520
+    },
+    {
+     "t": "p",
+     "html": "LaserCad V7.90.5"
+    },
+    {
+     "t": "p",
+     "html": "El-Malky Laser cutter"
+    },
+    {
+     "t": "img",
+     "src": "/journals/amal-gaballah-shape-matcher/02.webp",
+     "w": 268,
+     "h": 168
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood sheets"
+    },
+    {
+     "t": "video",
+     "yt": "HP9icMU87AM"
+    },
+    {
+     "t": "p",
+     "html": "Video of cutting process"
+    },
+    {
+     "t": "p",
+     "html": "After cutting process"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Software: Tinkercad website to design circuit and steps are demonstrated in details in pictures."
+    },
+    {
+     "t": "li",
+     "html": "Components of circuit: An Arduino uno board with its cable: the brain of the circuit. 4 Pushbuttons: Input componentsLCD I2C screen: It's considered as both input and output component. It shows shapes during the game (Input) and show \" correct\" massage for right answer and \"Try again\" massage for wrong answer (output). Two led lamps with 2 Resistors (220-ohm): They are output components. Green lamp turns on with right answer and red lamp turns on with wrong answer. Each lamp is connected to 220-ohm resistor on series to protect it from burning. Breadboard &amp; Jumper wires (male-male and male- female).5V adaptor: components of circuit can be powered by 5V adaptor."
+    },
+    {
+     "t": "li",
+     "html": "An Arduino uno board with its cable: the brain of the circuit."
+    },
+    {
+     "t": "li",
+     "html": "4 Pushbuttons: Input components"
+    },
+    {
+     "t": "li",
+     "html": "LCD I2C screen: It's considered as both input and output component. It shows shapes during the game (Input) and show \" correct\" massage for right answer and \"Try again\" massage for wrong answer (output)."
+    },
+    {
+     "t": "li",
+     "html": "Two led lamps with 2 Resistors (220-ohm): They are output components. Green lamp turns on with right answer and red lamp turns on with wrong answer. Each lamp is connected to 220-ohm resistor on series to protect it from burning."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard &amp; Jumper wires (male-male and male- female)."
+    },
+    {
+     "t": "li",
+     "html": "5V adaptor: components of circuit can be powered by 5V adaptor."
+    },
+    {
+     "t": "p",
+     "html": "Link of circuit on Tinkercad: https://www.tinkercad.com/things/1X8CWzmOyuR-swanky-leelo/editel?sharecode=LFDNAFrcLy2t9Qek5IcyDcXXDulcN7DZmi621fGrUpg"
+    },
+    {
+     "t": "p",
+     "html": "Building circuit on Tinker cad"
+    },
+    {
+     "t": "p",
+     "html": "Building real circuit:"
+    },
+    {
+     "t": "li",
+     "html": "At the beginning, I confirmed the connectivity of all components (leds, pushbuttons and jumper wires) using Avometer."
+    },
+    {
+     "t": "li",
+     "html": "Concerning LCD I2C screen: I followed steps mentioned it this tutorial to connect and test screen (<a href=\"https://arduinogetstarted.com/tutorials/arduino-lcd-i2c\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino - LCD I2C | Arduino Tutorial (arduinogetstarted.com)</a>."
+    },
+    {
+     "t": "li",
+     "html": "I connected pushbuttons, lcd screen and lamps on parallel as demonstrated in Tinkercad design."
+    },
+    {
+     "t": "img",
+     "src": "/journals/amal-gaballah-shape-matcher/03.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "Complete circuit"
+    },
+    {
+     "t": "p",
+     "html": "Actually, I used the components of my project several times during the diploma, and I am familiar with them. The LCD screen can be empowered by 5 volt. I added 220-ohm resistors to each led lamp to avoid burning with this voltage."
+    },
+    {
+     "t": "p",
+     "html": "During the design of the project, I used the cable of Arduino as a power source (5 volt. After finishing the project, I used the 5v adaptor."
+    },
+    {
+     "t": "p",
+     "html": "5v adaptor"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "First, I searched for method of creating custom shapes on LCD and I found these links: <a href=\"https://www.instructables.com/How-to-Create-Custom-Character-for-LCD/\" rel=\"nofollow ugc noopener\" target=\"_blank\">How to Create Custom Character for LCD : 6 Steps - Instructables</a> &amp; <a href=\"https://arduinointro.com/articles/projects/create-custom-characters-for-the-i2c-lcd-easily#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">Create Custom Characters for the I2C LCD Easily (arduinointro.com)</a>"
+    },
+    {
+     "t": "li",
+     "html": "I used [<a href=\"https://maxpromer.github.io/LCD-Character-Creator/\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD Custom Character Generator (maxpromer.github.io)</a>] to create the arrays of shapes I want to show on LCD. Then I started the game code"
+    },
+    {
+     "t": "li",
+     "html": "I added the libraries needed to run LCD screen:"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27,16,2);"
+    },
+    {
+     "t": "li",
+     "html": "I defined the pins of pushbttons and LEDs and I added integers for score, correct button and correct shape:"
+    },
+    {
+     "t": "p",
+     "html": "int buzzerPin = 3;"
+    },
+    {
+     "t": "p",
+     "html": "int greenPin = 4;"
+    },
+    {
+     "t": "p",
+     "html": "int redPin = 5;"
+    },
+    {
+     "t": "p",
+     "html": "int squarePin = 6;"
+    },
+    {
+     "t": "p",
+     "html": "int rectPin = 7;"
+    },
+    {
+     "t": "p",
+     "html": "int triPin = 8;"
+    },
+    {
+     "t": "p",
+     "html": "int circlePin = 9;"
+    },
+    {
+     "t": "p",
+     "html": "int score=0;"
+    },
+    {
+     "t": "p",
+     "html": "int correctButton;"
+    },
+    {
+     "t": "p",
+     "html": "int selectedShape;"
+    },
+    {
+     "t": "li",
+     "html": "I copied and pasted the arrays of all shapes I needed, each array with its name for example:"
+    },
+    {
+     "t": "p",
+     "html": "byte square5[] = {0b11111,0b10001,0b10001,0b10001,0b11111,0b00000,0b00000,0b00000};"
+    },
+    {
+     "t": "li",
+     "html": "In void setup:"
+    },
+    {
+     "t": "li",
+     "html": "I added randomSeed(analogRead(0)) to random seed LCD shapes and I saved first 4 shapes on different places on LCD screen:"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(0, square5);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(1, rectangle1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(2, triangle1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(3, circle);"
+    },
+    {
+     "t": "li",
+     "html": "I defined the pinmode of all pushbuttons as INPUT_PULLUP and of leds as OUTPUT:"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(greenPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(redPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(squarePin, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(rectPin, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(triPin, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(circlePin, INPUT_PULLUP);"
+    },
+    {
+     "t": "li",
+     "html": "I defined selectedShape = random(0, 3)+1"
+    },
+    {
+     "t": "li",
+     "html": "In void loop:"
+    },
+    {
+     "t": "li",
+     "html": "To show random shapes:"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.write(selectedShape);"
+    },
+    {
+     "t": "li",
+     "html": "We made a while loop to ensure that the responses of right and wrong answers will start only after detection of pressed button and we defined pushbuttons with numbers identical to previous characters as following:"
+    },
+    {
+     "t": "p",
+     "html": "while (true) {"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(squarePin) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "correctButton = 0;"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (digitalRead(rectPin) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "correctButton = 1;"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (digitalRead(triPin) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "correctButton = 2;"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}else if (digitalRead(circlePin) == LOW) {"
+    },
+    {
+     "t": "p",
+     "html": "correctButton = 3;"
+    },
+    {
+     "t": "p",
+     "html": "break;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "We made IF condition that if (correctButton == selectedShape) the green lamp will turn on for 1 second, \"Correct\" massage will appear on the screen and the score will increase by 1 then another shape will appear on the screen, otherwise the red lamp will turn on for 1 second, \"Try again\" massage will appear on the screen and the same shape will appear again.We made another IF condition within the case of correct answer that if the score=4, another 4 shapes will appear on the screen randomly and if the score=8, the first 4 shapes will appear again randomly."
+    },
+    {
+     "t": "li",
+     "html": "We made IF condition that if (correctButton == selectedShape) the green lamp will turn on for 1 second, \"Correct\" massage will appear on the screen and the score will increase by 1 then another shape will appear on the screen, otherwise the red lamp will turn on for 1 second, \"Try again\" massage will appear on the screen and the same shape will appear again."
+    },
+    {
+     "t": "li",
+     "html": "We made another IF condition within the case of correct answer that if the score=4, another 4 shapes will appear on the screen randomly and if the score=8, the first 4 shapes will appear again randomly."
+    },
+    {
+     "t": "p",
+     "html": "if (correctButton == selectedShape) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(greenPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(greenPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Correct!\");"
+    },
+    {
+     "t": "p",
+     "html": "selectedShape = random(0, 4);"
+    },
+    {
+     "t": "p",
+     "html": "score++;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7,1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(score);"
+    },
+    {
+     "t": "p",
+     "html": "if(score==4)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(0, square4);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(1, rectangle2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(2, triangle2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(3, circle2);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (score == 8)"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "score =0;"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(0, square5);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(1, rectangle1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(2, triangle1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.createChar(3, circle);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); // Display \"Correct!\" for 1 second"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(redPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(redPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Try Again\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); // Display \"Try Again\" for 1 second"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "The LCD screen can save only 8 custom shapes, so we were limited to this number."
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Steps of project integration:"
+    },
+    {
+     "t": "li",
+     "html": "I joined Arduino uno board to the base of the enclosure."
+    },
+    {
+     "t": "li",
+     "html": "I joined th2 four pushbuttons to upper face of enclosure then I added the lcd screen."
+    },
+    {
+     "t": "li",
+     "html": "I connected pushbuttons and LCD screen to Arduino board using jumper wires."
+    },
+    {
+     "t": "li",
+     "html": "I added the LED lamps to upper face and connected them to Arduino board by jumper wires."
+    },
+    {
+     "t": "li",
+     "html": "I connected the sides of the enclosure to the base."
+    },
+    {
+     "t": "li",
+     "html": "I tested the game to ensure that it works well, then I joined the upper face to the rest of enclosure."
+    },
+    {
+     "t": "video",
+     "yt": "I2RwVyWc4eA"
+    },
+    {
+     "t": "p",
+     "html": "Testing the game before joining upper face"
+    },
+    {
+     "t": "p",
+     "html": "Steps of circuit mounting in the enclosure"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Actually, this project wasn't to be completed without the support of my instructors and my peers. Ahmed Atef and Ahmed Khaled helped me from the beginning to the End."
+    },
+    {
+     "t": "p",
+     "html": "In the beginning, Ahmed Atef suggested adding of extra shape in the game and I added the rectangle to the basic 3 shapes (circle, square and rectangle). He helped me to program the first part of the code on one shape and reviewed all steps of project. Ahmed Khaled suggested to collect all shapes in an array so that shapes will appear randomly, and it won't be boring or expected to the player. He wanted to build a smart code for the game instead of long repetitive code. He followed up with me several tries in building the code."
+    },
+    {
+     "t": "p",
+     "html": "Mohammed Ali helped me a lot in solving the issues found in the code and finally the game works after his help."
+    },
+    {
+     "t": "p",
+     "html": "There were some shapes don't appear during the game, Alaa helped me to correct this issue in the code and also, she was very helpful in integration of the project."
+    },
+    {
+     "t": "p",
+     "html": "Dina Afifi always supports all the team with beautiful words."
+    },
+    {
+     "t": "p",
+     "html": "I am very grateful to all of them."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "In the beginning, I made 5 forms for each of the 4 basic shapes. when I started coding, the code of one shape works well. When I tried to include other shapes the code didn't work. When I started to collect all shapes in one array and started to make a sort of general code for all of them, the project became clearer. The LCD screen went made during programming tries, it kept showing shapes and massages of correct and right answer continuously without waiting any response from pushbuttons."
+    },
+    {
+     "t": "li",
+     "html": "I downscaled the shapes to 4 shapes only (one shape for each button) and I started over again. The code didn't work in the beginning, but Mohammed Ali told me to check the LCD library again. The library was already installed but when we installed another version from the same library, the shapes start to show again. After we confirmed that the shapes appear well in harmony with push buttons response, we added another 4 shapes only."
+    },
+    {
+     "t": "li",
+     "html": "We noticed that no circles appear on the screen. We discovered that the last shape of the array doesn't appear, and we should add +1 after the random function so that it will appear."
+    },
+    {
+     "t": "li",
+     "html": "After laser cutting, one of pushbuttons was thicker than the opening. I edited the diameter of its opening and I cut it again."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will choose to show shapes of life instead of basic geometric shapes."
+    },
+    {
+     "t": "p",
+     "html": "This will be a higher level of identification to the kid. He will identify that the door is a rectangle, a piece of pizza is a triangle, a cake is a circle and so on. I think this will be more interesting to the kid than basic shapes. But of course, this will need another type of screens."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "ino file"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "lasercad.plt"
+    },
+    {
+     "t": "p",
+     "html": "upper face.dxf"
+    },
+    {
+     "t": "p",
+     "html": "base.dxf"
+    },
+    {
+     "t": "p",
+     "html": "front side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "back side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "left side"
+    },
+    {
+     "t": "p",
+     "html": "Right side"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at amalgaballah90@gmail.com"
+    }
+   ]
+  }
+ ]
+}

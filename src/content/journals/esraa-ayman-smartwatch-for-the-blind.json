@@ -1,0 +1,982 @@
+{
+ "slug": "esraa-ayman-smartwatch-for-the-blind",
+ "name": "Esraa Ayman",
+ "project": "Smartwatch for the Blind",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Health & Assistive",
+ "type": "Accessibility Aid",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-esraaayman/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-esraaayman",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-2"
+  },
+  {
+   "title": "Week 3-",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-3"
+  },
+  {
+   "title": "week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-5"
+  },
+  {
+   "title": "week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-6"
+  },
+  {
+   "title": "week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-7"
+  },
+  {
+   "title": "week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/esraa-ayman-smartwatch-for-the-blind/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [
+  {
+   "yt": "y_-fgnPKbgY"
+  }
+ ],
+ "words": 1686,
+ "thin": false,
+ "excerpt": "The idea of my project is simply to guide blind people when they are walking in the streets via a smartwatch that can detect the objects and tell the person what is in front of him/her.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of my project is simply to guide blind people when they are walking in the streets via a smartwatch that can detect the objects and tell the person what is in front of him/her."
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by the design of the smartwatch so I decided to make a control box containing all the components mounted on a bracelet where the person can wear it easily."
+    },
+    {
+     "t": "video",
+     "yt": "y_-fgnPKbgY"
+    },
+    {
+     "t": "p",
+     "html": "This video also helped me in choosing the components and the assembly of them"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "CAD Soft ware (Fusion 360)"
+    },
+    {
+     "t": "p",
+     "html": "Below you will find the designing process"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/01.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "t": "p",
+     "html": "Design of the control box"
+    },
+    {
+     "t": "h",
+     "text": "Step 1"
+    },
+    {
+     "t": "p",
+     "html": "First of all, I started by creating a new component named \"Control box \" and I measured the components before drawing an 80mmx100mm rectangle then I measured the size of the power supply caple and drew a 13mm circle."
+    },
+    {
+     "t": "h",
+     "text": "Step 2"
+    },
+    {
+     "t": "p",
+     "html": "Then I extruded the box with 4,2cm(was measured before ) and a thickness of 1.5mm and I used the shell tool to make the box hollow from the inside."
+    },
+    {
+     "t": "h",
+     "text": "Step 3"
+    },
+    {
+     "t": "p",
+     "html": "On the front face of the box I uploaded the IR sensor from GrapCAD and projected the 2 circles of the sensor onto the face and drew 2 holes for the sensor LEDS then I exturded and cut the 2 circles. As seen in the blown picture."
+    },
+    {
+     "t": "h",
+     "text": "Step 4"
+    },
+    {
+     "t": "p",
+     "html": "On the left side of the box, I drew a pattern of 2mm circles to make the speaker sound to get out of the box so that the person can hear it easily."
+    },
+    {
+     "t": "h",
+     "text": "Step 5"
+    },
+    {
+     "t": "p",
+     "html": "On he left and right sides of the box I drew a rectangle for the bracelet to pass through"
+    },
+    {
+     "t": "p",
+     "html": "Faces of the control box"
+    },
+    {
+     "t": "p",
+     "html": "Left side"
+    },
+    {
+     "t": "p",
+     "html": "Front side"
+    },
+    {
+     "t": "p",
+     "html": "Right side"
+    },
+    {
+     "t": "p",
+     "html": "Back side"
+    },
+    {
+     "t": "p",
+     "html": "Design of the cover"
+    },
+    {
+     "t": "h",
+     "text": "Step 6"
+    },
+    {
+     "t": "p",
+     "html": "First I started by projecting the base of the box to draw the cover with the same size of the box and I made 2 rectangles 2.40mmx5.50mm at the end of the large rectangle for the nuts then I extruded the whole component 1.5mm."
+    },
+    {
+     "t": "p",
+     "html": "Bottom side of the cover"
+    },
+    {
+     "t": "p",
+     "html": "Top side of the cover"
+    },
+    {
+     "t": "p",
+     "html": "Uploading the compoents into the control box"
+    },
+    {
+     "t": "h",
+     "text": "Step 7"
+    },
+    {
+     "t": "p",
+     "html": "First of all opened a site called Grap CAD to upload the components into fusion."
+    },
+    {
+     "t": "h",
+     "text": "Open grap CAD"
+    },
+    {
+     "t": "p",
+     "html": "In your browse open the library and choose the soft ware to be STEP because Fusion can deal with these files very well"
+    },
+    {
+     "t": "h",
+     "text": "Search"
+    },
+    {
+     "t": "p",
+     "html": "In the search box type the component that you are looking for"
+    },
+    {
+     "t": "h",
+     "text": "Download"
+    },
+    {
+     "t": "p",
+     "html": "Download the component"
+    },
+    {
+     "t": "h",
+     "text": "Step 8"
+    },
+    {
+     "t": "p",
+     "html": "After uploading the STEP files in Fusion I dragged them into the project and started the assembly process. first I assembled the breadboard with the Arduino Nano"
+    },
+    {
+     "t": "p",
+     "html": "Then I assembled the SD module on the other bread board"
+    },
+    {
+     "t": "p",
+     "html": "Then I put the 2 breadboards with the components mounted on them o the control box"
+    },
+    {
+     "t": "p",
+     "html": "After that, I assembled the speaker inside the control box beside the 2 breadboards"
+    },
+    {
+     "t": "p",
+     "html": "Finally, I put the IR sensor in the front face of the control box with a captive nut to support the IR sensor"
+    },
+    {
+     "t": "h",
+     "text": "Step 9"
+    },
+    {
+     "t": "p",
+     "html": "The final shape of the control box with all the components inside it"
+    },
+    {
+     "t": "p",
+     "html": "Design of the battery cover"
+    },
+    {
+     "t": "h",
+     "text": "Step 10"
+    },
+    {
+     "t": "p",
+     "html": "In anew sketch I measurd the size of he real battery and drwe a 80mmx30mm rectangle then I extruded it and with the shell tool I make the thickness of the box to be 1.5mm."
+    },
+    {
+     "t": "p",
+     "html": "On the left side of the box I drew another small rectangle for the jumpers of the battery"
+    },
+    {
+     "t": "p",
+     "html": "The final shape of the control box after uploading the battery into the project"
+    },
+    {
+     "t": "p",
+     "html": "After designing my project, let's move to the fabrication process. In this process, I used Cura ultimate software to slice the project and in the following steps, I will share my project's fabrication and assembly process."
+    },
+    {
+     "t": "p",
+     "html": "Steps of saving your file as STL"
+    },
+    {
+     "t": "p",
+     "html": "Right-click on the component that you want to save then choose save as STL from the menu"
+    },
+    {
+     "t": "p",
+     "html": "A menu like this will appear press ok"
+    },
+    {
+     "t": "p",
+     "html": "Choose the location and the name of the file and finally press save"
+    },
+    {
+     "t": "p",
+     "html": "Open Cura software and choose the file that you want to print"
+    },
+    {
+     "t": "p",
+     "html": "Components on Cura software after nesting them to be printed"
+    },
+    {
+     "t": "h",
+     "text": "Printing parameters"
+    },
+    {
+     "t": "p",
+     "html": "Quality: 0.2"
+    },
+    {
+     "t": "p",
+     "html": "infill: 20"
+    },
+    {
+     "t": "p",
+     "html": "Printing temperature: 215"
+    },
+    {
+     "t": "p",
+     "html": "Adhesion : Skirt"
+    },
+    {
+     "t": "p",
+     "html": "Slice the file and then press save to the disk"
+    },
+    {
+     "t": "p",
+     "html": "choose the name of the file and the location and upload the file to the SD card and download it to the machine"
+    },
+    {
+     "t": "p",
+     "html": "Printing of the objects"
+    },
+    {
+     "t": "p",
+     "html": "This video show the machine while printing the objects"
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "Soft wares I used t build and operate the circuit"
+    },
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Fritzing is nothing more than a “free” electronic design automation program (we’ll explain this at the end), designed to help designers and artists transition from prototypes (using, for example, test boards) to final products."
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Software (IDE) - connects to the Arduino boards to upload programs and communicate with them."
+    },
+    {
+     "t": "p",
+     "html": "Circuit components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "p",
+     "html": "Mini bread board"
+    },
+    {
+     "t": "p",
+     "html": "Df player mini for holding the SD card and display the sound via the speaker"
+    },
+    {
+     "t": "p",
+     "html": "Speaker to display sounds on"
+    },
+    {
+     "t": "p",
+     "html": "IR sensor for sensing the objects"
+    },
+    {
+     "t": "p",
+     "html": "1K ohm resistor"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "1000mAh battery that can be recharged to act as the power supply of the circuit"
+    },
+    {
+     "t": "h",
+     "text": "Step 1"
+    },
+    {
+     "t": "p",
+     "html": "Connect the 9V battery to the Vin of the Arduino and the negative of the battery to the ground of the Arduino then connect the IR sensor VCC pin to the VCC of the Arduino, the GND to the ground of the Arduino, and the signal to the digital pin 6 of the Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Step 2"
+    },
+    {
+     "t": "p",
+     "html": "Connect the buzzer one terminal to the GND of the Arduino and the other terminal to digital pin 7 of the Arduino nano"
+    },
+    {
+     "t": "p",
+     "html": "Minimum feature"
+    },
+    {
+     "t": "p",
+     "html": "This diagram shows the wiring of the components which are"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer (Output component)"
+    },
+    {
+     "t": "li",
+     "html": "IR sensor (input component )"
+    },
+    {
+     "t": "li",
+     "html": "9V battery (power source)"
+    },
+    {
+     "t": "p",
+     "html": "The circuit connection"
+    },
+    {
+     "t": "p",
+     "html": "The buzzer positive terminal is connected to the VCC of the Arduino and the positive terminal is connected to the GND the same for the IR sensor except that the third pin of the IR sensor is connected to digital pin 6 and the battery positive terminal is connected to the Vin of the Arduino and the negative terminal is connected on the GND."
+    },
+    {
+     "t": "p",
+     "html": "The circuit function"
+    },
+    {
+     "t": "p",
+     "html": "When the IR sensor senses some object(input ) the buzzer will make a sound otherwise the buzzer is off."
+    },
+    {
+     "t": "p",
+     "html": "Complete Feature"
+    },
+    {
+     "t": "h",
+     "text": "Step 1"
+    },
+    {
+     "t": "p",
+     "html": "Connect the 9V battery to the Vin of the Arduino and the negative of the battery to the ground of the Arduino then connect the IR sensor VCC pin to the VCC of the Arduino, the GND to the ground of the Arduino, and the signal to the digital pin 6 of the Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Step 2"
+    },
+    {
+     "t": "p",
+     "html": "Connect the VCC of the DF player mini to the VCC of the Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Step 3"
+    },
+    {
+     "t": "p",
+     "html": "Connect the RX of the DF player to digital pin 3 of the Arduino nano"
+    },
+    {
+     "t": "h",
+     "text": "Step 4"
+    },
+    {
+     "t": "p",
+     "html": "Connect the TX of the DF player to digital pin 4 of Arduino nano"
+    },
+    {
+     "t": "h",
+     "text": "Step5"
+    },
+    {
+     "t": "p",
+     "html": "Connect the 2 terminals of the speaker to SPK1&amp;2 of the DF player mini"
+    },
+    {
+     "t": "h",
+     "text": "Step 6"
+    },
+    {
+     "t": "p",
+     "html": "Connect the GND of the DF player to the GND of the Arduino nano"
+    },
+    {
+     "t": "p",
+     "html": "This diagram shows the wiring of the components which are"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "li",
+     "html": "DF player (mini) (Output component)"
+    },
+    {
+     "t": "li",
+     "html": "IR sensor (input component )"
+    },
+    {
+     "t": "li",
+     "html": "Speaker (0.5 watts, 8V) (Action component)"
+    },
+    {
+     "t": "li",
+     "html": "1k ohm resistor"
+    },
+    {
+     "t": "li",
+     "html": "9V battery (power source)"
+    },
+    {
+     "t": "p",
+     "html": "The circuit function"
+    },
+    {
+     "t": "p",
+     "html": "When the IR sensor senses some object(input ) the DF player will display a specific file via speaker to warn the person (output ) all this is powered via a 9V rechargeable battery"
+    },
+    {
+     "t": "p",
+     "html": "I used a 7.4V-12V battery to power the circuit and this battery can be recharged. I selected this power source to make the device more mobile and can be used many times."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/02.webp",
+     "w": 800,
+     "h": 518
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Code"
+    },
+    {
+     "t": "p",
+     "html": "Minimum feature"
+    },
+    {
+     "t": "p",
+     "html": "In the void setup, I defined pin 6 to be the input (IR sensor ) because it senses the objects and pin 7 to be the output (buzzer) it makes a sound when the IR sensor senses the object. Then in the void loop, I asked the IR sensor if it was sensing any object then the buzzer would make a sound else, the buzzer would not work."
+    },
+    {
+     "t": "p",
+     "html": "void setup()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(6, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(7, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(6) == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(7, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(7, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10); // Delay a little bit to improve simulation performance"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Complete Feature"
+    },
+    {
+     "t": "h",
+     "text": "Void set up"
+    },
+    {
+     "t": "p",
+     "html": "I started by including some important libraries for the DF player mini then I defined the RX and TX of the code and asked him if it was connected to print okay and display a certain voice record.Also I defined the IR sensor to be in pin 6 and is input"
+    },
+    {
+     "t": "p",
+     "html": "#include \"SoftwareSerial.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include \"DFRobotDFPlayerMini.h\""
+    },
+    {
+     "t": "p",
+     "html": "// Use pins 2 and 3 to communicate with DFPlayer Mini"
+    },
+    {
+     "t": "p",
+     "html": "static const uint8_t PIN_MP3_TX = 2; // Connects to module's RX"
+    },
+    {
+     "t": "p",
+     "html": "static const uint8_t PIN_MP3_RX = 3; // Connects to module's TX"
+    },
+    {
+     "t": "p",
+     "html": "SoftwareSerial softwareSerial(PIN_MP3_RX, PIN_MP3_TX);"
+    },
+    {
+     "t": "p",
+     "html": "const int wirePin = 4;"
+    },
+    {
+     "t": "p",
+     "html": "const int endPin = 5;"
+    },
+    {
+     "t": "p",
+     "html": "// Create the Player object"
+    },
+    {
+     "t": "p",
+     "html": "DFRobotDFPlayerMini player;"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(wirePin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(endPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "//pinMode(6, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "// Init USB serial port for debugging"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "// Init serial port for DFPlayer Mini"
+    },
+    {
+     "t": "p",
+     "html": "softwareSerial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "if (player.begin(softwareSerial)) {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"OK\");"
+    },
+    {
+     "t": "p",
+     "html": "player.volume(30);"
+    },
+    {
+     "t": "p",
+     "html": "player.play(04);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "//player.play(02);"
+    },
+    {
+     "t": "p",
+     "html": "// Set volume to maximum (0 to 30)."
+    },
+    {
+     "t": "p",
+     "html": "//player.volume(30);"
+    },
+    {
+     "t": "p",
+     "html": "// Play the first MP3 file on the SD card"
+    },
+    {
+     "t": "p",
+     "html": "//player.play(2);"
+    },
+    {
+     "t": "p",
+     "html": "// Start communication with DFPlayer Mini"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "h",
+     "text": "Void loop"
+    },
+    {
+     "t": "p",
+     "html": "I just told him if there is some thing infront of the sensor display a specific record telling the person to watch out and if there is nothing infront of him display another record to tell the person that he/she can keep going"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(6) == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "player.play(01);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "player.play(02);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(10);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "Minimum feature circuit"
+    },
+    {
+     "t": "h",
+     "text": "Circuit diagram"
+    },
+    {
+     "t": "h",
+     "text": "Control box and the bracelet"
+    },
+    {
+     "t": "h",
+     "text": "Control box cover"
+    },
+    {
+     "t": "h",
+     "text": "Captive nut"
+    },
+    {
+     "t": "h",
+     "text": "Battery cover"
+    },
+    {
+     "t": "h",
+     "text": "Left Side"
+    },
+    {
+     "t": "h",
+     "text": "Right side"
+    },
+    {
+     "t": "h",
+     "text": "Front"
+    },
+    {
+     "t": "h",
+     "text": "Whole project"
+    },
+    {
+     "t": "h",
+     "text": "Circuit"
+    },
+    {
+     "t": "p",
+     "html": "The box after mounting the components inside it"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Complete Feature circuit"
+    },
+    {
+     "t": "h",
+     "text": "Circuit diagram"
+    },
+    {
+     "t": "h",
+     "text": "Captive nut"
+    },
+    {
+     "t": "h",
+     "text": "Cover"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/03.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "h",
+     "text": "Battery cover"
+    },
+    {
+     "t": "h",
+     "text": "Control box and the bracelet"
+    },
+    {
+     "t": "h",
+     "text": "Plastic screws"
+    },
+    {
+     "t": "p",
+     "html": "Circuit"
+    },
+    {
+     "t": "p",
+     "html": "The box after mounting the components inside it"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/04.webp",
+     "w": 800,
+     "h": 714
+    },
+    {
+     "t": "h",
+     "text": "Control box with the components"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/05.webp",
+     "w": 480,
+     "h": 199
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will replace the Speaker with a hand free to display the sounds"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Control box[STL]"
+    },
+    {
+     "t": "p",
+     "html": "Cover[STL]"
+    },
+    {
+     "t": "p",
+     "html": "Battery [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Captive nut [STL]"
+    },
+    {
+     "t": "p",
+     "html": "code Complete[INO]"
+    },
+    {
+     "t": "p",
+     "html": "code[INO] min"
+    },
+    {
+     "t": "p",
+     "html": "Control box &amp;cover[ Fusion]"
+    },
+    {
+     "t": "p",
+     "html": "Battery Cover[Fusion]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [esraa200113@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

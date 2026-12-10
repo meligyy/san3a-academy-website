@@ -9,9 +9,10 @@ import ProgramCard from '../components/ProgramCard.astro';
 import Faq from '../components/Faq.astro';
 import CaseCard from '../components/CaseCard.astro';
 import ProgramReading from '../components/ProgramReading.astro';
-import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
+import { url, lp, pctOf, idx, statLabel, num } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
+import { journals } from '../lib/journals.js';
 import { site } from '../data/site.js';
 import { programs, stories, cases, pathOf, isListed, altFor } from '../lib/content.js';
 
@@ -370,6 +371,13 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
                 </li>
               ))}
             </ul>
+          </div>
+        )}
+        {/* every graduate's Maker Journal, in the blog (owner, 2026-12) */}
+        {p.slug === 'maker-diploma' && journals.length > 0 && (
+          <div class="proj-journals">
+            <p>{lang === 'ar' ? `كل خريج بيوثّق مشروعه خطوة بخطوة في «Maker Journal». اقرا ${num(journals.length, lang, true)} يومية بكلام أصحابها.` : `Every graduate documents the build step by step in a Maker Journal. Read ${num(journals.length, lang, true)} of them, in the makers’ own words.`}</p>
+            <a class="btn btn-primary" href={lp(lang, '/blog/journals/')}><Icon name="journal" />{lang === 'ar' ? 'اقرا يوميات الميكرز' : 'Read the Maker Journals'}</a>
           </div>
         )}
       </div>

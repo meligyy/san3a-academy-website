@@ -1,0 +1,510 @@
+{
+ "slug": "hoda-mohammed-greeny-glow-greenhouse",
+ "name": "Hoda Mohammed",
+ "project": "Greeny Glow Greenhouse",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Garden & Plants",
+ "type": "Greenhouse & Hydroponics",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-hodamohammed/green-final-project-proposal/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-hodamohammed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal/week-8-journal"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/green-final-project-proposal/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/cover.jpg",
+  "w": 1000,
+  "h": 1370
+ },
+ "videos": [
+  {
+   "yt": "OJsb0lXhgyw"
+  },
+  {
+   "yt": "chSqKjD3mCI"
+  },
+  {
+   "yt": "OmZgRimKXPs"
+  },
+  {
+   "yt": "UwJZNBW7OAA"
+  },
+  {
+   "yt": "ILyle7DdBqc"
+  },
+  {
+   "yt": "dinScVvoyJc"
+  },
+  {
+   "yt": "ElfJuzcJhlE"
+  },
+  {
+   "yt": "Dh61KA9PKAE"
+  }
+ ],
+ "words": 1464,
+ "thin": false,
+ "excerpt": "My project is inspired by the idea of integrating both types of greenhouses (shade and full sunlight) into one greenhouse (Greeny Glow) that should:",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is inspired by the idea of integrating both types of greenhouses (shade and full sunlight) into one greenhouse (Greeny Glow) that should:"
+    },
+    {
+     "t": "li",
+     "html": "Open a DC fan if the humidity and temperature inside are high."
+    },
+    {
+     "t": "li",
+     "html": "Turn on UV LEDs and white LEDs for the dark side (plywood side)."
+    },
+    {
+     "t": "li",
+     "html": "Turn on a buzzer sound if the IR sensor detects a movement inside (pest \"fly, mosquitoes, bees...\")"
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by the design of (TerraDome Greenhouse), a smart greenhouse as well."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Designing:"
+    },
+    {
+     "t": "p",
+     "html": "Done through Fusion 360."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/01.webp",
+     "w": 204,
+     "h": 166
+    },
+    {
+     "t": "li",
+     "html": "The sides of the enclosure are sketched first, one by one using 20 cm for the length and 15 cm for the width (the side of the hexagon)."
+    },
+    {
+     "t": "p",
+     "html": "2. The tabs and the t-slots are sketched using the regular dimentions (3mm*1cm for each tab, and the slot with the dimentions of the M3 screw and nut size (3mm*8mm))"
+    },
+    {
+     "t": "p",
+     "html": "3. Using a construction line, the tabs and t-slot are mirrored to the other side."
+    },
+    {
+     "t": "p",
+     "html": "4. The side is extruded by 3mm following the thickness of the plywood and acrylic sheets to be used."
+    },
+    {
+     "t": "p",
+     "html": "5. Through copy and paste new tool, the first side is repeated six times, and each is assembled by rigid joints to form the hexagonal shape of the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "6. Using the project tool, the base of the enclosure is projected one of the tabs of all the sides, and the sketch is using the dimensions of 15cm, then using the circular pattern feature, the tabs and t-slot spaces are repeated 6 times."
+    },
+    {
+     "t": "p",
+     "html": "7. After extruding the base, all of the sides with the base are reassembled using rigid joints through the tabs and their openings in the base."
+    },
+    {
+     "t": "p",
+     "html": "(Providing every side with its right appearance)"
+    },
+    {
+     "t": "p",
+     "html": "8. Using another project, but this time through the tabs at the top of one of the sides, another circular pattern is done to create another circumscribed hexagon to create an upper chamber for the electronic components. (the tabs for the sides of the chamber are sketched here)"
+    },
+    {
+     "t": "p",
+     "html": "The dimensions of the tabs are sketched through 3 construction lines to ensure an accurate distance."
+    },
+    {
+     "t": "p",
+     "html": "9. After extruding the top of the main enclosure (which is also the base of the electronics chamber), the tabs are assembled through rigid joints to that part."
+    },
+    {
+     "t": "p",
+     "html": "10. The sides of the electronic chamber is sketched as a copy from the main sides, with different dimensions (5cm* 15 cm), and the mirror step is repeated to form a copy of the tabs and t-slots from the other side."
+    },
+    {
+     "t": "p",
+     "html": "11. After extruding the chamber side, the other sides are created through copy and paste new tool."
+    },
+    {
+     "t": "p",
+     "html": "12. After assembling all the six sides, another hexagonal top (chamber top) is sketched through the project tool, and two construction lines to sketch the other hexagon accurately, and then it was extruded as well."
+    },
+    {
+     "t": "p",
+     "html": "Mounting on Fusion"
+    },
+    {
+     "t": "p",
+     "html": "The components are downloaded through <a href=\"http://abcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCad</a>to be mounted into the component."
+    },
+    {
+     "t": "p",
+     "html": "13. After inserting Arduino Uno, the screw and nut holes are created through projecting the holes and using the extrude (cut) tool but with dimention (-3mm)."
+    },
+    {
+     "t": "p",
+     "html": "The same step is repeated with all the other electronic components, and each is assembled through rigid joints."
+    },
+    {
+     "t": "p",
+     "html": "(DHT sensor mounting)"
+    },
+    {
+     "t": "p",
+     "html": "Final project design.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Laser-Cutting:"
+    },
+    {
+     "t": "p",
+     "html": "The software used is RDWorksV8 to cut Plywood sheets of 3mm and acrylic sheets (First picture on the right for plywood with the software icon)."
+    },
+    {
+     "t": "p",
+     "html": "The used machine is a proudly made in Egypt laser cutting machine, El Malky ML149 Laser Cutter, which operates by CO2 fumes that ionize into the laser beam."
+    },
+    {
+     "t": "p",
+     "html": "Through exporting each side separately, I saved each DXF file to get it ready to be fabricated. (create menu)."
+    },
+    {
+     "t": "p",
+     "html": "I started by fabricating the acrylic parts using the following parameters in the screenshot."
+    },
+    {
+     "t": "p",
+     "html": "The chamber side here is the one with the openings for the: (Arduino ports, on/off switch)"
+    },
+    {
+     "t": "p",
+     "html": "This side holds the space for the LCD."
+    },
+    {
+     "t": "p",
+     "html": "The hexagonal part holds the spaces for the DC fan, IR sensor, DHT sensor, Arduino screws and nuts."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/02.webp",
+     "w": 573,
+     "h": 348
+    },
+    {
+     "t": "p",
+     "html": "The chamber side at the top holds the hole for the light sensor (LDR)."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting the following parts used different speed (40) and laser power (65) parameters."
+    },
+    {
+     "t": "video",
+     "yt": "OJsb0lXhgyw"
+    },
+    {
+     "t": "video",
+     "yt": "chSqKjD3mCI"
+    },
+    {
+     "t": "video",
+     "yt": "OmZgRimKXPs"
+    },
+    {
+     "t": "video",
+     "yt": "UwJZNBW7OAA"
+    },
+    {
+     "t": "p",
+     "html": "DXF and ai fabrication files"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software Wiring:"
+    },
+    {
+     "t": "p",
+     "html": "I decided to use Fritzing as it supports adding more advanced components that are not used through Tinkercad."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "FinalProjectWiringFritzing.fzz"
+    },
+    {
+     "t": "li",
+     "html": "The batteries represent (4.8V) external power source, as a 5V adaptor will power the circuit externally."
+    },
+    {
+     "t": "li",
+     "html": "A 5V one channel relay is connected to the DC fan, through the NO pin, the Vin pin is connected to the common voltage ground on the breadboard, the ground and the CM pin to the common ground on the breadboard, the signal relay pin is connected to Arduino pin no. 6."
+    },
+    {
+     "t": "li",
+     "html": "The DHT sensor is connected to Arduino pin no.7, the VCC is connected to the common voltage ground on the breadboard, and the ground is connected to the common ground on the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "The IR sensor is connected to Arduino pin no.5, the VCC is connected to the common voltage ground on the breadboard, and the ground is connected to the common ground on the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "The Buzzer is connected to Arduino analog output pin no.3, the VCC is connected to the common voltage ground on the breadboard, and the ground is connected to the common ground on the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "The switch is connected to Arduino pin no.4, the VCC is connected to the 5V pin on the Arduino, and the ground is connected to the common ground on the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "The components are all connected to the common voltage pins on Arduino and all are connected to the 5V pin on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The Vin pin is not used, because my Arduino Uno is one of those that causes a drop-down to the voltage obtained from the 5V adaptor, that's why I'm connecting everything to the 5V Arduino pin."
+    },
+    {
+     "t": "p",
+     "html": "My power source is a 5V DC adaptor, as the DC fan needs more electric current, and that adaptor will provide the adequate amount of amperes to protect the Arduino from being burned."
+    },
+    {
+     "t": "p",
+     "html": "The main electronic component that required the usage of an external adapter is the DC fan, despite that it needs 5V that can be provided as an output voltage by Arduino, however, it requires more amperes that might put the Arduino at risk to burned."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used Arduino IDE for coding all the functions of the project."
+    },
+    {
+     "t": "p",
+     "html": "Pseudocode: (minimum features)"
+    },
+    {
+     "t": "li",
+     "html": "If the humdity OR the temperature inside the enclosure are high (Humidity: higher than 25%, Temperature: higher than 25°C), the DC fan operates."
+    },
+    {
+     "t": "li",
+     "html": "(INPUT: Humidity value or temperature value OUTPUT: DC fan)"
+    },
+    {
+     "t": "li",
+     "html": "If the IR sensor detects movement (sensor value \"high\") the buzzer will work (high)."
+    },
+    {
+     "t": "li",
+     "html": "(INPUT: IR reading OUTPUT:Buzzer)"
+    },
+    {
+     "t": "p",
+     "html": "Through <a href=\"https://www.instructables.com/Interfacing-IR-Sensor-Module-With-Arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">this link</a>, from Autodesk's instructables, I used its help to learn how to code using the IR sensor on Arduino Uno."
+    },
+    {
+     "t": "p",
+     "html": "I also used the <a href=\"https://docs.google.com/presentation/d/1VBdoFpRKa3aQ0QmwP9vDLTWk5ksSmFViZ87oaByx2Lc/edit#slide=id.g98fa3f841e_0_37\" rel=\"nofollow ugc noopener\" target=\"_blank\">basic wiring tutorials</a> we learned at week 6 of the IR sensor to determine whether it's a digital or analog input (concerning Arduino pins)."
+    },
+    {
+     "t": "p",
+     "html": "I intended to use the DHT sensor for my assignment on week 7, and it helped me to understand it easier using it for my final project, as it's not my first time to troubleshoot for this code, and I used the same code file and edited it changing the names of the components and the pins."
+    },
+    {
+     "t": "p",
+     "html": "I also used the wiring diagram used on <a href=\"https://docs.google.com/presentation/d/1Udid3KFBaujO_bJLawGrUU9qKLMhKKlUJmshRuE6vS4/edit#slide=id.g9a40046e6f_0_0\" rel=\"nofollow ugc noopener\" target=\"_blank\">week 7</a> along with the coding for using the relay (for the DC fan)."
+    },
+    {
+     "t": "p",
+     "html": "Double checking with my instructor helped me to finalize the code, as I switched the IR reading into my condition and it didn't work properly first, but when I used the correct reading for each condition;"
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue == LOW)"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Buzzer, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "else if (sensorValue == HIGH)"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(Buzzer, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "Final project minimum features code.ino"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "ILyle7DdBqc"
+    },
+    {
+     "t": "video",
+     "yt": "dinScVvoyJc"
+    },
+    {
+     "t": "p",
+     "html": "All the components are connected to the plywood part through M3 screws and nuts."
+    },
+    {
+     "t": "video",
+     "yt": "ElfJuzcJhlE"
+    },
+    {
+     "t": "p",
+     "html": "The breadboard is stuck using its adhesive base."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/04.webp",
+     "w": 800,
+     "h": 1046
+    },
+    {
+     "t": "p",
+     "html": "The fan, the DHT sensor, and the IR sensor are on the bottom side of the large compartment of the electronic components (to sense the humidity, temperature and motion inside the greenhouse)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/05.webp",
+     "w": 800,
+     "h": 1283
+    },
+    {
+     "t": "video",
+     "yt": "Dh61KA9PKAE"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I faced a challenge through fabrication, which was the incorrect placement on the sheets \"plywood and acrylic\"."
+    },
+    {
+     "t": "p",
+     "html": "I was advised by the fab lab instructor to use: CTRL + A after mounting each DXF file onto RDWorks to check if the compartments fit onto the sheet."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/06.webp",
+     "w": 611,
+     "h": 1258
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would've added a water source and a soil moisture sensor that controls the needed water by the plant inside and waters it automatically."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "DXF and ai fabrication files"
+    },
+    {
+     "t": "p",
+     "html": "Final project design.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Final project minimum features code.ino"
+    },
+    {
+     "t": "p",
+     "html": "FinalProjectWiringFritzing.fzz"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [hoda.mohammed25@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

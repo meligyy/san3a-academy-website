@@ -1,0 +1,850 @@
+{
+ "slug": "osama-seddiq-automatic-page-turner",
+ "name": "Osama Seddiq",
+ "project": "Automatic Page Turner",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Health & Assistive",
+ "type": "Accessibility Aid",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-osama-seddiq",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-journal"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/osama-seddiq-automatic-page-turner/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 2406,
+ "thin": false,
+ "excerpt": "I’m building an Automated Book/Page Turner, and the whole idea came from thinking about how something as simple as turning a page can actually be a big challenge for some people — like the elderly or…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I’m building an Automated Book/Page Turner, and the whole idea came from thinking about how something as simple as turning a page can actually be a big challenge for some people — like the elderly or individuals with physical disabilities. A lot of us take reading for granted, but for someone who has limited hand mobility, it’s not that easy. That’s the problem I’m trying to solve — making reading more accessible and independent."
+    },
+    {
+     "t": "p",
+     "html": "I just wanted to make a small everyday task easier and more accessible. I was inspired by assistive devices I’ve seen online and wanted to create something meaningful — something that can actually make someone’s life a bit easier."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/01.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "p",
+     "html": "Software: Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "Software: GrabCad library"
+    },
+    {
+     "t": "p",
+     "html": "Book stand design:"
+    },
+    {
+     "t": "li",
+     "html": "I started to plan how I will make it, and after brainstorming and looking at different <a href=\"https://www.youtube.com/watch?v=WpUmWCApFB4\" rel=\"nofollow ugc noopener\" target=\"_blank\">inspirations</a>, I decided to make two side panels, back, bottom, small front height, book panel and an extension to it. Also, 4 sided box which will be assembled using x-slot and t-slots for the outer four sides."
+    },
+    {
+     "t": "li",
+     "html": "I followed the rule number 0 and saved the file, then rule number 1 and made a new component."
+    },
+    {
+     "t": "li",
+     "html": "I started a sketch and using line tool I drew the sides of the panel."
+    },
+    {
+     "t": "li",
+     "html": "I drew two rectangles for the t-slot and made 2 tabs with 3-point rectangles with length 30mm."
+    },
+    {
+     "t": "li",
+     "html": "I then finished the sketch and extruded the panel with 3mm and gave it appearance of wood."
+    },
+    {
+     "t": "li",
+     "html": "I duplicated this panel using Paste as I want two identical panels."
+    },
+    {
+     "t": "li",
+     "html": "I drew a rectangle for the front side and made t-slots on one side and mirrored it to the other one."
+    },
+    {
+     "t": "li",
+     "html": "Then I made a sketch and projected the back on side panels and drew a rectangle for the back, made t-slots and tabs places."
+    },
+    {
+     "t": "li",
+     "html": "For the bottom panel, I made a sketch and projected it on the sides and back and front from bottom view and drew a rectangle."
+    },
+    {
+     "t": "li",
+     "html": "I assembled all of that together, then projected the book panel on sides, made a rectangle, circle for the button and extruded tabs."
+    },
+    {
+     "t": "li",
+     "html": "Then I made an extension for the book panel due to the constrains of the sheets dimensions and book size. I made a place for LED stripe and extruded the tabs places."
+    },
+    {
+     "t": "li",
+     "html": "I made two mini stands to hold the book in order not to slip, and jointed them with t-slots with book panel. Also, considered the space between them due to the arm that will flip the pages."
+    },
+    {
+     "t": "li",
+     "html": "After that I started to make the design of the enclsoing box, first, the front panel. With Servo motor dimensions, I drew a rectangle and made a window to mount the motor in it. I made x-slot also on the sides."
+    },
+    {
+     "t": "li",
+     "html": "I duplicated it using Paste New and remove window to make the back panel."
+    },
+    {
+     "t": "li",
+     "html": "I redrew another panel for the right side and duplicated it using Paste and made places for top tabs."
+    },
+    {
+     "t": "li",
+     "html": "I jointed the enclosing box with the book panel extension and projected the tabs and extruded tabs places."
+    },
+    {
+     "t": "li",
+     "html": "I did the same with servo on book panel at the bottom to be able to mount it."
+    },
+    {
+     "t": "li",
+     "html": "I drew the servo arm that will flip the pages and will be connected to the motor horn using 2 circles and connected them and applied tangent. After extruding, I made another sketch on the arm and made 2 circles with the size of motor horn and the other circle is little bigger and extrude cut the inner circle."
+    },
+    {
+     "t": "li",
+     "html": "I did almost the same with the wheel but started with a big circle."
+    },
+    {
+     "t": "li",
+     "html": "Finally I inserted the arduino board and projected it on the bottom and back to make screw holes, usb and dc power jack."
+    },
+    {
+     "t": "p",
+     "html": "Side panels"
+    },
+    {
+     "t": "p",
+     "html": "Duplication using Paste"
+    },
+    {
+     "t": "p",
+     "html": "The little front side"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of the three parts"
+    },
+    {
+     "t": "p",
+     "html": "Back panel"
+    },
+    {
+     "t": "p",
+     "html": "Bottom panel"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of parts made"
+    },
+    {
+     "t": "p",
+     "html": "Book panel"
+    },
+    {
+     "t": "p",
+     "html": "Book panel extension"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of parts made"
+    },
+    {
+     "t": "p",
+     "html": "Mini stand to hold book"
+    },
+    {
+     "t": "p",
+     "html": "Front panel of enclosing box for servo"
+    },
+    {
+     "t": "p",
+     "html": "Duplicated using Paste New and remove window to make back"
+    },
+    {
+     "t": "p",
+     "html": "Right panel of enclosing box for servo"
+    },
+    {
+     "t": "p",
+     "html": "Duplicated using Paste to make the left panel"
+    },
+    {
+     "t": "p",
+     "html": "Top panel of the box"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of parts made"
+    },
+    {
+     "t": "p",
+     "html": "Projection of the box on book panel"
+    },
+    {
+     "t": "p",
+     "html": "Servo is inserted and projected on book panel and extrude cut is applied with the dimensions of its base"
+    },
+    {
+     "t": "p",
+     "html": "The arm which will flip pages and connected with Servo"
+    },
+    {
+     "t": "p",
+     "html": "The arWheel which will rise the pages and is connected with Servo"
+    },
+    {
+     "t": "p",
+     "html": "After jointing the wheel with servo and put in enclsoing box"
+    },
+    {
+     "t": "p",
+     "html": "Arduino is inserted and projected on bottom to make screw holes"
+    },
+    {
+     "t": "p",
+     "html": "The Timeline of the design, showing all parts and Final look"
+    },
+    {
+     "t": "p",
+     "html": "For Laser Cut:"
+    },
+    {
+     "t": "p",
+     "html": "Software: RDWorks"
+    },
+    {
+     "t": "p",
+     "html": "Material: 3mm wood sheets"
+    },
+    {
+     "t": "p",
+     "html": "Machine: El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "Files preparation:"
+    },
+    {
+     "t": "li",
+     "html": "I imported the DXF files in RDWorks and then nested them because they are big and several sheets will be needed."
+    },
+    {
+     "t": "li",
+     "html": "I estimated that around four sheets will be used in the process."
+    },
+    {
+     "t": "li",
+     "html": "As my design only needs cutting, I adjusted the parameters for the speed to be 40mm/s and for the power to be 55%."
+    },
+    {
+     "t": "p",
+     "html": "Book panel"
+    },
+    {
+     "t": "p",
+     "html": "Back and a side panel and the enclosing box"
+    },
+    {
+     "t": "p",
+     "html": "Bottom panel in one sheet"
+    },
+    {
+     "t": "p",
+     "html": "Book panel extension, fornt height and a the other side panel [removed the place for on/off switch from this side]"
+    },
+    {
+     "t": "p",
+     "html": "Cutting parameters"
+    },
+    {
+     "t": "p",
+     "html": "mini stands are cut with in fourth sheet"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting:"
+    },
+    {
+     "t": "li",
+     "html": "I opened my file on the lab PC to check the final dimensions."
+    },
+    {
+     "t": "li",
+     "html": "I pressed Download to send it to the machine."
+    },
+    {
+     "t": "li",
+     "html": "Using the machine interface I followed some steps to start cutting:"
+    },
+    {
+     "t": "li",
+     "html": "I pressed Esc button to exist from recent files."
+    },
+    {
+     "t": "li",
+     "html": "Then I pressed File button to browse files and chose my file using arrows and Enter button."
+    },
+    {
+     "t": "li",
+     "html": "After that I placed my wooden sheet with clamps and started to move the nozzle to the top-right corner."
+    },
+    {
+     "t": "li",
+     "html": "I pressed Origin button to mark the position as initial and Frame button to preview my cut and make sure it is within the sheet limit."
+    },
+    {
+     "t": "li",
+     "html": "Finally closed the machine doors and watched the magic happens!"
+    },
+    {
+     "t": "p",
+     "html": "For 3D Print:"
+    },
+    {
+     "t": "p",
+     "html": "Software: Ultimaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "Material: PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "Machine: Prusa MK3 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Wheel and arm preparation:"
+    },
+    {
+     "t": "li",
+     "html": "I imported the STL file in Ultimate Cura ."
+    },
+    {
+     "t": "li",
+     "html": "I choose the face that will touch the bed (which doesn't contain the hole)."
+    },
+    {
+     "t": "li",
+     "html": "I started to adjust the parameters."
+    },
+    {
+     "t": "li",
+     "html": "with Resolution 0.2mm (layer height) and 10% infill density (inner content), I found that my design meet the constrains and the requirements without support and adhesion ."
+    },
+    {
+     "t": "li",
+     "html": "After slicing, the time turned out to be 3 hour and 13 minutes and 38g for the print."
+    },
+    {
+     "t": "li",
+     "html": "I exported the design as g-code to with proper naming to be ready to transfer on SD card."
+    },
+    {
+     "t": "p",
+     "html": "3D Printing:"
+    },
+    {
+     "t": "li",
+     "html": "I started by transferring the g-code to the SD card."
+    },
+    {
+     "t": "li",
+     "html": "I chose the blue filament and loaded it into the machine."
+    },
+    {
+     "t": "li",
+     "html": "The printer started to preheat the filament and the bed."
+    },
+    {
+     "t": "li",
+     "html": "Then I inserted the SD card and chose Print from SD option and chose my file."
+    },
+    {
+     "t": "li",
+     "html": "The machine started to move around the bed to calibrate dimensions, then it started printing and I watched the first 3-4 layers to detect any errors."
+    },
+    {
+     "t": "p",
+     "html": "I waited the bed to be heated and chose my file"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/02.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Tracked the printing process in the first few layers, then it's ready!"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/03.webp",
+     "w": 140,
+     "h": 200
+    },
+    {
+     "t": "p",
+     "html": "Software: Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Software: Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Component: Arduino Uno board"
+    },
+    {
+     "t": "p",
+     "html": "Component: Stepdown converter"
+    },
+    {
+     "t": "p",
+     "html": "Components: Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Components: Micro Servo motor"
+    },
+    {
+     "t": "p",
+     "html": "Components: Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Component: Micro Servo metal gears"
+    },
+    {
+     "t": "p",
+     "html": "Component: Push button"
+    },
+    {
+     "t": "p",
+     "html": "Component: Crocodile wires"
+    },
+    {
+     "t": "p",
+     "html": "Component: Switch"
+    },
+    {
+     "t": "p",
+     "html": "Components: 5V adapter"
+    },
+    {
+     "t": "p",
+     "html": "Circuit design:"
+    },
+    {
+     "t": "li",
+     "html": "Link for circuit: <a href=\"https://www.tinkercad.com/things/7nH1yqIp5Rh/editel?returnTo=%2Fdashboard&amp;sharecode=V6u5ue2NvhNSmCAuuHwc1C2UzAdKVsIcid-vOs7NBwc\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>"
+    },
+    {
+     "t": "li",
+     "html": "On Tinkercad, I started to put the components I will use in my circuit."
+    },
+    {
+     "t": "li",
+     "html": "I put the Arduino, breadboard, push button, 2 servos, on/off switch, 9V power source and a step-down converter (on Fritzing)."
+    },
+    {
+     "t": "li",
+     "html": "Mainly, the circuit consists of two action components (OUTPUT) which are the 2 servos."
+    },
+    {
+     "t": "li",
+     "html": "A push button is also added as an input signal for the circuit to trigger the motors (INPUT)."
+    },
+    {
+     "t": "li",
+     "html": "I used a 9v adaptor to power the whole circuit and used a step-down converter to provide 5V for servos."
+    },
+    {
+     "t": "li",
+     "html": "I connected VIN and GND in arduino with +ve and -ve of the 9vadaptor."
+    },
+    {
+     "t": "li",
+     "html": "I connected the Servos on analog pin 5 &amp; 6 for signal and powered it using the converted power from step-down (5v)."
+    },
+    {
+     "t": "li",
+     "html": "The push button is connected on pin 2 to trigger motors' motion and the other terminal to GND."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I connected the on/off switch with +ve to conrol circuit power."
+    },
+    {
+     "t": "p",
+     "html": "Circuit simulation on tinkercad to test (without step-down and real power source used)"
+    },
+    {
+     "t": "p",
+     "html": "Real circuit implementation"
+    },
+    {
+     "t": "p",
+     "html": "Since my project will be on desk, I decided to use power adaptor instead of batteries because it is not moving. In the ciruciut, I am using two servo motors, so to avoid putting load on arduino due to the current which the motors will take under load, I seperated the power given to each. To give arduino power it is done through dc jack or the VIN pin and each one takes minimum 7V, for that reason I chose to power the circuit with 9V giving arduino its power thorugh VIN and power servos with 5V using step-down converter."
+    },
+    {
+     "t": "p",
+     "html": "9V adapter"
+    },
+    {
+     "t": "p",
+     "html": "Stepdown converter"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Code &amp; logic:"
+    },
+    {
+     "t": "li",
+     "html": "I started first by dividing the problem and defining the objectives clearly and what I want to achieve."
+    },
+    {
+     "t": "li",
+     "html": "As I want to make the push button trigger an action every time it is pressed and not only when holded down, I searched how to do so and I found several ways but the state change detection example was the easiest one to edit."
+    },
+    {
+     "t": "li",
+     "html": "It is simply done by using two variables, current button state and previous button state. The current one stores the readings from the button pin and at the end of the void loop the value is stored in the previous button state variable."
+    },
+    {
+     "t": "li",
+     "html": "By comparing the values of these variables, I can simply detect the current state of the button if it is pressed or not."
+    },
+    {
+     "t": "li",
+     "html": "I thought what is the right condition I should write and decided to make it like the following: If (btnState is HIGH and prevBtnState is LOW) =&gt; triggers the motors motion."
+    },
+    {
+     "t": "li",
+     "html": "This means when the button is pressed and before that it wasn't pressed. This technique is used mainly to prevent the repetition of the action while the button is held down."
+    },
+    {
+     "t": "li",
+     "html": "I declared variable for the button pin and made objectes for the servos."
+    },
+    {
+     "t": "li",
+     "html": "In setup function, I wrote pinMode for the button as INPUT_PULLUP and attached the servos to pin 5 and 6. Also, set them to angle 0 degree when program starts."
+    },
+    {
+     "t": "li",
+     "html": "In loop function, when button is pressed the two servo motors move one after the other with specific time to flip pages smoothly."
+    },
+    {
+     "t": "p",
+     "html": "Using examples as guide to write the button state detection"
+    },
+    {
+     "t": "p",
+     "html": "Code for my circuit"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Circuit Implementation and mounting:"
+    },
+    {
+     "t": "li",
+     "html": "I started to connect all the sides with screws and nuts [the body] and connected the mini stand with book panel."
+    },
+    {
+     "t": "li",
+     "html": "After that, I connected the enclosing box and attached the servo with screws."
+    },
+    {
+     "t": "li",
+     "html": "As the cirucuit was ready, after I made sure it is working I started to put the components, starting with on/off switch on the side panel and connecting it with corocodiles."
+    },
+    {
+     "t": "li",
+     "html": "Then, I connected the arduino with screws in its place and putting the breadboard beside it."
+    },
+    {
+     "t": "li",
+     "html": "Also, I connected the adaptor port with its nut to power the circuit using the 9v adaptor."
+    },
+    {
+     "t": "li",
+     "html": "I mounted the the servo at the bottom of the book panel and attached it with screws."
+    },
+    {
+     "t": "li",
+     "html": "I attached the enclosing box with the book panel and its extension part, connecting the three parts together and passed the wire form the hole to be connected with circuit."
+    },
+    {
+     "t": "li",
+     "html": "I placed the push button with its nut and connected it with the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I connected arduino cable and selected the board, the port then upload."
+    },
+    {
+     "t": "p",
+     "html": "Attaching mini stand with book panel"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the on/off switch"
+    },
+    {
+     "t": "p",
+     "html": "Connecting with crocodile wires"
+    },
+    {
+     "t": "p",
+     "html": "Mounting Arduino and adator port"
+    },
+    {
+     "t": "p",
+     "html": "After attaching arduino (back view for ports)"
+    },
+    {
+     "t": "p",
+     "html": "Final circuit look inside the body"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the servo at the bottom of the book panel"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/04.webp",
+     "w": 780,
+     "h": 1040
+    },
+    {
+     "t": "p",
+     "html": "The other servo enclosed in the box"
+    },
+    {
+     "t": "p",
+     "html": "Attached with screws"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the box with book panel extension"
+    },
+    {
+     "t": "p",
+     "html": "Hardly connected the screws"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the other panel and the fourth t-slot"
+    },
+    {
+     "t": "p",
+     "html": "Connected the push button"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Final look of the panel (top view)"
+    },
+    {
+     "t": "p",
+     "html": "Final outcome after integration"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The task I struggled with a lot was to make the design, there was several issues with the dimesnions. After I already finished it, I discovered that some pieces are bigger than the polywood sheet. One of my peers suggested to reduce every dimensions with 10% and after struggling with alot of conflicts it worked fine and the dimensions were suitble to be fabricsated"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A problem I faced is that I didn't consider to make a hole for the wires to pass through to be connected with the circuit. The servo motor is enclosed in a box and its wires couldn't be connected unless I make a hole, so I used a driller as a suggestion from my colleagues in lab to make a hole a suitable hole."
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/06.webp",
+     "w": 670,
+     "h": 1040
+    },
+    {
+     "t": "p",
+     "html": "Before"
+    },
+    {
+     "t": "p",
+     "html": "After"
+    },
+    {
+     "t": "p",
+     "html": "Motor box"
+    },
+    {
+     "t": "p",
+     "html": "Another problem I faced was the adaptor port I used, it had two legs tall and short. I assumed the taller one is the anode (+ve) and the other is the cathode (-ve) ,but unfortunately, this was wrong and I connected them as opposite to the cirucit and it wasn't working. I doubt about this so I troubleshooted using the Avometer and observed the sign of the voltage. I found out that it is the opposite, so I alternated the wires in the circuit."
+    },
+    {
+     "t": "p",
+     "html": "The taller leg is on the right"
+    },
+    {
+     "t": "p",
+     "html": "Avometer is used to check voltage"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would modify the motor mechanism and add a wheeled arm to improve page-turning flexibility and accommodate varying book heights. Also, I would connect a small screen to view the time spend reading the book since first page flip after turning it on."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "CAD files"
+    },
+    {
+     "t": "p",
+     "html": "pageTurner design [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting files [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "3D printing files [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Circuit diagram"
+    },
+    {
+     "t": "p",
+     "html": "Circuit on tinkered"
+    },
+    {
+     "t": "p",
+     "html": "sketch for fritzing wiring diagram"
+    },
+    {
+     "t": "p",
+     "html": "Programming (arduino code)"
+    },
+    {
+     "t": "p",
+     "html": "pageTurner [ino]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [osamarfat@yahoo.com]"
+    }
+   ]
+  }
+ ]
+}

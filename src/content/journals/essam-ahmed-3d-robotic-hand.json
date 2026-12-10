@@ -1,0 +1,456 @@
+{
+ "slug": "essam-ahmed-3d-robotic-hand",
+ "name": "Essam Ahmed",
+ "project": "3D Robotic Hand",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Health & Assistive",
+ "type": "Accessibility Aid",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-essamahmed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-essamahmed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-essamahmed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/essam-ahmed-3d-robotic-hand/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 1005,
+ "thin": false,
+ "excerpt": "The Idea is to make a robot arm with moving fingers simulating hand grasp.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "3D Robotic Hand"
+    },
+    {
+     "t": "p",
+     "html": "The Idea is to make a robot arm with moving fingers simulating hand grasp."
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by many of the open-source prosthetic projects for people who lost their hands. as a physical therapist I was interested in these projects and wanted to be part of this community."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "For every part of the finger:"
+    },
+    {
+     "t": "li",
+     "html": "Draw a cylinder."
+    },
+    {
+     "t": "li",
+     "html": "Use Split body function to make it 2 halves."
+    },
+    {
+     "t": "li",
+     "html": "use chamfer tool on one half then make a plane on the chamfered part."
+    },
+    {
+     "t": "li",
+     "html": "Use split body function to extend the chamfer like a clean cut."
+    },
+    {
+     "t": "p",
+     "html": "For the tip of the finger, I added a sphere on top and used chamfer on the lower end only."
+    },
+    {
+     "t": "p",
+     "html": "for the other parts I used chamfer on both ends and made them longer than the tip."
+    },
+    {
+     "t": "p",
+     "html": "for the thumb I used only 2 parts."
+    },
+    {
+     "t": "p",
+     "html": "I made one finger and then copied it 5 times."
+    },
+    {
+     "t": "p",
+     "html": "For the palm:"
+    },
+    {
+     "t": "p",
+     "html": "I Choose to make it a frame instead of a box to not use too much material. I Drew a rectangle that is taped down and then used the offset function to add a frame to it."
+    },
+    {
+     "t": "p",
+     "html": "I extruded the frame then cut the lower part of the fingers and duplicated 5 times and used it as a base for the fingers to move."
+    },
+    {
+     "t": "p",
+     "html": "I used the hole function to make a path for the wires."
+    },
+    {
+     "t": "p",
+     "html": "For The base:"
+    },
+    {
+     "t": "p",
+     "html": "I drew a simple box."
+    },
+    {
+     "t": "p",
+     "html": "First the Top of the base as rectangle and then copied it to make the bot."
+    },
+    {
+     "t": "p",
+     "html": "Marked the holes and drew them on the top and bot."
+    },
+    {
+     "t": "p",
+     "html": "Drew one side of the box and copied it."
+    },
+    {
+     "t": "p",
+     "html": "Drew the Other side and copied it."
+    },
+    {
+     "t": "p",
+     "html": "Robotic Arm Fusion"
+    },
+    {
+     "t": "p",
+     "html": "For Laser Cutter:"
+    },
+    {
+     "t": "li",
+     "html": "set the parameter to Cut: Speed/ 30, Power/ 50."
+    },
+    {
+     "t": "li",
+     "html": "Downloaded the file to the machine."
+    },
+    {
+     "t": "li",
+     "html": "Selected the file."
+    },
+    {
+     "t": "li",
+     "html": "Determined the origin point."
+    },
+    {
+     "t": "li",
+     "html": "set the focus."
+    },
+    {
+     "t": "li",
+     "html": "Closed the led and after 40 Sec. It was done."
+    },
+    {
+     "t": "p",
+     "html": "For the 3D printer:"
+    },
+    {
+     "t": "li",
+     "html": "the parameters were infill:15, Layer hight: 0.2, With Support."
+    },
+    {
+     "t": "li",
+     "html": "It took 51g."
+    },
+    {
+     "t": "li",
+     "html": "First loaded the file on an SD Card"
+    },
+    {
+     "t": "li",
+     "html": "loaded it on the Prusa mk24."
+    },
+    {
+     "t": "li",
+     "html": "Selected the file,"
+    },
+    {
+     "t": "li",
+     "html": "waited for the bed and nozzle to reach optimal temp."
+    },
+    {
+     "t": "li",
+     "html": "It took about 6 hours to be done."
+    },
+    {
+     "t": "p",
+     "html": "DXF"
+    },
+    {
+     "t": "p",
+     "html": "STL"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "We use Arduino Uno as the Brain."
+    },
+    {
+     "t": "p",
+     "html": "The Inputs comes from Arduino blue control relayed by Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "The output comes from 3 servo motors. one of them will move the thumb. the others will move 2 fingers each."
+    },
+    {
+     "t": "p",
+     "html": "The Servos are connected parallel so that each one will get the full current with the signal pins in 9.10.11."
+    },
+    {
+     "t": "p",
+     "html": "The Arduino will have the same power supply as the servos and common ground in the Breadboard."
+    },
+    {
+     "t": "p",
+     "html": "The Bluetooth module will be connected to the Breadboard with the R bin connect to the T pin and vice versa on the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "We Use 6V Power Adapter because Arduino only supply 5V with little amp power and to adequately supply the servo motors we need 6V and more Amp power than the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "We don't use the USB to power the Arduino in this case. We use the adapter to power it via connecting to the vin pin on the Arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/essam-ahmed-3d-robotic-hand/01.webp",
+     "w": 450,
+     "h": 450
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "We Include the servos and name them A servo, B Servo, and T Servo. and state which pin they are connected to."
+    },
+    {
+     "t": "p",
+     "html": "We set parameters X, Y and Z as angle increments for each one."
+    },
+    {
+     "t": "p",
+     "html": "The Servo move in 180 angles, so we set our conditions as follow:"
+    },
+    {
+     "t": "p",
+     "html": "when we press a 1 in the app the angle will increase by 10 if it is below 180."
+    },
+    {
+     "t": "p",
+     "html": "If it is equal to 180 the angle will not increase."
+    },
+    {
+     "t": "p",
+     "html": "when we press 2 the angle will decrease if it is more than 0."
+    },
+    {
+     "t": "p",
+     "html": "If it is equal to 0 the angle will not decrease."
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "first, I had to wire every finger wit hard wire in the front and elastic wires on the back."
+    },
+    {
+     "t": "li",
+     "html": "then connect each finger to the palm."
+    },
+    {
+     "t": "li",
+     "html": "I tied the elastic wire to the frame."
+    },
+    {
+     "t": "li",
+     "html": "attached the servos to the palm."
+    },
+    {
+     "t": "li",
+     "html": "attached the wires to the servo motors."
+    },
+    {
+     "t": "li",
+     "html": "attached the palm to the top of the base."
+    },
+    {
+     "t": "li",
+     "html": "assembled the rest of the base."
+    },
+    {
+     "t": "li",
+     "html": "put the component in place."
+    },
+    {
+     "t": "li",
+     "html": "attached the top with the hand to the base."
+    },
+    {
+     "t": "li",
+     "html": "connected the Arduino to the lap and downloaded the code."
+    },
+    {
+     "t": "li",
+     "html": "connected the Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "Connetcted the power supply."
+    },
+    {
+     "t": "li",
+     "html": "Tested it and it worked."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would turn to Asmaa and Menna. Asmaa suggested modifying the centre piece to better fit together."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would turn to Asmaa and Menna. My mistake was sticking to an idea and not putting the thought of considering another alternative. I was fixated on a design and wasted a lot of time trying to make it work."
+    },
+    {
+     "t": "p",
+     "html": "The Idea first was to make it with laser cutting so I made a design, and it was not fitting to well."
+    },
+    {
+     "t": "p",
+     "html": "Asmaa suggested modifying the centre piece to better fit together."
+    },
+    {
+     "t": "p",
+     "html": "I tried 2 more designs; the first was too tight so i redesigned it and worked but there was the issue of the strings and how to fix them to path and how to mount it."
+    },
+    {
+     "t": "p",
+     "html": "I designed a custom bracket for the mount, but it was not a good one and the issue with the strings still no solution."
+    },
+    {
+     "t": "p",
+     "html": "the original train of thought was to use wire shrinker, but it was too small. so, Asmaa suggested I make it in 3D."
+    },
+    {
+     "t": "p",
+     "html": "The first design worked fine but was slightly big and for a full hand it would take lots of PLA. so, we redesigned it to the current form to make it use less material and time."
+    },
+    {
+     "t": "p",
+     "html": "I Downloaded and printed a custom horn for the servo motor, but it was too big, so I did not use it."
+    },
+    {
+     "t": "p",
+     "html": "It was a process of trial and error."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would add an arm extension as a unit to hold the Arduino, add wrist rotation and single finger control."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Robotic Arm Fusion"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "DXF"
+    },
+    {
+     "t": "p",
+     "html": "STL"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at Gmail or Linkedin"
+    }
+   ]
+  }
+ ]
+}

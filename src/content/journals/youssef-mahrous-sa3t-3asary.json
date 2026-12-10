@@ -1,0 +1,950 @@
+{
+ "slug": "youssef-mahrous-sa3t-3asary",
+ "name": "Youssef Mahrous",
+ "project": "Sa3t 3asary",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "LED & Display",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-youssefmahrous",
+ "pages": [
+  {
+   "title": "Youssef Mahrous Shehata",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/week-1-journal"
+  },
+  {
+   "title": "journal week 2",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-2"
+  },
+  {
+   "title": "journal week 3",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-3"
+  },
+  {
+   "title": "journal week 5",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-5"
+  },
+  {
+   "title": "journal week 6",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-6"
+  },
+  {
+   "title": "journal week 7",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-7"
+  },
+  {
+   "title": "journal week 8",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/journal-week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-youssefmahrous/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/youssef-mahrous-sa3t-3asary/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [
+  {
+   "yt": "RTB5XhjbgZA"
+  },
+  {
+   "yt": "qr7WFlTxoHs"
+  },
+  {
+   "yt": "RX85qxlTliU"
+  },
+  {
+   "yt": "hbct25S2_1E"
+  },
+  {
+   "yt": "PSZKUlKmQls"
+  },
+  {
+   "yt": "OIfviZyHtXA"
+  },
+  {
+   "yt": "_HFQaf1Ujz4"
+  },
+  {
+   "yt": "ZTMUkcossaI"
+  },
+  {
+   "yt": "HDg6awUy7XE"
+  }
+ ],
+ "words": 2125,
+ "thin": false,
+ "excerpt": "this project is 3D printing 7 segment shows from 0 to 9 that work as clock with alarm function to set reminders. and color control as feature i get inspiration from channel on YouTube that make a 7…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "some videos that inspire me"
+    },
+    {
+     "t": "video",
+     "yt": "RTB5XhjbgZA"
+    },
+    {
+     "t": "p",
+     "html": "this project is 3D printing 7 segment shows from 0 to 9 that work as clock with alarm function to set reminders. and color control as feature i get inspiration from channel on YouTube that make a 7 segment and add letters The idea came from a YouTube project where someone designed a 7-segment display with letters. I really liked it because it had an awesome shape, and I wanted to add more functionality, such as an alarm or color control."
+    },
+    {
+     "t": "p",
+     "html": "How it works"
+    },
+    {
+     "t": "p",
+     "html": "there will be Leds That will light up and turn off to change the figure of number that will show by using Arduino as brain of project and connect Leds with breadboard to deliver current to Leds. there will be a joystick to control color of segment . it will be elegant to decorate room"
+    },
+    {
+     "t": "p",
+     "html": "my project consists of 7 segments Separated from the body"
+    },
+    {
+     "t": "p",
+     "html": "then make a box for electronics encloser"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/01.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "li",
+     "html": "neopixil led: it is the source of light and can control brightness and color of it"
+    },
+    {
+     "t": "li",
+     "html": "Joystick Module : To navigate settings (e.g., adjusting time, changing colors)."
+    },
+    {
+     "t": "li",
+     "html": "RTC Module (Real-Time Clock) : Keeps track of time accurately, even if the power is off"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard: Used to place and connect various electronic components"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno: The microcontroller used to control the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires (Male-Male / Male-Female): Used to make electrical connections between components on the breadboard and other terminals."
+    },
+    {
+     "t": "p",
+     "html": "5V Adapter: Regulates the voltage to 5V to protect the components."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Cable: Connects the Arduino to a PC for uploading code or powering the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "software"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE: A software platform used for writing and uploading text-based code to the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "fusion 360: as design software i used it to design parts of project the 2D parts as box / 3D parts"
+    },
+    {
+     "t": "li",
+     "html": "ultimaker cura :i upload STL files on it, it can produce G code can show numbers of layer and if it needs support and work on all 3D printing machine"
+    },
+    {
+     "t": "li",
+     "html": "Laser CAD as software to prepare 2D files"
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad /fritzing: I used them to simulate my electronic circuit because some components i can't find it on tinkercad so i used fritzing"
+    },
+    {
+     "t": "p",
+     "html": "tools"
+    },
+    {
+     "t": "li",
+     "html": "screw : i used m 3 screw to make sure parts are attach to each other"
+    },
+    {
+     "t": "li",
+     "html": "nut: use it with screw"
+    },
+    {
+     "t": "li",
+     "html": "Screwdriver: For use in inserting and fastening screws"
+    },
+    {
+     "t": "p",
+     "html": "TAPE: to enhance attachment of wires (male female )"
+    },
+    {
+     "t": "p",
+     "html": "materiel"
+    },
+    {
+     "t": "li",
+     "html": "plywood 3mm as material"
+    },
+    {
+     "t": "li",
+     "html": "PLA: as 3D printing materiel"
+    },
+    {
+     "t": "p",
+     "html": "machines"
+    },
+    {
+     "t": "p",
+     "html": "3D printing FDM ( creality - ender-3/ender-3 v2)"
+    },
+    {
+     "t": "p",
+     "html": "Lasser cutter elmaliky"
+    },
+    {
+     "t": "p",
+     "html": "CAD processing"
+    },
+    {
+     "t": "p",
+     "html": "first i low-fidelity cardboard prototype by carboard to take right dimensions that i will apply in fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "then start to draw the parts on fusion"
+    },
+    {
+     "t": "li",
+     "html": "startز a new component and called it 7 segments"
+    },
+    {
+     "t": "li",
+     "html": "then start sketch from top plane and draw segments by lines and rectangle after that i start to modify dimensions, angles to make the digits and make it fully define / extrude of sketch 7 mm / do offset (.8 ) to digit face and make extrude cut 6.8"
+    },
+    {
+     "t": "p",
+     "html": "second part body of segments"
+    },
+    {
+     "t": "p",
+     "html": "make new component and start new sketch then draw rectangle and make projection for the digit to make cut in the body after that i draw a hole in the corner to put screws in it and stabilize 7 segments to the back of it. / Extrude 7mm"
+    },
+    {
+     "t": "p",
+     "html": "third part back of 7 segment"
+    },
+    {
+     "t": "p",
+     "html": "i download neopixil step file to make holes for it in the back part in the right position / start new sketch and draw a rectangle then draw the holes depending on neopixil position / extrude 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "front part of box"
+    },
+    {
+     "t": "p",
+     "html": "Create a large rectangle Inside it, design a smaller rectangle with holes (slots) for mounting and ventilation."
+    },
+    {
+     "t": "p",
+     "html": "Project the shape of the adapter jack and Arduino to ensure precise cutouts."
+    },
+    {
+     "t": "p",
+     "html": "Add a dedicated space to securely attach the adapter or cable, ensuring easy access and stability."
+    },
+    {
+     "t": "p",
+     "html": "bottom / top of box"
+    },
+    {
+     "t": "p",
+     "html": "make a new sketch and draw rectangles then make project to draw slots on taps / download Arduino step file - breadboard step file then draws holes by project for holes of arduino / extrude 3 mm except hole and slots"
+    },
+    {
+     "t": "p",
+     "html": "then i take copy of the bottom but remove the holes of Arduino and breadboard"
+    },
+    {
+     "t": "p",
+     "html": "after that i see someone on maker studio for breadboard to stabilize it in the plywood by drawing rectangle and in middle of it circle 3 mm. then make a sketch in new plan to draw the rest of breadboard stabilizer then extrude 4 mm"
+    },
+    {
+     "t": "p",
+     "html": "sides of box"
+    },
+    {
+     "t": "p",
+     "html": "start new sketch and draw rectangle and tabs with t slot then duplicate it / in one of the 2 sides i make place for two joysticks"
+    },
+    {
+     "t": "p",
+     "html": "assembly on fusion"
+    },
+    {
+     "t": "p",
+     "html": "first i insert components to make joint between them and download step files for electronics such as arduino and breadboard"
+    },
+    {
+     "t": "video",
+     "yt": "qr7WFlTxoHs"
+    },
+    {
+     "t": "p",
+     "html": "back with neopixil"
+    },
+    {
+     "t": "p",
+     "html": "body with digit"
+    },
+    {
+     "t": "p",
+     "html": "body of segment"
+    },
+    {
+     "t": "p",
+     "html": "2 7 segment"
+    },
+    {
+     "t": "p",
+     "html": "2 segment with neopixil"
+    },
+    {
+     "t": "p",
+     "html": "segment with back"
+    },
+    {
+     "t": "p",
+     "html": "segment and top part"
+    },
+    {
+     "t": "p",
+     "html": "segment with bottom part"
+    },
+    {
+     "t": "p",
+     "html": "bottom part with arduino"
+    },
+    {
+     "t": "p",
+     "html": "bottom with arduino and breadboard"
+    },
+    {
+     "t": "p",
+     "html": "side of joystick with the box"
+    },
+    {
+     "t": "p",
+     "html": "add wood apperance and pPLA"
+    },
+    {
+     "t": "p",
+     "html": "first i started with 3D printing parts the segments and body"
+    },
+    {
+     "t": "p",
+     "html": "1. Preparing the Model in Ultimaker Cura ( segments )"
+    },
+    {
+     "t": "li",
+     "html": "Set infill to 0% to eliminate unwanted shadows inside the print."
+    },
+    {
+     "t": "li",
+     "html": "Added supports since the model was positioned flat to increase the base of support."
+    },
+    {
+     "t": "li",
+     "html": "Applied a brim for extra adhesion and stability during printing."
+    },
+    {
+     "t": "li",
+     "html": "layer high( .2) : it is good for provides a balance between detail and print time"
+    },
+    {
+     "t": "p",
+     "html": "2. Exporting and Printing"
+    },
+    {
+     "t": "li",
+     "html": "Exported the prepared model as G code to an SD card and transferred it to the 3D printer."
+    },
+    {
+     "t": "li",
+     "html": "Started the printing process, ensuring all settings were optimized"
+    },
+    {
+     "t": "p",
+     "html": "( body)"
+    },
+    {
+     "t": "li",
+     "html": "for the body it requires 8 hours to print, it was scheduled it for overnight printing to save time. and it need infile 10 % without brim or support because it was lying flat and have a big base of support"
+    },
+    {
+     "t": "p",
+     "html": "( holder for breadboard)"
+    },
+    {
+     "t": "p",
+     "html": "it needs a support material, infille 10% and brim because it has small base of support, so it has risk to move from bed during printing. all of them used PLA materiel the body needed black color an segment white color"
+    },
+    {
+     "t": "p",
+     "html": "laser cutting parts ( back - front - side - side with joystick - top-bottom)"
+    },
+    {
+     "t": "p",
+     "html": "they all were cut except the side i made it once speed cut but i did not like it so i made it again by engrave"
+    },
+    {
+     "t": "p",
+     "html": ".I prepare the file by selecting where I want to cut or speed cut or engrave and chose a different color for each order"
+    },
+    {
+     "t": "li",
+     "html": "black for cutting : outer circle made it black to cut it and adjust the parameters of speed and power according to the machine speed 10 / power 65"
+    },
+    {
+     "t": "li",
+     "html": "blue for speed cutting: i choice inner circle and body as speed cut it draw linens as in dfx file speed 100 / power 50"
+    },
+    {
+     "t": "li",
+     "html": "Red for engrave : penguin beak engrave speed 300/ power 50"
+    },
+    {
+     "t": "p",
+     "html": "After finishing, I export the file in DFX format to laptop and then download it to the machine through the download button and then I specify the place where the Machin can start by pressing the origin button and check if the area is suitable by pressing the square button"
+    },
+    {
+     "t": "p",
+     "html": "after i finished from fabrication i start to assembly it with components to figure if there is any problem in it"
+    },
+    {
+     "t": "video",
+     "yt": "RX85qxlTliU"
+    },
+    {
+     "t": "video",
+     "yt": "hbct25S2_1E"
+    },
+    {
+     "t": "video",
+     "yt": "PSZKUlKmQls"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/02.webp",
+     "w": 800,
+     "h": 289
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "input"
+    },
+    {
+     "t": "p",
+     "html": "Components and Their Functions"
+    },
+    {
+     "t": "li",
+     "html": "RTC Sensor: Tracks real-world time and sends it to the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Joystick: Controls brightness and color."
+    },
+    {
+     "t": "li",
+     "html": "NeoPixel: Displays numbers using light patterns."
+    },
+    {
+     "t": "p",
+     "html": "2. Testing the Electronics"
+    },
+    {
+     "t": "p",
+     "html": "After receiving the electronic components, I tested them individually to check for any issues. I discovered that one NeoPixel was not working."
+    },
+    {
+     "t": "p",
+     "html": "3. Research and Code Setup"
+    },
+    {
+     "t": "p",
+     "html": "To ensure proper functionality, I searched on Arduino Hub for information on NeoPixel, joystick, and RTC connections and code. I found the following useful libraries:"
+    },
+    {
+     "t": "li",
+     "html": "Adafruit NeoPixel (for controlling NeoPixels)"
+    },
+    {
+     "t": "li",
+     "html": "RTClib (for working with the RTC module)"
+    },
+    {
+     "t": "p",
+     "html": "4. Code Testing and Integration"
+    },
+    {
+     "t": "p",
+     "html": "I first tested each component separately using individual codes. Once they were working correctly, I started integrating them into a single system."
+    },
+    {
+     "t": "p",
+     "html": "One challenge I faced was mapping the joystick values correctly. To solve this, I used AI assistance to understand and apply the correct mapping for the joystick."
+    },
+    {
+     "t": "p",
+     "html": "so the final code funcution was send data from rtc and joystick and display it by neopixil"
+    },
+    {
+     "t": "p",
+     "html": "neopixil:"
+    },
+    {
+     "t": "p",
+     "html": "vcc to the positive of circuit"
+    },
+    {
+     "t": "p",
+     "html": "ground to the negative"
+    },
+    {
+     "t": "p",
+     "html": "data in to pin signal of Arduino"
+    },
+    {
+     "t": "p",
+     "html": "data out to the next neopixil data in"
+    },
+    {
+     "t": "p",
+     "html": "joystick"
+    },
+    {
+     "t": "p",
+     "html": "ms to signal in of arduino (2)"
+    },
+    {
+     "t": "p",
+     "html": "vrx to A1"
+    },
+    {
+     "t": "p",
+     "html": "vry to A0"
+    },
+    {
+     "t": "p",
+     "html": "VCC to positive of circuit"
+    },
+    {
+     "t": "p",
+     "html": "ground to negative of circuit"
+    },
+    {
+     "t": "p",
+     "html": "RTC"
+    },
+    {
+     "t": "p",
+     "html": "VCC : to positive of breadboard"
+    },
+    {
+     "t": "p",
+     "html": "ground : to negative of breadboard"
+    },
+    {
+     "t": "p",
+     "html": "SCL : A4"
+    },
+    {
+     "t": "p",
+     "html": "SDA : A5"
+    },
+    {
+     "t": "p",
+     "html": "Arduino make common ground for it and take a wire form postive to v in in arduino by adaptor 5v 2A"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/03.webp",
+     "w": 800,
+     "h": 372
+    },
+    {
+     "t": "p",
+     "html": "adaptor 5v 2A / i read how much each component will consumed V / A and findout that 5 V and 2A will be enough"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "How code works:"
+    },
+    {
+     "t": "p",
+     "html": "i use RTC as input that track the time and import this data Arduino which as connected to neopixil that i define it as segment so i made Arduino show the time by numbers by this segment that i define each one of it to arrange it to display the number"
+    },
+    {
+     "t": "p",
+     "html": "after each minute it display digit of minutes instead of hours for 10 seconds then return to display hours again"
+    },
+    {
+     "t": "p",
+     "html": "i use joystick to control color and brightness and when press on it will save the data of color and brightness and make as lock mode until i press on it again"
+    },
+    {
+     "t": "p",
+     "html": "library that i use in code"
+    },
+    {
+     "t": "p",
+     "html": "Joystick X-axis (A0) → Controls color."
+    },
+    {
+     "t": "p",
+     "html": "Joystick Y-axis (A1) → Controls brightness."
+    },
+    {
+     "t": "p",
+     "html": "Joystick button (Pin 2) → Toggles fixed/dynamic color mode"
+    },
+    {
+     "t": "p",
+     "html": "NeoPixel LED strips are connected to Pin 11 and Pin 12."
+    },
+    {
+     "t": "p",
+     "html": "Each display uses 7 LEDs to represent a 7-segment digit."
+    },
+    {
+     "t": "p",
+     "html": "strip1 → Controls the first 7-segment display."
+    },
+    {
+     "t": "p",
+     "html": "strip2 → Controls the second 7-segment display."
+    },
+    {
+     "t": "p",
+     "html": "rtc → Manages real-time clock functions."
+    },
+    {
+     "t": "p",
+     "html": "hue → Controls the color (HSV format)."
+    },
+    {
+     "t": "p",
+     "html": "brightness → Controls brightness (0-255)."
+    },
+    {
+     "t": "p",
+     "html": "colorFixed → False = dynamic mode (joystick controls color)."
+    },
+    {
+     "t": "p",
+     "html": "fixedHue / fixedBrightness → Stores the last selected color &amp; brightness when the button is pressed."
+    },
+    {
+     "t": "p",
+     "html": "lastDisplayedMinutes → Ensures the display updates only when minutes change"
+    },
+    {
+     "t": "li",
+     "html": "Initializes Serial Monitor for debugging."
+    },
+    {
+     "t": "li",
+     "html": "Configures the button as an input with a pull-up resistor."
+    },
+    {
+     "t": "p",
+     "html": "Initializes NeoPixel strips and sets brightness."
+    },
+    {
+     "t": "p",
+     "html": "Checks if the RTC module is connected."
+    },
+    {
+     "t": "p",
+     "html": "If RTC lost power, it sets the time to the compilation time."
+    },
+    {
+     "t": "li",
+     "html": "Starts the display at \"00\"."
+    },
+    {
+     "t": "p",
+     "html": "Reads the current minutes from the RTC module"
+    },
+    {
+     "t": "p",
+     "html": "Extracts the tens and ones place of the minutes."
+    },
+    {
+     "t": "p",
+     "html": "Updates the display only when minutes change."
+    },
+    {
+     "t": "p",
+     "html": "Uses fixed colors if colorFixed is true, otherwise, joystick values."
+    },
+    {
+     "t": "h",
+     "text": "Toggles between dynamic mode and fixed mode when the button is pressed."
+    },
+    {
+     "t": "h",
+     "text": "If dynamic mode, joystick controls brightness and color."
+    },
+    {
+     "t": "h",
+     "text": "Refreshes the NeoPixel displays based on the current settings."
+    },
+    {
+     "t": "h",
+     "text": "Clears the display and sets brightness."
+    },
+    {
+     "t": "h",
+     "text": "Defines which LEDs to light up for each digit."
+    },
+    {
+     "t": "p",
+     "html": "Lights up the correct segments based on the number."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Video of testing adafruit neopixil library with the neopixil connection"
+    },
+    {
+     "t": "p",
+     "html": "Video of testing rtc lib library with rtc connection on serail monitor"
+    },
+    {
+     "t": "p",
+     "html": "after that tests i start to work these 2 modules together after i searched on Arduino hub and library to know how to write the code"
+    },
+    {
+     "t": "p",
+     "html": "assembly of 7 segment"
+    },
+    {
+     "t": "p",
+     "html": "after that i start to assembly the wood parts as showen in the photos"
+    },
+    {
+     "t": "video",
+     "yt": "OIfviZyHtXA"
+    },
+    {
+     "t": "video",
+     "yt": "_HFQaf1Ujz4"
+    },
+    {
+     "t": "video",
+     "yt": "ZTMUkcossaI"
+    },
+    {
+     "t": "p",
+     "html": "neopixil with front face"
+    },
+    {
+     "t": "p",
+     "html": "segment after amounting neopixil"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "bottom with Arduino"
+    },
+    {
+     "t": "p",
+     "html": "bottom with aruino and breaboard"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/05.webp",
+     "w": 800,
+     "h": 329
+    },
+    {
+     "t": "p",
+     "html": "assembely front face and bottom after connected neopixil"
+    },
+    {
+     "t": "p",
+     "html": "i explain how this project work"
+    },
+    {
+     "t": "video",
+     "yt": "HDg6awUy7XE"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My friend Abdullah told me that I can download these parts when I told him I couldn't find some components on Fritzing"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "one of the faces has taps that is bigger than slots"
+    },
+    {
+     "t": "p",
+     "html": "solutions"
+    },
+    {
+     "t": "p",
+     "html": "i grinding it to leave some space i know this solution because i used it before in one of my assignments"
+    },
+    {
+     "t": "p",
+     "html": "second problem"
+    },
+    {
+     "t": "p",
+     "html": "was use of joystick when i made hole for it still has limit and can't use it correctly"
+    },
+    {
+     "t": "p",
+     "html": "solutions"
+    },
+    {
+     "t": "p",
+     "html": "i put the joystick out of the box"
+    },
+    {
+     "t": "p",
+     "html": "third problem"
+    },
+    {
+     "t": "p",
+     "html": "i did not know what the best mapping is for the joy stick because it is first time i use this module"
+    },
+    {
+     "t": "p",
+     "html": "solution"
+    },
+    {
+     "t": "p",
+     "html": "i search on Arduino hub and use chat gpt to know what the best mapping for joystick is then know i can determine it by use serail monitor by see values it can produce / specialist Mahmoud told us about Arduino hub site that can help us"
+    },
+    {
+     "t": "p",
+     "html": "Arduino hub"
+    },
+    {
+     "t": "p",
+     "html": "https://www.bing.com/ck/a?!&amp;&amp;p=5eb8cb889ab34b0a1bec46668ddd66bad69972df62b48c6991ab2b9c38609b4eJmltdHM9MTc0MTkxMDQwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=181c9426-4cc5-6fd1-3fc2-80214db26e09&amp;psq=arduino+hub&amp;u=a1aHR0cHM6Ly9wcm9qZWN0aHViLmFyZHVpbm8uY2Mv&amp;ntb=1"
+    },
+    {
+     "t": "img",
+     "src": "/journals/youssef-mahrous-sa3t-3asary/06.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "make for segment not 2 and add alarm in it + make an applecation to control the alarm and setting time"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "fusion files"
+    },
+    {
+     "t": "p",
+     "html": "STL files"
+    },
+    {
+     "t": "p",
+     "html": "DFX FILES"
+    },
+    {
+     "t": "p",
+     "html": "assembly"
+    },
+    {
+     "t": "p",
+     "html": "code"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at youssefmahrous132@gmail.com"
+    }
+   ]
+  }
+ ]
+}

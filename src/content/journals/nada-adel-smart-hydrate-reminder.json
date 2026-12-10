@@ -1,0 +1,847 @@
+{
+ "slug": "nada-adel-smart-hydrate-reminder",
+ "name": "Nada Adel",
+ "project": "Smart Hydrate Reminder",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Health & Assistive",
+ "type": "Wellness Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-nadaadel/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-nadaadel",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-nadaadel/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nada-adel-smart-hydrate-reminder/cover.jpg",
+  "w": 720,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 2358,
+ "thin": false,
+ "excerpt": "A smart hydrate reminder that reminds you to drink water.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A smart hydrate reminder that reminds you to drink water."
+    },
+    {
+     "t": "p",
+     "html": "I myself find it hard to reach the daily water intake. I can go on without water for hours when sitting behind my desk. For this purpose, I wanna create a coaster that reminds me to take a drink after a certain amount of time."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Softwares:"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/01.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "For creating the 3d model"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker Cura 5.1.1"
+    },
+    {
+     "t": "p",
+     "html": "For slicing the 3D model"
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "For writing the code"
+    },
+    {
+     "t": "p",
+     "html": "Materials and Tools:"
+    },
+    {
+     "t": "p",
+     "html": "- Arduino Nano.\n- IEFSR sensor.\n- Neopixel ring.\n- Buzzer.\n- Bread board.\n- Adapter 9v.\n- On/Off switch.\n- Jumper wires.\n- PLA."
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "p",
+     "html": "- PRUSA i3 MK2 3D Printer."
+    },
+    {
+     "t": "p",
+     "html": "Design:"
+    },
+    {
+     "t": "p",
+     "html": "My design is a cylinder will contain the components. my challenge wasn’t in the form but how to make each component fit easily and fixed accurately in the base of the enclosure to make the cylinder small as much as possible and to be sure that nothing will move or hinder action of any component. So I started with testing, wiring and coding to know how will the components arranged and fixed together and the total diameter and height of the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "1- started with testing the Neopixel ring by downloading Adafruit Neopixel library and test different examples.\n2- testing the IEFSR sensor and trying to know how it works. what makes its sensitivity more accurate. so I searched for the wiring and test different resistors to enhance the sensor sensitivity.\n3- tried different codes for the Neopixel then choose a simplified one that match my function and make the same with the IEFSR sensor and the buzzer.\n4- Divide and concer by writing a code for each function/component separately then integrate them in one code ."
+    },
+    {
+     "t": "p",
+     "html": "For the 3d model:"
+    },
+    {
+     "t": "p",
+     "html": "- I started by measuring my components ( Arduino- Breadboard ) by digital caliper to get accurate dimensions and make a clearance that make them fit well and fixed.\n- arrange them in the smallest circle that can contain them.\n- measure the components height too to know the coaster height and make walls around them to fix them well it their places. also leave a good space to the wires.\n- modeling the components ( Arduino- Breadboard - Neopixel ring ) to imagine the space well and make an accurate clearance.\n- make a sketch for the walls rounding the components and extrude it.\n- make the edge sketch by a good thickness to make a screw in and revolve it so I have the base part now.\n- make the cap sketch by making a space for the Neopixel ring to be fixed in.\n- make a screw in the the cap that can fit the base’s screw so I can get a closed cylinder to be my coaster containing the components.\n- open slots for the on/off switch and the adapter socket by measuring them and make sketches and extrude them in 2 sides till meet the surface of the cylinder."
+    },
+    {
+     "t": "p",
+     "html": "So after the design I realized that attaching the IEFSR sensor in the bottom of the cap which is fixed in the base by the screw affect the sensitivity of the sensor and make it doesn't work sometimes because any load on the cap will be distributed to the edges as long as the cap is fixed to the base. So the cap should be free and based only on the sensor to sense all the load."
+    },
+    {
+     "t": "p",
+     "html": "So I had to edit the design to meet the purpose as fellow:"
+    },
+    {
+     "t": "p",
+     "html": "- cancel the screw and reduce the thickness of the cylinder.\n- make a cylinder in the middle of the base between the Arduino and Breadboard with the same height of the base edges so it can meet the bottom of the cap and attach the sensor on it to sense all the load from the cap.\n- make the sensor area start with a rectangle from the base for not taking up too much space between components until exceeding the components height then complete as a cylinder with the sensor diameter by Loft feature.\n- make the walls around the components with less height.\n- make the cap smaller than the base diameter with four chamfered parts attached to the edges to protect it from tilting when under pressure."
+    },
+    {
+     "t": "p",
+     "html": "3d printing preparations :"
+    },
+    {
+     "t": "p",
+     "html": "- I open the STL files in Cura for Slicing and estimate the printing time and the PLA weight needed at first.\n- Open every part and adjust the settings as fellow:\n- Layer height (.3) ( extra fast).\n- Infill (10%).\n- Support (None).\n- Build plate adhesion (Prim).\n- Nozzle temp (215) Bed temp (60)."
+    },
+    {
+     "t": "p",
+     "html": "For 3d printer operating :"
+    },
+    {
+     "t": "p",
+     "html": "I transferred the Gcode file into the SD card and operate the machine as follow :"
+    },
+    {
+     "t": "li",
+     "html": "insert the SD card into the printer."
+    },
+    {
+     "t": "li",
+     "html": "Choose the unloaded option to change the filament.\n- White for the base.\n- transparent for the cap so the light would be seen."
+    },
+    {
+     "t": "li",
+     "html": "Using a flush trip pliers to cut the new color filament into a sharp end so the extruder can take it easily."
+    },
+    {
+     "t": "li",
+     "html": "Choose loading the new filament."
+    },
+    {
+     "t": "li",
+     "html": "After confirming the filament is clean I start printing."
+    },
+    {
+     "t": "li",
+     "html": "Choose print from SD card."
+    },
+    {
+     "t": "p",
+     "html": "7. Choose my file and started printing."
+    },
+    {
+     "t": "h",
+     "text": "Slicing the 2 parts"
+    },
+    {
+     "t": "h",
+     "text": "Printing the Base"
+    },
+    {
+     "t": "h",
+     "text": "Printing failure in the cap"
+    },
+    {
+     "t": "h",
+     "text": "The cap"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/02.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I started to build my circuit on Tinker CAD which is composed of:"
+    },
+    {
+     "t": "p",
+     "html": "Brain:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Nano."
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "FSR sensor."
+    },
+    {
+     "t": "p",
+     "html": "Action Components:"
+    },
+    {
+     "t": "li",
+     "html": "Neopixel RGB Ring."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer."
+    },
+    {
+     "t": "p",
+     "html": "Power Management:"
+    },
+    {
+     "t": "li",
+     "html": "5v Adaptor is suitable for the Neopixel ring and buzzer."
+    },
+    {
+     "t": "p",
+     "html": "Connections:"
+    },
+    {
+     "t": "li",
+     "html": "The Neopixel ring goes to Pin 6."
+    },
+    {
+     "t": "li",
+     "html": "The Buzzer goes to Pin 3."
+    },
+    {
+     "t": "li",
+     "html": "FSR goes to Pin A0."
+    },
+    {
+     "t": "li",
+     "html": "Common Negative (from the Breadboard) can go to any of the GND (Ground) pins."
+    },
+    {
+     "t": "li",
+     "html": "Common Positive (from the Breadboard) can go to the 5V pin."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/03.webp",
+     "w": 800,
+     "h": 457
+    },
+    {
+     "t": "p",
+     "html": "The circuit on Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Tinker the circuit"
+    },
+    {
+     "t": "p",
+     "html": "I have 4 components need power in my project:"
+    },
+    {
+     "t": "p",
+     "html": "1- Arduino needs 5 volt and from its 5V pin."
+    },
+    {
+     "t": "p",
+     "html": "2- FSR sensor needs 5 volt."
+    },
+    {
+     "t": "p",
+     "html": "3- Buzzer needs 5 volt.\n4- Neopixel ring needs 5 volt."
+    },
+    {
+     "t": "p",
+     "html": "I used a 5 volt adaptor and it was fine with the Neopixel and FSR sensor."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As FSR and Neopixel ring are new components to me and this is the first time I use so I started to search how each component work.\nI started with the Neopixel and use a simplified code to build up on it."
+    },
+    {
+     "t": "p",
+     "html": "How to use Neopixel code"
+    },
+    {
+     "t": "p",
+     "html": "-Install the Adafruit Neopixel library.\n-define pin 6 connected to the Neopixel ring.\n-define the number of Neopixel led.\n-adjust the values of RGB to each color.\n- run the code and test."
+    },
+    {
+     "t": "p",
+     "html": "Search how FSR sensor work and get a code and try to understand how it work and test it multiple times as the sensitivity was so weak at first till I discovered that it needs a big resistance to work well by connecting the sensor with different potentiometers to know the suitable resistance value that was 50 Ohm or more."
+    },
+    {
+     "t": "p",
+     "html": "Integrate the sensor code with the Neopixel ring code to control the colors of the ring according to the sensitivity of the FSR sensor to water weight as fellow:"
+    },
+    {
+     "t": "p",
+     "html": "-defining the variables.\n-defining the output and input pins.\n-connect between sensor readings and the ring colors by If conditions."
+    },
+    {
+     "t": "p",
+     "html": "FSR with Neopixel ring code"
+    },
+    {
+     "t": "p",
+     "html": "Now I want a buzzer to alarm me every hour to drink so I found a function that called Millis that work as an alarm in Arduino so I get a simplified code for blinking a led with Millis functions and understand how it works so I ca apply on the buzzer. So I build up on the code of the FSR with the Neopixel ring by adding the buzzer code to get my final code."
+    },
+    {
+     "t": "p",
+     "html": "Smart Coaster code"
+    },
+    {
+     "t": "p",
+     "html": "So the final code will work as fellow:"
+    },
+    {
+     "t": "p",
+     "html": "-include the Neopixel library.\n-define the Neopixel and buzzer pins as outputs.\n-define the RGB variables of the colors I want.\n-define the FSR reading.\nSo the overall function of the code will described in If conditions as fellow:"
+    },
+    {
+     "t": "p",
+     "html": "- If the FSR reading was between 875 and 1023 then make the Neopixel Red.\n- If the FSR reading was between 790 and 875 then make the Neopixel Yellow.\n- If the FSR reading was between 700 and 790 then make the Neopixel Green.\n- If the FSR reading was between 600 and 700 then make the Neopixel Blue.\n- If the FSR reading was between 0 and 600 then make the Neopixel White."
+    },
+    {
+     "t": "p",
+     "html": "And the buzzer is working according to the Millis function that calculate the time once the code run and preserve it in Millis variable to be added to the rememberTime variable which =0 to be compared with the onDuration variable and offDuration variables which I define them with the periods I want for turning the buzzer on and off. So the buzzer will alarm me every hour by ringing for 3 seconds but in the code I make it ring every minute for the demo."
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "defining the variables"
+    },
+    {
+     "t": "p",
+     "html": "#define PIN 6"
+    },
+    {
+     "t": "p",
+     "html": "#define NUM_LIGHTS 16"
+    },
+    {
+     "t": "p",
+     "html": "int fsrPin = A0;"
+    },
+    {
+     "t": "p",
+     "html": "int fsrReading;"
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_LIGHTS, PIN, NEO_GRB + NEO_KHZ800);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t NOLIGHT = strip.Color(0, 0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t RED = strip.Color(255, 0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t YELLOW = strip.Color(255, 255, 0);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t GREEN = strip.Color(0, 255, 0);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t BLUE = strip.Color(0, 0, 255);"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t WHITE = strip.Color(255, 255, 255);"
+    },
+    {
+     "t": "p",
+     "html": "const int BUZZERpin = 3;"
+    },
+    {
+     "t": "p",
+     "html": "const long onDuration = 2000;//"
+    },
+    {
+     "t": "p",
+     "html": "const long offDuration = 60000;//"
+    },
+    {
+     "t": "p",
+     "html": "int BUZZERState =LOW;// initial state of BUZZER"
+    },
+    {
+     "t": "p",
+     "html": "long rememberTime=0;// this is used by the code"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "strip.begin();"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); // Initialize all pixels to 'off'"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(BUZZERpin,OUTPUT);// define LEDpin as output"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BUZZERpin,BUZZERState);// set initial state"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "fsrReading = analogRead(fsrPin);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Analog reading = \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(fsrReading);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(millis());"
+    },
+    {
+     "t": "p",
+     "html": "comparing the FSR sensor readings with the values of RGB leds"
+    },
+    {
+     "t": "p",
+     "html": "if ((fsrReading &gt; 875) &amp;&amp; (fsrReading &lt;= 1023)) {"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i&lt;NUM_LIGHTS; i++){"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, RED);"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); }"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if ((fsrReading &gt; 790) &amp;&amp; (fsrReading &lt;= 875)) {"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i&lt;NUM_LIGHTS; i++){"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, YELLOW);"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); }"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if ((fsrReading &gt; 700) &amp;&amp; (fsrReading &lt;= 790)) {"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i&lt;NUM_LIGHTS; i++){"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, GREEN);"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); }"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if ((fsrReading &gt; 600) &amp;&amp; (fsrReading &lt;= 700)) {"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i&lt;NUM_LIGHTS; i++){"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, BLUE);"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); }"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if ((fsrReading &gt; 200) &amp;&amp; (fsrReading &lt;= 600)) {"
+    },
+    {
+     "t": "p",
+     "html": "for( int i = 0; i&lt;NUM_LIGHTS; i++){"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(i, WHITE);"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); }"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if( BUZZERState ==HIGH )"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if( (millis()- rememberTime) &gt;= onDuration){"
+    },
+    {
+     "t": "p",
+     "html": "BUZZERState = LOW;// change the state of LED"
+    },
+    {
+     "t": "p",
+     "html": "rememberTime=millis();// remember Current millis() time"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "if( (millis()- rememberTime) &gt;= offDuration){"
+    },
+    {
+     "t": "p",
+     "html": "BUZZERState =HIGH;// change the state of LED"
+    },
+    {
+     "t": "p",
+     "html": "rememberTime=millis();// remember Current millis() time"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BUZZERpin,BUZZERState);// turn the LED ON or OFF"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As my parts were 3d printed so they don’t need any finishing or assembling so just put every component on its place as fellow."
+    },
+    {
+     "t": "h",
+     "text": "Build the circuit"
+    },
+    {
+     "t": "h",
+     "text": "Stick the sensor to its place"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/04.webp",
+     "w": 800,
+     "h": 791
+    },
+    {
+     "t": "h",
+     "text": "Put the Neopixel on the cap and fix it with small pieces of double face and fix the pins with heat shrink"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/05.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "h",
+     "text": "place the on/off switch and the adapter socket in their slots in the base and connect them with conductive terminals to join the jumpers."
+    },
+    {
+     "t": "p",
+     "html": "Assembly of the enclosure parts together"
+    },
+    {
+     "t": "p",
+     "html": "Test the circuit and the FSR sensitivity by hand pressure to se the Neopixel ring output colors according to the different pressure and sreial monitor values."
+    },
+    {
+     "t": "p",
+     "html": "Testing with a bottle full of water to see the Neopixel Color changing to red according to the high value of the FSR reading on serial monitor. So this is the range for red color."
+    },
+    {
+     "t": "p",
+     "html": "Taking the bottle off the coaster to see the ring’s color changing from red to white that indicate the lowest load applied on the FSR sensor. Sometimes it blinks between blue and white as the transition between their values is in a small range."
+    },
+    {
+     "t": "p",
+     "html": "Neopixel gives the blue color with a lowest level of water."
+    },
+    {
+     "t": "p",
+     "html": "Neopixel gives the yellow color with a different level of water."
+    },
+    {
+     "t": "p",
+     "html": "Neopixel gives the green color with a medium level of water."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I have suggestions to make print this cap in white PLA so it will reduce the reduce the exposure."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-printing failure in the cap and reprint it again.\n-soo many times stuck in trials to understand the FSR sensor, testing, wiring and enhancing the sensitivity.\n-After finishing the design on fusion 360 then discovered that it isn’t suitable for the sensor efficiency so I had to make a new design as fellow:"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nada-adel-smart-hydrate-reminder/06.webp",
+     "w": 800,
+     "h": 543
+    },
+    {
+     "t": "p",
+     "html": "I realized that attaching the IEFSR sensor in the bottom of the cap which is fixed in the base by the screw affect the sensitivity of the sensor and make it doesn't work sometimes because any load on the cap will be distributed to the edges as long as the cap is fixed to the base. So the cap should be free and based only on the sensor to sense all the load."
+    },
+    {
+     "t": "p",
+     "html": "So I had to edit the design to meet the purpose as fellow:"
+    },
+    {
+     "t": "p",
+     "html": "- cancel the screw and reduce the thickness of the cylinder.\n- make a cylinder in the middle of the base between the Arduino and Breadboard with the same height of the base edges so it can meet the bottom of the cap and attach the sensor on it to sense all the load from the cap.\n- make the sensor area start with a rectangle from the base for not taking up too much space between components until exceeding the components height then complete as a cylinder with the sensor diameter by Loft feature.\n- make 2 gussets with the middle cylinder for supporting and strengthening.\n- make the walls around the components with less height.\n- make the cap smaller than the base diameter with four chamfered parts attached to the edges to protect it from tilting when under pressure."
+    },
+    {
+     "t": "h",
+     "text": "The base"
+    },
+    {
+     "t": "h",
+     "text": "The Cap"
+    },
+    {
+     "t": "p",
+     "html": "Printing failure in the cap and reprint it again."
+    },
+    {
+     "t": "p",
+     "html": "Other problem was wire jam in the enclosure and I found that the pins has no space to get out from the Arduino as it is rubbing in the edges So I detache the Arduino from its base connector as I has pins I can connect jumpers directly to."
+    },
+    {
+     "t": "h",
+     "text": "The part I take it off"
+    },
+    {
+     "t": "p",
+     "html": "They attached and detached like that"
+    },
+    {
+     "t": "p",
+     "html": "So it saves a nice space for wires and to make sure that the jumpers won’t get out of pins I use heat shrink to fix them"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-I will try a different ways for more simplified wiring without breadboard maybe or making a path for it."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Coaster model on Fusion 360 [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Base V2 _final_ [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Cap V2 _final_[STL]"
+    },
+    {
+     "t": "p",
+     "html": "Base G-code"
+    },
+    {
+     "t": "p",
+     "html": "Cap G-code"
+    },
+    {
+     "t": "p",
+     "html": "Smart coaster code"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at info.nadaadel@gmail.com"
+    }
+   ]
+  }
+ ]
+}

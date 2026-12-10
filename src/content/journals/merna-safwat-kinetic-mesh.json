@@ -1,0 +1,512 @@
+{
+ "slug": "merna-safwat-kinetic-mesh",
+ "name": "Merna Safwat",
+ "project": "Kinetic Mesh",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Furniture & Architecture",
+ "type": "Kinetic Facade",
+ "tech": "Sun-Responsive",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/mernasafwat/final-project-journal_1",
+ "site": "https://sites.google.com/view/mernasafwat",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/mernasafwat/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-4-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/view/mernasafwat/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/mernasafwat/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/view/mernasafwat/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/merna-safwat-kinetic-mesh/cover.jpg",
+  "w": 1000,
+  "h": 649
+ },
+ "videos": [],
+ "words": 1372,
+ "thin": false,
+ "excerpt": "My idea is architecturally inspired and it is to make a physical model for a modular lover of a building facade that is interactive with the sun rays making it a kinetic responsive facade that works…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My idea is architecturally inspired and it is to make a physical model for a modular lover of a building facade that is interactive with the sun rays making it a kinetic responsive facade that works on achieving thermal and visual comfort to building's users. The project would consist of a series of louvers that react independently to sun rays direction to maximize protection from sun rays according to sun altitude."
+    },
+    {
+     "t": "p",
+     "html": "The introduced design is motorized by servo motor that is controlled by LDRs that indicated sunlight direction. Also a manual mode is added to allow the control by the user using a potentiometer knob."
+    },
+    {
+     "t": "p",
+     "html": "The perforations also decrease the weight needed to be supported by the building's framework and provides both light and shade. The shade helps with a cooling effect with the hot temperatures, which provides huge benefit. The shade provided by the Kinetic Mesh means that some of the weight can be relieved from such a cooling system."
+    },
+    {
+     "t": "p",
+     "html": "Equally, within a building the Kinetic Mesh can be used as a design feature. It can replace a solid wall while allowing light and fresh air into an otherwise dark and stuffy room. This is one of the main benefits for interior designers."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Sotwares:"
+    },
+    {
+     "t": "p",
+     "html": "Rhino 3D &amp; Grasshopper (for the Parametric Perforated Screen Louvers with Image Sampler)"
+    },
+    {
+     "t": "p",
+     "html": "Autodesk 3Ds Max (For the design of the enclosure parts 2.5D)"
+    },
+    {
+     "t": "p",
+     "html": "Autodesk Fusion 360 (For the joints assembly ,adding electronic components and exporting 2D .dxf files)"
+    },
+    {
+     "t": "p",
+     "html": "First I started with a 3d model on 3Ds max for the specified number of louvers and the overall design and made connections between the assembly parts (Splines &amp; Extrude) and the fixation of the electronic components (imported servo motor model from thingiverse in 3Ds max)."
+    },
+    {
+     "t": "p",
+     "html": "Then started to design the perforated screen with Nefertiti image in image sampler on grasshopper in rhino 3D and exported it to .dwg and then to 3Ds max to export the whole design with .igs to be imported in Fusion 360. (attached the Code for image sampler code in grasshopper)"
+    },
+    {
+     "t": "p",
+     "html": "Started to project the faces of the design and created the 2D sketches"
+    },
+    {
+     "t": "p",
+     "html": "Saved the 2D sketches into .dxf files"
+    },
+    {
+     "t": "p",
+     "html": "Prepared .dxf files to be imported in laserWorks (overkill the overlapped lines and made the thickness of the lines with 0.00m)"
+    },
+    {
+     "t": "p",
+     "html": "Enclosure Parts &amp; Mesh Parametric Design"
+    },
+    {
+     "t": "img",
+     "src": "/journals/merna-safwat-kinetic-mesh/01.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "Laser Work V6 (To prepare 2D sketches to be cut with laser cut machine)"
+    },
+    {
+     "t": "p",
+     "html": "Procedures:"
+    },
+    {
+     "t": "li",
+     "html": "open laser works and import the dxf file and set the speed 23mm/s and the power 65%"
+    },
+    {
+     "t": "li",
+     "html": "download the file on the machine and rename the file"
+    },
+    {
+     "t": "li",
+     "html": "check the power on the laser cutting machine (power it on)"
+    },
+    {
+     "t": "li",
+     "html": "check the origin of the machine by controlling the arrows (up-down-right-left) and click on origin button to set the origin"
+    },
+    {
+     "t": "li",
+     "html": "open files on the machine and search for the named file to print and track the cut area"
+    },
+    {
+     "t": "li",
+     "html": "control the vertical distance of the bed to the laser handle to just fit a coin (from the side of the machine)"
+    },
+    {
+     "t": "li",
+     "html": "select the file again from the machine and start the cut process"
+    },
+    {
+     "t": "p",
+     "html": "Materials and Tools:"
+    },
+    {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
+     "t": "p",
+     "html": "3mm thickness. (2.5D Parts)"
+    },
+    {
+     "t": "p",
+     "html": "Screws (3mm diameter)"
+    },
+    {
+     "t": "p",
+     "html": "Nuts and Screws"
+    },
+    {
+     "t": "img",
+     "src": "/journals/merna-safwat-kinetic-mesh/02.webp",
+     "w": 800,
+     "h": 385
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The kinetic louvers' mesh is used for external facades rotates to reach maximum shading allover the day to achieve thermal comfort in spaces. this works when the light sensor (2LDRs) tracks the sun light and according to difference in light intensity the controller (arduino) gives a specific rotation angle for the servo motor to rotate and blind sun rays."
+    },
+    {
+     "t": "p",
+     "html": "In case of switching to manual mode by the switch, the potentiometer starts to control the servo rotation angle."
+    },
+    {
+     "t": "p",
+     "html": "Technical Modules"
+    },
+    {
+     "t": "p",
+     "html": "1- Mode 1: Automatic mode"
+    },
+    {
+     "t": "p",
+     "html": "Construction Parts: laser cut Louvers and case"
+    },
+    {
+     "t": "p",
+     "html": "Input:"
+    },
+    {
+     "t": "p",
+     "html": "Sensing: LDR sensor (for tracking light)"
+    },
+    {
+     "t": "p",
+     "html": "Action: the louver rotates independently with servo motor according to the sun light sensed to maximize shading and thermal comfort."
+    },
+    {
+     "t": "p",
+     "html": "Brain: An Arduino board would act as the smart device's brain that processes the light sensor and send orders to sevo motor"
+    },
+    {
+     "t": "p",
+     "html": "Power Management: 9V adaptor"
+    },
+    {
+     "t": "p",
+     "html": "2- Mode 2 : Manual mode"
+    },
+    {
+     "t": "p",
+     "html": "Construction Parts: laser cut Louvers and case"
+    },
+    {
+     "t": "p",
+     "html": "Input:"
+    },
+    {
+     "t": "p",
+     "html": "User Input: switch to turn off automatic mode and a potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "Action: Potentiometer controls louvers rotation in case of automatic mode is off"
+    },
+    {
+     "t": "p",
+     "html": "Brain: An Arduino board would act as the smart device's brain that processes the swiches and send orders to servo motor"
+    },
+    {
+     "t": "p",
+     "html": "Power Management: 9V adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE ( to design the code for the electronic circuit)"
+    },
+    {
+     "t": "p",
+     "html": "Tinker Cad ( for the wiring illustration and simulation)"
+    },
+    {
+     "t": "p",
+     "html": "Components:"
+    },
+    {
+     "t": "p",
+     "html": "3 Servo Motors"
+    },
+    {
+     "t": "p",
+     "html": "2 LDR Modules"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Potentiometer (100kohm)"
+    },
+    {
+     "t": "p",
+     "html": "1 Resistors (10kohm)"
+    },
+    {
+     "t": "p",
+     "html": "Slider Switch"
+    },
+    {
+     "t": "p",
+     "html": "Adaptor 9V"
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
+    },
+    {
+     "t": "p",
+     "html": "Crocodiles"
+    },
+    {
+     "t": "p",
+     "html": "Potentiometer Knob"
+    },
+    {
+     "t": "p",
+     "html": "DC Socket"
+    },
+    {
+     "t": "p",
+     "html": "Wiring Diagram and Simulation"
+    },
+    {
+     "t": "img",
+     "src": "/journals/merna-safwat-kinetic-mesh/03.webp",
+     "w": 652,
+     "h": 423
+    },
+    {
+     "t": "p",
+     "html": "Started by creating my components lists according to the action components and input components i needed for the minimum features and calculating the voltage, current and resistances needed for each component (I=V/R) , the required power source was a 9V adaptor and needed a resistor of 10kohm for the slider switch connection to positive pin of the arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Coding:"
+    },
+    {
+     "t": "p",
+     "html": "when the switch is on (first state):The code essential measures the light intensity from both photo resistors (automatic mode)"
+    },
+    {
+     "t": "p",
+     "html": "it then compares the two to see which is receiving more light and make mapping for the difference value to make the servo rotate with."
+    },
+    {
+     "t": "p",
+     "html": "If the difference is greater than a small threshold then the Arduino tells the servo to move in that direction to direct the panel towards the light source."
+    },
+    {
+     "t": "p",
+     "html": "When the switch is off: the potentiometer pin readings is mapped to angles for the servo motor for manual control to the louvers."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I started making the assembly for the parts and Integerated the Electronic components within it"
+    },
+    {
+     "t": "p",
+     "html": "Test &amp; Demo Videos"
+    },
+    {
+     "t": "img",
+     "src": "/journals/merna-safwat-kinetic-mesh/04.webp",
+     "w": 800,
+     "h": 1096
+    },
+    {
+     "t": "img",
+     "src": "/journals/merna-safwat-kinetic-mesh/05.webp",
+     "w": 800,
+     "h": 1096
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Actually I received support from day 1 of thinking about the final project, I got all the support I could need and shared my ideas with my peers."
+    },
+    {
+     "t": "p",
+     "html": "I learned from my peer's projects how can I use rack and gears to make many elements move with one servo motor, the thing that I could have made if needed"
+    },
+    {
+     "t": "p",
+     "html": "Also my instructor helped me a lot in debugging the errors in the programming code and reach the final code for the project and also helped me a lot in the implementation phase and the connections.I was always getting back to my instructor in every time I got stuck and I've always received support and advice."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I got stuck in the way i should let the louvers rotate and the servo motor fixation. I turned to my instructor who helped me a lot understanding it and making the fixation of the servo motor with the louvers base without any gears, racks, holders. It was the easiest way for me and the most understandable. He also helped me in the fixation process by widening the openings in the servo horn to let a screw with 3mm diameter get through it and get fixed with nuts. Alll i needed was to make 3 holes in the llower plate of the louver to make 3mm diameter circles for each servo motor."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time i would have achieved the complete features (louvers responsive to temperature) and the nice to have features (make louvers responsive to motion in case of night mode for privacy) . Also I would have completed the fabrication of the 2 other louvers to complete the design"
+    },
+    {
+     "t": "p",
+     "html": "Complete User Features"
+    },
+    {
+     "t": "li",
+     "html": "The louver could also interact with the temperature Action: Servo motorSensing: Temprature sensorUser Input: The system can be controlled by a mobile software in case of manual mode"
+    },
+    {
+     "t": "li",
+     "html": "Action: Servo motor"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Temprature sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: The system can be controlled by a mobile software in case of manual mode"
+    },
+    {
+     "t": "p",
+     "html": "Nice-to-have User Features"
+    },
+    {
+     "t": "li",
+     "html": "The louver interacts with motion at night to achieve privacyAction: Servo motorSensing: Microwave sensorUser Input: The system can be controlled by a mobile software in case of manual mode"
+    },
+    {
+     "t": "li",
+     "html": "Action: Servo motor"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Microwave sensor"
+    },
+    {
+     "t": "li",
+     "html": "User Input: The system can be controlled by a mobile software in case of manual mode"
+    },
+    {
+     "t": "h",
+     "text": "Project's Files"
+    },
+    {
+     "t": "p",
+     "html": "Rhino 3D and Grasshopper Files"
+    },
+    {
+     "t": "p",
+     "html": "3Ds Max File"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 .IGS file"
+    },
+    {
+     "t": "p",
+     "html": "Code File"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut Files"
+    },
+    {
+     "t": "p",
+     "html": "3D Printed Files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at mernasafwat11@gmail.com"
+    }
+   ]
+  }
+ ]
+}

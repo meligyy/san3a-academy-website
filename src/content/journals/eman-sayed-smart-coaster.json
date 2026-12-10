@@ -1,0 +1,695 @@
+{
+ "slug": "eman-sayed-smart-coaster",
+ "name": "Eman Sayed",
+ "project": "Smart Coaster",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Kitchen & Food",
+ "type": "Kitchen Gadget",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-emansayed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-emansayed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/eman-sayed-smart-coaster/cover.jpg",
+  "w": 1000,
+  "h": 974
+ },
+ "videos": [
+  {
+   "yt": "Db5s3jg4aQ8"
+  },
+  {
+   "yt": "66eJX6KB-U0"
+  },
+  {
+   "yt": "YVJLvbnGVxg"
+  },
+  {
+   "yt": "ol5EdPQFbSE"
+  }
+ ],
+ "words": 1583,
+ "thin": false,
+ "excerpt": "I like to drink tea very much , my friend give me Mug with LED Touch Screen to Display Temperature , so I like the idea , I thought if we make it in coaster to display the temperature of the cup of…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Mug with LED Touch Screen to Display Temperature"
+    },
+    {
+     "t": "h",
+     "text": "Smart Coaster"
+    },
+    {
+     "t": "p",
+     "html": "I like to drink tea very much , my friend give me Mug with LED Touch Screen to Display Temperature , so I like the idea , I thought if we make it in coaster to display the temperature of the cup of tea so I talk with my friend about the idea they told me if we make it as a colour changing by the temperature will be better than the degree , I find it is a great idea . I started to work on it and develop it , I found that I forget my cup of tea until it is cold , I want to make something remind me that the cup became cold , so I add buzzer to make noise when it is became cold."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/01.webp",
+     "w": 768,
+     "h": 768
+    },
+    {
+     "t": "p",
+     "html": "For designing the machine, I used Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "1- Started by drawing the top of coaster with Islamic pattern with tabs and T-Slots"
+    },
+    {
+     "t": "p",
+     "html": "2- Draw the five side of the polygon shape."
+    },
+    {
+     "t": "p",
+     "html": "3- Draw the bottom part."
+    },
+    {
+     "t": "p",
+     "html": "4- Extrude all the parts and insert the Arduino block into the file ."
+    },
+    {
+     "t": "p",
+     "html": "5- Assemble all the parts together to make sure the product will be connect successfully."
+    },
+    {
+     "t": "p",
+     "html": "1- Exported the coaster parts (top-bottom-5 sides) to DXF files."
+    },
+    {
+     "t": "p",
+     "html": "2- On Laser works software started to import the DXF files one by one , make the shapes will be cutting in layer with black colour modify the number of speed and power to be 15 speed and 70 power , the shapes will be engraved with red colour modify the number of speed and power to be 250 speed and 40 power."
+    },
+    {
+     "t": "p",
+     "html": "3-then saved the RLD files for the Laser Cutter."
+    },
+    {
+     "t": "p",
+     "html": "4- On the Machine, I set the focus and the origin , check the track then run the file , and the cutting process start on 3mm mdf wood , then I make it again on 3mm plywood because it is better in look ."
+    },
+    {
+     "t": "p",
+     "html": "5- sanding the top to became the patterns more clear ."
+    },
+    {
+     "t": "p",
+     "html": "6- Then assembly the fabricated parts together ."
+    },
+    {
+     "t": "p",
+     "html": "The Coaster after assembly the fabricated parts together."
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/02.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The electronics circuit is illustrated by Tinker cad and then implemented using real components."
+    },
+    {
+     "t": "p",
+     "html": "Here is the components list:"
+    },
+    {
+     "t": "p",
+     "html": "1- Inputs:"
+    },
+    {
+     "t": "li",
+     "html": "LM35"
+    },
+    {
+     "t": "p",
+     "html": "2- Outputs:"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "3- Others:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno (mainboard)"
+    },
+    {
+     "t": "li",
+     "html": "3 Resistors 220 ohm"
+    },
+    {
+     "t": "li",
+     "html": "Mini Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "jumper wires (male-male, male-female)"
+    },
+    {
+     "t": "p",
+     "html": "software :"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "I put the LM35 sensor to feel the temperature for the cup of tea then changing the colour of RGB led , when the cup is hot the led will be red colour , when it is warm the led will change to green color , when it has been very cold the led will be blue , when it is blue the buzzer will make noise to get your cup because it is cold . so I put this components together with Arduino and mini breadboard."
+    },
+    {
+     "t": "p",
+     "html": "Circuit wiring :"
+    },
+    {
+     "t": "p",
+     "html": "I connected LM35 sensor in breadboard , then for the right pin of LM35 connected jumper with ground in Arduino , the middle pin of Lm35 connected jumper with A0 in Arduino , the left pin of LM35 connected jumber with 5V in Arduino ."
+    },
+    {
+     "t": "p",
+     "html": "I connected RGB led to breadboard , the positive pin connected with jumper to ground pin in Arduino , put three 220 ohm resistor connected to the other three pins in led , then connected the B pin with a jumper to pin 6 in Arduino , connected the G pin with a jumper to pin 5 in Arduino , connected the R pin with a jumber to pin 3 in Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Then connect the negative pin in buzzer to ground pin in Arduino and the positive pin to pin 7 in Arduino ."
+    },
+    {
+     "t": "p",
+     "html": "when I finish I found that the mini breadboard will be close to the bottom of coaster not the top , so Amani suggest to increase the tall of the jumpers by add jumper male , female between the led , LM35 and the bread board so we can put the LM35 sensor and the led on the wooden coaster top"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/03.webp",
+     "w": 553,
+     "h": 473
+    },
+    {
+     "t": "p",
+     "html": "The power source will be adapter:"
+    },
+    {
+     "t": "p",
+     "html": "9V 2A Adapter: for powering the the Arduino board from the Vin pin."
+    },
+    {
+     "t": "p",
+     "html": "I tried 5V 2A Adapter first , the RGB led didn't light in the right colour , so I tried 9V 2A Adapter and it is work successfully."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I searched about the code on the internet , I found this website with the same idea :"
+    },
+    {
+     "t": "p",
+     "html": "the led , LM35 module :"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://sjackm.wordpress.com/2012/03/26/visualizing-temperature-as-color-using-an-rgb-led-a-lm35-sensor-and-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://sjackm.wordpress.com/2012/03/26/visualizing-temperature-as-color-using-an-rgb-led-a-lm35-sensor-and-arduino/</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://vimeo.com/39159175?embedded=true&amp;source=video_title&amp;owner=1242907\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://vimeo.com/39159175?embedded=true&amp;source=video_title&amp;owner=1242907</a>"
+    },
+    {
+     "t": "p",
+     "html": "the buzzer :"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/temperature-sensor-with-buzzer/680007\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://forum.arduino.cc/t/temperature-sensor-with-buzzer/680007</a>"
+    },
+    {
+     "t": "p",
+     "html": "I started to code my Arduino with the code that will make the led change it's colour by feeling the temperature , the buzzer start work when the cup became cold."
+    },
+    {
+     "t": "p",
+     "html": "code :"
+    },
+    {
+     "t": "p",
+     "html": "float tempC;"
+    },
+    {
+     "t": "p",
+     "html": "int tempPin = A0;"
+    },
+    {
+     "t": "p",
+     "html": "int redPin = 3;"
+    },
+    {
+     "t": "p",
+     "html": "int greenPin = 5;"
+    },
+    {
+     "t": "p",
+     "html": "int bluePin = 6;"
+    },
+    {
+     "t": "p",
+     "html": "int buzzer = 7;"
+    },
+    {
+     "t": "p",
+     "html": "int blueTemp = 0; int greenTemp = 0; int redTemp = 0;"
+    },
+    {
+     "t": "p",
+     "html": "void setup()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600); //opens serial port, sets data rate to 9600 bps"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(redPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(greenPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(bluePin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzzer, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(tempPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(greenPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(redPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(bluePin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "tempC = analogRead(tempPin); //read the value from the sensor"
+    },
+    {
+     "t": "p",
+     "html": "tempC = (5.0 * tempC * 100.0) / 1024.0; //convert the analog data to temperature"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println((byte)tempC); //send the data to the computer"
+    },
+    {
+     "t": "p",
+     "html": "if (tempC &gt; 0 &amp;&amp; tempC &lt;= 25) {"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(bluePin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(greenPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(redPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "tone(7, 1000);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (tempC &gt; 25 &amp;&amp; tempC &lt; 33) {"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(bluePin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(redPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(greenPin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "noTone(buzzer);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (tempC &gt;= 33) {"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(greenPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(bluePin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(redPin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "noTone(buzzer);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); //wait 200 ms before sending new data"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "First connected the Arduino to the bottom of the coaster with screws , then connected LM35 , RGB led , 3 resistor with mini breadboard , and connected them with the Arduino like the description we mention before ."
+    },
+    {
+     "t": "p",
+     "html": "then we test the circuit with this numbers :"
+    },
+    {
+     "t": "li",
+     "html": "when the temperature less or equal 25 C , the led became blue colour"
+    },
+    {
+     "t": "li",
+     "html": "when the temperature less 27 C more than 25 C ,the led became red colour"
+    },
+    {
+     "t": "li",
+     "html": "when the temperature more than 27 C , the led became green colour"
+    },
+    {
+     "t": "video",
+     "yt": "Db5s3jg4aQ8"
+    },
+    {
+     "t": "h",
+     "text": "Test the circuit with full size breadboard"
+    },
+    {
+     "t": "video",
+     "yt": "66eJX6KB-U0"
+    },
+    {
+     "t": "h",
+     "text": "Test the circuit with mini breadboard"
+    },
+    {
+     "t": "video",
+     "yt": "YVJLvbnGVxg"
+    },
+    {
+     "t": "h",
+     "text": "Test the circuit after put it inside the coaster"
+    },
+    {
+     "t": "p",
+     "html": "After we test the circuit , I change the numbers for the colour of led , to be suitable with the cup of tea and add the buzzer to the circuit:"
+    },
+    {
+     "t": "li",
+     "html": "when the temperature more than zero less or equal 25 C , the led became blue colour ,the buzzer make noise."
+    },
+    {
+     "t": "li",
+     "html": "when the temperature less 33 C more than 25 C ,the led became green colour , the buzzer with no noise."
+    },
+    {
+     "t": "li",
+     "html": "when the temperature more than 33 C , the led became red colour , the buzzer with no noise."
+    },
+    {
+     "t": "video",
+     "yt": "ol5EdPQFbSE"
+    },
+    {
+     "t": "h",
+     "text": "Final video with final coaster and final circuit"
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/05.webp",
+     "w": 800,
+     "h": 680
+    },
+    {
+     "t": "h",
+     "text": "Final coaster"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "yes , I listen to opinions from my peers , that it will be better to change colour of led instead of the degree of temperature appear on led screen , it will be more easier for the user , so I change it to RGB led instead of screen , Rehab from my group suggest that when the cup became cold , the coaster display a message asked the user if he want to heat it when the user accept the coaster heat the cup ."
+    },
+    {
+     "t": "p",
+     "html": "Amani my instructor suggest to put LM sensor place under the cup directly in the coaster instead of beside the led, it is very useful because and feel the temperature faster ."
+    },
+    {
+     "t": "p",
+     "html": "Osama from my group help me in 3D fusion , to make circular copy"
+    },
+    {
+     "t": "p",
+     "html": "I helped my peers with components like nano cable for Osama\nMarwa helped me with RGB led\nRehab helped me with LM 35 to test if my component is damaged"
+    },
+    {
+     "t": "p",
+     "html": "I helped Aya becasue her leg was broken ,I take her components from Amani and send it to her ."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The first time I test the code with the components \"mini bread board and nano Arduino , something weird happen , the serial monitor read the temperature in negative numbers which was not logic , I wiring the circuit again with big bread board and Arduino uno , so it is work successfully and the numbers was real in serial monitor , so I discovered that the Arduino nano has problem and doesn't work ."
+    },
+    {
+     "t": "p",
+     "html": "when I start to make the code I searched about it in a lot of websites and found a lot of codes."
+    },
+    {
+     "t": "p",
+     "html": "Amani helped me in writing the code successfully and I really want to take that chance to thank her and Ibrahim for the great support and the amazing dedication."
+    },
+    {
+     "t": "p",
+     "html": "the RGB led chage color not in sharp way , when it moves from red to blue the led make purble colour degree so in the code I make when the color is red the another color in zero like that"
+    },
+    {
+     "t": "p",
+     "html": "else if (tempC &gt;= 33) {"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(greenPin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(bluePin, 0);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(redPin, 255);"
+    },
+    {
+     "t": "p",
+     "html": "and make it with the another colours also"
+    },
+    {
+     "t": "p",
+     "html": "so the colour appear in three sharp tunes , red , green and blue."
+    },
+    {
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/06.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will make the coaster can reheat the cup of tea after getting cold , I will replace Arduino uno with arduino nano that work and reduce the height of coaster ."
+    },
+    {
+     "t": "p",
+     "html": "I will develop the Idea that the coaster change all his colour with temperature not just led , and printed it 3d like this Idea in the link :"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/Arduino-controlled-smart-coaster/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Arduino-controlled-smart-coaster/</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=d95qtKFhCnE\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=d95qtKFhCnE</a>"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Smart Coaster.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Smart Coaster.rld"
+    },
+    {
+     "t": "p",
+     "html": "Smart Coaster.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Final Project.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at eman_sayed88@yahoo.com"
+    }
+   ]
+  }
+ ]
+}

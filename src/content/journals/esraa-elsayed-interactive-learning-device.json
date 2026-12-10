@@ -1,0 +1,559 @@
+{
+ "slug": "esraa-elsayed-interactive-learning-device",
+ "name": "Esraa Elsayed",
+ "project": "Interactive Learning Device",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-esraaelsayed",
+ "pages": [
+  {
+   "title": "Esraa El Sayed",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-2-journal"
+  },
+  {
+   "title": "week 3 – journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-esraaelsayed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/esraa-elsayed-interactive-learning-device/cover.jpg",
+  "w": 960,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 774,
+ "thin": false,
+ "excerpt": "to Solve the problem of traditional education and provide information in an interactive and enjoyable manner.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "to Solve the problem of traditional education and provide information in an interactive and enjoyable manner."
+    },
+    {
+     "t": "p",
+     "html": "I love teaching and seeing children enjoy education."
+    },
+    {
+     "t": "p",
+     "html": "The idea came to me when I was visiting with the children at the Exploratory Center for science and technology."
+    },
+    {
+     "t": "p",
+     "html": "I saw big educational exhibits so I decided to make a little DNA model."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/01.webp",
+     "w": 450,
+     "h": 450
+    },
+    {
+     "t": "h",
+     "text": "FUSION 360"
+    },
+    {
+     "t": "h",
+     "text": "SOFWARE"
+    },
+    {
+     "t": "p",
+     "html": "I used fusion 360 to draw my design as its easy to use ,friendly interface and easy to modify the project on it ."
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker cura software for slicing and preparing 3D designs to be printed."
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino C Text to write the code in Arduino software"
+    },
+    {
+     "t": "p",
+     "html": "I used fusion 360 to draw my design:"
+    },
+    {
+     "t": "li",
+     "html": "I drawn a circle with 50mm diameter and divided it into quarters."
+    },
+    {
+     "t": "li",
+     "html": "I drawn a offset plane with 100mm length and drawn same circle in first step."
+    },
+    {
+     "t": "li",
+     "html": "I repeated this step 3 times."
+    },
+    {
+     "t": "li",
+     "html": "I drew two lines between opposite points to give a twisted shape."
+    },
+    {
+     "t": "li",
+     "html": "I drew lines between the twisted lines."
+    },
+    {
+     "t": "li",
+     "html": "Extrude all lines as pipe 1.5mm thick and 25mm diameter for main pipe, 1.5mm and 15mm for connected pipe."
+    },
+    {
+     "t": "p",
+     "html": "For the box that containing electronic components"
+    },
+    {
+     "t": "li",
+     "html": "I drew a circle with 150mm diameter."
+    },
+    {
+     "t": "li",
+     "html": "Extrude 55mm length."
+    },
+    {
+     "t": "li",
+     "html": "Shell with inner thickness 3mm."
+    },
+    {
+     "t": "li",
+     "html": "Download the components from Grab CAD and then insert them into your design to make holes to connect and organize the components within your design."
+    },
+    {
+     "t": "li",
+     "html": "made holes for screws and opened for arduino cable ."
+    },
+    {
+     "t": "li",
+     "html": "Drew sketch on top to draw the box cover ."
+    },
+    {
+     "t": "li",
+     "html": "Drew circle with the same dimensions with the same holes for screws"
+    },
+    {
+     "t": "li",
+     "html": "Draw the position of the buttons."
+    },
+    {
+     "t": "li",
+     "html": "Extrude the face with 3mm"
+    },
+    {
+     "t": "h",
+     "text": "electric components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO as the brain and controller"
+    },
+    {
+     "t": "p",
+     "html": "1000 ohm resistor"
+    },
+    {
+     "t": "p",
+     "html": "jumpers For connecting electrical components with each other."
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
+     "html": "5v adaptor"
+    },
+    {
+     "t": "p",
+     "html": "SD card for storing mp3 files"
+    },
+    {
+     "t": "p",
+     "html": "Speaker"
+    },
+    {
+     "t": "p",
+     "html": "The DF Player mini mp3 player is used to store the sound tracks on it."
+    },
+    {
+     "t": "p",
+     "html": "An USB cable for uploading the code on the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "push button"
+    },
+    {
+     "t": "h",
+     "text": "materials and machine"
+    },
+    {
+     "t": "p",
+     "html": "\"PRUSA Printer \""
+    },
+    {
+     "t": "p",
+     "html": "I3 MK2"
+    },
+    {
+     "t": "p",
+     "html": "Acrylic colors"
+    },
+    {
+     "t": "p",
+     "html": "transparent PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "black PLA filament"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/02.webp",
+     "w": 500,
+     "h": 500
+    },
+    {
+     "t": "h",
+     "text": "3M SCREWS AND NUTS"
+    },
+    {
+     "t": "h",
+     "text": "3MM - HEX HEAD"
+    },
+    {
+     "t": "p",
+     "html": "I going to use screws and nuts to Join parts with each others"
+    },
+    {
+     "t": "p",
+     "html": "on cura"
+    },
+    {
+     "t": "p",
+     "html": "for DNA"
+    },
+    {
+     "t": "li",
+     "html": "I scaled down the dimensions by about 50%."
+    },
+    {
+     "t": "li",
+     "html": "layer height 0.3"
+    },
+    {
+     "t": "li",
+     "html": "wall thickness 0.8"
+    },
+    {
+     "t": "li",
+     "html": "wall line count 2"
+    },
+    {
+     "t": "li",
+     "html": "infill density 10"
+    },
+    {
+     "t": "p",
+     "html": "it take 2 hours and 27 g"
+    },
+    {
+     "t": "p",
+     "html": "The same setting for box and cover but with original dimensions"
+    },
+    {
+     "t": "p",
+     "html": "for printing:"
+    },
+    {
+     "t": "p",
+     "html": "Save files as g code to."
+    },
+    {
+     "t": "p",
+     "html": "transfer files to SD card."
+    },
+    {
+     "t": "p",
+     "html": "Enter SD card to printer."
+    },
+    {
+     "t": "p",
+     "html": "Preheat the bed."
+    },
+    {
+     "t": "p",
+     "html": "Unloading filaments."
+    },
+    {
+     "t": "p",
+     "html": "loading your new threads until they reach the right color."
+    },
+    {
+     "t": "p",
+     "html": "Choose your file from the SD card."
+    },
+    {
+     "t": "p",
+     "html": "And start printing."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299</a>"
+    },
+    {
+     "t": "p",
+     "html": "This site helped me to DF player with arduino and speaker ."
+    },
+    {
+     "t": "p",
+     "html": "My circuit composed of 6 buttons, a DF player and speaker"
+    },
+    {
+     "t": "p",
+     "html": "Buttons have two branch one connect with arduino on on pins form 1 to 6 and other wire to the ground pin."
+    },
+    {
+     "t": "p",
+     "html": "input: push button"
+    },
+    {
+     "t": "li",
+     "html": "When you press a certain button, a certain sound plays.Action: audio file (mp3 file)User Input: push buttons"
+    },
+    {
+     "t": "li",
+     "html": "Action: audio file (mp3 file)"
+    },
+    {
+     "t": "li",
+     "html": "User Input: push buttons"
+    },
+    {
+     "t": "p",
+     "html": "Brain: Arduino UNO microcontroller: works as code carrier and microcontroller, the Arduino Uno takes orders through code"
+    },
+    {
+     "t": "p",
+     "html": "5V adapter because DF player needs 5V to operate"
+    },
+    {
+     "t": "p",
+     "html": "from the site i mentioned"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.google.com/url?q=https%3A%2F%2Fwiki.dfrobot.com%2FDFPlayer_Mini_SKU_DFR0299&amp;sa=D</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/03.webp",
+     "w": 800,
+     "h": 450
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "define input (buttons)"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton1 1"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton2 2"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton3 3"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton4 4"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton5 5"
+    },
+    {
+     "t": "p",
+     "html": "#define pushButton6 6"
+    },
+    {
+     "t": "p",
+     "html": "then if condition to play the sound when push on buttons"
+    },
+    {
+     "t": "p",
+     "html": "if press push button one play mp3 file 1"
+    },
+    {
+     "t": "p",
+     "html": "and so on"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I test each component if it works or not"
+    },
+    {
+     "t": "li",
+     "html": "Pushbuttons"
+    },
+    {
+     "t": "li",
+     "html": "DF player"
+    },
+    {
+     "t": "li",
+     "html": "SD card"
+    },
+    {
+     "t": "li",
+     "html": "Assemble the Whole Circuit and Test the Code."
+    },
+    {
+     "t": "li",
+     "html": "fixed the components in the box with screws"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/04.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/05.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In my first attempt at DNA design. I wanted to twist the double strand of DNA with servo motor, so I used flexible strands for printing, unfortunately the strands were not flexible."
+    },
+    {
+     "t": "p",
+     "html": "So I designed a ready twisted design"
+    },
+    {
+     "t": "p",
+     "html": "Design needs a lot of support and it was a big problem because when you remove it the DNA may break down."
+    },
+    {
+     "t": "p",
+     "html": "So I asked the specialist for help and suggested that we could reduce the intensity of the support so that we could remove it easily."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'm going to make my design bigger to let in the LED strip, it was going to be a great thing for kids."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "DNA [stl]"
+    },
+    {
+     "t": "p",
+     "html": "box cover [stl]"
+    },
+    {
+     "t": "p",
+     "html": "DNA box [stl]"
+    },
+    {
+     "t": "p",
+     "html": "arduino code"
+    },
+    {
+     "t": "p",
+     "html": "DNA [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "DNA box[f3d]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at esraa.elsayed445566@gmail.com"
+    }
+   ]
+  }
+ ]
+}

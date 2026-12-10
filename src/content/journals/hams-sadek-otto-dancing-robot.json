@@ -1,0 +1,729 @@
+{
+ "slug": "hams-sadek-otto-dancing-robot",
+ "name": "Hams Sadek",
+ "project": "OTTO Dancing Robot",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Robotics & Vehicles",
+ "type": "Companion & Social Robot",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-hamssadek/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-hamssadek",
+ "pages": [
+  {
+   "title": "Hams",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-hamssadek/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hams-sadek-otto-dancing-robot/cover.jpg",
+  "w": 1000,
+  "h": 1069
+ },
+ "videos": [
+  {
+   "yt": "abqUMxj-1WI"
+  },
+  {
+   "yt": "JmxJ8e0WxMo"
+  },
+  {
+   "yt": "oE3Hnct53Nk"
+  },
+  {
+   "yt": "SkHUt7v5bo4"
+  }
+ ],
+ "words": 2861,
+ "thin": false,
+ "excerpt": "so at first i really like small robots cozmo, victor and emo are very smart and cool robots with smooth moves, emotions show and each has a different personality, with a lot of sensors it can sense…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "OTTO Dancing Robot"
+    },
+    {
+     "t": "video",
+     "yt": "abqUMxj-1WI"
+    },
+    {
+     "t": "p",
+     "html": "so at first i really like small robots cozmo, victor and emo are very smart and cool robots with smooth moves, emotions show and each has a different personality, with a lot of sensors it can sense sound, light it even recognize faces thats why i found the robot a perfect idea for my final project."
+    },
+    {
+     "t": "video",
+     "yt": "JmxJ8e0WxMo"
+    },
+    {
+     "t": "p",
+     "html": "i tried to be realistic and simplify the idea to make my own robot but easier so i searched and finally there is otto, a small robot that dance, moves."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Softwares I used"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hams-sadek-otto-dancing-robot/01.webp",
+     "w": 463,
+     "h": 410
+    },
+    {
+     "t": "p",
+     "html": "fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "for designing process and exporting files for fabrication."
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura 5.2.1"
+    },
+    {
+     "t": "p",
+     "html": "for preparing the stl files for printing"
+    },
+    {
+     "t": "p",
+     "html": "laser work V6"
+    },
+    {
+     "t": "p",
+     "html": "fo preparing the dxf files for laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE 1.8.18"
+    },
+    {
+     "t": "p",
+     "html": "for code writing"
+    },
+    {
+     "t": "p",
+     "html": "Materials and Machines"
+    },
+    {
+     "t": "p",
+     "html": "PRUSA i3 MK2 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "AnyCubic Vyper 3d printer"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO2 Laser Cutter."
+    },
+    {
+     "t": "p",
+     "html": "pla+ filament"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hams-sadek-otto-dancing-robot/02.webp",
+     "w": 593,
+     "h": 521
+    },
+    {
+     "t": "p",
+     "html": "plywood sheets 3mm"
+    },
+    {
+     "t": "p",
+     "html": "so designing the robot was divided into several phases:"
+    },
+    {
+     "t": "li",
+     "html": "downloading the components"
+    },
+    {
+     "t": "li",
+     "html": "designing the body according to components dimensions"
+    },
+    {
+     "t": "li",
+     "html": "joining all the parts together"
+    },
+    {
+     "t": "li",
+     "html": "drawing the legs and the feet with servos mounted"
+    },
+    {
+     "t": "li",
+     "html": "designing the hands and the head"
+    },
+    {
+     "t": "li",
+     "html": "exporting all the parts in stl and dxf according to fabrication method"
+    },
+    {
+     "t": "li",
+     "html": "preparing files for fabrication"
+    },
+    {
+     "t": "p",
+     "html": "Downloading and Sketching the Components"
+    },
+    {
+     "t": "p",
+     "html": "I searched <a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">grabcad</a> for the electronic components in step format:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library/arduino-nano-30\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Nano</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library/mini-breadboard-170-holes-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">mini BreadBoard</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library/arduino-servo-motor-sg90-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Servo Motors</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library/0-96-inch-oled-display-module-2\" rel=\"nofollow ugc noopener\" target=\"_blank\">OLED</a>"
+    },
+    {
+     "t": "p",
+     "html": "and there was the battery i didn't find the model online so I had to model it myself or at least its holder so I inserted the image as a canvas to be my reference for the body shape then I measured two dimensions of the battery and scaled the sketch to the same dimensions then extruded it 90mm the same Hight and added the bolt hole to connect it to the laser-cutted parts"
+    },
+    {
+     "t": "p",
+     "html": "so now i had all the components i will use and its time to start sketching."
+    },
+    {
+     "t": "p",
+     "html": "1st. I started sketching with the main body so i inserted the components and started the body with the base abd projected the servo and the battery bolts and then made the 2 sides, back , front and the top with the head opening then i made the taps and the t-slots and joined all that together with a rigid joints"
+    },
+    {
+     "t": "p",
+     "html": "3rd. finally i sketched the hand and the head and joined them to the body and finally it's done."
+    },
+    {
+     "t": "p",
+     "html": "2nd. it is time for 3d printed parts i started with the leg it all started with a box filleted it then projected the servo motor on it opened its place and make it longer and wider and opened 2 holes in the top one for the wire and the other for the horn bolt"
+    },
+    {
+     "t": "p",
+     "html": "then i made the feet with a sketch of the front extruded it for 2mm copied it and pasted it new then changed the hole diameter and then made the base depending on the leg and servo dimensions and combined all 3 parts together after finishing the leg and the foot I mirrored it the the legs are done"
+    },
+    {
+     "t": "p",
+     "html": "then i joined the servo with the leg with rigid joints as well as the horn with the foot then i joined all the hornes with the servos with revolute joint."
+    },
+    {
+     "t": "p",
+     "html": "1st. file Preparation"
+    },
+    {
+     "t": "p",
+     "html": "Battery holder"
+    },
+    {
+     "t": "p",
+     "html": "so the battery holder was the same lenght as the battery and printing it was too much so i imported the file in cura twice then moved it downwards so the printed part is just the upper and the lower 15 mm."
+    },
+    {
+     "t": "p",
+     "html": "this part is printed on prusa 3."
+    },
+    {
+     "t": "p",
+     "html": "layer height 0.3mm."
+    },
+    {
+     "t": "p",
+     "html": "nozzle temperature 215 and bed temperature 60."
+    },
+    {
+     "t": "p",
+     "html": "it is printed in 21 min and 6 gm."
+    },
+    {
+     "t": "p",
+     "html": "feet"
+    },
+    {
+     "t": "p",
+     "html": "these parts is printed on prusa 3."
+    },
+    {
+     "t": "p",
+     "html": "layer height 0.3mm."
+    },
+    {
+     "t": "p",
+     "html": "nozzle temperature 215 and bed temperature 60."
+    },
+    {
+     "t": "p",
+     "html": "it is printed in 30 min and 7 gm."
+    },
+    {
+     "t": "p",
+     "html": "legs"
+    },
+    {
+     "t": "p",
+     "html": "this part is actually printed twice as the two legs are similar not mirrored"
+    },
+    {
+     "t": "p",
+     "html": "the 1st is printed on Anycubic Vyber and the second on prusa 3"
+    },
+    {
+     "t": "p",
+     "html": "layer height 0.3mm."
+    },
+    {
+     "t": "p",
+     "html": "nozzle temperature 215 and bed temperature 60."
+    },
+    {
+     "t": "p",
+     "html": "it is printed in 36 min on prusa 3, 48min on vyber and 9gm."
+    },
+    {
+     "t": "p",
+     "html": "brackets with captive nut"
+    },
+    {
+     "t": "p",
+     "html": "these parts is printed on prusa 3."
+    },
+    {
+     "t": "p",
+     "html": "layer height 0.3mm."
+    },
+    {
+     "t": "p",
+     "html": "nozzle temperature 215 and bed temperature 60."
+    },
+    {
+     "t": "p",
+     "html": "it is printed in 7 min and 2 gm."
+    },
+    {
+     "t": "p",
+     "html": "so we imported all the dxf files to rdworks v8 all was to be cut so we had one layer with power (max. and min.) 55 and speed 35 it nearly took 5:30 min and 30*35 cm"
+    },
+    {
+     "t": "video",
+     "yt": "oE3Hnct53Nk"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "after preparing the dxf files we download the file to the laser cutter then to the machine."
+    },
+    {
+     "t": "p",
+     "html": "first we fix the sheet to the machine bed then we adjust the origin to the sheet corner with arrows and push the origin button and check the focus after that we made a pulse then we choose our file and frame it to make sure it fit in the sheet last close the led and start the file."
+    },
+    {
+     "t": "video",
+     "yt": "SkHUt7v5bo4"
+    },
+    {
+     "t": "p",
+     "html": "after preparing the stl files we export it as a gcode file then moved it to the sd card"
+    },
+    {
+     "t": "p",
+     "html": "we inserted the card slowly so the machine could read it and then we check the filament color if you need to change it you should unload filament in prusa 3 and the machine will automatically preheat the filament and unload it but in prusa 2 you had to preheat first and vyper you had to prehead and select pla first then unload the filament and after it is out press stop then load the right color after that start the file from the sd card watch the first layers and then all is good."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Circuit components"
+    },
+    {
+     "t": "p",
+     "html": "breadboard and jumper wires"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hams-sadek-otto-dancing-robot/03.webp",
+     "w": 562,
+     "h": 500
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://components101.com/sites/default/files/component_datasheet/Arduino%20Nano%20Datasheet.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Nano</a> (Brain)"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://components101.com/sites/default/files/component_datasheet/MG90S-Datasheet.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">Micro metal gears servo mg90s</a> (Action)"
+    },
+    {
+     "t": "p",
+     "html": "power bank 5v (power Source)"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://components101.com/sites/default/files/component_datasheet/HC-05%20Datasheet.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">bluetooth module</a> (input)"
+    },
+    {
+     "t": "p",
+     "html": "so wiring the circuit wasn't that hard"
+    },
+    {
+     "t": "p",
+     "html": "first we had to test all the components individually:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://docs.arduino.cc/learn/electronics/servo-motors\" rel=\"nofollow ugc noopener\" target=\"_blank\">4 servos</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://components101.com/wireless/hc-05-bluetooth-module\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bluetooth module</a>"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "li",
+     "html": "power bank"
+    },
+    {
+     "t": "p",
+     "html": "then we tested the 4 servos together with the power bank"
+    },
+    {
+     "t": "p",
+     "html": "Components are good so it is time to make all of them together"
+    },
+    {
+     "t": "p",
+     "html": "so first the servos each has 3 pins VCC, Ground and Signal, the VCC is connected to the 5v and the ground is the ground obviously and the signal is connected to output analog pins (6,9,10,11)"
+    },
+    {
+     "t": "p",
+     "html": "then the Bluetooth module it has 6 pins we need to connect 4 of them only VCC, Ground, RX and TX, so the same connection for VCC and ground, and the RX of the module is connected to the TX of the Arduino and TX of the module is connected to the RX of the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "last to power the Arduino itself we need to connect the +ve terminal of the battery to the 5v pin in the Arduino (as i have a 5v battery if your power source output is more than 5 (9 or 12v) you should connect the +ve to the vin pin as this pin is connected to a built in voltage regulator)"
+    },
+    {
+     "t": "p",
+     "html": "(note: don't forget to make a common ground between the power source and the Arduino)."
+    },
+    {
+     "t": "p",
+     "html": "so for the power source i used a power bank 5v"
+    },
+    {
+     "t": "p",
+     "html": "its portable, rechargeable, light weighted and it provides the components and the Arduino with the volt and the ampere needed to work"
+    },
+    {
+     "t": "li",
+     "html": "servo (4.8:6v)"
+    },
+    {
+     "t": "li",
+     "html": "Arduino (5-9:12v)(depending on connection pin)"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module(3.3:6v , 30mA)"
+    },
+    {
+     "t": "p",
+     "html": "the only thing we worried about was that it wouldn't provide enough ampere to make the servos work together but be tried it and there wasn't a problem and actually they wont work together just one at the time it was more than enough."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "so we started the code with 2 files :"
+    },
+    {
+     "t": "li",
+     "html": "code to control an Led depending on the signal entered by a phone GUI."
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.arduino.cc/reference/en/libraries/servo/\" rel=\"nofollow ugc noopener\" target=\"_blank\">the servo motor library</a>"
+    },
+    {
+     "t": "p",
+     "html": "so first we use the Bluetooth module with a led to test the code then we merged the servo library in the same code and all we had to make then was changing the servo angles only it was a simple code it only need a lot of testing for angles to make the movement"
+    },
+    {
+     "t": "p",
+     "html": "so first we had to include the servo library and creates a servo objects to control the servo we had to make 4 to control each servo individually then we had to add character the data coming from the serial read"
+    },
+    {
+     "t": "p",
+     "html": "then in the void setup we had to serial begin Notice in Serial.begin() we pass in the value 9600. This is called the baud rate – it sets the speed of the serial communication, and represents bits per second. Both devices must have the same baud rate selected for Serial Communication to work."
+    },
+    {
+     "t": "p",
+     "html": "then we gave the servos there initial position and attach the servos to the signal pins connected to it."
+    },
+    {
+     "t": "p",
+     "html": "then the void loop"
+    },
+    {
+     "t": "p",
+     "html": "first we make the incomping data character take the serial read from the monitor"
+    },
+    {
+     "t": "p",
+     "html": "then we add the if condition so for each value entered there are some moves that are made in order to make robot dance or move, the angles here are just trials we can't detect the right angles with any other method."
+    },
+    {
+     "t": "p",
+     "html": "so for adding more moves we had to use else if with another input but that's not done yet"
+    },
+    {
+     "t": "p",
+     "html": "else we had the servos on there initial positon one more time."
+    },
+    {
+     "t": "p",
+     "html": "(note: make sure to remove the RX-TX pins from the Arduino to upload the code and remove the power supply before connecting the arduino to the laptop as well)"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "testing the circuit and returning the servos to their zero position"
+    },
+    {
+     "t": "p",
+     "html": "so we start assembly with the legs, we have 4 servos, 2 legs ,2 feet and the base part of the body"
+    },
+    {
+     "t": "p",
+     "html": "first connect the circuit to power supply to return the servos to zero position"
+    },
+    {
+     "t": "p",
+     "html": "assembly steps:"
+    },
+    {
+     "t": "li",
+     "html": "insert the wire of the lower servo in the lower servo place and throught the its opening in the upper side of the leg and the base of the part"
+    },
+    {
+     "t": "li",
+     "html": "using the small gold screws connect the upper servos to the wooden base."
+    },
+    {
+     "t": "li",
+     "html": "connect the horn to the leg top using bolts and nuts"
+    },
+    {
+     "t": "li",
+     "html": "attach the horn to the servo and use its screw."
+    },
+    {
+     "t": "li",
+     "html": "put the lower servo in its place and use 2 bolts the upper one is only a space holder and the lower one is bolt and nut to hold the servo."
+    },
+    {
+     "t": "li",
+     "html": "attach the other horn to the printed foot use bolt, nut and a washer to add space between the horn and the foot"
+    },
+    {
+     "t": "li",
+     "html": "attach the foot and the horn to the leg, the motor shaft first then slide the back through the curved notch then use the servo screw."
+    },
+    {
+     "t": "li",
+     "html": "repeat that for the other leg then all the lower body parts is assembled."
+    },
+    {
+     "t": "p",
+     "html": "then we had to assemble the body"
+    },
+    {
+     "t": "li",
+     "html": "start by holding the top and the back together and then slide them through the slots in the two sides"
+    },
+    {
+     "t": "li",
+     "html": "use the brackets to hold the sides to the back and the slots will hold the face, base and top together (make it a little loose until you connect the base as will then tighten it)."
+    },
+    {
+     "t": "li",
+     "html": "using 3mm bolts and nuts connect the battery holder to the base and the top parts."
+    },
+    {
+     "t": "li",
+     "html": "move the sides carefully outside and slide the base part in its slots."
+    },
+    {
+     "t": "li",
+     "html": "then the hands each hand is a 3 parts upper hand, 2 lower hands and 2 wooden washers"
+    },
+    {
+     "t": "li",
+     "html": "use the middle bolt first but a nut first so the bolt is not too long in the body side"
+    },
+    {
+     "t": "li",
+     "html": "so the bolt now have the nut in then upper, lower, upper, lower, upper then the locknut.(use a wrench or a plier to hold the nut then screw the bolt make it a little loose to move and the nut will hold the screw tight it wont come out)."
+    },
+    {
+     "t": "li",
+     "html": "use the longer bolt for the shoulder connect the 3 upper hands and the 2 washers then use 2 nuts to make space from the body then connect it to the body using locknut."
+    },
+    {
+     "t": "p",
+     "html": "now you should have all the body assembled except the front side and the circuit and thats the next step."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I am so grateful for my instructors and peers, i had a lot of help."
+    },
+    {
+     "t": "p",
+     "html": "\"yosra\" and \"amany\" suggesed to connected the horn of the upper servo to the leg from outside and that was clever and easier solution, \"Mohamed Rabie\" helped a lot along all project phases and helped me with the head hinge,\" Mina\" thinking with him about the hinge was so good it helped a lot to made my mind about it,\"ibrahim\" he gave me the bracket file after i accidently deleted it, it was very nice of him specially with the very little time we had to make everything and redrawing it was just too annoying,\"abd el-rahman\" suggested the way to make the hands laser-cutted and adding washers, welded the wires to the usb for me,\"Mohamed Adel\" actually the hinge was his idea in the first place and he was the hidden hero every time i got stuck he solve it like that, \"Amany as well is a master trouble-shooter she is so smart and makes anything work beside that they were so supportive and caring even when I panicked when i started coding they were so nice"
+    },
+    {
+     "t": "p",
+     "html": "for the first time maybe I am more than lucky to be in that group."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "bracket with captive nut: 1st print the nut place was too small we tried to use files to sand it a little and then pushed the nut in and hammered it but it broke so we printed another one but its dimensions was right on fusion but after printing the nut hole was shifted so printing it again was a waste of time and material so we used the drill for the right bolt hole place and put the nut outside(we used it as a bracket and cancelled the nut place) maybe it is not the right way to solve it but it worked."
+    },
+    {
+     "t": "p",
+     "html": "connecting servos: after mounting the servos in fusion,measuring it and printing the legs the opening was still small for the servos as they are entered inclined due to the wire place so we had to sand it to test if it would work and edited the body and re-print it but there was still a problem as they need a bolt smaller than m3 so we had to open the bolt hole more to fit the bolt and then the upper ones the first plan was to connect it from inside but that was way hard so \"Amany\" recommended to connect it from outside and that works."
+    },
+    {
+     "t": "p",
+     "html": "Arduino not uploading: it was cable problem i think, we tried another one and it worked so problem solved"
+    },
+    {
+     "t": "p",
+     "html": "dxf for laser: when i added the taps i made a different sketch on the side and extruded it for 3mm but it created a new body and then combined them together but when exported the taps doesn't show later i found out that when combining the bodies it creates a new body so the solution was to edit the first sketch."
+    },
+    {
+     "t": "p",
+     "html": "power bank: the problem with it was the in and the out of the battery are in the same side and i wanted the in to be easy accessed but if the in usb had a place outside the body the out one would be there too which would be so ugly so the first thought was to make the back side like a door and the powerbank and the usb is the body size but that made the body so long and i wanted to make it as small as possible and i worried about opening the whole side with all that wires inside so \"Adel\" suggested the hinge idea and that was a good one that made me shortten the body and recharging the battery or even removing it was so easy so that worked."
+    },
+    {
+     "t": "p",
+     "html": "the powerbank holder: it is printed upside down so the supports close the bolt hole a little and the small part of the bolt deformed and inclined a little so i used files to open the hole and \"Amany\" used the hot air to warm the pla a little and put it on flat surface and it worked"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would add the head with the Oled and add more movements, moving forwards, backwards and maybe make the head moves instead of looking straight all the time"
+    },
+    {
+     "t": "p",
+     "html": "editing the design a little to make it more balanced maybe larger feet and legs would make that work and maybe adding more weight(washer or something) in the feet would make it more stable on ground."
+    },
+    {
+     "t": "p",
+     "html": "and l would make its body filleted or rounded as it looks so sharp"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Robot.f3z"
+    },
+    {
+     "t": "p",
+     "html": "Robot.ino"
+    },
+    {
+     "t": "p",
+     "html": "laser cut files.rar"
+    },
+    {
+     "t": "p",
+     "html": "3d printed parts.rar"
+    }
+   ]
+  }
+ ]
+}

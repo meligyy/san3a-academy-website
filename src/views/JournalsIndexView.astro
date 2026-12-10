@@ -1,0 +1,225 @@
+---
+// Maker Journals hub (owner, 2026-12): every published final-project journal, newest round first, with search
+// and round / theme filters. Lives in the blog (/blog/journals/); the Maker Diploma page links here.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import { url, lp, num } from '../lib/url.js';
+import { s } from '../i18n/ui.js';
+import { seo } from '../lib/seo.js';
+import { journals, ROUNDS, ROUND_COUNT, THEMES, roundLabel, label } from '../lib/journals.js';
+
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const L = s(lang);
+const ar = lang === 'ar';
+const n = (x) => num(x, lang, true);
+const T = ar
+  ? {
+      title: 'يوميات الميكرز', seo: 'يوميات الميكرز: مشاريع تخرج دبلومة الميكر', eyebrow: 'دبلومة الميكر',
+      desc: `${n(journals.length)} مشروع تخرج من دبلومة الميكر موثّقين بإيد أصحابها: الفكرة والتصميم والإلكترونيات والكود والاختبار لكل مشروع.`,
+      lead: `كل متعلم في دبلومة الميكر بيوثّق مشروعه في «Maker Journal» مفتوح: الفكرة، والتصميم والتصنيع، والإلكترونيات، والكود، والاختبار. هنا ${n(journals.length)} مشروع تخرج من ${n(ROUND_COUNT)} دفعة، بكلام أصحابها.`,
+      projects: 'مشروع تخرج', rounds: 'دفعة', themes: 'مجال', search: 'دوّر باسم الميكر أو المشروع', round: 'الدفعة', allRounds: 'كل الدفعات', theme: 'المجال', allThemes: 'كل المجالات',
+      all: 'كل اليوميات', count: (x) => `${n(x)} ${x >= 3 && x <= 10 ? 'يوميات' : 'يومية'}`, none: 'مفيش يوميات مطابقة. جرّب اسم أو مجال تاني.', more: 'اعرض أكتر', video: 'فيديو',
+      ctaK: 'دبلومة الميكر', ctaT: 'ابني مشروعك وابدأ الـMaker Journal بتاعك', ctaP: 'دبلومة الميكر بتاخدك من الفكرة لنموذج شغّال في ١١ أسبوع، بالتصميم والتصنيع الرقمي والإلكترونيات والبرمجة.', ctaB: 'اعرف عن دبلومة الميكر',
+      untitled: 'مشروع التخرج',
+    }
+  : {
+      title: 'Maker Journals', seo: 'Maker Journals: Maker Diploma final projects', eyebrow: 'Maker Diploma',
+      desc: `${n(journals.length)} Maker Diploma final projects, documented by the makers: the idea, design, electronics, code and testing of each build.`,
+      lead: `Every Maker Diploma learner documents the build in a public Maker Journal: the idea, design and fabrication, electronics, code and testing. Here are ${n(journals.length)} final projects from ${n(ROUND_COUNT)} rounds, in the makers’ own words.`,
+      projects: 'final projects', rounds: 'rounds', themes: 'themes', search: 'Search by maker or project', round: 'Round', allRounds: 'All rounds', theme: 'Theme', allThemes: 'All themes',
+      all: 'All Maker Journals', count: (x) => `${n(x)} ${x === 1 ? 'journal' : 'journals'}`, none: 'No journals match. Try another name or theme.', more: 'Show more', video: 'Video',
+      ctaK: 'Maker Diploma', ctaT: 'Build your own project and start your Maker Journal', ctaP: 'The Maker Diploma takes you from an idea to a working prototype in 11 weeks, with design, digital fabrication, electronics and code.', ctaB: 'About the Maker Diploma',
+      untitled: 'Final project',
+    };
+const q = (j) => `${j.name} ${j.project} ${j.type} ${j.tech} ${j.theme} ${label(j.type, 'ar')} ${label(j.theme, 'ar')}`.toLowerCase();
+const S = seo(Astro.site);
+const pageUrl = S.page(lang, '/blog/journals/');
+const schema = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': pageUrl + '#page', url: pageUrl, name: T.title, inLanguage: lang,
+  isPartOf: { '@type': 'Blog', '@id': S.page(lang, '/blog/') + '#blog' },
+  about: { '@type': 'Course', '@id': S.page(lang, '/programs/maker-diploma/') + '#course' },
+  mainEntity: { '@type': 'ItemList', numberOfItems: journals.length, itemListElement: journals.slice(0, 30).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: S.page(lang, `/blog/journals/${j.slug}/`), name: j.project || j.name })) },
+};
+const cover = journals.find((j) => j.cover)?.cover?.src;
+---
+<Base lang={lang} title={T.seo} description={T.desc} path="/blog/journals/" image={cover} schema={schema}>
+  <section class="jx-top">
+    <div class="container">
+      <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.title }]} />
+      <div class="jx-head">
+        <div class="jx-intro">
+          <span class="eyebrow"><span class="diamond"></span>{T.eyebrow}</span>
+          <h1 class="jx-title">{T.title}</h1>
+          <p class="lead">{T.lead}</p>
+        </div>
+        <ul class="jx-stats">
+          <li><b class="ltr">{n(journals.length)}</b><span>{T.projects}</span></li>
+          <li><b class="ltr">{n(ROUND_COUNT)}</b><span>{T.rounds}</span></li>
+          <li><b class="ltr">{n(THEMES.length)}</b><span>{T.themes}</span></li>
+        </ul>
+      </div>
+      <div class="jx-tools" data-jx-tools>
+        <label class="jx-search">
+          <span class="sr-only">{T.search}</span>
+          <input type="search" placeholder={T.search} data-jx-q autocomplete="off" />
+          <Icon name="search" />
+        </label>
+        <label class="jx-sel">
+          <span class="sr-only">{T.round}</span>
+          <select data-jx-round>
+            <option value="">{T.allRounds}</option>
+            {ROUNDS.map((r) => <option value={r.round}>{roundLabel(r.round, lang)} ({n(r.n)})</option>)}
+          </select>
+        </label>
+        <label class="jx-sel">
+          <span class="sr-only">{T.theme}</span>
+          <select data-jx-theme>
+            <option value="">{T.allThemes}</option>
+            {THEMES.map((t) => <option value={t}>{label(t, lang)}</option>)}
+          </select>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section class="jx-sec" aria-labelledby="jx-all">
+    <div class="container">
+      <div class="jx-bar">
+        <h2 class="jx-label" id="jx-all">{T.all}</h2>
+        <p class="jx-count" data-jx-count aria-live="polite" data-one={ar ? 'يومية' : 'journal'}>{T.count(journals.length)}</p>
+      </div>
+      <ul class="jx-grid" data-jx-grid>
+        {journals.map((j) => (
+          <li data-jx data-round={j.round} data-theme={j.theme} data-q={q(j)}>
+            <a class="jx-card" href={lp(lang, `/blog/journals/${j.slug}/`)}>
+              <span class="jx-img">
+                {j.cover ? <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" /> : <span class="jx-ph" aria-hidden="true"><Icon name="journal" /></span>}
+                {j.videos.length > 0 && <span class="jx-vid"><Icon name="play" />{T.video}</span>}
+              </span>
+              <span class="jx-body">
+                <span class="jx-round">{roundLabel(j.round, lang)}</span>
+                <h3 class="jx-t" lang="en" dir="auto">{j.project || T.untitled}</h3>
+                <span class="jx-by" lang="en" dir="auto">{j.name}</span>
+                {j.theme && <span class="jx-tag">{label(j.theme, lang)}</span>}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="jx-none" data-jx-none hidden>{T.none}</p>
+      <div class="jx-more-row"><button type="button" class="btn btn-outline" data-jx-more hidden>{T.more}</button></div>
+    </div>
+  </section>
+
+  <section class="section section--night jx-cta">
+    <div class="container jx-cta-in">
+      <div>
+        <span class="eyebrow"><span class="diamond"></span>{T.ctaK}</span>
+        <h2 class="h-lg">{T.ctaT}</h2>
+        <p>{T.ctaP}</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/maker-diploma/')}>{T.ctaB} <Icon name="arrow" class="arrow" /></a>
+    </div>
+  </section>
+
+  {/* filters: search, round, theme (kept in the address so a filtered list can be shared); 24 cards at a time */}
+  <script is:inline>
+    (function () {
+      var d = document, grid = d.querySelector('[data-jx-grid]'); if (!grid) return;
+      var items = [].slice.call(grid.querySelectorAll('[data-jx]'));
+      var qIn = d.querySelector('[data-jx-q]'), rSel = d.querySelector('[data-jx-round]'), tSel = d.querySelector('[data-jx-theme]');
+      var more = d.querySelector('[data-jx-more]'), none = d.querySelector('[data-jx-none]'), count = d.querySelector('[data-jx-count]');
+      var STEP = 24, shown = STEP, ar = d.documentElement.lang === 'ar';
+      var num = function (x) { return ar ? String(x).replace(/\d/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[c]; }) : String(x); };
+      var label = function (x) { return ar ? num(x) + ' ' + (x >= 3 && x <= 10 ? 'يوميات' : 'يومية') : num(x) + ' ' + (x === 1 ? 'journal' : 'journals'); };
+      var norm = function (s) { return (s || '').toLowerCase().trim(); };
+      var p = new URLSearchParams(location.search);
+      if (p.get('q')) qIn.value = p.get('q');
+      if (p.get('round')) rSel.value = p.get('round');
+      if (p.get('theme')) tSel.value = p.get('theme');
+      function apply(keep) {
+        var q = norm(qIn.value), r = rSel.value, t = tSel.value, hits = 0;
+        if (!keep) shown = STEP;
+        items.forEach(function (li) {
+          var ok = (!r || li.getAttribute('data-round') === r) && (!t || li.getAttribute('data-theme') === t) && (!q || li.getAttribute('data-q').indexOf(q) > -1);
+          if (ok) hits++;
+          li.hidden = !ok || hits > shown;
+        });
+        none.hidden = hits > 0;
+        more.hidden = hits <= shown;
+        count.textContent = label(hits);
+        var u = new URLSearchParams();
+        if (qIn.value.trim()) u.set('q', qIn.value.trim());
+        if (r) u.set('round', r);
+        if (t) u.set('theme', t);
+        var next = location.pathname + (u.toString() ? '?' + u : '') + location.hash;
+        try { if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next); } catch (e) {}
+      }
+      qIn.addEventListener('input', function () { apply(false); });
+      rSel.addEventListener('change', function () { apply(false); });
+      tSel.addEventListener('change', function () { apply(false); });
+      more.addEventListener('click', function () {
+        var first = items.filter(function (li) { return li.hidden; })[0];
+        shown += STEP; apply(true);
+        var link = first && !first.hidden && first.querySelector('a'); if (link) link.focus({ preventScroll: false });
+      });
+      apply(false);
+    })();
+  </script>
+</Base>
+
+<style>
+  .jx-top { padding-block: clamp(20px, 3vw, 40px) clamp(20px, 2.6vw, 32px); border-bottom: 1px solid var(--line-2); background: #fff; }
+  .jx-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px clamp(24px, 4vw, 64px); align-items: end; margin-top: 10px; }
+  .jx-title { margin: 6px 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2.2rem, 4.2vw, 3.4rem); line-height: 1.05; text-transform: uppercase; color: var(--ink); }
+  :global(html[lang="ar"]) .jx-title { text-transform: none; }
+  .jx-intro .lead { max-width: 62ch; margin: 0; }
+  .jx-stats { list-style: none; display: flex; gap: clamp(18px, 3vw, 40px); margin: 0; padding: 0; }
+  .jx-stats b { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1; color: var(--red); }
+  .jx-stats span { display: block; margin-top: 6px; font-size: .9rem; color: var(--ink-3); }
+  .jx-tools { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: clamp(18px, 2.4vw, 28px); }
+  .jx-search { position: relative; flex: 1 1 280px; max-width: 420px; }
+  .jx-search input, .jx-sel select { width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: #fff; font: inherit; font-size: .98rem; color: var(--ink); }
+  .jx-search input { padding: 0 44px 0 14px; }
+  :global(html[dir="rtl"]) .jx-search input { padding: 0 14px 0 44px; }
+  .jx-search :global(svg) { position: absolute; top: 50%; inset-inline-end: 14px; translate: 0 -50%; width: 20px; height: 20px; color: var(--red); pointer-events: none; }
+  .jx-sel { flex: 0 1 220px; }
+  :global(.no-js) .jx-tools { display: none; } /* without JavaScript every journal is listed */
+  .jx-sel select { padding: 0 12px; cursor: pointer; }
+  .jx-search input:focus, .jx-sel select:focus { outline: 3px solid var(--red); outline-offset: 1px; border-color: var(--red); }
+  .jx-sec { padding-block: clamp(28px, 4vw, 56px); background: var(--paper-alt); }
+  .jx-bar { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  .jx-label { margin: 0; font-family: var(--f-body); font-size: .86rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  :global(html[lang="ar"]) .jx-label { letter-spacing: 0; font-size: 1rem; }
+  .jx-count { margin: 0; font-size: .92rem; color: var(--ink-3); }
+  .jx-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 24px); }
+  .jx-grid li[hidden] { display: none; }
+  .jx-card { height: 100%; display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-sm); overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36,13,24,.08), 0 8px 24px -12px rgba(36,13,24,.18); transition: box-shadow .25s, transform .25s var(--ease); }
+  .jx-card:hover { box-shadow: 0 2px 4px rgba(36,13,24,.08), 0 18px 40px -14px rgba(36,13,24,.28); transform: translateY(-3px); }
+  .jx-card:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+  .jx-img { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--paper-alt); }
+  .jx-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .jx-ph { display: grid; place-items: center; width: 100%; height: 100%; color: var(--ink-3); }
+  .jx-ph :global(svg) { width: 40px; height: 40px; }
+  .jx-vid { position: absolute; inset-inline-start: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 6px; border-radius: 999px; background: rgba(36,13,24,.82); color: #fff; font-size: .78rem; font-weight: 700; }
+  .jx-vid :global(svg) { width: 18px; height: 18px; }
+  .jx-body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 18px; }
+  .jx-round { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+  :global(html[lang="ar"]) .jx-round { letter-spacing: 0; font-size: .84rem; }
+  .jx-t { margin: 0; font-family: var(--f-sub); font-weight: 700; font-size: 1.06rem; line-height: 1.3; color: var(--ink); }
+  .jx-card:hover .jx-t { color: var(--red); }
+  .jx-by { font-size: .92rem; color: var(--ink-2); }
+  .jx-tag { align-self: flex-start; margin-top: 4px; padding: 3px 10px; border-radius: 999px; background: var(--paper-alt); font-size: .78rem; font-weight: 600; color: var(--ink-2); }
+  .jx-none { margin: 24px 0 0; color: var(--ink-2); }
+  .jx-more-row { display: flex; justify-content: center; margin-top: clamp(22px, 3vw, 34px); }
+  .jx-more-row .btn[hidden] { display: none; }
+  .jx-cta-in { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; flex-wrap: wrap; }
+  .jx-cta-in h2 { margin: 6px 0 8px; color: #fff; }
+  .jx-cta-in p { margin: 0; max-width: 60ch; color: var(--on-dark-2); }
+  @media (max-width: 1080px) { .jx-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 860px) { .jx-head { grid-template-columns: minmax(0, 1fr); } .jx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .jx-grid { gap: 12px; } .jx-body { padding: 12px 12px 14px; } .jx-t { font-size: .98rem; } .jx-tag { display: none; } .jx-sel { flex: 1 1 140px; } }
+  @media (prefers-reduced-motion: reduce) { .jx-card { transition: none; } .jx-card:hover { transform: none; } }
+</style>

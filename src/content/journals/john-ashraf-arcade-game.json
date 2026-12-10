@@ -1,0 +1,1026 @@
+{
+ "slug": "john-ashraf-arcade-game",
+ "name": "John Ashraf",
+ "project": "Arcade Game",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-john-ashraf/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-john-ashraf",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/john-ashraf-arcade-game/cover.jpg",
+  "w": 1000,
+  "h": 649
+ },
+ "videos": [
+  {
+   "yt": "zuO79Y35Lms"
+  }
+ ],
+ "words": 3287,
+ "thin": false,
+ "excerpt": "At first, my idea was to make a 1 vs 1 game where two players could compete. But since I did not have enough parts, I changed it into a 1 player pinball-style game.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "At first, my idea was to make a 1 vs 1 game where two players could compete. But since I did not have enough parts, I changed it into a 1 player pinball-style game."
+    },
+    {
+     "t": "p",
+     "html": "I liked this new idea because it is fun and interactive, and it still shows how the electronics and design work together. I was inspired by pinball machines and arcade games, where the goal is to score points and stop the ball from falling."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "For the CAD part of the project, I designed the moving player mechanism made of the gear, rack, and 3D-printed bearing holder. The design made sure the stepper motor’s rotation turned into smooth linear movement, and that the rack stayed in place without slipping."
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 to model the gear, rack, and holder, and Rack Gear Generator by Niklas Pöllönen to create the rack profile. A 3D printer was used to make the parts, with the 688ZZ bearing STL from GrabCAD as a reference. The parts were fastened with M3 screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "The process included sketching the rack-and-pinion layout, modeling the gear to fit the stepper motor speed, generating and adjusting the rack, and creating the bearing holder inspired by Silkplast tape rolls. After printing and testing, the mechanism was refined and then combined with the electronics: the solenoid to shoot the ball, IR sensors to detect goals and losses, and an LCD to show the score and game status."
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/01.webp",
+     "w": 369,
+     "h": 94
+    },
+    {
+     "t": "p",
+     "html": "Autodesk Fusion"
+    },
+    {
+     "t": "p",
+     "html": "We had a quota of plywood sheets 3mm which I designed the chassis and components of in Autodesk fusion. We also had PLA filament which the complex objects were made of."
+    },
+    {
+     "t": "p",
+     "html": "Orange PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "Plywood sheets"
+    },
+    {
+     "t": "p",
+     "html": "M3 screw &amp; nut"
+    },
+    {
+     "t": "p",
+     "html": "I used autodesk fusion 360 to design the whole project. it’s made of 3 main parts:"
+    },
+    {
+     "t": "li",
+     "html": "the moving player that shoots the ball,"
+    },
+    {
+     "t": "li",
+     "html": "the playground where the ball rolls and goals are placed"
+    },
+    {
+     "t": "li",
+     "html": "and the controller with joystick and button."
+    },
+    {
+     "t": "p",
+     "html": "the playground has a built-in tunnel so the ball always comes back to the player. the moving player uses a rack and pinion mechanism that pushes the solenoid to shoot the ball. i used gears and 3d printed parts to fix the rack in place and make it stable."
+    },
+    {
+     "t": "p",
+     "html": "First let's get the useless stuff out of the way:\nscreenshots of all sketches in fully defined (expect one cuz fusion magic)"
+    },
+    {
+     "t": "p",
+     "html": "Magic line can't do anything about 🦦"
+    },
+    {
+     "t": "p",
+     "html": "This project has been tinkered with alot so not a single sketch holds any important info\nlike for example this simple piece is made out of 4 sketches\nnone of them will hold any descent info on its own\nso will only include components pictures"
+    },
+    {
+     "t": "p",
+     "html": "THEE MAGIC LINE"
+    },
+    {
+     "t": "li",
+     "html": "The Moving Player That Shoots the Ball"
+    },
+    {
+     "t": "p",
+     "html": "This part is the main player mechanism. It uses a rack and pinion design, where the stepper motor’s rotation is changed into linear movement. This allows the player piece to slide left and right."
+    },
+    {
+     "t": "p",
+     "html": "To keep the rack steady, I designed and 3D-printed support parts that hold it in place and stop it from slipping off while the game is being played."
+    },
+    {
+     "t": "p",
+     "html": "The Moving Player That Shoots the Ball"
+    },
+    {
+     "t": "p",
+     "html": "This system was made of two main parts: the gear &amp; rack, and the 3D-printed bearing holder. Together, they allow the stepper motor to move the player left and right."
+    },
+    {
+     "t": "p",
+     "html": "1- Gear &amp; Rack Design"
+    },
+    {
+     "t": "p",
+     "html": "The gear is fixed to the stepper motor shaft. When the motor turns, the gear teeth push against the rack to create smooth linear motion."
+    },
+    {
+     "t": "p",
+     "html": "The rack is a straight bar with teeth that match the gear. As the gear rotates, the rack slides left or right. This converts the motor’s rotation into the player’s movement."
+    },
+    {
+     "t": "p",
+     "html": "2- 3D-Printed Bearing Holder"
+    },
+    {
+     "t": "p",
+     "html": "To keep the rack in place, I designed and printed bearing holders. These holders guide the rack and stop it from slipping or lifting during play, making the movement stable and reliable."
+    },
+    {
+     "t": "p",
+     "html": "Gear and Rack Design"
+    },
+    {
+     "t": "p",
+     "html": "To make the gear, I asked ChatGPT to help calculate the dimensions. I gave the motor speed (around 14 RPM, very slow) and explained that I needed a larger gear, at least 50 mm in diameter, to move the player left and right faster. Using those numbers, I was able to design a gear that fit my needs."
+    },
+    {
+     "t": "p",
+     "html": "For the rack, I followed the same process. I used an external tool called <a href=\"https://apps.autodesk.com/FUSION/en/Detail/Index?id=5830349459343127086&amp;appLang=en&amp;os=Win64&amp;autostart=true\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rack Gear Generator Niklas Pöllönen</a> to create the rack profile that matches the gear. This let me generate a rack with the right teeth spacing so it would mesh smoothly with the gear.\nThese images are from failed attempts, I went back for a 3mm gear thickness and 50 teeth gear later"
+    },
+    {
+     "t": "p",
+     "html": "To finish the rack I added wings to the left and right that were at least as long as the rack itself\nalso added teeth to the top to fix the solenoid to it later"
+    },
+    {
+     "t": "p",
+     "html": "all of this to do this"
+    },
+    {
+     "t": "p",
+     "html": "3D-Printed Bearing Holder"
+    },
+    {
+     "t": "p",
+     "html": "To design the bearing holder, I first downloaded an STL model of the bearing I was using, the 688ZZ Bearing by Leon Yip from GrabCAD. This gave me the exact size to model around."
+    },
+    {
+     "t": "p",
+     "html": "For inspiration, I looked at Silkplast medical tape rolls. They are made from three pieces: the roll in the center and two side parts that press in and hold it together. They stay in place with small tabs that grip the inside cylinder."
+    },
+    {
+     "t": "p",
+     "html": "I adapted this idea for my design. The bearing holder has three main parts:"
+    },
+    {
+     "t": "p",
+     "html": "A center section for the bearing."
+    },
+    {
+     "t": "p",
+     "html": "Two side supports to keep it pressed in place."
+    },
+    {
+     "t": "p",
+     "html": "Hollow sections where screws and nuts go through, so the whole mechanism can be tightened securely from both sides."
+    },
+    {
+     "t": "p",
+     "html": "This design kept the rack stable and prevented it from slipping while still being easy to assemble."
+    },
+    {
+     "t": "p",
+     "html": "Now the rest of the shapes"
+    },
+    {
+     "t": "p",
+     "html": "Inner wall:"
+    },
+    {
+     "t": "p",
+     "html": "Inner wall was made to put the stepper motor on it, it has 2 t-slots in the bottom to connect it to the floor of the design, as well as finger tabs and t-slots to connect it to the front of the design"
+    },
+    {
+     "t": "p",
+     "html": "front plate:\nthe front of the project, it has 2 slots at the top as well as 3 rectangular cuts at an inclination to hold the \"failure ball road\" in place\nit has 2 holes to retrieve the ball as well as an lcd screen"
+    },
+    {
+     "t": "p",
+     "html": "failure ball road:\nwhen the player fails to hit the ball, it falls down this path and exits from the front"
+    },
+    {
+     "t": "p",
+     "html": "bot plates are made to connect the bearing connectors and hold the shape together from the sides"
+    },
+    {
+     "t": "p",
+     "html": "small connection piece to hold the top plate with fail inclination piece"
+    },
+    {
+     "t": "h",
+     "text": "Files"
+    },
+    {
+     "t": "p",
+     "html": ".f3d files"
+    },
+    {
+     "t": "p",
+     "html": "2- the playground where the ball rolls and goals are placed:"
+    },
+    {
+     "t": "p",
+     "html": "Playground top plate:\nhas 3 holes which the ball will drop into them to score goals. held from behind and the sides by t-slots"
+    },
+    {
+     "t": "p",
+     "html": "Left Playground plate:\nhas holes to expose power switches and arduino usb port for programming\nheld from the top with t-slots and bottom with finger tabs"
+    },
+    {
+     "t": "p",
+     "html": "Tunnel to guide the ball\nmade out of 3 pieces and held to the top plate using t-slots\nthis part was specially hard as the t-slots are rotated in y-axis then in x-axis\nto have a down hill approach to return the ball to the user"
+    },
+    {
+     "t": "p",
+     "html": "3- Last piece is the joystick box:\nA simple box made of finger joints with holes for a joystick and a push bottom"
+    },
+    {
+     "t": "p",
+     "html": "After completing the CAD design in Fusion 360, I moved to fabrication to turn the 3D model into real parts using digital tools and basic materials."
+    },
+    {
+     "t": "p",
+     "html": "Softwares used:"
+    },
+    {
+     "t": "p",
+     "html": "- Autodesk Fusion: For CAD modeling of the gear, rack, and holder."
+    },
+    {
+     "t": "p",
+     "html": "- Ultimaker Cura: For slicing 3D printing files."
+    },
+    {
+     "t": "p",
+     "html": "- <a href=\"http://deepnest.io\" rel=\"nofollow ugc noopener\" target=\"_blank\">Deepnest.io</a> to arrange .dxf files for laser cutting for max efficiency"
+    },
+    {
+     "t": "p",
+     "html": "- LightBurn to communicate with the machine"
+    },
+    {
+     "t": "p",
+     "html": "Autodesk Fusion"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://ultimaker.com/software/ultimaker-cura/#downloads\" rel=\"nofollow ugc noopener\" target=\"_blank\">UltiMaker Cura</a>"
+    },
+    {
+     "t": "p",
+     "html": "Machines and tools used:"
+    },
+    {
+     "t": "p",
+     "html": "- Ender 3 Pro 3D printer: For printing the mechanical parts."
+    },
+    {
+     "t": "p",
+     "html": "- El Malky ML64 Laser Cutter: For cutting plywood panels for the base and supports."
+    },
+    {
+     "t": "p",
+     "html": "- Hand tools: Hammer, screwdriver, and pliers for assembly."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.creality.com/products/ender-3-pro-3d-printer\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ender 3 Pro 3D Printer</a>"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML64 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "Materials used:"
+    },
+    {
+     "t": "p",
+     "html": "- Plywood sheets: Base and support structure."
+    },
+    {
+     "t": "p",
+     "html": "- PLA filament: 3D-printed gear, rack, and holder."
+    },
+    {
+     "t": "p",
+     "html": "- Nails and M3 screws: To fasten wood and printed parts."
+    },
+    {
+     "t": "p",
+     "html": "- Arduino components: Stepper motor, solenoid, IR sensors, LCD, LEDs, buzzer, buttons."
+    },
+    {
+     "t": "p",
+     "html": "Orange PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "Plywood sheets"
+    },
+    {
+     "t": "p",
+     "html": "M3 screw &amp; nut"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication steps:"
+    },
+    {
+     "t": "p",
+     "html": "1. Exported CAD files and sliced parts in Cura."
+    },
+    {
+     "t": "p",
+     "html": "2. 3D printed the gear, rack, and holder in PLA."
+    },
+    {
+     "t": "p",
+     "html": "3. Laser cut plywood base and supports."
+    },
+    {
+     "t": "p",
+     "html": "4. Assembled wood with nails and attached printed parts with screws."
+    },
+    {
+     "t": "p",
+     "html": "5. Mounted electronics into the structure."
+    },
+    {
+     "t": "p",
+     "html": "6. Integrated mechanics with electronics to finish the prototype."
+    },
+    {
+     "t": "p",
+     "html": "Final 3d printed pieces"
+    },
+    {
+     "t": "p",
+     "html": "first prototype was slim and got broken up easily"
+    },
+    {
+     "t": "p",
+     "html": "Second version was made bulkier to withstand the movement also added wings so I could fix it to the chassis with screws"
+    },
+    {
+     "t": "p",
+     "html": "old vs new"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"http://deepnest.io\" rel=\"nofollow ugc noopener\" target=\"_blank\">Deepnest.io</a> was used to order .dxf files to use least amount of wood"
+    },
+    {
+     "t": "p",
+     "html": "now the whole project fits inside 2 50x30cm sheets of plywood"
+    },
+    {
+     "t": "p",
+     "html": "importing files into lightburn and picking 70% for power and 10% for speed."
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/02.webp",
+     "w": 800,
+     "h": 360
+    },
+    {
+     "t": "p",
+     "html": "All of the project files organized in one link"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software used:\nArduino IDE to test components\nFritzing to make diagrams"
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "JF-0826B"
+    },
+    {
+     "t": "p",
+     "html": "IR-Module"
+    },
+    {
+     "t": "p",
+     "html": "Relay-Module"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer 5v"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "HW-504"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "12v DC adapter"
+    },
+    {
+     "t": "p",
+     "html": "Female Power Connector"
+    },
+    {
+     "t": "p",
+     "html": "LCD Screen (I2C 16x2)"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "1N-4007 Diode"
+    },
+    {
+     "t": "p",
+     "html": "L7805CV (Step Down)"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Power Switch"
+    },
+    {
+     "t": "p",
+     "html": "M/M F/M Wires"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
+     "t": "p",
+     "html": "28BYJ-48 + ULN2003 Driver"
+    },
+    {
+     "t": "p",
+     "html": "Wiring Details:"
+    },
+    {
+     "t": "p",
+     "html": "1. Stepper Motor (28BYJ-48 + ULN2003 Driver):"
+    },
+    {
+     "t": "li",
+     "html": "IN1 → Digital Pin 8 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "IN2 → Digital Pin 10 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "IN3 → Digital Pin 9 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "IN4 → Digital Pin 11 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "VCC (Driver board) → +5V rail on breadboard"
+    },
+    {
+     "t": "li",
+     "html": "GND (Driver board) → GND rail on breadboard"
+    },
+    {
+     "t": "p",
+     "html": "2. Solenoid (via 12V Relay Module):"
+    },
+    {
+     "t": "li",
+     "html": "Relay IN → Digital Pin 12 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Relay VCC → +5V rail on breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Relay GND → GND rail on breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Relay COM → +12V from adapter"
+    },
+    {
+     "t": "li",
+     "html": "Relay NO → Solenoid +ve terminal"
+    },
+    {
+     "t": "li",
+     "html": "Solenoid -ve terminal → GND (12V power supply)"
+    },
+    {
+     "t": "p",
+     "html": "3. IR Sensors (x2):"
+    },
+    {
+     "t": "li",
+     "html": "VCC → +5V rail (from regulator)"
+    },
+    {
+     "t": "li",
+     "html": "GND → GND rail"
+    },
+    {
+     "t": "li",
+     "html": "OUT (Goal sensor) → Digital Pin 3 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "OUT (Fail sensor) → Digital Pin 4 Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "4. Joystick (X-axis only):"
+    },
+    {
+     "t": "li",
+     "html": "VRx → Analog Pin A1 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "VCC → +5V rail (from regulator)"
+    },
+    {
+     "t": "li",
+     "html": "GND → GND rail"
+    },
+    {
+     "t": "p",
+     "html": "5. LCD Screen (I2C 16x2):"
+    },
+    {
+     "t": "li",
+     "html": "SDA → A4 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "SCL → A5 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "VCC → +5V rail (from regulator)"
+    },
+    {
+     "t": "li",
+     "html": "GND → GND rail"
+    },
+    {
+     "t": "p",
+     "html": "6. LEDs (x3 for movement + status):"
+    },
+    {
+     "t": "li",
+     "html": "Left LED → Digital Pin 6 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Right LED → Digital Pin 5 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Center LED → Digital Pin 1 Arduino Uno (⚠ TX pin)"
+    },
+    {
+     "t": "li",
+     "html": "All LED cathodes → GND rail"
+    },
+    {
+     "t": "p",
+     "html": "7. Buzzer:"
+    },
+    {
+     "t": "li",
+     "html": "Positive → Digital Pin 13 Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Negative → GND rail"
+    },
+    {
+     "t": "p",
+     "html": "8. Voltage Regulator (L7805CV):"
+    },
+    {
+     "t": "li",
+     "html": "IN → +12V from adapter"
+    },
+    {
+     "t": "li",
+     "html": "GND → Common GND (shared with Arduino, sensors, and relay)"
+    },
+    {
+     "t": "li",
+     "html": "OUT → +5V rail (used by Arduino Uno, stepper driver, LCD, IR sensors, LEDs, joystick, buzzer, and relay)"
+    },
+    {
+     "t": "p",
+     "html": "Inputs &amp; Outputs Components"
+    },
+    {
+     "t": "li",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "Joystick (A1): Controls stepper motor direction (left/right)."
+    },
+    {
+     "t": "li",
+     "html": "Button (Pin 12 via relay input): Triggers solenoid to shoot."
+    },
+    {
+     "t": "li",
+     "html": "R Sensor (Pin 3): Detects a goal scored."
+    },
+    {
+     "t": "li",
+     "html": "IR Sensor (Pin 4): Detects ball falling → game over."
+    },
+    {
+     "t": "li",
+     "html": "Output Components:"
+    },
+    {
+     "t": "li",
+     "html": "Stepper Motor (Pins 8,9,10,11 via ULN2003): Moves rack-and-pinion slider."
+    },
+    {
+     "t": "li",
+     "html": "Solenoid (via relay on Pin 12 + flyback diode): Safely launches the ball."
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen (I2C on A4, A5): Displays score and game state."
+    },
+    {
+     "t": "li",
+     "html": "LEDs (Pins 5,6,1): Show movement and solenoid activity."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer (Pin 13): Gives sound alerts for goals and failures."
+    },
+    {
+     "t": "p",
+     "html": "Testing motor and joystick"
+    },
+    {
+     "t": "li",
+     "html": "Adapter: 12V 2A DC adapter (main power supply)."
+    },
+    {
+     "t": "li",
+     "html": "Voltage Regulator (L7805CV): Steps 12V down to 5V for the Arduino Uno and all 5V components (IR sensors, LCD, LEDs, buzzer, relay input)."
+    },
+    {
+     "t": "li",
+     "html": "Direct 12V Line: Powers the solenoid through the relay."
+    },
+    {
+     "t": "p",
+     "html": "Reason for Selection:\nThe 12V adapter was chosen because it can provide enough current for the solenoid while still being compatible with the L7805CV regulator, which supplies stable 5V for the control electronics."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software use:\nArduino IDE for coding\nChatGPT: turn the code lines into HTML code for journal"
+    },
+    {
+     "t": "p",
+     "html": "Prompt to make html code:\nmake this test code into HTML Don't change anything in it, make it dark themed and highlight important info like Arduino IDE would\nmake sure the unique syntax have certain colors like Arduino IDE\n{code goes here}"
+    },
+    {
+     "t": "p",
+     "html": "The code is constructed from functions to make it easier to understand"
+    },
+    {
+     "t": "p",
+     "html": "First 20 lines are the all the necessary libraries and defines what each pin on the Arduino is connected to."
+    },
+    {
+     "t": "p",
+     "html": "For setup() and loop() everything is made out of functions with comments so following them is easier"
+    },
+    {
+     "t": "p",
+     "html": "First 3 functions help initialize everything and setup important variables\nnecessary Buttons are setup as INPUT_PULLUP to avoid noise and false postives\nLCD displays \"Game Started\" and the game starts"
+    },
+    {
+     "t": "p",
+     "html": "handleJoystick():\nthis function is responsible for taking input from the joystick and mapping it to a speed variable so the motor could use it and move from left to right\nwhile testing i found extra issues with the dead zone, so I added and if condition (line 101) that ignores any input less than 400 (positive or negative)\nAfter the motor gets the order to move, another function checks which direction its moving in and turns on the corresponding LED to indicate movement"
+    },
+    {
+     "t": "p",
+     "html": "Next function to cover is handleSolenoidButton()\nIts a simple function that checks if the solenoid button is pushed and turns on the solenoid through sending power into the relay\nthe solenoid stays ON as long as the button is pressed in"
+    },
+    {
+     "t": "p",
+     "html": "after than we check our IR sensors for input\nif the goal sensor sends a message we go to scoreGoal() function\nsame with gameFailed\nif neither then we continue"
+    },
+    {
+     "t": "p",
+     "html": "ScoreGoal function increases the score by 20 and also displays the new score and a message on the screen\nwhile also calling another function to make led lights blink and buzzer to turn on"
+    },
+    {
+     "t": "p",
+     "html": "gameFailed also does the samething but also sets isGameOver to true\nwhich will cause the loop to break due to this condition in the start of every loop"
+    },
+    {
+     "t": "p",
+     "html": "After the game fail screen shows\nwe show the player there score and wait for them to press the solenoid button to start a new game\nIf he presses the button the score is set to 0 and the isGameOver back to false and the screen displays everything like a fresh game again"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To start off we going to be building up to get same result as in this video\nthe player being able to move left and right"
+    },
+    {
+     "t": "p",
+     "html": "Starting with the rack:\nI grabbed the 3d printed pieces and put the bearing gears in them, they are held together by the tightness of the part as well as being free to rotate in there place"
+    },
+    {
+     "t": "p",
+     "html": "following these steps we finish puting in the stepper and screwing it into the base\nAfter that grab the front plate and insert these components into it\nand we almost done\nnow we need to put these 2 parts together and that's it"
+    },
+    {
+     "t": "p",
+     "html": "Now put the rack we made before into this new part\nand for testing try to move it around and see if it feels smooth"
+    },
+    {
+     "t": "p",
+     "html": "Next up we trying to make the playground\nit should look something like this"
+    },
+    {
+     "t": "p",
+     "html": "Its a simple box with t-slots at the top and finger tabs at the bottom\nthe important part is the tunnel that returns the ball\nits held to the top using t-slots and it goes in at an angle"
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/04.webp",
+     "w": 800,
+     "h": 360
+    },
+    {
+     "t": "p",
+     "html": "now for the electronics\nThe playground floor got holes to screw in parts like arduino uno, relay module and motor driver"
+    },
+    {
+     "t": "p",
+     "html": "the breadbord could be held inplace using double tape"
+    },
+    {
+     "t": "p",
+     "html": "working on main power components\nput the power jack and the ON/OFF button to the side, I couldn't solder on most of these so I sued crocodile wires to hook components together\nAlso using tape to write what each wire makes things easier to track"
+    },
+    {
+     "t": "p",
+     "html": "double check everything before closing the box as debugging is really difficulty in this tight space"
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/05.webp",
+     "w": 800,
+     "h": 360
+    },
+    {
+     "t": "p",
+     "html": "aaaaand its done"
+    },
+    {
+     "t": "p",
+     "html": "All of the project files organized in one link"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This project was a really nice journey. I faced many problems, but each one taught me something new and helped me improve. I also made good friends during the process and had fun working and learning together. In the end, I’m happy with what I built and proud of the things I learned along the way."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. Choosing the Right Mechanism"
+    },
+    {
+     "t": "p",
+     "html": "One of the first challenges was deciding what mechanical system to use for moving the player. After thinking about options and discussing with my instructor, we considered:"
+    },
+    {
+     "t": "li",
+     "html": "Rack and pinion"
+    },
+    {
+     "t": "li",
+     "html": "Screw-and-nut system"
+    },
+    {
+     "t": "li",
+     "html": "Scotch yoke mechanism"
+    },
+    {
+     "t": "p",
+     "html": "In the end, we settled on a rack-and-pinion system because it was simple, reliable, and easier to fabricate with the parts available."
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/06.webp",
+     "w": 403,
+     "h": 415
+    },
+    {
+     "t": "p",
+     "html": "Rack and pinion"
+    },
+    {
+     "t": "p",
+     "html": "Screw-and-nut system"
+    },
+    {
+     "t": "p",
+     "html": "Scotch yoke mechanism"
+    },
+    {
+     "t": "p",
+     "html": "2. Very Slow Stepper Motor"
+    },
+    {
+     "t": "p",
+     "html": "Another big issue was the stepper motor I had — it was extremely slow (around 14–20 RPM). To make the slider move faster, I needed a large gear to compensate. With ChatGPT’s help, I calculated the values and tested different sizes. Eventually, I went with a 50 mm diameter gear. Going bigger would have made the system lose too much torque."
+    },
+    {
+     "t": "p",
+     "html": "To increase the speed I used AccelStepper.h library as well as followed the tips in this video."
+    },
+    {
+     "t": "video",
+     "yt": "zuO79Y35Lms"
+    },
+    {
+     "t": "p",
+     "html": "3. Gear-to-Motor Shaft Connection"
+    },
+    {
+     "t": "p",
+     "html": "Getting the gear to fit on the motor shaft was tricky. At first it was either too loose (slipping) or too tight (risk of damage). I didn’t want to glue it permanently. After several tests and adjustments to the hole diameter, I got the perfect fit — tight enough to stay in place, but still removable."
+    },
+    {
+     "t": "p",
+     "html": "4. Torque and Rack Friction"
+    },
+    {
+     "t": "p",
+     "html": "Sometimes the stepper motor struggled to push the rack, either due to torque limitations or because the teeth were sticking. To fix this, I experimented with lubrication and surprisingly found that normal bar soap worked very well to reduce friction between the rack and gear teeth. This made the system smoother and more reliable."
+    },
+    {
+     "t": "p",
+     "html": "5. Keeping the Rack in Place"
+    },
+    {
+     "t": "p",
+     "html": "Another issue was the rack slipping out of alignment. My solution was to use a bearing-based holder, which I 3D printed. The bearing keeps the rack pressed in place while still allowing smooth movement. I explained this design earlier in the fabrication section.\nAs well as putting 2 3mm gears on top of each other to make a 6mm width gear."
+    },
+    {
+     "t": "p",
+     "html": "6. IR Sensor False Triggers"
+    },
+    {
+     "t": "p",
+     "html": "The IR sensors were unreliable at first — they either gave false positives or failed to detect the ball. After experimenting, I found that aiming the white LED directly at the target object and slightly bending the black receiver LED away improved performance. This adjustment made the IR modules much more accurate, only sending a HIGH signal when an object was really detected."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To be honest and also put it in the nicest way possible, I would probably start fresh and do a proper project instead of this version. A lot of last-minute changes made the idea feel a bit weak compared to what I wanted. If I could go back, I’d stick with my original plan of making it a 1v1 game, which I think would have been much more fun and engaging."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "All of the project files organized in one link"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch atjohn.ashraf.g@gmail.comno other social media currently 🙆"
+    }
+   ]
+  }
+ ]
+}

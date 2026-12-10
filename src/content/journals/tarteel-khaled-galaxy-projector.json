@@ -1,0 +1,406 @@
+{
+ "slug": "tarteel-khaled-galaxy-projector",
+ "name": "Tarteel Khaled",
+ "project": "Galaxy Projector",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Lighting & Decor",
+ "type": "Lamp & Light",
+ "tech": "LED & Display",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-tarteelkhaled/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/tarteel-khaled-galaxy-projector/cover.jpg",
+  "w": 996,
+  "h": 1123
+ },
+ "videos": [],
+ "words": 1046,
+ "thin": false,
+ "excerpt": "My idea of the final project is basically a projector that serves as a lantern and is interactive to the audience moving around it, reacting with different colors. I have always wanted to create an…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My idea of the final project is basically a projector that serves as a lantern and is interactive to the audience moving around it, reacting with different colors. I have always wanted to create an artistic projector that can be used in projection mapping projects, projecting the projector on 3d works. Although it is more like a lantern, I was happy to experiment and try to create a project that is similar to it. I was inspired by similar projects that I saw online, that act like a mini DIY projector."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fusion 360 :"
+    },
+    {
+     "t": "li",
+     "html": "I started deconstructing the piece on a paper and breaking it into 2d faces using the cardboard prototype I created."
+    },
+    {
+     "t": "p",
+     "html": "Pentagon Face &amp; Connector Joint:"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing the pentagon face as a sketch with tabs to be linked to a connector to bring them together as a joint."
+    },
+    {
+     "t": "li",
+     "html": "I then started drawing the connector piece, the most important point about the piece was the angle. Amany and Ibrahim advised me to experiment with different ones and try to see if it'll work"
+    },
+    {
+     "t": "p",
+     "html": "LED Strip Stand:"
+    },
+    {
+     "t": "li",
+     "html": "I then moved on to the stand that has the led strip pasted on it. It was very simple to break it down to 4 pieces."
+    },
+    {
+     "t": "li",
+     "html": "The front and the back were similar faces, and the right and left were a couple of replicas as well. The 2 groups basically had opposite tab openings to make them stick together."
+    },
+    {
+     "t": "p",
+     "html": "Component Box:"
+    },
+    {
+     "t": "li",
+     "html": "I first started with the bottom part, planned the tabs and open screw parts, and did the same with the top part, opening a part for the LED Strip to be inserted out of it."
+    },
+    {
+     "t": "li",
+     "html": "Then I did the front part which has the LCD, Ultrasonic, ldr, potentiometer, and on/off switch."
+    },
+    {
+     "t": "li",
+     "html": "I did the left side, which has the arduino 9 v voltage space."
+    },
+    {
+     "t": "li",
+     "html": "I then did the right side, which has the 12 v voltage jack."
+    },
+    {
+     "t": "li",
+     "html": "Lastly, I did the empty back side."
+    },
+    {
+     "t": "p",
+     "html": "Then I did the assembly of the components box to make sure everything fits and inserted the components."
+    },
+    {
+     "t": "img",
+     "src": "/journals/tarteel-khaled-galaxy-projector/01.webp",
+     "w": 512,
+     "h": 556
+    },
+    {
+     "t": "li",
+     "html": "I downloaded the dxf files from fusion360."
+    },
+    {
+     "t": "li",
+     "html": "I started importing them on the laserworks and nested them together."
+    },
+    {
+     "t": "li",
+     "html": "I edited the parameters on the PC ( speed on 10 and power on 75 )"
+    },
+    {
+     "t": "li",
+     "html": "I then exported the sheets as rld files."
+    },
+    {
+     "t": "li",
+     "html": "On the MT3050D CO2 I pressed download and choose the file and clicked run after checking the origin, and the track frame."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "My electronic circuit is simply: when the projector is surrounded by light, it has white-colored light, basically \" Starry Mode\" and this is written on the lcd. Also, the light intensity can be adjusted by the potentiometer. However, when there is no surrounding light, it turns on \"Aurora Mode\" and this is also displayed on the lcd, and the shades of the multi-colors are controlled by the proximity of the user to the projector."
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "LDR : to sens the intensity of the light"
+    },
+    {
+     "t": "li",
+     "html": "Potentiometer: to control the brightness of the LED Strip"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic : to sens the proximity of the user to the projector"
+    },
+    {
+     "t": "li",
+     "html": "On/Off Switch : to cut the circuit."
+    },
+    {
+     "t": "p",
+     "html": "Action Components:"
+    },
+    {
+     "t": "li",
+     "html": "LED strip : the main lighting unit."
+    },
+    {
+     "t": "li",
+     "html": "LCD : for the mode to be written on."
+    },
+    {
+     "t": "p",
+     "html": "Others:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino : the main brain"
+    },
+    {
+     "t": "li",
+     "html": "L298 Module (H-bridge) : to be used as a secondary voltage regulator."
+    },
+    {
+     "t": "li",
+     "html": "Regulator: to be used as a primary voltage regulator."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard : the ground where the jumpers are connected on."
+    },
+    {
+     "t": "li",
+     "html": "Jumpers : to connect the circuit."
+    },
+    {
+     "t": "img",
+     "src": "/journals/tarteel-khaled-galaxy-projector/02.webp",
+     "w": 225,
+     "h": 200
+    },
+    {
+     "t": "li",
+     "html": "First, I knew that I was going to use a 12V adapter for the LED Strip."
+    },
+    {
+     "t": "li",
+     "html": "a 5V voltage for the lcd, ultrasonic, rld."
+    },
+    {
+     "t": "li",
+     "html": "So, I used a 12V and a regulator to convert the 12v to 5v to be used for the rest of the components."
+    },
+    {
+     "t": "li",
+     "html": "Then, using Amany's help, she told me to power the arduino with a 9v volt."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "First, I included the LCD I2C library."
+    },
+    {
+     "t": "li",
+     "html": "I defined the RGB pins of the LED Strip and their fade speed."
+    },
+    {
+     "t": "li",
+     "html": "I defined the Ultrasonic's 2 pins."
+    },
+    {
+     "t": "li",
+     "html": "I defined the potentiometer, and the brightness value of the strip to be linked to the potentiometer's"
+    },
+    {
+     "t": "li",
+     "html": "In the setup, I stated the output and the input values."
+    },
+    {
+     "t": "li",
+     "html": "I analog wrote the led strip for the brightness."
+    },
+    {
+     "t": "li",
+     "html": "I started the serial for the ultrasonic and the lcd."
+    },
+    {
+     "t": "li",
+     "html": "In the loop, I added the code for turning on the ultrasonic which is a ready-made one."
+    },
+    {
+     "t": "li",
+     "html": "Then, I gave the order to read the LDR value and store it."
+    },
+    {
+     "t": "li",
+     "html": "In the if condition, If the ldr value is less than 300, which means that the light is on, I turned on all of the pins, which makes up a white color, wrote starry night mode on the lcd, and turned on the potentiometer for the brightness."
+    },
+    {
+     "t": "li",
+     "html": "If the ldr value is more than 300, which means that the light is off, aurora mode is displayed on the lcd, and I included a ready made color code for the LED Strip and it is controlled by the proximity of the user / values of the ultrasonic."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I assembled the pentagon part."
+    },
+    {
+     "t": "li",
+     "html": "Then, I assembled the connections."
+    },
+    {
+     "t": "li",
+     "html": "I started implementing the components on the bottom part of the box."
+    },
+    {
+     "t": "li",
+     "html": "I asssembled the box with the components."
+    },
+    {
+     "t": "li",
+     "html": "I assembled the led strip stand and pasted the led strip on it."
+    },
+    {
+     "t": "li",
+     "html": "I tested the product one last time before closing everything together."
+    },
+    {
+     "t": "img",
+     "src": "/journals/tarteel-khaled-galaxy-projector/03.webp",
+     "w": 800,
+     "h": 1018
+    },
+    {
+     "t": "img",
+     "src": "/journals/tarteel-khaled-galaxy-projector/04.webp",
+     "w": 800,
+     "h": 1018
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Amany and Ibrahim helped me so much in the led strip setup."
+    },
+    {
+     "t": "li",
+     "html": "Amany helped me so much in the final assembly and the fabrication as i had problems with fitting everything together."
+    },
+    {
+     "t": "li",
+     "html": "At first, I didn't understand the regulator, so Amany helped me in explaing how to set it up."
+    },
+    {
+     "t": "li",
+     "html": "After the full assembly, the lcd didn't work as it was powered from the 5v from the regulator output, Amany advised me to put it directly in the arduino 5V."
+    },
+    {
+     "t": "li",
+     "html": "Then the regulator didn't work properly, so Amany helped me by putting 2 regulators and it worked properly."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'd always ask Amany and Ibrahim and they were so helpful. A big thank youu !!! Especially Amany helped me in my final day soooo much !!!"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would pay more details to the overall look and add more functions to the lamp, maybe to make it work wirelessly."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Projector Fusion"
+    },
+    {
+     "t": "p",
+     "html": "Projector DXF"
+    },
+    {
+     "t": "p",
+     "html": "Projector Arduino Code"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at tarteelkhaled97@gmail.com"
+    }
+   ]
+  }
+ ]
+}

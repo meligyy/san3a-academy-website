@@ -1,0 +1,782 @@
+{
+ "slug": "aya-omar-agricultural-robot-car",
+ "name": "Aya Omar",
+ "project": "Agricultural Robot Car",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Garden & Plants",
+ "type": "Service Robot",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ayaomar/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ayaomar",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/aya-omar-agricultural-robot-car/cover.jpg",
+  "w": 873,
+  "h": 707
+ },
+ "videos": [
+  {
+   "yt": "cEvjymtZHcg"
+  },
+  {
+   "yt": "q3aiSLOruPI"
+  },
+  {
+   "yt": "d7D0V33PPmI"
+  },
+  {
+   "yt": "2VCtooWtySQ"
+  },
+  {
+   "yt": "cyQWsaIMTfE"
+  },
+  {
+   "yt": "wCkuUy6Q97k"
+  },
+  {
+   "yt": "v13fbTNwPuQ"
+  }
+ ],
+ "words": 1372,
+ "thin": false,
+ "excerpt": "It's a robot car have a lot of options it can help the home agriculture or in the large scale. This project mainly made to encourage the planting and make it more interactive.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Agricultural robot"
+    },
+    {
+     "t": "p",
+     "html": "source"
+    },
+    {
+     "t": "p",
+     "html": "It's a robot car have a lot of options it can help the home agriculture or in the large scale. This project mainly made to encourage the planting and make it more interactive."
+    },
+    {
+     "t": "p",
+     "html": "As you can control it using your phone to make the car move forward and backward until reach the plant. By moving the servo motor up and down to make the soil moisture sensor touch the soil. Here you can also use your phone to measures the soil moisture to water the plant if it needs."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Designing process"
+    },
+    {
+     "t": "li",
+     "html": "Software: Fusion360"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/01.webp",
+     "w": 512,
+     "h": 512
+    },
+    {
+     "t": "p",
+     "html": "Fusion360"
+    },
+    {
+     "t": "h",
+     "text": "Top Part"
+    },
+    {
+     "t": "p",
+     "html": "Start from the top of the car &amp;&amp; power bank housing"
+    },
+    {
+     "t": "p",
+     "html": "Extrude the skitch 3 m as the used wood &amp;&amp; mounting the relay and DHT11"
+    },
+    {
+     "t": "p",
+     "html": "Using P option to make the holes of each component. &amp;&amp; Make some holes for the wires."
+    },
+    {
+     "t": "h",
+     "text": "Bottom Part"
+    },
+    {
+     "t": "p",
+     "html": "Then draw the bottom with cater wheel holes and motors housing"
+    },
+    {
+     "t": "p",
+     "html": "Mounting for the motor driver and Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the Dc motors and wheels"
+    },
+    {
+     "t": "p",
+     "html": "Mounting for the caster wheel and servo motor &amp;&amp; make a joint to make sure from the place and holes"
+    },
+    {
+     "t": "p",
+     "html": "Make an offset plane to make servo housing"
+    },
+    {
+     "t": "p",
+     "html": "Make the skitch of the housing"
+    },
+    {
+     "t": "p",
+     "html": "Extrude the skitch for the housing and make sure from the joint"
+    },
+    {
+     "t": "p",
+     "html": "Make a holes for the spacers"
+    },
+    {
+     "t": "p",
+     "html": "Draw the cup to see if it the hole or not\nfrom the loft feature"
+    },
+    {
+     "t": "p",
+     "html": "This vide explains the design process step by step."
+    },
+    {
+     "t": "video",
+     "yt": "cEvjymtZHcg"
+    },
+    {
+     "t": "p",
+     "html": "CAD step by step"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting"
+    },
+    {
+     "t": "li",
+     "html": "Software: laserWork (used in prepare for fabrication process)"
+    },
+    {
+     "t": "li",
+     "html": "Machine: Morn MT3050D CO2 Laser Cutter"
+    },
+    {
+     "t": "li",
+     "html": "Material: Wood + M3 screws and nuts as well."
+    },
+    {
+     "t": "p",
+     "html": "Morn MT3050D CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "laserworks"
+    },
+    {
+     "t": "p",
+     "html": "from file &gt;&gt; Import file"
+    },
+    {
+     "t": "p",
+     "html": "choose the needed Dxf file to import"
+    },
+    {
+     "t": "p",
+     "html": "put it in a suitable place"
+    },
+    {
+     "t": "p",
+     "html": "Set the speed and power of cutting"
+    },
+    {
+     "t": "p",
+     "html": "see the simulation and the estimated time for cutting"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut bottom"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut Top"
+    },
+    {
+     "t": "p",
+     "html": "Laser servo housing"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/02.webp",
+     "w": 180,
+     "h": 588
+    },
+    {
+     "t": "p",
+     "html": "Laser cut Link"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Output Components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/03.webp",
+     "w": 617,
+     "h": 524
+    },
+    {
+     "t": "h",
+     "text": "Input Components"
+    },
+    {
+     "t": "h",
+     "text": "Electrical components"
+    },
+    {
+     "t": "p",
+     "html": "OUTPUT"
+    },
+    {
+     "t": "li",
+     "html": "2 Dc Motors"
+    },
+    {
+     "t": "p",
+     "html": "For the motion"
+    },
+    {
+     "t": "li",
+     "html": "2 Wheels\nFor the motion"
+    },
+    {
+     "t": "li",
+     "html": "water pump\nFor the Watering"
+    },
+    {
+     "t": "li",
+     "html": "One channel relay\nFor control the Watering process"
+    },
+    {
+     "t": "p",
+     "html": "POWER"
+    },
+    {
+     "t": "li",
+     "html": "Lithium Polymer Battery\nto provide the power to the components\nDirect with Arduino and motor Drive 7 Volt"
+    },
+    {
+     "t": "li",
+     "html": "LM7805\nused as a voltage regulator to provide the 5 volt to (Relay - Bluetooth -soil moisture -servo)"
+    },
+    {
+     "t": "p",
+     "html": "INPUT"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Module\nFor the control process of each component"
+    },
+    {
+     "t": "li",
+     "html": "soil moisture sensor\nTo measure the moisture of the Soil"
+    },
+    {
+     "t": "p",
+     "html": "Brain"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno\nUsed as a brain of the system to sent and receive the data"
+    },
+    {
+     "t": "li",
+     "html": "Motor driver"
+    },
+    {
+     "t": "p",
+     "html": "to control the motors motion"
+    },
+    {
+     "t": "p",
+     "html": "Electrical components"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard:\nto connect components"
+    },
+    {
+     "t": "li",
+     "html": "wires\n(female-male)(female-female)(male-male) to connect components"
+    },
+    {
+     "t": "li",
+     "html": "caster wheel\nFor the motion"
+    },
+    {
+     "t": "li",
+     "html": "servo motor\nTo make the link move up and down"
+    },
+    {
+     "t": "h",
+     "text": "Components Intergradation"
+    },
+    {
+     "t": "p",
+     "html": "Preparation connection"
+    },
+    {
+     "t": "li",
+     "html": "Motor driver\nConnect it with the 2 Dc Motors and connect them to the Wheels\nOut 6 pins to enter in Arduino and 2 pins to power supply"
+    },
+    {
+     "t": "li",
+     "html": "Relay\nConnect it water pump\nOut 1 pin to enter in Arduino and 2 pins to power supply"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard\nPut the voltage regulator\nin the input pin\n1-Arduino\n2-power supply\n3-Motor driver\nmake the Ground as a Common Ground for the project\nin the output pin\n1-Relay\n2- Bluetooth\n3-soil moisture\n4-servo"
+    },
+    {
+     "t": "p",
+     "html": "Connection with Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Module\nTx to Rx Arduino pin\nRx to Tx Arduino pin\nVCC to 5 volt out from the voltage regulator\nGND to the common ground in the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "soil moisture sensor\nٍSIG to A0 Arduino pin\nVCC to 5 volt out from the voltage regulator\nGND to the common ground in the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Motor driver"
+    },
+    {
+     "t": "p",
+     "html": "ٍENA to pin 6 Arduino pinٍ"
+    },
+    {
+     "t": "p",
+     "html": "LN1 to pin 7 Arduino pin"
+    },
+    {
+     "t": "p",
+     "html": "LN2 to pin 8 Arduino pin"
+    },
+    {
+     "t": "p",
+     "html": "LN3 to pin 11 Arduino pin"
+    },
+    {
+     "t": "p",
+     "html": "LN4 to pin 12 Arduino pin"
+    },
+    {
+     "t": "p",
+     "html": "ٍENB to pin 13 Arduino pin\nٍ\nVCC to 7 volt out from the voltage regulator\nGND to the common ground in the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Relay\nٍSIG to pin 3 Arduino pin\nVCC to 5 volt out from the voltage regulator\nGND to the common ground in the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "servo motor\nٍSIG to pin 5 Arduino pin\nVCC to 5 volt out from the voltage regulator\nGND to the common ground in the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "TinkerCAD simulation"
+    },
+    {
+     "t": "p",
+     "html": "All Components placed in its place"
+    },
+    {
+     "t": "h",
+     "text": "Power bank 1000mAhto provide the power to the components. Direct with Arduino and motor Drive 7 Volt.indirect using LM7805 as a voltage regulator to provide the 5 volt to (Relay - Bluetooth -soil moisture -servo)"
+    },
+    {
+     "t": "h",
+     "text": "Lithium Polymer Battery (7.4v - 1000 mAH)"
+    },
+    {
+     "t": "h",
+     "text": "TESTING"
+    },
+    {
+     "t": "p",
+     "html": "Motors With Bluetooth Module"
+    },
+    {
+     "t": "video",
+     "yt": "q3aiSLOruPI"
+    },
+    {
+     "t": "p",
+     "html": "Test the Motors and Bluetooth"
+    },
+    {
+     "t": "video",
+     "yt": "d7D0V33PPmI"
+    },
+    {
+     "t": "p",
+     "html": "Test servo motion"
+    },
+    {
+     "t": "video",
+     "yt": "2VCtooWtySQ"
+    },
+    {
+     "t": "p",
+     "html": "Test Relay and soil moisture"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1-Include libraries :"
+    },
+    {
+     "t": "p",
+     "html": "-servo.h for servo motor"
+    },
+    {
+     "t": "p",
+     "html": "2- variable identifications.\n-servo , Relay ,Pump and Bluetooth."
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
+     "html": "Void setup"
+    },
+    {
+     "t": "p",
+     "html": "It has the dentification of the pin modes between input and output."
+    },
+    {
+     "t": "p",
+     "html": "And make at the start of the program the motors off"
+    },
+    {
+     "t": "p",
+     "html": "I used the enable pin mode(pin 6-11) because the 2 DC motors that I have were not have the same speed. so i used a 2 different values of PWM form the 2 motors to be synchronous."
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
+     "html": "Void LOOP"
+    },
+    {
+     "t": "p",
+     "html": "Start the Loop by checking the incoming data send by the Bluetooth to go on the loop and the different function"
+    },
+    {
+     "t": "p",
+     "html": "I use 200PWM for the fastest one and for the other one i use 220 PWM (these values selected after a long try and error process )"
+    },
+    {
+     "t": "p",
+     "html": "1- first option : if you press 1 in the GUI &gt;&gt; the action will be &gt;&gt; the car move forward"
+    },
+    {
+     "t": "p",
+     "html": "2- Second option : if you press 2 in the GUI &gt;&gt; the action will be &gt;&gt; the car move Backward"
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
+     "html": "Void LOOP"
+    },
+    {
+     "t": "p",
+     "html": "3- Third option : if you press 3 in the GUI &gt;&gt; the action will be &gt;&gt; the Servo make the link move DOWN (with the soil in it )"
+    },
+    {
+     "t": "p",
+     "html": "4- forth option : if you press 4 in the GUI &gt;&gt; the action will be &gt;&gt;the Servo make the link move UP (After finishing the watering process."
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
+     "html": "Void LOOP"
+    },
+    {
+     "t": "p",
+     "html": "5- fifth option : if you press 5 in the GUI &gt;&gt; the action will be &gt;&gt; The Soil moisture start get the reading and if the soil need watering the relay will make the pump on else it will stop watering"
+    },
+    {
+     "t": "p",
+     "html": "6-- sixth option : if you press 6 in the GUI &gt;&gt; the action will be &gt;&gt; The car and the pump will stop"
+    },
+    {
+     "t": "p",
+     "html": "GUI"
+    },
+    {
+     "t": "p",
+     "html": "Source"
+    },
+    {
+     "t": "p",
+     "html": "This photo represent the GUI of the mobile app and the buttons"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "After testing each component\ni start to test:"
+    },
+    {
+     "t": "li",
+     "html": "Dc Motor with the motor driver"
+    },
+    {
+     "t": "li",
+     "html": "DC motors with Bluetooth"
+    },
+    {
+     "t": "li",
+     "html": "Relay&amp; PUMP"
+    },
+    {
+     "t": "li",
+     "html": "Relay&amp; PUMP&amp; soil moisture"
+    },
+    {
+     "t": "video",
+     "yt": "cyQWsaIMTfE"
+    },
+    {
+     "t": "video",
+     "yt": "wCkuUy6Q97k"
+    },
+    {
+     "t": "p",
+     "html": "Final project"
+    },
+    {
+     "t": "p",
+     "html": "Side View"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/04.webp",
+     "w": 800,
+     "h": 533
+    },
+    {
+     "t": "p",
+     "html": "Top view"
+    },
+    {
+     "t": "p",
+     "html": "All Components placed in its place"
+    },
+    {
+     "t": "p",
+     "html": "As it's appear in the left photo\n1- first i start collect each part components together\n2- i started with the DC motors and wheels using the Avis Plastic Belt\n3- put the motor drive in its place with screw and nets"
+    },
+    {
+     "t": "p",
+     "html": "4-connect the 2 DC motor with the motor drive ."
+    },
+    {
+     "t": "p",
+     "html": "5-fix the Arduino UNO in its place in the bottom part"
+    },
+    {
+     "t": "p",
+     "html": "6-connect the motor drive with Arduino UNO."
+    },
+    {
+     "t": "p",
+     "html": "7-Put the caster wheel in the bottom fix it with 4 nets and 2 screws"
+    },
+    {
+     "t": "p",
+     "html": "8- put the servo motor in its place by the T slot with screw and net"
+    },
+    {
+     "t": "p",
+     "html": "9-fix the Small breadboard and connect the voltage regulator and the power of the components"
+    },
+    {
+     "t": "p",
+     "html": "10- put the spacers."
+    },
+    {
+     "t": "p",
+     "html": "11-fix the cup in its place in the middle of the plate and put the water pump in it"
+    },
+    {
+     "t": "p",
+     "html": "12- Go to the Top part and put the Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "13-fix the battery and its on off switch"
+    },
+    {
+     "t": "p",
+     "html": "14-fix the relay"
+    },
+    {
+     "t": "p",
+     "html": "15-Now we are ready to put the two parts together and fix them with the nets with the spacers"
+    },
+    {
+     "t": "p",
+     "html": "Test Relay, pump and soil moisture"
+    },
+    {
+     "t": "video",
+     "yt": "v13fbTNwPuQ"
+    },
+    {
+     "t": "p",
+     "html": "Test Relay and pump motion"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "ALL thinks goes to Amany, She always helps me at any time and provide the solution for any problem that i face ."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I face a problem with the length of the caster wheel when i fix it with the 10 m screw , it be an inclined car and this is won't be safe with the water and electronics\ni fix this problem by using this screw from my table hand &gt;&lt;"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/05.webp",
+     "w": 800,
+     "h": 518
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Make it an automatic car using IR sensor and with some edits in the code ."
+    },
+    {
+     "t": "p",
+     "html": "Add LCD and DHT11 to make the car fully functional"
+    },
+    {
+     "t": "p",
+     "html": "Source"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "TinkerCad"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code"
+    },
+    {
+     "t": "p",
+     "html": "fusion 360 File"
+    },
+    {
+     "t": "p",
+     "html": "RLD file"
+    },
+    {
+     "t": "p",
+     "html": "Dxf file"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [Ay.Omar@nu.edu.eg]"
+    }
+   ]
+  }
+ ]
+}

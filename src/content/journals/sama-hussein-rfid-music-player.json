@@ -1,0 +1,483 @@
+{
+ "slug": "sama-hussein-rfid-music-player",
+ "name": "Sama Hussein",
+ "project": "RFID Music Player",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Music & Audio",
+ "type": "Audio & Music Device",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-samahussein/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-samahussein",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/final-project-showcase"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-samahussein/week-journal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/sama-hussein-rfid-music-player/cover.jpg",
+  "w": 1000,
+  "h": 638
+ },
+ "videos": [
+  {
+   "yt": "5Y1Psf6igHE"
+  }
+ ],
+ "words": 1246,
+ "thin": false,
+ "excerpt": "I was inspired by the idea of the project due to my deep love for music. I found similar projects which I took as a reference. It also might be a nice gesture for older people, who don't know much…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was inspired by the idea of the project due to my deep love for music. I found similar projects which I took as a reference. It also might be a nice gesture for older people, who don't know much about technology and smartphones, so that they can play their favorite songs as they were used to with radios in the past."
+    },
+    {
+     "t": "p",
+     "html": "My project idea is a small music player, where you can play your favorite songs just by a card slide."
+    },
+    {
+     "t": "video",
+     "yt": "5Y1Psf6igHE"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/sama-hussein-rfid-music-player/01.webp",
+     "w": 459,
+     "h": 512
+    },
+    {
+     "t": "p",
+     "html": "Throughout the diploma, Fusion 360 was our main CAD program, that's why I used it to design my final project enclosure."
+    },
+    {
+     "t": "p",
+     "html": "I thought about a simple design that would be at the same time, cool.\nI started by measuring the dimensions of my components, to make sure there will be enough room for everything inside the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "The design process went as follows:"
+    },
+    {
+     "t": "li",
+     "html": "I started by designing the front face of the body and made some openings for the other components (RFID, Potentiometer knob, Button)."
+    },
+    {
+     "t": "li",
+     "html": "I made many construction lines to help me fix the openings and also to ease the mirroring of the tabs."
+    },
+    {
+     "t": "li",
+     "html": "The back part was pretty much the same design as the front, except for the rectangular shape in the middle, and of course, the openings."
+    },
+    {
+     "t": "li",
+     "html": "I also made openings for the 3D-printed parts of the speakers."
+    },
+    {
+     "t": "li",
+     "html": "For the first side, I had to make openings for the Arduino power and to upload the code."
+    },
+    {
+     "t": "li",
+     "html": "The second side had nothing special. It was just holding everything together."
+    },
+    {
+     "t": "li",
+     "html": "Also designing the base was pretty straightforward, except for the holes made for Arduino. They needed some good measuring."
+    },
+    {
+     "t": "p",
+     "html": "After finishing all the sketches:"
+    },
+    {
+     "t": "li",
+     "html": "I extruded them all to 3mm."
+    },
+    {
+     "t": "li",
+     "html": "I made sure everything fit in place by assembling all the parts using the joint feature."
+    },
+    {
+     "t": "li",
+     "html": "I saved each part (component) as .dxf to prepare them for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "The speakers I used had no holes to be fixed using screws. So, I designed a part to be 3D-printed, so that it can hold the speakers. I estimated the diameter and the height of the speakers to design the part."
+    },
+    {
+     "t": "p",
+     "html": "For slicing, I used Ultimaker Cura. I used Prusa i3 MK2 for printing."
+    },
+    {
+     "t": "p",
+     "html": "For finishing .dxf files and removing the construction lines, I used LaserCAD. The whole enclosure was made out of Plywood."
+    },
+    {
+     "t": "p",
+     "html": "I modified the cut parameters to Speed: 15 and Power:75 ."
+    },
+    {
+     "t": "p",
+     "html": "Eman, a FabLab intern, helped me with the fabrication process and also add those cute butterflies on the front part, where those openings in the front part were mandatory for the RFID to be able to scan the cards."
+    },
+    {
+     "t": "p",
+     "html": "Back Part fabrication"
+    },
+    {
+     "t": "p",
+     "html": "After fabrication, I assembled all the parts to make sure they all fit together properly. Fortunately everything was fine."
+    },
+    {
+     "t": "p",
+     "html": "I then dissembled some parts to enclose the electronic parts."
+    },
+    {
+     "t": "p",
+     "html": "I sent the files to the Laser Cutter and waited for them to be done."
+    },
+    {
+     "t": "img",
+     "src": "/journals/sama-hussein-rfid-music-player/02.webp",
+     "w": 800,
+     "h": 785
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Components"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "li",
+     "html": "RFID RC522 (R/W)"
+    },
+    {
+     "t": "li",
+     "html": "RFID Cards"
+    },
+    {
+     "t": "li",
+     "html": "DFPlayer Mini (mp3 player)"
+    },
+    {
+     "t": "li",
+     "html": "Micro SD-Card"
+    },
+    {
+     "t": "li",
+     "html": "0.5 W Stereo Speakers"
+    },
+    {
+     "t": "li",
+     "html": "Small breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Tactile button"
+    },
+    {
+     "t": "li",
+     "html": "Potentiometer Knob"
+    },
+    {
+     "t": "li",
+     "html": "Jumpers"
+    },
+    {
+     "t": "h",
+     "text": "Inputs"
+    },
+    {
+     "t": "li",
+     "html": "User Input: RFID Card read by the RFID Reader."
+    },
+    {
+     "t": "h",
+     "text": "Action Components"
+    },
+    {
+     "t": "p",
+     "html": "Speakers"
+    },
+    {
+     "t": "p",
+     "html": "After making sure what exact components I will use, I started working on them on two steps, as I had to make sure that each part works properly:"
+    },
+    {
+     "t": "li",
+     "html": "I searched on how mp3 player reads tracks from the SD Card and how it is connected to the Arduino and speakers."
+    },
+    {
+     "t": "li",
+     "html": "I used the DumpInfo example from the DFPlayerMini Arduino library to test the basic functionality of the player."
+    },
+    {
+     "t": "li",
+     "html": "I pretty much did the same steps with the RFID and made sure it worked."
+    },
+    {
+     "t": "img",
+     "src": "/journals/sama-hussein-rfid-music-player/03.webp",
+     "w": 800,
+     "h": 427
+    },
+    {
+     "t": "p",
+     "html": "Components used in the project"
+    },
+    {
+     "t": "p",
+     "html": "Combining the two main functionalities in the projects, here's how it works:"
+    },
+    {
+     "t": "li",
+     "html": "Each RFID Card has its own UID (unique ID)."
+    },
+    {
+     "t": "li",
+     "html": "According to the UID (unique ID), each card will be attached to a single song on the SD card."
+    },
+    {
+     "t": "li",
+     "html": "The RFID Card will be scanned by the RFID Reader."
+    },
+    {
+     "t": "li",
+     "html": "Depending on the UID on the scanned card, the mp3 player will play the attached song."
+    },
+    {
+     "t": "p",
+     "html": "After checking the datasheets for my components, I found that the operating voltage for them all is within the 5V range, which is why I chose to use the 9v adapter. I used it to power the Arduino and powered the rest of the components directly from the Arduino's 5V (DFPlayer) and the 3V (RFID Reader)."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I started by importing the necessary libraries for the RFID and MP3 modules."
+    },
+    {
+     "t": "li",
+     "html": "I set the RST_PIN of the RFID module, which is an input for reset, to pin 9."
+    },
+    {
+     "t": "li",
+     "html": "Also, the SS_PIN, which acts as a signal input when the SPI interface is enabled, to pin 10."
+    },
+    {
+     "t": "li",
+     "html": "Then I defined the TX and RX of the MP3 player module to pins 2 and 3."
+    },
+    {
+     "t": "li",
+     "html": "I instantiated a SoftwareSerial object (which allows serial communication on other digital pins of the Arduino) and passed the TX and RX pins to it as parameters."
+    },
+    {
+     "t": "li",
+     "html": "I did the same with the RFID object and passed the SS and RST pins to it as parameters."
+    },
+    {
+     "t": "li",
+     "html": "I then created a DFPlayer Mini object, which we'll be dealing with in the rest of the code."
+    },
+    {
+     "t": "p",
+     "html": "Code Snippet 1"
+    },
+    {
+     "t": "p",
+     "html": "Code Snippet 2"
+    },
+    {
+     "t": "li",
+     "html": "I started the communication between the Arduino board and a computer or other devices."
+    },
+    {
+     "t": "li",
+     "html": "I used an if condition to know if the MP3 player is properly working."
+    },
+    {
+     "t": "li",
+     "html": "DumpVersionToSerial shows details of MFRC522 Card Reader details."
+    },
+    {
+     "t": "p",
+     "html": "Code Snippet 3"
+    },
+    {
+     "t": "p",
+     "html": "Inside the void loop:"
+    },
+    {
+     "t": "li",
+     "html": "The RFID UID consists of four UID Bytes, so I made a for loop to read each one of them and assigned the whole UID to the variable content."
+    },
+    {
+     "t": "p",
+     "html": "The following code lines are actually the whole function of the project:"
+    },
+    {
+     "t": "li",
+     "html": "I made an if condition to check the UID that was previously stored in the content variable is the one that was actually scanned. If so, play the first track from the SD Card."
+    },
+    {
+     "t": "li",
+     "html": "If it's the other card, play the second song."
+    },
+    {
+     "t": "li",
+     "html": "I only used two cards for this project so an if else was enough."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "After ensuring that the wire connections were right and the parts fit together, I assemcled all the parts of the body."
+    },
+    {
+     "t": "p",
+     "html": "Everything went as expected and the project performed the minimum features successfully."
+    },
+    {
+     "t": "p",
+     "html": "Demo video for the final output"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The code for the RFID and MP3 player were pretty straightforward separately."
+    },
+    {
+     "t": "p",
+     "html": "Each one worked perfectly alone, but when I merged the code, the MP3 player used to turn off and not communicate. Also, the RFID sometimes didn't work."
+    },
+    {
+     "t": "p",
+     "html": "All in all, I spent about a week not knowing why they both are not working together, and I made sure the code was right more than once."
+    },
+    {
+     "t": "p",
+     "html": "Fortunately, on the final day, when I was supposed to hand out the project, my instructor and I walked through all of the codes line by line. Nothing was actually wrong with the code logic itself, but it was the way the lines were ordered."
+    },
+    {
+     "t": "p",
+     "html": "Anyways, my biggest advice for anyone, is that they should know how to debug their code, as it will save them much time."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I wanted to add some other simple features, but time is not always your friend.."
+    },
+    {
+     "t": "p",
+     "html": "As complete features, I wanted to add :"
+    },
+    {
+     "t": "li",
+     "html": "A button to be able to pause/play the song."
+    },
+    {
+     "t": "li",
+     "html": "An audio amplifier to control the volume of the song."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "RFID_Music_Player.ino"
+    },
+    {
+     "t": "p",
+     "html": "MELO_RFID_Player.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Speakers.stl"
+    },
+    {
+     "t": "p",
+     "html": "Laser files.dxf"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at sama.hussein104@gmail.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "slug": "yara-mohamed-mimicking-robot-arm",
+ "name": "Yara Mohamed",
+ "project": "Mimicking Robot Arm",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Robotics & Vehicles",
+ "type": "Robot Arm",
+ "tech": "Motion & Distance Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-yaramohamed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-yaramohamed",
+ "pages": [
+  {
+   "title": "Yara Abdelrazek",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-yaramohamed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yara-mohamed-mimicking-robot-arm/cover.jpg",
+  "w": 1000,
+  "h": 443
+ },
+ "videos": [],
+ "words": 1268,
+ "thin": false,
+ "excerpt": "This marks my last project for the maker diploma so I was really excited and eager to come up with one final project which will sum up the past 3 months of hard work",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The project idea:"
+    },
+    {
+     "t": "p",
+     "html": "A robot arm that mimics your movement"
+    },
+    {
+     "t": "h",
+     "text": "Why do you care about this?"
+    },
+    {
+     "t": "p",
+     "html": "This marks my last project for the maker diploma so I was really excited and eager to come up with one final project which will sum up the past 3 months of hard work"
+    },
+    {
+     "t": "h",
+     "text": "What were you inspired by?"
+    },
+    {
+     "t": "p",
+     "html": "I remember a couple of years ago when I started learning about electronics I saw someone who did a similar project and I was awestruck so I remembered the project while we were choosing the final project and did some research and here we go, you can find below a link to a video that truly inspired me"
+    },
+    {
+     "t": "p",
+     "html": "https://www.youtube.com/watch?v=F0ZvF-FbCr0&amp;t=1182s"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "I first started by drawing the bottom box and I will highlight the main steps:"
+    },
+    {
+     "t": "p",
+     "html": "1) I went to grabCad and installed the electronics"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/01.webp",
+     "w": 800,
+     "h": 252
+    },
+    {
+     "t": "p",
+     "html": "2) I started with the base sketch it was a simple extruded square and then I mounted my electronics"
+    },
+    {
+     "t": "p",
+     "html": "3)I projected them on the base face to make the holes"
+    },
+    {
+     "t": "p",
+     "html": "4) then I drew the sides 3 are just extruded rectangles with tabs and T-slots and the fourth is the same but a made a cut for the Arduino and adapter ports"
+    },
+    {
+     "t": "p",
+     "html": "5) I drew the top I researched and found this will be a perfect model to hold my robot arm body plus allow space for the wires"
+    },
+    {
+     "t": "p",
+     "html": "and here you can see my final model for the base"
+    },
+    {
+     "t": "h",
+     "text": "Then I drew the arm itself and will also highlight the main steps"
+    },
+    {
+     "t": "p",
+     "html": "1) C-clip"
+    },
+    {
+     "t": "p",
+     "html": "I started with a simple sketch as you can see the just used the extrude option to create this body"
+    },
+    {
+     "t": "p",
+     "html": "2) Screw:"
+    },
+    {
+     "t": "p",
+     "html": "then I went to the screw design I drew also one cylinder and started to use extrude and cut extrude as you can see"
+    },
+    {
+     "t": "p",
+     "html": "3) Feet :"
+    },
+    {
+     "t": "p",
+     "html": "i)I drew the x base and extrude it with 2 mm"
+    },
+    {
+     "t": "p",
+     "html": "ii) then I drew the servo mount and extrude joint them"
+    },
+    {
+     "t": "p",
+     "html": "iii)then I drew sketches for the holes and used extrude cut"
+    },
+    {
+     "t": "p",
+     "html": "Gear 1:"
+    },
+    {
+     "t": "p",
+     "html": "I took the gripper design from an already made design as you can see because I don't have enough experience to draw gears that will perfectly mesh together"
+    },
+    {
+     "t": "p",
+     "html": "Gear 2:"
+    },
+    {
+     "t": "p",
+     "html": "same as gear 1"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see the rest of my components / bodies they all was designed with similar features (extrude whether cut or joint )"
+    },
+    {
+     "t": "p",
+     "html": "For the preparation process (slicing) of the arm body I used Ultimaker Cura 4.13.2"
+    },
+    {
+     "t": "p",
+     "html": "I used RdWork Software V8 to prepare my base design for the laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "material: 100 g"
+    },
+    {
+     "t": "p",
+     "html": "Time : 17 hrs"
+    },
+    {
+     "t": "p",
+     "html": "infill: 20%"
+    },
+    {
+     "t": "p",
+     "html": "layer height: 0.15 mm"
+    },
+    {
+     "t": "p",
+     "html": "Printing temparature : 215"
+    },
+    {
+     "t": "p",
+     "html": "Bed temperature: 60"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/02.webp",
+     "w": 800,
+     "h": 388
+    },
+    {
+     "t": "p",
+     "html": "cut speed: 25"
+    },
+    {
+     "t": "p",
+     "html": "cut power: 60"
+    },
+    {
+     "t": "p",
+     "html": "time: 10 minutes"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see the 3D printer in action"
+    },
+    {
+     "t": "p",
+     "html": "Here are my parts after the 3D printer finished"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see the laser cutter in action"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Input components :"
+    },
+    {
+     "t": "p",
+     "html": "1) MPU6050: to detect the motion of the hand"
+    },
+    {
+     "t": "p",
+     "html": "2) 2x Bluetooth module: to communicate with each other ( the glove will be the master and the arm will be the slave )"
+    },
+    {
+     "t": "p",
+     "html": "3) Push Button : to control the grip"
+    },
+    {
+     "t": "p",
+     "html": "4) 5v power adapter : to supply the whole project"
+    },
+    {
+     "t": "p",
+     "html": "Other electronics :"
+    },
+    {
+     "t": "p",
+     "html": "1) Micrcontroller: Arduino uno , to control the whole model"
+    },
+    {
+     "t": "p",
+     "html": "2) Jumper wires : to connect components"
+    },
+    {
+     "t": "p",
+     "html": "3)Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Output components :"
+    },
+    {
+     "t": "p",
+     "html": "1) Servo driver (PCA9685): to drive the 5 servos"
+    },
+    {
+     "t": "p",
+     "html": "2) 6x Servo motors: to move the robot arm"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/03.webp",
+     "w": 800,
+     "h": 445
+    },
+    {
+     "t": "p",
+     "html": "Here you can see my wiring diagram and I used a battery to repliacte my 5v adapter as there was no 5v adapter on the simulator"
+    },
+    {
+     "t": "p",
+     "html": "I used 5v adapter because my design is based on servo motors only which needs 5v to function correctly"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "I will highlight some of the parts that may be confusing and for any further questions I will attach my commented code at the end of the document"
+    },
+    {
+     "t": "p",
+     "html": "I started first by including the necessary library files. Wire.h library is used for <a href=\"https://circuitdigest.com/microcontroller-projects/arduino-i2c-tutorial-communication-between-two-arduino\" rel=\"nofollow ugc noopener\" target=\"_blank\">I2C communication</a> between Arduino Nano &amp; MPU6050 and servo.h for controlling the servo motor."
+    },
+    {
+     "t": "p",
+     "html": "Next, the objects for the class servo is declared and the I2C address of MPU6050 &amp; the variables to be used is declared."
+    },
+    {
+     "t": "p",
+     "html": "In the void setup () , a baud rate of 9600 is set for <a href=\"https://circuitdigest.com/microcontroller-projects/rs485-serial-communication-between-arduino-uno-and-arduino-nano\" rel=\"nofollow ugc noopener\" target=\"_blank\">Serial communication</a>."
+    },
+    {
+     "t": "p",
+     "html": "I2C communication between the Arduino Nano &amp; MPU6050 is established:"
+    },
+    {
+     "t": "p",
+     "html": "Also, five PWM pins are defined for servo motor connections , they were supposed to be 6 as showing in my connection diagram but the sixth servo didn't work so we are working with 5 now"
+    },
+    {
+     "t": "p",
+     "html": "In the void loop function, again establish I2C connection between the MPU6050 and Arduino Nano and then start to read the X, Y, Z-Axis data from the register of MPU6050 and store them in corresponding variables."
+    },
+    {
+     "t": "p",
+     "html": "After that, map the min and max value of the axis data from the MPU6050 sensor in the range of -90 to 90"
+    },
+    {
+     "t": "p",
+     "html": "Then use the following formula to calculate the x, y, z values in terms of 0 to 360."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "let me take you through some steps of my journey"
+    },
+    {
+     "t": "p",
+     "html": "Here I was welding the MPU6050 pins"
+    },
+    {
+     "t": "p",
+     "html": "I started with base and everthing fit perfectly due due mounting our components in the design proces"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see even the servo driver holes fit perfectly"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see our base after mounting everything and connecting the wires"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see our base after fastening it with bolts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/04.webp",
+     "w": 800,
+     "h": 697
+    },
+    {
+     "t": "p",
+     "html": "now let's go to our 3D printed arm as you can see servo fited perfectly thank god"
+    },
+    {
+     "t": "p",
+     "html": "Here I was cleaning the holes because they were blocked with supports"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see the arm after being fully assembled and wires are connected"
+    },
+    {
+     "t": "p",
+     "html": "here you can see me testing the servo orientation before placing the other part above it and I repeated the same steps for each servo"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/05.webp",
+     "w": 800,
+     "h": 926
+    },
+    {
+     "t": "p",
+     "html": "Here you can see both parts after connecting everything together"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see our two parts assembeled together"
+    },
+    {
+     "t": "p",
+     "html": "Here you can see a video for my arm in action , me and my instructors had a problem finding a glove due to short time but I will upload another video with a glove soon , but this is the same idea the the robot will mimic your movement using mpu"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "We all struggled in different modules, so yes I helped some of my colleagues in coding or electrical components and indeed my friends did help me in design, I was struggling with making the sides fit perfectly with the base without damaging my electronic components so they helped me and mina one of my colleagues showed me how to weld the mpu6050 teeth in the lab"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I got stuck in many things, to be honest::"
+    },
+    {
+     "t": "p",
+     "html": "1)starting with figuring out how the mpu6050 works and I turned to its data sheet and online videos to try to understand it and it went well"
+    },
+    {
+     "t": "p",
+     "html": "2)then I faced a problem with the design some of the parts didn't fit so I used my mind and did what you can see in the attached video ( dear watchers don't try this in-home hahaha)"
+    },
+    {
+     "t": "p",
+     "html": "3) one of my two Bluetooth modules didn't properly work even though it was just fine the day before and let's it was too late to buy a new one so I tried to just get rid of the Bluetooth module and I had this brilliant idea which is why won't I just connect the mpu6050 with the same Arduino as the arm and then I won't need the Bluetooth and I did and it worked * relieved face*"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I am not totally satisfied with the movements, some of the movements are really sharp, and it needs more smoothing so I will work on making them more human-like."
+    },
+    {
+     "t": "p",
+     "html": "Also, I will go buy a glove to fix the mpu6050 on it to make it more awestrucking ."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Base_lasercutter[.dxf]"
+    },
+    {
+     "t": "p",
+     "html": "Robotarm_part1_3Dprinted [.stl]"
+    },
+    {
+     "t": "p",
+     "html": "Robotarm_part2_3Dprinted [.stl]"
+    },
+    {
+     "t": "p",
+     "html": "Robotarm code [.ino]"
+    },
+    {
+     "t": "p",
+     "html": "Robotarm design[.F3z]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at yara.wahab.2000@gmail.com"
+    }
+   ]
+  }
+ ]
+}

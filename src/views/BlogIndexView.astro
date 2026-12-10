@@ -9,6 +9,7 @@ import { seo } from '../lib/seo.js';
 import { posts, BLOG_CATEGORIES, readingTime, getProgram } from '../lib/content.js';
 import { navTitle, programMeta } from '../lib/nav.js';
 import { shortDate, readingLabel } from '../lib/dates.js';
+import { journals, roundLabel } from '../lib/journals.js';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
@@ -27,6 +28,12 @@ const q = (p) => `${p.title} ${p.description || ''}`.toLowerCase();
 const T = ar
   ? { featured: 'مقالات مختارة', recent: 'أحدث المقالات', search: 'دوّر في المقالات', none: 'مفيش مقالات مطابقة. جرّب كلمة تانية.', popular: 'برامج مطلوبة', all: 'كل البرامج' }
   : { featured: 'Featured articles', recent: 'Recent articles', search: 'Search articles', none: 'No articles match. Try another word.', popular: 'Popular programs', all: 'All programs' };
+// Maker Journals (owner, 2026-12): a section of the blog of its own (/blog/journals/), linked from the topics row
+// and shown as a short row of the newest round's projects
+const jLatest = journals.filter((j) => j.cover).slice(0, 4);
+const J = ar
+  ? { name: 'يوميات الميكرز', lead: `${num(journals.length, lang, true)} مشروع تخرج من دبلومة الميكر، موثّقين بإيد أصحابها.`, all: 'شوف كل اليوميات', new: 'جديد' }
+  : { name: 'Maker Journals', lead: `${num(journals.length, lang, true)} Maker Diploma final projects, documented by the makers themselves.`, all: 'Browse all journals', new: 'New' };
 const cats = Object.entries(BLOG_CATEGORIES).filter(([k]) => all.some((p) => p.category === k));
 const count = (k) => all.filter((p) => p.category === k).length;
 const n = (x) => num(x, lang, true);
@@ -47,9 +54,12 @@ const blogSchema = { '@context': 'https://schema.org', '@type': 'Blog', '@id': S
             <Icon name="search" />
           </label>
         </div>
-        <div class="bl-tabs" role="group" aria-label={ar ? 'المواضيع' : 'Topics'}>
-          <button type="button" data-topic="all" aria-pressed="true">{L.blog_all}<span class="sr-only"> ({n(all.length)} {articles(all.length)})</span></button>
-          {cats.map(([k, v]) => <button type="button" data-topic={k} aria-pressed="false">{v[lang]}<span class="sr-only"> ({n(count(k))} {articles(count(k))})</span></button>)}
+        <div class="bl-tabs-row">
+          <div class="bl-tabs" role="group" aria-label={ar ? 'المواضيع' : 'Topics'}>
+            <button type="button" data-topic="all" aria-pressed="true">{L.blog_all}<span class="sr-only"> ({n(all.length)} {articles(all.length)})</span></button>
+            {cats.map(([k, v]) => <button type="button" data-topic={k} aria-pressed="false">{v[lang]}<span class="sr-only"> ({n(count(k))} {articles(count(k))})</span></button>)}
+          </div>
+          {journals.length > 0 && <a class="bl-jtab" href={lp(lang, '/blog/journals/')}><Icon name="journal" />{J.name}<span class="bl-new">{J.new}</span></a>}
         </div>
       </div>
     </section>
@@ -74,8 +84,31 @@ const blogSchema = { '@context': 'https://schema.org', '@type': 'Blog', '@id': S
         </div>
       </section>
     )}
-    {/* a topic link (?topic=…) hides the featured row before first paint; site.js does the rest */}
-    <script is:inline>if (/[?&]topic=[^&]/.test(location.search)) { var f = document.querySelector('[data-blog-featured]'); if (f) f.hidden = true; }</script>
+    {jLatest.length > 0 && (
+      <section class="bl-sec bl-jr" data-blog-journals aria-labelledby="bl-jr-h">
+        <div class="container">
+          <div class="bl-jr-head">
+            <div>
+              <h2 class="bl-label" id="bl-jr-h">{J.name}</h2>
+              <p class="bl-jr-lead">{J.lead}</p>
+            </div>
+            <a class="link-arrow" href={lp(lang, '/blog/journals/')}>{J.all} <Icon name="arrow" class="arrow" /></a>
+          </div>
+          <ul class="bl-jr-grid">
+            {jLatest.map((j) => (
+              <li>
+                <a class="bl-jr-card" href={lp(lang, `/blog/journals/${j.slug}/`)}>
+                  <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" />
+                  <span class="bl-jr-body"><small>{roundLabel(j.round, lang)}</small><b lang="en" dir="auto">{j.project || j.name}</b><span lang="en" dir="auto">{j.name}</span></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+    {/* a topic link (?topic=…) hides the featured row (and the journals row) before first paint; site.js does the rest */}
+    <script is:inline>if (/[?&]topic=[^&]/.test(location.search)) { document.querySelectorAll('[data-blog-featured], [data-blog-journals]').forEach(function (f) { f.hidden = true; }); }</script>
 
     <section class="bl-sec bl-sec--recent" aria-labelledby="bl-recent">
       <div class="container bl-layout">
@@ -120,6 +153,29 @@ const blogSchema = { '@context': 'https://schema.org', '@type': 'Blog', '@id': S
   .bl-search input:focus { outline: 3px solid var(--red); outline-offset: 1px; border-color: var(--red); }
   .bl-search :global(svg) { position: absolute; top: 50%; inset-inline-end: 14px; translate: 0 -50%; width: 20px; height: 20px; color: var(--red); pointer-events: none; }
   .bl-sec { padding-block: clamp(32px, 4.5vw, 64px); }
+  /* the topics row, then the Maker Journals link at its end */
+  .bl-tabs-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 clamp(14px, 2vw, 28px); }
+  .bl-jtab { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
+  :global(html[lang="ar"]) .bl-jtab { letter-spacing: 0; font-size: .9rem; }
+  .bl-jtab :global(svg) { width: 20px; height: 20px; color: var(--red); }
+  .bl-jtab:hover { color: var(--red); }
+  .bl-new { padding: 2px 8px; border-radius: 999px; background: var(--red); color: #fff; font-size: .68rem; letter-spacing: .06em; }
+  .bl-jr { background: #fff; border-top: 1px solid var(--line-2); }
+  .bl-jr-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 20px; }
+  .bl-jr-head .bl-label { margin-bottom: 6px; }
+  .bl-jr-lead { margin: 0; color: var(--ink-2); }
+  .bl-jr-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.8vw, 24px); }
+  .bl-jr-card { display: flex; flex-direction: column; height: 100%; border-radius: var(--radius-sm); overflow: hidden; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36,13,24,.08), 0 8px 24px -12px rgba(36,13,24,.18); transition: box-shadow .25s, transform .25s var(--ease); }
+  .bl-jr-card:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(36,13,24,.08), 0 18px 40px -14px rgba(36,13,24,.28); }
+  .bl-jr-card img { display: block; width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
+  .bl-jr-body { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 16px; }
+  .bl-jr-body small { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
+  :global(html[lang="ar"]) .bl-jr-body small { letter-spacing: 0; font-size: .82rem; }
+  .bl-jr-body b { font-family: var(--f-sub); font-size: 1rem; line-height: 1.3; color: var(--ink); }
+  .bl-jr-body > span { font-size: .88rem; color: var(--ink-2); }
+  .bl-jr-card:hover b { color: var(--red); }
+  @media (max-width: 860px) { .bl-jr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (prefers-reduced-motion: reduce) { .bl-jr-card { transition: none; } .bl-jr-card:hover { transform: none; } }
   .bl-sec--recent { background: var(--paper-alt); }
   .bl-label { margin: 0 0 20px; font-family: var(--f-body); font-size: .86rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
   :global(html[lang="ar"]) .bl-label { letter-spacing: 0; font-size: 1rem; }

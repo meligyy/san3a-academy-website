@@ -1,0 +1,7 @@
+---
+import V from '../../../../views/JournalView.astro';
+import { journals } from '../../../../lib/journals.js';
+export function getStaticPaths() { return journals.map((j) => ({ params: { slug: j.slug }, props: { j } })); }
+const { j } = Astro.props;
+---
+<V lang="ar" j={j} />

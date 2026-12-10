@@ -1,0 +1,898 @@
+{
+ "slug": "toka-osama-touch-sensitive-led-table",
+ "name": "Toka Osama",
+ "project": "Touch-Sensitive LED Table",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Furniture & Architecture",
+ "type": "Smart Furniture",
+ "tech": "LED & Display",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-tokaosama/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-tokaosama",
+ "pages": [
+  {
+   "title": "Toka",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-3-journal"
+  },
+  {
+   "title": "Week #4 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-4-journal"
+  },
+  {
+   "title": "Week #5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-5-journal"
+  },
+  {
+   "title": "Week #6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-6-journal"
+  },
+  {
+   "title": "Week #7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-7-journal"
+  },
+  {
+   "title": "Week #8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/toka-osama-touch-sensitive-led-table/cover.jpg",
+  "w": 1000,
+  "h": 646
+ },
+ "videos": [
+  {
+   "yt": "dtrUFKO3BEk"
+  },
+  {
+   "yt": "fG_M4UgzTBE"
+  },
+  {
+   "yt": "JwUDPD3U_VA"
+  }
+ ],
+ "words": 1596,
+ "thin": false,
+ "excerpt": "I initially planned to make a touch-sensitive resin table to sense motion and imitate light accordingly. Also, It can change colors using a Bluetooth module and RGB light source.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "dtrUFKO3BEk"
+    },
+    {
+     "t": "video",
+     "yt": "fG_M4UgzTBE"
+    },
+    {
+     "t": "p",
+     "html": "I initially planned to make a touch-sensitive resin table to sense motion and imitate light accordingly. Also, It can change colors using a Bluetooth module and RGB light source."
+    },
+    {
+     "t": "p",
+     "html": "As a woodworker, I am excited to be able to do out-of-the-box and fun ideas in my future design, and a product that serves more than one purpose."
+    },
+    {
+     "t": "p",
+     "html": "Touch Sensitive Tables"
+    },
+    {
+     "t": "video",
+     "yt": "JwUDPD3U_VA"
+    },
+    {
+     "t": "p",
+     "html": "Touch Sensitive Tiles"
+    },
+    {
+     "t": "p",
+     "html": "After discussing my idea with my instructors, we decided to simplify the process by making separate cells of light to come out with an output in the limited time and materials of the final project."
+    },
+    {
+     "t": "p",
+     "html": "We plan to make a small sample of the table with separate cells that in the future could be included in an actual piece of furniture."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Overview"
+    },
+    {
+     "t": "p",
+     "html": "The design mainly consists of laser-cut plywood parts with supportive 3D-printed brackets."
+    },
+    {
+     "t": "img",
+     "src": "/journals/toka-osama-touch-sensitive-led-table/01.webp",
+     "w": 800,
+     "h": 602
+    },
+    {
+     "t": "p",
+     "html": "Now, I'll walk you through the design process."
+    },
+    {
+     "t": "p",
+     "html": "CAD Design Tools"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "is a software used to design 3d and 2d designs for 3d printers and laser cutters respectively."
+    },
+    {
+     "t": "p",
+     "html": "GrabCAD"
+    },
+    {
+     "t": "p",
+     "html": "is a website that offers a library of free CAD designs for many electronic components."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut and 3D-Printed Design"
+    },
+    {
+     "t": "p",
+     "html": "The design progress on Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "Starting with the base, a rectangle 106x106."
+    },
+    {
+     "t": "li",
+     "html": "After extortion, join the FSR in the center of the base."
+    },
+    {
+     "t": "li",
+     "html": "Toping the FSR with another 106x106 rectangle with"
+    },
+    {
+     "t": "p",
+     "html": "4 Screw openings to fix the 2 rectangles together"
+    },
+    {
+     "t": "p",
+     "html": "2 Screw openings to fix 3D Printed brackets"
+    },
+    {
+     "t": "p",
+     "html": "1 20x5 rectangle for wiring"
+    },
+    {
+     "t": "li",
+     "html": "Insert the brackets we used in Week 3 practice videos and edit the sketch for it to be 20x20."
+    },
+    {
+     "t": "li",
+     "html": "Drawing 1 side with side finger joints and spaces for upcoming layer's taps."
+    },
+    {
+     "t": "li",
+     "html": "Moving up to the Arduino Base Layer with"
+    },
+    {
+     "t": "p",
+     "html": "20x5 rectangle opening for wiring"
+    },
+    {
+     "t": "p",
+     "html": "2 20x3 taps on each side"
+    },
+    {
+     "t": "p",
+     "html": "4 Screw openings to hold the Arduino in place"
+    },
+    {
+     "t": "p",
+     "html": "then we added the components in place."
+    },
+    {
+     "t": "li",
+     "html": "Moving up to the Neopixel Ring Base Layer, we projected the Arduino Base outline adding T-Slots and a 15mm circle for the wiring."
+    },
+    {
+     "t": "p",
+     "html": "Then we added the components in place."
+    },
+    {
+     "t": "li",
+     "html": "Coping the Side and joining them to the remaining 3 sides with editing the opening for the Arduino ports, screws, and copper wire connection (a nice-to-have feature we're going to discuss later)."
+    },
+    {
+     "t": "p",
+     "html": "Then we added the components in place."
+    },
+    {
+     "t": "li",
+     "html": "Finishing off with the Top and the Top Shaft that will hold the Top in place."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 Design"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno STEP File"
+    },
+    {
+     "t": "p",
+     "html": "FSR STEP File"
+    },
+    {
+     "t": "p",
+     "html": "Mini Breadboard STEP File"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut Fabrication"
+    },
+    {
+     "t": "h",
+     "text": "RDWorks: Laser Cutter software to prepare the *.DXF file for Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "El Malky Laser Cutter: Laser Cutting Machine."
+    },
+    {
+     "t": "h",
+     "text": "3mm Plywood: For cutting the design on the laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "After finishing the design on Fusion 360, using the extension \"Save DXF For Laser Cutting\""
+    },
+    {
+     "t": "p",
+     "html": "Prepare the files on RD Works for the cutting on 3mm plywood"
+    },
+    {
+     "t": "p",
+     "html": "The power is set to 45 and the speed is 40"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing Fabrication"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker Cura: Software to prepare the *.STL file that you designed."
+    },
+    {
+     "t": "h",
+     "text": "Prusa MK2 3D Printer: 3D Printer"
+    },
+    {
+     "t": "img",
+     "src": "/journals/toka-osama-touch-sensitive-led-table/02.webp",
+     "w": 740,
+     "h": 740
+    },
+    {
+     "t": "h",
+     "text": "PLA filament: The 3D Printing material."
+    },
+    {
+     "t": "p",
+     "html": "After finishing the design on Fusion 360, saving it as mesh"
+    },
+    {
+     "t": "p",
+     "html": "Prepare the files on Ultimaker Cura to print with PLA on Prusa 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Brackets .STL"
+    },
+    {
+     "t": "p",
+     "html": "Brackets GCode"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Electronic Components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/toka-osama-touch-sensitive-led-table/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO board"
+    },
+    {
+     "t": "p",
+     "html": "will be connected to the inputs and the outputs and power them. It is also going to run the code on the components."
+    },
+    {
+     "t": "p",
+     "html": "Neopixel Ring"
+    },
+    {
+     "t": "p",
+     "html": "RGB light source which is going to be the output in the circuit."
+    },
+    {
+     "t": "p",
+     "html": "It connects through DI (Digital Input), 5V &amp; GND"
+    },
+    {
+     "t": "p",
+     "html": "FSR"
+    },
+    {
+     "t": "p",
+     "html": "Force Sensitive Resistor which is going to be the input in the circuit."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr\" rel=\"nofollow ugc noopener\" target=\"_blank\">Connection Method</a>"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "To fix the components and connect them."
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the components."
+    },
+    {
+     "t": "p",
+     "html": "47 K-Ohm Resistor"
+    },
+    {
+     "t": "p",
+     "html": "Adjusts the current passing through the FSR"
+    },
+    {
+     "t": "p",
+     "html": "Electronic Connection"
+    },
+    {
+     "t": "p",
+     "html": "I found the FSR on Fritzing to make the circuit connection, and I replaced the Neopixel Ring with 16 LED Ring for demonstration since the Neopixel Ring was not available on Fritzing."
+    },
+    {
+     "t": "li",
+     "html": "FSR terminal 1 connected to A0 and GND through a 47 k ohm resistor."
+    },
+    {
+     "t": "li",
+     "html": "FSR terminal 2 connected to 5V."
+    },
+    {
+     "t": "li",
+     "html": "Neopixel Ring DI Pin connected to pin 3."
+    },
+    {
+     "t": "li",
+     "html": "Neopixel Ring 5V Pin connected to Arduino's 5V."
+    },
+    {
+     "t": "li",
+     "html": "Neopixel Ring DI Pin connected to Arduino's GND."
+    },
+    {
+     "t": "p",
+     "html": "Circuit on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Power Source"
+    },
+    {
+     "t": "p",
+     "html": "The Power Source I needed was a 5-volt Adapter to power up the Arduino board and the components connected with it."
+    },
+    {
+     "t": "p",
+     "html": "5-volt Adapter"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Before using this code we had a problem with the FSR readings as it was not stable and It changed readings dramatically even without interaction."
+    },
+    {
+     "t": "p",
+     "html": "The code reads an analog sensor value, smooths it using both moving average and exponential moving average techniques and activates a random LED on the NeoPixel ring if there’s a significant change in the readings. The program continuously prints the moving averages to the Serial Monitor for monitoring purposes."
+    },
+    {
+     "t": "p",
+     "html": "Libraries and Constants"
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_NeoPixel.h: This library allows control of NeoPixel LEDs."
+    },
+    {
+     "t": "p",
+     "html": "Constants: SENSOR_PIN, NEOPIXEL_PIN, and NUM_LEDS define the pins and the number of LEDs."
+    },
+    {
+     "t": "p",
+     "html": "strip: An object to manage the NeoPixel ring."
+    },
+    {
+     "t": "p",
+     "html": "Moving Average Variables"
+    },
+    {
+     "t": "p",
+     "html": "Moving Average: This section prepares for calculating a moving average from sensor readings. It stores the last numReadings readings to smooth out noise."
+    },
+    {
+     "t": "p",
+     "html": "Exponential Moving Average Variables"
+    },
+    {
+     "t": "p",
+     "html": "Exponential Moving Average: Uses a smoothing factor alpha to weigh the latest reading more heavily."
+    },
+    {
+     "t": "p",
+     "html": "Setup Function"
+    },
+    {
+     "t": "p",
+     "html": "Setup: Initializes serial communication, the NeoPixel strip, and the readings array. The initial values for filteredValue and previousReading are set."
+    },
+    {
+     "t": "p",
+     "html": "Loop Function"
+    },
+    {
+     "t": "p",
+     "html": "Loop: Continuously reads the sensor value, updates both moving averages, checks for significant changes, and prints the results to the Serial Monitor."
+    },
+    {
+     "t": "p",
+     "html": "If the difference between the moving average and the exponential average exceeds 5, it calls the randomSpark() function."
+    },
+    {
+     "t": "p",
+     "html": "Random Spark Function"
+    },
+    {
+     "t": "p",
+     "html": "randomSpark(): This function randomly selects an LED in the NeoPixel ring and sets it to a random color for a brief moment before turning it off."
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#define SENSOR_PIN A0 // Pin connected to the analog sensor"
+    },
+    {
+     "t": "p",
+     "html": "#define NEOPIXEL_PIN 3 // Pin connected to the NeoPixel ring"
+    },
+    {
+     "t": "p",
+     "html": "#define NUM_LEDS 24 // Number of LEDs on your NeoPixel ring"
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_LEDS, NEOPIXEL_PIN, NEO_GRB + NEO_KHZ800);"
+    },
+    {
+     "t": "p",
+     "html": "const int numReadings = 5; // Number of readings for moving average"
+    },
+    {
+     "t": "p",
+     "html": "int readings[numReadings]; // Array to store readings"
+    },
+    {
+     "t": "p",
+     "html": "int index = 0; // Current index in the array"
+    },
+    {
+     "t": "p",
+     "html": "long total = 0; // Sum of readings"
+    },
+    {
+     "t": "p",
+     "html": "long average = 0; // Average value"
+    },
+    {
+     "t": "p",
+     "html": "const long baseline = 650; // Baseline value for drift correction"
+    },
+    {
+     "t": "p",
+     "html": "const int ledPin = 13; // Internal LED pin"
+    },
+    {
+     "t": "p",
+     "html": "// Exponential Moving Average Parameters"
+    },
+    {
+     "t": "p",
+     "html": "float alpha = 0.2; // Smoothing factor (adjust for quicker response)"
+    },
+    {
+     "t": "p",
+     "html": "float filteredValue = 0; // Filtered value"
+    },
+    {
+     "t": "p",
+     "html": "long previousReading = 0; // Previous reading for sudden change detection"
+    },
+    {
+     "t": "p",
+     "html": "bool ledState = false; // LED state"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600); // Initialize serial communication"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ledPin, OUTPUT); // Set LED pin as output"
+    },
+    {
+     "t": "p",
+     "html": "strip.begin(); // Initialize the NeoPixel ring"
+    },
+    {
+     "t": "p",
+     "html": "strip.show(); // Turn off all pixels by default"
+    },
+    {
+     "t": "p",
+     "html": "for (int i = 0; i &lt; numReadings; i++) {"
+    },
+    {
+     "t": "p",
+     "html": "readings[i] = 0; // Initialize readings array"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "filteredValue = analogRead(A0); // Initialize filtered value with first reading"
+    },
+    {
+     "t": "p",
+     "html": "previousReading = analogRead(A0); // Initialize previous reading"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// For Moving Average Filter"
+    },
+    {
+     "t": "p",
+     "html": "total = total - readings[index]; // Subtract oldest reading"
+    },
+    {
+     "t": "p",
+     "html": "readings[index] = analogRead(A0); // Read new value"
+    },
+    {
+     "t": "p",
+     "html": "total = total + readings[index]; // Add new reading to total"
+    },
+    {
+     "t": "p",
+     "html": "index = (index + 1) % numReadings; // Move to next index"
+    },
+    {
+     "t": "p",
+     "html": "average = total / numReadings; // Calculate average"
+    },
+    {
+     "t": "p",
+     "html": "// For Exponential Moving Average Filter"
+    },
+    {
+     "t": "p",
+     "html": "float newValue = analogRead(A0); // Read new value"
+    },
+    {
+     "t": "p",
+     "html": "filteredValue = alpha * newValue + (1 - alpha) * filteredValue; // Apply filter"
+    },
+    {
+     "t": "p",
+     "html": "// Check for sudden change in the current reading"
+    },
+    {
+     "t": "p",
+     "html": "long currentReading = analogRead(A0);"
+    },
+    {
+     "t": "p",
+     "html": "long movingAvg = average - baseline;"
+    },
+    {
+     "t": "p",
+     "html": "long expAvg = filteredValue - baseline;"
+    },
+    {
+     "t": "p",
+     "html": "if (abs(movingAvg - expAvg) &gt; 5) {"
+    },
+    {
+     "t": "p",
+     "html": "randomSpark();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Update previous reading"
+    },
+    {
+     "t": "p",
+     "html": "previousReading = currentReading;"
+    },
+    {
+     "t": "p",
+     "html": "// Print the values corrected for baseline drift"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Moving Avg: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(movingAvg); // Subtract baseline for moving average"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\" | Exp Avg: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(expAvg); // Subtract baseline for exponential average"
+    },
+    {
+     "t": "p",
+     "html": "delay(100); // Wait before the next reading"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void randomSpark() {"
+    },
+    {
+     "t": "p",
+     "html": "int ledIndex = random(0, NUM_LEDS); // Random LED position"
+    },
+    {
+     "t": "p",
+     "html": "uint32_t color = strip.Color(random(0, 255), // Random Red value"
+    },
+    {
+     "t": "p",
+     "html": "random(0, 255), // Random Green value"
+    },
+    {
+     "t": "p",
+     "html": "random(0, 255)); // Random Blue value"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(ledIndex, color); // Set the color of the random LED"
+    },
+    {
+     "t": "p",
+     "html": "strip.show();"
+    },
+    {
+     "t": "p",
+     "html": "delay(100); // Brief delay before turning off the LED"
+    },
+    {
+     "t": "p",
+     "html": "strip.setPixelColor(ledIndex, 0); // Turn off the LED"
+    },
+    {
+     "t": "p",
+     "html": "strip.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Code File .INO"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In the video below, we will see the process of integrating the electronic circuit in the fabricated enclosure and the testing results."
+    },
+    {
+     "t": "p",
+     "html": "The Lid is 3mm plywood with epoxy resin poured in the pattern with a little bit of pigment to act as a light diffuser."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had trouble visualizing the design and with the help of my instructor, we came up with the final design."
+    },
+    {
+     "t": "p",
+     "html": "The FSR was a very new component for me to work with. I had some trouble trying to make it work, but again with the help of my instructor, we figured it out."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In this video, we can see I have two problems."
+    },
+    {
+     "t": "p",
+     "html": "The first one was the design, it was not optimum with the idea of touching connect between several boxes since it had a lot of edge barriers. With the help of <a href=\"https://sites.google.com/san3atech.com/ahmed-khaled/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mego</a> my instructor, we reached a very satisfying final design."
+    },
+    {
+     "t": "p",
+     "html": "The second one was the unstably of the FSR, where again <a href=\"https://sites.google.com/san3atech.com/ahmed-khaled/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mego</a> suggested we add an average reading to the FSR to the code to make the FRS reading more sensitive, responsive, and stable."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The goal is to add more units next to each other through the copper wires attached to the side of the existing unit"
+    },
+    {
+     "t": "p",
+     "html": "5V"
+    },
+    {
+     "t": "p",
+     "html": "GND"
+    },
+    {
+     "t": "p",
+     "html": "Pin A0 for the FSR"
+    },
+    {
+     "t": "p",
+     "html": "Pin 3 for the Neopixel Ring"
+    },
+    {
+     "t": "p",
+     "html": "Hopefully I can make a real coffee table out of these units."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 Design"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "Brackets GCode"
+    },
+    {
+     "t": "p",
+     "html": "Circuit on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno STEP File"
+    },
+    {
+     "t": "p",
+     "html": "FSR STEP File"
+    },
+    {
+     "t": "p",
+     "html": "Mini Breadboard STEP File"
+    },
+    {
+     "t": "p",
+     "html": "Code File .INO"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at tokaosama@gmail.com"
+    }
+   ]
+  }
+ ]
+}

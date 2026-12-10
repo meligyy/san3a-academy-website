@@ -1,0 +1,544 @@
+{
+ "slug": "mohamed-ali-airplane-wing-simulation",
+ "name": "Mohamed Ali",
+ "project": "Airplane Wing Simulation",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Education & Kids",
+ "type": "STEM & Coding Kit",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-mohamedali",
+ "pages": [
+  {
+   "title": "[ Mohamed ElMaghrpi ]",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/home"
+  },
+  {
+   "title": "Maker Diploma",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/final-project"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/final-project/final-project-showcase"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-3"
+  },
+  {
+   "title": "Week 4",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-4"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedali/maker-diploma/week-8"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-ali-airplane-wing-simulation/cover.jpg",
+  "w": 1000,
+  "h": 1338
+ },
+ "videos": [
+  {
+   "yt": "AIXhsCeHUAE"
+  },
+  {
+   "yt": "HbJ7dMsUZfk"
+  },
+  {
+   "yt": "kJ4xAEJuyjE"
+  },
+  {
+   "yt": "em5bRSpOpFg"
+  },
+  {
+   "yt": "sV8HCwSh0i0"
+  }
+ ],
+ "words": 704,
+ "thin": false,
+ "excerpt": "I will create a simulation of an airplane wing, how it works, how the air controls it, and how the wing moves up and down.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will create a simulation of an airplane wing, how it works, how the air controls it, and how the wing moves up and down."
+    },
+    {
+     "t": "p",
+     "html": "The wing of the aircraft is primarily responsible for the rise and fall of the aircraft, which is a practical application of Bernoulli's principle. The purpose of this model is to explain and teach this effect."
+    },
+    {
+     "t": "p",
+     "html": "link : <a href=\"https://www.youtube.com/watch?v=ufeky6EIXQ4\" rel=\"nofollow ugc noopener\" target=\"_blank\">How Does A Plane Wing Work?</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/01.webp",
+     "w": 800,
+     "h": 1015
+    },
+    {
+     "t": "p",
+     "html": "Upper part"
+    },
+    {
+     "t": "p",
+     "html": "Top inside details"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Base inside details"
+    },
+    {
+     "t": "p",
+     "html": "There is a middle surface at the base."
+    },
+    {
+     "t": "p",
+     "html": "to fix the components at the bottom without showing the screws."
+    },
+    {
+     "t": "p",
+     "html": "Aluminum bar fixing piece"
+    },
+    {
+     "t": "p",
+     "html": "Limit switch mounting piece"
+    },
+    {
+     "t": "p",
+     "html": "A hole was made to pass the excess lead screw."
+    },
+    {
+     "t": "p",
+     "html": "Holes are made in the base and top to attach the wing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/02.webp",
+     "w": 772,
+     "h": 1148
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "( 3D printing )"
+    },
+    {
+     "t": "p",
+     "html": "[1] I used Cura to determine the appropriate parameters for printing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/03.webp",
+     "w": 800,
+     "h": 629
+    },
+    {
+     "t": "p",
+     "html": "Braket 1 for Ultra Sonic"
+    },
+    {
+     "t": "p",
+     "html": "Braket 2 for limit switch"
+    },
+    {
+     "t": "p",
+     "html": "[2] I printed the parts on the printer \" PRUSA i3 MK2 3D Printer \""
+    },
+    {
+     "t": "p",
+     "html": "Braket 1 for Ultra Sonic"
+    },
+    {
+     "t": "h",
+     "text": "The process:"
+    },
+    {
+     "t": "p",
+     "html": "1st I opened it on Cura, and changed the settings. 2nd I saved the file as \"braket 1 _1G_9min_black_g_code''"
+    },
+    {
+     "t": "p",
+     "html": "3rd I printed it and it was great to see the pattern printed on the machine"
+    },
+    {
+     "t": "p",
+     "html": "Resolution : 0.2mm support type : none Infill : 20%"
+    },
+    {
+     "t": "p",
+     "html": "4th I made the same thing with \" Bracket 2 for Limit switch \""
+    },
+    {
+     "t": "p",
+     "html": "( Laser Cutting )"
+    },
+    {
+     "t": "p",
+     "html": "[2] I used RDworks to determine the appropriate parameters for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Using RDWorks software to prepare the shape for manufacturing on the laser machine."
+    },
+    {
+     "t": "p",
+     "html": "cut ( speed : 40 , power : 45 ) and saved the file as \"ai\"."
+    },
+    {
+     "t": "video",
+     "yt": "AIXhsCeHUAE"
+    },
+    {
+     "t": "p",
+     "html": "The magic begins after that."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/04.webp",
+     "w": 800,
+     "h": 629
+    },
+    {
+     "t": "p",
+     "html": "How I used it?"
+    },
+    {
+     "t": "p",
+     "html": "1) Make sure that the file you're printing is yours. 2) Put your plywood sheet."
+    },
+    {
+     "t": "p",
+     "html": "3) Put the magical tool that holds your sheet. 4) Adjust the focal length."
+    },
+    {
+     "t": "p",
+     "html": "5) Choose the place you want to print by using arrows. 6) Make it the origin point."
+    },
+    {
+     "t": "p",
+     "html": "7) Click on \"frame\" to detect the size. 8) Click on \"start\" to cut."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ultra Sonic"
+    },
+    {
+     "t": "li",
+     "html": "treg --&gt; Arduino pin 9"
+    },
+    {
+     "t": "li",
+     "html": "eco --&gt; Arduino pin 10"
+    },
+    {
+     "t": "p",
+     "html": "Limit switch"
+    },
+    {
+     "t": "li",
+     "html": "signal pin --&gt; Arduino pin 2"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/05.webp",
+     "w": 800,
+     "h": 507
+    },
+    {
+     "t": "p",
+     "html": "Stepper motor"
+    },
+    {
+     "t": "li",
+     "html": "4 pin --&gt; driver a4988"
+    },
+    {
+     "t": "p",
+     "html": "driver A4988"
+    },
+    {
+     "t": "li",
+     "html": "stip pin --&gt; Arduino pin 3"
+    },
+    {
+     "t": "li",
+     "html": "dir pin --&gt; Arduino pin 4"
+    },
+    {
+     "t": "li",
+     "html": "9v to power Arduino, ultra sonic and limit switch"
+    },
+    {
+     "t": "li",
+     "html": "Reduce the load on the 12v adapter"
+    },
+    {
+     "t": "p",
+     "html": "12v to power 4 turbo fans and stepper motor"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "here I define all Arduino pins that going to be used, define the instances for the steppers, as well as some variables need for the program below."
+    },
+    {
+     "t": "p",
+     "html": "In the setup section we set the initial speed values for the steppers, define some pin modes, as well as add the serial begin to show the input data"
+    },
+    {
+     "t": "p",
+     "html": "In the loop section we start by checking"
+    },
+    {
+     "t": "p",
+     "html": "if the ultra sonic sensor is working by printing the distance in serial monitor , then we use the if function to activate the limit switch ,and if the result is 1, the motor operates."
+    },
+    {
+     "t": "p",
+     "html": "Then we used the if function to connect the ultrasonic sensor to the motor."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First I put the wooden parts and basic components together."
+    },
+    {
+     "t": "video",
+     "yt": "HbJ7dMsUZfk"
+    },
+    {
+     "t": "p",
+     "html": "i connected the turbo fans and test it."
+    },
+    {
+     "t": "p",
+     "html": "Then I connected the all electrical circuit."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/06.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
+     "t": "p",
+     "html": "including the limit switch part"
+    },
+    {
+     "t": "video",
+     "yt": "kJ4xAEJuyjE"
+    },
+    {
+     "t": "p",
+     "html": "test the circuit"
+    },
+    {
+     "t": "p",
+     "html": "i used flaxible coupling to protect the turbo fan wire"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/07.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
+     "t": "p",
+     "html": "final result"
+    },
+    {
+     "t": "video",
+     "yt": "em5bRSpOpFg"
+    },
+    {
+     "t": "p",
+     "html": "final result \"video\""
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I didn't know what would happen if the user kept putting his hand in front of the sensor and the motor kept running."
+    },
+    {
+     "t": "li",
+     "html": "Until Menna elbadry suggested to me to add a limit switch to stop the motor at the end, and also return it to the starting point."
+    },
+    {
+     "t": "p",
+     "html": "I'll add a limit button at the bottom, with code that makes the fans go back to the middle when that button is touched."
+    },
+    {
+     "t": "video",
+     "yt": "sV8HCwSh0i0"
+    },
+    {
+     "t": "p",
+     "html": "Limit switch test"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "challenge"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/08.webp",
+     "w": 800,
+     "h": 1161
+    },
+    {
+     "t": "p",
+     "html": "It was a challenge for me to install the aluminum extrusion."
+    },
+    {
+     "t": "p",
+     "html": "solution"
+    },
+    {
+     "t": "p",
+     "html": "I printed laser cut part to fix it."
+    },
+    {
+     "t": "p",
+     "html": "solution upgrade"
+    },
+    {
+     "t": "p",
+     "html": "I have used so many layers of this part"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'll add a limit switch at the bottom, with code that makes the fans go back to the middle when that switches is touched."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "F3d"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Upper part"
+    },
+    {
+     "t": "p",
+     "html": "Brakets"
+    },
+    {
+     "t": "p",
+     "html": "Plates"
+    },
+    {
+     "t": "p",
+     "html": "STL"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Upper part"
+    },
+    {
+     "t": "p",
+     "html": "Brakets"
+    },
+    {
+     "t": "p",
+     "html": "Plates"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [ m8rpi99@gmail.com ]"
+    }
+   ]
+  }
+ ]
+}

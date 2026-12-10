@@ -1,0 +1,2664 @@
+{
+ "slug": "ghareeb-mohamed-3d-wire-bending-machine",
+ "name": "Ghareeb Mohamed",
+ "project": "3D Wire Bending Machine",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Tools & Gadgets",
+ "type": "Maker Tool & Machine",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/home"
+  },
+  {
+   "title": "Week # 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-1-journal"
+  },
+  {
+   "title": "Week # 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-2-journal"
+  },
+  {
+   "title": "Week # 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-3-journal"
+  },
+  {
+   "title": "Week # 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-5-journal"
+  },
+  {
+   "title": "Week # 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-6-journal"
+  },
+  {
+   "title": "Week # 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-7-journal"
+  },
+  {
+   "title": "Week # 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-ghareebmohamed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/cover.jpg",
+  "w": 1000,
+  "h": 538
+ },
+ "videos": [],
+ "words": 4546,
+ "thin": false,
+ "excerpt": "The inspiration behind my design of the bending wire machine as a small device stem from the need for convenience and efficiency in wire bending tasks. By creating a compact and portable machine,…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The inspiration behind my design of the bending wire machine as a small device stem from the need for convenience and efficiency in wire bending tasks. By creating a compact and portable machine, users can easily manipulate wires to their desired shapes and angles without the need for complex and bulky equipment. This design aims to provide a user-friendly solution for various wire bending applications."
+    },
+    {
+     "t": "p",
+     "html": "The machine will consist of a series of rollers to straighten out the wire, with a stepper-driven puller. A second stepper bends the wire into shape, creating squares, hexagons and other shapes under the control of an Arduino/CNC shield."
+    },
+    {
+     "t": "p",
+     "html": "1- Wires roll, 2- Series of rollers for adjustment wires, 3- Stepper for pulling wire, 4- Stepper for bending wire."
+    },
+    {
+     "t": "p",
+     "html": "Inspiration Idea Link : <a href=\"https://www.youtube.com/watch?v=WENEK-LJA6E\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=WENEK-LJA6E</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/01.webp",
+     "w": 512,
+     "h": 373
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 is a powerful software that allows me to efficiently model and design my ideas with precision."
+    },
+    {
+     "t": "p",
+     "html": "Tools of Modelling"
+    },
+    {
+     "t": "p",
+     "html": "Using tools like Gear Generator and Motion Link greatly enhance the accuracy and efficiency of my modeling process."
+    },
+    {
+     "t": "p",
+     "html": "Site of Blocks"
+    },
+    {
+     "t": "p",
+     "html": "I frequently utilize blocks from GRABCAD to enhance my modeling projects, providing efficiency and accuracy to my designs."
+    },
+    {
+     "t": "p",
+     "html": "Parts of Design Modelling"
+    },
+    {
+     "t": "p",
+     "html": "Modelling and Sketching 3D Parts on FUSION 360"
+    },
+    {
+     "t": "p",
+     "html": "1-Straightness Rolls Modelling 3D"
+    },
+    {
+     "t": "p",
+     "html": "1-Sketch Main draw"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude 2.5 mm"
+    },
+    {
+     "t": "p",
+     "html": "3-Sketch top draw"
+    },
+    {
+     "t": "p",
+     "html": "4-Extrude 2.5 mm"
+    },
+    {
+     "t": "p",
+     "html": "5-Extrude 10 mm"
+    },
+    {
+     "t": "p",
+     "html": "6-Fillet edges .5 mm"
+    },
+    {
+     "t": "p",
+     "html": "2-Feeder Support Gear 3D"
+    },
+    {
+     "t": "p",
+     "html": "1-Sketch Main draw"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude 7 mm"
+    },
+    {
+     "t": "p",
+     "html": "3-Fixation Part 3D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw Sketch 1"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude 22 mm"
+    },
+    {
+     "t": "p",
+     "html": "3-Extrude 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "4-Draw Sketch 2"
+    },
+    {
+     "t": "p",
+     "html": "5-Extrude 33 mm"
+    },
+    {
+     "t": "p",
+     "html": "6-Draw Sketch 3"
+    },
+    {
+     "t": "p",
+     "html": "7-Extrude 15 mm"
+    },
+    {
+     "t": "p",
+     "html": "8-Draw Sketch 4"
+    },
+    {
+     "t": "p",
+     "html": "9-Extrude 3mm cut"
+    },
+    {
+     "t": "p",
+     "html": "10-Extrude 3mm cut"
+    },
+    {
+     "t": "p",
+     "html": "11-Extrude 3mm cut"
+    },
+    {
+     "t": "p",
+     "html": "12-Fillet edges 5mm"
+    },
+    {
+     "t": "p",
+     "html": "4-Main Gear Part 3D"
+    },
+    {
+     "t": "p",
+     "html": "From toolbars, I click on UTILIES icon then I click on ADD-INS, from this I choice Scripts and adds-ins."
+    },
+    {
+     "t": "p",
+     "html": "From this tab, I choice SpurGear and double click on this icon."
+    },
+    {
+     "t": "p",
+     "html": "GF (GEAR GENERATOR) is another tool to create GEAR."
+    },
+    {
+     "t": "p",
+     "html": "5-Bending Head Part 3D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw Sketch 1"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude 12mm"
+    },
+    {
+     "t": "p",
+     "html": "3-Extrude 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "4-Extrude 7mm cut"
+    },
+    {
+     "t": "p",
+     "html": "5-Chamfer 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "6-Openning hole"
+    },
+    {
+     "t": "p",
+     "html": "From SOLID tap select Hole icon"
+    },
+    {
+     "t": "p",
+     "html": "This window will open select face of the hole."
+    },
+    {
+     "t": "p",
+     "html": "Determine the length of hole 10.50mm, and wide determined by select size of Screw M3"
+    },
+    {
+     "t": "p",
+     "html": "6-Holder Stepper Part 3D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw Sketch"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "3-Extrude 30 mm"
+    },
+    {
+     "t": "p",
+     "html": "4-Fillet 15 mm"
+    },
+    {
+     "t": "p",
+     "html": "7-Servo Gear Part 3D"
+    },
+    {
+     "t": "p",
+     "html": "GF (GEAR GENERATOR) is another tool to create GEAR."
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch on the surface of GEAR."
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude holes 13 mm cut."
+    },
+    {
+     "t": "p",
+     "html": "Modelling and Sketching 2D Parts on FUSION 360"
+    },
+    {
+     "t": "p",
+     "html": "8-Base Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch 1, Main body"
+    },
+    {
+     "t": "p",
+     "html": "2-Draw sketch 2, Components slots"
+    },
+    {
+     "t": "p",
+     "html": "Power Connector holes"
+    },
+    {
+     "t": "p",
+     "html": "L298n holes"
+    },
+    {
+     "t": "p",
+     "html": "IR- Sensor slot"
+    },
+    {
+     "t": "p",
+     "html": "Arduino uno holes"
+    },
+    {
+     "t": "p",
+     "html": "3-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "9-Top Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch Main body"
+    },
+    {
+     "t": "p",
+     "html": "Wire holder slot"
+    },
+    {
+     "t": "p",
+     "html": "Adjustment rolls slots"
+    },
+    {
+     "t": "p",
+     "html": "Alignment slots"
+    },
+    {
+     "t": "p",
+     "html": "Feeder support gear"
+    },
+    {
+     "t": "p",
+     "html": "IR-Sensor slot"
+    },
+    {
+     "t": "p",
+     "html": "Feeder Stepper slots"
+    },
+    {
+     "t": "p",
+     "html": "Fixation part slots"
+    },
+    {
+     "t": "p",
+     "html": "T-Slot dimension"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "10-Main Side Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch Main body"
+    },
+    {
+     "t": "p",
+     "html": "Draw Word with dimensions"
+    },
+    {
+     "t": "p",
+     "html": "Draw LCD-I2C slots and ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "2-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "11-Second Side Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch Main body 2-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "12-Back Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch Main body 2-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "13-Front Part 2D"
+    },
+    {
+     "t": "p",
+     "html": "1-Draw sketch Main body 2-Extrude body 3mm."
+    },
+    {
+     "t": "p",
+     "html": "3D Render shots for Final design &amp; Motion Link Simulation"
+    },
+    {
+     "t": "p",
+     "html": "Apperance, I choice theses material for Design"
+    },
+    {
+     "t": "p",
+     "html": "Motion Link Simulation"
+    },
+    {
+     "t": "p",
+     "html": "Software for 3D parts"
+    },
+    {
+     "t": "p",
+     "html": "UltiMaker Cura 5.4 makes it easier than ever to remove brims and supports from your finished prints."
+    },
+    {
+     "t": "p",
+     "html": "Software for Nesting"
+    },
+    {
+     "t": "p",
+     "html": "Deepnest is an open source nesting application, great for laser cutters, plasma cutters, and other CNC machines."
+    },
+    {
+     "t": "p",
+     "html": "Software for 2D parts"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD is a cost-effective laser motion control software. Graphic format like AI, PLT, DXF, and NC."
+    },
+    {
+     "t": "p",
+     "html": "Printing process was 0.2 mm layer height, 30 % infill density, infill pattern zigzag, nozzle temperature 215 °C, bed temperature 60 °C, speed of printing 60 mm/s, with support Touching Build plate, and Adhesion Brim."
+    },
+    {
+     "t": "p",
+     "html": "Nesting process, import parts with rectangle for material sheet 40 * 60 cm to NEST into it, select the rectangle shape and start nest."
+    },
+    {
+     "t": "p",
+     "html": "It will run nesting and generates alternative distribution for parts, you can choice the best one. then you export DXF file."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting Process, I used Cut Mode for my design's parts with 15.00 speed and 70.00 power."
+    },
+    {
+     "t": "p",
+     "html": "Tool of Printing process"
+    },
+    {
+     "t": "p",
+     "html": "The Prusa i3 MK3S+ is a reliable and versatile 3D printer with advanced features for high-quality printing."
+    },
+    {
+     "t": "p",
+     "html": "Tool of Lasercutting process"
+    },
+    {
+     "t": "p",
+     "html": "The Malky ML64 laser cut machine is a high-performance device that offers precise and efficient cutting capabilities."
+    },
+    {
+     "t": "p",
+     "html": "Materialspla"
+    },
+    {
+     "t": "p",
+     "html": "eSun PLA+ 1.75mm 3D Printing Filament 1kg-White"
+    },
+    {
+     "t": "p",
+     "html": "HDF varnished Beech Bavaria 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "3D printing components"
+    },
+    {
+     "t": "p",
+     "html": "2D laser cutting parts"
+    },
+    {
+     "t": "p",
+     "html": "Laser machine during cutting 2D parts"
+    },
+    {
+     "t": "h",
+     "text": "External Component"
+    },
+    {
+     "t": "p",
+     "html": "SIX Piece of 625-2RS Deep Groove Ball Bearing 5x16x5mm."
+    },
+    {
+     "t": "p",
+     "html": "625-2RS"
+    },
+    {
+     "t": "p",
+     "html": "TWO Piece of 10MM THREADED HOLLOW TUBE -UT TO SIZE 4 X 10MM NUTS."
+    },
+    {
+     "t": "p",
+     "html": "10mm Threaded Hollow Tube"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/02.webp",
+     "w": 783,
+     "h": 562
+    },
+    {
+     "t": "p",
+     "html": "ONE Piece of SKF 6000-2Z Single Row Deep Groove Ball Bearing-, 10mm I.D, 26mm O.D"
+    },
+    {
+     "t": "p",
+     "html": "SKF 6000-2Z"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software Fritzing"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/03.webp",
+     "w": 749,
+     "h": 392
+    },
+    {
+     "t": "p",
+     "html": "Fritzing is a user-friendly software used for designing electronic circuits, creating PCB layouts, and simulating circuits."
+    },
+    {
+     "t": "p",
+     "html": "Software Arduino IDE for coding run"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE is a software used to write, compile, and upload code to Arduino boards for controlling various projects."
+    },
+    {
+     "t": "h",
+     "text": "Components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno is a microcontroller board based on (<a href=\"http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">datasheet</a>). It has 14 digital input/output pins , 6 analog."
+    },
+    {
+     "t": "p",
+     "html": "Breadboard is a construction base used to build semi-permanent prototypes of electronic circuits."
+    },
+    {
+     "t": "p",
+     "html": "The HC-05 is a serial to Bluetooth module allows a microcontroller and an Android phone connection."
+    },
+    {
+     "t": "p",
+     "html": "The Stepper Motor NEMA 17 is a compact and versatile motor used for precise control in various applications."
+    },
+    {
+     "t": "p",
+     "html": "The L298N driver is a motor driver module that provides control for two DC motors or one stepper motor."
+    },
+    {
+     "t": "p",
+     "html": "A servo motor is a device that provides precise control of angular or linear position, speed, and acceleration."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer, the main function of this is to convert the signal from audio to sound, may be electromechanical."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://circuit.rocks/tags/lcd\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD</a>, this I2C interface <a href=\"https://circuit.rocks/tags/lcd\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD</a> module, you only need 2 lines (I2C) to display the information."
+    },
+    {
+     "t": "p",
+     "html": "The IR-Sensor module detects infrared radiation, allowing electronic devices to interact with their surroundings."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.bing.com/ck/a?!&amp;&amp;p=f8b31ad63021f214JmltdHM9MTY5MzI2NzIwMCZpZ3VpZD0wZjc5YWM2YS0xNmQzLTY4MTItM2ZlOS1iZWY5MTcwZTY5NTcmaW5zaWQ9NTg1Ng&amp;ptn=3&amp;hsh=3&amp;fclid=0f79ac6a-16d3-6812-3fe9-bef9170e6957&amp;psq=JUMPER+WIRES&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvSnVtcF93aXJl&amp;ntb=1\" rel=\"nofollow ugc noopener\" target=\"_blank\">A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end</a>."
+    },
+    {
+     "t": "p",
+     "html": "An on/off switch is a simple mechanism used to control the flow of electricity in a device."
+    },
+    {
+     "t": "p",
+     "html": "An adaptor 12v is a device that converts electricity from a power source to a 12-volt output for various applications."
+    },
+    {
+     "t": "h",
+     "text": "Circuit on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Components on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "The circuit has the following components (1- Arduino uno, 2- Stepper NEMA 17, 3- L298n module, 4- Bluetooth module, 5- IR-Sensor, 6-12V power source, 7-Servo Motor, 8-ON/OFF Switch, 9-LCD-I2C, 10-Buzzer, and 11- breadboard)."
+    },
+    {
+     "t": "p",
+     "html": "Steps of components connecting process on Fritzing."
+    },
+    {
+     "t": "p",
+     "html": "1- I connected negative and 5v wires from Arduino to breadboard through On/Off switch."
+    },
+    {
+     "t": "p",
+     "html": "2- I connected 12 V on Bread board to feed Steppers, and connected negative with negative from Arduino to get Common Negative line."
+    },
+    {
+     "t": "p",
+     "html": "3-I connected L298n with power from 12V on bread board, then connected pins of drivers the first 2-3-5-6, the second 8-9-10-11 on Arduino."
+    },
+    {
+     "t": "p",
+     "html": "4- I connected Steppers with L298n Drivers as shown."
+    },
+    {
+     "t": "p",
+     "html": "5- I connected LCD-I2C Negative and Positive with Breadboard, SCL and SDA with Arduino as shown."
+    },
+    {
+     "t": "p",
+     "html": "6- I connected Servo motor Negative and Positive with Breadboard, Signal pin with pin 4 on Arduino as shown."
+    },
+    {
+     "t": "p",
+     "html": "7- Bluetooth module had been connected with positive and negative on Breadboard, and RXD Bluetooth with TXD Arduino, TXD Bluetooth with RXD Arduino."
+    },
+    {
+     "t": "p",
+     "html": "8- I connected IR-Sensor Negative and Positive with Breadboard, Output pin with pin 4 on Arduino as shown."
+    },
+    {
+     "t": "p",
+     "html": "9- Buzzer module had been connected with positive with pin 13 on Arduino and negative on Breadboard."
+    },
+    {
+     "t": "p",
+     "html": "Inputs Components"
+    },
+    {
+     "t": "p",
+     "html": "1- Arduino Uno, used as an input component to code, which run operation and tasks."
+    },
+    {
+     "t": "p",
+     "html": "2- On/Off Switch, used to switch power to circuit."
+    },
+    {
+     "t": "p",
+     "html": "3- Bluetooth module, used to give orders to Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Outputs Components"
+    },
+    {
+     "t": "p",
+     "html": "1-Buzzer, give sound when IR read low (no wire available)."
+    },
+    {
+     "t": "p",
+     "html": "2- Servo motor moves according to code to give 3d axis."
+    },
+    {
+     "t": "p",
+     "html": "3- Stepper motor moves according to code to feed wires and bending wire."
+    },
+    {
+     "t": "p",
+     "html": "4-LCD light to show some data and quotes."
+    },
+    {
+     "t": "p",
+     "html": "Screen shot of final circuit on Fritzing."
+    },
+    {
+     "t": "p",
+     "html": "Circuit on Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "FINAL PROJECT CIRCUIT"
+    },
+    {
+     "t": "p",
+     "html": "FINAL PROJECT COMPONENTS"
+    },
+    {
+     "t": "p",
+     "html": "The power Source for Arduino Uno 5V or 9V."
+    },
+    {
+     "t": "p",
+     "html": "The Arduino Uno can be powered using a USB cable or adaptor with a 5V or 9V output. This is particularly useful when the device needs to be fixed in a certain location. The USB cable or adaptor provides a reliable power source for the Arduino Uno’s operation."
+    },
+    {
+     "t": "p",
+     "html": "The power Source for Stepper motors 12V."
+    },
+    {
+     "t": "p",
+     "html": "An adaptor with a voltage output of 12V can be used to power a stepper motor. This voltage is suitable for providing the necessary power to drive the motor and control its movement accurately and efficiently."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#define ir 12"
+    },
+    {
+     "t": "p",
+     "html": "#define buzzer 13"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27,16,2);"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Stepper.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "const int stepsPerRevolution = 200; // change this to fit the number of steps per revolution"
+    },
+    {
+     "t": "p",
+     "html": "// for your motor"
+    },
+    {
+     "t": "p",
+     "html": "int pos = 0; // variable to store the servo position"
+    },
+    {
+     "t": "p",
+     "html": "int obstacle;"
+    },
+    {
+     "t": "p",
+     "html": "char reading=0;"
+    },
+    {
+     "t": "p",
+     "html": "// initialize the stepper library on pins 8 through 11:"
+    },
+    {
+     "t": "p",
+     "html": "Stepper myStepper1(stepsPerRevolution, 2, 3, 5, 6);"
+    },
+    {
+     "t": "p",
+     "html": "Stepper myStepper2(stepsPerRevolution, 8, 9, 10, 11);"
+    },
+    {
+     "t": "p",
+     "html": "Servo myservo;"
+    },
+    {
+     "t": "p",
+     "html": "Part of Definations"
+    },
+    {
+     "t": "p",
+     "html": "List of Components and Items defined."
+    },
+    {
+     "t": "p",
+     "html": "This code is written in the Arduino programming language and is used to control various components such as a liquid crystal display (LCD), a stepper motor, a servo motor, and a buzzer."
+    },
+    {
+     "t": "p",
+     "html": "The code starts by defining the pin number for the buzzer as 13. The following lines include the necessary libraries for the LCD and the stepper motor. The LCD is initialized with its address (0x27), the number of columns (16), and the number of rows (2). Two stepper motors are also initialized using the Stepper library, with their respective pins defined."
+    },
+    {
+     "t": "p",
+     "html": "The code then declares some variables, such as “pos” to store the servo motor position and “obstacle” to store the obstacle reading. The “reading” variable is used to read input from sensors or switches."
+    },
+    {
+     "t": "p",
+     "html": "The main code inside loop function is to control the movement of the stepper motors, display information on the LCD, and respond to input from sensors or switches. The servo motor can also be controlled using the “myservo” object and the “pos” variable."
+    },
+    {
+     "t": "p",
+     "html": "this code sets up the necessary components and provides a framework to control them."
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "// put your setup code here, to run once:"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ir, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(buzzer, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init(); // initialize the lcd"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.setSpeed(60);"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.setSpeed(60);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.attach(7);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"3D.WIRE.BENDING\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0,1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"GHAREEB.MOHAMED\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(5000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of Void Setup"
+    },
+    {
+     "t": "p",
+     "html": "This code is for setting up a system that controls a 3D wire bending machine. The setup function is called once at the beginning."
+    },
+    {
+     "t": "p",
+     "html": "It initializes various components such as an infrared sensor (ir) as an input and a buzzer as an output."
+    },
+    {
+     "t": "p",
+     "html": "It also initializes an LCD display and sets the backlight on."
+    },
+    {
+     "t": "p",
+     "html": "The serial communication is started at rate of 9600."
+    },
+    {
+     "t": "p",
+     "html": "The code also sets the speed of two stepper motors (myStepper1 and myStepper2) to 60."
+    },
+    {
+     "t": "p",
+     "html": "It attaches a servo motor (myservo) to pin 7."
+    },
+    {
+     "t": "p",
+     "html": "The LCD display is used to print some text and then cleared after a delay of 5 seconds."
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "obstacle = digitalRead(ir);"
+    },
+    {
+     "t": "p",
+     "html": "if (obstacle == LOW){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(buzzer, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(Serial.available() &gt;0) {"
+    },
+    {
+     "t": "p",
+     "html": "reading=Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == 's')"
+    },
+    {
+     "t": "p",
+     "html": "return;"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == 'f')"
+    },
+    {
+     "t": "p",
+     "html": "feedWire();"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == 'r')"
+    },
+    {
+     "t": "p",
+     "html": "drawRectangle();"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == 'c')"
+    },
+    {
+     "t": "p",
+     "html": "drawCircle();"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == 'x')"
+    },
+    {
+     "t": "p",
+     "html": "drawHexagonal();"
+    },
+    {
+     "t": "p",
+     "html": "if(reading == '3')"
+    },
+    {
+     "t": "p",
+     "html": "draw3Dshap();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of Void Loop"
+    },
+    {
+     "t": "p",
+     "html": "This code checks for an obstacle using an IR sensor. If an obstacle is detected, the buzzer is set to low. If no obstacle is detected, the buzzer is set to high."
+    },
+    {
+     "t": "p",
+     "html": "then checks if there is any input available from the serial communication. If there is, it reads the input and stores it in the variable “reading”."
+    },
+    {
+     "t": "p",
+     "html": "Based on the value of “reading”, the code executes different functions."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘s’, the loop is exited."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘f’, the function “feedWire()” is called."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘r’, the function “drawRectangle()” is called."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘c’, the function “drawCircle()” is called."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘x’, the function “drawHexagonal()” is called."
+    },
+    {
+     "t": "p",
+     "html": "If “reading” is equal to ‘3’, the function “draw3Dshap()” is called."
+    },
+    {
+     "t": "p",
+     "html": "void feedWire(){"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"FEEDING WIRE\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding wire\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(750);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of FEEDING WIRE"
+    },
+    {
+     "t": "p",
+     "html": "This code sets the cursor on an LCD display to print “FEEDING WIRE”, waits 3 seconds, prints “feeding wire” to the serial monitor"
+    },
+    {
+     "t": "p",
+     "html": "Then moves a stepper motor 750 steps, waits 1 second, and clears the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "void draw3Dshap(){"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"3D_SHAPE\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(pos +180);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(200);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(200);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(pos);"
+    },
+    {
+     "t": "p",
+     "html": "delay(2000);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(250);"
+    },
+    {
+     "t": "p",
+     "html": "delay(5000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of 3D SHAPE CODE"
+    },
+    {
+     "t": "p",
+     "html": "The code is a function called “draw3Dshape” that controls the movement of a 3D shape using a servo motor and two stepper motors."
+    },
+    {
+     "t": "p",
+     "html": "First, it sets the cursor on an LCD display and prints “3D_SHAPE” for 3 seconds."
+    },
+    {
+     "t": "p",
+     "html": "Then, it moves the servo motor to a certain position."
+    },
+    {
+     "t": "p",
+     "html": "Next, it sends a command to the serial monitor and moves one of the stepper motors 200 steps. After a delay, it moves the other stepper motor 50 steps in one direction and then 50 steps in the opposite direction."
+    },
+    {
+     "t": "p",
+     "html": "It then repeats the process of moving the servo motor, stepper motors, and printing to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "Finally, it moves the first stepper motor 250 steps, adds a delay, and clears the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "void drawCircle(){"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"CIRCLE\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(25);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(5000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of CIRCLE CODE"
+    },
+    {
+     "t": "p",
+     "html": "This code defines a function called “drawCircle” that is responsible for drawing a circle."
+    },
+    {
+     "t": "p",
+     "html": "It starts by setting the cursor on an LCD display to position (2,0) and printing the word “CIRCLE”. Then, there is a delay of 3 seconds."
+    },
+    {
+     "t": "p",
+     "html": "After the initial setup, the code enters a loop that repeats a sequence of steps and delays multiple times."
+    },
+    {
+     "t": "p",
+     "html": "This sequence involves controlling two stepper motors, myStepper1 and myStepper2."
+    },
+    {
+     "t": "p",
+     "html": "The sequence consists of feeding the myStepper1 motor by 25 steps, followed by bending the myStepper2 motor by 50 steps and then bending it back by -50 steps."
+    },
+    {
+     "t": "p",
+     "html": "This sequence is repeated multiple times with a delay of 500 milliseconds between each step."
+    },
+    {
+     "t": "p",
+     "html": "Finally, after the loop finishes, there is one more feeding step of 100 steps for myStepper1 followed by a delay of 5 seconds. The LCD display is then cleared."
+    },
+    {
+     "t": "p",
+     "html": "void drawHexagonal(){"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"HEXAGONAL\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-30);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(150);"
+    },
+    {
+     "t": "p",
+     "html": "delay(5000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of HEXAGONALCODE"
+    },
+    {
+     "t": "p",
+     "html": "This code is for drawing a hexagonal shape using a stepper motor."
+    },
+    {
+     "t": "p",
+     "html": "It starts by setting cursor position on an LCD screen and printing “HEXAGONAL”. Then, it waits for 3 seconds using the delay function."
+    },
+    {
+     "t": "p",
+     "html": "After that, it starts a series of movements for the stepper motor."
+    },
+    {
+     "t": "p",
+     "html": "It first moves the motor 100 steps in one direction, followed by a delay of 500 milliseconds."
+    },
+    {
+     "t": "p",
+     "html": "Then, it moves the motor 30 steps in one direction, followed by another delay of 500 milliseconds. It then moves the motor back 30 steps and waits again."
+    },
+    {
+     "t": "p",
+     "html": "This process is repeated multiple times."
+    },
+    {
+     "t": "p",
+     "html": "Finally, the motor is moved 150 steps in one direction, followed by a delay of 5 seconds."
+    },
+    {
+     "t": "p",
+     "html": "The LCD screen is then cleared."
+    },
+    {
+     "t": "p",
+     "html": "void drawRectangle(){"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(2,0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"RECTANGLE\");"
+    },
+    {
+     "t": "p",
+     "html": "delay(3000);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(150);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(100);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"bending 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper2.step(-50);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"feeding 1\");"
+    },
+    {
+     "t": "p",
+     "html": "myStepper1.step(150);"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Part of RECTANGLE CODE"
+    },
+    {
+     "t": "p",
+     "html": "This code defines a function called “drawRectangle” that is used to draw a rectangle on an LCD screen."
+    },
+    {
+     "t": "p",
+     "html": "The function first sets the cursor position on the LCD screen and prints the text “RECTANGLE”. It then waits for 3 seconds using the delay function."
+    },
+    {
+     "t": "p",
+     "html": "Next, the code controls two stepper motors, myStepper1 and myStepper2, perform a series of movements to draw the rectangle. The first stepper motor is used to control the feeding movement, while the second stepper motor is used to control the bending movement."
+    },
+    {
+     "t": "p",
+     "html": "The code prints messages to serial monitor indicating the actions being taken."
+    },
+    {
+     "t": "p",
+     "html": "The code repeats a sequence of movements for each side of the rectangle, including feeding and bending actions."
+    },
+    {
+     "t": "p",
+     "html": "After completing the rectangle, the code clears the LCD screen."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Real Component of the circuit"
+    },
+    {
+     "t": "li",
+     "html": "Arduino uno"
+    },
+    {
+     "t": "li",
+     "html": "Stepper NEMA 17"
+    },
+    {
+     "t": "li",
+     "html": "L298n module"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module"
+    },
+    {
+     "t": "li",
+     "html": "IR-Sensor"
+    },
+    {
+     "t": "li",
+     "html": "12V power source"
+    },
+    {
+     "t": "li",
+     "html": "Servo Motor"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "li",
+     "html": "LCD-I2C"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Power socket"
+    },
+    {
+     "t": "li",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Steps of circuit connection"
+    },
+    {
+     "t": "p",
+     "html": "1- I connected positive and negative of power 5V from Arduino pins."
+    },
+    {
+     "t": "p",
+     "html": "2- I connected positive and negative of power 12V from Power socket."
+    },
+    {
+     "t": "p",
+     "html": "3-IR Sensor has connected positive and negative pins with bread board, Output pin with pin 12 on Arduino."
+    },
+    {
+     "t": "p",
+     "html": "4- Buzzer has been connected positive with pin 13 on Arduino and negative with Breadboard."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/04.webp",
+     "w": 800,
+     "h": 495
+    },
+    {
+     "t": "p",
+     "html": "5-LCD-I2C has connected positive and negative pins with bread board, SDA and SCL connected with Arduino."
+    },
+    {
+     "t": "p",
+     "html": "6- Servo has been connected positive and negative pins with bread board, and Signal with pin 4 on Arduino and negative with Breadboard."
+    },
+    {
+     "t": "p",
+     "html": "7- I connected positive and negative of Bluetooth on breadboard, TXD pin with pin 0, RXD pin with pin 1."
+    },
+    {
+     "t": "p",
+     "html": "8- L298n has been connected has connected positive and negative pins with 12V source on bread board, and four pins connected to Arduino according to stepper, one connected with 2,3,5,6, the second with 8,9,10,11 on Arduino and Terminals Pins with Steppers."
+    },
+    {
+     "t": "p",
+     "html": "9-The connection between L298n with Stepper."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "10-Last connections on Arduino for all components."
+    },
+    {
+     "t": "p",
+     "html": "Testing operation"
+    },
+    {
+     "t": "p",
+     "html": "Stepper with Servo Testing"
+    },
+    {
+     "t": "p",
+     "html": "IR-Sensor Testing"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/06.webp",
+     "w": 800,
+     "h": 345
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting and 3D Printing components"
+    },
+    {
+     "t": "p",
+     "html": "1- Front part with Servo and Components"
+    },
+    {
+     "t": "p",
+     "html": "2- Front part after assembly and integrate Servo"
+    },
+    {
+     "t": "p",
+     "html": "3- Main side part with LCD-I2C and ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "4- Main side part after assembly and integrate LCD and ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "5- Base part with Arduino Uno, IR-Sensor, L289n Driver, and Power Socket"
+    },
+    {
+     "t": "p",
+     "html": "6- Base part after assembly and integrate Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "7- Base part after assembly and integrate Power Socket and L298n Drivers"
+    },
+    {
+     "t": "p",
+     "html": "8- Base part after assembly and integrate IR-Sensor"
+    },
+    {
+     "t": "p",
+     "html": "9- Top part with Feeder Stepper and Components"
+    },
+    {
+     "t": "p",
+     "html": "10-Replace Black Tire of 625-2RS with 3d printed part"
+    },
+    {
+     "t": "p",
+     "html": "11- Two ball bearings, the new printed part has extension to guide wires"
+    },
+    {
+     "t": "p",
+     "html": "12-Rolls of Straightness after assembly"
+    },
+    {
+     "t": "p",
+     "html": "13- Metal piece to align wire in its path"
+    },
+    {
+     "t": "p",
+     "html": "14- Feeder Stepper has been installed"
+    },
+    {
+     "t": "p",
+     "html": "15-Support feeder gear has been installed"
+    },
+    {
+     "t": "p",
+     "html": "16- Fixation part has been installed"
+    },
+    {
+     "t": "p",
+     "html": "17-Starting assembly side parts of design"
+    },
+    {
+     "t": "p",
+     "html": "18- Top and Front part have been assembled"
+    },
+    {
+     "t": "p",
+     "html": "19- Bending Stepper, holder, and Tube of feeding"
+    },
+    {
+     "t": "p",
+     "html": "20-The head of bending has been installed"
+    },
+    {
+     "t": "p",
+     "html": "21-The tube and stepper holder have been assembled together"
+    },
+    {
+     "t": "p",
+     "html": "22- I made engrave in the holder gear to tie with screw and fixed with ball bearing"
+    },
+    {
+     "t": "p",
+     "html": "23-I installed the Tube and holder with the machine body through Fixation part"
+    },
+    {
+     "t": "p",
+     "html": "22- I installed the Stepper motor with holder, and made this Pins and tied it with the head"
+    },
+    {
+     "t": "p",
+     "html": "23-I connected the circuit and wires to breadboard and Arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "24-Installation Arduino and breadboard"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/07.webp",
+     "w": 800,
+     "h": 439
+    },
+    {
+     "t": "p",
+     "html": "The Final 3D- WIRE BENDING machine"
+    },
+    {
+     "t": "p",
+     "html": "FINAL 3D WIRE BENDING MACHINE OPERATION"
+    },
+    {
+     "t": "p",
+     "html": "Operation of Printing 2D and 3D shapes"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hussein Essam is a knowledgeable Professor who assisted me in comprehending the principles of operating Stepper motors. He provided valuable components for practical exercises."
+    },
+    {
+     "t": "p",
+     "html": "Ahmed Khaled is a talented instructor who assists me with circuitry and coding, making complex tasks seem effortless."
+    },
+    {
+     "t": "p",
+     "html": "Ahmed Atef is a knowledgeable instructor who assists in replacing electronic components and provides project guidance."
+    },
+    {
+     "t": "p",
+     "html": "Mohamed Ali is a skilled coder who has assisted me in developing functions for my project."
+    },
+    {
+     "t": "p",
+     "html": "Hamza Gad was instrumental in resolving my power and stepper motor feeding issues in my project."
+    },
+    {
+     "t": "p",
+     "html": "Mahmoud is a teaching assistant at the mechanical department, providing valuable guidance and assistance in designing mechanical parts for projects."
+    },
+    {
+     "t": "p",
+     "html": "Youssef Mohamed has been instrumental in assisting me with coding and providing valuable project ideas."
+    },
+    {
+     "t": "p",
+     "html": "I assisted my friend in design and modelling on Fusion 360, offering guidance and support throughout the process."
+    },
+    {
+     "t": "p",
+     "html": "My friend has been incredibly supportive in my project, particularly in coding. They have been instrumental in helping me understand complex concepts and providing me with valuable components that have greatly enhanced the final product. I am truly grateful for their assistance."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Hussein Essam and Mahmoud are the individuals I am seeking assistance from, along with instructors, for my project."
+    },
+    {
+     "t": "p",
+     "html": "Issue 1"
+    },
+    {
+     "t": "p",
+     "html": "When attempting to run two stepper motors together, both requiring a 12V power source, I encountered an issue. Despite connecting them to a 12V, 2A adaptor, the motors did not function properly."
+    },
+    {
+     "t": "p",
+     "html": "The solution was to either increase the amperage of the adaptor or use a separate adaptor for each stepper motor."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ghareeb-mohamed-3d-wire-bending-machine/08.webp",
+     "w": 800,
+     "h": 527
+    },
+    {
+     "t": "p",
+     "html": "Issue 2"
+    },
+    {
+     "t": "p",
+     "html": "The feeding of wires issue occurs when the support gear moves while wires are being fed through the feeder stepper."
+    },
+    {
+     "t": "p",
+     "html": "To address this problem, a solution was implemented by tying the axis of the stepper with the axis of the support gear using a Steel Spring. This tightening mechanism ensures that the wires are fed smoothly and securely, adjusting to the thickness of the wire"
+    },
+    {
+     "t": "p",
+     "html": "Issue 3"
+    },
+    {
+     "t": "p",
+     "html": "The bending issue occurred when the head was bent left or right, causing the wire to remain in the last position and preventing correct bending."
+    },
+    {
+     "t": "p",
+     "html": "To resolve this, the head was given an axis and bending was restricted to one direction only. This solution was tested and proved to work successfully."
+    },
+    {
+     "t": "p",
+     "html": "Issue 4"
+    },
+    {
+     "t": "p",
+     "html": "The issue of searching for mechanical components like ball bearings locally is that they may not always be readily available. This can lead to delays in repairs or production. Using components that are not easily found locally may require longer times to found or higher costs, making it challenging to meet deadlines."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In order to accommodate bending large shapes and enhance design complexity, the device’s design is being modified. Stepping up its capabilities, the current stepper is being replaced with a more powerful alternative. Additionally, incorporating ready-made items will further enhance the device’s functionality and efficiency."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "FINAL PROJECT-3D WIRE BENDING MACHINE (F3Z)"
+    },
+    {
+     "t": "p",
+     "html": "FINAL PROJECT LASER CUTTING PARTS (DXF)"
+    },
+    {
+     "t": "p",
+     "html": "3D BENDING WIRE MACHINE-3D PRINTING PARTS (STL)"
+    },
+    {
+     "t": "p",
+     "html": "FINAL PROJECT CIRCUIT (FZZ)"
+    },
+    {
+     "t": "p",
+     "html": "FINAL PROJECT COMPONENTS (FZZ)"
+    },
+    {
+     "t": "p",
+     "html": "3D BENDING WIRE MACHINE-FINAL CODE SHAPES"
+    },
+    {
+     "t": "h",
+     "text": "[eng_ghareeb25@yahoo.com]"
+    }
+   ]
+  }
+ ]
+}

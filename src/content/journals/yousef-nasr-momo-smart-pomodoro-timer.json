@@ -1,0 +1,1322 @@
+{
+ "slug": "yousef-nasr-momo-smart-pomodoro-timer",
+ "name": "Yousef Nasr",
+ "project": "MOMO Smart Pomodoro Timer",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Time & Productivity",
+ "type": "Timer & Focus Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-yousef-nasr",
+ "pages": [
+  {
+   "title": "Yousef A. Nasr",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-yousef-nasr/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/cover.jpg",
+  "w": 1000,
+  "h": 620
+ },
+ "videos": [],
+ "words": 4628,
+ "thin": false,
+ "excerpt": "My relationship with focus is... complicated to say the least, I've got approximately 70 browser tabs open at any given point in time, half of which I do not remember what are for, But I'd argue that…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "『M𖣠M𖣠』"
+    },
+    {
+     "t": "h",
+     "text": "A Smart Pomodoro Timer ⏱"
+    },
+    {
+     "t": "h",
+     "text": "𓆩 FOCUS? 𓆪"
+    },
+    {
+     "t": "p",
+     "html": "My relationship with focus is... complicated to say the least, I've got approximately 70 browser tabs open at any given point in time, half of which I do not remember what are for, But I'd argue that it's not entirely my fault..."
+    },
+    {
+     "t": "p",
+     "html": "This world is full of distractions, every pixel on any device you own begs for your attention, So what do we do?"
+    },
+    {
+     "t": "p",
+     "html": "Well there's a lot of methods and solutions, but my favorite is the Pomodoro technique, a time management method developed by Francesco Cirillo in the late 1980s."
+    },
+    {
+     "t": "p",
+     "html": "it breaks work into intervals of 25 minutes separated by short breaks, Very simple, but very effective."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.ticktime.store/collections/featured-by-ticktime/products/ticktime-cube\" rel=\"nofollow ugc noopener\" target=\"_blank\">TickTime Pomodoro Timer</a> Inspiration"
+    },
+    {
+     "t": "h",
+     "text": "𓆩 just set a timer!! 𓆪"
+    },
+    {
+     "t": "p",
+     "html": "Why not just set a timer/download an app on your phone?"
+    },
+    {
+     "t": "p",
+     "html": "Good question, It's like having infinite slices of cake next to your kitchen counter, Every single time you go there, you will be tempted, you'll eventually take a slice, then two, then three.\nThe irony I kept running into with time management apps on my phone, is how easy it is to get distracted, The mere act of picking up my phone to set/check/stop a timer would inevitably lead to \"just checking that notification\" or \"quickly answering that message.\" The very tool meant to help me focus became the gateway to distraction, and I bet you have the same problem."
+    },
+    {
+     "t": "h",
+     "text": "𓆩 A C⬡BE... 𓆪"
+    },
+    {
+     "t": "p",
+     "html": "And thus it came to me in a dream... (No it didn't, but wouldn't that be cool?)"
+    },
+    {
+     "t": "p",
+     "html": "A physical manifestation that represents your focus state. It sits on your desk while you work, designed for absolute simplicity, you sit down and plug it in, it works immediately, once your work session ends, you flip the cube to either side to get either a 5 minute or a 15 minute break, and it starts immediately, or pause it by flipping it upside down if life gets busy, no distractions."
+    },
+    {
+     "t": "p",
+     "html": "This concept seems to already exist, commercial products like <a href=\"https://www.ticktime.store/collections/featured-by-ticktime/products/ticktime-cube?variant=8f4da90d-479c-4f10-87a3-6dfccc06ec22\" rel=\"nofollow ugc noopener\" target=\"_blank\">TickTime</a> caught my eye, and were a significant inspiration, but I wanted to build something that is uniquely mine, Small, elegant, simple, beautiful, smart."
+    },
+    {
+     "t": "p",
+     "html": "So what if instead of manually setting the timer, it sensed its own orientation through a Gyrosensor, and set itself automatically? that would further eliminate the friction needed to set a timer. One can argue that it takes less time to make a timer with my cube than doing so on any phone app, It can also be a work buddy, your little companion: MOMO™."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/01.webp",
+     "w": 640,
+     "h": 201
+    },
+    {
+     "t": "h",
+     "text": "𓊈 fusioncad 𓊉"
+    },
+    {
+     "t": "p",
+     "html": "Main program used to sketch, design, and model 2D and 3D parts for laser cutting and 3D printing."
+    },
+    {
+     "t": "h",
+     "text": "what would momo look like?"
+    },
+    {
+     "t": "p",
+     "html": "There were many ideas of what MOMO could look like and what its dimensions would be, but ultimately, I settled on making it out of laser cut 3mm wooden boards, and connecting the parts using T-slots and Bracket with Captive Nuts.\nAs for its dimensions, I wanted it to be as small as could possibly be, and after many failed attempts, 8x8x8 cm was large enough to hold its components but small enough to remain subtle in your work space, and this was the end result:"
+    },
+    {
+     "t": "p",
+     "html": "NOTE: All extruded text are for visuals only, we will use engraving for all text later on in the fabrication process, the cube is fully 2.5D"
+    },
+    {
+     "t": "p",
+     "html": "Now let's get into the design process..."
+    },
+    {
+     "t": "li",
+     "html": "6 CUBE SIDES ⌬\nThe actual cube body, we will use T-Slots to hold the sides together, and extrude cut for components."
+    },
+    {
+     "t": "li",
+     "html": "A BRACKET ⌞\nTo firmly secure the top part to the rest of the cube."
+    },
+    {
+     "t": "li",
+     "html": "OLED HOLDER ⃢\nA small part to secure the OLED screen to the front face"
+    },
+    {
+     "t": "h",
+     "text": "1. THE FRONT"
+    },
+    {
+     "t": "p",
+     "html": "The front face of the cube, which will contain cutouts for our components (RGB LED, OLED Display, Push button)"
+    },
+    {
+     "t": "p",
+     "html": "I took measurements of the components from real life and designed it as such.\nI also Included a small part to hold the OLED screen using screws and nuts\nAs well as a T-Slot at the bottom to secure the front face."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Front Face Part"
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Holder Part"
+    },
+    {
+     "t": "h",
+     "text": "2. THE BASE"
+    },
+    {
+     "t": "p",
+     "html": "The bottom face, this is where we'll put the T-Slot cutouts to hold all four faces together.\nIt will also have a screw cutout to securely hold the Arduino Nano in the middle."
+    },
+    {
+     "t": "p",
+     "html": "I put the text in a separate sketch on the same part, for clarity purposes."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Base Part, Upright &amp; upside down."
+    },
+    {
+     "t": "p",
+     "html": "Used Rectangles, Circles, Arcs, &amp; The mirror tool to make, fully defined."
+    },
+    {
+     "t": "h",
+     "text": "3. THE RIGHT SIDE"
+    },
+    {
+     "t": "p",
+     "html": "A simple face, It will have a T-Slot cutout and an M3 screw cutout to secure our Gyrosensor to it"
+    },
+    {
+     "t": "p",
+     "html": "Text on a separate sketch for clarity purposes."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Right Side Part"
+    },
+    {
+     "t": "p",
+     "html": "Used Rectangles, Circles, An arc, &amp; The mirror tool to make, fully defined."
+    },
+    {
+     "t": "h",
+     "text": "4. THE LEFT SIDE"
+    },
+    {
+     "t": "p",
+     "html": "Exactly the same as the right side, but without the Gyrosensor screw cutout, and the text is different."
+    },
+    {
+     "t": "p",
+     "html": "Text on a separate sketch for clarity purposes."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Left Side Part"
+    },
+    {
+     "t": "p",
+     "html": "Used Rectangles, Circles, An arc, &amp; The mirror tool to make, fully defined."
+    },
+    {
+     "t": "h",
+     "text": "5. THE TOP"
+    },
+    {
+     "t": "p",
+     "html": "This is where we'll put the name of our little companion, MOMO."
+    },
+    {
+     "t": "p",
+     "html": "Along with a couple expressive shapes and a M3 screw cutout for a bracket"
+    },
+    {
+     "t": "p",
+     "html": "Text &amp; Shapes on a separate sketch for clarity purposes, rotated 180° to for better readability."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Top Part"
+    },
+    {
+     "t": "p",
+     "html": "Used Rectangles, Circles, The mirror tool, &amp; projection to make, fully defined."
+    },
+    {
+     "t": "h",
+     "text": "6. THE BACK"
+    },
+    {
+     "t": "p",
+     "html": "This is where the user will power the cube from, I measured the DC Jack Barrel Connector dimensions from real life and cutout a circle exactly from the middle, It is important to do it this way so when the user rotates the cube, the wire won't resist rotation."
+    },
+    {
+     "t": "p",
+     "html": "I also made a cutout for bracket's M3 screw, and a T-Slot cutout at the bottom."
+    },
+    {
+     "t": "p",
+     "html": "Text on a separate sketch for clarity purposes."
+    },
+    {
+     "t": "p",
+     "html": "Extruded 2.5D Back Part"
+    },
+    {
+     "t": "p",
+     "html": "Used Rectangles, Circles, &amp; The mirror tool to make, fully defined."
+    },
+    {
+     "t": "h",
+     "text": "TOOL CHAIN"
+    },
+    {
+     "t": "p",
+     "html": "I used many tools throughout the design process, and many techniques to hold the cube together."
+    },
+    {
+     "t": "li",
+     "html": "New Component: Started a separate part to keep the design organized."
+    },
+    {
+     "t": "li",
+     "html": "Create Sketch: Opened a new sketch on a face or plane to begin drawing features."
+    },
+    {
+     "t": "li",
+     "html": "Extrude: Turned 2D sketches into 2.5D parts and cut features."
+    },
+    {
+     "t": "li",
+     "html": "Rectangle: Used to quickly define the base outline of the part."
+    },
+    {
+     "t": "li",
+     "html": "Circle: Added circular features like holes or round ends."
+    },
+    {
+     "t": "li",
+     "html": "Arc: Created curved edges where a full circle wasn’t needed."
+    },
+    {
+     "t": "li",
+     "html": "Text: Placed engraved/embossed labels directly into the sketch."
+    },
+    {
+     "t": "li",
+     "html": "Mirror: Duplicated sketch geometry across a centerline to save time and keep symmetry."
+    },
+    {
+     "t": "li",
+     "html": "Project: Brought existing edges into the sketch to reference and align new features."
+    },
+    {
+     "t": "li",
+     "html": "Sketch Dimension: Applied precise sizes and constraints to fully define the sketch."
+    },
+    {
+     "t": "p",
+     "html": "Elevation view of a T-Slot"
+    },
+    {
+     "t": "p",
+     "html": "Plan view of a T-Slot"
+    },
+    {
+     "t": "h",
+     "text": "T-SLOTS"
+    },
+    {
+     "t": "p",
+     "html": "A very simple setup that allows you to connect any two parts using a perpendicular intersection joint, I altered it a bit to give it a more seamless look."
+    },
+    {
+     "t": "h",
+     "text": "bracket"
+    },
+    {
+     "t": "p",
+     "html": "A simple part that is used to connect two parts"
+    },
+    {
+     "t": "h",
+     "text": "MACHINE:"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML64 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "The El Malky ML64 gave clean results with proper power/speed settings to cut out the cube's parts"
+    },
+    {
+     "t": "h",
+     "text": "SOFTWARE:"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD was used to import and prepare the DXF file."
+    },
+    {
+     "t": "h",
+     "text": "MATERIAL:"
+    },
+    {
+     "t": "p",
+     "html": "3mm Boards"
+    },
+    {
+     "t": "p",
+     "html": "3mm wood is a good balance between durability and ease of cutting."
+    },
+    {
+     "t": "h",
+     "text": "MACHINE:"
+    },
+    {
+     "t": "p",
+     "html": "Creality Ender-3 Pro"
+    },
+    {
+     "t": "p",
+     "html": "Ender-3 Pro was used to print the bracket."
+    },
+    {
+     "t": "h",
+     "text": "SOFTWARE:"
+    },
+    {
+     "t": "p",
+     "html": "UltiMaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "I used Cura to slice the STL model and set print parameters."
+    },
+    {
+     "t": "h",
+     "text": "MATERIAL:"
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "PLA was chosen for its ease of use and availability"
+    },
+    {
+     "t": "h",
+     "text": "fabrication process"
+    },
+    {
+     "t": "p",
+     "html": "To laser cut the cube's parts, I first exported the faces individually as .dxf files, then put them together in one .dxf file to print them in one go."
+    },
+    {
+     "t": "p",
+     "html": "Using these parameters:"
+    },
+    {
+     "t": "li",
+     "html": "Cut: Speed: 10, Power: 65Engrave: Speed: 250, Power: 60, Direction: X Uni-Direction"
+    },
+    {
+     "t": "li",
+     "html": "Cut: Speed: 10, Power: 65"
+    },
+    {
+     "t": "li",
+     "html": "Engrave: Speed: 250, Power: 60, Direction: X Uni-Direction"
+    },
+    {
+     "t": "p",
+     "html": "I also adjusted the position of the items for space efficiency like so:"
+    },
+    {
+     "t": "p",
+     "html": "Now that we have our ready .dxf file, We'll export it to the laser cutter, adjust the origin point, and hit Start"
+    },
+    {
+     "t": "p",
+     "html": "As for the holder, I laser cut it from an earlier (failed) cut, and re-used it for the final print."
+    },
+    {
+     "t": "p",
+     "html": "As you can see, the cut turned out really well!"
+    },
+    {
+     "t": "p",
+     "html": "the \"h\" didn't engrave in the bottom face for some reason but that's okay, it's easily fixable later on."
+    },
+    {
+     "t": "p",
+     "html": "As for the bracket, it was a very simple process, just export the mesh as an STL file, Import it to Cura, adjusted the slicing parameters:"
+    },
+    {
+     "t": "li",
+     "html": "Layer Height: 0.2 mmInfill: 10%Supports: Not needed as print is stable.Brim: Not needed as contact surface is large.Orientation: Default orientation was flat and printablePrinting Temperature: 215°C"
+    },
+    {
+     "t": "li",
+     "html": "Layer Height: 0.2 mm"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 10%"
+    },
+    {
+     "t": "li",
+     "html": "Supports: Not needed as print is stable."
+    },
+    {
+     "t": "li",
+     "html": "Brim: Not needed as contact surface is large."
+    },
+    {
+     "t": "li",
+     "html": "Orientation: Default orientation was flat and printable"
+    },
+    {
+     "t": "li",
+     "html": "Printing Temperature: 215°C"
+    },
+    {
+     "t": "p",
+     "html": "After saving the .gcode from Cura, I saved it onto a memory card and inserted it into the 3D Printer, selected it, and hit Start."
+    },
+    {
+     "t": "p",
+     "html": "So far so good!, We have all of the parts, and I would like to give it some flair before the assembly..."
+    },
+    {
+     "t": "p",
+     "html": "Now, I am by no means an artist, But I tried my best at coloring the project, Take a look!"
+    },
+    {
+     "t": "p",
+     "html": "Fully assembled"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/02.webp",
+     "w": 800,
+     "h": 661
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "tools ⬣ software ⬣ components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/03.webp",
+     "w": 433,
+     "h": 474
+    },
+    {
+     "t": "h",
+     "text": "FRITZING:"
+    },
+    {
+     "t": "p",
+     "html": "Used to design the complete circuit."
+    },
+    {
+     "t": "h",
+     "text": "ARDUINO IDE:"
+    },
+    {
+     "t": "p",
+     "html": "Used to export code to the Arduino hardware"
+    },
+    {
+     "t": "h",
+     "text": "MOMO's electronic brain"
+    },
+    {
+     "t": "p",
+     "html": "Consists of several components working together to create a smart timer system:"
+    },
+    {
+     "t": "p",
+     "html": "Brain:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Nano - The microcontroller that runs the whole system, processing sensor data and controlling all outputs."
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "MPU6050 Gyroscope/Accelerometer - This is the \"orientation detector\" that determines which face of the cube is pointing upward. It communicates with the Arduino via I2C protocol, sending acceleration data that gets translated into cube orientation."
+    },
+    {
+     "t": "li",
+     "html": "Push Button - Provides a manual reset function for the current timer. This gives the user control to restart a session without needing to reorient the cube."
+    },
+    {
+     "t": "p",
+     "html": "Action Components:"
+    },
+    {
+     "t": "li",
+     "html": "OLED Display (SSD1306) - A 128x64 pixel display that shows the current mode (WORK, BREAK, etc.) and the remaining time. The display orientation automatically rotates based on which face is up, ensuring readability."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED - Provides visual feedback about the current mode using color coding:White: Work mode (25 min)Green: Short break (5 min)Blue: Long break (15 min)Yellow: Pause mode"
+    },
+    {
+     "t": "li",
+     "html": "White: Work mode (25 min)"
+    },
+    {
+     "t": "li",
+     "html": "Green: Short break (5 min)"
+    },
+    {
+     "t": "li",
+     "html": "Blue: Long break (15 min)"
+    },
+    {
+     "t": "li",
+     "html": "Yellow: Pause mode"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer - Delivers audio alerts when timers expire or modes change. I programmed different tones for different events."
+    },
+    {
+     "t": "p",
+     "html": "Circuit Connections:"
+    },
+    {
+     "t": "li",
+     "html": "The MPU6050 connects to the Arduino's I2C pins (A4/SDA and A5/SCL)"
+    },
+    {
+     "t": "li",
+     "html": "The OLED display also uses the I2C bus, sharing connections with the MPU6050"
+    },
+    {
+     "t": "li",
+     "html": "RGB LED connects to digital pins 9 (red), 10 (green), and 11 (blue)"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer connects to digital pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Reset button connects to digital pin 6"
+    },
+    {
+     "t": "p",
+     "html": "The system works by continuously monitoring the MPU6050 sensor data. When it detects a stable orientation change (after a period of 1.5 seconds), it determines which face is up and switches to the appropriate mode. The Arduino then updates the display, changes the LED color, and plays the corresponding sound alert."
+    },
+    {
+     "t": "h",
+     "text": "Diagram"
+    },
+    {
+     "t": "p",
+     "html": "It may look complicated, but I assure you the wiring is simple, Since our cube is small, we are forced to also use a small breadboard and reduce the size of the wiring as much as possible, I will leave the project files made in Fritzing down below if you wish to explore it further."
+    },
+    {
+     "t": "h",
+     "text": "HMMM..."
+    },
+    {
+     "t": "p",
+     "html": "Choosing the right power source was trickier than I expected, my first instinct was batteries, it would make the device portable, but would drastically increase the size and weight of the cube, and of course the batteries might run out mid-session, so it wasn't ideal."
+    },
+    {
+     "t": "p",
+     "html": "Then I thought why not just use a 5V adapter directly? Well, the Arduino Nano expects regulated power, feeding it raw 5V, which from my testing with the Avometer actually gave out 5.44V (which is higher than the recommended range), was certainly not a good idea for a device running continuously for a long period of time."
+    },
+    {
+     "t": "p",
+     "html": "My last idea was to use the Arduino Nano's own onboard voltage regulator (using the VIN pin), which means I can plug in any range of 7-12V, and the Nano would regulate it down to a stable 5V. The components are relatively low power so it wouldn't draw too much current and thus wouldn't produce a lot of heat.\nThis would allow me to use my 9V adapter, which is the recommended voltage for this project."
+    },
+    {
+     "t": "p",
+     "html": "I weighed out the pros and cons for each approach and ultimately decided to use the onboard voltage regulator, which means I'll use my 9V adapter to power it (goes directly to VIN pin)."
+    },
+    {
+     "t": "p",
+     "html": "I also wrote out a helpful \"9V DC RECOMMENDED, RANGE 7-12V\" next to the DC barrel jack connector, so that users don't accidentally plug in anything lower or higher."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "did somebody say gyrosensor?"
+    },
+    {
+     "t": "p",
+     "html": "This one single component made me rage quit a couple of times, But alas I made it work in the end!"
+    },
+    {
+     "t": "p",
+     "html": "So, How does MOMO's code work? It might seem complicated at first, But It's quite straightforward, I'll explain it in detail shortly.\nSince my project relies on mode states and transition conditions, I will use a simple finite state machine system for it, an FSM is a technique I've utilized many times in different languages, and I'm quite comfortable with it, so I'll use a VERY simple version of it to control mode states."
+    },
+    {
+     "t": "p",
+     "html": "I'll also add a debounce period to safeguard against accidental triggers."
+    },
+    {
+     "t": "p",
+     "html": "NOTE: Debouncing, in the context of programming, means to discard operations that occur too close together during a specific interval, and consolidate them into a single invocation."
+    },
+    {
+     "t": "p",
+     "html": "IMPORTANT NOTE: If at any point you feel confused/unsure about how to do something or want more details in programming, ALWAYS visit the documentation first!\nI know It is tempting to simply browse the internet or ask AI for answers, But trust me, from experience, What you're looking for is almost always in the docs.\n<a href=\"https://docs.arduino.cc/programming/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://docs.arduino.cc/programming/</a>"
+    },
+    {
+     "t": "p",
+     "html": "INSPIRATION SOURCES\nTHESE RESOURCES WERE USED TO QUICKLY PROTOTYPE AND TEST THE LIBRARIES\n<a href=\"https://learn.adafruit.com/adafruit-gfx-graphics-library/overview\" rel=\"nofollow ugc noopener\" target=\"_blank\">Adafruit's GFX Graphics Library</a><a href=\"https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial\" rel=\"nofollow ugc noopener\" target=\"_blank\">MPU6050 Accelerometer &amp; Gyroscope Tutorial</a><a href=\"https://www.instructables.com/MPU-6050-Tutorial-How-to-Program-MPU-6050-With-Ard/\" rel=\"nofollow ugc noopener\" target=\"_blank\">How to Program MPU6050 With Arduino</a>"
+    },
+    {
+     "t": "p",
+     "html": "Parts of my own code were also reused from previous Weeks (<a href=\"https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-7?authuser=0\" rel=\"nofollow ugc noopener\" target=\"_blank\">Week 7</a>, <a href=\"https://sites.google.com/san3atech.com/md25s-yousef-nasr/week-8?authuser=0\" rel=\"nofollow ugc noopener\" target=\"_blank\">Week 8</a>)"
+    },
+    {
+     "t": "h",
+     "text": "ARDUINO C"
+    },
+    {
+     "t": "p",
+     "html": "We start by including the core libraries our project needs: Adafruit_GFX and Adafruit_SSD1306 for drawing graphics and text on the OLED display, and MPU6050 for reading the gyrosensor's data."
+    },
+    {
+     "t": "p",
+     "html": "Then we define the display’s resolution (128×64 pixels) and create a display object that handles all OLED operations through the I²C bus (Wire)."
+    },
+    {
+     "t": "p",
+     "html": "Finally, we create an mpu object, which will later be used to initialize and read motion/orientation data from the MPU6050 sensor."
+    },
+    {
+     "t": "p",
+     "html": "These variables control the countdown timer logic."
+    },
+    {
+     "t": "li",
+     "html": "timerDuration stores how long the timer should run (in seconds)."
+    },
+    {
+     "t": "li",
+     "html": "remainingTime tracks how many seconds are left until it finishes."
+    },
+    {
+     "t": "li",
+     "html": "timerRunning is a flag that tells us if the timer is currently active or paused."
+    },
+    {
+     "t": "li",
+     "html": "lastUpdate records the last time the timer was updated (using millis()), so we can correctly subtract seconds as real time passes."
+    },
+    {
+     "t": "p",
+     "html": "Here we set up how the cube’s orientation translates into different modes, and add some safeguards so it doesn’t flip instantly."
+    },
+    {
+     "t": "li",
+     "html": "enum Mode defines the possible states: WORK (25-min session), BREAK5 (short rest), BREAK15 (longer rest), and PAUSE."
+    },
+    {
+     "t": "li",
+     "html": "currentMode keeps track of the active mode."
+    },
+    {
+     "t": "li",
+     "html": "candidateMode holds a “proposed” mode whenever the cube tilts, it won’t become active until the delay passes."
+    },
+    {
+     "t": "li",
+     "html": "candidateSince remembers the time (in millis()) when that candidate was first detected."
+    },
+    {
+     "t": "li",
+     "html": "orientationDelay sets the debounce threshold (1 second) so small shakes or accidental tilts don’t trigger mode changes."
+    },
+    {
+     "t": "p",
+     "html": "Finally, started is a flag to tell us if the user has pressed the start button yet, so we only show the welcome screen until they’re ready."
+    },
+    {
+     "t": "p",
+     "html": "Here we handle all the audio feedback using the buzzer."
+    },
+    {
+     "t": "li",
+     "html": "NOTE_F, NOTE_J, NOTE_K define frequencies for simple tones we’ll use in our sound patterns"
+    },
+    {
+     "t": "li",
+     "html": "beep(note, duration) plays a single tone:tone() starts the buzzer at the given frequency.delay(duration * 1.3) keeps it on slightly longer.noTone() stops the sound."
+    },
+    {
+     "t": "li",
+     "html": "tone() starts the buzzer at the given frequency."
+    },
+    {
+     "t": "li",
+     "html": "delay(duration * 1.3) keeps it on slightly longer."
+    },
+    {
+     "t": "li",
+     "html": "noTone() stops the sound."
+    },
+    {
+     "t": "p",
+     "html": "Then we define small helper functions that string beeps together into recognizable alerts:"
+    },
+    {
+     "t": "li",
+     "html": "soundWork() → short chime sequence signaling a work session start."
+    },
+    {
+     "t": "li",
+     "html": "soundBreak() → different two-tone pattern for breaks."
+    },
+    {
+     "t": "li",
+     "html": "soundPause() → one long tone to indicate pause."
+    },
+    {
+     "t": "li",
+     "html": "soundFinish() → descending three-tone signal when a timer ends."
+    },
+    {
+     "t": "li",
+     "html": "soundReset() → two quick beeps for reset/startup confirmation."
+    },
+    {
+     "t": "p",
+     "html": "These two functions are utility helpers for drawing text centered on the OLED screen."
+    },
+    {
+     "t": "li",
+     "html": "drawCentered:Takes any string (text), position (y), size (textSize), and screen rotation (rotation).Uses getTextBounds to measure the width/height of the textCalculates the horizontal offset so the text is perfectly centered based on whether the screen is rotated (128px wide vs 64px wide).Moves the cursor and prints the text."
+    },
+    {
+     "t": "li",
+     "html": "Takes any string (text), position (y), size (textSize), and screen rotation (rotation)."
+    },
+    {
+     "t": "li",
+     "html": "Uses getTextBounds to measure the width/height of the text"
+    },
+    {
+     "t": "li",
+     "html": "Calculates the horizontal offset so the text is perfectly centered based on whether the screen is rotated (128px wide vs 64px wide)."
+    },
+    {
+     "t": "li",
+     "html": "Moves the cursor and prints the text."
+    },
+    {
+     "t": "li",
+     "html": "drawCenteredNumber:"
+    },
+    {
+     "t": "p",
+     "html": "Almost identical, but specifically intended for the countdown timer."
+    },
+    {
+     "t": "p",
+     "html": "Together, these ensure the display always looks always matches the current mode orientation."
+    },
+    {
+     "t": "p",
+     "html": "This helper function simply controls the RGB LED by turning its color channels on or off, we used it plenty of times before."
+    },
+    {
+     "t": "li",
+     "html": "It takes three booleans (r, g, b) that represent whether the red, green, or blue pin should be active."
+    },
+    {
+     "t": "li",
+     "html": "Each channel is written as HIGH if true, or LOW if false."
+    },
+    {
+     "t": "li",
+     "html": "By mixing the three, we can easily create different LED colors to match the current mode."
+    },
+    {
+     "t": "p",
+     "html": "This function handles switching between modes whenever the cube changes orientation."
+    },
+    {
+     "t": "li",
+     "html": "currentMode is updated to the new mode."
+    },
+    {
+     "t": "li",
+     "html": "For WORK, BREAK5, and BREAK15:The session length is set (25, 5, or 15 minutes).If we didn’t come from PAUSE, the timer resets to a full session.The timer starts running (timerRunning = true) and lastUpdate is refreshed with millis().A sound cue is played to confirm the change.The RGB LED is set to a unique color for that mode."
+    },
+    {
+     "t": "li",
+     "html": "The session length is set (25, 5, or 15 minutes)."
+    },
+    {
+     "t": "li",
+     "html": "If we didn’t come from PAUSE, the timer resets to a full session."
+    },
+    {
+     "t": "li",
+     "html": "The timer starts running (timerRunning = true) and lastUpdate is refreshed with millis()."
+    },
+    {
+     "t": "li",
+     "html": "A sound cue is played to confirm the change."
+    },
+    {
+     "t": "li",
+     "html": "The RGB LED is set to a unique color for that mode."
+    },
+    {
+     "t": "li",
+     "html": "For PAUSE:The timer is stopped (timerRunning = false).A different pause sound is played.The LED is set to a distinct pause color."
+    },
+    {
+     "t": "li",
+     "html": "The timer is stopped (timerRunning = false)."
+    },
+    {
+     "t": "li",
+     "html": "A different pause sound is played."
+    },
+    {
+     "t": "li",
+     "html": "The LED is set to a distinct pause color."
+    },
+    {
+     "t": "p",
+     "html": "In short, this function resets timers, plays sounds, and updates LED feedback to clearly indicate which mode the device just entered."
+    },
+    {
+     "t": "p",
+     "html": "This is the initialization block that runs once when the device powers up."
+    },
+    {
+     "t": "li",
+     "html": "Serial &amp; I²C setup:Serial.begin(9600) opens a serial connection for debugging.Wire.begin() starts I²C communication for the OLED and MPU6050."
+    },
+    {
+     "t": "li",
+     "html": "Serial.begin(9600) opens a serial connection for debugging."
+    },
+    {
+     "t": "li",
+     "html": "Wire.begin() starts I²C communication for the OLED and MPU6050."
+    },
+    {
+     "t": "li",
+     "html": "OLED setup:display.begin(...) initializes the screen at address 0x3C.If initialization fails, the program stops with an error message.The display is cleared and text color set to white for later drawing."
+    },
+    {
+     "t": "li",
+     "html": "display.begin(...) initializes the screen at address 0x3C."
+    },
+    {
+     "t": "li",
+     "html": "If initialization fails, the program stops with an error message."
+    },
+    {
+     "t": "li",
+     "html": "The display is cleared and text color set to white for later drawing."
+    },
+    {
+     "t": "li",
+     "html": "MPU6050 setup:mpu.initialize() configures the gyrosensor.mpu.testConnection() checks communication, if it fails, it also stops with an error message."
+    },
+    {
+     "t": "li",
+     "html": "mpu.initialize() configures the gyrosensor."
+    },
+    {
+     "t": "li",
+     "html": "mpu.testConnection() checks communication, if it fails, it also stops with an error message."
+    },
+    {
+     "t": "li",
+     "html": "Pins setup:The RGB pins are set as outputs, the button as input.setColor(false, false, false) ensures the LED starts off."
+    },
+    {
+     "t": "li",
+     "html": "The RGB pins are set as outputs, the button as input."
+    },
+    {
+     "t": "li",
+     "html": "setColor(false, false, false) ensures the LED starts off."
+    },
+    {
+     "t": "p",
+     "html": "Basically, this function gets all hardware ready: display, gyrosensor, buzzer, RGB LED, and button input."
+    },
+    {
+     "t": "p",
+     "html": "This is the main control loop, running continuously after setup. It ties everything together."
+    },
+    {
+     "t": "p",
+     "html": "1. Button + startup screen"
+    },
+    {
+     "t": "li",
+     "html": "Reads the button state each cycle."
+    },
+    {
+     "t": "li",
+     "html": "If the cube hasn’t been started yet, it shows a “Welcome” message on the OLED."
+    },
+    {
+     "t": "li",
+     "html": "On first button press, it flips started = true and jumps straight into WORK mode."
+    },
+    {
+     "t": "p",
+     "html": "2. Orientation detection"
+    },
+    {
+     "t": "li",
+     "html": "Reads raw acceleration values from the MPU6050."
+    },
+    {
+     "t": "li",
+     "html": "Normalizes them (fax, fay, faz)."
+    },
+    {
+     "t": "li",
+     "html": "Rounds to integers to simplify detection."
+    },
+    {
+     "t": "li",
+     "html": "Checks orientation to assign a Mode:Upright = WORKTilt one way = BREAK5Tilt opposite = BREAK15Upside down = PAUSE"
+    },
+    {
+     "t": "li",
+     "html": "Upright = WORK"
+    },
+    {
+     "t": "li",
+     "html": "Tilt one way = BREAK5"
+    },
+    {
+     "t": "li",
+     "html": "Tilt opposite = BREAK15"
+    },
+    {
+     "t": "li",
+     "html": "Upside down = PAUSE"
+    },
+    {
+     "t": "p",
+     "html": "NOTE: The checking values came from real life tests with the gyrosensor, If you wish to do the same, simply println fax, fay, faz continuously and move the sensor, note the readings you get, and assign values accordingly."
+    },
+    {
+     "t": "li",
+     "html": "Uses debounce: only if the new orientation is held steady for at least orientationDelay does it trigger switchMode()."
+    },
+    {
+     "t": "p",
+     "html": "3. Timer countdown"
+    },
+    {
+     "t": "li",
+     "html": "If a timer is running, checks if 1 second passed since lastUpdate."
+    },
+    {
+     "t": "li",
+     "html": "Decrements remainingTime by one second."
+    },
+    {
+     "t": "li",
+     "html": "If time hits zero, stops the timer and plays the finish sound."
+    },
+    {
+     "t": "p",
+     "html": "4. Button reset"
+    },
+    {
+     "t": "li",
+     "html": "If the button is pressed during any mode, resets that mode’s timer back to full duration and plays the reset sound."
+    },
+    {
+     "t": "p",
+     "html": "5. Screen rotation + drawing"
+    },
+    {
+     "t": "li",
+     "html": "Sets the display rotation depending on the current mode, so the text aligns with cube orientation."
+    },
+    {
+     "t": "li",
+     "html": "Clears the screen."
+    },
+    {
+     "t": "li",
+     "html": "Displays the current mode text (WORK / BREAK / PAUSE)."
+    },
+    {
+     "t": "li",
+     "html": "Formats remainingTime into MM:SS."
+    },
+    {
+     "t": "li",
+     "html": "Centers the countdown using either a large font (normal) or adjusted position (rotated)."
+    },
+    {
+     "t": "li",
+     "html": "Updates the OLED."
+    },
+    {
+     "t": "li",
+     "html": "Ends with a short delay(100) to smooth updates and avoid spamming the screen too quickly."
+    },
+    {
+     "t": "p",
+     "html": "And that's it, It can definitely be improved and enhanced further but I'm quite happy with how the code turned out."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Now that we have all parts of our project ready, Let's begin assembly, we'll first assemble the circuit, upload the code and test its functionality."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the push button."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the jack barrel."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the RGB LED."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the MPU6050."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Buzzer."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the OLED Display."
+    },
+    {
+     "t": "p",
+     "html": "Full Circuit"
+    },
+    {
+     "t": "p",
+     "html": "Everything seems to be working well, Let's move on."
+    },
+    {
+     "t": "p",
+     "html": "Now we need to mount each component to a specific area in the cube's chassis"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "All connected and secured, now let's put the cube together with M3 screws"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/05.webp",
+     "w": 800,
+     "h": 656
+    },
+    {
+     "t": "p",
+     "html": "Perfect! Our cube is now fully assembled, we just need to turn it on and hope everything works as intended."
+    },
+    {
+     "t": "p",
+     "html": "Success! The device performs the Minimum, Complete, and Nice to have features!"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "WHAT's A DEBOUNCE?!"
+    },
+    {
+     "t": "p",
+     "html": "Originally I had only planned for three modes, Work, Break, &amp; Pause, this was mainly because I could not figure out how to make it so when the user flips the cube upside down to pause the timer, It doesn't automatically switch modes (because Break mode is in between Work &amp; Pause).\nAnd I was genuinely convinced that this was unsolvable, it was a compromise I had to make.\n\"Oh, you can just a debounce timer so actions only trigger each second or two, which will give the user enough time to settle on a mode, and also prevent accidental mode switches\" -My friend said casually, upon knowing I had given up on it.\nI was stunned for a second at how incredibly simple that approach was, completely solving the problem AND adding additional safeguards against accidents, Brilliant."
+    },
+    {
+     "t": "p",
+     "html": "As for actual Implementation, It took me a while but I figured out a system where you basically assign a possible candidate mode when the orientation changes, then it waits for a specific orientation delay, If exactly one second has passed and the candidate mode did not change, that means that the user has settled on a mode they want to switch to, becoming currentMode."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "FINAL BOSS: GYROSENSOR"
+    },
+    {
+     "t": "p",
+     "html": "No seriously, working with it was really humbling, I thought it'd be easy, just get X, Y, Z, and figure out current orientation, simple right?\nThis mindset of \"It should be easy, this won't take long\" was exactly the problem, It took a couple of days to get it working reliably, Had I taken a step back and looked at the complete picture of what was going on and how exactly it works, I wouldn't have had this much trouble."
+    },
+    {
+     "t": "p",
+     "html": "So, what exactly were my mistakes?\nThere were plenty, but the main ones are:"
+    },
+    {
+     "t": "li",
+     "html": "Not looking at proper documentation / tutorial beforehand"
+    },
+    {
+     "t": "li",
+     "html": "Not coming up with a plan to work with it"
+    },
+    {
+     "t": "li",
+     "html": "Repeatedly trying the same thing over and over hoping it'll work"
+    },
+    {
+     "t": "li",
+     "html": "Not testing the component's features."
+    },
+    {
+     "t": "li",
+     "html": "Not properly debugging what was happening and why it was happening."
+    },
+    {
+     "t": "p",
+     "html": "All of those mistakes stemmed from the fact I was convinced it was easy and wasn't going to take much time.\nThe truth is, it was easy, but my approach made it unnecessarily difficult.\nWhat was my approach?\nI wanted to record the ranges in which each orientation had, then use these ranges to dictate transitional conditions.\nBasically, Imagine that when X is lower than 0.40 and higher than 0.10, the orientation is upright, and so on and so forth for all other cases.\nThis could probably work, but it needed a lot of calibration and edge case testing.\nHow did I rectify my mistakes?\nI began to actually think about what I need to do, the sensor checks acceleration data on all X, Y, and Z axes, We need to check for one plane's rotation, the same plane as the front face, which happened to be the X-Z plane.\nNow, there are four possible orientations, Let's see what each orientation outputs in terms of acceleration data, after testing I got:\nUpright: X = -1, Z = 0\nLeft: X = 0, Z = 1\nRight: X = 0, Z = -1\nUpside down: X = 1, Z = 0\nThis data makes perfect sense, and Y was of course always 0 so its data was irrelevant.\nBut it did have a lot of noise, which means I'll need to do complex checking for ranges (ex: 0.9 &lt; X &lt; 1.1 &amp;&amp; -0.1 &lt; Z &lt; 0.1)\nBut what If I rounded the noisy data FIRST, then simply checked for complete integers? That'd be a much simpler approach.\nAnd it worked flawlessly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/06.webp",
+     "w": 526,
+     "h": 397
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I’d add the ability to adjust the timer duration manually, so the user isn’t limited to just 25/15/5 minutes. Since the system already has an OLED screen, it would be straightforward to design a simple GUI for this, and I could even add a dial, like a potentiometer, as an input method. Or better yet, add two buttons to increase or decrease the duration by one minute."
+    },
+    {
+     "t": "p",
+     "html": "I’d also enhance the GUI further by adding animations, borders, and visual effects, since the OLED display is more than capable of handling fast and complex visuals."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "YousefNasr_Momo.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Bracket With Captive Nut.f3d"
+    },
+    {
+     "t": "p",
+     "html": "Bracket With Captive Nut.stl"
+    },
+    {
+     "t": "p",
+     "html": "YousefNasr_Momo.dxf"
+    },
+    {
+     "t": "p",
+     "html": "YousefNasr_Code.ino"
+    },
+    {
+     "t": "p",
+     "html": "YousefNasr_Circuit.fzz"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch!"
+    },
+    {
+     "t": "p",
+     "html": "yousef.aamn@gmail.com"
+    }
+   ]
+  }
+ ]
+}

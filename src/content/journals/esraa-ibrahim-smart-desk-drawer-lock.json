@@ -1,0 +1,951 @@
+{
+ "slug": "esraa-ibrahim-smart-desk-drawer-lock",
+ "name": "Esraa Ibrahim",
+ "project": "Smart Desk Drawer Lock",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Safety & Security",
+ "type": "Lock & Safe",
+ "tech": "RFID & Access Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-esraaibrahim",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/home"
+  },
+  {
+   "title": "Week 1 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-1-journal"
+  },
+  {
+   "title": "Week 2 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-2-journal"
+  },
+  {
+   "title": "Week 3 # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-3-journal"
+  },
+  {
+   "title": "Week 5 #",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-5"
+  },
+  {
+   "title": "Week 6 #",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-6"
+  },
+  {
+   "title": "Week 7 #",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-7"
+  },
+  {
+   "title": "Week 8 #",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/cover.jpg",
+  "w": 960,
+  "h": 595
+ },
+ "videos": [],
+ "words": 2027,
+ "thin": false,
+ "excerpt": "The project is about designing a smart lock for office drawers using a solenoid lock, controlled by an encrypted card and keypad. The goal is to enhance security and ease of access to stored items…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Smart Desk Drawer Lock Using Solenoid Lock"
+    },
+    {
+     "t": "p",
+     "html": "Project Idea"
+    },
+    {
+     "t": "p",
+     "html": "The project is about designing a smart lock for office drawers using a solenoid lock, controlled by an encrypted card and keypad. The goal is to enhance security and ease of access to stored items while allowing only authorized users to open the drawer."
+    },
+    {
+     "t": "p",
+     "html": "Why is this project important?"
+    },
+    {
+     "t": "li",
+     "html": "Enhanced Security: Traditional drawer locks can be easily lost or duplicated. Using an encrypted card and PIN code ensures higher security."
+    },
+    {
+     "t": "li",
+     "html": "Ease of Use: Instead of searching for a key, users can quickly unlock the drawer using a card or keypad."
+    },
+    {
+     "t": "p",
+     "html": "Project Inspiration"
+    },
+    {
+     "t": "p",
+     "html": "The idea is inspired by smart locks used in modern office cabinets and electronic access systems in hotels and companies. The goal is to create a simple and practical solution for offices, workshops, or even home use."
+    },
+    {
+     "t": "p",
+     "html": "Main Components"
+    },
+    {
+     "t": "li",
+     "html": "Solenoid Lock – Controls the locking and unlocking mechanism electronically."
+    },
+    {
+     "t": "li",
+     "html": "Arduino – The main controller for processing commands."
+    },
+    {
+     "t": "li",
+     "html": "RFID – Allows authorized users to unlock the drawer."
+    },
+    {
+     "t": "li",
+     "html": "Power Supply – Powers the system."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "p",
+     "html": "For design"
+    },
+    {
+     "t": "p",
+     "html": "RFID Block"
+    },
+    {
+     "t": "p",
+     "html": "Relay Block"
+    },
+    {
+     "t": "p",
+     "html": "Solenoid Block"
+    },
+    {
+     "t": "p",
+     "html": "Mini Bread Board Block"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Block"
+    },
+    {
+     "t": "p",
+     "html": "🦾You can get all blocks via grab cad website step file extension."
+    },
+    {
+     "t": "p",
+     "html": "Source of inspiration"
+    },
+    {
+     "t": "p",
+     "html": "Step-by-Step Design Explanation"
+    },
+    {
+     "t": "p",
+     "html": "The first step was drawing a 15 cm square and defining it as fully constrained (fully defined) on frront plan."
+    },
+    {
+     "t": "p",
+     "html": "Second step I extruted it 35 mm."
+    },
+    {
+     "t": "p",
+     "html": "Third step fillet all corners 5 mm."
+    },
+    {
+     "t": "p",
+     "html": "Fourth Step fillet front edge 0.2 mm"
+    },
+    {
+     "t": "p",
+     "html": "Fifth step converted sketch from back face with offsed 1mm and round cornners 5 mm."
+    },
+    {
+     "t": "p",
+     "html": "The sixth step was performing an Extrude Cut with a value of 34 mm."
+    },
+    {
+     "t": "p",
+     "html": "The seventh step was creating the Arduino jack hole on the side of the body."
+    },
+    {
+     "t": "p",
+     "html": "The eighth step was performing an Extrude Cut with a depth of 1 mm."
+    },
+    {
+     "t": "p",
+     "html": "The ninth step was creating the other Arduino hole."
+    },
+    {
+     "t": "p",
+     "html": "The tenth step was performing an Extrude Cut with a depth of 1 mm."
+    },
+    {
+     "t": "p",
+     "html": "The eleventh step was drawing rectangles to position the breadboard at the bottom of the inner box."
+    },
+    {
+     "t": "p",
+     "html": "The twelfth step was performing an Extrude of 10 mm for them."
+    },
+    {
+     "t": "p",
+     "html": "In the thirteenth step, I drew two triangles on each face of the extrusion to achieve a triangular shape that serves the purpose while reducing material weight."
+    },
+    {
+     "t": "p",
+     "html": "In the fourteenth step, I performed an Extrude Cut of 10 mm and repeated this process four times for all protrusions, including both the sketches and extrude cuts."
+    },
+    {
+     "t": "p",
+     "html": "In the fifteenth step, I applied a fillet of 0.5 mm to all the triangles."
+    },
+    {
+     "t": "p",
+     "html": "In the sixteenth step, I created a quarter-circle in each corner to make space for the screw mounts that will secure the cover."
+    },
+    {
+     "t": "p",
+     "html": "In the seventeenth step, I performed an Extrude of 7 mm."
+    },
+    {
+     "t": "p",
+     "html": "In the eighteenth step, I created the screw holes."
+    },
+    {
+     "t": "p",
+     "html": "In the nineteenth step, I created a Through Hole"
+    },
+    {
+     "t": "p",
+     "html": "In the twentieth step, I created the RFID symbol on the front face."
+    },
+    {
+     "t": "p",
+     "html": "In the twenty-first step, I performed a Both Extrude inward by 0.5 mm."
+    },
+    {
+     "t": "p",
+     "html": "In step 22, I created a sketch consisting of four circles to make mounting points for the inserted thread to fasten the component with screws."
+    },
+    {
+     "t": "p",
+     "html": "In step 23, I performed an extrude operation with a value of 10mm."
+    },
+    {
+     "t": "p",
+     "html": "In step 24, I created holes to fit the threaded inserts. I used M3, but the dimensions usually vary, so they should be checked before finalizing. Regarding this sketch, you can create the holes within the previous sketch to reduce steps. However, when I initially drew it, I didn’t have the exact dimensions of the threaded insert, so I modified it later."
+    },
+    {
+     "t": "p",
+     "html": "In step 25, I marked all the mounting points for the remaining components until the interior was filled in this way."
+    },
+    {
+     "t": "p",
+     "html": "In step 26, I sketched the solenoid hole."
+    },
+    {
+     "t": "p",
+     "html": "In step 27, I created the solenoid hole using an extrude cut."
+    },
+    {
+     "t": "p",
+     "html": "After that, I positioned all the components in their places and sketched the cover with its holes for screw fastening"
+    },
+    {
+     "t": "p",
+     "html": "3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "MDF 3 MM"
+    },
+    {
+     "t": "p",
+     "html": "Cura"
+    },
+    {
+     "t": "p",
+     "html": "Laser CAD"
+    },
+    {
+     "t": "h",
+     "text": "1. Preparing the 3D Model"
+    },
+    {
+     "t": "li",
+     "html": "You designed this part using 3D modeling software Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "The model was saved in .STL format and then imported into Cura for preparation."
+    },
+    {
+     "t": "h",
+     "text": "2. Print Settings in Cura"
+    },
+    {
+     "t": "li",
+     "html": "A layer height of 0.2mm was used for standard quality."
+    },
+    {
+     "t": "li",
+     "html": "Infill density was set to 10% using the Cubic pattern, reducing material usage while maintaining strength."
+    },
+    {
+     "t": "li",
+     "html": "The selected printing material is PLA, with a printing temperature of 215°C."
+    },
+    {
+     "t": "h",
+     "text": "3. Slicing the Model"
+    },
+    {
+     "t": "li",
+     "html": "After adjusting the settings, you performed slicing, which converted the design into G-code, the language the 3D printer understands."
+    },
+    {
+     "t": "li",
+     "html": "The estimated printing time is 7 hours and 1 minute, consuming 53 grams of filament and 17.62 meters of material."
+    },
+    {
+     "t": "h",
+     "text": "4. Starting the Printing Process"
+    },
+    {
+     "t": "li",
+     "html": "The G-code file was saved on an SD card or sent directly to the printer."
+    },
+    {
+     "t": "li",
+     "html": "The printer started building the layers gradually until the final model was complete."
+    },
+    {
+     "t": "h",
+     "text": "5. Removing and Finishing the Part"
+    },
+    {
+     "t": "li",
+     "html": "After printing was completed, the part was carefully removed from the print bed."
+    },
+    {
+     "t": "li",
+     "html": "sanding or trimming was done to remove excess supports or improve the final finish."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/02.webp",
+     "w": 800,
+     "h": 423
+    },
+    {
+     "t": "h",
+     "text": "1. Design Preparation"
+    },
+    {
+     "t": "li",
+     "html": "The design was created using Fusion 360, where the shape and dimensions were precisely defined."
+    },
+    {
+     "t": "li",
+     "html": "After completing the design, it was exported in DXF format for processing in the laser cutting software."
+    },
+    {
+     "t": "h",
+     "text": "2. Cutting Settings in LaserCAD"
+    },
+    {
+     "t": "p",
+     "html": "A. Layer Parameters Setup"
+    },
+    {
+     "t": "li",
+     "html": "Work Mode: Set to \"Cut\" to perform the cutting operation."
+    },
+    {
+     "t": "li",
+     "html": "Work Count: Set to 1, meaning the machine will execute the cut only once."
+    },
+    {
+     "t": "li",
+     "html": "Z-Up-Down: Not enabled, so the Z-axis will remain fixed during the process."
+    },
+    {
+     "t": "p",
+     "html": "B. Power and Speed Settings"
+    },
+    {
+     "t": "li",
+     "html": "Max Power: Set to 60% to ensure a precise cut without excessive burning."
+    },
+    {
+     "t": "li",
+     "html": "Min Power: Set to 60% to maintain a consistent power level during cutting."
+    },
+    {
+     "t": "li",
+     "html": "Speed: Set to 10 mm/s, which provides a clean and accurate cut."
+    },
+    {
+     "t": "h",
+     "text": "3. Uploading the File to the Machine"
+    },
+    {
+     "t": "li",
+     "html": "The file was imported into LaserCAD software and positioned correctly on the workspace."
+    },
+    {
+     "t": "li",
+     "html": "The machine was connected via USB, and the file was sent using the Download button."
+    },
+    {
+     "t": "h",
+     "text": "4. Executing the Cutting Process"
+    },
+    {
+     "t": "li",
+     "html": "The Origin was set on the material surface."
+    },
+    {
+     "t": "li",
+     "html": "The Run Box function was used to check the cutting position before starting."
+    },
+    {
+     "t": "li",
+     "html": "After verifying all settings, the Start button was pressed to begin the cutting process."
+    },
+    {
+     "t": "h",
+     "text": "5. Inspection and Final Output"
+    },
+    {
+     "t": "li",
+     "html": "Once the cutting was complete, the part was removed from the workspace."
+    },
+    {
+     "t": "li",
+     "html": "The dimensions and edge quality were checked to ensure accuracy, with no excessive burns."
+    },
+    {
+     "t": "p",
+     "html": "\"I left the white plastic part to 3D print overnight in the lab... and picked it up the next day with a free layer of dust and mystery stains!\" 😅"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Used Electronics"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/03.webp",
+     "w": 800,
+     "h": 689
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Relay"
+    },
+    {
+     "t": "p",
+     "html": "RFID"
+    },
+    {
+     "t": "p",
+     "html": "threded insert m3"
+    },
+    {
+     "t": "p",
+     "html": "Mini Bread board"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "USB Cable"
+    },
+    {
+     "t": "p",
+     "html": "12 v power supply"
+    },
+    {
+     "t": "p",
+     "html": "M3 screws *6mm"
+    },
+    {
+     "t": "p",
+     "html": "You can Follow this diagram to connect the circuit"
+    },
+    {
+     "t": "p",
+     "html": "Solenoid lock 12v"
+    },
+    {
+     "t": "p",
+     "html": "Input Components (Sensors &amp; Modules)"
+    },
+    {
+     "t": "li",
+     "html": "RFID Module (RC522) – Reads RFID tags and sends data to Arduino for authentication."
+    },
+    {
+     "t": "li",
+     "html": "Arduino (Uno) – Processes RFID data and controls the relay based on authentication results."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard – Used for prototyping and making circuit connections easier."
+    },
+    {
+     "t": "p",
+     "html": "Action Components (Output &amp; Control Devices)"
+    },
+    {
+     "t": "li",
+     "html": "Relay Module – Acts as a switch to control the solenoid lock based on Arduino’s command."
+    },
+    {
+     "t": "li",
+     "html": "Solenoid Lock – Locks and unlocks based on authentication results from the RFID module."
+    },
+    {
+     "t": "p",
+     "html": "Functionality &amp; Working Principle"
+    },
+    {
+     "t": "li",
+     "html": "The RFID module scans an RFID tag and sends its unique ID to Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino compares the ID with pre-stored authorized IDs."
+    },
+    {
+     "t": "li",
+     "html": "If the tag is authorized:The Arduino activates the relay.The relay powers the solenoid lock, unlocking it."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino activates the relay."
+    },
+    {
+     "t": "li",
+     "html": "The relay powers the solenoid lock, unlocking it."
+    },
+    {
+     "t": "li",
+     "html": "If the tag is unauthorized, the system remains locked."
+    },
+    {
+     "t": "li",
+     "html": "After a few seconds, the relay turns off, re-locking the solenoid."
+    },
+    {
+     "t": "p",
+     "html": "Circuit Connections"
+    },
+    {
+     "t": "li",
+     "html": "RFID Module → ArduinoVCC → 3.3VGND → GNDSDA → Pin 10SCK → Pin 13MOSI → Pin 11MISO → Pin 12RST → Pin 9"
+    },
+    {
+     "t": "li",
+     "html": "VCC → 3.3V"
+    },
+    {
+     "t": "li",
+     "html": "GND → GND"
+    },
+    {
+     "t": "li",
+     "html": "SDA → Pin 10"
+    },
+    {
+     "t": "li",
+     "html": "SCK → Pin 13"
+    },
+    {
+     "t": "li",
+     "html": "MOSI → Pin 11"
+    },
+    {
+     "t": "li",
+     "html": "MISO → Pin 12"
+    },
+    {
+     "t": "li",
+     "html": "RST → Pin 9"
+    },
+    {
+     "t": "li",
+     "html": "Relay Module → ArduinoVCC → 5VGND → GNDIN → Digital Pin 7"
+    },
+    {
+     "t": "li",
+     "html": "VCC → 5V"
+    },
+    {
+     "t": "li",
+     "html": "GND → GND"
+    },
+    {
+     "t": "li",
+     "html": "IN → Digital Pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Solenoid LockConnected to the relay module and external power supply."
+    },
+    {
+     "t": "li",
+     "html": "Connected to the relay module and external power supply."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://arduinogetstarted.com/tutorials/arduino-rfid-solenoid-lock\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://arduinogetstarted.com/tutorials/arduino-rfid-solenoid-lock</a>"
+    },
+    {
+     "t": "p",
+     "html": "You can follow this link also"
+    },
+    {
+     "t": "p",
+     "html": "I used a 12V power supply because the solenoid lock operates at 12V and requires sufficient current to function properly."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "🦾first I was searching for an RFID code coz I don't know how it works I downloaded the library for RFID ."
+    },
+    {
+     "t": "p",
+     "html": "So you can follow this steps in attached link😃"
+    },
+    {
+     "t": "p",
+     "html": "https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/"
+    },
+    {
+     "t": "h",
+     "text": "📌 General Idea:"
+    },
+    {
+     "t": "p",
+     "html": "We have a lock (solenoid lock) connected to an Arduino, and this lock will open when we place a special RFID card in front of the RFID reader."
+    },
+    {
+     "t": "li",
+     "html": "If the card is authorized, the lock will open for one second and then close again."
+    },
+    {
+     "t": "li",
+     "html": "If the card is not authorized, it will print a message saying the card is not allowed."
+    },
+    {
+     "t": "h",
+     "text": "Code Explanation (Step by Step):"
+    },
+    {
+     "t": "h",
+     "text": "🔹 Libraries"
+    },
+    {
+     "t": "p",
+     "html": "SPI.h → Helps Arduino talk to other devices."
+    },
+    {
+     "t": "p",
+     "html": "MFRC522.h → Helps Arduino communicate with the RFID card reader."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Defining Connection Pins :"
+    },
+    {
+     "t": "p",
+     "html": "We tell the Arduino where things are connected:"
+    },
+    {
+     "t": "li",
+     "html": "SS_PIN 10 → Connected to the RFID reader."
+    },
+    {
+     "t": "li",
+     "html": "RST_PIN 5 → Resets the RFID reader."
+    },
+    {
+     "t": "li",
+     "html": "RELAY_PIN A5 → Controls the lock (HIGH = open, LOW = closed)."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Create the RFID Reader Object :"
+    },
+    {
+     "t": "p",
+     "html": "📌 We create an RFID object so the Arduino knows how to work with the RFID reader."
+    },
+    {
+     "t": "p",
+     "html": "🔹 List of Allowed Cards :"
+    },
+    {
+     "t": "p",
+     "html": "📌 Each RFID card has a unique 4-byte ID number (UID)."
+    },
+    {
+     "t": "p",
+     "html": "Here, we store the UIDs of the cards that are allowed to open the lock."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Setup Function (setup()) :"
+    },
+    {
+     "t": "p",
+     "html": "📌 What happens here?"
+    },
+    {
+     "t": "p",
+     "html": "✅ Start communication between the Arduino and the RFID reader."
+    },
+    {
+     "t": "p",
+     "html": "✅ Set the lock as an output."
+    },
+    {
+     "t": "p",
+     "html": "✅ Keep the lock closed at the start."
+    },
+    {
+     "t": "p",
+     "html": "✅ Show \"Tap RFID Tag on reader\" on the computer screen."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Main Code (loop())"
+    },
+    {
+     "t": "p",
+     "html": "📌 This loop runs forever, checking for new RFID cards."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Is a New Card Present?"
+    },
+    {
+     "t": "p",
+     "html": "📌 The Arduino checks if a new card is placed near the RFID reader."
+    },
+    {
+     "t": "li",
+     "html": "If no card → It waits."
+    },
+    {
+     "t": "li",
+     "html": "If a card is detected → It continues."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Print Card UID :"
+    },
+    {
+     "t": "p",
+     "html": "📌 The UID of the card is printed on the computer screen so we can see its number."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Check if the Card is Authorized :"
+    },
+    {
+     "t": "p",
+     "html": "📌 The Arduino compares the card's UID with the list of authorized UIDs:"
+    },
+    {
+     "t": "p",
+     "html": "✅ If the UID matches → The card is authorized."
+    },
+    {
+     "t": "p",
+     "html": "❌ If the UID doesn't match → The card is not allowed."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Open the Lock (If the Card is Authorized) :"
+    },
+    {
+     "t": "p",
+     "html": "📌 If the card is authorized:"
+    },
+    {
+     "t": "p",
+     "html": "✅ Print \"Authorized Tag\"."
+    },
+    {
+     "t": "p",
+     "html": "✅ Open the lock."
+    },
+    {
+     "t": "p",
+     "html": "✅ Wait 1 second."
+    },
+    {
+     "t": "p",
+     "html": "✅ Close the lock again."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Reject the Card (If Unauthorized) :"
+    },
+    {
+     "t": "p",
+     "html": "📌 If the card is NOT authorized:"
+    },
+    {
+     "t": "p",
+     "html": "❌ Print \"Unauthorized Tag\"."
+    },
+    {
+     "t": "p",
+     "html": "❌ The lock stays closed."
+    },
+    {
+     "t": "p",
+     "html": "🔹 Stop Communicating with the Card :"
+    },
+    {
+     "t": "p",
+     "html": "📌 This prevents the reader from continuously detecting the same card."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "One of the main challenges I faced was the RFID module not working properly. Initially, I tried troubleshooting the wiring and checking the connections, but the issue persisted."
+    },
+    {
+     "t": "p",
+     "html": "To solve this:"
+    },
+    {
+     "t": "li",
+     "html": "I asked for help from my peers: Kholoud provided me with her working RFID code."
+    },
+    {
+     "t": "li",
+     "html": "I sought technical assistance: Mahmoud, the lab specialist, helped me solder the NEW RFID module properly."
+    },
+    {
+     "t": "li",
+     "html": "I tried trial and error: Mohand and Yassin worked with me to debug the issue, trying different approaches to determine why the module only worked once or didn’t function at all."
+    },
+    {
+     "t": "li",
+     "html": "I replaced the component: When the problem persisted, I decided to buy a new RFID module, which ultimately resolved the issue."
+    },
+    {
+     "t": "p",
+     "html": "Unfortunately, I did not use a specific tutorial or article, but the debugging process was a mix of trial and error and peer assistance."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "When I faced issues with the RFID module, I decided to buy a new one to troubleshoot the problem and ensure proper functionality."
+    },
+    {
+     "t": "p",
+     "html": "I bought a new RFID module because the code was correct, and I had tested all the project components. However, whenever I tried to test the RFID in the Serial Monitor in the Arduino IDE, it wasn't reading. So, I had to try a new one to confirm the issue, and the new one was successfully detected in the Serial Monitor."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "improvement would be designing a PCB instead of using many jumpers, which would make the wiring neater and reduce potential connection issues"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "dxf for led"
+    },
+    {
+     "t": "p",
+     "html": "CODE FILE"
+    },
+    {
+     "t": "p",
+     "html": "STL FILE"
+    },
+    {
+     "t": "p",
+     "html": "3 D DESIGN"
+    },
+    {
+     "t": "p",
+     "html": "ASSEM"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at essraae9@gmail.com"
+    }
+   ]
+  }
+ ]
+}

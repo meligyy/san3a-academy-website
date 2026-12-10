@@ -856,6 +856,8 @@
       // "All" shows the featured row on its own; a topic or a search hides it and filters one grid (featured copies included)
       var looking = term.length > 0;
       if (feat) feat.hidden = cat !== 'all' || looking;
+      var jband = blog.querySelector('[data-blog-journals]');
+      if (jband) jband.hidden = cat !== 'all' || looking;
       var shown = 0;
       posts.forEach(function (p) {
         var inTopic = cat === 'all' ? (looking || !p.hasAttribute('data-featured')) : p.dataset.cat === cat;

@@ -1,0 +1,946 @@
+{
+ "slug": "mennatullah-bissar-accessible-education-device",
+ "name": "Mennatullah Bissar",
+ "project": "Accessible Education Device",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Education & Kids",
+ "type": "Accessibility Aid",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-8-journal"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mennatullah-bissar-accessible-education-device/cover.jpg",
+  "w": 1000,
+  "h": 752
+ },
+ "videos": [
+  {
+   "yt": "0gnXxQdW0Is"
+  }
+ ],
+ "words": 3048,
+ "thin": false,
+ "excerpt": "As an educator, it is my priority to make sure that educational content is accessible to everyone. I have seen students with visual and hearing impairments struggle in the age of adolescence because…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "As an educator, it is my priority to make sure that educational content is accessible to everyone. I have seen students with visual and hearing impairments struggle in the age of adolescence because of the neglect they received at a young age. That's why my aim from this project is to design an inclusive learning tool for children with visual and hearing impairments."
+    },
+    {
+     "t": "p",
+     "html": "I created a smart tactile board that helps teach basic concepts such as letters, and numbers using touch and sensory feedback."
+    },
+    {
+     "t": "p",
+     "html": "The smart tactile board has 3D pressable letters and numbers which would enable a student with a visual impairment to feel the shape of the letter. Those pressable letters can do one of two things; either play the sound of the letters, or show the sign language of the letter on an OLED screen."
+    },
+    {
+     "t": "p",
+     "html": "The design is inspired from Bees and how hard working they are. Hence, the hexagonal shape, and the name of the project \"TactiBee\" combining both the tactile functions and the bees for inspiration."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Here's an overview of the design process featuring the 2.5D components. Now, let's have a look at the details behind the process observed."
+    },
+    {
+     "t": "p",
+     "html": "The design process was done on Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "The electronic components were inserted to fusion using GrabCad."
+    },
+    {
+     "t": "li",
+     "html": "I started by sketching the sides of the hexagon (6 sides). They all contained tabs for the base and the top of the prototype."
+    },
+    {
+     "t": "li",
+     "html": "All rectangles contained T-slots to make sure they were stable in the final prototype."
+    },
+    {
+     "t": "li",
+     "html": "2 rectangles had a different design. One had room for the ultrasonic sensor and the toggle switch, and one had room for the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "I then started sketching the base of the prototype and used the tool \"project\" to make sure that the tabs were in the correct place in comparison with the base."
+    },
+    {
+     "t": "li",
+     "html": "I then extruded the components by 3mm to make sure that they all fit together and with the base of the hexagonal interactive board \"TactiBee\"."
+    },
+    {
+     "t": "li",
+     "html": "I used the \"joint\" tool to join all the components together and was actually able to start mounting two electronic components; the ultrasonic sensor, and the toggle switch."
+    },
+    {
+     "t": "li",
+     "html": "Speaker enclosure was then created by forming two rectangles and two squares and connecting them together using an X-slot."
+    },
+    {
+     "t": "li",
+     "html": "The speaker would be placed in the center as it would be clear in the fabrication section."
+    },
+    {
+     "t": "li",
+     "html": "I then projected the tabs from the speaker enclosure onto the base and made sure that that after the assembly, both components were jointed properly."
+    },
+    {
+     "t": "li",
+     "html": "OLED enclosure was then created by building 5 different sides that would enable the user to see the OLED clearly as it was at an angle."
+    },
+    {
+     "t": "li",
+     "html": "The OLED was mounted into its correct place to make sure that the measurements for the enclosure were correct."
+    },
+    {
+     "t": "li",
+     "html": "At this point, I changed the appearance of the bodies into \"wood\" to resemble the real life prototype."
+    },
+    {
+     "t": "li",
+     "html": "The top face of the hexagon has openings for the buttons, straps for the speaker to produce sound clearly, and the OLED enclosure mounted on the top."
+    },
+    {
+     "t": "li",
+     "html": "I extruded the full shape and changed the appearance as a last step before mounting the electronic components."
+    },
+    {
+     "t": "li",
+     "html": "I then mounted all of the electronic components using the \"joint\" tool."
+    },
+    {
+     "t": "li",
+     "html": "I then exported all the faces of the project as \"DXF\" files in order to get them ready for laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "Designing the 3D printed pressable buttons, I started by sketching a square with the desired dimensions. And then I was able to extrude the text by 6 mm and the actual square by 4 mm. This way the letter was easily recognizable through touching."
+    },
+    {
+     "t": "li",
+     "html": "I then created a circle of 6.1 mm (the width of the push buttons head) and I used the \"extrude cut\" feature which enabled the button to fit into the 3D shapes."
+    },
+    {
+     "t": "li",
+     "html": "I also designed the \"Brialle language\" for each letter and each number using the same methodologies \"extrude and extrude cut\"."
+    },
+    {
+     "t": "li",
+     "html": "I then exported the 3D files as STL and Step files. to make sure that they'll be easily imported in the original design."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-bissar-accessible-education-device/01.webp",
+     "w": 705,
+     "h": 530
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-bissar-accessible-education-device/02.webp",
+     "w": 800,
+     "h": 778
+    },
+    {
+     "t": "p",
+     "html": "For the Laser cutting:"
+    },
+    {
+     "t": "p",
+     "html": "I added my exported DXF files to RDworks and I was able place the pieces into two sheets of plywood."
+    },
+    {
+     "t": "p",
+     "html": "To laser cut my DXF file, I opened it on my PC and connected my PC to the laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "Added the following parameters to RDworks:"
+    },
+    {
+     "t": "p",
+     "html": "Cut areas, had speed of: 40 and power of: 45"
+    },
+    {
+     "t": "p",
+     "html": "Speed cut areas, had speed of: 300 and power of: 10"
+    },
+    {
+     "t": "p",
+     "html": "I turned on the laser cutter and then made sure that I inserted my plywood sheet inside of it and kept it steady using the connectors."
+    },
+    {
+     "t": "p",
+     "html": "I pressed \"download\" in RDworks and named the file \"Bee\"."
+    },
+    {
+     "t": "p",
+     "html": "I then went to the laser cutter and moved the nosle until it reached the place where the printing would start, I then pressed \"origin\""
+    },
+    {
+     "t": "p",
+     "html": "I pressed \"frame\" to see where the design will be placed and to make sure that it is within the plywood."
+    },
+    {
+     "t": "p",
+     "html": "I made sure I closed the glass door of the laser cutter and then pressed \"start\"."
+    },
+    {
+     "t": "p",
+     "html": "For 3D printing:"
+    },
+    {
+     "t": "p",
+     "html": "The Ultimaker Cura parameters were as follows:"
+    },
+    {
+     "t": "li",
+     "html": "Layer height: 0.2"
+    },
+    {
+     "t": "li",
+     "html": "Printing temperature: 215"
+    },
+    {
+     "t": "li",
+     "html": "Infill Density: 20"
+    },
+    {
+     "t": "li",
+     "html": "Support: Tree support (touching build plate)"
+    },
+    {
+     "t": "p",
+     "html": "To 3D print the letters and brialle, I added the gcode file to the printer's SD card after properly naming it and adding the correct support items. The name included the time each file will take and the grams each file used."
+    },
+    {
+     "t": "p",
+     "html": "-To change the filament colour, I followed the following steps:"
+    },
+    {
+     "t": "p",
+     "html": "1) Chose unload filament."
+    },
+    {
+     "t": "p",
+     "html": "2) Chose that the current filament is PLA."
+    },
+    {
+     "t": "p",
+     "html": "3) Added the new filament."
+    },
+    {
+     "t": "p",
+     "html": "4) Made sure that the colour of the filament is the correct colour."
+    },
+    {
+     "t": "p",
+     "html": "-To print my file, I followed the following steps:"
+    },
+    {
+     "t": "p",
+     "html": "1) Placed the SD card inside the machine."
+    },
+    {
+     "t": "p",
+     "html": "2) Chose my file from the SD card."
+    },
+    {
+     "t": "p",
+     "html": "3) Waited for the printer to reach 60 °C and to calibrate."
+    },
+    {
+     "t": "p",
+     "html": "4) Waited to the printer make the very first layer. Just to make sure that my design is placed correctly."
+    },
+    {
+     "t": "p",
+     "html": "It was just a matter of time before I had the letters and braille in my hand. I had to leave the file of the numbers to be printed overnight because my slot had ended."
+    },
+    {
+     "t": "p",
+     "html": "-I then had the chance to remove the support."
+    },
+    {
+     "t": "p",
+     "html": "I then took the time to assemble my project and mount the electronic components. I also had to do some \"Sanding\" to make sure that the tabs would fit into the correct slots."
+    },
+    {
+     "t": "p",
+     "html": "Also I connected the nails and nuts to the T-slots to insure stability."
+    },
+    {
+     "t": "p",
+     "html": "The tool for sanding is displayed in the photo carousel."
+    },
+    {
+     "t": "p",
+     "html": "The assembly was done as follows:"
+    },
+    {
+     "t": "p",
+     "html": "-Connected the tabs to their designated places."
+    },
+    {
+     "t": "p",
+     "html": "-Used M3 Screws and Nuts to assemble the T-slots."
+    },
+    {
+     "t": "p",
+     "html": "-Used a jumper wire/ some rings/ and even thread at some point to put the OLED screen in its designated place."
+    },
+    {
+     "t": "p",
+     "html": "-The OLED enclosure cabinet was connected through tabs to the face of the prototype."
+    },
+    {
+     "t": "p",
+     "html": "-The ultrasonic sensor, toggle switch, and push buttons fit right through their designated places due to accurate measurement."
+    },
+    {
+     "t": "p",
+     "html": "-The speaker fit into its enclosure box where it can point upwards for clarity of sound."
+    },
+    {
+     "t": "p",
+     "html": "-The arduino was stabilized using 3 M3 screws into the base of the prototype."
+    },
+    {
+     "t": "p",
+     "html": "-The 3D printed buttons fit right into the push buttons due to accurate measurement of the opening in the 3D structure."
+    },
+    {
+     "t": "p",
+     "html": "-Used glue to stick some beauty features ;The sound and visual signs, the logo for TactiBee, a Bee for decoration purposes, and the 3D printed Braille language."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-bissar-accessible-education-device/03.webp",
+     "w": 800,
+     "h": 665
+    },
+    {
+     "t": "p",
+     "html": "MP3 Module + SD card"
+    },
+    {
+     "t": "p",
+     "html": "Speaker"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic sensor"
+    },
+    {
+     "t": "p",
+     "html": "OLED"
+    },
+    {
+     "t": "p",
+     "html": "Toggle switch"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
+     "t": "h",
+     "text": "1. Microcontroller:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino (Uno) – The central unit controlling all inputs and outputs, processing signals from the buttons and sensors, and sending commands to the MP3 module and OLED screen."
+    },
+    {
+     "t": "h",
+     "text": "2. Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "Six Push Buttons – Each button corresponds to either:An English letterAn Arabic letterA numberWhen pressed, a button triggers:A sound output via the MP3 module.A visual representation of the corresponding sign language letter or number on the OLED display."
+    },
+    {
+     "t": "li",
+     "html": "An English letter"
+    },
+    {
+     "t": "li",
+     "html": "An Arabic letter"
+    },
+    {
+     "t": "li",
+     "html": "A number"
+    },
+    {
+     "t": "li",
+     "html": "When pressed, a button triggers:A sound output via the MP3 module.A visual representation of the corresponding sign language letter or number on the OLED display."
+    },
+    {
+     "t": "li",
+     "html": "A sound output via the MP3 module."
+    },
+    {
+     "t": "li",
+     "html": "A visual representation of the corresponding sign language letter or number on the OLED display."
+    },
+    {
+     "t": "li",
+     "html": "Toggle Switch – Allows switching between two modes:Sound Mode – The system plays the corresponding letter/number sound.Image Mode – The OLED screen displays the sign language representation of the pressed button."
+    },
+    {
+     "t": "li",
+     "html": "Sound Mode – The system plays the corresponding letter/number sound."
+    },
+    {
+     "t": "li",
+     "html": "Image Mode – The OLED screen displays the sign language representation of the pressed button."
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic Sensor (HC-SR04) – Acts as an energy-saving feature by detecting the presence of a person:If someone is in front of the circuit, the system activates and responds to button presses.If no one is detected, the circuit remains inactive to conserve power."
+    },
+    {
+     "t": "li",
+     "html": "If someone is in front of the circuit, the system activates and responds to button presses."
+    },
+    {
+     "t": "li",
+     "html": "If no one is detected, the circuit remains inactive to conserve power."
+    },
+    {
+     "t": "h",
+     "text": "3. Output Components:"
+    },
+    {
+     "t": "li",
+     "html": "MP3 Module (DFPlayer Mini or similar) – Responsible for playing pre-recorded audio files that correspond to the pressed button."
+    },
+    {
+     "t": "li",
+     "html": "OLED Display (128x64, I2C) – Displays images of sign language letters or numbers based on user input."
+    },
+    {
+     "t": "h",
+     "text": "4. Resistors:"
+    },
+    {
+     "t": "li",
+     "html": "1KΩ Resistor (for MP3 Module) – Ensures stable signal transmission between the Arduino and the MP3 module."
+    },
+    {
+     "t": "li",
+     "html": "Two 1KΩ Resistors (for Toggle Switch) – Provides proper voltage division and prevents unintended switching."
+    },
+    {
+     "t": "h",
+     "text": "5. Power Management:"
+    },
+    {
+     "t": "li",
+     "html": "Power Source 5V– Supplies energy to the Arduino and connected components."
+    },
+    {
+     "t": "h",
+     "text": "6. Circuit Diagram:"
+    },
+    {
+     "t": "li",
+     "html": "Designed using Tinkercad, illustrating how all components are wired together."
+    },
+    {
+     "t": "p",
+     "html": "I used a regulated 5V adapter directly connected to the Arduino. I then connected the Arduino's 5V pin to the breadboard's positive, and the GND pin to the breadboard's negative to ensure stable voltage for all components. A 9V adapter through the barrel jack would require the Arduino’s internal regulator to step it down to 5V, which would waste energy as heat. Since my MP3 module and OLED display both require 5V, using a 5V adapter eliminates unnecessary conversion steps, ensuring efficiency and preventing potential overheating or instability."
+    },
+    {
+     "t": "p",
+     "html": "A 5V adapter is the ideal power source for this circuit as it ensures stable voltage, preventing malfunctions in components like the MP3 module and OLED display. It provides sufficient current to power multiple components simultaneously, unlike a USB port or batteries, which may be insufficient. The adapter offers long-term reliability, eliminating the need for frequent battery replacements, making it cost-effective and environmentally friendly. Additionally, it supports the circuit’s energy-saving feature, ensuring immediate activation when the ultrasonic sensor detects a user. This guarantees consistent performance and efficient operation of the interactive learning tool."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1) Library inclusion:"
+    },
+    {
+     "t": "p",
+     "html": "mp3tf16p.h: Controls the MP3 module for audio playback."
+    },
+    {
+     "t": "p",
+     "html": "SPI.h &amp; Wire.h: Enable communication with various peripherals."
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_GFX.h &amp; Adafruit_SSD1306.h: Manage the OLED display."
+    },
+    {
+     "t": "p",
+     "html": "2) Pin Definitions:"
+    },
+    {
+     "t": "p",
+     "html": "Assigns pin numbers to components."
+    },
+    {
+     "t": "p",
+     "html": "Defines buttons for different letters/numbers."
+    },
+    {
+     "t": "p",
+     "html": "Sets toggle switch pins to differentiate between sound and image modes."
+    },
+    {
+     "t": "p",
+     "html": "Reserves a reset pin for the OLED display."
+    },
+    {
+     "t": "p",
+     "html": "3) Ultrasonic Sensor Function:"
+    },
+    {
+     "t": "p",
+     "html": "Purpose:"
+    },
+    {
+     "t": "li",
+     "html": "Measures distance using an ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "Logic:Sends a short trigger pulse.Waits for the echo return pulse.Calculates distance based on pulse duration."
+    },
+    {
+     "t": "li",
+     "html": "Sends a short trigger pulse."
+    },
+    {
+     "t": "li",
+     "html": "Waits for the echo return pulse."
+    },
+    {
+     "t": "li",
+     "html": "Calculates distance based on pulse duration."
+    },
+    {
+     "t": "p",
+     "html": "4) Creating the MP3 Player and Display Objects"
+    },
+    {
+     "t": "p",
+     "html": "Purpose:"
+    },
+    {
+     "t": "li",
+     "html": "Initializes the MP3 player module using digital pins 10 &amp; 11."
+    },
+    {
+     "t": "li",
+     "html": "Sets up the OLED display with the reset pin."
+    },
+    {
+     "t": "p",
+     "html": "5) Including the BitMaps that code for the sign languages."
+    },
+    {
+     "t": "p",
+     "html": "6) Setup Function ."
+    },
+    {
+     "t": "p",
+     "html": "7) Loop Function (Processing Inputs):"
+    },
+    {
+     "t": "p",
+     "html": "Purpose:"
+    },
+    {
+     "t": "li",
+     "html": "Reads button presses and responds accordingly based on the toggle switch position:If TOGGLE_PIN_1 is LOW → Play sound via MP3 module.If TOGGLE_PIN_2 is LOW → Display an image on the OLED."
+    },
+    {
+     "t": "li",
+     "html": "If TOGGLE_PIN_1 is LOW → Play sound via MP3 module."
+    },
+    {
+     "t": "li",
+     "html": "If TOGGLE_PIN_2 is LOW → Display an image on the OLED."
+    },
+    {
+     "t": "li",
+     "html": "Logic:Checks if the toggle switch is in sound mode (TOGGLE_PIN_1 LOW).If button A is pressed → Play audio file 1.If button B is pressed → Play audio file 2.If the toggle switch is in image mode (TOGGLE_PIN_2 LOW).If button A is pressed → Show image \"A\".If button B is pressed → Show image \"B\".Updates button states to detect fresh presses."
+    },
+    {
+     "t": "li",
+     "html": "Checks if the toggle switch is in sound mode (TOGGLE_PIN_1 LOW)."
+    },
+    {
+     "t": "li",
+     "html": "If button A is pressed → Play audio file 1."
+    },
+    {
+     "t": "li",
+     "html": "If button B is pressed → Play audio file 2."
+    },
+    {
+     "t": "li",
+     "html": "If the toggle switch is in image mode (TOGGLE_PIN_2 LOW)."
+    },
+    {
+     "t": "li",
+     "html": "If button A is pressed → Show image \"A\"."
+    },
+    {
+     "t": "li",
+     "html": "If button B is pressed → Show image \"B\"."
+    },
+    {
+     "t": "li",
+     "html": "Updates button states to detect fresh presses."
+    },
+    {
+     "t": "p",
+     "html": "8) Play sound function"
+    },
+    {
+     "t": "p",
+     "html": "Purpose:"
+    },
+    {
+     "t": "li",
+     "html": "Plays a sound from the SD card connected to the MP3 module."
+    },
+    {
+     "t": "li",
+     "html": "Logic:Compares button state. Based on the button plays the track on the SD card."
+    },
+    {
+     "t": "li",
+     "html": "Compares button state."
+    },
+    {
+     "t": "li",
+     "html": "Based on the button plays the track on the SD card."
+    },
+    {
+     "t": "p",
+     "html": "N.B: Track number is assigned based on the order by which the track is added and not by the alphabetical order."
+    },
+    {
+     "t": "li",
+     "html": "The volume chosen \"30\" is also stated in the code."
+    },
+    {
+     "t": "p",
+     "html": "9) Display Image Function"
+    },
+    {
+     "t": "p",
+     "html": "Purpose:"
+    },
+    {
+     "t": "li",
+     "html": "Displays the corresponding letter image on the OLED."
+    },
+    {
+     "t": "li",
+     "html": "Logic:Clears previous content.Uses the BitMaps as reference. Shows the sign language image.Updates the display."
+    },
+    {
+     "t": "li",
+     "html": "Clears previous content."
+    },
+    {
+     "t": "li",
+     "html": "Uses the BitMaps as reference."
+    },
+    {
+     "t": "li",
+     "html": "Shows the sign language image."
+    },
+    {
+     "t": "li",
+     "html": "Updates the display."
+    },
+    {
+     "t": "p",
+     "html": "This Arduino code manages an interactive learning board using:"
+    },
+    {
+     "t": "p",
+     "html": "- Push buttons to trigger sound or images."
+    },
+    {
+     "t": "p",
+     "html": "- Toggle switch to switch between sound and image modes."
+    },
+    {
+     "t": "p",
+     "html": "- MP3 module for audio playback."
+    },
+    {
+     "t": "p",
+     "html": "- OLED display for sign language representation."
+    },
+    {
+     "t": "p",
+     "html": "-Ultrasonic sensor (not fully implemented in loop()) to enable interaction only when a user is present."
+    },
+    {
+     "t": "p",
+     "html": "The code was developed using references from official Arduino and Adafruit documentation, as well as open-source libraries. The following resources were cruicial in finalizing the implementation:"
+    },
+    {
+     "t": "li",
+     "html": "DFMini MP3 Player Library – Used for controlling the MP3 module, this <a href=\"https://www.youtube.com/watch?v=PBdqgHj_AkU\" rel=\"nofollow ugc noopener\" target=\"_blank\">video</a>had a complete guide. Reference:<a href=\"https://github.com/Makuna/DFMiniMp3\" rel=\"nofollow ugc noopener\" target=\"_blank\">GitHub - Makuna/DFMiniMp3</a>."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit SSD1306 OLED Display Library – Used for managing the OLED display and rendering graphics. Reference:<a href=\"https://www.instructables.com/How-to-Display-Images-on-OLED-Using-Arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Instructables</a>."
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic Sensor Integration – Used for distance measurement and activation of components. Reference: TinkerCad code blocks."
+    },
+    {
+     "t": "li",
+     "html": "Toggle switch to swap between modes- Used a <a href=\"https://www.youtube.com/watch?v=0gnXxQdW0Is&amp;pp=ygUHI2FsZHVubw%3D%3D\" rel=\"nofollow ugc noopener\" target=\"_blank\">video</a> as a reference."
+    },
+    {
+     "t": "li",
+     "html": "I also used this l<a href=\"https://blog.wokwi.com/how-to-write-clean-arduino-code/?utm_source=chatgpt.com\" rel=\"nofollow ugc noopener\" target=\"_blank\">ink</a> to get a better idea on how to organize the code."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1️) OLED Responsiveness to Button Presses:"
+    },
+    {
+     "t": "li",
+     "html": "This video demonstrates how the OLED display reacts to button presses."
+    },
+    {
+     "t": "li",
+     "html": "Each button corresponds to a letter or number, and when pressed, the screen displays the sign language representation for that character."
+    },
+    {
+     "t": "li",
+     "html": "The response time and clarity of the display are highlighted."
+    },
+    {
+     "t": "p",
+     "html": "2️) MP3 Module Audio Feedback:"
+    },
+    {
+     "t": "li",
+     "html": "This video showcases the MP3 module's functionality in response to button presses."
+    },
+    {
+     "t": "li",
+     "html": "Pressing a button triggers the correct pronunciation of a letter or number."
+    },
+    {
+     "t": "li",
+     "html": "The video includes both Arabic and English audio outputs for numbers."
+    },
+    {
+     "t": "li",
+     "html": "🔊 (Ensure sound is on to hear the audio feedback clearly!)"
+    },
+    {
+     "t": "p",
+     "html": "3️) Full System Integration (OLED, MP3, Toggle, and Ultrasonic Sensor):"
+    },
+    {
+     "t": "li",
+     "html": "This video presents the combined functionality of the OLED display, MP3 module, toggle switch, and ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "The toggle switch determines whether pressing a button triggers a sound output or an image display."
+    },
+    {
+     "t": "li",
+     "html": "The ultrasonic sensor acts as an energy-saving feature, activating the system only when a user is nearby."
+    },
+    {
+     "t": "li",
+     "html": "This integration ensures an interactive and efficient learning experience."
+    },
+    {
+     "t": "p",
+     "html": "4) Full System Integration (OLED, MP3, Toggle, and Ultrasonic Sensor) and enclosure"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I knew from the start that I wanted to make an interactive educational board. However, it was only after a brain storming session with my friend \"Ahmed Tallat\" that we came up with the idea that it'd be in a hexagonal shape. A shape that's inspired from a beehive who are an example of dedication and hard work."
+    },
+    {
+     "t": "p",
+     "html": "The design was inspired by this concept and hence the name as well \"TactiBee\""
+    },
+    {
+     "t": "p",
+     "html": "I asked for feedback from my peers \"Aya Shawky, Aya Seoudy, and Mayar\" when I was choosing the sounds that will be displayed on the MP3 module."
+    },
+    {
+     "t": "p",
+     "html": "I asked feedback from Ahmed Tallat in every step of the project and specially in the electrical components enclosure."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-bissar-accessible-education-device/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "h",
+     "text": "Challenge 1"
+    },
+    {
+     "t": "p",
+     "html": "The letter A evolution design challenge. At first I worked on a design with hooks coming out of the button. the hooks were too small which made it impossible for me to 3D print them in a correct way without support. And with support, they ended up looking poor. So, That's when Ahmed Sami suggested that I'd just make a circle \"extrude cut\" for the push button head instead of the complicated design. And it actually worked way better."
+    },
+    {
+     "t": "h",
+     "text": "Challenge 2"
+    },
+    {
+     "t": "p",
+     "html": "The toggle switch was not responding to my code. It was as if it wasn't connected. So, I researched several resources until I found a video that said it had to be connected with resistors, and that's when it started working well."
+    },
+    {
+     "t": "video",
+     "yt": "0gnXxQdW0Is"
+    },
+    {
+     "t": "h",
+     "text": "Challenge 3"
+    },
+    {
+     "t": "p",
+     "html": "It was very challenging to enable the OLED to display a picture instead of just text. Until I researched and found that there is an image to BitMAP converter where you can add the images and then reference them throughout the code. However, it makes the code too big."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is a very minimal prototype. what I'd do next is add more hexagons of the same size, however, I would add to them some tactile functions that the students would benefit from. Like having gears or solving a maze. To mix the tactile functions with the smart component."
+    },
+    {
+     "t": "p",
+     "html": "I would also work more on the capacity of the Arduino and think more of the \"nice to have\" feature which was to record the data that's recorded by the child and send it to the parent."
+    },
+    {
+     "t": "p",
+     "html": "I would like to also work on powering the circuit using a battery to facilitate movement."
+    },
+    {
+     "t": "p",
+     "html": "And increasing the Arduino memory to support the very large bitmaps."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "TactiBee code. ino + MP3 library"
+    },
+    {
+     "t": "p",
+     "html": "Design DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Design STL files"
+    },
+    {
+     "t": "p",
+     "html": "Design F3D files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at menna.bissar@gmail.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "slug": "hanaa-ezzat-scarab-robot-vacuum",
+ "name": "Hanaa Ezzat",
+ "project": "Scarab Robot Vacuum",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Robotics & Vehicles",
+ "type": "Cleaning Robot",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-hanaaezzat",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/home"
+  },
+  {
+   "title": "Week 1 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-1-journal"
+  },
+  {
+   "title": "Week 2 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-2-journal"
+  },
+  {
+   "title": "Week 3 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-3-journal"
+  },
+  {
+   "title": "Week 5 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-5-journal"
+  },
+  {
+   "title": "Week 6 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-6-journal"
+  },
+  {
+   "title": "Week7 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week7-journal"
+  },
+  {
+   "title": "Week 8 Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/cover.jpg",
+  "w": 1000,
+  "h": 620
+ },
+ "videos": [
+  {
+   "yt": "tn3T1F4U9q4"
+  },
+  {
+   "yt": "0jNwF3EyFvc"
+  },
+  {
+   "yt": "Fjy3K5oFV5s"
+  }
+ ],
+ "words": 1379,
+ "thin": false,
+ "excerpt": "My project is a robot vacuum cleaner that moves around the place and cleans the ground by suction of the existing waste the shape was inspired by the scarab so I called it the scarab🐞.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is a robot vacuum cleaner that moves around the place and cleans the ground by suction of the existing waste the shape was inspired by the scarab so I called it the scarab🐞."
+    },
+    {
+     "t": "p",
+     "html": "It has 2 motors to move the two wheels so that the vacuum cleaner can walk, 2 motors to move the two brushes that collect waste from around the place and there is an ultrasonic sensor to prevent the vacuum cleaner from colliding with objects."
+    },
+    {
+     "t": "p",
+     "html": "Sources of inspiration👀"
+    },
+    {
+     "t": "video",
+     "yt": "tn3T1F4U9q4"
+    },
+    {
+     "t": "video",
+     "yt": "0jNwF3EyFvc"
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "First I designed the base and the shape was inspired by the Pharaonic scarab🐞 where I inserted a picture of the scarab and drew the outer lines of the picture."
+    },
+    {
+     "t": "p",
+     "html": "then I made an extrude it with a thickness of 3 ml (the thickness of the wood used) and then I downloaded and inserted the components of the project from (motors _ motor driver _ and wheel _ Arduino ) and then I installed the components on the base and then I made a new sketch on the base and then I made a project to drop the components holes and then I finished the sketch and I made an extrude cut for the holes as I did I made slots to install the sides and then I saved the file in dxf format."
+    },
+    {
+     "t": "p",
+     "html": "Second, I designed the sides."
+    },
+    {
+     "t": "p",
+     "html": "I drew a circle with a diameter of 27 cm and cut it with a line from above and below and then I divided it from the middle (because the sheet of wood used is less long than the members of the circle) and then I made a flange from the sheet metal list measuring 12 cm (height of the sides) and then I made individuals for the curve using the unfold command from the sheet metal list and then I made a new sketch on the individuals resulting from the previous operation and then I made a project to take the outer lines of the individuals and then I drew lines Living Hinge and I used the video below where after finishing the sketch I made an extrude the living Hinge from the Surface menu for Living Hinge lines and then I made a thicken for the previous extrude from the Surface menu as well and then I made a combined command from the Solid list Then I copied the side I drew earlier to make engagements to hold the sides together Then I saved the file in dxf format."
+    },
+    {
+     "t": "p",
+     "html": "step 1"
+    },
+    {
+     "t": "p",
+     "html": "step 3"
+    },
+    {
+     "t": "p",
+     "html": "step 2"
+    },
+    {
+     "t": "p",
+     "html": "step4"
+    },
+    {
+     "t": "p",
+     "html": "Thirdly, I designed the waste collection box 📦 where I drew 6 sides and then I drew the fan slots on the back and the slot of the collection pipe on the front side, and then I saved the file in DXF format."
+    },
+    {
+     "t": "p",
+     "html": "Fourthly, I drew a top where I took a copy from the base and I made an offset inside to make the hole so that the box is taken out when it is filled with waste to be emptied and then I saved the file in dxf format."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I designed the parts that will be printed using a 3d printer 🖨️, namely (the part where the brushes will be installed - and the part that will connect the base hole to the opening of the waste collection box)."
+    },
+    {
+     "t": "p",
+     "html": "First: For the brush part design"
+    },
+    {
+     "t": "p",
+     "html": "I made a projection of the motor's hole (which is the part on which the brush will be mounted) and then I made an extrude for the outer circle and I made 3 angle rectangles including 120 degrees and then I made an extrude 15 ml for the circular part except for the motor's hole and rectangles and then I made an extrude for the rectangles measuring 10 millimeters and then I saved the body in STL format."
+    },
+    {
+     "t": "p",
+     "html": "Second: Air Passage Pipe Design"
+    },
+    {
+     "t": "p",
+     "html": "I drew the hole on the base of the shape taking into account the screws fixing holes and then I installed the waste collection box on the base and then I made copies of the previous shape on the side of the box and then I connected the centers of the two shapes with lines in 3D sketch and then I loft the two shapes according to the previous 3D path and then I served the body in STL format."
+    },
+    {
+     "t": "p",
+     "html": "Then I assembled all the parts as shown in the pictures."
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "Cura,"
+    },
+    {
+     "t": "p",
+     "html": "It is an open-source slicing software for 3D printers. It opens (.stl) files of the object to-be-printed design and it produces the code which the 3D printer follows to print the model correctly."
+    },
+    {
+     "t": "p",
+     "html": "Laser work"
+    },
+    {
+     "t": "p",
+     "html": "is a program used for producing (.rd) files that regulate laser cutting operations. It opens (.dxf) files."
+    },
+    {
+     "t": "p",
+     "html": "Machines"
+    },
+    {
+     "t": "p",
+     "html": "3D Printer ( Prusa i3 mk2 )"
+    },
+    {
+     "t": "p",
+     "html": "Materials"
+    },
+    {
+     "t": "h",
+     "text": "PLA Materials"
+    },
+    {
+     "t": "h",
+     "text": "Plywood sheet ( 3mm thick )"
+    },
+    {
+     "t": "p",
+     "html": "I entered the DXF files on the laser work program and modified the cut ✂️and scan settings on each part (as shown in the pictures)."
+    },
+    {
+     "t": "p",
+     "html": "I entered STL files on cura and modified the print 🖨️settings for each part (as shown in the pictures)."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting process"
+    },
+    {
+     "t": "p",
+     "html": "3D printing process"
+    },
+    {
+     "t": "p",
+     "html": "All parts"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Component List"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/01.webp",
+     "w": 393,
+     "h": 126
+    },
+    {
+     "t": "p",
+     "html": "arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "DC Motor"
+    },
+    {
+     "t": "p",
+     "html": "Fan"
+    },
+    {
+     "t": "p",
+     "html": "USB"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "on/ off switch"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Battery"
+    },
+    {
+     "t": "p",
+     "html": "Wheel"
+    },
+    {
+     "t": "p",
+     "html": "Metal Caster Wheel 20 mm"
+    },
+    {
+     "t": "p",
+     "html": "Motor Driver"
+    },
+    {
+     "t": "p",
+     "html": "Screws"
+    },
+    {
+     "t": "p",
+     "html": "The function of the circuit is if the on/off switch is on, the motors (controllers of the rotation of the brushes) and the two fans are turned on, the ultrasonic sensor reads the distances( to control the directions⬆️⬇️➡️⬅️ of the vacuum cleaner, and if the on/off switch is off, all the previous components are turned off."
+    },
+    {
+     "t": "p",
+     "html": "I wired the circuit according to the following scheme:"
+    },
+    {
+     "t": "p",
+     "html": "The power source 🔋of the vacuum cleaner is the battery because the vacuum cleaner is roaming around the place"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "First:"
+    },
+    {
+     "t": "p",
+     "html": "I defined the inputs for the project, which are (4 motors - 2 fans - ultrasonic sensor - on /off switch)"
+    },
+    {
+     "t": "p",
+     "html": "Secondly:"
+    },
+    {
+     "t": "p",
+     "html": "I explained the inputs and outputs of the project"
+    },
+    {
+     "t": "p",
+     "html": "Thirdly:"
+    },
+    {
+     "t": "p",
+     "html": "I set different operating states in the main case is the on/off switch case if it is closed or opens"
+    },
+    {
+     "t": "p",
+     "html": "Then I always put the fans and brushes on and then I put in ultrasonic sensor states if the distance is less than 20 moves right if it is greater than 20 moves."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First I put the two sides together as shown in the pictures then I assembled all the parts as shown in the pictures."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/02.webp",
+     "w": 800,
+     "h": 647
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/03.webp",
+     "w": 800,
+     "h": 601
+    },
+    {
+     "t": "video",
+     "yt": "Fjy3K5oFV5s"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "During the design process I needed to make holes in the base and top in order to install the sides in it but when I drew this protrusion on the living hinge and I made extrude for it and then dropped it on the base I found that there was a deviation in extrude because it was drawn in 3D and not 2D so I asked for help from Mohannad and suggested to me that I make the holes at the center lines"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/04.webp",
+     "w": 441,
+     "h": 658
+    },
+    {
+     "t": "p",
+     "html": "During the laser cutting process I needed to scan the parts shown in the picture below and I found that when I select the lines to do the scanning the area is not specified so I asked for help from menna and she explained to me that each space must be closed and separate from the other and I did that already and succeeded with this method."
+    },
+    {
+     "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "p",
+     "html": "After modification"
+    },
+    {
+     "t": "p",
+     "html": "While printing🖨️ the shape shown in the picture below, I made the rectangles thick of 3 millimeters, and I found that it was very weak, so I adjusted the sizes again."
+    },
+    {
+     "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "p",
+     "html": "After modification"
+    },
+    {
+     "t": "p",
+     "html": "While printing the shape shown in the picture below I did not do ...... So while printing it moved from a position and the process of printing it failed 😓 🥴the first time so I modified the settings again and it succeeded 😊 the next time."
+    },
+    {
+     "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "p",
+     "html": "After modification"
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "p",
+     "html": "If I had more time ⏳🕜 I would have added a servo motor so that the vacuum cleaner could overcome obstacles for ease and I would have added Bluetooth Medual so that the vacuum cleaner would be controlled remotely."
+    },
+    {
+     "t": "p",
+     "html": "And if I had more materials, I'd print all the parts to get the shape of a Kervi scarab🐞."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "fusion 360[ f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Scarab [ DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Scarab [rld]"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic stand [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Brush [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Pipe [STL]"
+    },
+    {
+     "t": "p",
+     "html": "code"
+    },
+    {
+     "t": "p",
+     "html": "Video 1"
+    },
+    {
+     "t": "p",
+     "html": "Video 2"
+    },
+    {
+     "t": "p",
+     "html": "Video 3"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at(hanaaezzat149@gmail.com)"
+    }
+   ]
+  }
+ ]
+}

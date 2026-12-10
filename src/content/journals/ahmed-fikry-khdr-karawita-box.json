@@ -1,0 +1,662 @@
+{
+ "slug": "ahmed-fikry-khdr-karawita-box",
+ "name": "Ahmed Fikry",
+ "project": "Khdr Karawita Box",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Safety & Security",
+ "type": "Safety Detector",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ahmedfikry",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/home"
+  },
+  {
+   "title": "Journal '1'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-1"
+  },
+  {
+   "title": "Journal '2'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-2"
+  },
+  {
+   "title": "Journal '3'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-3"
+  },
+  {
+   "title": "استراحة محارب",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/استراحة-محارب"
+  },
+  {
+   "title": "Journal '5'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-5"
+  },
+  {
+   "title": "Journal '6'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-6"
+  },
+  {
+   "title": "Journal '7'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-7"
+  },
+  {
+   "title": "Journal '8'",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/final-project-showcase"
+  },
+  {
+   "title": "Copy of Final Project Journalpp",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/copy-of-final-project-journalpp"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-fikry-khdr-karawita-box/cover.jpg",
+  "w": 576,
+  "h": 357
+ },
+ "videos": [],
+ "words": 1749,
+ "thin": false,
+ "excerpt": "Obviously, the box could work in the Industry field and a good example of that is the FABLAB.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Khdr Karawita Box"
+    },
+    {
+     "t": "p",
+     "html": "Inspiration"
+    },
+    {
+     "t": "p",
+     "html": "Obviously, the box could work in the Industry field and a good example of that is the FABLAB."
+    },
+    {
+     "t": "p",
+     "html": "The inspiration comes from the smoke that comes out from the Laser cutter in the FabLab and some people have an allergic and do not realize that until a few minutes that were enough to inhale the whole gas."
+    },
+    {
+     "t": "p",
+     "html": "So, i decided to build a project that alerts the surrounding people depending on the percentage of smoke and other harmful gases."
+    },
+    {
+     "t": "p",
+     "html": "\"Final project\" mainly is the host of all ideas and experiences that you got through the whole diploma then figure out a product that could show your skills and thoughts. My final project is depending on two parts as the diploma was, Digital fabrication design and usage of electronic components."
+    },
+    {
+     "t": "p",
+     "html": "The main function of the project is to detect harmful gases such as CO2 by using the MQ-135 sensor. Then with code, i set 3 levels and use RGB LED for indicating the percentage of CO2 currently and start to alert the surrounding people by sounds coming from the buzzer built in the box that contains all the components inside. This box could work in factories or even in the FabLab itself."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter / FabLab"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/01.webp",
+     "w": 512,
+     "h": 509
+    },
+    {
+     "t": "h",
+     "text": "Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "To design the box"
+    },
+    {
+     "t": "h",
+     "text": "RDworks"
+    },
+    {
+     "t": "p",
+     "html": "For converting the DXF files into *rld.file that could be acceptable for Laser Cutter"
+    },
+    {
+     "t": "h",
+     "text": "Arduino UNO IDE"
+    },
+    {
+     "t": "p",
+     "html": "For programming the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Materials"
+    },
+    {
+     "t": "p",
+     "html": "Machines"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutter"
+    },
+    {
+     "t": "h",
+     "text": "Heater"
+    },
+    {
+     "t": "p",
+     "html": "Design - using Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "1. This image is showing the design of the Back of the box. One big circle for entering the cables(Arduino cable - 9v adapter cable) and one big rectangle for the ON/OFF switch."
+    },
+    {
+     "t": "p",
+     "html": "T-slots from sheet, Taps are (10*3 mm) and circles' radius is 3.2 mm."
+    },
+    {
+     "t": "p",
+     "html": "2. From grabCAD website, i got the STEP file of the Arduino UNO to get the exact measurements for the holes to put the scrows correctly."
+    },
+    {
+     "t": "p",
+     "html": "3. The PROJECTION tool helps me to put the circles in the middle of the sketch that indicates for the Arduino UNO place to tie it by screws."
+    },
+    {
+     "t": "p",
+     "html": "4. This is the front side which has the dimensions of the backside. I start to draw a big circle 50mm from the origin then used the offset tool to make new circles. Then dismantle the bigger one by lines into 12 then draw other circles on the axis of the intersection to make the pattern. After that, mirroring everything by Y-axis."
+    },
+    {
+     "t": "p",
+     "html": "4. From grabCAD website, i got the STEP file of the MQ-135 Module to get the exact measurements for the holes to put the screws and the sensor itself outside the box, correctly."
+    },
+    {
+     "t": "p",
+     "html": "Living Hinge"
+    },
+    {
+     "t": "p",
+     "html": "DXF file from 3axis website"
+    },
+    {
+     "t": "p",
+     "html": "The first side with living hinge"
+    },
+    {
+     "t": "p",
+     "html": "The other side of living Hinge"
+    },
+    {
+     "t": "p",
+     "html": "There was a hard way to get the living hinge file but i used an easier method that i will explain through this section:"
+    },
+    {
+     "t": "li",
+     "html": "Open the link below which leads you to a DXF file on 3axis."
+    },
+    {
+     "t": "li",
+     "html": "Download the file then open it on Fusion360."
+    },
+    {
+     "t": "li",
+     "html": "Copy the pattern into your design."
+    },
+    {
+     "t": "li",
+     "html": "This is a tricky step... You need to rescale the pattern and calculate the required distance you need to bend the part correctly without missing the places of the Taps or T-slots. So:"
+    },
+    {
+     "t": "p",
+     "html": "Firstly, draw a rectangular shape on the outer lines of the taps to calculate the length and the width."
+    },
+    {
+     "t": "p",
+     "html": "Secondly, use the Fillet tool to fillet the edges as the shape you want, in my case, i want to bend the side 90 degrees and fillet with 20 is more than enough."
+    },
+    {
+     "t": "p",
+     "html": "Thirdly, measure the distance from on edge to the first point of the curvature(fillet corner) then do the same on the other side of the curvature."
+    },
+    {
+     "t": "p",
+     "html": "Fourthly, calculate the difference, for example, in my case, the width and the lengths, before using the fillet tool, were 140mm &amp;180mm, respectively. The length after were 120mm &amp; 160mm, respectively. The sum was 320mm and after fillet it becomes 280mm which means you need to fill 40mm with the Living Hinge pattern."
+    },
+    {
+     "t": "p",
+     "html": "Fifthly, use the feature Scale to fit the pattern into your design."
+    },
+    {
+     "t": "p",
+     "html": "finally, you have a Living Hinge in your project ^^"
+    },
+    {
+     "t": "p",
+     "html": "The Back part. Add the wood color from Appearance"
+    },
+    {
+     "t": "p",
+     "html": "The side connecting the back and front sides"
+    },
+    {
+     "t": "p",
+     "html": "The front side that holds the MQ-135 sensor and RGB led indicates the current percentage level of CO2"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
+     "t": "h",
+     "text": "RDworks"
+    },
+    {
+     "t": "p",
+     "html": "Cutting the plywood by the laser cutter that reads the file from a flash card contains the rd_file exported from RDworks."
+    },
+    {
+     "t": "p",
+     "html": "Import the DXF files in RDworks then to cut the parts you need to put the speed on 10m/s and the power on 30 to prevent the edges become burnt."
+    },
+    {
+     "t": "p",
+     "html": "FRONT"
+    },
+    {
+     "t": "p",
+     "html": "1st SIDE with Living Hinge"
+    },
+    {
+     "t": "p",
+     "html": "-------------------------------------------------------------&gt;&gt;"
+    },
+    {
+     "t": "p",
+     "html": "BACK"
+    },
+    {
+     "t": "p",
+     "html": "ASSEMBLY"
+    },
+    {
+     "t": "p",
+     "html": "-------------------------------------------------------------&gt;&gt;"
+    },
+    {
+     "t": "p",
+     "html": "CIRCUIT connections"
+    },
+    {
+     "t": "p",
+     "html": "CIRCUIT connections ||"
+    },
+    {
+     "t": "p",
+     "html": "MOUNTING"
+    },
+    {
+     "t": "p",
+     "html": "-------------------------------------------------------------&gt;&gt;"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/02.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Khdr Karawita Box"
+    },
+    {
+     "t": "p",
+     "html": "!ROOSH!"
+    },
+    {
+     "t": "p",
+     "html": "&lt;&lt; ----------finally"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "For simulating the electric circuit"
+    },
+    {
+     "t": "h",
+     "text": "Arduino UNO IDE"
+    },
+    {
+     "t": "p",
+     "html": "For programming the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Connecting steps"
+    },
+    {
+     "t": "p",
+     "html": "I used the breadboard to host all components and make sure that the wiring is correct."
+    },
+    {
+     "t": "p",
+     "html": "For simpling, i will use (+ve) to represent the positive terminal and (-ve) to represent the negative one."
+    },
+    {
+     "t": "p",
+     "html": "-----------------"
+    },
+    {
+     "t": "p",
+     "html": "Power, i put the screw terminal block at the end of the adapeter then i put positive terminal Vcc (+) in the red column (+) and the negative terminal GND(-) in the blue column (-) to power the circuit."
+    },
+    {
+     "t": "p",
+     "html": "Construct, started to put the whole components on the board."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer, connect the +ve to pin 9 on Arduino UNO then connect the -ve to the blue column."
+    },
+    {
+     "t": "p",
+     "html": "RGB led, connect the -ve to the blue column then each terminal is welded to 330ohm resistors then the other terminals of the resistors welded with M_Mjumpers and the other terminal of the jumpers are connected to the blue column on the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch, connect terminal to pin 8 and the other terminal to the blue column."
+    },
+    {
+     "t": "p",
+     "html": "MQ-135, connect the Vcc to the red column and the GND to the blue column. then connect the Ao pin to the A0 pin on the Arduino UNO to get the analog reads."
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO, connect the Vcc pin to the red column and the GND pin to the blue column."
+    },
+    {
+     "t": "h",
+     "text": "Circuit Diagram"
+    },
+    {
+     "t": "h",
+     "text": "Circuit connection"
+    },
+    {
+     "t": "p",
+     "html": "I used the 9v adapter to power the Arduino because the Arduino UNO should be powered by 7v to 12v to the 5volt required for the devices such as the buzzer and MQ sensor. So, 5v adapter was not the fittest here."
+    },
+    {
+     "t": "p",
+     "html": "also, guarantee that the required current to open the sensor, Buzzer, and RGB led are provided and each one works with the full capabilities."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Coding steps |"
+    },
+    {
+     "t": "p",
+     "html": "1st, including the library of the sensor."
+    },
+    {
+     "t": "p",
+     "html": "2nd, declare the buzzer, RGB led, ON/OFF switch and the sensor."
+    },
+    {
+     "t": "li",
+     "html": "the readings from the sensor are saved into a variable called \"sensorPin\""
+    },
+    {
+     "t": "p",
+     "html": "3rd, Setting each variable on its mode"
+    },
+    {
+     "t": "li",
+     "html": "if the Arduino gets reading so it will be INPUT such as ON/OFF switch and sensor. If not, it will be OUTPUT such as RGB and Piezo."
+    },
+    {
+     "t": "p",
+     "html": "4th, the MQ-135 module has a variable resistor that varies with the changing of the percentage of CO2 and the percentage measurement is ppm(parts per million). Therefore, there are two variables:"
+    },
+    {
+     "t": "li",
+     "html": "\"val\" to save the value of the variable resistor"
+    },
+    {
+     "t": "li",
+     "html": "\"ppm\" is the correct way to express the percentage of CO2 calculated by a certain function."
+    },
+    {
+     "t": "p",
+     "html": "Coding steps ||"
+    },
+    {
+     "t": "p",
+     "html": "First, 1st condition is just a check for ON/OFF switch. If the switch gives HIGH to the Arduino, the program will start. If not, the whole system will be turned off."
+    },
+    {
+     "t": "p",
+     "html": "Second, 2nd condition is to check the percentage of CO2 then depending on that there are 3 levels."
+    },
+    {
+     "t": "li",
+     "html": "The first level is called the \"Danger level\" which indicates that the percentage of CO2 are so much Higher than should be and the buzzer is ON and sounds alarm very quick. Also, the RGB led is lighting Red"
+    },
+    {
+     "t": "p",
+     "html": "Coding steps |||"
+    },
+    {
+     "t": "li",
+     "html": "The second level is called \"Warning level\" which indicates that the percentage of CO2 is rasing but it is acceptable. The Buzzer is working as alarm but its sound is slow besides the RGB led is lighting Blue"
+    },
+    {
+     "t": "li",
+     "html": "The third level is called the \"SAFE level\" which indicates that the percentage of CO2 is lower and the buzzer is OFF but the RGB led is lighting GREEN"
+    },
+    {
+     "t": "p",
+     "html": "then the delay which is 1 sec."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Complete feature circuit"
+    },
+    {
+     "t": "p",
+     "html": "After Assembling all components"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "FabLab specialist: Roaa"
+    },
+    {
+     "t": "p",
+     "html": "She helps me a lot such as techs me how to deal with the heater, filming the result by burning a wood stick, and spending time with me after its shift only for helping me cut the box on the laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "If you read this, Thank you Roaa!"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "According to that, the final project is a product integrating Digital fabrication techniques and electronics usage. So there are different types of obstacles:"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication Problem:"
+    },
+    {
+     "t": "li",
+     "html": "During importing the pattern of the living hinge into my design there were some obstacles such as rescaling the pattern and determining the length required for bending the side by 90 degrees. Through solving these obstacles, there were a lot of double lines coming out. These double lines consume power and time on the laser cutter. Besides the resulting part becomes burnt on the edges and the whole project appears unclear."
+    },
+    {
+     "t": "li",
+     "html": "Solution: On RDworks there is an option that can remove the double lines."
+    },
+    {
+     "t": "p",
+     "html": "Software Problem:"
+    },
+    {
+     "t": "li",
+     "html": "The sensor does not give readings or reliable values"
+    },
+    {
+     "t": "li",
+     "html": "Solution: you need to Calibrate the sensor from the library itself. Documents -&gt; Arduino -&gt; Libraries -&gt; MQ-135 sensor -&gt; set the percentages depending on the new percentage of your current year."
+    },
+    {
+     "t": "p",
+     "html": "Technical Problem:"
+    },
+    {
+     "t": "li",
+     "html": "During testing the whole circuit, the buzzer works but its sound was very LOW and the sensor cannot detect the gases clearly when i used the 5v adapter."
+    },
+    {
+     "t": "li",
+     "html": "Solution: there was no enough volt from the Arduino because the Arduino needs 7v to 12v to power fully which leads to give the devices the required 5volt to work correctly. So, i used the 9v adapter and the circuit works perfectly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/04.webp",
+     "w": 800,
+     "h": 524
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Wireless is the power of this era. So, i would use Bluetooth and Wi-Fi modules to communicate more faster and easier with the customer through his phone."
+    },
+    {
+     "t": "p",
+     "html": "Also, i will add other MQ sensors to detect most of the harmful gases not only the CO2."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Code [*ino.file]"
+    },
+    {
+     "t": "p",
+     "html": "Box file on RDworks [rld]"
+    },
+    {
+     "t": "p",
+     "html": "3axis - product"
+    },
+    {
+     "t": "p",
+     "html": "Library of MQ-135 sensor"
+    },
+    {
+     "t": "p",
+     "html": "Front [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "side [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Back [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "sides [f3d]"
+    },
+    {
+     "t": "p",
+     "html": "assembly [f3z]"
+    },
+    {
+     "t": "p",
+     "html": "Front part [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "First side [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Second side [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Back part [DXF]"
+    },
+    {
+     "t": "h",
+     "text": "feel free to contact me on: Ahmedmohamedborhamy@gmail.com / 01006298296"
+    }
+   ]
+  }
+ ]
+}

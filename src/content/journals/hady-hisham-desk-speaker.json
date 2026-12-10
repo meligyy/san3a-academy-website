@@ -1,0 +1,1320 @@
+{
+ "slug": "hady-hisham-desk-speaker",
+ "name": "Hady Hisham",
+ "project": "Desk Speaker",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Music & Audio",
+ "type": "Audio & Music Device",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-hadyhisham/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-hadyhisham",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/home"
+  },
+  {
+   "title": "Weeks' Journals",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/weeks-journals/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-hadyhisham/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hady-hisham-desk-speaker/cover.jpg",
+  "w": 1000,
+  "h": 563
+ },
+ "videos": [],
+ "words": 2672,
+ "thin": false,
+ "excerpt": "I always love to listen to stuff while I work, headphones and air-pods are cool but they can be uncomfortable and very bad for our ears.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I always love to listen to stuff while I work, headphones and air-pods are cool but they can be uncomfortable and very bad for our ears."
+    },
+    {
+     "t": "p",
+     "html": "So, I decided to make <a href=\"https://www.amazon.eg/-/en/F-D-2-1-Bluetooth-Speaker/dp/B01NAFOZSL/ref=sr_1_1?qid=1695406743&amp;refinements=p_n_feature_seven_browse-bin%3A28248434031&amp;s=electronics&amp;sr=1-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">remote controlled speaker</a> with multiple features."
+    },
+    {
+     "t": "p",
+     "html": "And here is a <a href=\"https://www.youtube.com/watch?v=IYP8F0Wr_yk&amp;pp=ygUZcmVtb3RlIGNvbnRyb2xsZWQgc3BlYWtlcg%3D%3D\" rel=\"nofollow ugc noopener\" target=\"_blank\">video</a>demonstrating my idea."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Overview:"
+    },
+    {
+     "t": "p",
+     "html": "The design consists of Two main parts (3D Printed Corners and Laser Cut Wood Body)."
+    },
+    {
+     "t": "p",
+     "html": "Now, I'll walk you through the design process"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hady-hisham-desk-speaker/01.webp",
+     "w": 698,
+     "h": 528
+    },
+    {
+     "t": "p",
+     "html": "CAD Design Tools"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 is a software used to design 3d and 2d designs for 3d printer and laser cutter respectively."
+    },
+    {
+     "t": "p",
+     "html": "GrabCAD is a website that offers a library of free CAD designs for many electronic components."
+    },
+    {
+     "t": "p",
+     "html": "3D Printed Design"
+    },
+    {
+     "t": "p",
+     "html": "Corner Bracket"
+    },
+    {
+     "t": "li",
+     "html": "After saving the design (Rule #0)."
+    },
+    {
+     "t": "li",
+     "html": "And creating new component (Rule #1)."
+    },
+    {
+     "t": "li",
+     "html": "We create 20x20mm square."
+    },
+    {
+     "t": "li",
+     "html": "Then we draw a circle around I used the coincident constraint to make sure the circle is right outside the rectangle."
+    },
+    {
+     "t": "li",
+     "html": "Then I selected the circle and created an offset by 9mm."
+    },
+    {
+     "t": "li",
+     "html": "Then we create one horizontal line from the center and a vertical one."
+    },
+    {
+     "t": "li",
+     "html": "Then in the middle point from the offset(4.5mm from edge) we create 7x3mm rectangle."
+    },
+    {
+     "t": "li",
+     "html": "Then we draw a construction line in the diameter of the rectangle to mirror the 7x3 rectangle around it."
+    },
+    {
+     "t": "li",
+     "html": "Then we use mirror tool and select the rectangle and the line."
+    },
+    {
+     "t": "li",
+     "html": "Finally we select the shown parts to and extrude them by 100mm."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut Design"
+    },
+    {
+     "t": "p",
+     "html": "Face"
+    },
+    {
+     "t": "li",
+     "html": "We start by a 130x100 rectangle."
+    },
+    {
+     "t": "li",
+     "html": "For the Speaker pattern we create a 20x2 rectangle in the mid line of the design 15mm away from the edge."
+    },
+    {
+     "t": "li",
+     "html": "Then Add Fillet in some corners with diameter of 4mm(Extra cool points)."
+    },
+    {
+     "t": "li",
+     "html": "Then we select the final rectangle and create a rectangle pattern with distance = 3.5mm and quantity = 29 (if it's created in the wrong direction just add negative sign to the distance)."
+    },
+    {
+     "t": "li",
+     "html": "For the LED Strip I measured its dimensions and got these results 53x5 rectangle with 2 holes for screws (12.7 from edge and 27.5 from each other)."
+    },
+    {
+     "t": "li",
+     "html": "As for the IR receiver I draw a 7.5x7.5 square for the head and 3x10 for the screw (for more flexibility)."
+    },
+    {
+     "t": "li",
+     "html": "The T-Slot consists of one 3x8 rectangle which its mid point is coincident with the mid point of the top horizontal line and one 5.6x2.5 rectangle which its mid point is vertically aligned with the previous point and 3mm from edge then two 3x10 tabs 6.5mm from center."
+    },
+    {
+     "t": "li",
+     "html": "Now We can finish the sketch and extrude the selected parts."
+    },
+    {
+     "t": "p",
+     "html": "Sides"
+    },
+    {
+     "t": "li",
+     "html": "We start with 70x100 rectangle."
+    },
+    {
+     "t": "li",
+     "html": "Draw the T-slot as before."
+    },
+    {
+     "t": "li",
+     "html": "Then we add 6x100 rectangle on the right side and 3x50 rectangle from the same side as shown."
+    },
+    {
+     "t": "li",
+     "html": "Select the parts for extrusion."
+    },
+    {
+     "t": "li",
+     "html": "The other side has the same design process."
+    },
+    {
+     "t": "p",
+     "html": "Back"
+    },
+    {
+     "t": "li",
+     "html": "The design process of the back is a bit different from Sides and Face,We start with hiding everything but the two sides."
+    },
+    {
+     "t": "li",
+     "html": "Then we project these two points."
+    },
+    {
+     "t": "li",
+     "html": "Draw random rectangle and use coincident constraint to define its width and height and position."
+    },
+    {
+     "t": "li",
+     "html": "Add two rectangles 6mm in full height."
+    },
+    {
+     "t": "li",
+     "html": "Add two more half width and half height."
+    },
+    {
+     "t": "li",
+     "html": "Add T-Slots."
+    },
+    {
+     "t": "li",
+     "html": "Finish Sketch and select the parts for extrusion."
+    },
+    {
+     "t": "p",
+     "html": "Before designing the Top and Bottom parts there's an extra step that will make the design process a lot easier, Which is Jointing."
+    },
+    {
+     "t": "p",
+     "html": "Jointing"
+    },
+    {
+     "t": "li",
+     "html": "First we joint the face and sides with the bracket (you can use any jointing point but I found that the highlighted spot very convenient)."
+    },
+    {
+     "t": "li",
+     "html": "Then repeat for the other side."
+    },
+    {
+     "t": "li",
+     "html": "Lastly Joint One of the sides with the back and the other should be fitting perfectly(hopefully)."
+    },
+    {
+     "t": "p",
+     "html": "Top &amp; Bottom"
+    },
+    {
+     "t": "li",
+     "html": "After jointing everything together, we create a new sketch in the top side."
+    },
+    {
+     "t": "li",
+     "html": "Then we project the brackets curves and some points to define the back width."
+    },
+    {
+     "t": "li",
+     "html": "Then we connect the bracket edges and points using straight lines."
+    },
+    {
+     "t": "li",
+     "html": "And project the holes for T-Slots and Tabs."
+    },
+    {
+     "t": "li",
+     "html": "Finally we finish the sketch and select the extruded parts."
+    },
+    {
+     "t": "li",
+     "html": "And repeat the same process for the bottom part."
+    },
+    {
+     "t": "p",
+     "html": "Mounting The Component"
+    },
+    {
+     "t": "li",
+     "html": "Finally, The last step of the design process is adding the components to our design."
+    },
+    {
+     "t": "li",
+     "html": "First, We hide everything except the bottom part and joint the Arduino to one side and the breadboard to the other side."
+    },
+    {
+     "t": "li",
+     "html": "Then we use the Hole tool to open 4 holes(3.2mm) for the screws."
+    },
+    {
+     "t": "li",
+     "html": "Then we show the face and mount the speaker."
+    },
+    {
+     "t": "li",
+     "html": "Same as the Arduino we use the Hole tool to make holes(3.5mm) for the speaker."
+    },
+    {
+     "t": "p",
+     "html": "Speaker"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 Design"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cut Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "For the laser cut part, I used the laser cutting machine cut 3mm plywood to cut my design."
+    },
+    {
+     "t": "p",
+     "html": "I prepared the files using LaserCAD software"
+    },
+    {
+     "t": "li",
+     "html": "First, I used DXF for laser tool in fusion to get the dxf files for the design."
+    },
+    {
+     "t": "li",
+     "html": "Then in LaserCAD I opened the dxf files and set the sittings for cut with power = 70% &amp; speed = 15."
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "PLT File"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hady-hisham-desk-speaker/02.webp",
+     "w": 800,
+     "h": 604
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The main objective of the circuit is to take input from either The Bluetooth module or The IR remote and based on this input drive the MP3 module to perform a certain action."
+    },
+    {
+     "t": "li",
+     "html": "The Bluetooth module : It's used to communicate with the Arduino board via wireless serial communication, The module has 4 main pins Tx and Rx are connected to Rx(pin 0) and Tx(pin 1) in the Arduino respectively and the other two pins are the power pins."
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth connection"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hady-hisham-desk-speaker/03.webp",
+     "w": 500,
+     "h": 498
+    },
+    {
+     "t": "li",
+     "html": "The IR remote and receiver : It uses a remote to send certain IR waves to the receiver as each button corresponds to a HEX code we will discuss later in the coding section, The receiver has 3 pins Ground,Vcc and Signal."
+    },
+    {
+     "t": "p",
+     "html": "IR Remote and Receiver Connection"
+    },
+    {
+     "t": "li",
+     "html": "The MP3 Module : It's used to control a speaker to play a certain track, It can use USB or SD Card or many other options (in my case I used SD Card)."
+    },
+    {
+     "t": "li",
+     "html": "It has 6 main pins:"
+    },
+    {
+     "t": "li",
+     "html": "Vcc"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "Tx"
+    },
+    {
+     "t": "li",
+     "html": "Rx"
+    },
+    {
+     "t": "li",
+     "html": "Speaker terminals (2 pins)"
+    },
+    {
+     "t": "p",
+     "html": "NOTE : the pins are NOT in the same order."
+    },
+    {
+     "t": "p",
+     "html": "MP3 module connection"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO : It drives the whole circuit taking inputs and actions."
+    },
+    {
+     "t": "li",
+     "html": "Speaker : Paired with the MP3 module the speaker is used to play audio files (WAV form)."
+    },
+    {
+     "t": "li",
+     "html": "Neo Pixel led strip : Consisting of 8 LEDs the Arduino can control each one independently, It's also RGB."
+    },
+    {
+     "t": "li",
+     "html": "The jumper wires and the breadboard : They're used for easier connection."
+    },
+    {
+     "t": "p",
+     "html": "Then by Combining the previous steps, We get this fine Circuit."
+    },
+    {
+     "t": "p",
+     "html": "Check The Circuit"
+    },
+    {
+     "t": "h",
+     "text": "Power Source"
+    },
+    {
+     "t": "li",
+     "html": "The First power Source I needed was a 5-Volt Adapter to power up the Arduino board and the components connected with it."
+    },
+    {
+     "t": "li",
+     "html": "The Second one was 3-Volt coin cell battery to power the IR remote."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The Website <a href=\"https://appinventor.mit.edu/\" rel=\"nofollow ugc noopener\" target=\"_blank\">MIT App inventor</a> was The best option for designing and coding the mobile app."
+    },
+    {
+     "t": "p",
+     "html": "I used the Arduino IDE to write the main code of the project"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Arduino.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include \"DFRobotDFPlayerMini.h\""
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;IRremote.hpp&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;SoftwareSerial.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "First I include the necessary libraries."
+    },
+    {
+     "t": "li",
+     "html": "Arduino.h is the magical include for all the Arduino specific stuff."
+    },
+    {
+     "t": "li",
+     "html": "DFRobotDFPlayerMini.h is the library of the Mp3 module which is needed to control the player."
+    },
+    {
+     "t": "li",
+     "html": "IRremote.hpp is the library of the IR remote and IR receiver which is needed to decode the data sent to the Receiver."
+    },
+    {
+     "t": "li",
+     "html": "SoftwareSerial.h is used to initialize serial communication via 2 different pins other than pin 0 &amp; pin 1."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_NeoPixel.h is used to control the LED Strip."
+    },
+    {
+     "t": "p",
+     "html": "char input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int state = 0;"
+    },
+    {
+     "t": "p",
+     "html": "int vol = 0;"
+    },
+    {
+     "t": "p",
+     "html": "Then I initialized 3 variables."
+    },
+    {
+     "t": "li",
+     "html": "input in which I stored the data received by the Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "state which indicated the state of the mp3 module for on/off operation."
+    },
+    {
+     "t": "li",
+     "html": "vol is an integer variable to store the value of volume of the speaker."
+    },
+    {
+     "t": "p",
+     "html": "#define FPSerial softSerial"
+    },
+    {
+     "t": "p",
+     "html": "#define LED_PIN 9"
+    },
+    {
+     "t": "p",
+     "html": "#define IR_RECEIVE_PIN 2"
+    },
+    {
+     "t": "p",
+     "html": "#define NUMPIXELS 8"
+    },
+    {
+     "t": "p",
+     "html": "#define DELAYVAL 500"
+    },
+    {
+     "t": "p",
+     "html": "Macros are used to replace identifiers with text strings at compile time. This can be useful for defining constants or for creating abbreviations for commonly used code."
+    },
+    {
+     "t": "p",
+     "html": "Adafruit_NeoPixel pixels(NUMPIXELS, LED_PIN, NEO_GRB + NEO_KHZ800);"
+    },
+    {
+     "t": "p",
+     "html": "SoftwareSerial softSerial(/*rx =*/4, /*tx =*/5);"
+    },
+    {
+     "t": "p",
+     "html": "DFRobotDFPlayerMini myDFPlayer;"
+    },
+    {
+     "t": "li",
+     "html": "Create an object for controlling NeoPixel LED strip passing the number of LEDs and the pin number."
+    },
+    {
+     "t": "li",
+     "html": "Create a software serial port in which pin 4 is used as Rx and pin 5 as Tx"
+    },
+    {
+     "t": "li",
+     "html": "Create an object for controlling a DFPlayer Mini MP3 module."
+    },
+    {
+     "t": "p",
+     "html": "void check_volume(int vol) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.clear();"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 0)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(0, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 4)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(1, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 8)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(2, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 12)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(3, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 16)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(4, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 20)) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(5, pixels.Color(0, 150, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 24)) {"
+    },
+    {
+     "t": "p",
+     "html": "for (int i = 0; i &lt; 7; i++) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(i, pixels.Color(150, 0, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if ((vol &gt;= 28)) {"
+    },
+    {
+     "t": "p",
+     "html": "for (int i = 0; i &lt; 8; i++) {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(i, pixels.Color(150, 0, 0));"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "This function I built for controlling the LED Strip at pin 9 depending on the value of the Volume of the Speaker."
+    },
+    {
+     "t": "p",
+     "html": "It takes only one parameter which is an integer value of volume."
+    },
+    {
+     "t": "li",
+     "html": "First we clear the strip which means that we remove any previous input and turn off all LEDs."
+    },
+    {
+     "t": "li",
+     "html": "Then We perform a series of IF conditions controlling each LED from 0 to 7 by sending the data 0,150,0 which results in green color."
+    },
+    {
+     "t": "li",
+     "html": "And if the volume reaches a certain value = 24 which is arguably dangerous we switch the color to RED using a for loop looping over the 8 LEDs"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pixels.begin();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "softSerial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "IrReceiver.begin(IR_RECEIVE_PIN, ENABLE_LED_FEEDBACK);"
+    },
+    {
+     "t": "p",
+     "html": "if (!myDFPlayer.begin(FPSerial, true, true)) {"
+    },
+    {
+     "t": "p",
+     "html": "while (true)"
+    },
+    {
+     "t": "p",
+     "html": ";"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volume(10);"
+    },
+    {
+     "t": "p",
+     "html": "vol = myDFPlayer.readVolume();"
+    },
+    {
+     "t": "p",
+     "html": "check_volume(vol);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Then in the Setup function."
+    },
+    {
+     "t": "li",
+     "html": "We start the communication with LED Strip."
+    },
+    {
+     "t": "li",
+     "html": "Start the Serial communication with the Bluetooth module using pin 0&amp;1."
+    },
+    {
+     "t": "li",
+     "html": "Start the Software Serial communication with the mp3 module using pins 4&amp;5."
+    },
+    {
+     "t": "li",
+     "html": "Start the communication with the IR receiver passing the IR pin and enabling the LED feedback (the ir receiver blink upon receiving data)."
+    },
+    {
+     "t": "li",
+     "html": "This code checks if the DFPlayer Mini module is initialized successfully. If not, it will enter an infinite loop. In other words, the code will keep waiting until the DFPlayer Mini module is initialized successfully."
+    },
+    {
+     "t": "li",
+     "html": "Then we read the value of the volume and pass it to the check_volume function."
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "//IR Code"
+    },
+    {
+     "t": "p",
+     "html": "if (Serial.available() == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "if (IrReceiver.decode()) {"
+    },
+    {
+     "t": "p",
+     "html": "IrReceiver.resume();"
+    },
+    {
+     "t": "p",
+     "html": "if (IrReceiver.decodedIRData.command == 0x18) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volumeUp();"
+    },
+    {
+     "t": "p",
+     "html": "vol = myDFPlayer.readVolume();"
+    },
+    {
+     "t": "p",
+     "html": "check_volume(vol);"
+    },
+    {
+     "t": "p",
+     "html": "} else if (IrReceiver.decodedIRData.command == 0x52) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volumeDown();"
+    },
+    {
+     "t": "p",
+     "html": "vol = myDFPlayer.readVolume();"
+    },
+    {
+     "t": "p",
+     "html": "check_volume(vol);"
+    },
+    {
+     "t": "p",
+     "html": "} else if (IrReceiver.decodedIRData.command == 0x5A) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.next();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (IrReceiver.decodedIRData.command == 0x8) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.previous();"
+    },
+    {
+     "t": "p",
+     "html": "} else if (IrReceiver.decodedIRData.command == 0x1C) {"
+    },
+    {
+     "t": "p",
+     "html": "if (state == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.pause();"
+    },
+    {
+     "t": "p",
+     "html": "state = 1;"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.start();"
+    },
+    {
+     "t": "p",
+     "html": "state = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Then in the loop function we have 2 modes IR &amp; Bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "This is the IR remote control for a DFPlayer Mini MP3 module. It works by checking if there is no data available on the serial port(no Bluetooth communication). If True, it decodes the IR data and then checks the command. The following are the supported commands:"
+    },
+    {
+     "t": "li",
+     "html": "0x18: Volume up"
+    },
+    {
+     "t": "li",
+     "html": "0x52: Volume down"
+    },
+    {
+     "t": "li",
+     "html": "0x5A: Next track"
+    },
+    {
+     "t": "li",
+     "html": "0x8: Previous track"
+    },
+    {
+     "t": "li",
+     "html": "0x1C: Play/pause"
+    },
+    {
+     "t": "p",
+     "html": "If the command is matched, the code performs the corresponding action on the DFPlayer Mini module. For example, if the volume up command is received, the code will call the myDFPlayer.volumeUp() function."
+    },
+    {
+     "t": "p",
+     "html": "The code also keeps track of the current state of the MP3 player (playing or paused). If the play/pause command is received, the code will toggle the state and call the appropriate function on the DFPlayer Mini module."
+    },
+    {
+     "t": "p",
+     "html": "if (Serial.available() &gt; 0)"
+    },
+    {
+     "t": "p",
+     "html": "input = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "if (input == 'u') {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volumeUp();"
+    },
+    {
+     "t": "p",
+     "html": "vol = myDFPlayer.readVolume();"
+    },
+    {
+     "t": "p",
+     "html": "check_volume(vol);"
+    },
+    {
+     "t": "p",
+     "html": "input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (input == 'd') {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.volumeDown();"
+    },
+    {
+     "t": "p",
+     "html": "vol = myDFPlayer.readVolume();"
+    },
+    {
+     "t": "p",
+     "html": "check_volume(vol);"
+    },
+    {
+     "t": "p",
+     "html": "input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (input == 'n') {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.next();"
+    },
+    {
+     "t": "p",
+     "html": "input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (input == 'l') {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.previous();"
+    },
+    {
+     "t": "p",
+     "html": "input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "} else if (input == 'p') {"
+    },
+    {
+     "t": "p",
+     "html": "if (state == 0) {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.pause();"
+    },
+    {
+     "t": "p",
+     "html": "state = 1;"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "myDFPlayer.start();"
+    },
+    {
+     "t": "p",
+     "html": "state = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "input = 0;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Next we have the Bluetooth control part."
+    },
+    {
+     "t": "p",
+     "html": "It's the same as the IR, We read the input from the Serial and with a series of IF conditions we check with the following codes."
+    },
+    {
+     "t": "li",
+     "html": "u: Volume up"
+    },
+    {
+     "t": "li",
+     "html": "d: Volume down"
+    },
+    {
+     "t": "li",
+     "html": "n: Next track"
+    },
+    {
+     "t": "li",
+     "html": "l: Previous track"
+    },
+    {
+     "t": "li",
+     "html": "p: Play/pause"
+    },
+    {
+     "t": "p",
+     "html": "Finally we have the mobile application used to send data to the Bluetooth module connected with the Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "I used the Website <a href=\"https://appinventor.mit.edu/\" rel=\"nofollow ugc noopener\" target=\"_blank\">MIT app inventor</a>."
+    },
+    {
+     "t": "p",
+     "html": "1- I designed the interface with the drag &amp; drop method provided by the website."
+    },
+    {
+     "t": "p",
+     "html": "2- Then in the block code section I set the button \"Connect to Bluetooth\" to show the list of available Bluetooth devices upon clicking of it."
+    },
+    {
+     "t": "p",
+     "html": "3- Then after picking a device I changed the text shown on the button to \"Connected\"."
+    },
+    {
+     "t": "p",
+     "html": "4- The last block was to send a character value thought serial to confirm the communication."
+    },
+    {
+     "t": "p",
+     "html": "5- Then for each button I sent a certain char value which then received and used by the code explained previously."
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code"
+    },
+    {
+     "t": "p",
+     "html": "App apk"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First I connected the speaker, LED strip &amp; IR receiver to the face"
+    },
+    {
+     "t": "p",
+     "html": "Then I connected the Arduino to the bottom part"
+    },
+    {
+     "t": "p",
+     "html": "Then I wired the MP3 module, Speaker, LED Strip &amp; The IR receiver as follows:"
+    },
+    {
+     "t": "li",
+     "html": "MP3 module :"
+    },
+    {
+     "t": "li",
+     "html": "Speaker's Ground to SPK 2."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Ground to GND."
+    },
+    {
+     "t": "li",
+     "html": "Speaker's Vcc to SPK 1."
+    },
+    {
+     "t": "li",
+     "html": "RX to Arduino pin 5."
+    },
+    {
+     "t": "li",
+     "html": "TX to Arduino pin 4."
+    },
+    {
+     "t": "li",
+     "html": "Vcc to Arduino Vcc."
+    },
+    {
+     "t": "li",
+     "html": "Then IR Receiver and LED Strip power terminals to Arduino and Signal Terminals to pin 2,9 respectively."
+    },
+    {
+     "t": "li",
+     "html": "Then I connected the Bluetooth Module"
+    },
+    {
+     "t": "li",
+     "html": "Tx pin to Rx pin in Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Rx pin to Tx pin in Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Ground &amp; Vcc to the breadboard"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hady-hisham-desk-speaker/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "li",
+     "html": "Then After Assembling the electronics I selected the Board I'm using which is Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "Tools &gt; Board &gt; Arduino AVR Boards &gt; Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "Then I selected the Port in which I plugged the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Tools &gt; Port &gt; COM?(Arduino Uno)."
+    },
+    {
+     "t": "li",
+     "html": "Make sure You remove the Rx &amp; Tx from the Arduino before burning the code."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hady-hisham-desk-speaker/05.webp",
+     "w": 800,
+     "h": 631
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The initial design for my smart device was a bit large, After I asked for the instructors' feedback they advised me to re-design it to be exact fit for the component."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "When I first tested the IR Receiver it worked just fine and I was able to read the raw data received by it, But when I added the IR to the Mp3 player circuit it kept receiving noise, But then <a href=\"https://sites.google.com/san3atech.com/md23s-mohamedali\" rel=\"nofollow ugc noopener\" target=\"_blank\">Eng. Mohamed Ali</a> Suggested I use the Commands from the IR receiver not Raw data And it Worked :)"
+    },
+    {
+     "t": "li",
+     "html": "Working with MIT App Inventor can be a little bit tricky But I Stumbled Across <a href=\"https://www.youtube.com/watch?v=aQcJ4uHdQEA\" rel=\"nofollow ugc noopener\" target=\"_blank\">this tutorial</a> which helped a lot as it was my first time working with this amazing website."
+    },
+    {
+     "t": "li",
+     "html": "I have 2 component that use tx/rx communication and the Arduino has only ony tx/rx pins or so I thought, <a href=\"https://sites.google.com/san3atech.com/md23s-mohamedali\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mohamed Ali</a> once more suggested I use the Softserial library provided by the Arduino so, I was able to use the normal serial pins(0,1) for Bluetooth communication and a software serial pin of my choice(4,5) for dfplayer communication."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "If I had more time I would probably try to find a way to display the song name on an LCD screen which could be hard as the dfplayer mini return the song number not the name."
+    },
+    {
+     "t": "li",
+     "html": "I would also love to improve the mobile application and explore more about MIT App Inventor and maybe add more features like enabling Shuffle play or fast forward"
+    }
+   ]
+  }
+ ]
+}

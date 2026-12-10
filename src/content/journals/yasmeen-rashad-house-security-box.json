@@ -1,0 +1,1478 @@
+{
+ "slug": "yasmeen-rashad-house-security-box",
+ "name": "Yasmeen Rashad",
+ "project": "House Security Box",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Safety & Security",
+ "type": "Lock & Safe",
+ "tech": "RFID & Access Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad",
+ "pages": [
+  {
+   "title": "Yasmeen Alaa Aldeen",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-yasmeen-rashad/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yasmeen-rashad-house-security-box/cover.jpg",
+  "w": 1000,
+  "h": 656
+ },
+ "videos": [],
+ "words": 4023,
+ "thin": false,
+ "excerpt": "",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "My project is a wooden security box designed in the shape of a house, combining safety with creativity."
+    },
+    {
+     "t": "li",
+     "html": "It uses an Arduino-controlled electronic lock that opens only when the correct password is entered on a keypad. An LCD screen provides instructions and feedback, while a buzzer gives sound alerts."
+    },
+    {
+     "t": "li",
+     "html": "All electronics are neatly installed inside the door to keep the storage space clean."
+    },
+    {
+     "t": "li",
+     "html": "The goal is to provide a secure, user-friendly, and affordable alternative to traditional key-based boxes (which can be lost or copied) and expensive smart locks. The box is ideal for storing small valuables like USB drives."
+    },
+    {
+     "t": "li",
+     "html": "I was inspired by my love for safe and well-designed boxes, DIY tech creators, real-world safes, and student projects."
+    },
+    {
+     "t": "li",
+     "html": "This project lets me merge technology, creativity, and woodwork into a unique and functional design."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Fusion 360: to design the 3D model of the box in the shape of a house, including the internal compartments for electronic parts."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-rashad-house-security-box/01.webp",
+     "w": 480,
+     "h": 480
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "LaserWork: to prepare the DXF files for cutting with the laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "LaserWork"
+    },
+    {
+     "t": "p",
+     "html": "Cura: prepares 3D models for printing"
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "Design the Enclosure with Fusion 360"
+    },
+    {
+     "t": "h",
+     "text": "1- Creating the Base - Sides - Door's Front"
+    },
+    {
+     "t": "p",
+     "html": "1- I began with rule number 0, saving my project"
+    },
+    {
+     "t": "p",
+     "html": "2- Then I created a new component named Base with dimensions of 270 × 270 mm, extruding it to a height of 3 mm and off course I made sure the sketch is fully Defined"
+    },
+    {
+     "t": "p",
+     "html": "4- Next, I made a bottom sketch for the box measuring 240 × 240 mm, centered it inside the base sketch, and ensured it was fully defined before extruding it upward to 260 mm."
+    },
+    {
+     "t": "p",
+     "html": "5- To form the walls, I applied a 3 mm shell, and then I used slicing to separate each side of the box, dividing it into the base, front, back, left, and right sides."
+    },
+    {
+     "t": "p",
+     "html": "6- Each body was converted into an individual component by selecting it, right-clicking, and choosing Create Component from Bodies"
+    },
+    {
+     "t": "p",
+     "html": "7- After that I organized them all under the main component called Security Box, making sure each part had the correct name and position."
+    },
+    {
+     "t": "p",
+     "html": "8- For the front side, I created a sketch of a triangle on the upper area with a height of 120 mm, drew a line from the top, mirrored it, and extruded the sketch by -3 mm"
+    },
+    {
+     "t": "p",
+     "html": "9- Then I repeated the same process for the back."
+    },
+    {
+     "t": "p",
+     "html": "10- On the front sketch, I also added the lower pins that would connect the front side to the base, giving them dimensions of 80 × 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "11- Finally, I created a new component named Door with dimensions of 200 × 220 mm, a rectangle height of 100 mm, and extruded it to 3 mm thickness."
+    },
+    {
+     "t": "h",
+     "text": "2- Adding Electronic Components"
+    },
+    {
+     "t": "p",
+     "html": "1- I began adding the electronic components I would use in my project to simulate their positions, dimensions, and overall design."
+    },
+    {
+     "t": "p",
+     "html": "2- Using my browser, I searched on the <a href=\"https://grabcad.com/library?page=1&amp;time=all_time&amp;sort=recent&amp;softwares=fusion-360,step-slash-iges&amp;query=push%20button\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCAD</a>website, I signed up on the website with my email and started searching for the Components."
+    },
+    {
+     "t": "p",
+     "html": "3- I started with the Arduino UNO. I downloaded the ZIP file, extracted it, and uploaded the .step file into Fusion 360 by selecting it through the upload option."
+    },
+    {
+     "t": "p",
+     "html": "4- I followed the same steps for the rest of the components, including the LCD I2C,"
+    },
+    {
+     "t": "p",
+     "html": "5- A servo motor (which I had planned for the “nice to have” version of my project)"
+    },
+    {
+     "t": "p",
+     "html": "6- The relay module (which didn’t match the real dimensions, so I measured it manually using a ruler)"
+    },
+    {
+     "t": "p",
+     "html": "7- The breadboard"
+    },
+    {
+     "t": "p",
+     "html": "8- The electric solenoid"
+    },
+    {
+     "t": "p",
+     "html": "9- The keypad"
+    },
+    {
+     "t": "p",
+     "html": "10- The LED metal holder"
+    },
+    {
+     "t": "p",
+     "html": "11- Each file was exported and uploaded into Fusion 360 as a .step file."
+    },
+    {
+     "t": "p",
+     "html": "12- I had to re-upload the servo motor because the first file I downloaded didn’t contain a step file."
+    },
+    {
+     "t": "p",
+     "html": "13- I also searched for a slide switch (as another optional component)"
+    },
+    {
+     "t": "p",
+     "html": "14- A DC power connector (which wasn’t applicable to my project)"
+    },
+    {
+     "t": "p",
+     "html": "15- A step-down converter (which I couldn’t use directly because the dimensions were inaccurate, so I measured it manually)"
+    },
+    {
+     "t": "p",
+     "html": "16- A buzzer."
+    },
+    {
+     "t": "p",
+     "html": "17- Once all the components were placed and adjusted, I saved my project."
+    },
+    {
+     "t": "h",
+     "text": "3- Electric Components Sketches & Assembly"
+    },
+    {
+     "t": "p",
+     "html": "1- I began with the LCD by importing it into my design and projecting its outline to mark the hole positions."
+    },
+    {
+     "t": "p",
+     "html": "2- I then used an extrude cut to create the openings and assembled the LCD in place, making sure the real-world dimensions matched accurately."
+    },
+    {
+     "t": "p",
+     "html": "3- From the Assemble dropdown Menu, I selected Joint, first choosing the LCD and then the reference point on the door’s front side."
+    },
+    {
+     "t": "p",
+     "html": "4- Since the LCD pins extend outward and should not touch the wood, I adjusted the spacing between the screen and the door to ensure a safe fit."
+    },
+    {
+     "t": "p",
+     "html": "5- At first, I forgot to use Break Link after inserting the LCD into the project (which is necessary for every uploaded component), but later I corrected this."
+    },
+    {
+     "t": "p",
+     "html": "6- For the keypad, I created a sketch that included the LED hole, projected the positions for the fixing holes of the keypad cover, and extruded them by 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "7- I also modeled the keypad strap by drawing a rectangle with the same dimensions."
+    },
+    {
+     "t": "p",
+     "html": "8- Afterward, I assembled the keypad, LED holder, RGB LED, Arduino, and breadboard."
+    },
+    {
+     "t": "p",
+     "html": "9- For the relay and the step-down converter, I measured the dimensions directly from the real components and imagined their placement in the design."
+    },
+    {
+     "t": "p",
+     "html": "10- Finally, I positioned the solenoid to complete the electronic assembly layout."
+    },
+    {
+     "t": "h",
+     "text": "4- Draw - Assemble All Sides"
+    },
+    {
+     "t": "p",
+     "html": "After preparing the electronic components"
+    },
+    {
+     "t": "p",
+     "html": "1- I moved on to editing the sketches of the box sides and began assembling them together."
+    },
+    {
+     "t": "p",
+     "html": "2- I drew the upper sides on offset planes, then used the mirror tool to create symmetrical parts before assembling the bodies in place."
+    },
+    {
+     "t": "p",
+     "html": "3- Finally, I sketched and modeled the remaining pieces of the door, adjusted their dimensions, and assembled them with the rest of the box to complete the full structure."
+    },
+    {
+     "t": "p",
+     "html": "5- Next, I began designing the hinges by taking the exact measurements from a real hinge piece and modeling it in Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "6- I followed the same approach for the solenoid, since the version I downloaded from GrabCAD did not match the actual dimensions."
+    },
+    {
+     "t": "p",
+     "html": "7- After that, I assembled the DC power connector and the ON/OFF switch in their proper positions."
+    },
+    {
+     "t": "p",
+     "html": "8- After I noticed a small gap between the two upper pieces, I asked my instructor for advice, and he suggested a way to solve it. Following his guidance, I adjusted the design and then drew and modeled the curved upper side of the roof, which gave the box its final artistic house-like appearance."
+    },
+    {
+     "t": "h",
+     "text": "9- Brackets"
+    },
+    {
+     "t": "p",
+     "html": "I started adding brackets to my design"
+    },
+    {
+     "t": "li",
+     "html": "Since I had practiced modeling brackets before, I inserted the bracket into the design checked that it fit properly in the intended place"
+    },
+    {
+     "t": "li",
+     "html": "And assembled it using the holes I had already created in the house bodies."
+    },
+    {
+     "t": "li",
+     "html": "For some brackets, I needed to adjust their dimensions to match the design requirements."
+    },
+    {
+     "t": "li",
+     "html": "After making the necessary edits, I carefully reviewed everything to ensure the assembly was correct and well-aligned."
+    },
+    {
+     "t": "h",
+     "text": "2D Parts"
+    },
+    {
+     "t": "p",
+     "html": "1st: In Fusion"
+    },
+    {
+     "t": "p",
+     "html": "1- I began by exporting the DXF files from Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "2- From the Create dropdown menu, I selected Save as DXF for Laser Cutting"
+    },
+    {
+     "t": "p",
+     "html": "3- Chose the body I wanted"
+    },
+    {
+     "t": "p",
+     "html": "4- And saved the file as DXF"
+    },
+    {
+     "t": "p",
+     "html": "5- I made the same steps for all parts"
+    },
+    {
+     "t": "p",
+     "html": "2nd: In Laser Work Software"
+    },
+    {
+     "t": "p",
+     "html": "5- I opened the DXF files in the Laser Work software to prepare them for cutting with the laser machine."
+    },
+    {
+     "t": "p",
+     "html": "6- After connecting my laptop to the machine via a USB cable"
+    },
+    {
+     "t": "p",
+     "html": "7- I imported the DXF files"
+    },
+    {
+     "t": "p",
+     "html": "8- Adjusted the settings and set the cutting power to 65 and the speed to 15, since my goal was to cut the parts only."
+    },
+    {
+     "t": "p",
+     "html": "9- Once the files were ready, I pressed Download in the software, waited for the confirmation message, and then moved to the machine."
+    },
+    {
+     "t": "p",
+     "html": "3rd: In Laser Cutting Machine"
+    },
+    {
+     "t": "p",
+     "html": "10- Then, I set the focus using a small wooden piece prepared for this purpose."
+    },
+    {
+     "t": "p",
+     "html": "11- I selected the correct file"
+    },
+    {
+     "t": "p",
+     "html": "12- Checked that it fit properly on the plywood sheet by pressing the Frame button"
+    },
+    {
+     "t": "p",
+     "html": "13- Finally, started the cutting process."
+    },
+    {
+     "t": "p",
+     "html": "13- For safety, I carefully closed the machine door before beginning."
+    },
+    {
+     "t": "p",
+     "html": "14- I repeated these same steps with all of the DXF files until all parts were successfully cut"
+    },
+    {
+     "t": "h",
+     "text": "3D Parts"
+    },
+    {
+     "t": "p",
+     "html": "1- I worked in Fusion 360 by selecting the brackets and the handle individually"
+    },
+    {
+     "t": "p",
+     "html": "2- Then saving each one as a mesh file by: right-clicking on the component and choosing Save as Mesh."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-rashad-house-security-box/02.webp",
+     "w": 800,
+     "h": 485
+    },
+    {
+     "t": "p",
+     "html": "3- In Cura, I dragged the mesh files into the workspace"
+    },
+    {
+     "t": "p",
+     "html": "4- Performed slicing to calculate the required printing time and the amount of filament needed"
+    },
+    {
+     "t": "p",
+     "html": "5- Then reviewed the settings: (For Brackets I didn't need to use supports as the hols is very small)"
+    },
+    {
+     "t": "p",
+     "html": "6- (For the Hand I needed to add supports)"
+    },
+    {
+     "t": "p",
+     "html": "7- I made the infill 10%"
+    },
+    {
+     "t": "p",
+     "html": "8- Thickness of walls is standard"
+    },
+    {
+     "t": "p",
+     "html": "9- Once everything looked correct, I saved each file as a .gcode file and renamed it with details such as the estimated time and filament weight in grams."
+    },
+    {
+     "t": "p",
+     "html": "10- After that, I copied the files onto a micro memory card and inserted it into the (Creality Ender 3) 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "11- Using the scroll button on the machine, I selected the file and confirmed to start."
+    },
+    {
+     "t": "p",
+     "html": "12- The printer first heated the nozzle and the build plate, and once both reached the target temperature, it began printing the parts (brackets and handle)."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The electronic circuit of my project integrates several input and output components, all controlled by an Arduino Uno, to create a functional and secure smart system."
+    },
+    {
+     "t": "p",
+     "html": "Tools:"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-rashad-house-security-box/03.webp",
+     "w": 800,
+     "h": 536
+    },
+    {
+     "t": "p",
+     "html": "Screwdriver"
+    },
+    {
+     "t": "p",
+     "html": "Multimeter Tester"
+    },
+    {
+     "t": "p",
+     "html": "Screws &amp; Nuts"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Male-Male &amp; Male-Femal Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "Crocodile Wires"
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "p",
+     "html": "1- Keypad (4x3): Used by the user to enter the password. It sends the pressed numbers as signals to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "2- DC Power Supply (12V Adapter + Step-down Converter): Provides the required power to the system."
+    },
+    {
+     "t": "p",
+     "html": "-- The 12V Adapter adjusts the voltage 12V to the Electric Solenoid Lock"
+    },
+    {
+     "t": "p",
+     "html": "--The step-down converter adjusts the voltage 5V for the Arduino and other components"
+    },
+    {
+     "t": "p",
+     "html": "Output/Action Components:"
+    },
+    {
+     "t": "p",
+     "html": "1- LCD (I2C): Displays messages, instructions, and feedback for the user, such as “Enter Password” or “Access Granted.”"
+    },
+    {
+     "t": "p",
+     "html": "2- Buzzer: Provides sound alerts, such as beeps when entering digits or an alarm sound for wrong passwords"
+    },
+    {
+     "t": "p",
+     "html": "3- RGB LED: Gives a visual indication of the system status (e.g., green for correct password, red for wrong password, purple for reset password)"
+    },
+    {
+     "t": "p",
+     "html": "4- Relay Module: Acts as a switch to control the higher-voltage solenoid lock safely using the low-voltage Arduino signal."
+    },
+    {
+     "t": "p",
+     "html": "5- Electric Solenoid Lock: The main locking mechanism that physically secures the box. It opens only when the correct password is entered"
+    },
+    {
+     "t": "p",
+     "html": "6- Inside Lamp: Provides light inside the box when it is opened"
+    },
+    {
+     "t": "p",
+     "html": "Controller (the Brain):"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno: The brain of the circuit. It processes the input from the keypad, verifies the password, and controls the output components (LCD, buzzer, LED, relay, and solenoid)"
+    },
+    {
+     "t": "p",
+     "html": "Integration:\nThe system works in the following sequence:"
+    },
+    {
+     "t": "p",
+     "html": "1- the user powers on the box"
+    },
+    {
+     "t": "p",
+     "html": "2- And enters the password through the keypad."
+    },
+    {
+     "t": "p",
+     "html": "3- The Arduino reads the input"
+    },
+    {
+     "t": "p",
+     "html": "4- checks if it matches the stored password"
+    },
+    {
+     "t": "p",
+     "html": "5- And then takes action."
+    },
+    {
+     "t": "p",
+     "html": "6- If the password is correct, the Arduino activates the relay, which powers the solenoid lock, unlocking the box."
+    },
+    {
+     "t": "p",
+     "html": "7- Simultaneously, the LCD displays confirmation"
+    },
+    {
+     "t": "p",
+     "html": "8- The buzzer and LED give positive feedback, and the lamp turns on."
+    },
+    {
+     "t": "p",
+     "html": "9- If the password is wrong, the Arduino triggers the buzzer and LED to indicate an error, and the lock remains closed."
+    },
+    {
+     "t": "h",
+     "text": "Software and Tools Used"
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad: For simulating the circuit virtually before assembling the real one."
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE: To program and upload the control code to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/h4O2zH5DdYu/editel?returnTo=%2Fdashboard&amp;sharecode=wni_uNd86REVsrfMLlaTJAB5nJZVtfIL_YKT_kv7rwg\" rel=\"nofollow ugc noopener\" target=\"_blank\">Simulation Link in Tinkercad</a>"
+    },
+    {
+     "t": "p",
+     "html": "1- I simulated the circuit in Tinkercad by replacing the real relay modules with NPN transistors"
+    },
+    {
+     "t": "p",
+     "html": "2- replacing the solenoid with a DC motor"
+    },
+    {
+     "t": "p",
+     "html": "3- and using two power supplies: a 5 V / 2 A supply (as the step-down for the Arduino/logic)"
+    },
+    {
+     "t": "p",
+     "html": "4- and a 12 V / 2 A supply (as the 12v Adapter)."
+    },
+    {
+     "t": "p",
+     "html": "1- The power source for my project is a 12V DC adapter."
+    },
+    {
+     "t": "p",
+     "html": "2- I selected it because the solenoid lock requires 12V to operate efficiently, and using this adapter ensures that it can be powered safely and reliably."
+    },
+    {
+     "t": "p",
+     "html": "3- To supply the other electronic components, such as the Arduino UNO, relay module, LCD, keypad, and RGB Led, I integrated a step-down converter (buck converter), which reduces the 12V down to 5V."
+    },
+    {
+     "t": "p",
+     "html": "4- This way, all components receive the proper voltage they need without risking damage."
+    },
+    {
+     "t": "p",
+     "html": "5- I chose this setup after checking the voltage and current requirements of each component and making sure the adapter could provide enough power to handle all of them together."
+    },
+    {
+     "t": "p",
+     "html": "6- For the design and verification, I used Fusion 360 for placement"
+    },
+    {
+     "t": "p",
+     "html": "7- Tinkercad for circuit simulation, and the actual step-down converter, relay, multimeter, and adapter in testing."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "3. Password storage and buffers"
+    },
+    {
+     "t": "p",
+     "html": "EEPROM layout:"
+    },
+    {
+     "t": "p",
+     "html": "1- byte 0 stores password length."
+    },
+    {
+     "t": "p",
+     "html": "2- bytes 1..(1+MAX_PASS_LENGTH-1) store password characters."
+    },
+    {
+     "t": "p",
+     "html": "3- Default (in code) password is \"1234\" in RAM; loadPasswordFromEEPROM() may overwrite it."
+    },
+    {
+     "t": "p",
+     "html": "4- inputBuffer holds digits typed before pressing # (Enter)."
+    },
+    {
+     "t": "p",
+     "html": "5- inputLength tracks typed digits"
+    },
+    {
+     "t": "h",
+     "text": "1. Libraries"
+    },
+    {
+     "t": "p",
+     "html": "1- Wire.h: is for I²C communications (used by the I2C LCD)."
+    },
+    {
+     "t": "p",
+     "html": "2- LiquidCrystal_I2C.h: controls the 16×2 LCD over I²C."
+    },
+    {
+     "t": "p",
+     "html": "3- Keypad.h: reads the 4×3 keypad."
+    },
+    {
+     "t": "p",
+     "html": "4- EEPROM.h: reads/writes the Arduino's built-in EEPROM (to persist the password)."
+    },
+    {
+     "t": "p",
+     "html": "2. Pins and Constants"
+    },
+    {
+     "t": "p",
+     "html": "1- LCD I2C address 0x27, size 16×2."
+    },
+    {
+     "t": "p",
+     "html": "2- Keypad wiring: rows on pins 5–8, columns on pins 2–4."
+    },
+    {
+     "t": "p",
+     "html": "3- Relay (controlling the solenoid) on pin 13; buzzer on 12."
+    },
+    {
+     "t": "p",
+     "html": "4- RGB LED uses pins 9 (R), 11 (G), 10 (B)."
+    },
+    {
+     "t": "p",
+     "html": "5- Lamp (interior light) uses A0 as a digital output."
+    },
+    {
+     "t": "p",
+     "html": "6- RELAY_ACTIVE_LOW set to false — meaning relay is activated by HIGH."
+    },
+    {
+     "t": "p",
+     "html": "If relay board is active-low, set this to true."
+    },
+    {
+     "t": "p",
+     "html": "4. Flags and timing variables"
+    },
+    {
+     "t": "p",
+     "html": "1- solenoidActive + solenoidStartMillis used with millis() for a non-blocking 2-second open time."
+    },
+    {
+     "t": "p",
+     "html": "2- starPressed and starPressedMillis detect the * then # quick sequence (within 1.5 s) to manually close the lamp/door."
+    },
+    {
+     "t": "p",
+     "html": "3- lastStarMillis is used for detecting double * (two * presses within 1.5 s) to request password reset."
+    },
+    {
+     "t": "p",
+     "html": "4- resetRequested indicates a requested password reset (pending # to begin entering a new password)"
+    },
+    {
+     "t": "p",
+     "html": "5. Helper functions\n1- setRGB : Turns each RGB channel on/off. If your RGB is common-anode, invert logic (HIGH turns off)."
+    },
+    {
+     "t": "p",
+     "html": "2- relayOn / relayOff: Respect RELAY_ACTIVE_LOW so code can work for either active-low or active-high relay modules."
+    },
+    {
+     "t": "p",
+     "html": "3- clearInput: Zeroes inputLength and inputBuffer"
+    },
+    {
+     "t": "p",
+     "html": "4- comparePasswords: Wrapper for strcmp to compare current input with stored password."
+    },
+    {
+     "t": "p",
+     "html": "6. Tones (audible feedback)"
+    },
+    {
+     "t": "p",
+     "html": "1- successTone()"
+    },
+    {
+     "t": "p",
+     "html": "2- errorTone(),"
+    },
+    {
+     "t": "p",
+     "html": "3- savedTone()"
+    },
+    {
+     "t": "p",
+     "html": "4- tone(pin, freq, duration)"
+    },
+    {
+     "t": "p",
+     "html": "5- delay() to play simple melodies."
+    },
+    {
+     "t": "p",
+     "html": "1- successTone()"
+    },
+    {
+     "t": "p",
+     "html": "2- errorTone(),"
+    },
+    {
+     "t": "p",
+     "html": "3- savedTone()"
+    },
+    {
+     "t": "p",
+     "html": "4- tone(pin, freq, duration)"
+    },
+    {
+     "t": "p",
+     "html": "5- delay() to play simple melodies."
+    },
+    {
+     "t": "p",
+     "html": "7. 1- loadPasswordFromEEPROM()"
+    },
+    {
+     "t": "p",
+     "html": "2- Reads the stored length. If length is out of range, assumes length 4."
+    },
+    {
+     "t": "p",
+     "html": "3- Reads each stored byte and sanity-checks that it is printable ASCII (32..126); otherwise it writes '0'."
+    },
+    {
+     "t": "p",
+     "html": "4- Ensures password is null-terminated."
+    },
+    {
+     "t": "p",
+     "html": "8. savePasswordToEEPROM(const char* p)"
+    },
+    {
+     "t": "p",
+     "html": "Writes new length and bytes using EEPROM.update() (which writes only if changed — extends EEPROM life)."
+    },
+    {
+     "t": "p",
+     "html": "Writes zeros for remaining unused bytes up to MAX_PASS_LENGTH."
+    },
+    {
+     "t": "p",
+     "html": "9. LCD helper"
+    },
+    {
+     "t": "p",
+     "html": "updateStarsLCD() prints the prompt on the top line and &gt; ****"
+    },
+    {
+     "t": "p",
+     "html": "(stars equal to entered digits) on the second line."
+    },
+    {
+     "t": "p",
+     "html": "Used during password entry/new password entry."
+    },
+    {
+     "t": "p",
+     "html": "10. void setup()"
+    },
+    {
+     "t": "p",
+     "html": "Sets pin modes for all used pins."
+    },
+    {
+     "t": "p",
+     "html": "relayOff() and digitalWrite(LAMP_RELAY, LOW) to set known states."
+    },
+    {
+     "t": "p",
+     "html": "Turns off RGB LEDs."
+    },
+    {
+     "t": "p",
+     "html": "Initializes and clears LCD, prints initial prompt: \"Enter password:\" and &gt; ."
+    },
+    {
+     "t": "p",
+     "html": "Clears input buffer and loads password from EEPROM."
+    },
+    {
+     "t": "p",
+     "html": "11. void loop()"
+    },
+    {
+     "t": "p",
+     "html": "1- keypad.getKey() returns a char key (or 0 if no key pressed)."
+    },
+    {
+     "t": "p",
+     "html": "2- currentMillis for non-blocking timing."
+    },
+    {
+     "t": "p",
+     "html": "Solenoid timer (non-blocking)"
+    },
+    {
+     "t": "p",
+     "html": "If solenoid was activated, turns it off after 1500ms (2 s). Non-blocking: keypad still processed."
+    },
+    {
+     "t": "p",
+     "html": "If a key was pressed"
+    },
+    {
+     "t": "p",
+     "html": "All key-handling logic is inside if (key) { ... }."
+    },
+    {
+     "t": "p",
+     "html": "1- Double * for reset request (only if lampOn)"
+    },
+    {
+     "t": "p",
+     "html": "2- If lamp is on, pressing * twice within 1.5 s shows \"Reset Password\" and sets resetRequested = true."
+    },
+    {
+     "t": "p",
+     "html": "3- The user must then press # to start entering a new password."
+    },
+    {
+     "t": "p",
+     "html": "4- return stops further processing for that keypress."
+    },
+    {
+     "t": "p",
+     "html": "12. Start entering new password (resetRequested &amp;&amp; key == '#')"
+    },
+    {
+     "t": "p",
+     "html": "1- Sets enteringNewPassword = true, clears resetRequested, clears input and shows stars LCD. Then return (start of new-password mode)."
+    },
+    {
+     "t": "p",
+     "html": "13. Entering new password flow (enteringNewPassword == true)"
+    },
+    {
+     "t": "p",
+     "html": "2- # finalizes and saves the new password if at least 1 digit was typed: copies inputBuffer to password, saves to EEPROM, shows \"Password saved\", plays tone, resets enteringNewPassword and returns to normal prompt."
+    },
+    {
+     "t": "p",
+     "html": "3- digits (isdigit(key)) appended to inputBuffer if under MAX_PASS_LENGTH."
+    },
+    {
+     "t": "p",
+     "html": "4- * deletes the last digit (backspace behavior)."
+    },
+    {
+     "t": "p",
+     "html": "5- return at the end ensures these steps are isolated."
+    },
+    {
+     "t": "p",
+     "html": "14. Manual lamp/door close (* then # within 1.5s)"
+    },
+    {
+     "t": "p",
+     "html": "15- 6- If user presses * (sets starPressed=true and records time) then presses # within 1.5s,"
+    },
+    {
+     "t": "p",
+     "html": "and lampOn is true,"
+    },
+    {
+     "t": "p",
+     "html": "it will turn LAMP_RELAY LOW (off),"
+    },
+    {
+     "t": "p",
+     "html": "set lampOn=false,"
+    },
+    {
+     "t": "p",
+     "html": "update LCD (\"Door closed\"),"
+    },
+    {
+     "t": "p",
+     "html": "reset RGB,"
+    },
+    {
+     "t": "p",
+     "html": "clear input and show main prompt again."
+    },
+    {
+     "t": "p",
+     "html": "7- If starPressed times out (more than 1.5 s), it is cleared."
+    },
+    {
+     "t": "p",
+     "html": "16. Normal password entry"
+    },
+    {
+     "t": "p",
+     "html": "Digits are appended to inputBuffer, updateStarsLCD() shows stars."
+    },
+    {
+     "t": "p",
+     "html": "When # is pressed:"
+    },
+    {
+     "t": "p",
+     "html": "1- comparePasswords(inputBuffer, password) checks the input."
+    },
+    {
+     "t": "p",
+     "html": "2- If correct and lampOn is false:"
+    },
+    {
+     "t": "p",
+     "html": "3- Display \"Access Granted\" and \"Door opened\", set RGB green, play success tone."
+    },
+    {
+     "t": "p",
+     "html": "4- relayOn() to open solenoid, solenoidActive=true, record solenoidStartMillis, turn LAMP_RELAY HIGH (lamp on), lampOn=true."
+    },
+    {
+     "t": "p",
+     "html": "If wrong:"
+    },
+    {
+     "t": "p",
+     "html": "1- Show \"Wrong Password\", set RGB red, play error tone."
+    },
+    {
+     "t": "p",
+     "html": "2- Clear input and restore main prompt."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Wiring"
+    },
+    {
+     "t": "p",
+     "html": "Assemble Electronic Components inside the Door"
+    },
+    {
+     "t": "p",
+     "html": "To integrate all the modules of my project, I started by designing the mechanical structure in Fusion 360, where I planned the placement of each electronic component."
+    },
+    {
+     "t": "p",
+     "html": "For the electronic integration, I used a breadboard and wiring connections to connect all components to the Arduino UNO."
+    },
+    {
+     "t": "p",
+     "html": "The main modules I integrated are:"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO: the central controller."
+    },
+    {
+     "t": "p",
+     "html": "LCD I2C: displays system messages and password input."
+    },
+    {
+     "t": "p",
+     "html": "Keypad 3x4: user input for entering the password."
+    },
+    {
+     "t": "p",
+     "html": "Relay Module: controls the solenoid lock safely."
+    },
+    {
+     "t": "p",
+     "html": "Electric Solenoid Lock: locks/unlocks the box."
+    },
+    {
+     "t": "p",
+     "html": "RGB LED: shows system status (green = access granted, red = wrong password, yellow = reset)."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer: provides sound feedback for correct, wrong, or saved password."
+    },
+    {
+     "t": "p",
+     "html": "Lamp Relay: controls the internal lamp after unlocking."
+    },
+    {
+     "t": "p",
+     "html": "Step-Down Converter: regulates 12V from the adapter down to 5V for Arduino and modules."
+    },
+    {
+     "t": "p",
+     "html": "On/Off Switch + DC Connector: for safe powering."
+    },
+    {
+     "t": "p",
+     "html": "Wiring:"
+    },
+    {
+     "t": "p",
+     "html": "The solenoid lock was powered by the 12V adapter but controlled by the relay through Arduino."
+    },
+    {
+     "t": "p",
+     "html": "The keypad rows and columns were connected to digital pins."
+    },
+    {
+     "t": "p",
+     "html": "The RGB LED was connected with resistors to PWM pins."
+    },
+    {
+     "t": "p",
+     "html": "The LCD I2C used SDA and SCL pins."
+    },
+    {
+     "t": "p",
+     "html": "The lamp was powered by a separate relay connected to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Testing Process"
+    },
+    {
+     "t": "p",
+     "html": "1- Initial Power Test:"
+    },
+    {
+     "t": "p",
+     "html": "Connected the 12V adapter."
+    },
+    {
+     "t": "p",
+     "html": "Checked with the multimeter that the step-down converter outputs 5V for Arduino and other components."
+    },
+    {
+     "t": "p",
+     "html": "Verified the Arduino powers on and the LCD displays \"Enter password\"."
+    },
+    {
+     "t": "p",
+     "html": "2- Password Entry Test:"
+    },
+    {
+     "t": "p",
+     "html": "Entered the default password (1234)."
+    },
+    {
+     "t": "p",
+     "html": "LCD showed “Access Granted”, buzzer played success tone, RGB turned green, solenoid unlocked for 2 seconds, and lamp switched on."
+    },
+    {
+     "t": "p",
+     "html": "3- Wrong Password Test:"
+    },
+    {
+     "t": "p",
+     "html": "Entered a wrong password."
+    },
+    {
+     "t": "p",
+     "html": "LCD showed “Wrong Password”, buzzer played error tone, and RGB turned red."
+    },
+    {
+     "t": "p",
+     "html": "4- Password Reset Test:"
+    },
+    {
+     "t": "p",
+     "html": "Double-pressed * while the lamp was on, then pressed #."
+    },
+    {
+     "t": "p",
+     "html": "System entered reset mode and allowed me to type a new password."
+    },
+    {
+     "t": "p",
+     "html": "New password was saved successfully in EEPROM and worked after restart."
+    },
+    {
+     "t": "p",
+     "html": "5- Manual Close Test:"
+    },
+    {
+     "t": "p",
+     "html": "Pressed * then # within 1.5 seconds."
+    },
+    {
+     "t": "p",
+     "html": "The solenoid stayed closed and the lamp turned off."
+    },
+    {
+     "t": "p",
+     "html": "Results"
+    },
+    {
+     "t": "p",
+     "html": "1- All modules worked correctly after integration."
+    },
+    {
+     "t": "p",
+     "html": "2- The solenoid reliably opened and closed with the relay."
+    },
+    {
+     "t": "p",
+     "html": "3- The LCD gave clear instructions."
+    },
+    {
+     "t": "p",
+     "html": "4- The buzzer and RGB LED provided immediate feedback."
+    },
+    {
+     "t": "p",
+     "html": "5- The lamp worked only when the box was unlocked."
+    },
+    {
+     "t": "p",
+     "html": "6- EEPROM ensured the password was saved even after powering off."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Yes, Throughout the project, I often asked for feedback and also gave help to my peers whenever I could"
+    },
+    {
+     "t": "li",
+     "html": "When I noticed a small space between the two upper roof sides in my design, I asked my instructor Hazem about it."
+    },
+    {
+     "t": "p",
+     "html": "He suggested making a curved shape to fill the space and also showed me how to model it in Fusion 360, which gave the box a more artistic and complete look."
+    },
+    {
+     "t": "li",
+     "html": "I also got help from my colleague Yossef, who supported me when I faced some issues sending the G-code files to the micro memory due to a problem with my laptop."
+    },
+    {
+     "t": "p",
+     "html": "He guided me through the process and helped me solve this step."
+    },
+    {
+     "t": "li",
+     "html": "On the other hand, I contributed by helping my colleague Salma in preparing her 3D printing files."
+    },
+    {
+     "t": "p",
+     "html": "These are just examples, but actually, there were a lot of moments where we exchanged knowledge, ideas, and small tips with each other"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/yasmeen-rashad-house-security-box/04.webp",
+     "w": 800,
+     "h": 490
+    },
+    {
+     "t": "p",
+     "html": "Whenever I got stuck, I always turned to my instructors, Hazem and Manar"
+    },
+    {
+     "t": "p",
+     "html": "1- The biggest challenge for me in this project was designing the enclosure, especially the door part"
+    },
+    {
+     "t": "p",
+     "html": "When I fabricated it for the first time, it didn’t come out as I expected and had some issues in the fitting"
+    },
+    {
+     "t": "p",
+     "html": "At that point, my instructor Hazem stepped in and helped me fix the problem so I could continue"
+    },
+    {
+     "t": "p",
+     "html": "Actually, I faced many problems along the way, and I had to pause a few times to research or learn more before moving forward."
+    },
+    {
+     "t": "li",
+     "html": "What I learned is that enclosure design looks simple but can be tricky if you don’t think carefully about the dimensions, the joints, and how the door will open and close."
+    },
+    {
+     "t": "li",
+     "html": "If someone else were to do this project, I would advise them to double-check measurements, test the fitting virtually in Fusion 360 before fabricating, and not to rush the fabrication step, because small mistakes in design can cause big issues later."
+    },
+    {
+     "t": "p",
+     "html": "One of the challenges I faced was making edits to my design after I had already completed most of the assembly."
+    },
+    {
+     "t": "p",
+     "html": "1- I needed to reposition the relay module and the step-down converter so they would fit properly into the small right-side piece."
+    },
+    {
+     "t": "p",
+     "html": "2- In addition, I had to reassemble both the Arduino Uno and the breadboard to ensure they fit neatly into the door’s front piece."
+    },
+    {
+     "t": "p",
+     "html": "These adjustments required careful repositioning and alignment but helped me refine the overall design to be more practical and organized."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would focus on two main improvements:"
+    },
+    {
+     "t": "p",
+     "html": "1- Adding an Automatic Mode\nI want to integrate a servo motor to handle the opening and closing mechanism automatically."
+    },
+    {
+     "t": "p",
+     "html": "This way, the system would have two modes - manual and automatic."
+    },
+    {
+     "t": "p",
+     "html": "and the user could switch between them using a slide switch. This would make the project more flexible and closer to a real-world smart locker system."
+    },
+    {
+     "t": "p",
+     "html": "2- Enhancing the Inner Design of the Box\nI would divide the inner space of the box into several and varied parts to make it more practical."
+    },
+    {
+     "t": "p",
+     "html": "For example, I could design compartments to fit a mobile phone, accessories, memory cards, and maybe even add a small drawer for better organization."
+    },
+    {
+     "t": "p",
+     "html": "These changes would not only improve the usability of the system but also give it a more professional and user-friendly design."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Hand STL"
+    },
+    {
+     "t": "p",
+     "html": "Curve STL - 2 Parts"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code"
+    },
+    {
+     "t": "p",
+     "html": "Fence 1 DXF"
+    },
+    {
+     "t": "p",
+     "html": "Fence 2 DXF"
+    },
+    {
+     "t": "p",
+     "html": "Fence 3 DXF"
+    },
+    {
+     "t": "p",
+     "html": "Small Left Upper P DXF"
+    },
+    {
+     "t": "p",
+     "html": "Small Right Upper P DXF"
+    },
+    {
+     "t": "p",
+     "html": "Small Right P DXF"
+    },
+    {
+     "t": "p",
+     "html": "Box Bracket STL"
+    },
+    {
+     "t": "p",
+     "html": "Brackets STL"
+    },
+    {
+     "t": "p",
+     "html": "Door DXF"
+    },
+    {
+     "t": "p",
+     "html": "Left Side DXF"
+    },
+    {
+     "t": "p",
+     "html": "Lower Small P DXF"
+    },
+    {
+     "t": "p",
+     "html": "Small Left P DXF"
+    },
+    {
+     "t": "p",
+     "html": "Upper Left DXF"
+    },
+    {
+     "t": "p",
+     "html": "Upper Right DXF"
+    },
+    {
+     "t": "p",
+     "html": "Door's Back DXF"
+    },
+    {
+     "t": "p",
+     "html": "Key Cover DXF"
+    },
+    {
+     "t": "p",
+     "html": "Door DXF"
+    },
+    {
+     "t": "p",
+     "html": "Right Side DXF"
+    },
+    {
+     "t": "p",
+     "html": "Back Side DXF"
+    },
+    {
+     "t": "p",
+     "html": "Front Side DXF"
+    }
+   ]
+  }
+ ]
+}

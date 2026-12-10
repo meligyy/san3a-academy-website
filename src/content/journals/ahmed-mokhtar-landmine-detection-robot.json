@@ -1,0 +1,951 @@
+{
+ "slug": "ahmed-mokhtar-landmine-detection-robot",
+ "name": "Ahmed Mokhtar",
+ "project": "Landmine Detection Robot",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Safety & Security",
+ "type": "Service Robot",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-6"
+  },
+  {
+   "title": "Week7",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week7"
+  },
+  {
+   "title": "Week8",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-mokhtar-landmine-detection-robot/cover.jpg",
+  "w": 960,
+  "h": 960
+ },
+ "videos": [],
+ "words": 3590,
+ "thin": false,
+ "excerpt": "I am thrilled to share my final project with you, and I hope you find it informative and engaging, and I am excited to showcase the skills and knowledge I have acquired throughout this process.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Final Project"
+    },
+    {
+     "t": "p",
+     "html": "Welcome to my final project!"
+    },
+    {
+     "t": "p",
+     "html": "I am thrilled to share my final project with you, and I hope you find it informative and engaging, and I am excited to showcase the skills and knowledge I have acquired throughout this process."
+    },
+    {
+     "t": "p",
+     "html": "I invite you to explore my project and learn more about the ideas, techniques, and concepts that I have applied. Whether you are an expert in the field or simply curious about the topic, I hope you will find something of interest and value in my work."
+    },
+    {
+     "t": "p",
+     "html": "Let's Go!"
+    },
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "Hello, Makers"
+    },
+    {
+     "t": "p",
+     "html": "My final project is to build a landmine detection robot. I am excited to work on this project as it combines my interests in robotics and humanitarian issues, and I believe it has the potential to make a real difference in the world."
+    },
+    {
+     "t": "p",
+     "html": "As you know, landmines are a persistent problem in many parts of the world, causing injuries and deaths to civilians and impeding economic development and social progress."
+    },
+    {
+     "t": "p",
+     "html": "build a landmine detection robot it can be using various sensors, such as metal detectors and ground-penetrating radar, to detect landmines in my project I replaced the metal sensor with a magnetic reed switch, this is the first feature it should do."
+    },
+    {
+     "t": "p",
+     "html": "the 2nd one is to make the robot avoid obstacles using an ultrasonic sensor and servo. The robot will be controlled remotely using a wireless connection using a mobile application and Bluetooth module"
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "p",
+     "html": "1- Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "For Designing Process"
+    },
+    {
+     "t": "p",
+     "html": "2- RdWorks"
+    },
+    {
+     "t": "p",
+     "html": "For Laser Cutting Preparing"
+    },
+    {
+     "t": "p",
+     "html": "3- UltraMakerCura"
+    },
+    {
+     "t": "p",
+     "html": "For 3D Printing Prepari"
+    },
+    {
+     "t": "p",
+     "html": "4- Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "For Programing"
+    },
+    {
+     "t": "p",
+     "html": "4- Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Wiring"
+    },
+    {
+     "t": "p",
+     "html": "Free Hand Sketch For the design"
+    },
+    {
+     "t": "p",
+     "html": "Robot Base"
+    },
+    {
+     "t": "p",
+     "html": "Using Fusion 360 i start by drawing the base of the robot the length and width i measured them visually"
+    },
+    {
+     "t": "p",
+     "html": "using the ruler i see these dimensions suitable for my project"
+    },
+    {
+     "t": "p",
+     "html": "the taps is to link the base with the sides"
+    },
+    {
+     "t": "p",
+     "html": "the circles is to inter the jumper wires which will be connected with the dc motors( Yellow Gearbox, easily, to connect them with the motor driver (L298N)"
+    },
+    {
+     "t": "p",
+     "html": "Later I made other Circles to be closer to the motors"
+    },
+    {
+     "t": "p",
+     "html": "Robot Top"
+    },
+    {
+     "t": "p",
+     "html": "The top outer dimensions are the same as the base but I don't need more than one circle to enter servo motor wires"
+    },
+    {
+     "t": "p",
+     "html": "Robot Side /legs"
+    },
+    {
+     "t": "p",
+     "html": "I designed the legs you see to mount the motors with it and to lift the robot body up"
+    },
+    {
+     "t": "p",
+     "html": "Front and Back are the same shape and dimensions in the back we will make hole for Arduino usb and power source switch but the front we will make rectangle for the lcd and led"
+    },
+    {
+     "t": "p",
+     "html": "Import Component"
+    },
+    {
+     "t": "p",
+     "html": "Start Importing the Components"
+    },
+    {
+     "t": "p",
+     "html": "make suitable holes for components fixation using Project Feature"
+    },
+    {
+     "t": "p",
+     "html": "Final Assembly"
+    },
+    {
+     "t": "p",
+     "html": "(There is a recorded video for every design process will bel uploaded after editing )"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "1- Laser Cutting Process"
+    },
+    {
+     "t": "p",
+     "html": "First i exported all bodies as dxf files from fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "After Exporting the dxf files from fusion I imported them to Laser Works Software to prepare them for cutting"
+    },
+    {
+     "t": "p",
+     "html": "I arranged the parts well so that it takes the least amount of wood"
+    },
+    {
+     "t": "p",
+     "html": "Select Them all and choose the black color to be cut"
+    },
+    {
+     "t": "p",
+     "html": "Setup the cutting setting the speed is 30mm/s and power is 50"
+    },
+    {
+     "t": "p",
+     "html": "Name the file and download it to the machine"
+    },
+    {
+     "t": "p",
+     "html": "Here Is the cutting process"
+    },
+    {
+     "t": "p",
+     "html": "2- 3D Printing Process"
+    },
+    {
+     "t": "p",
+     "html": "1- Ultrasonic and servo motor mounting printing"
+    },
+    {
+     "t": "p",
+     "html": "I download an open source Ultrasonic and servo motor mounting and edit their orientation to be like that"
+    },
+    {
+     "t": "p",
+     "html": "Prepare for slicing"
+    },
+    {
+     "t": "p",
+     "html": "Slicing"
+    },
+    {
+     "t": "p",
+     "html": "Load the filament with the color i choose"
+    },
+    {
+     "t": "p",
+     "html": "Get Sure the old filament has gone"
+    },
+    {
+     "t": "p",
+     "html": "Choosing the file"
+    },
+    {
+     "t": "p",
+     "html": "(Mukh.11g.78mins)"
+    },
+    {
+     "t": "p",
+     "html": "Printing Process"
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "1- Components"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Wiring Diagram"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino board serves as the brain of the landmine detection robot. It is responsible for processing the input from the magnetic sensor, as well as controlling the movement of the robot using the L298N motor driver. It also communicates with the remote control device through the Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "4x Mini DC Gearbox Motors"
+    },
+    {
+     "t": "p",
+     "html": "The 4 DC motors are used to drive the robot's 4 wheels. They receive power from the L298N motor driver and allow the robot to move across various terrains."
+    },
+    {
+     "t": "p",
+     "html": "4x Robot Wheel 65x26mm"
+    },
+    {
+     "t": "p",
+     "html": "The 4 wheels are attached to the DC motors and allow the robot to move across various terrains"
+    },
+    {
+     "t": "p",
+     "html": "Magnetic Sensor (magnetic Reed Switch)"
+    },
+    {
+     "t": "p",
+     "html": "The magnetic sensor is used to detect the presence of metal objects, such as landmines. It works by measuring the magnetic field strength in the vicinity of the sensor and detecting any changes in the field caused by metal objects."
+    },
+    {
+     "t": "p",
+     "html": "L298 Dual Motor Driver Module 2A"
+    },
+    {
+     "t": "p",
+     "html": "The L298N motor driver is used to control the movement of the robot. It takes input signals from the Arduino board and converts them into outputs that can drive the motors of the robot. It allows the robot to move forward, backward, turn left, and turn right."
+    },
+    {
+     "t": "p",
+     "html": "I2C LCD"
+    },
+    {
+     "t": "li",
+     "html": "The I2C LCD display provides feedback on the status of the robot, such as the battery level, the sensitivity of the magnetic sensor, and the location of any detected landmines. It allows the user to monitor the status of the robot and make adjustments as needed."
+    },
+    {
+     "t": "p",
+     "html": "Micro Servo Motor"
+    },
+    {
+     "t": "p",
+     "html": "The servo motor is used to control the direction of the ultrasonic sensor. It allows the sensor to scan the surrounding area and detect obstacles in different directions."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "The ultrasonic sensor is used to detect obstacles in the path of the robot. It emits high-frequency sound waves and measures the time it takes for the sound waves to bounce back from an obstacle, allowing the robot to determine the distance to the obstacle."
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module HC-05"
+    },
+    {
+     "t": "p",
+     "html": "The Bluetooth module enables wireless communication between the robot and the remote control device. It allows the user to control the movement of the robot and receive"
+    },
+    {
+     "t": "p",
+     "html": "Red Led"
+    },
+    {
+     "t": "p",
+     "html": "The red LED is an optional component that can be used to indicate when a landmine is detected. It can be connected to a digital pin on the Arduino board and be programmed to turn on when a landmine is detected."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "The buzzer is used to alert the user when a landmine is detected. It emits a sound that indicates the presence of a landmine, allowing the user to take appropriate action."
+    },
+    {
+     "t": "p",
+     "html": "Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "The jumper wires are used to connect the components to the Arduino board and the breadboard. They provide a flexible and convenient way to connect the various components together."
+    },
+    {
+     "t": "p",
+     "html": "Small Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "The breadboard is used to create circuits for the components to connect to the Arduino board."
+    },
+    {
+     "t": "h",
+     "text": "power source"
+    },
+    {
+     "t": "p",
+     "html": "To select a suitable power source for my project, I will need to consider the power requirements of each component in the project and the total power consumption of the entire system. Here are some general steps we can follow to select a suitable power source for the project:"
+    },
+    {
+     "t": "li",
+     "html": "Determine the power requirements of each component: determine the voltage and current requirements of each component in the project. This information is usually available in the component's datasheet or technical specifications."
+    },
+    {
+     "t": "li",
+     "html": "Calculate the total power consumption: Once we have determined the power requirements of each component, you can calculate the total power consumption of your system. This can be done by adding up the power requirements of each component."
+    },
+    {
+     "t": "li",
+     "html": "Choose a power source with sufficient power output: Based on the total power consumption of our system, we can choose a power source with sufficient power output to meet the needs of your project. A power source with a higher power output than the total power consumption of our system can also be used, but may be unnecessary and more expensive."
+    },
+    {
+     "t": "li",
+     "html": "Consider the voltage and current rating of the power source: The voltage and current rating of the power source should match the voltage and current requirements of our components. Choosing a power source with a voltage that is too high or too low for our components can damage them or cause them to malfunction."
+    },
+    {
+     "t": "li",
+     "html": "Choose a power source with the appropriate form factor: The form factor of the power source should be appropriate for the project. in our case it is a mobile robot, so we need a battery pack that is small and lightweight."
+    },
+    {
+     "t": "p",
+     "html": "Based on the components I listed above."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino board, ultrasonic sensor, magnetic sensor, motor driver, servo motor, buzzer, LED, and I2C LCD can be powered using a 5V power source, such as a USB power supply or a 5V battery pack."
+    },
+    {
+     "t": "li",
+     "html": "The motors and wheels will require a higher voltage power source to operate. The voltage required will depend on the specifications of the motors. You may need to use a separate battery pack or power supply for the motors and wheels."
+    },
+    {
+     "t": "li",
+     "html": "To power both the 5V components and the motors and wheels, you can use a voltage regulator or a power distribution board to regulate the voltage and distribute power to the different components."
+    },
+    {
+     "t": "p",
+     "html": "Project Testing"
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "p",
+     "html": "1-Components Definitions"
+    },
+    {
+     "t": "p",
+     "html": "Defining the pins and other components at the beginning of the code helps keep the code organized and easy to read. by defining the pins and components at the beginning, you can easily locate and modify them if needed, without having to search through the entire code."
+    },
+    {
+     "t": "p",
+     "html": "In this specific code, the pins are defined at the beginning to specify which pins are connected to the various components."
+    },
+    {
+     "t": "p",
+     "html": "For example, the motor driver is connected to pins 2, 3, 4, 5, 6, and 7, so those pins are defined at the beginning with the int keyword, which means that their values cannot be changed later in the code."
+    },
+    {
+     "t": "p",
+     "html": "Similarly, the magnetic sensor, LED, buzzer, and other components are defined with their respective pins so that the code knows which pins to read from or write to when interacting with these components. This also helps to ensure that the components are wired correctly and consistently, which can prevent errors and make the code more reliable."
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "li",
+     "html": "These lines include the necessary libraries for interfacing with an I2C LCD display."
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
+    },
+    {
+     "t": "li",
+     "html": "This line sets the I2C address of the LCD and initializes a LiquidCrystal object called \"lcd\" with 16 columns and 2 rows."
+    },
+    {
+     "t": "p",
+     "html": "#define ENA 3"
+    },
+    {
+     "t": "p",
+     "html": "#define IN1 4"
+    },
+    {
+     "t": "p",
+     "html": "#define IN2 5"
+    },
+    {
+     "t": "p",
+     "html": "#define IN3 6"
+    },
+    {
+     "t": "p",
+     "html": "#define IN4 8"
+    },
+    {
+     "t": "p",
+     "html": "#define ENB 9"
+    },
+    {
+     "t": "li",
+     "html": "These lines define the pins used to control an L298N motor driver module. ENA and ENB are the enable pins, and IN1 through IN4 are the input pins."
+    },
+    {
+     "t": "p",
+     "html": "#define Sensor A0"
+    },
+    {
+     "t": "li",
+     "html": "This line defines the analog input pin used to read data from a magnetic sensor."
+    },
+    {
+     "t": "p",
+     "html": "#define BUZZER 11"
+    },
+    {
+     "t": "li",
+     "html": "This line defines the digital output pin used to control a buzzer."
+    },
+    {
+     "t": "p",
+     "html": "#define LED 7"
+    },
+    {
+     "t": "li",
+     "html": "This line defines the digital output pin used to control an LED."
+    },
+    {
+     "t": "p",
+     "html": "2-Void Setup"
+    },
+    {
+     "t": "p",
+     "html": "The void setup() function is a pre-defined function in the Arduino programming language that is executed once when the board is powered on or reset. The setup() function is used to initialize the board and set up any necessary configurations or variables before the main program loop begins executing in the void loop() function."
+    },
+    {
+     "t": "p",
+     "html": "In my code, the setup() function initializes the pins that are used to control the motor driver, magnetic sensor, LED, and buzzer. Specifically, it sets the appropriate pins to either input or output mode using the pinMode() function. This is important because it ensures that the pins are configured correctly before the main program loop begins executing, which can prevent errors or unexpected behavior later in the code."
+    },
+    {
+     "t": "p",
+     "html": "Additionally, the setup() function initializes the serial communication between the Arduino board and the computer using the Serial.begin() function. This sets the baud rate for the serial communication to be (9600) bps (bits per second) and prepares the board to send and receive data through the serial port."
+    },
+    {
+     "t": "li",
+     "html": "Serial.begin(9600) initializes the serial communication with a baud rate of 9600. This is the rate at which data is transmitted and received between the Arduino and the Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(ENA, OUTPUT) sets the mode of the ENA pin to output. This pin controls the speed of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(IN1, OUTPUT) sets the mode of the IN1 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(IN2, OUTPUT) sets the mode of the IN2 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(IN3, OUTPUT) sets the mode of the IN3 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(IN4, OUTPUT) sets the mode of the IN4 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(ENB, OUTPUT) sets the mode of the ENB pin to output. This pin controls the speed of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(Sensor, INPUT) sets the mode of the Sensor pin to input. This pin is used to read the value from the magnetic sensor."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(BUZZER, OUTPUT) sets the mode of the BUZZER pin to output. This pin is used to control the buzzer."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(LED, OUTPUT) sets the mode of the LED pin to output. This pin is used to control the LED."
+    },
+    {
+     "t": "li",
+     "html": "lcd.init() initializes the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "lcd.clear() clears the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "lcd.backlight() turns on the backlight of the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "lcd.setCursor(0, 0) sets the cursor position to the first row and first column of the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "lcd.print(\"Hello Makers\") displays the text \"Hello Makers\" on the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "delay(1000) adds a delay of 1 second to the program."
+    },
+    {
+     "t": "li",
+     "html": "lcd.clear() clears the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "lcd.print(\"I'm Kuzmos\") displays the text \"I'm Kuzmos\" on the LCD display."
+    },
+    {
+     "t": "li",
+     "html": "delay(1000) adds another delay of 1 second to the program."
+    },
+    {
+     "t": "li",
+     "html": "lcd.clear() clears the LCD display again."
+    },
+    {
+     "t": "p",
+     "html": "3-Void Loop"
+    },
+    {
+     "t": "p",
+     "html": "The loop() function is the main body of the program that runs continuously as long as the Arduino board is powered on. The loop() function contains two main sections: reading serial input and controlling the motor and sensor outputs."
+    },
+    {
+     "t": "p",
+     "html": "The first section of the loop() function checks whether there is any data available in the serial buffer using the Serial.available() function. If there is data available, the function reads a character from the serial buffer using the Serial.read() function and stores it in the direction variable. The direction variable is then used to control the motor outputs by setting the appropriate input pins of the motor driver to the appropriate logic levels using the digitalWrite() function and setting the motor speeds using the analogWrite() function."
+    },
+    {
+     "t": "p",
+     "html": "The second section of the loop() function reads the value of the magnetic sensor using the analogRead() function and stores it in the sensorValue variable. The sensorValue variable is then used to control the LED and buzzer outputs by turning them on and off based on whether the sensor is detecting a magnetic field."
+    },
+    {
+     "t": "p",
+     "html": "Robot Movement Code"
+    },
+    {
+     "t": "li",
+     "html": "if (Serial.available() &gt; 0) checks if there is any data available to be read from the serial buffer."
+    },
+    {
+     "t": "li",
+     "html": "char direction = Serial.read() reads a character from the serial buffer and stores it in the variable direction."
+    },
+    {
+     "t": "li",
+     "html": "The if-else statements check the value of direction and set the appropriate motor direction and speed using the digitalWrite() and analogWrite() functions."
+    },
+    {
+     "t": "p",
+     "html": "In my code, the if loop is used to check the value of the direction variable that is read from the serial buffer. The direction variable represents the desired direction of the motor, which is specified by a single character ('F', 'B', 'L', 'R', or 'S') that is sent to the Arduino board over the serial connection."
+    },
+    {
+     "t": "p",
+     "html": "For each possible value of the direction variable, there is an if statement that checks whether the value matches the corresponding character."
+    },
+    {
+     "t": "p",
+     "html": "For example, the first if statement checks whether the value of direction is equal to 'F', which corresponds to the forward direction."
+    },
+    {
+     "t": "p",
+     "html": "If the value of direction matches the specified character, the code within the corresponding if statement is executed."
+    },
+    {
+     "t": "p",
+     "html": "This code sets the appropriate input pins of the motor driver to the appropriate logic levels using the digitalWrite() function and sets the motor speeds using the analogWrite() function."
+    },
+    {
+     "t": "p",
+     "html": "Similarly, the other if statements check for the other possible values of direction ('B', 'L', 'R', and 'S') and execute the appropriate code for each direction."
+    },
+    {
+     "t": "p",
+     "html": "For example, the if statement for the 'S' (stop) direction sets all of the input pins to a low logic level and sets the motor speeds to zero using the analogWrite() function."
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue = analogRead(Sensor);"
+    },
+    {
+     "t": "p",
+     "html": "This line uses the `analogRead()` function to read the value of the magnetic sensor connected to the `Sensor` analog input pin and store the value in the `sensorValue` variable."
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue &gt; 50) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Stay Away\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Mines nearby\");"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(led, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "tone(buzzer, 255); 255 Hz}"
+    },
+    {
+     "t": "p",
+     "html": "This `if` statement checks if the value of `sensorValue` is greater than 50. If it is, the code within the curly braces is executed. This code clears the LCD screen with `lcd.clear()`, turns on the backlight with `lcd.backlight()`, sets the cursor position on the first row of the LCD with `lcd.setCursor(0, 0)`, prints the text \"Stay Away\" on the first row of the LCD with `lcd.print(\"Stay Away\")`, prints the text \"Mines nearby\" on the second row of the LCD with `lcd.print(\"Mines nearby\")`, turns on the LED with `digitalWrite(led, HIGH)`, and turns on the buzzer with `tone(buzzer, 255)`. The `tone()` function generates a tone with a frequency of 255 Hz on the `buzzer` pin."
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue &lt; 50) {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.noBacklight();"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(led, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "noTone(buzzer); }"
+    },
+    {
+     "t": "p",
+     "html": "This `if` statement checks if the value of `sensorValue` is less than 50. If it is, the code within the curly braces is executed. This code clears the LCD screen with `lcd.clear()`, turns off the backlight with `lcd.noBacklight()`, turns off the LED with `digitalWrite(led, LOW)`, and turns off the buzzer with `noTone(buzzer)`."
+    },
+    {
+     "t": "h",
+     "text": "Robot Control"
+    },
+    {
+     "t": "p",
+     "html": "To Control My Robot i Desgin a program for it using <a href=\"http://appinventor.mit.edu/\" rel=\"nofollow ugc noopener\" target=\"_blank\">MIT APP INVENTOR</a>"
+    },
+    {
+     "t": "p",
+     "html": "You Can Download The APP For Androind By Scanning the QR Code or Click On Donwload .apk now"
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "Clear the printed Parts form supports"
+    },
+    {
+     "t": "p",
+     "html": "Mounting Ultrasonic and servo"
+    },
+    {
+     "t": "p",
+     "html": "Mounting The Magnetic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "Start Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Fixing Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Fixing the LCD"
+    },
+    {
+     "t": "p",
+     "html": "Fixing The Motors"
+    },
+    {
+     "t": "p",
+     "html": "Connect Wheels With it"
+    },
+    {
+     "t": "p",
+     "html": "Assembly The Sides With The Base"
+    },
+    {
+     "t": "p",
+     "html": "Assembly The Front with the body"
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "I want to acknowledge the contributions of my colleague Khadija Rashwan to the project In particular, I wanted to thank her for taking the amazing shots that we used in our project. her photography skills are truly impressive, and you captured the essence of our project perfectly. I am grateful for her help and support."
+    },
+    {
+     "t": "p",
+     "html": "I want to thank my instructor Eng/Menna El Badry for her great effort during the diploma and final project period."
+    },
+    {
+     "t": "p",
+     "html": "I want to thank my Instructor Asmaa Saeid she suggests me to use the magnetic reed switch instead of the metal sensor"
+    },
+    {
+     "t": "p",
+     "html": "Lastly, I would like to thank all my classmates for their hard work and collaboration especially Khadija, Mohamed Alaa, Mayar Wael and Mariam Fathy and all my group members Essam, Hend, Menna,Ahmed,Fatma,Wissam"
+    },
+    {
+     "t": "p",
+     "html": ". It was a pleasure working with such a talented and dedicated group of individuals."
+    },
+    {
+     "t": "p",
+     "html": "Thank you again for everything you have done for me. I truly appreciate it"
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "The first problem I encountered while constructing the project was that after cutting the wood with the laser, I was unable to find the holes that I had previously marked for the motor driver. To solve the issue, I used a pencil to mark the four holes again and used a drill machine to drill them."
+    },
+    {
+     "t": "p",
+     "html": "The second problem I faced during the construction of the project was that the tabs at the back of the body were larger than the rectangle allotted for them to enter. To resolve this issue, I used a Chiller to make the tabs smaller in width and thickness so that they could fit into the designated rectangle"
+    },
+    {
+     "t": "p",
+     "html": "During the assembly of the project, the electric current was cut off unexpectedly. However, my enthusiasm to see the project completed motivated me to continue working, even using the flashlight on my phone to illuminate the workspace."
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "p",
+     "html": "If I had more time, I would do a lot of things, but according to the instructions and components we had during the diploma, let's talk about what's possible."
+    },
+    {
+     "t": "p",
+     "html": "Aesthetically:"
+    },
+    {
+     "t": "li",
+     "html": "Paint the device with a durable and visually appealing coating or design."
+    },
+    {
+     "t": "li",
+     "html": "I was going to change the design and the length of the sensor stand to be closer to the ground, because this sensor is somewhat weak"
+    },
+    {
+     "t": "p",
+     "html": "Programmatically:"
+    },
+    {
+     "t": "li",
+     "html": "Implement a mapping feature that displays the location of detected mines on a map or other graphical interface."
+    },
+    {
+     "t": "li",
+     "html": "Improve the accuracy and sensitivity of the magnetic sensor to reduce false alarms and increase the detection range."
+    },
+    {
+     "t": "li",
+     "html": "Create a phone application that allows users to remotely control the robot and view the location of detected mines in real-time."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Robot Design Fusion file"
+    },
+    {
+     "t": "p",
+     "html": "Full Project Arduino Code"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Bracket stl file"
+    },
+    {
+     "t": "p",
+     "html": "Magnetic Sensor Mount stl file"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut Files"
+    }
+   ]
+  }
+ ]
+}

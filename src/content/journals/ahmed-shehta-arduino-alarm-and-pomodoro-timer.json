@@ -1,0 +1,415 @@
+{
+ "slug": "ahmed-shehta-arduino-alarm-and-pomodoro-timer",
+ "name": "Ahmed Shehta",
+ "project": "Arduino Alarm & Pomodoro Timer",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Time & Productivity",
+ "type": "Timer & Focus Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ahmedshehta",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedshehta/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-shehta-arduino-alarm-and-pomodoro-timer/cover.jpg",
+  "w": 1000,
+  "h": 619
+ },
+ "videos": [],
+ "words": 532,
+ "thin": false,
+ "excerpt": "The Idea is an Alarm with the Pomodoro Timer Integrated with it.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The Idea is an Alarm with the Pomodoro Timer Integrated with it."
+    },
+    {
+     "t": "p",
+     "html": "Alarm"
+    },
+    {
+     "t": "p",
+     "html": "You can view real time and set alarm."
+    },
+    {
+     "t": "p",
+     "html": "Pomodoro Timer"
+    },
+    {
+     "t": "p",
+     "html": "The Concept of Pomodoro is to split your work load into intervals of 25 minutes separated with small breaks of 5 minutes and every 4 rounds of this interval-break cycle you will have a long break of 15 or 20 minutes."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "CAD Process"
+    },
+    {
+     "t": "li",
+     "html": "Measure the Dimensions of the used Components."
+    },
+    {
+     "t": "li",
+     "html": "Import the CAD files of the used components."
+    },
+    {
+     "t": "li",
+     "html": "Imaging the design assembly."
+    },
+    {
+     "t": "li",
+     "html": "Start the design with a rough estimation of the dimensions and modify according to the assembly until the final design is reached."
+    },
+    {
+     "t": "p",
+     "html": "Tools"
+    },
+    {
+     "t": "li",
+     "html": "Design: Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Measurement: Manual Caliper."
+    },
+    {
+     "t": "li",
+     "html": "CAD Library: GrabCAD."
+    },
+    {
+     "t": "p",
+     "html": "Fabrication Process"
+    },
+    {
+     "t": "li",
+     "html": "Export the Design as DXF from Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Import the DXF files into LaserCAD."
+    },
+    {
+     "t": "li",
+     "html": "Apply Cutting Parameters."
+    },
+    {
+     "t": "li",
+     "html": "Download to the Laser Cut Machine."
+    },
+    {
+     "t": "li",
+     "html": "Start Cutting"
+    },
+    {
+     "t": "p",
+     "html": "Tools and Software"
+    },
+    {
+     "t": "li",
+     "html": "Design and Nesting: Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutting Preparation: LaserCAD."
+    },
+    {
+     "t": "li",
+     "html": "Material: Plywood."
+    },
+    {
+     "t": "li",
+     "html": "Joints: Bolts and Nuts."
+    },
+    {
+     "t": "li",
+     "html": "Machine: Malky ML64 CO2 Laser Cutter."
+    },
+    {
+     "t": "li",
+     "html": "Screw Driver"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-shehta-arduino-alarm-and-pomodoro-timer/01.webp",
+     "w": 800,
+     "h": 447
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-shehta-arduino-alarm-and-pomodoro-timer/02.webp",
+     "w": 800,
+     "h": 1067
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Electrical Circuit"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno: Controller."
+    },
+    {
+     "t": "li",
+     "html": "LCD I2C: Output for Data Display."
+    },
+    {
+     "t": "li",
+     "html": "RTC Module DS3231: Input for Time Tracking. \"Represented by the top LCD\"."
+    },
+    {
+     "t": "li",
+     "html": "Keypad 4x3: Input for Data Entry"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer: Output."
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires."
+    },
+    {
+     "t": "li",
+     "html": "Small Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "9v Power Adapter (Tried 5v Adapter but the LCD Backlight wasn't that good)."
+    },
+    {
+     "t": "p",
+     "html": "Tools Used"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE for Arduino Programming."
+    },
+    {
+     "t": "li",
+     "html": "TinkerCAD for Circuit Simulation."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-shehta-arduino-alarm-and-pomodoro-timer/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "Electronic Circuit in TinkerCAD"
+    },
+    {
+     "t": "p",
+     "html": "Physical Wiring"
+    },
+    {
+     "t": "p",
+     "html": "The Power Source was a 9v Power Adapter. which I found suitable with my circuit as the LCD only shows Data when I plugged the 9v adapter."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Code Description by the Order of Images:"
+    },
+    {
+     "t": "li",
+     "html": "Import Libraries of (Keypad, RTC Module, and LCD) and Defining them to Arduino and Creating Variables that will be used."
+    },
+    {
+     "t": "li",
+     "html": "Continue Definition of Variables and Initializing the LCD."
+    },
+    {
+     "t": "li",
+     "html": "Initializing RTC to get Current Time, and Print the Menu on LCD to Select the Mode (Alarm or Pomodoro)."
+    },
+    {
+     "t": "li",
+     "html": "Define the Pomodoro Feature in Main loop."
+    },
+    {
+     "t": "li",
+     "html": "Define the Alarm Feature in the Main loop and get the alarm reading from keypad."
+    },
+    {
+     "t": "li",
+     "html": "Continue getting the alarm reading."
+    },
+    {
+     "t": "li",
+     "html": "set the alarm beeping condition."
+    },
+    {
+     "t": "li",
+     "html": "Display Alarm on LCD."
+    },
+    {
+     "t": "li",
+     "html": "Display Current Time on LCD using RTC Module."
+    },
+    {
+     "t": "li",
+     "html": "Continue Displaying the Time."
+    },
+    {
+     "t": "li",
+     "html": "Creating the Work Mode and Short Break Mode for Pomodoro."
+    },
+    {
+     "t": "li",
+     "html": "Creating Long Break Mode and the Display of Number of Pomodoros."
+    },
+    {
+     "t": "li",
+     "html": "Creating the Melody for the Alarm."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Project Integration:"
+    },
+    {
+     "t": "li",
+     "html": "Test LCD Separately with Serial Monitor."
+    },
+    {
+     "t": "li",
+     "html": "Test RTC Module Separately with Serial Monitor."
+    },
+    {
+     "t": "li",
+     "html": "Test the Keypad with LCD to Read Input and Display Time from RTC Reading."
+    },
+    {
+     "t": "li",
+     "html": "Test LCD to Display with Pomodoro Feature Separately."
+    },
+    {
+     "t": "li",
+     "html": "Assemble the Whole Circuit and Test the Code."
+    },
+    {
+     "t": "li",
+     "html": "Assemble the Components with Enclosure."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "To make the code work without pausing so I have to use millis() function in Arduino so I have to learn it."
+    },
+    {
+     "t": "li",
+     "html": "to get the time reading form keypad and display it after each press, so i created a separate code with the keypad and LCD to test this feature."
+    },
+    {
+     "t": "p",
+     "html": "Keypad Test with LCD"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Make the Alarm more smart by setting multiple alarms."
+    },
+    {
+     "t": "li",
+     "html": "Making a stop watch."
+    },
+    {
+     "t": "li",
+     "html": "Make Pomodoro feature more flexible by entering the period of the different modes."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Dsign [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code [ino]"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 Model [f3z]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at ahmed.shehta01@gmail.com"
+    }
+   ]
+  }
+ ]
+}

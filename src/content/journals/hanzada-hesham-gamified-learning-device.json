@@ -1,0 +1,930 @@
+{
+ "slug": "hanzada-hesham-gamified-learning-device",
+ "name": "Hanzada Hesham",
+ "project": "Gamified Learning Device",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-hanzadahesham",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/home"
+  },
+  {
+   "title": "Weeks",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/weeks/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-hanzadahesham/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hanzada-hesham-gamified-learning-device/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 2214,
+ "thin": false,
+ "excerpt": "Learning new topics and practicing with test models can often feel dull, presenting a significant challenge. However, why not inject some excitement by tapping into students' imagination and creating…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Learning new topics and practicing with test models can often feel dull, presenting a significant challenge. However, why not inject some excitement by tapping into students' imagination and creating an engaging learning environment? By embracing modern gaming elements and captivating narratives, we can transform mundane curriculum questions into a thrilling live game experience. In this game, students become the heroes of their own story, earning rewards like medals, extra lives, and bonuses as they conquer challenges. Our duty is to ignite passion and curiosity in our students, ensuring that learning becomes an adventure they eagerly embark upon."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software😀"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanzada-hesham-gamified-learning-device/01.webp",
+     "w": 112,
+     "h": 107
+    },
+    {
+     "t": "p",
+     "html": "RDWorks V8 for Laser cut Preparation in my LapTop"
+    },
+    {
+     "t": "p",
+     "html": "GrabCad to download the components to fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 for Modeling"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE to upload the code to the Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "LaserWork V6 for Laser cut Preparation at Fab-Lab"
+    },
+    {
+     "t": "h",
+     "text": "UltiMaker Cura"
+    },
+    {
+     "t": "h",
+     "text": "For Slicing for 3D Printing"
+    },
+    {
+     "t": "p",
+     "html": "Machines 😀"
+    },
+    {
+     "t": "h",
+     "text": "AlMalky ML149"
+    },
+    {
+     "t": "h",
+     "text": "Laser cutting machine"
+    },
+    {
+     "t": "h",
+     "text": "Prusa i3 MK2"
+    },
+    {
+     "t": "h",
+     "text": "3D printing machine"
+    },
+    {
+     "t": "p",
+     "html": "Materials🥳"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut"
+    },
+    {
+     "t": "h",
+     "text": "3mm PLY Wood"
+    },
+    {
+     "t": "h",
+     "text": "For Laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "Attach the Parts together"
+    },
+    {
+     "t": "h",
+     "text": "M3 x 8 mm screws & M3 nuts"
+    },
+    {
+     "t": "h",
+     "text": "For securing the design"
+    },
+    {
+     "t": "p",
+     "html": "3D Print"
+    },
+    {
+     "t": "h",
+     "text": "For 3D printing machine"
+    },
+    {
+     "t": "p",
+     "html": "Components 🥳"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen :(20x4) to display the questions and answers and messages."
+    },
+    {
+     "t": "p",
+     "html": "3 Arcade Buttons: To generate the randomize and choose the correct answer"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires: to connect the component."
+    },
+    {
+     "t": "p",
+     "html": "Arduino uno: to control the components."
+    },
+    {
+     "t": "h",
+     "text": "Fully Define Sketches💁"
+    },
+    {
+     "t": "h",
+     "text": "1-Drawing the base"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing by the base 300 x 450 mm with 6 T-slots and 8 tabs on each side."
+    },
+    {
+     "t": "li",
+     "html": "then i projected the holes for Arduino on base sketch"
+    },
+    {
+     "t": "li",
+     "html": "extrude 3 mm"
+    },
+    {
+     "t": "h",
+     "text": "4-Drawing the front part"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing by the side A base 70 x 300 mm and drew the holes for tabs from back side"
+    },
+    {
+     "t": "li",
+     "html": "it was done by projecting the sides"
+    },
+    {
+     "t": "li",
+     "html": "extrude 3 mm"
+    },
+    {
+     "t": "h",
+     "text": "2-Drawing the sides"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing by the side A base 139 x 450 mm with 6 T-slots and 2 tabs on upper part of side"
+    },
+    {
+     "t": "li",
+     "html": "then i drew on the side the mounting part for Arduino\none hole is 16 x 10.50 mm and the other for 16 x 14 mm"
+    },
+    {
+     "t": "li",
+     "html": "extrude 3 mm"
+    },
+    {
+     "t": "li",
+     "html": "i then duplicated the sides but removed the holes for Arduino mount."
+    },
+    {
+     "t": "h",
+     "text": "5-Drawing the back side"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing by the side A base 147.176 x 294 mm"
+    },
+    {
+     "t": "li",
+     "html": "then drew the holes for tabs from side by projection."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3 mm"
+    },
+    {
+     "t": "h",
+     "text": "3-Drawing the Upper screen part"
+    },
+    {
+     "t": "li",
+     "html": "I started drawing by the side A base 97.476 x 300 mm and drew the holes for tabs from back side"
+    },
+    {
+     "t": "li",
+     "html": "then i drew on the side the mounting part for screen LCD I2C 20 x 4 by projection."
+    },
+    {
+     "t": "li",
+     "html": "extrude 3 mm"
+    },
+    {
+     "t": "h",
+     "text": "6-Drawing the TOP part 😪"
+    },
+    {
+     "t": "li",
+     "html": "I projected the size of the top part from the body of the rest of game"
+    },
+    {
+     "t": "li",
+     "html": "started to draw the slots and snake by inserting a photo and using spline to draw it and drew a ladder as well"
+    },
+    {
+     "t": "p",
+     "html": "Final design with joints 🔥"
+    },
+    {
+     "t": "p",
+     "html": "Video present Timeline Using Fusion to Design the Enclosure and the 120 brackets"
+    },
+    {
+     "t": "p",
+     "html": "F3D files"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 2.5 parts on RD WORKS v8"
+    },
+    {
+     "t": "li",
+     "html": ".dxf file of each side was exported from fusion 360 &amp; imported to LaserWork"
+    },
+    {
+     "t": "li",
+     "html": "The cut area (black) was defined with a cut speed of 40 &amp; power of 30"
+    },
+    {
+     "t": "li",
+     "html": "speed cut with a speed of 300 &amp; power of 30"
+    },
+    {
+     "t": "li",
+     "html": "Finally, the file was saved in .rld format"
+    },
+    {
+     "t": "p",
+     "html": "RDL for All parts"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 3D parts with Cura software"
+    },
+    {
+     "t": "p",
+     "html": "The .stl files of brackets were downloaded from Fusion360 &amp; imported to Ultimaker Cura software, then choosing the printer ( PRUSA i3 MK2 ) &amp; the material ( PLA)"
+    },
+    {
+     "t": "li",
+     "html": "Profile: 0.3 mm extra fast (to save time)"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Support: no support The best orientation is chosen to lay flat on the base side"
+    },
+    {
+     "t": "li",
+     "html": "Brim: yes"
+    },
+    {
+     "t": "li",
+     "html": "Brackets file: number of layers: 25 min - 5 gm"
+    },
+    {
+     "t": "li",
+     "html": ".gcode files were saved"
+    },
+    {
+     "t": "p",
+     "html": "G.code for brackets"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 2.5 parts on RD WORKS v8"
+    },
+    {
+     "t": "li",
+     "html": ".dxf file of each side was exported from fusion 360 &amp; imported to LaserWork"
+    },
+    {
+     "t": "li",
+     "html": "The cut area (black) was defined with a cut speed of 40 &amp; power of 30"
+    },
+    {
+     "t": "li",
+     "html": "speed cut with a speed of 300 &amp; power of 30"
+    },
+    {
+     "t": "li",
+     "html": "Finally, the file was saved in .rld format"
+    },
+    {
+     "t": "p",
+     "html": "RDL for All parts"
+    },
+    {
+     "t": "li",
+     "html": "I went to Fab Lab Maadi at the which is assigned time."
+    },
+    {
+     "t": "li",
+     "html": "I opened the (.rld) file on rdwork software on the PC to make sure the parameters ok."
+    },
+    {
+     "t": "li",
+     "html": "I turned on the machine."
+    },
+    {
+     "t": "li",
+     "html": "I Place the PLY 3mm wood sheet."
+    },
+    {
+     "t": "li",
+     "html": "I downloaded the file from the PC to the machine."
+    },
+    {
+     "t": "li",
+     "html": "Insert it into the machine by the (file) and then (enter) Buttons."
+    },
+    {
+     "t": "li",
+     "html": "I move the nozzle to the beginning of the wood sheet by (+) Button."
+    },
+    {
+     "t": "li",
+     "html": "I set the origin point by the (origin) Button."
+    },
+    {
+     "t": "li",
+     "html": "I tested the frame by the (Frame) Button."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I start the machine with the (start) Button)."
+    },
+    {
+     "t": "li",
+     "html": "I used 4 sheets (50 x 30 cm) and the total cutting process for the 4 sheets takes around 9 min"
+    },
+    {
+     "t": "li",
+     "html": "Now, all parts are ready to assemble using 3 mm screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "Assemble the boxes &amp; Mount the components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanzada-hesham-gamified-learning-device/02.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "3D Print"
+    },
+    {
+     "t": "p",
+     "html": "for Brackets &amp; Dice"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 3D parts with Cura software"
+    },
+    {
+     "t": "p",
+     "html": "The .stl files of brackets were downloaded from Fusion360 &amp; imported to Ultimaker Cura software, then choosing the printer ( PRUSA i3 MK2 ) &amp; the material ( PLA)"
+    },
+    {
+     "t": "li",
+     "html": "Profile: 0.3 mm extra fast (to save time)"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Support: no support The best orientation is chosen to lay flat on the base side"
+    },
+    {
+     "t": "li",
+     "html": "Brim: yes"
+    },
+    {
+     "t": "li",
+     "html": "Brackets file: number of layers: 25 min - 5 gm"
+    },
+    {
+     "t": "li",
+     "html": ".gcode files were saved"
+    },
+    {
+     "t": "p",
+     "html": "G.code for brackets"
+    },
+    {
+     "t": "li",
+     "html": "The specialist reviewed my file to make sure that all parameters ok."
+    },
+    {
+     "t": "li",
+     "html": "I saved the file as (.gcode) on the machine's sim card."
+    },
+    {
+     "t": "li",
+     "html": "Then, insert the sim card into the machine."
+    },
+    {
+     "t": "li",
+     "html": "After that, I unloaded the loaded filament then load a black PLA filament and wait till the loading process is finished."
+    },
+    {
+     "t": "li",
+     "html": "Then, I choose the file brackets was overnight in fab lab from the sim card and press start to print file, and wait till the heating process for the nozzle to 215 degrees and the bed plate to 60 degrees."
+    },
+    {
+     "t": "li",
+     "html": "The process takes 24 min. as assumed by UltiMaker Cura."
+    },
+    {
+     "t": "li",
+     "html": "Repeat the same process to print the dice , It takes 30 mins"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad: to build the virtual circuit"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE: to write &amp; upload the code to the Arduino board"
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "3 push buttons to play"
+    },
+    {
+     "t": "p",
+     "html": "Output components:"
+    },
+    {
+     "t": "li",
+     "html": "LCD I2C 20 x 4"
+    },
+    {
+     "t": "p",
+     "html": "Other Components:"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard, jumpers to connect the component"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno: to read the input signals from the &amp; control output components"
+    },
+    {
+     "t": "li",
+     "html": "9V adapter"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanzada-hesham-gamified-learning-device/03.webp",
+     "w": 800,
+     "h": 340
+    },
+    {
+     "t": "li",
+     "html": "Connect the VCC pin on the backpack to the 5V pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the GND pin on the backpack to any GND pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the SDA pin on the backpack to the A4 pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the SCL pin on the backpack to the A5 pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "connect one leg of the first push button to pin 5 on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the other leg of the first push button to any GND pin on the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Repeat the same steps for the other two push buttons:"
+    },
+    {
+     "t": "li",
+     "html": "Connect one leg of the second push button to pin 6 on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the other leg of the second push button to any GND pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect one leg of the third push button to pin 7 on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the other leg of the third push button to any GND pin on the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "all GND are connected in a row in breadboard. so is the 5 V"
+    },
+    {
+     "t": "li",
+     "html": "Initialize LCD Display: The program initializes the LCD display, setting up the number of columns, rows, and the I2C address."
+    },
+    {
+     "t": "li",
+     "html": "Set Up Buttons: The pins for the buttons (buttonPin, buttonPinA, buttonPinB) are configured as input pins with internal pull-up resistors."
+    },
+    {
+     "t": "li",
+     "html": "Display Welcome Message: The LCD display shows a welcome message and an invitation to start the game."
+    },
+    {
+     "t": "li",
+     "html": "Main Loop:Check Interval: Every 30 seconds (30000 milliseconds), the program checks if it's time to move to the next question.Start Game: If the button is pressed, the game starts, and the first question is displayed.Check Answers: If button A or B is pressed, the chosen answer is checked against the correct answer for the current question.Display Result: Depending on whether the answer is correct or not, the LCD displays \"Correct!\" or \"Wrong!\".Display Random Number: If the correct answer is chosen for the current question and the random number hasn't been displayed yet, a random number between 1 and 5 is generated and displayed.Move to Next Question: After a correct answer is chosen and the random number is displayed, the program moves to the next question."
+    },
+    {
+     "t": "li",
+     "html": "Check Interval: Every 30 seconds (30000 milliseconds), the program checks if it's time to move to the next question."
+    },
+    {
+     "t": "li",
+     "html": "Start Game: If the button is pressed, the game starts, and the first question is displayed."
+    },
+    {
+     "t": "li",
+     "html": "Check Answers: If button A or B is pressed, the chosen answer is checked against the correct answer for the current question."
+    },
+    {
+     "t": "li",
+     "html": "Display Result: Depending on whether the answer is correct or not, the LCD displays \"Correct!\" or \"Wrong!\"."
+    },
+    {
+     "t": "li",
+     "html": "Display Random Number: If the correct answer is chosen for the current question and the random number hasn't been displayed yet, a random number between 1 and 5 is generated and displayed."
+    },
+    {
+     "t": "li",
+     "html": "Move to Next Question: After a correct answer is chosen and the random number is displayed, the program moves to the next question."
+    },
+    {
+     "t": "li",
+     "html": "Display Question: The LCD displays the current question and its choices (A or B)."
+    },
+    {
+     "t": "li",
+     "html": "Check Answer: The chosen answer is checked against the correct answer for the current question."
+    },
+    {
+     "t": "li",
+     "html": "Display Result: Depending on whether the answer is correct or not, the LCD displays \"Correct!\" or \"Wrong!\"."
+    },
+    {
+     "t": "li",
+     "html": "Display Random Number: If the correct answer is chosen for the current question and the random number hasn't been displayed yet, a random number between 1 and 5 is generated and displayed."
+    },
+    {
+     "t": "p",
+     "html": "The power source for the project (9V adapter)."
+    },
+    {
+     "t": "p",
+     "html": "I chose the (9V adapter) Arduino powered by 7 Volts to 12 Volts and the components of the circuit need only 5 volts."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "scroll code video"
+    },
+    {
+     "t": "li",
+     "html": "Including Libraries: The code includes two libraries: Wire.h for I2C communication and LiquidCrystal_I2C.h for controlling an LCD display via I2C."
+    },
+    {
+     "t": "li",
+     "html": "Initializing LCD and Button Pins: The LCD is initialized with its I2C address, number of columns, and number of rows. Three pins are defined for buttons: buttonPin, buttonPinA, and buttonPinB."
+    },
+    {
+     "t": "li",
+     "html": "Global Variables:buttonPressed: Tracks whether a button has been pressed.correctAnswer: Tracks whether the answer to the current question is correct.randomDisplayed: Tracks whether a random number has been displayed.previousMillis: Stores the time in milliseconds when the last action occurred.interval: Sets the interval (in milliseconds) for moving to the next question.currentQuestion: Tracks the index of the current question."
+    },
+    {
+     "t": "li",
+     "html": "buttonPressed: Tracks whether a button has been pressed."
+    },
+    {
+     "t": "li",
+     "html": "correctAnswer: Tracks whether the answer to the current question is correct."
+    },
+    {
+     "t": "li",
+     "html": "randomDisplayed: Tracks whether a random number has been displayed."
+    },
+    {
+     "t": "li",
+     "html": "previousMillis: Stores the time in milliseconds when the last action occurred."
+    },
+    {
+     "t": "li",
+     "html": "interval: Sets the interval (in milliseconds) for moving to the next question."
+    },
+    {
+     "t": "li",
+     "html": "currentQuestion: Tracks the index of the current question."
+    },
+    {
+     "t": "li",
+     "html": "Setup Function:Initializes serial communication, LCD, and sets up the backlight.Clears the LCD screen and prints a welcome message."
+    },
+    {
+     "t": "li",
+     "html": "Initializes serial communication, LCD, and sets up the backlight."
+    },
+    {
+     "t": "li",
+     "html": "Clears the LCD screen and prints a welcome message."
+    },
+    {
+     "t": "li",
+     "html": "Loop Function:Checks if the interval has passed to move to the next question.Checks if a button is pressed to start the game.Checks if buttons A or B are pressed for answering questions.Displays the result of the answer and prompts to continue if correct.Displays a random number if conditions are met."
+    },
+    {
+     "t": "li",
+     "html": "Checks if the interval has passed to move to the next question."
+    },
+    {
+     "t": "li",
+     "html": "Checks if a button is pressed to start the game."
+    },
+    {
+     "t": "li",
+     "html": "Checks if buttons A or B are pressed for answering questions."
+    },
+    {
+     "t": "li",
+     "html": "Displays the result of the answer and prompts to continue if correct."
+    },
+    {
+     "t": "li",
+     "html": "Displays a random number if conditions are met."
+    },
+    {
+     "t": "li",
+     "html": "Display Question Function: Displays the question and choices on the LCD based on the current question index."
+    },
+    {
+     "t": "li",
+     "html": "Check Answer Function: Checks if the chosen answer is correct for the current question."
+    },
+    {
+     "t": "li",
+     "html": "Display Result Function: Clears the LCD and displays \"Correct!\" or \"Wrong!\" based on the answer."
+    },
+    {
+     "t": "li",
+     "html": "Display Random Number Function: Clears the LCD and displays a random number between 1 and 5."
+    },
+    {
+     "t": "p",
+     "html": "CODE"
+    },
+    {
+     "t": "p",
+     "html": "welcome Message"
+    },
+    {
+     "t": "p",
+     "html": "Question Message"
+    },
+    {
+     "t": "p",
+     "html": "Correct Message"
+    },
+    {
+     "t": "p",
+     "html": "Random number"
+    },
+    {
+     "t": "p",
+     "html": "Wrong Message"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Testing LCD"
+    },
+    {
+     "t": "p",
+     "html": "Testing LCD wit Push Buttons"
+    },
+    {
+     "t": "p",
+     "html": "Demo for the final Project Wiring before Final Assembly and testing functionality"
+    },
+    {
+     "t": "p",
+     "html": "T-Slots and Tabs"
+    },
+    {
+     "t": "p",
+     "html": "wiring process following tinkerCad"
+    },
+    {
+     "t": "p",
+     "html": "Demo Video for Project"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I loved working with everyone , i asked during the offline session for feedback from my instructors Ahmed and menna and they always gave thier feedback"
+    },
+    {
+     "t": "p",
+     "html": "also i asked for some techincal problem on slack and mostafa was there to help"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "It was an enjoyable experience full of challenges and achievements."
+    },
+    {
+     "t": "p",
+     "html": "The main challenge writing a code that would generate a question with its choices and choose the correct answer.google was my best friend"
+    },
+    {
+     "t": "p",
+     "html": "aslo this link and this progammer were great help and reddit as well https://www.instructables.com/Interactive-Electronics-Quiz-Game-With-Arduino/"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanzada-hesham-gamified-learning-device/04.webp",
+     "w": 800,
+     "h": 569
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "improve the code and add more question"
+    },
+    {
+     "t": "li",
+     "html": "do some kind of algorithm to make the experience more enjoyable"
+    },
+    {
+     "t": "li",
+     "html": "add a scoring system to the project. This means keeping track of how many questions the player gets right. When they answer a question correctly, their score goes up. If they answer incorrectly, their score stays the same or goes down. This adds an extra challenge and makes the game more fun for players."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "DXF for All parts"
+    },
+    {
+     "t": "p",
+     "html": "G.code for dice"
+    },
+    {
+     "t": "p",
+     "html": "Project Code"
+    },
+    {
+     "t": "p",
+     "html": "F3D files"
+    },
+    {
+     "t": "p",
+     "html": "RDL for All parts"
+    },
+    {
+     "t": "p",
+     "html": "G.code for brackets"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at henzadahesham@gmail.com"
+    }
+   ]
+  }
+ ]
+}

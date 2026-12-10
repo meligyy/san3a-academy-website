@@ -1,0 +1,491 @@
+{
+ "slug": "hassan-magdy-hamal-ma2sy",
+ "name": "Hassan Magdy",
+ "project": "Hamal-Ma2sy",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Robotics & Vehicles",
+ "type": "Service Robot",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-hassanmagdy",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/week-8-journal"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-hassanmagdy/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hassan-magdy-hamal-ma2sy/cover.jpg",
+  "w": 1000,
+  "h": 762
+ },
+ "videos": [],
+ "words": 1340,
+ "thin": false,
+ "excerpt": "I was went to supply chain compaines.The word repated to my ears many times the competetion in supply chain at the coming years will be for who have ability to deliver for cousomer at 24 hours.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was went to supply chain compaines.The word repated to my ears many times the competetion in supply chain at the coming years will be for who have ability to deliver for cousomer at 24 hours."
+    },
+    {
+     "t": "p",
+     "html": "but with huge ware hause and load of work people get tired from carry many things, not that only but may be cary heavy things it is hurts them."
+    },
+    {
+     "t": "p",
+     "html": "So I was heard about Amazon robots to handle orders inside warehouse."
+    },
+    {
+     "t": "p",
+     "html": "I was thing Oh. It will be good idea if I start by apply it at Egypt due the volume of market services more than 100+million people I think this will be essential for mediam capmanies not only large or huge one."
+    },
+    {
+     "t": "p",
+     "html": "My AGV v1 will work with orders from mobile using bluetooth sensor, also It will use ultrasonic sensor to avoid obsticales if it apper out of blue."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, I had a look at different AGVs online to get an idea on how they usually look like. The different enclosure designs were very interesting but due to the limitations of the project and after multiple trials to find a balance between being feasible to produce and ergonomic to use and my abilities at art design, I decided to make it as simple as possible. After creating the circuit with all its components, I started carefully placing it in enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Then, I started searching for and downloading stl or step files of circuit's components to add them in my file. This step would guide me further in the process when adjusting the design and adding different connections like brackets, tabs and slots. I adjusted the placement of the components in the enclosure's interior to replicate what the project's circuit would look like."
+    },
+    {
+     "t": "p",
+     "html": "I start design steps by measure the dimentions of the components and draw it as scratch on paper (some thing like the one in the perposal)."
+    },
+    {
+     "t": "p",
+     "html": "After that I start by decide the base dimentions, I open rectangles throw the base to help me at fix wires and also handle if any dimentions was not accurate at the I download."
+    },
+    {
+     "t": "p",
+     "html": "Then Am go the next step the front face, before I finish this one I was need to find out the height of the wires. Also depend on that I will design my brackets."
+    },
+    {
+     "t": "p",
+     "html": "After that I am go forward to design Sides of the AGV you just need the diameter of wheels you will use."
+    },
+    {
+     "t": "p",
+     "html": "Additional information I was make wheels inside the body because I wouldn't it stuck at anything."
+    },
+    {
+     "t": "p",
+     "html": "then I go to back side It is like the front but just with open for ultrasonic sensor and charger."
+    },
+    {
+     "t": "p",
+     "html": "Additional information you will find more holes at the front side this because I think for feature I will do it soon which is I will add IR sensors to add line following to save the computional power of image recognation."
+    },
+    {
+     "t": "li",
+     "html": "I used fusion 360 to make this design."
+    },
+    {
+     "t": "li",
+     "html": "I download Components from Grabcad."
+    },
+    {
+     "t": "li",
+     "html": "I use RDworks for DXF laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "I use Cura for brackets 3D printing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hassan-magdy-hamal-ma2sy/01.webp",
+     "w": 607,
+     "h": 393
+    },
+    {
+     "t": "p",
+     "html": "My source of inspiration"
+    },
+    {
+     "t": "p",
+     "html": "Fusion360"
+    },
+    {
+     "t": "li",
+     "html": "I use RDworks for DXF laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "I use Cura for brackets 3D printing"
+    },
+    {
+     "t": "p",
+     "html": "At first I finish the components at fusion then export them as dxf and open them at RDworks then put the parameters for plywood and prepare the machine."
+    },
+    {
+     "t": "p",
+     "html": "Second the 3D printting at first I export the brackets from fusion as mech STL file and open it using cura, I don't use supports or prims due it not needed and change the PLA temp. 215C - There is step you do when you open the program for the first time choose machine type and model which in my case was prusa MK3."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hassan-magdy-hamal-ma2sy/02.webp",
+     "w": 800,
+     "h": 1096
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My electronic circuit constits of the following components:"
+    },
+    {
+     "t": "li",
+     "html": "BreadBoard to hold the wires in place"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno to operate the program"
+    },
+    {
+     "t": "li",
+     "html": "Power Supply (chargeable batteries with input/output adapters) of output 7.4 volts."
+    },
+    {
+     "t": "li",
+     "html": "LM317 Regulator to convert 7.4v to 5v"
+    },
+    {
+     "t": "li",
+     "html": "L298N motor driver to control DC Motor direction and speed"
+    },
+    {
+     "t": "li",
+     "html": "DC Motor with gearbox"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic sensor to detect obsticales"
+    },
+    {
+     "t": "li",
+     "html": "Jumper wires for connections"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module to get signals form mobile phone."
+    },
+    {
+     "t": "p",
+     "html": "Software programs:"
+    },
+    {
+     "t": "li",
+     "html": "Iam use Thinker cad as simulation software"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE to program Arduino Uno board"
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth module"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic sensor"
+    },
+    {
+     "t": "p",
+     "html": "Action Components:"
+    },
+    {
+     "t": "li",
+     "html": "L298N motor driver"
+    },
+    {
+     "t": "li",
+     "html": "DC motors"
+    },
+    {
+     "t": "p",
+     "html": "Connection:"
+    },
+    {
+     "t": "p",
+     "html": "power supply come from Li-thium battery at two paths one for feed motor drivers they are on parallel to feed motors and the other one enter LM37 to turn to 5v and feed Arduino Uno and Ultrasonic sensors and bluetooth module they are also on parallel."
+    },
+    {
+     "t": "p",
+     "html": "Work System:"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module will take orders from mobile phone then send it to Arduino.Arduino will see the order and choose depend on the code the movement wanted. But what if there apper out of blue in front of AGV the Ultrasonic sensor will make it get back if there is no thing behinde him will enough space."
+    },
+    {
+     "t": "img",
+     "src": "/journals/hassan-magdy-hamal-ma2sy/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "My power source was Li-thium Battery 7.4 V."
+    },
+    {
+     "t": "p",
+     "html": "I was want to use 12v battery but I ask instructors And they I advice me with 7.4 Battery, I discover then from instructors Bluetooth need more current at his start about .5mA"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The move function:"
+    },
+    {
+     "t": "p",
+     "html": "This fun. compare the char input from user and see which movement he is needed if '1' I prgram it as move forward"
+    },
+    {
+     "t": "p",
+     "html": "'2' backward,etc..."
+    },
+    {
+     "t": "p",
+     "html": "--------------------------------------------------"
+    },
+    {
+     "t": "p",
+     "html": "Readultrasonicdistance:"
+    },
+    {
+     "t": "p",
+     "html": "this fun. take pins of trig and echo as arguments, We need it because it manage the ultrasonic reads time then we multiply output of it with factor to give us distance as cm"
+    },
+    {
+     "t": "p",
+     "html": "--------------------------------------------------"
+    },
+    {
+     "t": "p",
+     "html": "incomingdata ---&gt; this is char var. to store the char come from mobile throught bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "#define IN1 2 ---&gt; I define here IN1 name for pin 2 to use it through program to make my program more readable"
+    },
+    {
+     "t": "p",
+     "html": "etc. for other INs"
+    },
+    {
+     "t": "p",
+     "html": "int frontdistance ---&gt; this var. to store the front distance we calc. from ultrasensor also Backdistance like that."
+    },
+    {
+     "t": "p",
+     "html": "at Void setup ---&gt;"
+    },
+    {
+     "t": "p",
+     "html": "I use Serial.begin to can use serial mentor and see on it distance or debug the code, 9600 mean the rate"
+    },
+    {
+     "t": "p",
+     "html": "also I define pin modes"
+    },
+    {
+     "t": "p",
+     "html": "at void loop ---&gt;"
+    },
+    {
+     "t": "p",
+     "html": "at first we get the front and back distasnce"
+    },
+    {
+     "t": "p",
+     "html": "we use while(serial.avilable() == 0 ) to wait until user send the data not get any noise."
+    },
+    {
+     "t": "p",
+     "html": "then I store it inside incomingdata var. we int. before and print it just to check my program and can debug it"
+    },
+    {
+     "t": "p",
+     "html": "then the if loop to check if the user enter one of valied modes"
+    },
+    {
+     "t": "p",
+     "html": "if it is to forward or backward, the program will check the distance first to AGV safe from crushes, if there is some thing comming from front it will go back if there is space , or it will stop if there no space, versa vice at the backward mode."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/hassan-magdy-hamal-ma2sy/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "img",
+     "src": "/journals/hassan-magdy-hamal-ma2sy/05.webp",
+     "w": 800,
+     "h": 478
+    },
+    {
+     "t": "p",
+     "html": "After I try to assembly the enclosure and make sure all thing right. I start by take the electronic circuit and try to figure out which is the best way for wires. I assemble the circuit with the base then assembly the sides and front faces."
+    },
+    {
+     "t": "p",
+     "html": "Note: use tape to fix wires."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "The first problem I was faced before how to make two functions work parallel."
+    },
+    {
+     "t": "p",
+     "html": "I was search and ask AI the results I get is Arduino only have one core so you can't do that."
+    },
+    {
+     "t": "p",
+     "html": "but I ask Abdallrahman and Ahmed sami and them tell me about millis() function."
+    },
+    {
+     "t": "li",
+     "html": "It is hard at first to imagine all movements at first but I ask Ahmed and he helped me."
+    },
+    {
+     "t": "li",
+     "html": "I couldn't find some parts at crabcad I ask frieda after shearch many times she send them to me."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Reconsider the power source and invest in make it Charge wireless, increase also the capacity of battery."
+    },
+    {
+     "t": "li",
+     "html": "Make it work by computer vision"
+    },
+    {
+     "t": "li",
+     "html": "Link it with SAP and company data to automate the warehouse."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Enclosure Design"
+    },
+    {
+     "t": "p",
+     "html": "AGV Code"
+    },
+    {
+     "t": "p",
+     "html": "TOP.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Base.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Back.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Front.DXF"
+    },
+    {
+     "t": "p",
+     "html": "SIDE.DXF"
+    },
+    {
+     "t": "p",
+     "html": "Bracket.STL"
+    },
+    {
+     "t": "p",
+     "html": "Enclosure Design with appearance"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at hassanmagdy600@gmail.com"
+    }
+   ]
+  }
+ ]
+}

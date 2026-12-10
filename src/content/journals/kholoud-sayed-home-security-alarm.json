@@ -1,0 +1,612 @@
+{
+ "slug": "kholoud-sayed-home-security-alarm",
+ "name": "Kholoud Sayed",
+ "project": "Home Security Alarm",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Safety & Security",
+ "type": "Safety Detector",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-kholoudsayed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-kholoudsayed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/kholoud-sayed-home-security-alarm/cover.jpg",
+  "w": 875,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 1397,
+ "thin": false,
+ "excerpt": "Home is everything for me. Whenever I say the word \"home\" It means being safe.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Home is everything for me. Whenever I say the word \"home\" It means being safe."
+    },
+    {
+     "t": "p",
+     "html": "One day, my friend`s house was broken into and robbed. They didn`t know but when they came home so many days later and it was so scary for them. None of the neighbors noticed that at all and it was a great shock."
+    },
+    {
+     "t": "p",
+     "html": "So, I decides to make a device to tell me if anybody is trying to enter my house while I am outside but, in a smart way ."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=GSmzzBYi9CQ\" rel=\"nofollow ugc noopener\" target=\"_blank\">Similar Project 1</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=q60zjreqi6c\" rel=\"nofollow ugc noopener\" target=\"_blank\">Similar Project 2</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used Fusion 360 for designing."
+    },
+    {
+     "t": "p",
+     "html": "Didn`t want the design to be complicated."
+    },
+    {
+     "t": "p",
+     "html": "After searching the internet and <a href=\"https://www.thingiverse.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Thingivers</a>, I decided to make a very simple 3 D printed box (Part 1)."
+    },
+    {
+     "t": "p",
+     "html": "While for the magnet holder(Part 2), the bracket was a great inspiration. It is simple and functional as well."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-sayed-home-security-alarm/01.webp",
+     "w": 97,
+     "h": 112
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 Logo"
+    },
+    {
+     "t": "p",
+     "html": "Thinkgiverse Logo"
+    },
+    {
+     "t": "p",
+     "html": "The main box (Part 1):"
+    },
+    {
+     "t": "p",
+     "html": "First draw a rectangle (135mm x 75mm ). Make another one inside( 2 mm away from each side ) to make margins. Extrude (2 mm). Extrude the margins only above (50 mm ) and here is a box."
+    },
+    {
+     "t": "p",
+     "html": "From each side, we have to design places for the screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "Add a new sketch. draw 4 rectangles from each side. Extrude to the bottom so it will be suitable for printing (small extrusion will be weak).Draw a rectangles from each side for putting the nuts inside. Extrude cut the rectangles (8x8 mm ). from above make another sketch. Draw a circle (3.5 mm in diameter) from each side and extrude cut."
+    },
+    {
+     "t": "p",
+     "html": "Add the screws and nuts by making joints. Joint the Arduino and Extrude cut the 4 holes of its screws)."
+    },
+    {
+     "t": "p",
+     "html": "Now, we have to make the cover. Make a new sketch. Draw a rectangle (135 x 75 mm). Extrude 2 mm."
+    },
+    {
+     "t": "p",
+     "html": "Add the buzzer. Extrude cut (2mm).Don`t forgot that the LED is in a holder(7.8 mm) so, draw a circle 7.8 mm in diameter and extrude cut(2mm).To fix the cover with the box extrude cut the 4 circles for he screws as well. Make fillet 2 mm. for all the box and cover."
+    },
+    {
+     "t": "p",
+     "html": "For the bracket"
+    },
+    {
+     "t": "p",
+     "html": "Draw L shape (60mm x 30mm). Extrude 15 mm. Make fillet 2mm for better appearance. In one side make a hole for the screw. Draw a circle 3.3 mm. Extrude cut. In the other side make a hole for the magnet (10.5 mm ''change it according to the magnet you have''). Extrude cut 32 mm."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/12VxBQYjC3p6ejyBHiO-22Y-fisNvJUzk/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CLICK IN HERE FOR F3D FILE for magnet holder.</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/19G_-vVqHQ4yIPj03fmpgKLdBRA-w_OA6/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CLICK IN HERE FOR F3D FILE for the main box and the cover.</a>"
+    },
+    {
+     "t": "p",
+     "html": "Save the files in .STL files to be ready for printing. Open it in Cura app. Press slice and send it to the USB."
+    },
+    {
+     "t": "p",
+     "html": "Add the chosen PLA .(blue PLA)"
+    },
+    {
+     "t": "p",
+     "html": "Connect the USB to the printer."
+    },
+    {
+     "t": "p",
+     "html": "For using the bedding sensor. Add G 51 in preference. Choose the STL file. Press O.K."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1mSRpb941OydqtE94ucIC-5cbGBsGX0uf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL file for magnet holder</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1k3KosBeTLL467sTKCixn2O11rSSJjD__/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL file for the main box</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1c7kj35--5emQE8RbpIZD8MidGAxc4rJ6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL file for the cover</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-sayed-home-security-alarm/02.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "For the Input"
+    },
+    {
+     "t": "p",
+     "html": "1- When the door is opened, the two magnets will be away. The magnetic field sensor will detect it (input 1)."
+    },
+    {
+     "t": "p",
+     "html": "2- When the RF read card 1 or 2 it will stop any action.(input 2)"
+    },
+    {
+     "t": "h",
+     "text": "An Arduino as a brain"
+    },
+    {
+     "t": "p",
+     "html": "which reads a signal from the (Magnetic field sensor and the RF)."
+    },
+    {
+     "t": "h",
+     "text": "For the output (Action)"
+    },
+    {
+     "t": "p",
+     "html": "I used the LED, buzzer, bread board and wires"
+    },
+    {
+     "t": "p",
+     "html": "to illuminate the LED and make a sound.(output 1)."
+    },
+    {
+     "t": "li",
+     "html": "I didn`t find magnetic field sensor or RF in Tinker-CAD so, I downloaded them in Fritzing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-sayed-home-security-alarm/03.webp",
+     "w": 800,
+     "h": 393
+    },
+    {
+     "t": "p",
+     "html": "And making \"No action\" when detecting card 1 or 2 (output 2)."
+    },
+    {
+     "t": "p",
+     "html": "Let`s do them together:"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino UNO Connection"
+    },
+    {
+     "t": "p",
+     "html": "The 5 Volts with a positive N in the bread-board"
+    },
+    {
+     "t": "p",
+     "html": "The ground with the negative N in the bread-board"
+    },
+    {
+     "t": "p",
+     "html": "The Sensor Connections"
+    },
+    {
+     "t": "p",
+     "html": "The Magnetic Field Sensor:"
+    },
+    {
+     "t": "p",
+     "html": "VCC to the positive on the bread-board"
+    },
+    {
+     "t": "p",
+     "html": "Out to A0"
+    },
+    {
+     "t": "p",
+     "html": "Ground to negative N in bread-board"
+    },
+    {
+     "t": "p",
+     "html": "The RF"
+    },
+    {
+     "t": "p",
+     "html": "SDA (brown wire) on pin 10 on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "SCK (yellow wire) on pin 13 on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "MOSI (green wire) on pin 11 on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "MISOI(violet wire) on pin 12 on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "Ground (blue wire) on pin GND negative N on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "RST (grey wire) on pin9 on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "3.3V (red wire)on positive pin on bread-board to 3.3 Volts on Arduino-UNO"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "The positive leg to pin 2 on Arduino (red wire)"
+    },
+    {
+     "t": "p",
+     "html": "The negative leg to resistor to the negative N on bread-board to the ground of Arduino-UNO(blue wire)"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "The positive leg to pin 3 on Arduino-UNO (red wire)"
+    },
+    {
+     "t": "p",
+     "html": "The negative leg to the negative N on bread-board to the ground of Arduino-UNO(blue wire)"
+    },
+    {
+     "t": "p",
+     "html": "-5V Adapter"
+    },
+    {
+     "t": "p",
+     "html": "-As the Arduino and buzzer need 5V D.C."
+    },
+    {
+     "t": "p",
+     "html": "-While the LED need less than 5 Volts, so I will add a 220 Ohm resistor to decrease the voltage."
+    },
+    {
+     "t": "p",
+     "html": "For the sensors :"
+    },
+    {
+     "t": "p",
+     "html": "-Magnetic field sensor use 5 Volts from the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "-R.F. needs only 3.3 Volts from the Arduino itself."
+    },
+    {
+     "t": "p",
+     "html": "I thought of using a battery but nowadays we can allow a socket to turn on a machine even during electricity cutting off."
+    },
+    {
+     "t": "p",
+     "html": "So, no need to use batteries."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Define:"
+    },
+    {
+     "t": "p",
+     "html": "To define :"
+    },
+    {
+     "t": "li",
+     "html": "magnetic sensor Write #include &lt;SPI.h&gt;"
+    },
+    {
+     "t": "li",
+     "html": "RF Write #include &lt;MFRC522.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Then write the pins that will be connected to Arduino."
+    },
+    {
+     "t": "p",
+     "html": "The voltage downward is for defining the electric voltage that is always accompanied to the magnetic fields so it`s a way to define magnetic field."
+    },
+    {
+     "t": "h",
+     "text": "Void:"
+    },
+    {
+     "t": "p",
+     "html": "In void, we informed the code that we have:"
+    },
+    {
+     "t": "li",
+     "html": "Specific magnetic field else we are going to make an action."
+    },
+    {
+     "t": "li",
+     "html": "familiar cards for the RF, else The Led pin and buzzer pin will be the out put."
+    },
+    {
+     "t": "h",
+     "text": "Void Loop:"
+    },
+    {
+     "t": "p",
+     "html": "We inform the buzzer if the magnet is close turn off the buzzer and LED."
+    },
+    {
+     "t": "p",
+     "html": "Else:"
+    },
+    {
+     "t": "p",
+     "html": "Turn on them , but if the RF detected any one of the cards turn off them."
+    },
+    {
+     "t": "p",
+     "html": "Divide and conquer, this is how I worked with the code."
+    },
+    {
+     "t": "p",
+     "html": "First, I started with testing the Magnetic sensor."
+    },
+    {
+     "t": "p",
+     "html": "I used it and the magnet to test it`s functionality."
+    },
+    {
+     "t": "p",
+     "html": "From library I downloaded the following codes:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1WU3THnXD0FJeDh7DkXj3PFEce3x9Y9QU?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Testing the north and south poles</a> and t<a href=\"https://drive.google.com/drive/folders/1VruxlwFHgiKM13t57XqU1aCJvSCbAAq7?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">esting high or low magnetic field</a>."
+    },
+    {
+     "t": "p",
+     "html": "Then, I made another code for the RF sensor and the two cards."
+    },
+    {
+     "t": "p",
+     "html": "Finally, Add the parts above together in one code,"
+    },
+    {
+     "t": "p",
+     "html": "the void in both of them together and void loop in both together as well."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/16VcEx_j7EAxyNG8nZxLGU3q8JX796k0H?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final code of cards authentication and magnetic field together.</a>"
+    },
+    {
+     "t": "p",
+     "html": "*click on every underlined word for the link of the file"
+    },
+    {
+     "t": "h",
+     "text": "1-After saving the file of Arduino App The file in Arduino app."
+    },
+    {
+     "t": "p",
+     "html": "2- Connect the Arduino to the lab-top using the USB cable."
+    },
+    {
+     "t": "p",
+     "html": "3- Be sure you chose the right USB of Arduino and press upload."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was so excited to add the circuits and wires inside the box."
+    },
+    {
+     "t": "p",
+     "html": "First I added the LED with its holder and the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "Then fixing the Arduino in the main box with screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "reconnect the separated wires again."
+    },
+    {
+     "t": "p",
+     "html": "Add the RF to the cover and fixing it with screws and nuts."
+    },
+    {
+     "t": "p",
+     "html": "Test the device and add the cover."
+    },
+    {
+     "t": "p",
+     "html": "Finally Call the family's members to enjoy testing it together."
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-sayed-home-security-alarm/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "img",
+     "src": "/journals/kholoud-sayed-home-security-alarm/05.webp",
+     "w": 800,
+     "h": 800
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes, in every step I was asking."
+    },
+    {
+     "t": "p",
+     "html": "I wanted it to be a good project."
+    },
+    {
+     "t": "p",
+     "html": "Marwa helped me recommending a store for magnets."
+    },
+    {
+     "t": "p",
+     "html": "Israa bought me another magnet."
+    },
+    {
+     "t": "p",
+     "html": "We were supporting each other all the time AL7.They were great companions."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I was asking every one about the colors all the time."
+    },
+    {
+     "t": "p",
+     "html": "yes, this me😅"
+    },
+    {
+     "t": "li",
+     "html": "The code was a little bit confusing but divide and conquer strategy really helped a lot."
+    },
+    {
+     "t": "p",
+     "html": "At this point I searched a lot, There were so many useless codes in the internet .Mohanad told me about a Maker who used RF sensor before (Thanks <a href=\"https://sites.google.com/san3atech.com/md23w-mennatallahmahmoud/final-project-journal#h.71gj2dvshtrq\" rel=\"nofollow ugc noopener\" target=\"_blank\">Menna-Allah Mahmoud</a>) and it really worked al7."
+    },
+    {
+     "t": "li",
+     "html": "Keep your magnet in a visible box all the time. It keeps attracting to every metal around."
+    },
+    {
+     "t": "li",
+     "html": "It wasn`t clear where to put the magnets to be in front of the magnets` sensor so, I opened the device again, put a mark outside the box to be able to know where to fix the magnets exactly."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I have more time, I will add siren to the device so the voice will be louder(110DPA-12Volt)."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "File Project Journal"
+    },
+    {
+     "t": "h",
+     "text": "linktr.ee/Kholoud Sayed"
+    }
+   ]
+  }
+ ]
+}

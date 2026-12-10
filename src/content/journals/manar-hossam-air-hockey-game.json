@@ -1,0 +1,618 @@
+{
+ "slug": "manar-hossam-air-hockey-game",
+ "name": "Manar Hossam",
+ "project": "Air Hockey Game",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-manarhossam/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-manarhossam",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-manarhossam/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/manar-hossam-air-hockey-game/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 952,
+ "thin": false,
+ "excerpt": "The project is an air hockey game. This is the first time for me to make a game. I love the idea cause I want to affect many people as much as I can. I believe in the strong of leaving your effect. I…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project is an air hockey game. This is the first time for me to make a game. I love the idea cause I want to affect many people as much as I can. I believe in the strong of leaving your effect. I think that we are all different and it's impossible to find a group of people who have the same interests, but pretty sure we all love joy and entertainment."
+    },
+    {
+     "t": "p",
+     "html": "This is what push me to do this game. Also, I love playing this game so making it was a benefit for me."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software and machines:"
+    },
+    {
+     "t": "p",
+     "html": "First of all, I used Autodesk Fusion 360 to sketch the design and then assemble the parts together to check if there is a problem and solve it."
+    },
+    {
+     "t": "p",
+     "html": "Also, I used Autodesk Fusion 360 to sketch the design of the 3D part."
+    },
+    {
+     "t": "p",
+     "html": "After finishing the design, I used LaserCAD V8.10 software to prepare the pwj5 file that will be sent to the Laser Cutting machine."
+    },
+    {
+     "t": "p",
+     "html": "The Laser Cutter machine \"Malky ML64 CO2\" will be used to cut these parts."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Prusa i3 MK2"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutter machine"
+    },
+    {
+     "t": "p",
+     "html": "After finishing the design for the 3D parts, I used Ultimaker Cura 5.1.0 software to prepare the STL file that will be sent to the 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "The 3D printer \"Prusa i3 MK2\" will be used to Print the part."
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura 5.1.0 to slice the objects"
+    },
+    {
+     "t": "h",
+     "text": "The materials:"
+    },
+    {
+     "t": "p",
+     "html": "The essential material will be a 3 mm wood sheet."
+    },
+    {
+     "t": "p",
+     "html": "There will be M3 screws and nuts to assemble the holder using the T-slots."
+    },
+    {
+     "t": "p",
+     "html": "The material for the base will be a 3 mm aclyric sheet."
+    },
+    {
+     "t": "p",
+     "html": "The material will be PLA and its color is Black"
+    },
+    {
+     "t": "h",
+     "text": "preparation:"
+    },
+    {
+     "t": "h",
+     "text": "On Fusion 360:"
+    },
+    {
+     "t": "li",
+     "html": "I started to design the sketches of each part on Fusion, did a fully qualified design."
+    },
+    {
+     "t": "li",
+     "html": "Then I extruded the sketch to be 2.5D."
+    },
+    {
+     "t": "li",
+     "html": "I did extrude To the sketches, then used revolve for the 3D parts."
+    },
+    {
+     "t": "li",
+     "html": "Added joints to assemble the parts and make sure it fits well."
+    },
+    {
+     "t": "li",
+     "html": "Exported the sketches to DXF files to be prepared and used on the laser machine software (LaserCAD)."
+    },
+    {
+     "t": "li",
+     "html": "Exported the bodies to STL files to be prepared on Ultimaker Cura software and get the Gcode to be sent for printing"
+    },
+    {
+     "t": "p",
+     "html": "The base"
+    },
+    {
+     "t": "p",
+     "html": "The two sides"
+    },
+    {
+     "t": "img",
+     "src": "/journals/manar-hossam-air-hockey-game/01.webp",
+     "w": 800,
+     "h": 319
+    },
+    {
+     "t": "p",
+     "html": "The front that I will duplicate"
+    },
+    {
+     "t": "p",
+     "html": "Bottom of the control box"
+    },
+    {
+     "t": "p",
+     "html": "The control box"
+    },
+    {
+     "t": "p",
+     "html": "The goal box which I will duplicate"
+    },
+    {
+     "t": "p",
+     "html": "The full design"
+    },
+    {
+     "t": "h",
+     "text": "On LaserCAD:"
+    },
+    {
+     "t": "li",
+     "html": "I imported all the parts after saving them as DXF files."
+    },
+    {
+     "t": "li",
+     "html": "I Removed the construction lines"
+    },
+    {
+     "t": "li",
+     "html": "Duplicated the needed parts which were the sides and the box of goals."
+    },
+    {
+     "t": "li",
+     "html": "I minimized the space to lower the material wast."
+    },
+    {
+     "t": "li",
+     "html": "I added my favorite quote \"Perfect as Usual\"."
+    },
+    {
+     "t": "li",
+     "html": "In black color, speed is 15 and power is 75"
+    },
+    {
+     "t": "li",
+     "html": "In red color, speed is 200 and power 25"
+    },
+    {
+     "t": "li",
+     "html": "I Saved the file in PWJ5 format and sent it to the machine."
+    },
+    {
+     "t": "h",
+     "text": "On Ultimaker Cura:"
+    },
+    {
+     "t": "h",
+     "text": "I used Ultimaker Cura to slice the model to get it ready for printing as follows:"
+    },
+    {
+     "t": "li",
+     "html": "The layer height was 0.2mm cause I wanted the surface smooth."
+    },
+    {
+     "t": "li",
+     "html": "The infill was 10% cause there would not be any pressure."
+    },
+    {
+     "t": "li",
+     "html": "No Support is needed."
+    },
+    {
+     "t": "li",
+     "html": "No adhesion is needed cause it will be on the bed plate."
+    },
+    {
+     "t": "p",
+     "html": "The pusher"
+    },
+    {
+     "t": "p",
+     "html": "The disc"
+    },
+    {
+     "t": "p",
+     "html": "The corner"
+    },
+    {
+     "t": "img",
+     "src": "/journals/manar-hossam-air-hockey-game/02.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "h",
+     "text": "On the laser cutter:"
+    },
+    {
+     "t": "p",
+     "html": "I downloaded the PWJ5 file to the Laser Cutter computer."
+    },
+    {
+     "t": "p",
+     "html": "I did the following steps:"
+    },
+    {
+     "t": "li",
+     "html": "Set the origin."
+    },
+    {
+     "t": "li",
+     "html": "Made a box to check that it will cut on the sheet"
+    },
+    {
+     "t": "li",
+     "html": "I checked the focus"
+    },
+    {
+     "t": "h",
+     "text": "On the 3D printer:"
+    },
+    {
+     "t": "li",
+     "html": "I put the gcode on the card."
+    },
+    {
+     "t": "li",
+     "html": "I preheated the plate."
+    },
+    {
+     "t": "li",
+     "html": "I checked the bed."
+    },
+    {
+     "t": "li",
+     "html": "I changed the filament and loaded the black filament"
+    },
+    {
+     "t": "li",
+     "html": "Selecting my file for printing from the SD card."
+    },
+    {
+     "t": "li",
+     "html": "The machine started working."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/manar-hossam-air-hockey-game/03.webp",
+     "w": 800,
+     "h": 831
+    },
+    {
+     "t": "h",
+     "text": "Inputs:"
+    },
+    {
+     "t": "li",
+     "html": "Push buttons to count the goals manually."
+    },
+    {
+     "t": "li",
+     "html": "IR sensors to count the goals automatically."
+    },
+    {
+     "t": "li",
+     "html": "Slider to switch between manual and automatic modes."
+    },
+    {
+     "t": "h",
+     "text": "Power:"
+    },
+    {
+     "t": "p",
+     "html": "Adaptor 5V to supply the circuit with an appropriate voltage and current."
+    },
+    {
+     "t": "h",
+     "text": "Outputs:"
+    },
+    {
+     "t": "li",
+     "html": "LCD to show the scores."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer to make sounds to the winners"
+    },
+    {
+     "t": "h",
+     "text": "Others:"
+    },
+    {
+     "t": "li",
+     "html": "M-M wires connect the component with each other."
+    },
+    {
+     "t": "li",
+     "html": "M-F Wires connect the component with each other."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard to fix the component."
+    },
+    {
+     "t": "h",
+     "text": "Brain:"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO rev3 to send signals to components in my circuit to make it a smart one."
+    },
+    {
+     "t": "h",
+     "text": "I did a simulation for the circuit then I did the wiring as shown."
+    },
+    {
+     "t": "h",
+     "text": "The full circuit"
+    },
+    {
+     "t": "h",
+     "text": "I used a 5V adapter to power the LCD, the Buzzer, and the two IR."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I divided the code into manual mode, and an automatic mode, and merged between them."
+    },
+    {
+     "t": "p",
+     "html": "There are the following functions:"
+    },
+    {
+     "t": "li",
+     "html": "Counting the goals through push buttons."
+    },
+    {
+     "t": "li",
+     "html": "Showing the score on the LCD."
+    },
+    {
+     "t": "li",
+     "html": "The Buzzer will make different sounds."
+    },
+    {
+     "t": "li",
+     "html": "Counting the goals through IR."
+    },
+    {
+     "t": "li",
+     "html": "Slider to change between the manual and automatic modes."
+    },
+    {
+     "t": "p",
+     "html": "I started with the libraries I will use and defined the variables."
+    },
+    {
+     "t": "p",
+     "html": "I wrote what I want to appear on the screen."
+    },
+    {
+     "t": "p",
+     "html": "The first condition to change the manual and automatic modes."
+    },
+    {
+     "t": "p",
+     "html": "I used the nested loop so it was the first condition."
+    },
+    {
+     "t": "p",
+     "html": "The end of the manual mode"
+    },
+    {
+     "t": "p",
+     "html": "The automatic mode"
+    },
+    {
+     "t": "p",
+     "html": "First player condition."
+    },
+    {
+     "t": "p",
+     "html": "Second player condition."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I tested every component at first, then I trayed everything together."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My instructor helped me with the code and helped me in solving many problems."
+    },
+    {
+     "t": "p",
+     "html": "Eng. Ahmed Ibrahim helped me to imagine the design."
+    },
+    {
+     "t": "p",
+     "html": "This is what helped me a lot:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/hocky-ball/documenation-group?authuser=4#h.3ywuutdcgvb0\" rel=\"nofollow ugc noopener\" target=\"_blank\">AMD</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/DIY-Low-Cost-Air-Hockey-Table/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Air hockey table</a>"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First of all, I searched a lot and was inspired by the others."
+    },
+    {
+     "t": "p",
+     "html": "There were many problems, especially in the design."
+    },
+    {
+     "t": "p",
+     "html": "The design was very big, so there were many problems with the supports."
+    },
+    {
+     "t": "p",
+     "html": "The Aclyric is different from the wood, it's very easy to be broken."
+    },
+    {
+     "t": "img",
+     "src": "/journals/manar-hossam-air-hockey-game/04.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I learned a lot from this project, but if I had more time I would choose something advanced to learn much more."
+    },
+    {
+     "t": "p",
+     "html": "I would add a robot arm to play against you or arm you play with."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Final project.f3d"
+    },
+    {
+     "t": "p",
+     "html": "The corners.stl"
+    },
+    {
+     "t": "p",
+     "html": "Goal box.pwj5"
+    },
+    {
+     "t": "p",
+     "html": "Sides and control box.pwj5"
+    },
+    {
+     "t": "p",
+     "html": "The disc.stl"
+    },
+    {
+     "t": "p",
+     "html": "The pusher.stl"
+    },
+    {
+     "t": "p",
+     "html": "The base.pwj5"
+    },
+    {
+     "t": "p",
+     "html": "The sides.pwj5"
+    },
+    {
+     "t": "h",
+     "text": "Final Project code File"
+    },
+    {
+     "t": "p",
+     "html": "The full mode.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at manarhossam269@gmail.com or LinkedIn"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,819 @@
+{
+ "slug": "lobna-ibrahim-rfid-audio-player",
+ "name": "Lobna Ibrahim",
+ "project": "RFID Audio Player",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Music & Audio",
+ "type": "Audio & Music Device",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim",
+ "pages": [
+  {
+   "title": "Lobna",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/home"
+  },
+  {
+   "title": "Learning Journey",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-3"
+  },
+  {
+   "title": "Week 4",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-4"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/learning-journey/week-8"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/final-project"
+  },
+  {
+   "title": "Final Project Proposal 2",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/final-project/final-project-proposal-2"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-lobnaibrahim/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/lobna-ibrahim-rfid-audio-player/cover.jpg",
+  "w": 788,
+  "h": 1000
+ },
+ "videos": [
+  {
+   "yt": "5Y1Psf6igHE"
+  }
+ ],
+ "words": 2458,
+ "thin": false,
+ "excerpt": "I chose it because it can be used for many purposes such as entertainment or education.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "video",
+     "yt": "5Y1Psf6igHE"
+    },
+    {
+     "t": "p",
+     "html": "An RFID Audio Player"
+    },
+    {
+     "t": "p",
+     "html": "I chose it because it can be used for many purposes such as entertainment or education."
+    },
+    {
+     "t": "p",
+     "html": "I plan to use it personally by programming the RFID cards to contain my favorite sound clips, also I plan to add RFID stickers to the toys of my sister's daughter \"Lina\" to tell stories or to play animals' sounds, letters, ...etc. A lot of ideas can be applied using this amazing device ^^"
+    },
+    {
+     "t": "p",
+     "html": "Here are the projects that I inspired the idea from:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/Juuke-a-RFID-Music-Player-for-Elderly-and-Kids/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Juuke-a-RFID-Music-Player-for-Elderly-and-Kids/</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/Interactive-Arduino-Amiibo-Stand/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Interactive-Arduino-Amiibo-Stand/</a>"
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "h",
+     "text": "Tool Chain"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 software to design extrude, assemble all parts, and export .dxf &amp; .stl files."
+    },
+    {
+     "t": "p",
+     "html": "Ultimaker Cura 5.2.1 software to slice the .stl model and create the .gcode file for the 3D printer"
+    },
+    {
+     "t": "p",
+     "html": "LaserWork V6 software for nesting objects, setting the suitable parameters &amp; creating .rld file which compatible with laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "GrabCad to download the used components"
+    },
+    {
+     "t": "h",
+     "text": "Design/Preparation Process"
+    },
+    {
+     "t": "h",
+     "text": "Designing the outer faces"
+    },
+    {
+     "t": "li",
+     "html": "The base side"
+    },
+    {
+     "t": "li",
+     "html": "The front side"
+    },
+    {
+     "t": "li",
+     "html": "The left side"
+    },
+    {
+     "t": "li",
+     "html": "The top side"
+    },
+    {
+     "t": "li",
+     "html": "The back side"
+    },
+    {
+     "t": "li",
+     "html": "The rightside"
+    },
+    {
+     "t": "h",
+     "text": "Designing the 3D parts"
+    },
+    {
+     "t": "li",
+     "html": "3 corner brackets with captive nuts (for the upper corners)"
+    },
+    {
+     "t": "li",
+     "html": "3 corner brackets without captive nuts for the lower corners"
+    },
+    {
+     "t": "li",
+     "html": "cards holder"
+    },
+    {
+     "t": "h",
+     "text": "Downloading the components from GrabCad"
+    },
+    {
+     "t": "p",
+     "html": "RFID module &amp; card: <a href=\"https://grabcad.com/library/modulo-sensor-rfid-rc522-rf-ic-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/modulo-sensor-rfid-rc522-rf-ic-1</a>"
+    },
+    {
+     "t": "p",
+     "html": "Speaker: <a href=\"https://grabcad.com/library/speaker-audiopro-90x50-mm-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/speaker-audiopro-90x50-mm-1</a>"
+    },
+    {
+     "t": "p",
+     "html": "potentiometer: <a href=\"https://grabcad.com/library/potentiometer-b10k-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/potentiometer-b10k-1</a>"
+    },
+    {
+     "t": "p",
+     "html": "knob: <a href=\"https://grabcad.com/library/rotary-encoder-or-potentiometer-knob-1/details?folder_id=9662310\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/rotary-encoder-or-potentiometer-knob-1/details?folder_id=9662310</a>"
+    },
+    {
+     "t": "p",
+     "html": "mini mp3 <a href=\"https://grabcad.com/library/mini-mp3-for-arduino-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/mini-mp3-for-arduino-1</a>"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO: <a href=\"https://grabcad.com/library/arduino-127\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://grabcad.com/library/arduino-127</a>"
+    },
+    {
+     "t": "h",
+     "text": "Virtual Assembly of all parts on Fusion360 & creating the suitable projects & slots"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 2.5 parts on LaserWork V6"
+    },
+    {
+     "t": "li",
+     "html": ".dxf file of each side was exported from fusion 360 &amp; imported to LaserWork"
+    },
+    {
+     "t": "li",
+     "html": "The cut area (black) was defined with a cut speed of 40 &amp; power of 55"
+    },
+    {
+     "t": "li",
+     "html": "The (red) part was to be scanned with a speed of 300 &amp; power of 13"
+    },
+    {
+     "t": "li",
+     "html": "The (yellow) part was to be speed cut with a speed of 300 &amp; power of 10"
+    },
+    {
+     "t": "li",
+     "html": "I downloaded this <a href=\"https://3axis.co/not-a-bug-t-shirt-design-cdr-file/p7y6ppoq/\" rel=\"nofollow ugc noopener\" target=\"_blank\">design</a> from .3axis website &amp; added it to the front side"
+    },
+    {
+     "t": "li",
+     "html": "Finally, the file was saved in .rld format"
+    },
+    {
+     "t": "h",
+     "text": "Preparing the 3D parts with Cura software"
+    },
+    {
+     "t": "p",
+     "html": "The .stl files of all brackets &amp; the cards holder were downloaded from Fusion360 &amp; imported to Ultimaker Cura software, then choosing the printer ( PRUSA i3 MK2 ) &amp; the material ( PLA)"
+    },
+    {
+     "t": "p",
+     "html": "I prepare 2 files as there was no available time slot to print them all together"
+    },
+    {
+     "t": "li",
+     "html": "Profile: 0.3 mm extra fast (to save time)"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Support: no supportThe best orientation is chosen to lay flat on the base side"
+    },
+    {
+     "t": "li",
+     "html": "Brim: None"
+    },
+    {
+     "t": "li",
+     "html": "Brackets file: number of layers: 51, weight: 14 g, time: 69 min"
+    },
+    {
+     "t": "li",
+     "html": "Cards Holder file: number of layers: 237, weight: 34 g, time: 141 min"
+    },
+    {
+     "t": "li",
+     "html": ".gcode files were saved"
+    },
+    {
+     "t": "h",
+     "text": "Tool Chain"
+    },
+    {
+     "t": "p",
+     "html": "Prusa I3 MK2 printer to read the .gcode file &amp; print the 3D physical object"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO2 Laser Cutter to read .rld file then cut or engrave or speed cut the plywood sheet"
+    },
+    {
+     "t": "p",
+     "html": "Plywood sheet 3mm to fabricate the front face"
+    },
+    {
+     "t": "p",
+     "html": "PLA+ for the side arms"
+    },
+    {
+     "t": "p",
+     "html": "Screws and nuts for the assembly"
+    },
+    {
+     "t": "h",
+     "text": "Printing the 3D parts (cards holder & brackets)"
+    },
+    {
+     "t": "li",
+     "html": "The 3D printer was turned on and the SD card that contain my .gcode file was inserted into the machine"
+    },
+    {
+     "t": "li",
+     "html": "The printer was preheated to unload the old filament, then the new filament was loaded (the color of the new filament was checked to ensure successful loading)"
+    },
+    {
+     "t": "li",
+     "html": "The proper file was selected and run"
+    },
+    {
+     "t": "p",
+     "html": "for more details, click <a href=\"https://docs.google.com/document/d/1E_ev3od2XaTfEBzDrLfp2YHUPI6rpQXo55-ihuSESvM/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>!"
+    },
+    {
+     "t": "h",
+     "text": "Cutting the 2.5D parts"
+    },
+    {
+     "t": "li",
+     "html": "Firstly, the machine was turned on &amp; the .rld or .ai file was imported"
+    },
+    {
+     "t": "li",
+     "html": "The cut &amp; speed cut parameters were checked, then the file was downloaded to the machine"
+    },
+    {
+     "t": "li",
+     "html": "plywood sheet was inserted into the machine, the focus was checked using the focus block and the origin's position was adjusted by pressing the \"origin\" button"
+    },
+    {
+     "t": "li",
+     "html": "The proper file was selected, and the \"TrachFrame\" was run to check the used area, then we pressed \"run\". It spent 69 seconds."
+    },
+    {
+     "t": "p",
+     "html": "for more details, click <a href=\"https://docs.google.com/document/d/1Nl8ChpG7lo_7wjOKeReSWcG1JG3CaZiR7SuXWyCnZZQ/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>!"
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad: to build the virtual circuit"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE: to write &amp; upload the code to the Arduino board"
+    },
+    {
+     "t": "p",
+     "html": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "2 push buttons to play &amp; pause sound"
+    },
+    {
+     "t": "li",
+     "html": "potentiometer to control sound volume"
+    },
+    {
+     "t": "li",
+     "html": "RFID module to read the data held on the cards"
+    },
+    {
+     "t": "li",
+     "html": "On/off switch"
+    },
+    {
+     "t": "p",
+     "html": "Output components:"
+    },
+    {
+     "t": "li",
+     "html": "mp3 module &amp; sd card: to control the played sound clips"
+    },
+    {
+     "t": "li",
+     "html": "A speaker to output the sound"
+    },
+    {
+     "t": "li",
+     "html": "RFID module to write data into a card"
+    },
+    {
+     "t": "p",
+     "html": "Other Components:"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard, jumpers to connect the component"
+    },
+    {
+     "t": "li",
+     "html": "1kB resistor for wiring the mp3 module"
+    },
+    {
+     "t": "li",
+     "html": "RFID cards"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno: to read the input signals from the &amp; control output components"
+    },
+    {
+     "t": "li",
+     "html": "9V adapter &amp; power connector"
+    },
+    {
+     "t": "p",
+     "html": "Note: RFID system is supplemented by Input Output (I/O) Devices; it is capable of reading/writing data from/to an RFID card"
+    },
+    {
+     "t": "p",
+     "html": "It works by using RFID cards to play a specific audio clip from an SD card. the RFID module reads the programmed number on the card &amp; plays the corresponding sound clip."
+    },
+    {
+     "t": "p",
+     "html": "MP3 module player outputs the sound directly to the speaker"
+    },
+    {
+     "t": "p",
+     "html": "Also, it controls the sound volume with the potentiometer, or plays and pauses the sound with the push button"
+    },
+    {
+     "t": "p",
+     "html": "I chose an external power supply (9V adapter) with a DC power connector and an on/off switch to disconnect or connect the electricity to the Arduino board"
+    },
+    {
+     "t": "p",
+     "html": "9 volts because the voltages that can be applied to the Arduino UNO VIN pin is from 7 to 12V. The other components of the circuit don't need more than 5 volts, so power is supplied from the DC power connector to Arduino VIN pin then the other components feed from Arduino 5V pin"
+    },
+    {
+     "t": "p",
+     "html": "This <a href=\"https://docs.arduino.cc/learn/electronics/power-pins\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>discusses the powering options of Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "li",
+     "html": "Including the required libraries"
+    },
+    {
+     "t": "li",
+     "html": "Definition of all pins, variables &amp; instances"
+    },
+    {
+     "t": "li",
+     "html": "This part includes the setting of input pins, starting communication with the serial monitor &amp; mp3 module, and the orders that execute only one time such as playing a welcome audio message, setting the volume"
+    },
+    {
+     "t": "li",
+     "html": "This part controls the speaker's volume according the the mapped value of the input potentiometer"
+    },
+    {
+     "t": "li",
+     "html": "This part controls the function of paly/pause bush button"
+    },
+    {
+     "t": "li",
+     "html": "This part controls the function of shuffle button"
+    },
+    {
+     "t": "p",
+     "html": "it is not tested yet, so it is deactivated until the test is successful"
+    },
+    {
+     "t": "li",
+     "html": "This part reads the number on RFID card &amp; play the sound clip that has the same number on the SD card"
+    },
+    {
+     "t": "p",
+     "html": "Reference to DFPlayer_Mini (mini-mp3 module): <a href=\"https://docs.rs-online.com/58c2/A700000006944490.pdf\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://docs.rs-online.com/58c2/A700000006944490.pdf</a>"
+    },
+    {
+     "t": "p",
+     "html": "RFID: <a href=\"https://github.com/miguelbalboa/rfid\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://github.com/miguelbalboa/rfid</a>"
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "h",
+     "text": "Testing the mp3 module"
+    },
+    {
+     "t": "li",
+     "html": "I followed this <a href=\"https://www.instructables.com/Tutorial-of-MP3-TF-16P/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a> to test the mp3 module"
+    },
+    {
+     "t": "p",
+     "html": "firstly, I used the same wiring diagram without the 1k ohm resistor, but the sound wasn't clear, so I add it to the circuit."
+    },
+    {
+     "t": "p",
+     "html": "Also, when the test code was uploaded to the Arduino board, it did not work until the deactivation of \"while(true);\" line"
+    },
+    {
+     "t": "p",
+     "html": "Then, I added a potentiometer to the circuit to control the volume, and a push-button to play or pause the sound"
+    },
+    {
+     "t": "h",
+     "text": "Testing the RD-522 (RFID) module"
+    },
+    {
+     "t": "li",
+     "html": "I followed this <a href=\"https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a> to test the RFID module with the same wiring diagram (if there is any change in the pins, the module will not work)"
+    },
+    {
+     "t": "p",
+     "html": "Then, I used this <a href=\"https://drive.google.com/file/d/1fEG36gQ1SkEeEpBDH81X_Osr9RPduLPO/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Testing_RFID.ino</a> file to get the UID of each RFID card and add an ID label on each card (I got the test file from the previous tutorial)"
+    },
+    {
+     "t": "p",
+     "html": "Then, I used this <a href=\"https://drive.google.com/file/d/1YEufhabhdUy6O6YBPkSxpNJo64FdUEjP/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">CardProgrammer.ino</a> file to set a unique number for each RFID card, then I added a label on each card, so card number 1 will play sound clip number 1 and so on"
+    },
+    {
+     "t": "p",
+     "html": "Actually, I write/program #2 on the card labeled with #1, because the first audio clip was for the welcome message"
+    },
+    {
+     "t": "li",
+     "html": "The CardProgrammer code file was downloaded from this project: <a href=\"https://www.instructables.com/Juuke-a-RFID-Music-Player-for-Elderly-and-Kids/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Juuke-a-RFID-Music-Player-for-Elderly-and-Kids/</a>"
+    },
+    {
+     "t": "h",
+     "text": "Wiring the whole circuit"
+    },
+    {
+     "t": "p",
+     "html": "I connected the 5v pin &amp; one of the GND pins of Arduino to the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "I started with RFID wiring as follows according to this <a href=\"https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a>:"
+    },
+    {
+     "t": "li",
+     "html": "3.3v==&gt; Arduino 3.3v"
+    },
+    {
+     "t": "li",
+     "html": "RST: Arduino pin 9"
+    },
+    {
+     "t": "li",
+     "html": "GND: to common ground on the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "MISO: to Arduino pin 12"
+    },
+    {
+     "t": "li",
+     "html": "MOSI: to Arduino pin 11"
+    },
+    {
+     "t": "li",
+     "html": "SCK: to Arduino pin 13"
+    },
+    {
+     "t": "li",
+     "html": "SDA: to Arduino pin 10"
+    },
+    {
+     "t": "p",
+     "html": "Then, I added the mini mp3 module &amp; the speaker according to this <a href=\"https://www.instructables.com/Tutorial-of-MP3-TF-16P/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a> &amp; this <a href=\"https://cdn.shopify.com/s/files/1/0672/9409/files/DFPlayer_Mini_Manual.pdf?v=1641546684\" rel=\"nofollow ugc noopener\" target=\"_blank\">datasheet</a>:"
+    },
+    {
+     "t": "li",
+     "html": "VCC pin: to the positive drain on the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "RX pin: to breadboard pin that is connected to one leg of a 1K ohm resistor, then from the other leg of the resistor to Arduino pin 6"
+    },
+    {
+     "t": "li",
+     "html": "TX pin: to Arduino pin 5"
+    },
+    {
+     "t": "li",
+     "html": "SPK1 pin: to the speaker +ve pin"
+    },
+    {
+     "t": "li",
+     "html": "GND: to common ground on the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "SPK2 pin: to the speaker -ve pin"
+    },
+    {
+     "t": "p",
+     "html": "Then the potentiometer was added as follows:"
+    },
+    {
+     "t": "li",
+     "html": "Pin1: to the +ve drain on the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Pin2: to Arduino A5 pin"
+    },
+    {
+     "t": "li",
+     "html": "Pin3: to the ground drain on the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Then the push buttons were added as follows:"
+    },
+    {
+     "t": "li",
+     "html": "PlayPause button: one pin to the -ve drain on the breadboard &amp; the second pin to Arduino pin 8"
+    },
+    {
+     "t": "li",
+     "html": "Shuffle button: one pin to the -ve drain on the breadboard &amp; the second pin to Arduino pin 7"
+    },
+    {
+     "t": "p",
+     "html": "Then the power connector &amp; on/off switch were added as follows:"
+    },
+    {
+     "t": "li",
+     "html": "+ve pin of the power connector to Arduino Vin pin"
+    },
+    {
+     "t": "li",
+     "html": "-ve pin of the power connector to one of the switch legs"
+    },
+    {
+     "t": "li",
+     "html": "the second leg of the switch to the common ground on the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Note: Avometer was used to determine the +ve &amp; -ve pin of the power connector"
+    },
+    {
+     "t": "p",
+     "html": "Note: I used this <a href=\"https://soundoftext.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">website</a> to create the welcome audio message &amp; the audio of the numbers"
+    },
+    {
+     "t": "p",
+     "html": "the speaker is fixed to the front side using screws &amp; nuts"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino board is fixed to the base, on/off switch &amp; DC power connector to the back side"
+    },
+    {
+     "t": "p",
+     "html": "The buttons &amp; volume controller are fixed to the top side."
+    },
+    {
+     "t": "p",
+     "html": "All parts are held together using brackets, screws, and nuts"
+    },
+    {
+     "t": "p",
+     "html": "finally, the cardholder is added to the top side"
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "I would like to thank the sweetest Areej, she helped me a lot in exporting .dxf files from fusion sketches and she suggested me to convert the online design on the front side from .cdr to .dxf format, so that I can use it in LaserWork software"
+    },
+    {
+     "t": "p",
+     "html": "And of course, our amazing instructors Esraa, Nada and Abdelrahman helped me a lot (Thank you 🙏)"
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "It was a challenging project!"
+    },
+    {
+     "t": "p",
+     "html": "1- when I tested the mp3 module using the test code in this <a href=\"https://www.instructables.com/Tutorial-of-MP3-TF-16P/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a>, it didn't work, and the problem was solved by disabling the \"when(true);\" line"
+    },
+    {
+     "t": "p",
+     "html": "2- when I wired the RFID module using different pins than that was mentioned in the testing tutorial (while preserving their type as analog or digital), it did not work, and I noticed that all the tutorials that I browsed used the same Arduino pins to wire this module, I did not understand the reason, but I adhered to the same pins."
+    },
+    {
+     "t": "p",
+     "html": "However, during the assembly of the whole box, the leg of the jumper wire that connected to Arduino pin 11 was broken inside the Arduino pin No. 11, so I changed the wire and tried to remove the leg from the Arduino pin with a forceps, but it did not come out, then I tried to replace pin11 with any other pin on Arduino, but it did not work at all, so I decided to search for the reason and found that RFID model works through SPI communication, which requires Master Out Slave In (MOSI) connection and Arduino has only one pin for MOSI which is pin No. 11 (for more details check these links: <a href=\"https://www.circuitbasics.com/how-to-set-up-spi-communication-for-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.circuitbasics.com/how-to-set-up-spi-communication-for-arduino/</a> , <a href=\"https://docs.arduino.cc/retired/boards/arduino-uno-rev3-with-long-pins#memory\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://docs.arduino.cc/retired/boards/arduino-uno-rev3-with-long-pins#memory</a>)"
+    },
+    {
+     "t": "p",
+     "html": "Solution: I de-assemble the box and take the Arduino board out &amp; tried several tools to get rid of the leg from pin 11. the one that worked for me was the metal veil pin"
+    },
+    {
+     "t": "p",
+     "html": "3- When a push button is pressed, it is activated several times, causing uncontrolled behavior, so a delay is added to the code, which prevents several activations of a single click. (I discovered this problem using the serial monitor)"
+    },
+    {
+     "t": "p",
+     "html": "4- The most challenging thing is that during the assembly, I accidentally reversed the polarity of the electrical power connector (-ve pin to the Arduino VIN) which caused the 5-volt regulator of the Arduino board to burn (this is what I discovered later, as the VIN pin is directly connected to the voltage regulator &amp; it does not have reverse polarity protection, for more details kindly check these links: <a href=\"https://docs.arduino.cc/learn/electronics/power-pins\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://docs.arduino.cc/learn/electronics/power-pins</a>, <a href=\"https://forum.arduino.cc/t/i-reversed-gnd-and-vin/234305/2\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://forum.arduino.cc/t/i-reversed-gnd-and-vin/234305/2</a>)"
+    },
+    {
+     "t": "p",
+     "html": "As a result, the device was working properly through the USB connector, but it didn't work using the 9-volt adapter as an external power source (the Arduino board itself was working, but there was a noise sound from the speaker and the mp3 module did not work, as it did not light up)"
+    },
+    {
+     "t": "p",
+     "html": "I tried to use the 5-volt adaptor instead, but it did not turn on the circuit. After many trials to fix the problem, I found a solution on the Internet to solder a new 5-volt regulator in place of the faulty regulator (for more details check these links: <a href=\"https://www.instructables.com/Fix-an-Arduino-That-Only-Works-Via-USB-blown-Regul/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Fix-an-Arduino-That-Only-Works-Via-USB-blown-Regul/</a>, <a href=\"https://hassanulmakers.wordpress.com/2015/02/14/tutorial-replacing-the-voltage-regulator-on-the-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://hassanulmakers.wordpress.com/2015/02/14/tutorial-replacing-the-voltage-regulator-on-the-arduino/</a> )"
+    },
+    {
+     "t": "p",
+     "html": "Since I do not have a solder or soldering skills, I came up with an idea to use the 5v regulator (that we have in the kit) exactly as we used it at the end of week 8 session, I followed the same wiring diagram:"
+    },
+    {
+     "t": "p",
+     "html": "+ve pin of the power connector: to the regulator input pin"
+    },
+    {
+     "t": "p",
+     "html": "a jumper from the regulator input pin: to Arduino VIN"
+    },
+    {
+     "t": "p",
+     "html": "a jumper from the regulator GND pin: to the common ground drain on the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "a jumper from the regulator output pin: to the positive drain of the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Finally, it worked successfully with the 9v adaptor Alhmadullah"
+    },
+    {
+     "t": "p",
+     "html": "Also, I faced many challenges in wiring, and I solved them by visual tracking and using the Avometer"
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "li",
+     "html": "Creating a simple GUI to write a number on the new RFID cards instead of using the serial monitor"
+    },
+    {
+     "t": "li",
+     "html": "Adding more features, like activating the shuffle button to play a random sound clip except for the welcome audio clip"
+    },
+    {
+     "t": "li",
+     "html": "Adding side B option to play cards on both sides"
+    },
+    {
+     "t": "li",
+     "html": "Printing 3D or 2.5 characters or models &amp; attaching RFID stickers on them, so they will talk after placing them on the play area"
+    },
+    {
+     "t": "li",
+     "html": "Adding LED to indicate that the device is on or off, and if side A or side B is activated"
+    },
+    {
+     "t": "li",
+     "html": "To be portable, by powering it with a battery instead of the adaptor"
+    },
+    {
+     "t": "li",
+     "html": "Adding extra part to hold the mp3 module"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Click <a href=\"https://drive.google.com/drive/folders/1HvwvRAQJ7cBwwIAtbDsGau-aO5r-9vs3?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a> to find all files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at lobna.ibrahim.mahmoud@gmail.com"
+    }
+   ]
+  }
+ ]
+}

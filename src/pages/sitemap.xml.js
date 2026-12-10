@@ -7,6 +7,7 @@
 import { execFileSync } from 'node:child_process';
 import { listedPrograms as programs, news, posts, cases } from '../lib/content.js'; // unlisted programs stay out
 import { seo } from '../lib/seo.js';
+import { journals } from '../lib/journals.js';
 
 // Top-level pages: every non-dynamic src/pages/**/index.astro (English routes; Arabic twins under /ar/)
 const STATIC = Object.keys(import.meta.glob('./**/index.astro'))
@@ -85,6 +86,8 @@ export function GET({ site }) {
     urls.push(...pair(`/blog/${p.slug}/`, postDate(p), twin ? postDate(twin) : '', !!twin));
   }
   for (const a of arPosts.filter((a) => !enPosts.some((e) => e.slug === a.slug))) urls.push(entry(ar(`/blog/${a.slug}/`), [], postDate(a)));
+  // Maker Journals: every journal page except the very short ones (noindex)
+  for (const j of journals.filter((x) => !x.thin)) urls.push(...pair(`/blog/journals/${j.slug}/`, ''));
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls.join('')}</urlset>`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml' } });

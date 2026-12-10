@@ -1,0 +1,861 @@
+{
+ "slug": "shorouk-radwan-smart-hydroponics",
+ "name": "Shorouk Radwan",
+ "project": "Smart Hydroponics",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Garden & Plants",
+ "type": "Greenhouse & Hydroponics",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-shoroukradwan",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/home"
+  },
+  {
+   "title": "Week #0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-0-journal"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/shorouk-radwan-smart-hydroponics/cover.jpg",
+  "w": 680,
+  "h": 510
+ },
+ "videos": [
+  {
+   "yt": "71-nQTSJ17Q"
+  }
+ ],
+ "words": 1045,
+ "thin": false,
+ "excerpt": "Because of my great interest in the field of agriculture and my love for plants, I had a passion for self-watering plant pots and smart hydroponics, so that was my choice for the project.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Because of my great interest in the field of agriculture and my love for plants, I had a passion for self-watering plant pots and smart hydroponics, so that was my choice for the project."
+    },
+    {
+     "t": "p",
+     "html": "This video helped me a lot with inspiration!"
+    },
+    {
+     "t": "video",
+     "yt": "71-nQTSJ17Q"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "SOFTWARE"
+    },
+    {
+     "t": "p",
+     "html": "Machine"
+    },
+    {
+     "t": "p",
+     "html": "I created the pot's design in Fusion 360,"
+    },
+    {
+     "t": "p",
+     "html": "And the laser cutting parts I exported to a DXF file to Laser CAD to set the cutting parameters,"
+    },
+    {
+     "t": "p",
+     "html": "The printing parts I exported them to Cura as an STL file to set the values."
+    },
+    {
+     "t": "p",
+     "html": "The Design"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/01.webp",
+     "w": 716,
+     "h": 403
+    },
+    {
+     "t": "p",
+     "html": "First I drew one side with 2 tabs on the sides for the X slot and at the bottom I drew a T Slot and 2 taps to jointed with the base and extrude them with 0.3 mm."
+    },
+    {
+     "t": "p",
+     "html": "Then I create a mirror to the other side."
+    },
+    {
+     "t": "p",
+     "html": "Now it is the turn of the other side of the box."
+    },
+    {
+     "t": "p",
+     "html": "Then create a mirror again."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I use joint to close the box ."
+    },
+    {
+     "t": "p",
+     "html": "Final result"
+    },
+    {
+     "t": "p",
+     "html": "I drew the side of a big box and fully definded it ."
+    },
+    {
+     "t": "p",
+     "html": "with a T slot to joint with the base and X slot to joint to the 2 side."
+    },
+    {
+     "t": "p",
+     "html": "Created Extrude 0.3mm."
+    },
+    {
+     "t": "p",
+     "html": "Created a mirror to make the opposite side ."
+    },
+    {
+     "t": "p",
+     "html": "Drew the other side"
+    },
+    {
+     "t": "p",
+     "html": "Extrude it."
+    },
+    {
+     "t": "p",
+     "html": "Designed the opposite face and created a Project to make extrude cut to open holes for Arduino."
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "Doing the same thing with LCD"
+    },
+    {
+     "t": "p",
+     "html": "Making joint"
+    },
+    {
+     "t": "p",
+     "html": "Creating holes in the base for the arduino."
+    },
+    {
+     "t": "p",
+     "html": "Creating holes for Tslot"
+    },
+    {
+     "t": "p",
+     "html": "Using Project and doing the same thing with the big box holes."
+    },
+    {
+     "t": "p",
+     "html": "Creating the top design with circles to put the LEDS and fully defined it"
+    },
+    {
+     "t": "p",
+     "html": "Extrude it"
+    },
+    {
+     "t": "p",
+     "html": "Designing the second part which jointed with, making the project. and defined it"
+    },
+    {
+     "t": "p",
+     "html": "Extrude"
+    },
+    {
+     "t": "p",
+     "html": "And jointing"
+    },
+    {
+     "t": "p",
+     "html": "Final design !!"
+    },
+    {
+     "t": "p",
+     "html": "After adding appearance and inserting parts"
+    },
+    {
+     "t": "li",
+     "html": "I prepared the DXF file after finishing the design"
+    },
+    {
+     "t": "li",
+     "html": "uploaded it to the lasered"
+    },
+    {
+     "t": "li",
+     "html": "set the parameter for cutting"
+    },
+    {
+     "t": "li",
+     "html": "starting assembly."
+    },
+    {
+     "t": "p",
+     "html": "Jointing the x slot in the 2 boxes"
+    },
+    {
+     "t": "p",
+     "html": "Adding the screws and nuts in T Slot ."
+    },
+    {
+     "t": "p",
+     "html": "Adding component to them places"
+    },
+    {
+     "t": "p",
+     "html": "Adding the LCD and the Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Adding the water tank to the water tank box"
+    },
+    {
+     "t": "p",
+     "html": "Adding soil and sensors"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "ACTION COMPONENT"
+    },
+    {
+     "t": "p",
+     "html": "INPUT COMPONENT"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/02.webp",
+     "w": 800,
+     "h": 505
+    },
+    {
+     "t": "p",
+     "html": "The electronics circuit on Thinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Starting the circuit simulation after adding the code"
+    },
+    {
+     "t": "p",
+     "html": "The project power source is an adaptor 5 v due to the voltage of the component, the plant is stable there is no need to carry it out cause it is an indoor plant."
+    },
+    {
+     "t": "p",
+     "html": "And a 5V adaptor connecting to the relay with the water pump."
+    },
+    {
+     "t": "p",
+     "html": "SOFTWARE"
+    },
+    {
+     "t": "p",
+     "html": "ELECTRONICS"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "#include&lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "LiquidCrystal_I2C lcd(0x27 ,16, 2);"
+    },
+    {
+     "t": "p",
+     "html": "int RPin = 6;"
+    },
+    {
+     "t": "p",
+     "html": "int GPin = 7;"
+    },
+    {
+     "t": "p",
+     "html": "int BPin= 8;"
+    },
+    {
+     "t": "p",
+     "html": "int BuzzPin =2;"
+    },
+    {
+     "t": "p",
+     "html": "int PumpPin =4;"
+    },
+    {
+     "t": "p",
+     "html": "int WaterPin =A0;"
+    },
+    {
+     "t": "p",
+     "html": "int MoisturePin= A1;"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "lcd.init();"
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "// set up the LCD's number of columns and rows:"
+    },
+    {
+     "t": "p",
+     "html": "lcd.begin(16, 2);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Water:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(11, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"%\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Moisture:\");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(13, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"%\");"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(GPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(BPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(RPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode (BuzzPin,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(PumpPin,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(WaterPin,INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(MoisturePin,INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop()"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue1 = analogRead(WaterPin);"
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue2 = analogRead(MoisturePin);"
+    },
+    {
+     "t": "p",
+     "html": "// uint8_t outputValue = map(sensorValue, 540, 800, 0, 255);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(7, 0);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(((sensorValue1 - 300) / 300 ) * 100);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println((sensorValue2));"
+    },
+    {
+     "t": "p",
+     "html": "if(sensorValue1-250 &lt; 250){"
+    },
+    {
+     "t": "p",
+     "html": "WaterDecreased();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else{"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BPin, HIGH); // generate PWM signal"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if(sensorValue2 &gt;500){"
+    },
+    {
+     "t": "p",
+     "html": "MoistureDecreased();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if (sensorValue2&lt;500 &amp;&amp; sensorValue1-250 &gt; 250 ){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RPin, HIGH); // generate PWM signal"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Moisture: \");"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(13, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"% \");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void WaterDecreased(){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RPin, HIGH); // generate PWM signal"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BPin, LOW); // generate PWM signal"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BuzzPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BuzzPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BuzzPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BuzzPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void MoistureDecreased(){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(PumpPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(PumpPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(BPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(GPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 1);"
+    },
+    {
+     "t": "p",
+     "html": "lcd.print( \"SOIL NEEDS WATER!!\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "First I write the code of each part of the circuit: the water level and moisture sensor, RGB LEDS, buzzer, and the pump."
+    },
+    {
+     "t": "p",
+     "html": "What does the code actually mean?"
+    },
+    {
+     "t": "p",
+     "html": "The code says that :"
+    },
+    {
+     "t": "li",
+     "html": "when the water level sensor senses that the quantity of water is less than 250, the LEDS turns on red and the buzzer is on."
+    },
+    {
+     "t": "p",
+     "html": "Else of that the RGB LEDS gets purple."
+    },
+    {
+     "t": "li",
+     "html": "when the moisture sensor writes that the sensor value is&gt; 500, the LEDS gets red and the water pump is delayed 50 and off."
+    },
+    {
+     "t": "p",
+     "html": "Else of that the LEDS is the normal case."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, adding the RGB LEDS to bread board ."
+    },
+    {
+     "t": "p",
+     "html": "Adding 3 resistors to each terminal of LED and connecting terminal 2 to the ground."
+    },
+    {
+     "t": "p",
+     "html": "Connected the 3terminals with resistors to pins 6,7,8 in Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Adding the ground and the VCC from the adaptor to the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "Adding buzzer to the circuit one to pin 2 and the other to the ground."
+    },
+    {
+     "t": "p",
+     "html": "Connected the LCS Screen I2c with an Arduino UNO, connected :"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "VCC"
+    },
+    {
+     "t": "li",
+     "html": "SDA"
+    },
+    {
+     "t": "li",
+     "html": "SCL"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/03.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Level Sensor with an Arduino UNO connected :"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "VCC"
+    },
+    {
+     "t": "li",
+     "html": "Signal (pin A0)"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Moisture Sensor with an Arduino UNO connected :"
+    },
+    {
+     "t": "li",
+     "html": "VCC"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "terminal A0 to Analog pin A1"
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Pump with an Arduino UNO connected :"
+    },
+    {
+     "t": "li",
+     "html": "The red wire from the Adaptor to the CM in Relay"
+    },
+    {
+     "t": "li",
+     "html": "The ground from a motor to the ground from the adaptor"
+    },
+    {
+     "t": "li",
+     "html": "The NO from relay to the positive of a motor"
+    },
+    {
+     "t": "li",
+     "html": "The ground from relay to ground in Arduino"
+    },
+    {
+     "t": "li",
+     "html": "VCC to 5V in Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Signal to pin 4 in Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Final results !!"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/04.webp",
+     "w": 800,
+     "h": 1028
+    },
+    {
+     "t": "p",
+     "html": "Testing the results!"
+    },
+    {
+     "t": "p",
+     "html": "Adding the circuit to the design"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I helped my peers design and make cardboard and they helped me to understand the code and write it."
+    },
+    {
+     "t": "p",
+     "html": "When I asked for feedback about the project all of it was positive feedback"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The problem that faced me was that the one part X Slot broke after fabrication and I had to redesign it with x slots more thickness to become stronger."
+    },
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/05.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Using UV light which simulates the sunlight instead of using normal RGB gives the plant the quantity of light they need to make them easily grow."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Cura (STL)"
+    },
+    {
+     "t": "p",
+     "html": "DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Thinkercad"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [shoroukradwan03@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

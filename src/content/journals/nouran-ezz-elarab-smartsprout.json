@@ -1,0 +1,491 @@
+{
+ "slug": "nouran-ezz-elarab-smartsprout",
+ "name": "Nouran Ezz-Elarab",
+ "project": "SmartSprout",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Garden & Plants",
+ "type": "Smart Planter",
+ "tech": "Sustainable Design",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab",
+ "pages": [
+  {
+   "title": "Nouran Ezz El-arab",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/home"
+  },
+  {
+   "title": "Week #1",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-1"
+  },
+  {
+   "title": "Week #2",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-2"
+  },
+  {
+   "title": "Week #3",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-3"
+  },
+  {
+   "title": "Week #5",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-5"
+  },
+  {
+   "title": "Week #6",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-6"
+  },
+  {
+   "title": "Week #7",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-7"
+  },
+  {
+   "title": "Week #8",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-nouranezz-elarab/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nouran-ezz-elarab-smartsprout/cover.jpg",
+  "w": 768,
+  "h": 1024
+ },
+ "videos": [],
+ "words": 2271,
+ "thin": false,
+ "excerpt": "I have a deep affection for pottery art. My passion lies in working with clay to create aesthetically pleasing objects. Consequently, I noticed the importance of consistent watering for the plants in…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. A Love for Pottery Art:"
+    },
+    {
+     "t": "p",
+     "html": "I have a deep affection for pottery art. My passion lies in working with clay to create aesthetically pleasing objects. Consequently, I noticed the importance of consistent watering for the plants in my pottery. This realization led me to develop a self-watering system, enhancing the artistic design of my ceramics while ensuring the health of the plants."
+    },
+    {
+     "t": "p",
+     "html": "2. A Passion for Nature and Gardening:"
+    },
+    {
+     "t": "p",
+     "html": "I've always been captivated by the natural beauty of plant life, which brings about a sense of tranquility and a connection to the natural world. I aspire to share this sense of joy with others. My self-watering pots are designed to simplify plant care for everyone, encouraging more people to cultivate their own plants and appreciate their beauty. It all boils down to sharing a passion for nature and gardening.\nThe idea of the project is to make plating pots with a self-watering mechanism. What is needed is to fill the water section, and to turn on your on/off switch so if the water decreases in the soil the moisture sensor will send signals to the Arduino to order the water pump to irrigate the plant."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "DESIGNING"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nouran-ezz-elarab-smartsprout/01.webp",
+     "w": 512,
+     "h": 407
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 is a 3D-based modeling software, capable of modeling, simulation, and documentation."
+    },
+    {
+     "t": "p",
+     "html": "LASER CATTING"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "RDWorks is a software used for controlling lasers for cutting and engraving."
+    },
+    {
+     "t": "p",
+     "html": "Machine"
+    },
+    {
+     "t": "p",
+     "html": "Moron Laser Cutter."
+    },
+    {
+     "t": "p",
+     "html": "Materials"
+    },
+    {
+     "t": "h",
+     "text": "3 mm Ply Wood Sheets."
+    },
+    {
+     "t": "p",
+     "html": "SOFTWARE"
+    },
+    {
+     "t": "p",
+     "html": "Illustrator is a graphic design application. Graphic designers use Illustrator to create vector graphics."
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad is a free, browser-based design program for teaching and learning 3D modeling, electronic circuitry, and basic coding."
+    },
+    {
+     "t": "p",
+     "html": "Arduino Software makes it easy to write code and upload it to the board."
+    },
+    {
+     "t": "p",
+     "html": "At first, I arranged the components within the box to make sure there was enough space for the Arduino, breadboards, relay, and switch."
+    },
+    {
+     "t": "p",
+     "html": "I started with the box's front face, where the LCD is located, and I took the LCD's dimensions after installing it using a projection tool."
+    },
+    {
+     "t": "p",
+     "html": "Then I copied the front face and pasted it as a new component in the main component, deleted the frame of the LCD, and determined the place of the pump hole and sensor hole, then I took the Arduino's open dimensions after installing it using a projection tool."
+    },
+    {
+     "t": "p",
+     "html": "Then I go to the third side which has the screw terminal block hole and by projection tool, I took the dimensions of the tabs of the shelf."
+    },
+    {
+     "t": "p",
+     "html": "and finally, on the last side which has the screw hole of the RGB LED the tabs of the shelf and by projection tool, I took their dimensions."
+    },
+    {
+     "t": "p",
+     "html": "As soon as I had all four box sides, I joined them to get the exact dimensions for the T-slot tabs on each side and made a new hole for the water level sensor."
+    },
+    {
+     "t": "p",
+     "html": "Then I copied the base and pasted it as a new component in the main component, and opened a mall rectangle for the on/off switch."
+    },
+    {
+     "t": "p",
+     "html": "The relay shelf was the last part and I established it on the right and the left sides by tabs."
+    },
+    {
+     "t": "p",
+     "html": "Then I joined all the sides together and mounted the components."
+    },
+    {
+     "t": "p",
+     "html": "For laser cutting,\nI imported the dxf file into the laserwork software, organized the cutting order, and reviewed all the design settings, including size, power, and speed."
+    },
+    {
+     "t": "p",
+     "html": "Set up the laser cutter device:"
+    },
+    {
+     "t": "p",
+     "html": "-I turned it on the air extractor, and made sure there was enough airflow."
+    },
+    {
+     "t": "p",
+     "html": "-I choose my origin point, or the location where the nozzle will start, and placed the plywood sheet on the laser cutter bed."
+    },
+    {
+     "t": "p",
+     "html": ". I kept an eye on the laser cutter to ensure proper operation throughout the cutting process."
+    },
+    {
+     "t": "p",
+     "html": "In the end, I finished using the device, picked it up, and switched it off."
+    },
+    {
+     "t": "p",
+     "html": "Black color for cut\npower: 55\nspeed: 30"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nouran-ezz-elarab-smartsprout/02.webp",
+     "w": 800,
+     "h": 575
+    },
+    {
+     "t": "p",
+     "html": "After cutting the design using the laser cutter, I started making sure of the dimensions of the sides, tabs, nails, and components holes"
+    },
+    {
+     "t": "p",
+     "html": "Then I started by mounting the components inside the box making sure that every component fits in its place."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/nouran-ezz-elarab-smartsprout/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "An AC adapter is an external power supply that converts alternating current (AC) from a wall outlet to a direct current (DC) needed by an electronic device."
+    },
+    {
+     "t": "p",
+     "html": "Screw terminal blocks secure the wire against the conductor in the terminal block by tightening a screw which closes the clamp."
+    },
+    {
+     "t": "p",
+     "html": "A breadboard is used for building temporary circuits."
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires are electrical wires with connector pins at each end. They are used to connect two points in a circuit without soldering."
+    },
+    {
+     "t": "p",
+     "html": "An on-off switch when its function is to open or close an electrical circuit in a stable manner."
+    },
+    {
+     "t": "p",
+     "html": "A resistor is an electrical component that limits or regulates the flow of electrical current in an electronic circuit."
+    },
+    {
+     "t": "p",
+     "html": "Arduino is a tiny programmable computer that helps you create and control electronic projects."
+    },
+    {
+     "t": "p",
+     "html": "LCD is a flat-panel display or other electronically modulated optical device that uses the light-modulating properties of liquid crystals combined with polarizers."
+    },
+    {
+     "t": "p",
+     "html": "RGB LEDs is sensing, representation, and displaying images in the electronic system."
+    },
+    {
+     "t": "p",
+     "html": "A voltage regulator is a component of the power supply unit that ensures a steady constant voltage supply through all operational conditions"
+    },
+    {
+     "t": "p",
+     "html": "Soil moisture sensors measure or estimate the amount of water in the soil."
+    },
+    {
+     "t": "p",
+     "html": "Water level sensor its a device that measures the liquid level in a fixed container that is too high or too low."
+    },
+    {
+     "t": "p",
+     "html": "A water pump function is to transfer water between two points."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the power source :\nAt first, I connected the positive terminal of the 9V adapter to the input pin and the negative terminal to the ground, it will produce 5V as an output through the output pin."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the LCD Display:\nI connected the VCC pin to the 5v and GND pin to the ground rail.\nConnect the SDA pin to A4 and the SCL pin to A5 of the Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the RGB LED:"
+    },
+    {
+     "t": "p",
+     "html": "I connected the RGB LED's common cathode (the longest leg) to the ground rail and the RGB LED's with the resistors (220 ohm) red 7, green 6, and blue 5 anode pins to pins on the Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Level Sensor:"
+    },
+    {
+     "t": "p",
+     "html": "I connected the VCC and GND pins of the water level sensor to the 5V Arduino board and the ground rail and connected the signal pin of the sensor to the digital input pins on Arduino (A2 pin)."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Moisture Sensor:"
+    },
+    {
+     "t": "p",
+     "html": "Connected the VCC and GND pins of the moisture sensor to the 5V Arduino board and ground rail then connected the signal pin of the sensor to the digital input pin on Arduino (A1 pin)."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Moisture Sensor:"
+    },
+    {
+     "t": "p",
+     "html": "I connected the VCC and GND pins of the moisture sensor to the 5V Arduino board and ground rail and connected the signal pin of the sensor to the digital input pin on Arduino (A1 pin)."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Pump and the Relay:\nI connected the 9V to the relay through VIN pin,\nthe GND to the ground rail,\nand the IN pin to a digital output pin on Arduino,"
+    },
+    {
+     "t": "p",
+     "html": "and the NO pin of the relay to the ground rail connect COM pin to the water pump negative wire and connect the positive wire of the pump to the 5V (regulator output) rail."
+    },
+    {
+     "t": "p",
+     "html": "Connected the power source :\nAt first, I connected the positive terminal of the 9V adapter to the input pin using YELLOW jumper wire and the negative terminal to the ground using BLACK jumper wire it will produce 5V as an output through the output pin and I used ORANGE jumper wire for it."
+    },
+    {
+     "t": "p",
+     "html": "I split up the breadboard into 3 power rails and 2 ground rails\n1st Power rail comes out from 5V Arduino by RED jumper wire.\n2nd Power rail comes out from the 5V voltage regulator by ORANGE jumper wire.\n3rd Power rail comes out from the 9V voltage regulator by YELLOW jumper wire.\n2 ground rails from Arduino by BlaCK jumper wire."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the LCD Display:\nI connect the VCC pin to the 5v (regulator output), GND pin to the ground rail, the SDA pin to A4, and the SCL pin to A5 of the Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the RGB LED:"
+    },
+    {
+     "t": "p",
+     "html": "I connected the RGB LED's common cathode (the longest leg) to the ground rail by BLACK jumper wire and the RGB LED's red, green, and blue anode pins to separate digital output pins on the Arduino board.\nbut before connecting it Abdelrahman El Oraby helped me in welding the resistors (220 ohm)between LED legs and the jumper wires."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Level Sensor:\nConnect the VCC and GND pins of the water level sensor to the 5V Arduino board and ground rail."
+    },
+    {
+     "t": "p",
+     "html": "Connect the signal pin of the sensor to the digital input pin on Arduino (A2 pin) using GREEN jumper wire."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Moisture Sensor:"
+    },
+    {
+     "t": "p",
+     "html": "Connect the VCC and GND pins of the moisture sensor to the 5V Arduino board and ground rail."
+    },
+    {
+     "t": "p",
+     "html": "Connect the signal pin of the sensor to the digital input pin on Arduino (A1 pin) using BROWN jumper wire."
+    },
+    {
+     "t": "p",
+     "html": "Connecting the Water Pump and Relay:\nConnected the 9V to the relay through VIN pin,\nthe GND to the ground rail,\nand the IN pin to a digital output pin on Arduino."
+    },
+    {
+     "t": "p",
+     "html": "then connect the NO pin of the relay to the ground rail connect COM pin to the water pump negative wire and connect the positive wire of the pump to the 5V (regulator output) rail."
+    },
+    {
+     "t": "p",
+     "html": "My power source is a 9V DC adaptor.\nI use it with two voltage regulators that have an output of 5V.\nto avoid the voltage drop that happens when multiple components are connected to the Arduino's 5V pin, the total current drawn by those components can cause a voltage drop across the internal resistance of the Arduino's power supply circuitry. This can result in a lower voltage than the expected 5V, which may affect the proper functioning of the components."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This code applies to a system that regulates a pump based on soil moisture and water level measurements. It makes use of a variety of parts, including an RGB LED, a liquid crystal display, and a soil moisture sensor."
+    },
+    {
+     "t": "p",
+     "html": "First I defined the pins of each component in the code\nthe moisture sensor A1\nthe water pump 8\nthe LCD library &lt;LiquidCrystal_I2C.h&gt;\nthe water level sensor A2\nand the RGB LED (Red --&gt;7 / Green --&gt;6 / Blue --&gt;5)\nThe void setup:\nI defined every component as an input/output and added Serial.begin(9600) to check the sensor reads."
+    },
+    {
+     "t": "p",
+     "html": "The void loop:\nThe received data will be read through Serial.read() and stored in the incoming data variable.\nThe received data will appear on the serial monitor using Serial.println (incoming data).\nthen the first condition:\nif the water moisture sensor reads &lt; 50% the water pump will read HIGH\nand if it reads &gt; 50% the water pump will read LOW."
+    },
+    {
+     "t": "p",
+     "html": "then the water lever sensor well be connected with the LCD so\nif it read &lt;=100 the serial monitor will print \"Empty\"\nand the RGB LED will illuminates WHITE.\nif it read &gt;100 and &lt;250 the serial monitor will print \"Low\"\nand the RGB LED will illuminates RED.\nif it read &gt; 250 the serial monitor will print \"High\"\nand the RGB LED will illuminates BLUE."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To make it easier to test my components, I first divided them into two groups: the moisture sensor and the water pump, and the water level sensor and the LCD."
+    },
+    {
+     "t": "p",
+     "html": "Once they had a good working connection, I connected them."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nouran-ezz-elarab-smartsprout/04.webp",
+     "w": 655,
+     "h": 1024
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1-)\nThere was a high risk of splinters or other damage to the wood and the design because I only left 1 mm as an outer frame for the sides and T-slots throughout the design phase."
+    },
+    {
+     "t": "p",
+     "html": "This is what occurred to the upper and lower pieces because they split."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nouran-ezz-elarab-smartsprout/05.webp",
+     "w": 800,
+     "h": 1097
+    },
+    {
+     "t": "p",
+     "html": "2-)\nThe second issue is although using the tested code of water pump and moisture sensor, the water pump did not function again after being tested, therefore I built a new circuit with DC fan to test whether it is working or not, and they didn't work so I communicated with my instructor Menna El badry and group a3 a4 instructor Esraa Ragheh and tested another 2 pumps, but they didn't work too,\nand at the end the coordinator Abdelrahman Oraby gives my another one and we tested it directly to 5v adaptor then we tested it with the code that works with the DC fan and the end we tested with the final code of the project, and it worked well.\nafter searching for the reasons that will lead to burring this pumps, I found that if its electrical pump it may burn due to electric surge, overheating (pump overheats when it works on dry) partials hooking the impeller, low quality of materials used in manufacturing of the pump in addition for some other unpredictable reasons."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I will add temperature and humidity sensors for showing temperature and humidity on the LCD screen.\nHumidity Sensors (Hygrometers) it's function is to measure relative humidity (RH) in the air.\nThermistor is a semiconductor device with resistance that changes significantly with temperature. Its known for their sensitivity and are often used in applications where high accuracy is required."
+    },
+    {
+     "t": "p",
+     "html": "I'll finish the last piece of my pot, colour it, and fire it in a kiln to make it strong before glazing it to add colour and protection."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Fusion file"
+    },
+    {
+     "t": "p",
+     "html": "DXF"
+    },
+    {
+     "t": "p",
+     "html": "Arduino file"
+    },
+    {
+     "t": "p",
+     "html": "GET IN TOUCH AT\nNouran.s.ezzelarab@gmail.com"
+    },
+    {
+     "t": "p",
+     "html": "Behance"
+    }
+   ]
+  }
+ ]
+}

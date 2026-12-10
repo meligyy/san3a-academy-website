@@ -1,0 +1,884 @@
+{
+ "slug": "esraa-darsha-smart-desk-lamp",
+ "name": "Esraa Darsha",
+ "project": "Smart Desk Lamp",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Lighting & Decor",
+ "type": "Lamp & Light",
+ "tech": "Light Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-esraadarsha/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-esraadarsha",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/home"
+  },
+  {
+   "title": "Week 0",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-0"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/esraa-darsha-smart-desk-lamp/cover.jpg",
+  "w": 1000,
+  "h": 1393
+ },
+ "videos": [],
+ "words": 2147,
+ "thin": false,
+ "excerpt": "My project idea revolves around creating a smart desk lamp unit that can sense the ambient light and adjust its brightness accordingly.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project idea revolves around creating a smart desk lamp unit that can sense the ambient light and adjust its brightness accordingly."
+    },
+    {
+     "t": "p",
+     "html": "This way, we can efficiently manage electricity consumption when it's not needed. Additionally, I have a strong passion for designing various lighting units and their smart features because lighting plays a pivotal role in enhancing the ambiance of any space."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Design"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "I used Fusion 360 to design a lighting unit consisting of two parts: an upper butterfly-shaped section for the lighting and a closed lower section containing all the components and electronics used in this device."
+    },
+    {
+     "t": "p",
+     "html": "Website"
+    },
+    {
+     "t": "p",
+     "html": "I used GrabCAD to download the electronic components that I will assemble in the lighting unit."
+    },
+    {
+     "t": "p",
+     "html": "steps"
+    },
+    {
+     "t": "p",
+     "html": "1."
+    },
+    {
+     "t": "p",
+     "html": "I began working on the upper part by creating a sketch consisting of butterfly-shaped arcs using the Arc and Line tools. I utilized the Fillet feature to make the shape smoother and more symmetrical."
+    },
+    {
+     "t": "p",
+     "html": "I also drew a centerline to mirror the shape and make it symmetrical. Then, I defined all the dimensions of the shape to make it fully defined."
+    },
+    {
+     "t": "p",
+     "html": "2."
+    },
+    {
+     "t": "p",
+     "html": "I extruded it by 2 cm because I calculated the dimensions of the LED strip, which has a width of 1 cm."
+    },
+    {
+     "t": "p",
+     "html": "3."
+    },
+    {
+     "t": "p",
+     "html": "I selected the sketch and created a sweep to hollow out the space for the LED in the middle of the thickness from the inside."
+    },
+    {
+     "t": "p",
+     "html": "4."
+    },
+    {
+     "t": "p",
+     "html": "I drew a circle sketch in the middle of the shape from the top, and then I extruded it to create the entry point for the thread that connects to the magnet."
+    },
+    {
+     "t": "p",
+     "html": "5."
+    },
+    {
+     "t": "p",
+     "html": "I sketched two circles, each with a diameter of 3.3 millimeters, in the openings of the butterfly. Then, I extruded cut them by 8 millimeters to match the size of the screw for fastening them to the bottom part (the closed box) from both sides."
+    },
+    {
+     "t": "p",
+     "html": "The steps for designing the box."
+    },
+    {
+     "t": "p",
+     "html": "1."
+    },
+    {
+     "t": "p",
+     "html": "I drew a sketch of a rectangle measuring 80m by 70m and applied a fillet with a radius of 15R."
+    },
+    {
+     "t": "p",
+     "html": "2."
+    },
+    {
+     "t": "p",
+     "html": "Then I extruded it by 90 millimeters."
+    },
+    {
+     "t": "p",
+     "html": ".4"
+    },
+    {
+     "t": "p",
+     "html": "Then I extruded the inner shape by the full length of the shape."
+    },
+    {
+     "t": "p",
+     "html": ".3"
+    },
+    {
+     "t": "p",
+     "html": "Then I offset the shape by 3 millimeters, which is the thickness of the wood."
+    },
+    {
+     "t": "p",
+     "html": ".5"
+    },
+    {
+     "t": "p",
+     "html": "I created a new component for the base of the shape, drew a sketch, added holes, and created T-slots on all sides."
+    },
+    {
+     "t": "p",
+     "html": "6."
+    },
+    {
+     "t": "p",
+     "html": "Then I performed an extrusion on the base with a thickness of 3 millimeters."
+    },
+    {
+     "t": "p",
+     "html": ".8"
+    },
+    {
+     "t": "p",
+     "html": "I created an Arduino project on the base so that I could transfer the circuits that I will attach to the Arduino on the base using screws."
+    },
+    {
+     "t": "p",
+     "html": "7."
+    },
+    {
+     "t": "p",
+     "html": "Next, I inserted the Arduino and placed it on the base."
+    },
+    {
+     "t": "p",
+     "html": ".9"
+    },
+    {
+     "t": "p",
+     "html": "I designed an Arduino project on the side to create openings for the Arduino to ensure it can connect to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "10."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created T-slots at both the top and bottom of the enclosure on all sides. This was done to facilitate the attachment of the base and roof of the box, allowing us to securely fasten them in place."
+    },
+    {
+     "t": "p",
+     "html": "12."
+    },
+    {
+     "t": "p",
+     "html": "Next, I inserted the limit switch."
+    },
+    {
+     "t": "p",
+     "html": "14."
+    },
+    {
+     "t": "p",
+     "html": "Then, I sketched the part where the limit switch is securely fastened with screws."
+    },
+    {
+     "t": "p",
+     "html": "11."
+    },
+    {
+     "t": "p",
+     "html": "In addition, I created two openings in the form of circles on this face and the opposite face. These were designed to secure the butterfly shape from both sides."
+    },
+    {
+     "t": "p",
+     "html": "I also created a joint to connect the base with the box."
+    },
+    {
+     "t": "p",
+     "html": ".13"
+    },
+    {
+     "t": "p",
+     "html": "I created a sketch for the part where the limit switch will be mounted."
+    },
+    {
+     "t": "p",
+     "html": "15."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created a joint for the limit switch on its base and a joint for the base in the middle of the box from the inside."
+    },
+    {
+     "t": "p",
+     "html": "17."
+    },
+    {
+     "t": "p",
+     "html": "I inserted the motor driver and placed it on the inside of the box."
+    },
+    {
+     "t": "p",
+     "html": "19."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I created a joint to connect the top with the box."
+    },
+    {
+     "t": "p",
+     "html": "16."
+    },
+    {
+     "t": "p",
+     "html": "I created a new component and sketched the roof of the box."
+    },
+    {
+     "t": "p",
+     "html": ".18"
+    },
+    {
+     "t": "p",
+     "html": "I created a project for the motor driver to create openings for its placement on this side."
+    },
+    {
+     "t": "p",
+     "html": "Softwares"
+    },
+    {
+     "t": "p",
+     "html": "Tools"
+    },
+    {
+     "t": "h",
+     "text": "Materials"
+    },
+    {
+     "t": "p",
+     "html": "Steps for laser cutting wood"
+    },
+    {
+     "t": "p",
+     "html": "I downloaded a file for the living hinges pattern, adjusted its dimensions, and added the necessary perforations to allow laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Steps for 3D printing."
+    },
+    {
+     "t": "li",
+     "html": "I divided the body so that I could 3D print it using a 3D printer, and I did this by creating a split in Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Printer settings"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/02.webp",
+     "w": 800,
+     "h": 901
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Softwares"
+    },
+    {
+     "t": "h",
+     "text": "Electronics"
+    },
+    {
+     "t": "p",
+     "html": "Tools"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/03.webp",
+     "w": 715,
+     "h": 390
+    },
+    {
+     "t": "p",
+     "html": "I used fritizing to create the circuit I wanted to connect by bringing together some components like:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO."
+    },
+    {
+     "t": "li",
+     "html": "Motor driver."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Limit switch."
+    },
+    {
+     "t": "li",
+     "html": "Led strip."
+    },
+    {
+     "t": "li",
+     "html": "LDR sensor."
+    },
+    {
+     "t": "li",
+     "html": "Adapter 9v."
+    },
+    {
+     "t": "p",
+     "html": "Steps"
+    },
+    {
+     "t": "p",
+     "html": "I connected the Arduino ground to the breadboard ground, and I connected one pole of the limit switch to the 5-volt pin on the Arduino, and the other pole to the positive terminal on the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "I connected IN1, IN2, and EN to pins 6, 5, and 9 on the Arduino, respectively."
+    },
+    {
+     "t": "p",
+     "html": "I connected the LDR sensor by connecting its ground to the Arduino's ground on the breadboard and the VCC to the 5V VCC on the board next to the limit switch."
+    },
+    {
+     "t": "p",
+     "html": "I connected the motor's ground to the ground on the breadboard, and the VCC to the 9V VCC. A 9V power source was connected to the breadboard, separate from the Arduino's VCC."
+    },
+    {
+     "t": "p",
+     "html": "I connected the two terminals of the LED strip to the motor's output pins based on voltage measurements."
+    },
+    {
+     "t": "p",
+     "html": "I used a 9V adapter since all of my components require no more than 9V."
+    },
+    {
+     "t": "p",
+     "html": "And to ensure the safety of the LED strip."
+    },
+    {
+     "t": "p",
+     "html": "In order to make the power source solely reliant on the adapter and not draw power from the Arduino connection, I connected the 9V to the VIN pin on the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "coding"
+    },
+    {
+     "t": "p",
+     "html": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "const int EN1Pin = 9; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "const int IN1Pin = 5; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "const int IN2Pin = 6; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue = 0; // value read from the pot"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(analogInPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "// initialize serial communications at 9600 bps:"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(EN1Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN1Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN2Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// read the analog in value:"
+    },
+    {
+     "t": "p",
+     "html": "sensorValue = analogRead(analogInPin);"
+    },
+    {
+     "t": "p",
+     "html": "// map it to the range of the analog out:"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(sensorValue);"
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue&lt;100) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1Pin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(EN1Pin,sensorValue);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(300);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Explanation of the code lines."
+    },
+    {
+     "t": "p",
+     "html": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "li",
+     "html": "This line defines a constant integer analogInPin and assigns it the value A0, which is the analog input pin number to which the potentiometer is connected."
+    },
+    {
+     "t": "p",
+     "html": "const int EN1Pin = 9; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "const int IN1Pin = 5; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "p",
+     "html": "const int IN2Pin = 6; // Analog input pin that the potentiometer is attached to"
+    },
+    {
+     "t": "li",
+     "html": "These lines define constants for three pins: EN1Pin, IN1Pin, and IN2Pin. These pins are used to control the motor. EN1Pin is often used to control the motor speed, while IN1Pin and IN2Pin control the direction of the motor."
+    },
+    {
+     "t": "p",
+     "html": "int sensorValue = 0; // value read from the pot"
+    },
+    {
+     "t": "li",
+     "html": "This line declares an integer variable sensorValue and initializes it to 0. This variable will be used to store the value read from the potentiometer."
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(analogInPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "// initialize serial communications at 9600 bps:"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(EN1Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN1Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN2Pin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "li",
+     "html": "The setup() function is a standard Arduino function that is executed once when the program starts."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(analogInPin, INPUT); sets analogInPin as an input pin, indicating that it will be used to read analog values (potentiometer values)."
+    },
+    {
+     "t": "li",
+     "html": "The following lines set EN1Pin, IN1Pin, and IN2Pin as output pins, indicating that they will be used to send control signals to the motor driver."
+    },
+    {
+     "t": "li",
+     "html": "Serial.begin(9600); initializes serial communication with a baud rate of 9600, which is often used for debugging and sending data to a computer."
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// read the analog in value:"
+    },
+    {
+     "t": "p",
+     "html": "sensorValue = analogRead(analogInPin);"
+    },
+    {
+     "t": "p",
+     "html": "// map it to the range of the analog out:"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(sensorValue);"
+    },
+    {
+     "t": "p",
+     "html": "if (sensorValue &lt; 100) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1Pin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2Pin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "analogWrite(EN1Pin, sensorValue);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(300);"
+    },
+    {
+     "t": "li",
+     "html": "The loop() function is another standard Arduino function that runs repeatedly after the setup() function."
+    },
+    {
+     "t": "li",
+     "html": "sensorValue = analogRead(analogInPin); reads the analog value from the potentiometer connected to analogInPin and stores it in the sensorValue variable."
+    },
+    {
+     "t": "li",
+     "html": "Serial.println(sensorValue); sends the sensor value to the serial monitor for debugging purposes. It will display the analog value on your computer screen."
+    },
+    {
+     "t": "li",
+     "html": "The if statement checks the sensorValue. If it's less than 100, it sets both IN1Pin and IN2Pin to LOW. This usually stops the motor."
+    },
+    {
+     "t": "li",
+     "html": "If sensorValue is 100 or greater, it sets IN1Pin to HIGH (usually for forward motion) and IN2Pin to LOW (usually for backward motion). It also uses analogWrite(EN1Pin, sensorValue); to control the motor speed based on the potentiometer reading."
+    },
+    {
+     "t": "li",
+     "html": "delay(300); introduces a delay of 300 milliseconds (0.3 seconds) before the loop repeats. This slows down the loop to make it easier to observe changes in the motor's behavior."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I installed each component in its designated place using screws."
+    },
+    {
+     "t": "p",
+     "html": "I connected IN1, IN2, and EN to pins 6, 5, and 9 on the Arduino, respectively."
+    },
+    {
+     "t": "p",
+     "html": "I connected the motor's ground to the ground on the breadboard, and the VCC to the 9V VCC.A 9V power source was connected to the breadboard, separate from the Arduino's VCC."
+    },
+    {
+     "t": "p",
+     "html": "I connected the two terminals of the LED strip to the motor's output pins based on voltage measurements."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/04.webp",
+     "w": 800,
+     "h": 1055
+    },
+    {
+     "t": "p",
+     "html": "I connected the LDR sensor by connecting its ground to the Arduino's ground on the breadboard and the VCC to the 5V VCC on the board next to the limit switch."
+    },
+    {
+     "t": "p",
+     "html": "I connected the Arduino ground to the breadboard ground, and I connected one pole of the limit switch to the 5-volt pin on the Arduino, and the other pole to the positive terminal on the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "I secured the body of the box to the base by interlocking the tabs and placing the limit switch's base in its designated slot. I also affixed the breadboard to the side of the box from the inside. Additionally, I bundled the wires together with adhesive tape."
+    },
+    {
+     "t": "p",
+     "html": "Next, I securely attached the top butterfly part to the box on both sides using dedicated screws."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/05.webp",
+     "w": 800,
+     "h": 1055
+    },
+    {
+     "t": "p",
+     "html": "Finally, I fastened the cover to the box using screws."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I suggested to Instructor Ahmed Khaled that I should divide the upper part of the body, and Instructor Ahmed Atef told me how to do that in Fusion."
+    },
+    {
+     "t": "p",
+     "html": "Ghareeb also suggested enlarging the base and the box's ceiling to ensure that I can secure the screws properly and provided guidance on how to attach the magnet with the thread."
+    },
+    {
+     "t": "p",
+     "html": "I assisted Mohammed ali in capturing the final project, and I also helped Shorouk in making the sketch fully defined in Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Mohammed Ali also explained some of the code and how to connect, while Ahmed Atef worked on configuring the code with me step by step and created the circuit connections step by step."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I encountered a problem with 3D printing where there was an issue with the machine. It took me about two hours to fix it, so I couldn't print that day."
+    },
+    {
+     "t": "p",
+     "html": "SOLUTION:"
+    },
+    {
+     "t": "p",
+     "html": "The problem was that the filament wasn't feeding properly, and there was a piece of filament stuck in the extruder. Initially, I tried to remove it with pliers, but it didn't work. Then, we disassembled the entire machine to access and remove the jammed filament. At first, our attempts were unsuccessful, but eventually, we managed to remove it. Afterward, I reassembled the printer with Alaa to put it back together, securing all the screws in place."
+    },
+    {
+     "t": "li",
+     "html": "I faced another issue in the design phase. I forgot to create an opening for the LED strip, so I had to redo the cutting process again."
+    },
+    {
+     "t": "li",
+     "html": "I encountered another issue, which was cutting the LED strip wire while assembling and testing the device. Ahmed Atef advised me to reconnect and solder it."
+    },
+    {
+     "t": "li",
+     "html": "I also faced another problem while working on the design in Fusion 360, where the design seemed to disappear. I sought help from Mohannad and Ahmed Atef, and they managed to recover it."
+    },
+    {
+     "t": "p",
+     "html": "SOLUTION:"
+    },
+    {
+     "t": "p",
+     "html": "We pressed the button next to the file, and then the previously unsaved files appeared."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would have designed the top surface of the box to function as a wireless charger for mobile phones."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Ino file"
+    },
+    {
+     "t": "p",
+     "html": "STL file"
+    },
+    {
+     "t": "p",
+     "html": "STL file 2"
+    },
+    {
+     "t": "p",
+     "html": "DXF file"
+    },
+    {
+     "t": "p",
+     "html": "Butterfly part F3d"
+    },
+    {
+     "t": "p",
+     "html": "Box F3z"
+    },
+    {
+     "t": "h",
+     "text": "esraadarsha07@gmail.com"
+    }
+   ]
+  }
+ ]
+}

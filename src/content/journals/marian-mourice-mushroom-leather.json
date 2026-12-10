@@ -1,0 +1,797 @@
+{
+ "slug": "marian-mourice-mushroom-leather",
+ "name": "Marian mourice",
+ "project": "Mushroom Leather",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Energy & Environment",
+ "type": "Sustainable Materials",
+ "tech": "Sustainable Design",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-marianmourice/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-marianmourice",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/home"
+  },
+  {
+   "title": "Copy of Week 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/copy-of-week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/week-3-journal"
+  },
+  {
+   "title": "Copy of Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/copy-of-week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/marian-mourice-mushroom-leather/cover.jpg",
+  "w": 503,
+  "h": 330
+ },
+ "videos": [],
+ "words": 1805,
+ "thin": false,
+ "excerpt": "The purpose of my project is to address the problem of animal cruelty, specifically the killing of animals for their skins. My solution involves using mushrooms to create a sustainable, plant-based…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "leather from mashrooms"
+    },
+    {
+     "t": "p",
+     "html": "The purpose of my project is to address the problem of animal cruelty, specifically the killing of animals for their skins. My solution involves using mushrooms to create a sustainable, plant-based leather alternative, which does not involve the use of animals. The mushroom leather is not only eco-friendly, but it is also biodegradable and can be grown at home, making it both accessible and environmentally responsible."
+    },
+    {
+     "t": "p",
+     "html": "I care deeply about this issue because I am passionate about the environment and maintaining ecological balance. Protecting animals and reducing our reliance on animal-based products is crucial to preserving the planet's biodiversity. I was inspired by Nile University, which focuses on sustainability projects and supports ideas that contribute to environmental well-being. Their emphasis on projects like mine that focus on sustainable alternatives encouraged me to refine and develop my concept, especially because they offer funding opportunities for such initiatives."
+    },
+    {
+     "t": "p",
+     "html": "banana fiber &amp; banana plates"
+    },
+    {
+     "t": "p",
+     "html": "There are other projects as well, such as extracting fibers from banana trees and creating fabric from these fibers. We could develop a machine to extract and spin the fibers. Another project involves making plates from the layers of banana tree trunks as an alternative to plastic plates. In all of my projects, I encourage sustainability and work to reduce the environmental impact of waste."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "THIS IS THE CODE"
+    },
+    {
+     "t": "p",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "// Define pins"
+    },
+    {
+     "t": "p",
+     "html": "const int pumpPin = 2;"
+    },
+    {
+     "t": "p",
+     "html": "const int fanPin = 3;"
+    },
+    {
+     "t": "p",
+     "html": "const int ledPin = 4;"
+    },
+    {
+     "t": "p",
+     "html": "const int humidityPin = A0;"
+    },
+    {
+     "t": "p",
+     "html": "const int temperaturePin = A1;"
+    },
+    {
+     "t": "p",
+     "html": "const int switchPin = 7; // Switch connected to digital pin 7"
+    },
+    {
+     "t": "p",
+     "html": "// Calibration values (adjust these based on your sensors)"
+    },
+    {
+     "t": "p",
+     "html": "const int humidityThreshold = 80; // Changed to 80%"
+    },
+    {
+     "t": "p",
+     "html": "const int temperatureHighThreshold = 27; // Changed to 27°C"
+    },
+    {
+     "t": "p",
+     "html": "const int temperatureLowThreshold = 24; // Changed to 24°C"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "// Initialize serial communication for debugging"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "// Set pin modes"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(pumpPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(fanPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ledPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(humidityPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(temperaturePin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(switchPin, INPUT_PULLUP); // Switch with internal pull-up resistor"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "// Read switch state"
+    },
+    {
+     "t": "p",
+     "html": "int switchState = digitalRead(switchPin);"
+    },
+    {
+     "t": "p",
+     "html": "// Check if the switch is HIGH (closed)"
+    },
+    {
+     "t": "p",
+     "html": "if (switchState == HIGH) { // Assuming the switch is active HIGH"
+    },
+    {
+     "t": "p",
+     "html": "// Read sensor values"
+    },
+    {
+     "t": "p",
+     "html": "int humidityValue = analogRead(humidityPin);"
+    },
+    {
+     "t": "p",
+     "html": "int temperatureValue = analogRead(temperaturePin);"
+    },
+    {
+     "t": "p",
+     "html": "// Convert analog readings to actual values (adjust these based on your sensors)"
+    },
+    {
+     "t": "p",
+     "html": "float humidity = map(humidityValue, 0, 1023, 0, 100); // Example mapping, adjust accordingly"
+    },
+    {
+     "t": "p",
+     "html": "float temperature = map(temperatureValue, 0, 1023, -50, 100); // Example mapping, adjust accordingly"
+    },
+    {
+     "t": "p",
+     "html": "// Print sensor values for debugging"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"Humidity: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(humidity);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(\"% Temperature: \");"
+    },
+    {
+     "t": "p",
+     "html": "Serial.print(temperature);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"°C\");"
+    },
+    {
+     "t": "p",
+     "html": "// Control pump"
+    },
+    {
+     "t": "p",
+     "html": "if (humidity &lt; humidityThreshold) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, HIGH); // Turn pump ON"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Pump ON\");"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, LOW); // Turn pump OFF"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Pump OFF\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Control fan"
+    },
+    {
+     "t": "p",
+     "html": "if (temperature &gt; temperatureHighThreshold) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fanPin, HIGH); // Turn fan ON"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Fan ON\");"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fanPin, LOW); // Turn fan OFF"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Fan OFF\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Control LED"
+    },
+    {
+     "t": "p",
+     "html": "if (temperature &lt; temperatureLowThreshold) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledPin, HIGH); // Turn LED ON"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"LED ON\");"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledPin, LOW); // Turn LED OFF"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"LED OFF\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); // Wait for 1 second before the next reading"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "// Switch is LOW (open), do nothing or turn everything off"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fanPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Switch OFF - all devices OFF\"); // Optional: print a message"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000); // Small delay to prevent excessive checking"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Project Overview:"
+    },
+    {
+     "t": "p",
+     "html": "This Arduino project is designed to automate environmental control based on humidity and temperature readings. It uses sensors to monitor these values and activates a pump, fan, and LED to maintain desired conditions, all controlled by a physical switch."
+    },
+    {
+     "t": "p",
+     "html": "Code Breakdown:"
+    },
+    {
+     "t": "li",
+     "html": "Variable Declarations (Pin Assignments):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "const int pumpPin = 2;"
+    },
+    {
+     "t": "p",
+     "html": "const int fanPin = 3;"
+    },
+    {
+     "t": "p",
+     "html": "const int ledPin = 4;"
+    },
+    {
+     "t": "p",
+     "html": "const int humidityPin = A0;"
+    },
+    {
+     "t": "p",
+     "html": "const int temperaturePin = A1;"
+    },
+    {
+     "t": "p",
+     "html": "const int switchPin = 7;"
+    },
+    {
+     "t": "li",
+     "html": "const int: This keyword signifies that these integer variables are constants, meaning their values won't change during program execution.Each line assigns a specific digital or analog pin number to a descriptive variable name. This makes the code more readable and maintainable.For instance, pumpPin = 2 means the pump is connected to digital pin 2 of the Arduino.A0 and A1 are analog pins."
+    },
+    {
+     "t": "li",
+     "html": "const int: This keyword signifies that these integer variables are constants, meaning their values won't change during program execution."
+    },
+    {
+     "t": "li",
+     "html": "Each line assigns a specific digital or analog pin number to a descriptive variable name. This makes the code more readable and maintainable."
+    },
+    {
+     "t": "li",
+     "html": "For instance, pumpPin = 2 means the pump is connected to digital pin 2 of the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "A0 and A1 are analog pins."
+    },
+    {
+     "t": "li",
+     "html": "Calibration Thresholds:"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "const int humidityThreshold = 80;"
+    },
+    {
+     "t": "p",
+     "html": "const int temperatureHighThreshold = 27;"
+    },
+    {
+     "t": "p",
+     "html": "const int temperatureLowThreshold = 24;"
+    },
+    {
+     "t": "li",
+     "html": "These constants define the trigger points for the control logic.humidityThreshold is the minimum percentage of humidity before the pump activates.temperatureHighThreshold is the maximum temperature in degrees Celsius before the fan turns on.temperatureLowThreshold is the minimum temperature in degrees Celsius before the LED turns on.These values are adjustable to fine-tune the system's response."
+    },
+    {
+     "t": "li",
+     "html": "These constants define the trigger points for the control logic."
+    },
+    {
+     "t": "li",
+     "html": "humidityThreshold is the minimum percentage of humidity before the pump activates."
+    },
+    {
+     "t": "li",
+     "html": "temperatureHighThreshold is the maximum temperature in degrees Celsius before the fan turns on."
+    },
+    {
+     "t": "li",
+     "html": "temperatureLowThreshold is the minimum temperature in degrees Celsius before the LED turns on."
+    },
+    {
+     "t": "li",
+     "html": "These values are adjustable to fine-tune the system's response."
+    },
+    {
+     "t": "li",
+     "html": "setup() Function (Initialization):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(pumpPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(fanPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ledPin, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(humidityPin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(temperaturePin, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(switchPin, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "void setup(): This function runs once when the Arduino starts or resets.Serial.begin(9600): Initializes serial communication at 9600 baud for debugging. This allows the Arduino to send data to a computer via USB.pinMode(..., OUTPUT): Sets the pump, fan, and LED pins as outputs. This means the Arduino will send signals to these pins to control the connected devices.pinMode(..., INPUT): Sets the humidity and temperature sensor pins as inputs. The Arduino will read analog values from these pins.pinMode(switchPin, INPUT_PULLUP): Sets the switch pin as an input with an internal pull-up resistor. This simplifies the wiring by eliminating the need for an external resistor. When the switch is open, the pin will read HIGH. When closed, it will read LOW."
+    },
+    {
+     "t": "li",
+     "html": "void setup(): This function runs once when the Arduino starts or resets."
+    },
+    {
+     "t": "li",
+     "html": "Serial.begin(9600): Initializes serial communication at 9600 baud for debugging. This allows the Arduino to send data to a computer via USB."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(..., OUTPUT): Sets the pump, fan, and LED pins as outputs. This means the Arduino will send signals to these pins to control the connected devices."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(..., INPUT): Sets the humidity and temperature sensor pins as inputs. The Arduino will read analog values from these pins."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(switchPin, INPUT_PULLUP): Sets the switch pin as an input with an internal pull-up resistor. This simplifies the wiring by eliminating the need for an external resistor. When the switch is open, the pin will read HIGH. When closed, it will read LOW."
+    },
+    {
+     "t": "li",
+     "html": "loop() Function (Main Program Loop):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "int switchState = digitalRead(switchPin);"
+    },
+    {
+     "t": "p",
+     "html": "if (switchState == HIGH) {"
+    },
+    {
+     "t": "p",
+     "html": "// ... sensor readings and control logic ..."
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "// ... turn off all devices ..."
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "delay(1000);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "void loop(): This function runs repeatedly after the setup() function.int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW.if (switchState == HIGH): This condition checks if the switch is closed. If it is, the code within the if block executes.else: If the switch is open, the code within the else block executes, turning off all devices.delay(1000): Pauses the program for 1 second (1000 milliseconds) before the next loop iteration. This prevents the Arduino from constantly checking the sensors and switch, reducing unnecessary processing."
+    },
+    {
+     "t": "li",
+     "html": "void loop(): This function runs repeatedly after the setup() function."
+    },
+    {
+     "t": "li",
+     "html": "int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW."
+    },
+    {
+     "t": "li",
+     "html": "if (switchState == HIGH): This condition checks if the switch is closed. If it is, the code within the if block executes."
+    },
+    {
+     "t": "li",
+     "html": "else: If the switch is open, the code within the else block executes, turning off all devices."
+    },
+    {
+     "t": "li",
+     "html": "delay(1000): Pauses the program for 1 second (1000 milliseconds) before the next loop iteration. This prevents the Arduino from constantly checking the sensors and switch, reducing unnecessary processing."
+    },
+    {
+     "t": "li",
+     "html": "Sensor Readings and Value Conversion (Inside if (switchState == HIGH)):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "int humidityValue = analogRead(humidityPin);"
+    },
+    {
+     "t": "p",
+     "html": "int temperatureValue = analogRead(temperaturePin);"
+    },
+    {
+     "t": "p",
+     "html": "float humidity = map(humidityValue, 0, 1023, 0, 100);"
+    },
+    {
+     "t": "p",
+     "html": "float temperature = map(temperatureValue, 0, 1023, -50, 100);"
+    },
+    {
+     "t": "li",
+     "html": "analogRead(humidityPin) and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.map(humidityValue, 0, 1023, 0, 100): Converts the analog humidity reading to a percentage (0-100).map(temperatureValue, 0, 1023, -50, 100): Converts the analog temperature reading to degrees Celsius. Important: The -50 and 100 values should be adjusted based on the sensor's specifications."
+    },
+    {
+     "t": "li",
+     "html": "analogRead(humidityPin) and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023."
+    },
+    {
+     "t": "li",
+     "html": "map(humidityValue, 0, 1023, 0, 100): Converts the analog humidity reading to a percentage (0-100)."
+    },
+    {
+     "t": "li",
+     "html": "map(temperatureValue, 0, 1023, -50, 100): Converts the analog temperature reading to degrees Celsius. Important: The -50 and 100 values should be adjusted based on the sensor's specifications."
+    },
+    {
+     "t": "li",
+     "html": "Control Logic (Inside if (switchState == HIGH)):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "if (humidity &lt; humidityThreshold) {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Pump ON\");"
+    },
+    {
+     "t": "p",
+     "html": "} else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Pump OFF\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "// Similar logic for fan and LED"
+    },
+    {
+     "t": "li",
+     "html": "These if-else statements implement the control logic.If the humidity is below the humidityThreshold, the pump turns on (digitalWrite(pumpPin, HIGH)). Otherwise, it turns off (digitalWrite(pumpPin, LOW)).Similar logic is used to control the fan based on temperatureHighThreshold and the LED based on temperatureLowThreshold.Serial.println(...): Sends messages to the serial monitor indicating the status of each device."
+    },
+    {
+     "t": "li",
+     "html": "These if-else statements implement the control logic."
+    },
+    {
+     "t": "li",
+     "html": "If the humidity is below the humidityThreshold, the pump turns on (digitalWrite(pumpPin, HIGH)). Otherwise, it turns off (digitalWrite(pumpPin, LOW))."
+    },
+    {
+     "t": "li",
+     "html": "Similar logic is used to control the fan based on temperatureHighThreshold and the LED based on temperatureLowThreshold."
+    },
+    {
+     "t": "li",
+     "html": "Serial.println(...): Sends messages to the serial monitor indicating the status of each device."
+    },
+    {
+     "t": "li",
+     "html": "Switch Off State (Inside else):"
+    },
+    {
+     "t": "li",
+     "html": "C++"
+    },
+    {
+     "t": "p",
+     "html": "else {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(pumpPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(fanPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(ledPin, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(\"Switch OFF - all devices OFF\");"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "li",
+     "html": "If the switch is open (switchState == LOW), this code turns off all devices and prints a message to the serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "In essence:"
+    },
+    {
+     "t": "p",
+     "html": "The code continuously monitors the switch and, when it's closed, reads sensor data, converts it to meaningful units, and uses threshold values to control the pump, fan, and LED. When the switch is opened, all devices are turned off. This creates an automated environmental control system."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "File Name [FORMAT]"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [minime15519@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

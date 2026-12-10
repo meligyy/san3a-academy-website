@@ -1,0 +1,530 @@
+{
+ "slug": "haneen-faris-dr-shalaby-nurse-robot",
+ "name": "Haneen Faris",
+ "project": "Dr.Shalaby Nurse Robot",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Health & Assistive",
+ "type": "Service Robot",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/haneen-faris/final-project-journal",
+ "site": "https://sites.google.com/view/haneen-faris",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/haneen-faris/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-4-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/view/haneen-faris/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/haneen-faris/final-project-proposal"
+  },
+  {
+   "title": "Project Showcasing",
+   "url": "https://sites.google.com/view/haneen-faris/project-showcasing"
+  }
+ ],
+ "cover": {
+  "src": "/journals/haneen-faris-dr-shalaby-nurse-robot/cover.jpg",
+  "w": 554,
+  "h": 554
+ },
+ "videos": [
+  {
+   "yt": "kvzrP2lrvqA"
+  },
+  {
+   "yt": "_jTYygbOTuI"
+  },
+  {
+   "yt": "XpdKpnz8h64"
+  }
+ ],
+ "words": 1672,
+ "thin": false,
+ "excerpt": "Dr. Shalaby is a nurse robot use to drive medicine to the patient rooms.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Dr. Shalaby is a nurse robot use to drive medicine to the patient rooms."
+    },
+    {
+     "t": "p",
+     "html": "During COVID_19 we need to decrease the meeting between people to reduce the infection, special in the quarantine rooms at hospitals, So by using the infrared sensor as a line follower to follow the black track and enter the different patient rooms instead of nurses, before the robot moves, the nurse must enter a right password to be sure the medicine on the tray is correct, then when the robot arrives for the patient and the patient take the medicine, the patient can wave his hand near to 5 cm in front of the nose of the robot (ultrasonic sensor) and the robot move back and get out from the patient room."
+    },
+    {
+     "t": "p",
+     "html": "I inspired this idea from a waiter robot in a restaurant, it is driving the meals for the tables without any humans effect, so I looked for a medical application for that, and with the situation of the world during COVID_19 I thought that was a good idea and we can improve it more and more"
+    },
+    {
+     "t": "video",
+     "yt": "kvzrP2lrvqA"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "At first, I drew the design on paper and put the initial measurements. Then I started working on the cardboard to make sure the measurements were correct and to adjust them. Then I started drawing the pieces on the Fusion 360 program."
+    },
+    {
+     "t": "p",
+     "html": "I divided the structure into 3 pieces, the head, the body, and the hands with the tray, I started by drawing the body and controlling its assembly, then the head and assembling it with the body and then the hands, after that, I inserted the electronic components to locate them and make holes to install them, then I extracted the drawings in the format of a DXF file and took them to the Laser ًWork V6 program to prepare them and download them. Cut into a laser device and cut them on wood."
+    },
+    {
+     "t": "p",
+     "html": "After I cut the parts, I assembled them to make sure they were safe and fit, then fixed the components on them and finished the exterior"
+    },
+    {
+     "t": "img",
+     "src": "/journals/haneen-faris-dr-shalaby-nurse-robot/01.webp",
+     "w": 800,
+     "h": 874
+    },
+    {
+     "t": "p",
+     "html": "I use the laser cutting machine."
+    },
+    {
+     "t": "p",
+     "html": "After I exported the sketch file from fusion 360 as DXF file, I import them on the laser work program and check if there is any overlap to remove it, and put the cutting lines with black color, 20 speed and 30 power, and scan line with red color, 300 speed, and 65 power. Then I export the file in LDR and download it to the laser cutting machine."
+    },
+    {
+     "t": "p",
+     "html": "To use a laser cutting machine :"
+    },
+    {
+     "t": "p",
+     "html": "1_after download the file to the machine, make sure the reference point in the right position and the height of the laser is correct (use the focus tool)."
+    },
+    {
+     "t": "p",
+     "html": "2_select the file from the memory"
+    },
+    {
+     "t": "p",
+     "html": "3_try the track"
+    },
+    {
+     "t": "p",
+     "html": "4_ run the laser"
+    },
+    {
+     "t": "img",
+     "src": "/journals/haneen-faris-dr-shalaby-nurse-robot/02.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The inputs:"
+    },
+    {
+     "t": "p",
+     "html": "1) Keypad : use for enter the password to allow the motor to move"
+    },
+    {
+     "t": "p",
+     "html": "2) IR sensor : sense the black trake to follow it (- forward if the 2 sensor are white"
+    },
+    {
+     "t": "p",
+     "html": "- Right if the right sensor sense black"
+    },
+    {
+     "t": "p",
+     "html": "- Stop if the 2 sensors sense black)"
+    },
+    {
+     "t": "p",
+     "html": "3) Ultrasonic sensor :to measure the distance and if it is less than 5 cm the robot move back and get out the room"
+    },
+    {
+     "t": "p",
+     "html": "The output:"
+    },
+    {
+     "t": "p",
+     "html": "1) Sounds from MP3 : to make better communication with the robot and make some nice voice for patients."
+    },
+    {
+     "t": "p",
+     "html": "2) motors and wheels : move forward, left, right and back"
+    },
+    {
+     "t": "p",
+     "html": "The components :"
+    },
+    {
+     "t": "p",
+     "html": "1.arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "1.h_bridge motor driver"
+    },
+    {
+     "t": "p",
+     "html": "4.motors and gears boxs"
+    },
+    {
+     "t": "p",
+     "html": "4.wheels"
+    },
+    {
+     "t": "p",
+     "html": "1. Keypad"
+    },
+    {
+     "t": "p",
+     "html": "1. Ultrasonic"
+    },
+    {
+     "t": "p",
+     "html": "2. IR sensor"
+    },
+    {
+     "t": "p",
+     "html": "1. MP3 module"
+    },
+    {
+     "t": "img",
+     "src": "/journals/haneen-faris-dr-shalaby-nurse-robot/03.webp",
+     "w": 209,
+     "h": 168
+    },
+    {
+     "t": "p",
+     "html": "First, I test each component on its own, review the datasheet, and wire it alone with Arduino to calculate the digital pins I need on Arduino and regulate them"
+    },
+    {
+     "t": "p",
+     "html": "Then, I draw the schematic diagram of the electronic circuit and wire all components together."
+    },
+    {
+     "t": "p",
+     "html": "First, I calculate the power from the volt and current of each component from its datasheet or by the voltmeter."
+    },
+    {
+     "t": "p",
+     "html": "H-bridge : 3.2 volt"
+    },
+    {
+     "t": "p",
+     "html": "0~36 mA"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic :"
+    },
+    {
+     "t": "p",
+     "html": "Voltage:4.5V to 5.5V"
+    },
+    {
+     "t": "p",
+     "html": "Current:10 to 40mA"
+    },
+    {
+     "t": "p",
+     "html": "IR KY-033:"
+    },
+    {
+     "t": "p",
+     "html": "voltage: 3.3V-5V"
+    },
+    {
+     "t": "p",
+     "html": "Working current: ≥ 20mA"
+    },
+    {
+     "t": "p",
+     "html": "Dc motor :"
+    },
+    {
+     "t": "p",
+     "html": "Voltage :4.5V to 9V"
+    },
+    {
+     "t": "p",
+     "html": "Loaded Current :250mA https://components101.com/motors/toy-dc-motor"
+    },
+    {
+     "t": "p",
+     "html": "Mp3 module :"
+    },
+    {
+     "t": "p",
+     "html": "Volt :3.2-5 v"
+    },
+    {
+     "t": "p",
+     "html": "The power source of my project is a Lithium polymer battery with 9 v and we can recharge it and use the tester to make sure it is charged."
+    },
+    {
+     "t": "p",
+     "html": "I supply the Arduino with the battery and supply the motor through h bridge by the Vin from the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I am write and search about each part of components code alone and test it alone too after that I collect some code and function together , step by step even arrive to collect all parts of code together."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, I divide the code into 3 stations: 1) enter the correct password by Keypad"
+    },
+    {
+     "t": "p",
+     "html": "2) sense the black track by IR"
+    },
+    {
+     "t": "p",
+     "html": "3)sense the distance by ultrasonic"
+    },
+    {
+     "t": "p",
+     "html": "I start by code every component alone then I integration some parts together and test them :"
+    },
+    {
+     "t": "p",
+     "html": "-the keypad with motors"
+    },
+    {
+     "t": "p",
+     "html": "-The IR sensor with motors"
+    },
+    {
+     "t": "p",
+     "html": "-The ultrasonic with mp3 module"
+    },
+    {
+     "t": "p",
+     "html": "Then I integrate all parts of the code together."
+    },
+    {
+     "t": "p",
+     "html": "Testing :"
+    },
+    {
+     "t": "p",
+     "html": "For the test, I put some sentences to appear on the serial monitor and make sure the code arrives and enters for all loops and functions."
+    },
+    {
+     "t": "p",
+     "html": "Code sequence:"
+    },
+    {
+     "t": "p",
+     "html": "First: enter the password -the password contains 4 number and #"
+    },
+    {
+     "t": "p",
+     "html": "So if you enter the wrong number with # the buzzer makes a 3 tone or the mp3 says \"wrong password\""
+    },
+    {
+     "t": "p",
+     "html": "- if you enter the right numbers but don't enter the # the buzzer make 2 tones or the mp3 says\"please try again\""
+    },
+    {
+     "t": "p",
+     "html": "- if you enter the right numbers and # the buzzer make one long tone or the mp3 says \"welcome\""
+    },
+    {
+     "t": "p",
+     "html": "Second: when we enter with the right password, the IR sensor starts to sense the black track."
+    },
+    {
+     "t": "p",
+     "html": "There are many different ways for that I try 2 of them:"
+    },
+    {
+     "t": "p",
+     "html": "1. - If the right and left sense a white color, the robot moves forward."
+    },
+    {
+     "t": "p",
+     "html": "- if the right sensor read black, the robot move right"
+    },
+    {
+     "t": "p",
+     "html": "- if the right and left sensors read black, the robot stop."
+    },
+    {
+     "t": "p",
+     "html": "2. If the left sensor read black, the robot moves forward"
+    },
+    {
+     "t": "p",
+     "html": "-if the right sensor reads black, the robot moves right."
+    },
+    {
+     "t": "p",
+     "html": "-if the right and left sensor read black, the robot stop"
+    },
+    {
+     "t": "p",
+     "html": "3. When the robot stops behind the patient, it will be waiting for 10 seconds to make sure the patient takes the medicine and the mp3 will play a song."
+    },
+    {
+     "t": "p",
+     "html": "Then if the patient finished he can wave behind the nose of the robot at a distance of 5 cm and the robot will return and get out of the room."
+    },
+    {
+     "t": "p",
+     "html": "Project Code File"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I cooperated a lot with my colleagues, especially my group (D), because everyone is cooperative and wants to provide assistance, and I have been involved in searching for some solutions for other projects such as the movement of the stepper motor and a code of the water pump."
+    },
+    {
+     "t": "p",
+     "html": "The assistants in the fab lab, such as engineer Omar and Shams, helped me a lot in carving, repairing, and make holes in the wood I fabricated."
+    },
+    {
+     "t": "p",
+     "html": "And Eng Mennah helped me a lot in making the tray and accessing problems and trying to solve them with me."
+    },
+    {
+     "t": "p",
+     "html": "also, Some of my colleagues suggested a way to tie the tray with hand using a drill in the wood and it was very effective."
+    },
+    {
+     "t": "p",
+     "html": "I ask one of my colleagues to buy screws from the RAM store and it was very helpful."
+    },
+    {
+     "t": "p",
+     "html": "I passed the MP3 code to a number of its users and tried to explain to them how to use it, and we shared and exchanged the problems that we encountered and how to solve them, such as making sure the connections are in the correct place, the names of the files are correct and the power source is sufficient."
+    },
+    {
+     "t": "video",
+     "yt": "_jTYygbOTuI"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "XpdKpnz8h64"
+    },
+    {
+     "t": "p",
+     "html": "I encountered many problems, but I ask help from my instructors, my colleagues, the assistants in the Fab Lab, and Google search."
+    },
+    {
+     "t": "p",
+     "html": "*One of these problems was when theMP3 module did not work, so I suspected that the speaker had been destroyed, so I looked for a way to test and verify its safety."
+    },
+    {
+     "t": "p",
+     "html": "*Also, the MP3 stopped many times, so I searched on Google for someone who also faces these problems and how to deal with them."
+    },
+    {
+     "t": "p",
+     "html": "*I first used the IR to read analog data, so I put it on the analog pin A0 and A1, but because I needed to use all Arduino pins so I use the rest of the analog pins as a digital pin (by use digitalWrite on code), and this affected on the reading of the IR sensor, so I changed the situation of IR reading from analog to digital and it received just 0, 1 and the problem is fixed."
+    },
+    {
+     "t": "p",
+     "html": "*I also encountered a problem with the IR sensor and its sensitivity, it is read the lines on the ground as they are black lines, which leads to changing its direction because the concept of it is movement depend on white color if the 2 sensors sense the white color the robot walk in forward. so I changed the way of that working to move forward if you sense the black track."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I hope that it becomes a more effective robot and develop it to take a big role in the health system to provide a comfortable environment and good service to the patient and to improve health care by helping the nurses and doctors in the routine tasks."
+    },
+    {
+     "t": "p",
+     "html": "So I will add:"
+    },
+    {
+     "t": "p",
+     "html": "- Different medical sensors to measure all we need to follow up with the patient, such as his temperature, the amount of oxygen in the blood, and pressure."
+    },
+    {
+     "t": "p",
+     "html": "-A communication way between a nurse and a patient."
+    },
+    {
+     "t": "p",
+     "html": "-Motors to move the hand of the robot up and down or replace it with another arm that has more details and flexibility of movement."
+    },
+    {
+     "t": "p",
+     "html": "File Name [FORMAT]"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    },
+    {
+     "t": "h",
+     "text": "hhane.een96@gmail.com"
+    }
+   ]
+  }
+ ]
+}

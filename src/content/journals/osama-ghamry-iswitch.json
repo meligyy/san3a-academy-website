@@ -1,0 +1,441 @@
+{
+ "slug": "osama-ghamry-iswitch",
+ "name": "Osama Ghamry",
+ "project": "iSwitch",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Smart Home & Automation",
+ "type": "Smart Switch & Remote",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-osamaghamry/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-osamaghamry",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-osamaghamry/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/osama-ghamry-iswitch/cover.jpg",
+  "w": 1000,
+  "h": 648
+ },
+ "videos": [
+  {
+   "yt": "fyHrho3bLPM"
+  },
+  {
+   "yt": "d0JRzsAtd_w"
+  }
+ ],
+ "words": 883,
+ "thin": false,
+ "excerpt": "i was inspired of commercial product called switchbot , it helps you to push a lot of buttons far away wirelessly thru bluetooth or wifi thru your mobile phone",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i was inspired of commercial product called switchbot , it helps you to push a lot of buttons far away wirelessly thru bluetooth or wifi thru your mobile phone"
+    },
+    {
+     "t": "p",
+     "html": "you can stick it to a lot of devices by double sided tape"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/osama-ghamry-iswitch/01.webp",
+     "w": 393,
+     "h": 393
+    },
+    {
+     "t": "p",
+     "html": "fusion 360 for 3d modeling"
+    },
+    {
+     "t": "p",
+     "html": "cura for slicing"
+    },
+    {
+     "t": "p",
+     "html": "i started by building the box of the project , by drawing a sketch and draw rectangle 43 mm x 63 mm then extrude it 43 mm then shell 1.5 mm , then i made an open in front of the box to let the switch move to push the buttons"
+    },
+    {
+     "t": "p",
+     "html": "and about the box cover i made some sketches and extrude from the box open space and i made three legs to hold it in place"
+    },
+    {
+     "t": "li",
+     "html": "i did only three because of the bluetooth module place"
+    },
+    {
+     "t": "p",
+     "html": "then i downloaded my internal components from grabcad.com then i draw on the box bottom sketch the component's holders to keep them in thier places"
+    },
+    {
+     "t": "p",
+     "html": "i drew the switch that will push the buttons to attach it to the servo , and the extra part that i can attache a string to it to let the switch to pull back the button to turn it off"
+    },
+    {
+     "t": "p",
+     "html": "then i made an open for the arduino nano adapter to attach the power cable easily by project the adapter sketch into the box side then extrude cut"
+    },
+    {
+     "t": "p",
+     "html": "then i started to export the stl files to 3d print it"
+    },
+    {
+     "t": "p",
+     "html": "Importing the stl files into cura to 3d printing"
+    },
+    {
+     "t": "p",
+     "html": "i imported all the stl files into cura"
+    },
+    {
+     "t": "p",
+     "html": "i adjust my print setting as shown"
+    },
+    {
+     "t": "p",
+     "html": "res : 0.3"
+    },
+    {
+     "t": "p",
+     "html": "infill 30%"
+    },
+    {
+     "t": "p",
+     "html": "with support and adhesion then i sliced it"
+    },
+    {
+     "t": "p",
+     "html": "after cura slicing that was my printing duration"
+    },
+    {
+     "t": "p",
+     "html": "then i export my gcode file to print it"
+    },
+    {
+     "t": "p",
+     "html": "i used prusa mk3 to print my file"
+    },
+    {
+     "t": "p",
+     "html": "the material that i used is black pla"
+    },
+    {
+     "t": "p",
+     "html": "i cleaned the plate then i print my file"
+    },
+    {
+     "t": "video",
+     "yt": "fyHrho3bLPM"
+    },
+    {
+     "t": "p",
+     "html": "after printing i started to remove the adhesion and supports"
+    },
+    {
+     "t": "p",
+     "html": "after removing the adhesion and supports"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-ghamry-iswitch/02.webp",
+     "w": 800,
+     "h": 811
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "my project components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-ghamry-iswitch/03.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "micro servo motor"
+    },
+    {
+     "t": "p",
+     "html": "arduino nano"
+    },
+    {
+     "t": "p",
+     "html": "bluetooth module hc-05"
+    },
+    {
+     "t": "p",
+     "html": "jumpers"
+    },
+    {
+     "t": "p",
+     "html": "i used Fritzing software to simulate my circuit wires as shown below"
+    },
+    {
+     "t": "p",
+     "html": "Servo Motor :"
+    },
+    {
+     "t": "p",
+     "html": "Orange to Arduino pin d6 as output"
+    },
+    {
+     "t": "p",
+     "html": "Red to Arduino 5v"
+    },
+    {
+     "t": "p",
+     "html": "Black to Arduino Ground"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module HC-05 :"
+    },
+    {
+     "t": "p",
+     "html": "RX to Arduino Nano TX"
+    },
+    {
+     "t": "p",
+     "html": "TX to Arduino RX"
+    },
+    {
+     "t": "p",
+     "html": "GND to Arduino GND"
+    },
+    {
+     "t": "p",
+     "html": "VCC to Arduino 5v"
+    },
+    {
+     "t": "p",
+     "html": "my input will be the mobile app arduino control app\ni'll use it to communicate with arduino to do some his orders"
+    },
+    {
+     "t": "p",
+     "html": "i needed 5v to run my project components well\nso i used external powerbank to power my project , as there's no available internal batteries in the market at this time"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i used arduino ide to write my code"
+    },
+    {
+     "t": "p",
+     "html": "i used arduino control app to send data to arduino"
+    },
+    {
+     "t": "p",
+     "html": "each button on the app will send its number to arduino to start make some orders"
+    },
+    {
+     "t": "p",
+     "html": "i started my including the servo library"
+    },
+    {
+     "t": "p",
+     "html": "then i added variable ( data type ) char and called it incoming data and it's value is zero"
+    },
+    {
+     "t": "p",
+     "html": "named the servo motor : myservo"
+    },
+    {
+     "t": "p",
+     "html": "in void setup"
+    },
+    {
+     "t": "p",
+     "html": "a attached my servo to pin 6"
+    },
+    {
+     "t": "p",
+     "html": "and ordered the servo to be in 0 angle"
+    },
+    {
+     "t": "p",
+     "html": "in void loop"
+    },
+    {
+     "t": "p",
+     "html": "i used while loop and ordered the servo to move on specific angles if serial read specific number"
+    },
+    {
+     "t": "p",
+     "html": "so if i sent 1 , servo will rotate to 110 degree angle and stay"
+    },
+    {
+     "t": "p",
+     "html": "and if i sent 2 , servo will rotate -110 and stay"
+    },
+    {
+     "t": "p",
+     "html": "and if i sent 3 it will rotate to 120 degree and wait 250 millisec then go back to 0"
+    },
+    {
+     "t": "p",
+     "html": "and if i sent 5 it will make the multi press move then go back to 0"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i made a prototype for my project with pvc pipes , i cut it and melted it with heat then cut it in sizes to make a similar box to my project"
+    },
+    {
+     "t": "p",
+     "html": "after glowing the box parts and building my circuit i tested everything and worked good"
+    },
+    {
+     "t": "video",
+     "yt": "d0JRzsAtd_w"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "actually i helped a lot of my team on their products , in some sanding and assemble and disassemble some parts and screws of their projects"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "of course i was asking my instractors amany and ibrahim and ahmed before in every obstacle i face and they were always help me in how to solve or even how to think to get the best solution"
+    },
+    {
+     "t": "p",
+     "html": "here while trying to attach my servo into the box one of the wires has broken and the servo stopped working"
+    },
+    {
+     "t": "p",
+     "html": "so i opened the servo and fix it myself , and it worked again"
+    },
+    {
+     "t": "img",
+     "src": "/journals/osama-ghamry-iswitch/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "first 3d printing was not successful because of wrong grabcad dimension and i needed some clearances on the cover part"
+    },
+    {
+     "t": "p",
+     "html": "so i edit it and print it again"
+    },
+    {
+     "t": "p",
+     "html": "i made a small edit to the moving switch part by putting the servo horn in it to use its internal gear to attach the switch to the servo"
+    },
+    {
+     "t": "p",
+     "html": "because the printed part was slippery and not fixed perfectly"
+    },
+    {
+     "t": "p",
+     "html": "i needed short jumpers so i did it myself in the maker space"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i'll print my other mechanism of i switch\nthe rack and pinion one , that i already draw it and model it on fuison 360"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "3d printing file - gcode"
+    },
+    {
+     "t": "p",
+     "html": "cura slicing file (3mf)"
+    },
+    {
+     "t": "p",
+     "html": "fusion 360 file [f3z]"
+    },
+    {
+     "t": "p",
+     "html": "arduino ide code"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    }
+   ]
+  }
+ ]
+}

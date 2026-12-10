@@ -1,0 +1,789 @@
+{
+ "slug": "salma-saied-relaxation-massage-chair",
+ "name": "Salma Saied",
+ "project": "Relaxation Massage Chair",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Health & Assistive",
+ "type": "Smart Furniture",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-salmasaied/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-salmasaied",
+ "pages": [
+  {
+   "title": "Salma Said",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-1-journal"
+  },
+  {
+   "title": "Week 2- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-salmasaied/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/salma-saied-relaxation-massage-chair/cover.jpg",
+  "w": 1000,
+  "h": 1354
+ },
+ "videos": [],
+ "words": 1545,
+ "thin": false,
+ "excerpt": "So I decide to think about achieving a variable time & having a perfect mode to continue our life.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My first guide"
+    },
+    {
+     "t": "p",
+     "html": "video of a relaxation chair"
+    },
+    {
+     "t": "p",
+     "html": "The idea is a relaxation chair"
+    },
+    {
+     "t": "li",
+     "html": "Cause we suffer a lot in our day life, we need a relaxation time."
+    },
+    {
+     "t": "p",
+     "html": "So I decide to think about achieving a variable time &amp; having a perfect mode to continue our life."
+    },
+    {
+     "t": "p",
+     "html": "Why?"
+    },
+    {
+     "t": "li",
+     "html": "That idea came when I have a tired week one day so I decided to make a project that could help us in a relaxation process."
+    },
+    {
+     "t": "li",
+     "html": "The design idea shape is a chair designed as a bear animal scale 1:5."
+    },
+    {
+     "t": "p",
+     "html": "Project idea:"
+    },
+    {
+     "t": "p",
+     "html": "A Smart mechanical controlled by Arduino, senses the motion of the client and get a motion in the chair through sensors."
+    },
+    {
+     "t": "p",
+     "html": "It also can be controlled by mobile application that would be easier for the user."
+    },
+    {
+     "t": "p",
+     "html": "The cycle:"
+    },
+    {
+     "t": "li",
+     "html": "First the client set on the chair, sensors get the action and motion take place."
+    },
+    {
+     "t": "li",
+     "html": "The down part of the chair moves upwards to rest the hole leg."
+    },
+    {
+     "t": "li",
+     "html": "Then a mechanical movement (massage) occur."
+    },
+    {
+     "t": "p",
+     "html": "My sketch design idea"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "CAD software:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion360."
+    },
+    {
+     "t": "p",
+     "html": "Tools used in CAD software:"
+    },
+    {
+     "t": "li",
+     "html": "Draw sketches."
+    },
+    {
+     "t": "li",
+     "html": "Extrude (new components), cut &amp; join."
+    },
+    {
+     "t": "li",
+     "html": "fillet."
+    },
+    {
+     "t": "li",
+     "html": "Insert canvas to draw my sketch."
+    },
+    {
+     "t": "li",
+     "html": "Gear generator."
+    },
+    {
+     "t": "li",
+     "html": "Upload components downloaded from <a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">grabcad</a>."
+    },
+    {
+     "t": "li",
+     "html": "Assemble then joint."
+    },
+    {
+     "t": "p",
+     "html": "components:"
+    },
+    {
+     "t": "li",
+     "html": "ARDUINO UNO."
+    },
+    {
+     "t": "li",
+     "html": "H-bridge."
+    },
+    {
+     "t": "li",
+     "html": "Motor servo."
+    },
+    {
+     "t": "li",
+     "html": "Yellow DC Motor."
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic sensor"
+    },
+    {
+     "t": "img",
+     "src": "/journals/salma-saied-relaxation-massage-chair/01.webp",
+     "w": 800,
+     "h": 671
+    },
+    {
+     "t": "h",
+     "text": "CAD process of the project"
+    },
+    {
+     "t": "li",
+     "html": "First, I used Fusion 360 for drawing a sketch for all parts of my design with T-Slots."
+    },
+    {
+     "t": "p",
+     "html": "design chair f3d."
+    },
+    {
+     "t": "li",
+     "html": "Second, extruding the sketches 3mm."
+    },
+    {
+     "t": "li",
+     "html": "The back part of the design."
+    },
+    {
+     "t": "li",
+     "html": "Third, assemble the components together before fabrication."
+    },
+    {
+     "t": "li",
+     "html": "After that I downloaded the components needed from grabcad then mountain it in fusion to get the parts full prepared to DXF file."
+    },
+    {
+     "t": "li",
+     "html": "By making a project feature to the sketch needed we get the printed sketch of the component in the part, so making extrude cut to the circles of screws."
+    },
+    {
+     "t": "li",
+     "html": "Moving to the 3D pats needed for the design, we make a number of gears by downloaded a gear generator plugin."
+    },
+    {
+     "t": "li",
+     "html": "I followed a video guide to know how to use this plugin and the parameter needed for the gears."
+    },
+    {
+     "t": "p",
+     "html": "Gear generator video"
+    },
+    {
+     "t": "p",
+     "html": "sketch the moving shape"
+    },
+    {
+     "t": "p",
+     "html": "Extrude the shape"
+    },
+    {
+     "t": "p",
+     "html": "Modify then Fillet"
+    },
+    {
+     "t": "p",
+     "html": "software:"
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker Cura"
+    },
+    {
+     "t": "li",
+     "html": "Laser works"
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "li",
+     "html": "3D Printer (Prusa i3 mk2)"
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutter (ML1390)"
+    },
+    {
+     "t": "p",
+     "html": "Material:"
+    },
+    {
+     "t": "li",
+     "html": "Generic PLA"
+    },
+    {
+     "t": "li",
+     "html": "Grey filament"
+    },
+    {
+     "t": "li",
+     "html": "Plywood sheet"
+    },
+    {
+     "t": "li",
+     "html": "3mm thick"
+    },
+    {
+     "t": "li",
+     "html": "3m screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "side bear dxf. file"
+    },
+    {
+     "t": "p",
+     "html": "parts dxf. file"
+    },
+    {
+     "t": "li",
+     "html": "After I imported the DXF file to lasr works I started to arange the parts in the wood sheet."
+    },
+    {
+     "t": "li",
+     "html": "Next, I set my parameters, which line would be cut, and which one would be engraved."
+    },
+    {
+     "t": "p",
+     "html": "LASER CUTTING PARAMETERS"
+    },
+    {
+     "t": "li",
+     "html": "Cut:"
+    },
+    {
+     "t": "p",
+     "html": "Color: Black Speed: 30 mm/s Power: 65%"
+    },
+    {
+     "t": "li",
+     "html": "Engrave:"
+    },
+    {
+     "t": "p",
+     "html": "Color: Red Speed: 350 mm/s Power: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Then I save to ULfile as rd. to the USB card."
+    },
+    {
+     "t": "li",
+     "html": "After I imported the STL. file to cura I started to make a number of copy of gears I wanted, then I set the parameters."
+    },
+    {
+     "t": "p",
+     "html": "3D- hand bear stl. file"
+    },
+    {
+     "t": "p",
+     "html": "3D PRINTING PARAMETERS"
+    },
+    {
+     "t": "li",
+     "html": "Material: PLA"
+    },
+    {
+     "t": "li",
+     "html": "Printing temperature: 215.0"
+    },
+    {
+     "t": "li",
+     "html": "Profile: Draft - 0.22 mm"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 10%"
+    },
+    {
+     "t": "li",
+     "html": "Adhesion: No (the surface area touching the plate is wide enough)"
+    },
+    {
+     "t": "li",
+     "html": "Grams: 34g"
+    },
+    {
+     "t": "li",
+     "html": "Finally, save the file and insert it into the USB for laser cutting."
+    },
+    {
+     "t": "h",
+     "text": "The fabrication process at the machine"
+    },
+    {
+     "t": "img",
+     "src": "/journals/salma-saied-relaxation-massage-chair/02.webp",
+     "w": 800,
+     "h": 438
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "li",
+     "html": "I used TinkerCAD to simulate the circuit before building it in real."
+    },
+    {
+     "t": "li",
+     "html": "In this circuit, I used an ultra-sonic sensor, Servo motor, 9-volt adaptor, H-bridge and 3 DC motors."
+    },
+    {
+     "t": "li",
+     "html": "I'm using 9-volt power for the DC motors and 5v (from the H-bridge) for the other components (the sensor and servo motor)"
+    },
+    {
+     "t": "p",
+     "html": "Electronics components"
+    },
+    {
+     "t": "li",
+     "html": "Ultra-sonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "Servo motor."
+    },
+    {
+     "t": "li",
+     "html": "3 yellow DC motor"
+    },
+    {
+     "t": "li",
+     "html": "On/Off Switch"
+    },
+    {
+     "t": "li",
+     "html": "H-Bridge drivers."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO Board"
+    },
+    {
+     "t": "li",
+     "html": "Jumper Wires (per need)"
+    },
+    {
+     "t": "li",
+     "html": "power 9v adaptor."
+    },
+    {
+     "t": "p",
+     "html": "Noate: AfterI connect the bluetoth moudule I used 3 Resistor (1000Ω)."
+    },
+    {
+     "t": "img",
+     "src": "/journals/salma-saied-relaxation-massage-chair/03.webp",
+     "w": 800,
+     "h": 545
+    },
+    {
+     "t": "p",
+     "html": "Input:"
+    },
+    {
+     "t": "li",
+     "html": "Sensing: Motion Sensor"
+    },
+    {
+     "t": "li",
+     "html": "Tactile Inputs: On/Off switch"
+    },
+    {
+     "t": "li",
+     "html": "Graphical Inputs: Mobile Application"
+    },
+    {
+     "t": "p",
+     "html": "Action:"
+    },
+    {
+     "t": "li",
+     "html": "motor action moving."
+    },
+    {
+     "t": "p",
+     "html": "Function:"
+    },
+    {
+     "t": "li",
+     "html": "The user will control the motor motion by the on/off switch and the mobile application."
+    },
+    {
+     "t": "li",
+     "html": "The ultrasonic read a distance less than 10com so that the user is sitting on the chair, then the ultrasonic will make an angel 60 degree to move the down parts upwards."
+    },
+    {
+     "t": "h",
+     "text": "The components integrate together to form the smart system:"
+    },
+    {
+     "t": "li",
+     "html": "Connecting ultrasonic and servo with common ground at the breadboard and to the Arduino:"
+    },
+    {
+     "t": "p",
+     "html": "pin5 to trigger pin"
+    },
+    {
+     "t": "p",
+     "html": "pin4 to echo pin"
+    },
+    {
+     "t": "p",
+     "html": "pin3 signal ultrasonic"
+    },
+    {
+     "t": "li",
+     "html": "Connecting the Motors to output pins of H-bridge, then the 12-volt pin power to the breadboard to power the motors and Arduino."
+    },
+    {
+     "t": "p",
+     "html": "pin input of the H-bridge to 12,13,9,8 pins."
+    },
+    {
+     "t": "p",
+     "html": "vin pin to the breadboard 9-volt power."
+    },
+    {
+     "t": "p",
+     "html": "enable pin of H-bridge to pin 10,11 (if you control the speed of the motors)."
+    },
+    {
+     "t": "li",
+     "html": "Connecting a 5volt power from the H-bridge to breadboard to power the ultrasonic, Servo and Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I connect the on/off switch to close and open the circuit manually."
+    },
+    {
+     "t": "li",
+     "html": "I used a 9-volt adaptor to get suitable power for the Motors, I connect the 12-volt pin of the H-bridge to the breadboard to power the motors and Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connecting a 5volt power from the H-bridge to breadboard to power the ultrasonic, Servo and Bluetooth module."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "After I simulate the circuit in Tinkercad, I make the code blocks that make me understande easily the code writing."
+    },
+    {
+     "t": "li",
+     "html": "Then I try to change the orders to get it as I want."
+    },
+    {
+     "t": "li",
+     "html": "I make a first code of the switch to the DC motors with the ultrasonic to the servo motor."
+    },
+    {
+     "t": "p",
+     "html": "when the power is on the ultrasonic read distance less than 10cm then the servo makes 60-degree angle."
+    },
+    {
+     "t": "p",
+     "html": "First Code 1"
+    },
+    {
+     "t": "li",
+     "html": "Next, I make a state code for the Bluetooth as I found in this guide link."
+    },
+    {
+     "t": "li",
+     "html": "Then by connecting the switch the circuit is closed, so you also can get the motors move from the mobile application and change the direction you need."
+    },
+    {
+     "t": "p",
+     "html": "'0' to stop the movement."
+    },
+    {
+     "t": "p",
+     "html": "'1' move the motor to the right side."
+    },
+    {
+     "t": "p",
+     "html": "'2' move the motors to left side."
+    },
+    {
+     "t": "p",
+     "html": "Second Code 2"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I assembly the parts together to make sure all parts of the wood are OK."
+    },
+    {
+     "t": "li",
+     "html": "I try to assembly the gears together to make the movement mechanism as in the pictures below."
+    },
+    {
+     "t": "img",
+     "src": "/journals/salma-saied-relaxation-massage-chair/04.webp",
+     "w": 800,
+     "h": 1421
+    },
+    {
+     "t": "p",
+     "html": "3. I put the motors with the gears to try the movement and check the space."
+    },
+    {
+     "t": "p",
+     "html": "4. I put the ARDUINO and the H-Bridge in the bottom part of the chair."
+    },
+    {
+     "t": "p",
+     "html": "5. I leave the ultrasonic parts at the end to assembly it in the direction I need."
+    },
+    {
+     "t": "p",
+     "html": "Testing the gears movement:"
+    },
+    {
+     "t": "p",
+     "html": "Testing the process movement:"
+    },
+    {
+     "t": "li",
+     "html": "When the user sits on the chair the down part moves upwards"
+    },
+    {
+     "t": "li",
+     "html": "Then when the switch is on the circuit is closed so the user can open the Bluetooth app. for the movement motor process."
+    },
+    {
+     "t": "p",
+     "html": "Final project"
+    },
+    {
+     "t": "img",
+     "src": "/journals/salma-saied-relaxation-massage-chair/05.webp",
+     "w": 514,
+     "h": 712
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "First, I was thinking about the mechanism for moving the motor, Mohaned our instructor told me to move two shapes with one motor by making gears."
+    },
+    {
+     "t": "li",
+     "html": "Also, when I was stuck at the code the instructor Menna told me to make a state in the code, I searched a lot then I found a <a href=\"https://www.instructables.com/Arduino-Control-DC-Motor-via-Bluetooth/\" rel=\"nofollow ugc noopener\" target=\"_blank\">guide</a>that helped me a lot for the Bluetooth connecting."
+    },
+    {
+     "t": "li",
+     "html": "My peers are so helpful if you stuck in anything you'll find help in different things, coding is the most thing I asked for a help from my friends."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "when I was stuck, I asked my friends Hanaa &amp; Zahraa if they have an idea of what I'm facing, also I asked Mohaned our instructor for some help in different things."
+    },
+    {
+     "t": "li",
+     "html": "I found some difficulty to assembly the side parts after I put the motors, so I opened a hole to make a space, so make sure of all parts also the gears together with the motors if you try something like that."
+    },
+    {
+     "t": "li",
+     "html": "For coding I searched a lot for different projects, I found different codes for connecting Arduino with motors and other thing that give me a step to start the coding."
+    },
+    {
+     "t": "p",
+     "html": "here is some of links that helped me a lot:"
+    },
+    {
+     "t": "p",
+     "html": "code of servo motor and ultra sonic sensorEJS"
+    },
+    {
+     "t": "p",
+     "html": "Button States"
+    },
+    {
+     "t": "p",
+     "html": "Arduino - Control DC Motor Via Bluetooth"
+    },
+    {
+     "t": "p",
+     "html": "If someone try to do a project like that, he will think about many different things:"
+    },
+    {
+     "t": "li",
+     "html": "Try to think more about the dimensions and the components you'll put on it, cause at the end I hope my chair was much bigger than it is."
+    },
+    {
+     "t": "li",
+     "html": "Try to make assemble for all the parts also the gears and the moving 3D parts, cause I found a problem in the dimension of the gear."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that ultrasonic, servo motor and Bluetooth module don't need much power 5 volt is OK or you'll lose any of them."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "If I had more time, I would think more about the mechanism of the motor and how to make the servo more accurate."
+    },
+    {
+     "t": "li",
+     "html": "I would add the down moving mechanism parts with the third motor and complete the design I needed, I would make the chair with a scale bigger than 1:5 because I love the shape and hope to make more features and do it as perfect as I could."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "3D- hand bear stl. file"
+    },
+    {
+     "t": "p",
+     "html": "design chair f3d."
+    },
+    {
+     "t": "p",
+     "html": "3D- print g.code file"
+    },
+    {
+     "t": "p",
+     "html": "side bear dxf. file"
+    },
+    {
+     "t": "p",
+     "html": "Bear rld. file"
+    },
+    {
+     "t": "p",
+     "html": "parts dxf. file"
+    },
+    {
+     "t": "p",
+     "html": "Parts rld. file"
+    },
+    {
+     "t": "p",
+     "html": "Second Code 2"
+    },
+    {
+     "t": "h",
+     "text": "[email address] : salmasaied1997@gmail.com"
+    }
+   ]
+  }
+ ]
+}

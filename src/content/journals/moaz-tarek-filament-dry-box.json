@@ -1,0 +1,942 @@
+{
+ "slug": "moaz-tarek-filament-dry-box",
+ "name": "Moaz Tarek",
+ "project": "Filament Dry Box",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Tools & Gadgets",
+ "type": "Maker Tool & Machine",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-moaztarek/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-moaztarek",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/moaz-tarek-filament-dry-box/cover.jpg",
+  "w": 1000,
+  "h": 651
+ },
+ "videos": [],
+ "words": 2353,
+ "thin": false,
+ "excerpt": "the idea of this project is to make a device that can protect the filament from the moisture absorbed from the air by controlling the temperature and humidity needed for the used filament. This…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "the idea of this project is to make a device that can protect the filament from the moisture absorbed from the air by controlling the temperature and humidity needed for the used filament. This project solves the problem of damage to the filament. I am trying to implement this project for two main reasons:"
+    },
+    {
+     "t": "p",
+     "html": "The first is that: this project has not yet been implemented inside meker diploma."
+    },
+    {
+     "t": "p",
+     "html": "The second: Fab Lab is in great need of such a project because it will save a large budget instead of wasting a large amount of filament."
+    },
+    {
+     "t": "p",
+     "html": "I was inspired by this project because it was proposed to me by Eng Ahmed Ibrahim, in addition to that, I found a person in the Fab Lab who needed a filament and was unable to finish his work because the remaining film was damaged. I searched more from this moment to the project and I found it on amazon with different shapes also I found a Cad design to it on Thingiverse and grab cad."
+    },
+    {
+     "t": "p",
+     "html": "Then I searched for videos that describe the idea of the project."
+    },
+    {
+     "t": "p",
+     "html": "Amazon filament dryer:https://www.amazon.com/s?k=filament%2Bdryer&amp;crid=2PTI4CVRS2JE1&amp;sprefix=filament%2Bdryer%2Caps%2C874&amp;ref=nb_sb_ss_ts-doa-p_1_14"
+    },
+    {
+     "t": "p",
+     "html": "Thingverse Design: https://www.thingiverse.com/thing:1618037"
+    },
+    {
+     "t": "p",
+     "html": "Videos( Guide):"
+    },
+    {
+     "t": "p",
+     "html": "https://www.youtube.com/watch?v=5CFxT1q6dX8"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=H1DoJxY6v_U\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=H1DoJxY6v_U</a>"
+    },
+    {
+     "t": "p",
+     "html": "projects:(guide)"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://fabacademy.org/2022/labs/egypt/students/moiz-poonawala/fproject.html?fbclid=IwAR3GpjY0l3-ixiAAtLujr2iiLQfBgjQ5usW9OoutVwEbsPyAfn2kG5Q7mhg\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project (fabacademy.org)</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/01.webp",
+     "w": 467,
+     "h": 512
+    },
+    {
+     "t": "p",
+     "html": "1-preparation:"
+    },
+    {
+     "t": "p",
+     "html": "first i start to design a 3D shape describe the final shape to inspire me the position of the joins which the design will need."
+    },
+    {
+     "t": "p",
+     "html": "After design the 3D shape i found the shape is very huge to fabricate by using 3D printer so i decide to fabricate the project design using laser cuter machine ,so o start to design each part with t-slots to design the box."
+    },
+    {
+     "t": "p",
+     "html": "2-design :-"
+    },
+    {
+     "t": "p",
+     "html": "Box parts:-"
+    },
+    {
+     "t": "p",
+     "html": "-Front part : I draw a rectangle the front part by dimension (130*300 mm) then i made an rectangle to put the on/of switch (15*20 mm) and made a t-slots to connect between front and the two sides and t-slot in the bottom to connect front with bottom then i draw rectangle with dimension (15*3) to join the parts of the box. after that i extrude the front part by (3mm) and import the LCD to make the rectangle in my design for it and determine the position of screw."
+    },
+    {
+     "t": "p",
+     "html": "-Back part :I draw a rectangle the front part by dimension (130*300 mm) the I draw then I draw a circle with diameter (30mm) and draw a small circle inside it by diameter (3.5mm) then i choose circler pattern to make Ventilation holes for the components inside the box."
+    },
+    {
+     "t": "p",
+     "html": "Finally I draw the T-slots to connect between front and the two sides and t-slot in the bottom to connect front with bottom and draw rectangle with dimension (15*3) to join the parts of the box."
+    },
+    {
+     "t": "p",
+     "html": "After that I extrude this part 3mm."
+    },
+    {
+     "t": "p",
+     "html": "front"
+    },
+    {
+     "t": "p",
+     "html": "Back"
+    },
+    {
+     "t": "p",
+     "html": "-Right side: I draw a rectangle with dimension (130*120 mm) then I draw a T-slots to connect between side and the bottom and draw a two circle with diameter(3 mm) in the side at the center of the rectangle to join with the t-slots in front and the back part."
+    },
+    {
+     "t": "p",
+     "html": "then i draw three rectangles in the last part from the side to connect power from this rectangles I draw one of them with dimension ( 10*40) then I mirror it then i draw between the two rectangle a big letter T with dimension (40*20)."
+    },
+    {
+     "t": "p",
+     "html": "in the high of the side i draw a two circle with diameter (3 mm) to connect with the t-slots in the heater holder parts."
+    },
+    {
+     "t": "p",
+     "html": "Also I draw a 4 rectangles with dimension (3*15) inside the side part to connect with the parts."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude with 3mm."
+    },
+    {
+     "t": "p",
+     "html": "-Left side: I draw a rectangle with dimension (130*120 mm) then I draw a T-slots to connect between side and the bottom and draw a two circle with diameter(3 mm) in the side at the center of the rectangle to join with the t-slots in front and the back part."
+    },
+    {
+     "t": "p",
+     "html": "in the high of the side i draw a two circle with diameter (3 mm) to connect with the t-slots in the heater holder parts."
+    },
+    {
+     "t": "p",
+     "html": "Also I draw a 4 rectangles with dimension (3*15) inside the side part to connect with the parts."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude with 3mm."
+    },
+    {
+     "t": "p",
+     "html": "Right side"
+    },
+    {
+     "t": "p",
+     "html": "Left side"
+    },
+    {
+     "t": "p",
+     "html": "-Bottom part: i draw a rectangle with dimension (310*120 mm) then inside the rectangle i draw a 4 circle with diameter (3 mm) to join with T-slots by nail and draw rectangles with dimension (3*15) to join all parts of the box with the bottom."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude with 3mm."
+    },
+    {
+     "t": "p",
+     "html": "-Top part: i draw a rectangle with dimension (310*120 mm) then i draw a rectangle with dimension(50*5) and select this rectangle and choose mirror to draw second one distance between them (55 mm) to put the filament inside these two rectangles ."
+    },
+    {
+     "t": "p",
+     "html": "Also I draw rectangles with dimension (3*15) to join all parts of the box with the top part."
+    },
+    {
+     "t": "p",
+     "html": "then I draw a two rectangle with dimension (150*3) to put the acrylic in them."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude by 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "after that i insert a dc fan to put it inside the top ,so i should take the dimension then i draw a 4 circle with diameter (3 mm) to install the fan and draw a some circles with dimension (5 mm) to make the air throw inside the acrylic box."
+    },
+    {
+     "t": "p",
+     "html": "Bottom"
+    },
+    {
+     "t": "p",
+     "html": "Top part"
+    },
+    {
+     "t": "p",
+     "html": "acrylic parts:-"
+    },
+    {
+     "t": "p",
+     "html": "i draw a two lines with length (100 mm) and distance between them (300 mm) the i draw a circle with diameter (300 mm) and cut the half circle to formation this shape then i extend the shape by rectangle with dimension (150*3) to join with top part."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude by 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "After that i draw a rectangle with dimension (100*115) to connect between two acrylic part ."
+    },
+    {
+     "t": "p",
+     "html": "Then i draw a rectangle with dimension (500*115) to deform these part under high temperature to be the curve of the acrylic part."
+    },
+    {
+     "t": "p",
+     "html": "Acrylic part"
+    },
+    {
+     "t": "p",
+     "html": "Heater holder:-"
+    },
+    {
+     "t": "p",
+     "html": "i design a two rectangle one of them with dimension (299.5*45)and the other with dimension(299.5*35) to be heater holder and design inside these two rectangles T-slots to join with the box ."
+    },
+    {
+     "t": "p",
+     "html": "then i extrude it by 3mm."
+    },
+    {
+     "t": "p",
+     "html": "heater holder"
+    },
+    {
+     "t": "p",
+     "html": "3-Assembling :-"
+    },
+    {
+     "t": "p",
+     "html": "finally I joint all parts by choose the part then choose join to connect all parts together."
+    },
+    {
+     "t": "p",
+     "html": "software"
+    },
+    {
+     "t": "p",
+     "html": "i use laser work to select the speed and the power for cutting and scanning and also to convert the dxf file to be rld file."
+    },
+    {
+     "t": "p",
+     "html": "Machines"
+    },
+    {
+     "t": "p",
+     "html": "use laser cutting machine to fabricate the laser cutting design"
+    },
+    {
+     "t": "p",
+     "html": "use driller machine to cutting the external terminals from the acrylic."
+    },
+    {
+     "t": "p",
+     "html": "use heater machine to reshape the acrylic into arc but it doesn't work"
+    },
+    {
+     "t": "p",
+     "html": "so i use the cooker in my home to reshape and finally i reshape acrylic into arc"
+    },
+    {
+     "t": "p",
+     "html": "Materials"
+    },
+    {
+     "t": "p",
+     "html": "MDF 3mm"
+    },
+    {
+     "t": "p",
+     "html": "Acrylic"
+    },
+    {
+     "t": "p",
+     "html": "Tools"
+    },
+    {
+     "t": "p",
+     "html": "screw :to connect all parts of the box"
+    },
+    {
+     "t": "p",
+     "html": "screwdriver"
+    },
+    {
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/02.webp",
+     "w": 500,
+     "h": 500
+    },
+    {
+     "t": "p",
+     "html": "sanding"
+    },
+    {
+     "t": "p",
+     "html": "1-laser work:-"
+    },
+    {
+     "t": "li",
+     "html": "import DXF files to Laser Work."
+    },
+    {
+     "t": "li",
+     "html": "move parts close to each other to the corner of the sheet to take the best benefit from the sheet ."
+    },
+    {
+     "t": "li",
+     "html": "adjust the speed and power to all of the parts to cut it.(speed 10,power 75) in MDF material and (speed 12, power70) in acrylic."
+    },
+    {
+     "t": "li",
+     "html": "save file as .rld."
+    },
+    {
+     "t": "p",
+     "html": "2-laser cutter:-"
+    },
+    {
+     "t": "li",
+     "html": "i put my RLD file to laser cutter computer"
+    },
+    {
+     "t": "li",
+     "html": "give name to the file and click download"
+    },
+    {
+     "t": "li",
+     "html": "Adjust focus"
+    },
+    {
+     "t": "li",
+     "html": "choose the file in the machine"
+    },
+    {
+     "t": "li",
+     "html": "track the frame"
+    },
+    {
+     "t": "li",
+     "html": "run the process"
+    },
+    {
+     "t": "li",
+     "html": "connect all parts of the box with screw and screw drivers."
+    },
+    {
+     "t": "p",
+     "html": "3-Heater machine:-"
+    },
+    {
+     "t": "p",
+     "html": "Acrylic can be easily heated and formed to a desired shape. so, i use heater machine to form the round shape of the acrylic box with eng.Ahmed Ibrahim but we cant form the exact shape so i go to fourth state in the journey of the fabrication."
+    },
+    {
+     "t": "p",
+     "html": "4-cooker:-"
+    },
+    {
+     "t": "p",
+     "html": "After I can't form the round shape I go to the YouTube and start search about a solution and i found this video \"<a href=\"https://www.youtube.com/watch?v=s5nP7MDf63Y\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=s5nP7MDf63Y</a> \" in this video he used a small cooker but i haven't a similar one so i go to cooker in my home to test this solution and after test I form the round shape and solution successed."
+    },
+    {
+     "t": "p",
+     "html": "5-driller machine:-"
+    },
+    {
+     "t": "p",
+     "html": "After form the round part i found excess part so i used driller to cut this part and i want to thanks eng. Amany because she helped me in this part ."
+    },
+    {
+     "t": "p",
+     "html": "6-painting :-"
+    },
+    {
+     "t": "p",
+     "html": "finally i paint my box by painting spray ."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My input components are Four :"
+    },
+    {
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/03.webp",
+     "w": 225,
+     "h": 225
+    },
+    {
+     "t": "h",
+     "text": "1- ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "To control passing the power to the whole circuit."
+    },
+    {
+     "t": "h",
+     "text": "2-Potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "To determine the required temperature value of the heater in Celsius depends on the type of the filament."
+    },
+    {
+     "t": "p",
+     "html": "3-Thermistor"
+    },
+    {
+     "t": "p",
+     "html": "To measure the heater temperature to prevent exceeding a specific value."
+    },
+    {
+     "t": "p",
+     "html": "4-DHT11 Sensor"
+    },
+    {
+     "t": "p",
+     "html": "To measure the humidity and temperature value inside the acrylic."
+    },
+    {
+     "t": "p",
+     "html": "My Action Components are Three:"
+    },
+    {
+     "t": "h",
+     "text": "1-Dc Fan"
+    },
+    {
+     "t": "p",
+     "html": "Spreading the hot air inside the acrylic box"
+    },
+    {
+     "t": "h",
+     "text": "2-Heating pad"
+    },
+    {
+     "t": "p",
+     "html": "To heat up the environment inside the acrylic"
+    },
+    {
+     "t": "h",
+     "text": "3-LCD"
+    },
+    {
+     "t": "p",
+     "html": "To display the value of the temperature and Humidity and the controllable temperature value from the potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "There are other components that I used to combine my circuit together as :"
+    },
+    {
+     "t": "p",
+     "html": "Beadboard"
+    },
+    {
+     "t": "p",
+     "html": "To get more pins and connect the whole circuit together."
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
+    },
+    {
+     "t": "p",
+     "html": "To connect all components to Arduino and breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "the used microcontroller and we programming it using C Arduino language."
+    },
+    {
+     "t": "p",
+     "html": "Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "To receive all circuit power from."
+    },
+    {
+     "t": "p",
+     "html": "Relay"
+    },
+    {
+     "t": "p",
+     "html": "To put it on the Fan and the heater and it acts as a switch."
+    },
+    {
+     "t": "p",
+     "html": "Used Tools"
+    },
+    {
+     "t": "p",
+     "html": "Avometer"
+    },
+    {
+     "t": "p",
+     "html": "To test the wires and read the used resistance values"
+    },
+    {
+     "t": "p",
+     "html": "Electricity Jac"
+    },
+    {
+     "t": "p",
+     "html": "we used this Jac with the power supply"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Diagram"
+    },
+    {
+     "t": "p",
+     "html": "LCD connection with a potentiometer and changing its value from 0 to 99 to test it ."
+    },
+    {
+     "t": "p",
+     "html": "Through Circuit design phase I decided to test the connections of separate parts alone so I searched for these connections to apply them in my project circuit."
+    },
+    {
+     "t": "p",
+     "html": "Sources files for those designs are :"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/38gfjw6KyxV-pot-led-lcd-with-arduino\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.tinkercad.com/things/38gfjw6KyxV-pot-led-lcd-with-arduino</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://mechatrofice.com/arduino/arduino-temperature-controller\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://mechatrofice.com/arduino/arduino-temperature-controller</a>"
+    },
+    {
+     "t": "h",
+     "text": "connecting the fan and the heater each on a relay and test them"
+    },
+    {
+     "t": "h",
+     "text": "Testing the connection of LCD with DHT11 ,potentiometer and Fan"
+    },
+    {
+     "t": "p",
+     "html": "Final Circuit connections"
+    },
+    {
+     "t": "p",
+     "html": "Through my connection process I followed some phases:"
+    },
+    {
+     "t": "p",
+     "html": "1- Connect The LCD"
+    },
+    {
+     "t": "p",
+     "html": "2- Connect the LCD to the potentiometer and try range from 0 to 99"
+    },
+    {
+     "t": "p",
+     "html": "3- Connect the DHT11 Sensor and test it."
+    },
+    {
+     "t": "p",
+     "html": "4- Connect the Relay to test the Fan"
+    },
+    {
+     "t": "p",
+     "html": "5- Connect the heating pad and test it"
+    },
+    {
+     "t": "p",
+     "html": "The final Circuit connections after testing all components and uploading the code."
+    },
+    {
+     "t": "p",
+     "html": "In my project there were 4 main components which need to be powered which are"
+    },
+    {
+     "t": "p",
+     "html": "Fan"
+    },
+    {
+     "t": "p",
+     "html": "Heater"
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "All of them need 5V"
+    },
+    {
+     "t": "p",
+     "html": "so I used power supply 5v to power all of them and this power supply is 5A too and this ampere is enough for those components' supplying."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino IDE software to write my C Arduino code."
+    },
+    {
+     "t": "p",
+     "html": "Arduino code structure and explanation"
+    },
+    {
+     "t": "h",
+     "text": "pins declaration for potentiometer and thermistor and LCD importing library"
+    },
+    {
+     "t": "h",
+     "text": "importing DHT11 library and pins then display its reading on LCD"
+    },
+    {
+     "t": "h",
+     "text": "Reading from the thermistor"
+    },
+    {
+     "t": "h",
+     "text": "Fan and Heater turning ON/OFF"
+    },
+    {
+     "t": "h",
+     "text": "Display all Reading on LCD"
+    },
+    {
+     "t": "p",
+     "html": "first i start to install the library of LCD then i choose two pin of LCD (A3,A4) ."
+    },
+    {
+     "t": "p",
+     "html": "2- write the potentiometer pin(A0)"
+    },
+    {
+     "t": "p",
+     "html": "3- write the thermistor library and chose pin (A1)"
+    },
+    {
+     "t": "p",
+     "html": "4- write the dht sensor library and chose pin (2) for it"
+    },
+    {
+     "t": "p",
+     "html": "5-i go to void setup and chose pin (3 and 7 to be the out put pin )this pin for fan and heater ."
+    },
+    {
+     "t": "p",
+     "html": "6- i go to voice loop and start to programing LCD to display the temperature and humidity which come from DHT sensor and display also the target temperature which the user determine by potentiometer."
+    },
+    {
+     "t": "p",
+     "html": "7- i program the system if the temperature which come from DHT sensor is more than the determine temperature the fan and the heater work until the two temperature become equal then the fan and the heater stop."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- I started to put the LCD in it place in the front side and fixing the LCD by 4 screw ."
+    },
+    {
+     "t": "p",
+     "html": "2- put the switch in his place in the front side ."
+    },
+    {
+     "t": "p",
+     "html": "3- put the potentiometer in their place (circle 5mm) in the front side of the box."
+    },
+    {
+     "t": "p",
+     "html": "4-fixed the fan by screws in the top part of the box."
+    },
+    {
+     "t": "p",
+     "html": "5- heater was fixed above the heater holder which I have designed."
+    },
+    {
+     "t": "p",
+     "html": "6- The DHT11 sensor places in the acrylic chamber and to connect its wires I made a hole with diameter 5 mm ."
+    },
+    {
+     "t": "p",
+     "html": "Project Video show the parts in their places."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My friend Yasen Elfeky from ODC helped me with the code of the potentiometer and the thermistor because I was struggling with them but we searched together for it until it works correctly."
+    },
+    {
+     "t": "h",
+     "text": "Thermistor"
+    },
+    {
+     "t": "h",
+     "text": "Potentiometer"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "While Fabrication I faced Two problems :"
+    },
+    {
+     "t": "p",
+     "html": "First: the acrylic round shape to make the chamber was not done correctly so I tried to use the heater machine with the help of Eng. Ahmed Ibrahim and it did not sound well too. When I think about a solution, I found that to reshape the acrylic I need more surface area so I used my home cooker and its final shape was great as shown."
+    },
+    {
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/04.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "h",
+     "text": "Before"
+    },
+    {
+     "t": "h",
+     "text": "After"
+    },
+    {
+     "t": "p",
+     "html": "Second: While cutting the wood I put the speed to be 15 with 75 power, but I found that the cutting process failed So I edited the speed to be 10 with the same power and it cuts correctly."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I have more time ,I will try to control my filament dryer wirelessly through the Bluetooth module from my smart phone."
+    },
+    {
+     "t": "h",
+     "text": "Also I will increase the performance of my filament dryer by adding two heating ped and two dc fans then test the results and compare this performance with the current one"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code"
+    },
+    {
+     "t": "p",
+     "html": "Back side"
+    },
+    {
+     "t": "p",
+     "html": "Heater holder 2"
+    },
+    {
+     "t": "p",
+     "html": "RLD files"
+    },
+    {
+     "t": "p",
+     "html": "Bottom side"
+    },
+    {
+     "t": "p",
+     "html": "front side"
+    },
+    {
+     "t": "p",
+     "html": "final acrylic"
+    },
+    {
+     "t": "p",
+     "html": "Acrylic"
+    },
+    {
+     "t": "p",
+     "html": "TOP side"
+    },
+    {
+     "t": "p",
+     "html": "first parts of box"
+    },
+    {
+     "t": "p",
+     "html": "Curve"
+    },
+    {
+     "t": "p",
+     "html": "right side"
+    },
+    {
+     "t": "p",
+     "html": "heater holder"
+    },
+    {
+     "t": "p",
+     "html": "Heater holder 1"
+    },
+    {
+     "t": "p",
+     "html": "left side"
+    },
+    {
+     "t": "p",
+     "html": "second parts of the box"
+    },
+    {
+     "t": "p",
+     "html": "side of the acrylic"
+    },
+    {
+     "t": "p",
+     "html": "the sides and curve of the acrylic"
+    },
+    {
+     "t": "p",
+     "html": "Autodesk Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "final project.f3d"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [moaztarek932001@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

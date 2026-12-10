@@ -1,0 +1,886 @@
+{
+ "slug": "nayera-samy-lumos-lamp",
+ "name": "Nayera Samy",
+ "project": "Lumos Lamp",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Lighting & Decor",
+ "type": "Lamp & Light",
+ "tech": "Light Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-nayerasamy/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-nayerasamy",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/nayera-samy-lumos-lamp/cover.jpg",
+  "w": 1000,
+  "h": 1480
+ },
+ "videos": [
+  {
+   "yt": "8EqNwHPk8NI"
+  }
+ ],
+ "words": 2652,
+ "thin": false,
+ "excerpt": "My project is a smart lamp, that only work when it's dark and someone is sitting Infront of it.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is a smart lamp, that only work when it's dark and someone is sitting Infront of it."
+    },
+    {
+     "t": "p",
+     "html": "Inspiration:"
+    },
+    {
+     "t": "li",
+     "html": "My inspiration is my obsession with the magical world of Hogwarts and harry potter."
+    },
+    {
+     "t": "li",
+     "html": "As the device consists of two parts, the actual lamp, and a magic wand that acts as a remote control that sends laser beam to the sensor and the lamp magically lights up."
+    },
+    {
+     "t": "video",
+     "yt": "8EqNwHPk8NI"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "software:"
+    },
+    {
+     "t": "p",
+     "html": "a. Fusion 360:"
+    },
+    {
+     "t": "p",
+     "html": "For designing the smart lamp body i used fusion 360 software, as it helps in design, assemble all the parts of the design together, and extrude it to see it as a 2.5D design, then saving these files in the form of DXF. format."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "p",
+     "html": "b. LaserWorks V6 software:"
+    },
+    {
+     "t": "p",
+     "html": "for nesting objects in their desired places, editing the parameters, and preparing the projects for cutting and scanning on the laser machine, also making an RLD files for the machine to read and cut."
+    },
+    {
+     "t": "li",
+     "html": "LaserWorks software"
+    },
+    {
+     "t": "p",
+     "html": "c. Inkscape software:"
+    },
+    {
+     "t": "p",
+     "html": "it's used for converting any image you need to insert in your design in the form of an SVG file."
+    },
+    {
+     "t": "p",
+     "html": "2. Design process:"
+    },
+    {
+     "t": "li",
+     "html": "Before starting the designing process i already made a prototype to imagine the actual lamp and how it would turn out to be, also to know the dimensions and the placement of all the electrical components that are used"
+    },
+    {
+     "t": "p",
+     "html": "The designing process started on fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "As my project consists of so many parts, so the first approach was to save the folder under the name smart lamp, then create component to start drawing each part."
+    },
+    {
+     "t": "li",
+     "html": "The sides drawing:"
+    },
+    {
+     "t": "li",
+     "html": "The first part that i started with is the side of the lamp, started drawing with making a rectangle of 75mm*300mm."
+    },
+    {
+     "t": "li",
+     "html": "then for the jointing style i made a t-slots."
+    },
+    {
+     "t": "li",
+     "html": "so for the t-slots, i drew 2 rectangles of 3mm*10mm, and for the placement of the screws i made 2 rectangles, the first one was 3mm*8mm, and the second was 2.4mm*5.5mm."
+    },
+    {
+     "t": "li",
+     "html": "after drawing the t-slot on one side, i used the mirror feature to copy the t-slots to the other side of the rectangle as shown in the provided photo."
+    },
+    {
+     "t": "li",
+     "html": "after finishing the first side, i clicked on finish sketch and then used the extrude feature to give it thickness of 3mm."
+    },
+    {
+     "t": "li",
+     "html": "then i copied this side, and pasted it in the main component."
+    },
+    {
+     "t": "li",
+     "html": "then i made another copy from the first side to make the base of the lamp, then i edited the sketch to make 2 circles to make a passage for the led strip from the box to the lamp."
+    },
+    {
+     "t": "li",
+     "html": "After each component is finished and extrude feature was applied to it."
+    },
+    {
+     "t": "li",
+     "html": "The back and the front of the lamp:"
+    },
+    {
+     "t": "li",
+     "html": "the 3 sides were placed in the form of a triangle."
+    },
+    {
+     "t": "li",
+     "html": "The drawing of the back side started, i choose the slots to be the plane that the back side will be drawn on."
+    },
+    {
+     "t": "li",
+     "html": "I used the project feature to select the rectangles of the t-slots, and the outlines of the 3 sides."
+    },
+    {
+     "t": "li",
+     "html": "the triangle's dimensions were 320*320*320mm."
+    },
+    {
+     "t": "li",
+     "html": "then i used the project rectangles to draw the other side of the t-slot."
+    },
+    {
+     "t": "li",
+     "html": "then i finished the sketch and used the extrude feature."
+    },
+    {
+     "t": "li",
+     "html": "to make the front face of the lamp i coped the back and pasted new one to prevent any changes from happening in the original sketch while i edit the new one to make the front face."
+    },
+    {
+     "t": "li",
+     "html": "i clicked on edit sketch and started to draw a smaller triangle inside the big one."
+    },
+    {
+     "t": "li",
+     "html": "then i draw 2 lines in the middle of the small triangle to represent the elder wand."
+    },
+    {
+     "t": "li",
+     "html": "then i draw a circle and to make it fit inside the triangle, i make the sides of it coincident with the triangle inside lines."
+    },
+    {
+     "t": "li",
+     "html": "The design of the 3 brothers and the deathly hallows:"
+    },
+    {
+     "t": "li",
+     "html": "To insert any design in fusion 360 it has to be in the SVG. form."
+    },
+    {
+     "t": "li",
+     "html": "So, to insert the design i used the programme Inkscape to convert the PNG. photo to a SVG. file."
+    },
+    {
+     "t": "li",
+     "html": "i inserted the file to the sketch of the front face, adjusted the dimensions to fit inside the circle, then finished the sketch and used the extrude feature and started to assemble the parts together."
+    },
+    {
+     "t": "p",
+     "html": "1.Lamp body"
+    },
+    {
+     "t": "p",
+     "html": "The 1st side of the lamp"
+    },
+    {
+     "t": "p",
+     "html": "Lamp base"
+    },
+    {
+     "t": "p",
+     "html": "The 2nd side of the lamp"
+    },
+    {
+     "t": "p",
+     "html": "back side of the lamp."
+    },
+    {
+     "t": "p",
+     "html": "front side of the lamp+ SVG design."
+    },
+    {
+     "t": "p",
+     "html": "a short video of the drawing and assembling process."
+    },
+    {
+     "t": "p",
+     "html": "2. Base box"
+    },
+    {
+     "t": "li",
+     "html": "I started this part separately from the lamp body."
+    },
+    {
+     "t": "li",
+     "html": "The top of the box:"
+    },
+    {
+     "t": "li",
+     "html": "started by creating new component, then new sketch, and drew a rectangle was 75mm*142mm."
+    },
+    {
+     "t": "li",
+     "html": "Then made the 2 circles that were drawn on the base side of the lamp."
+    },
+    {
+     "t": "li",
+     "html": "Then the slots for the t-slots were made through drawing 2 rectangles 3mm*10mm and a 3.2mm circle between them."
+    },
+    {
+     "t": "li",
+     "html": "The base of the box:"
+    },
+    {
+     "t": "li",
+     "html": "The base has the same dimensions as the top, so i copied the top and pasted it new, the edited it to remove the circles."
+    },
+    {
+     "t": "li",
+     "html": "The sides of the box:"
+    },
+    {
+     "t": "li",
+     "html": "The sides were so simple, as it was rectangle of 69mm*60mm in dimensions, and then the t-slots were done as usual."
+    },
+    {
+     "t": "li",
+     "html": "then i finished the sketch, used the extrude feature, then copied/pasted this part to make the other side."
+    },
+    {
+     "t": "li",
+     "html": "The front of the box:"
+    },
+    {
+     "t": "li",
+     "html": "The front side's dimensions were 142mm*60mm."
+    },
+    {
+     "t": "li",
+     "html": "as the front side bears the sensors, for the IR sensor i made a small rectangle of a 5mm*20mm, and a circle for the screw."
+    },
+    {
+     "t": "li",
+     "html": "For the LDR sensor i made the circle of 6mm."
+    },
+    {
+     "t": "li",
+     "html": "The back side of the box:"
+    },
+    {
+     "t": "li",
+     "html": "As the back side and the front side has the same dimensions, i coped the front side and pasted it as new component, to make some changes."
+    },
+    {
+     "t": "li",
+     "html": "as the back side will bear the on/off switch and the entrance of the DC jack with the following dimensions."
+    },
+    {
+     "t": "li",
+     "html": "on/off switch: 12mm*19.2mm."
+    },
+    {
+     "t": "li",
+     "html": "DC jack: 8mm."
+    },
+    {
+     "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "back side of the box"
+    },
+    {
+     "t": "p",
+     "html": "front side of the box"
+    },
+    {
+     "t": "p",
+     "html": "right side of the box"
+    },
+    {
+     "t": "p",
+     "html": "left side of the box"
+    },
+    {
+     "t": "p",
+     "html": "Assembling the parts together"
+    },
+    {
+     "t": "p",
+     "html": "Design file: <a href=\"https://drive.google.com/file/d/1kmIEMa1wFL9Y5nOeFXLZkFXkTmh-usA0/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Click here for the F3D. file</a>"
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "li",
+     "html": "the machine is EL Maliky ML 149 CO2 laser cutter, uses laser beam to cut and engrave the plywood sheets."
+    },
+    {
+     "t": "li",
+     "html": "EL- malky laser cutter machine"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "li",
+     "html": "PLYwood sheets 3mm are used with the machine, plywood boasts a light weight and dimensional stability. With laser technology, you can cut the material quickly, without contact and therefore without wear."
+    },
+    {
+     "t": "li",
+     "html": "PLY wood 3mm sheets"
+    },
+    {
+     "t": "p",
+     "html": "Preparing the 2.5 D parts to LaserWorks:"
+    },
+    {
+     "t": "li",
+     "html": "a DXF. file was exported from fusion 360 of each side, then imported to laser works."
+    },
+    {
+     "t": "li",
+     "html": "All the parts of the lamp were to be cut, so the cut area which is black was selected and the speed was 30 and power 55."
+    },
+    {
+     "t": "li",
+     "html": "The file was saved in rld. format."
+    },
+    {
+     "t": "p",
+     "html": "Design files(dxf.):"
+    },
+    {
+     "t": "p",
+     "html": "Smart lamp body:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1fX5CnNnHMg-wo4KIK8MbkddYBv-aMum4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">front face</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1YkCKTonQNbs8fEcvCabFDSHRl6FM7iQl/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">back side</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/15eoyseu6IesijeJYIkdkaB5vYtvXErfz/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">side 1</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1eEuHrftWgWizhV-uTCL8X81Cx9-WAjUc/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">side 2</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1mn6oqniFLqsZ2g02ql7vl7zONlfY5TWi/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">base</a>"
+    },
+    {
+     "t": "p",
+     "html": "Base box:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/14HIC1cNPz-9If_QjTDc10RQ0EJnnVKNN/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">top</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1Bd9OKlWQ_PP86Ldkz-pUPzMTiKDkCIRe/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">base</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1X4CUk6xX7xSRhIhYNoJi9az-OETmyydO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">sides</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1RfETy5aDRHhqx72y32anQ3IaEsyUH8J_/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">front side</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://drive.google.com/file/d/1Wm-WB4GkJZv-U2VFjDMwVcXdnDcQ2uwR/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">back side</a>"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication on the laser cutter:"
+    },
+    {
+     "t": "li",
+     "html": "I turned on the machine, then the file was imported to the PC that's connected to the machine in the form of RLD. file."
+    },
+    {
+     "t": "li",
+     "html": "all the parameters were checked and the file was downloaded to the machine."
+    },
+    {
+     "t": "li",
+     "html": "the plywood sheet was inserted to the machine, the focus was checked using the focus small wood block."
+    },
+    {
+     "t": "li",
+     "html": "by using the (origin) button the origin was adjusted."
+    },
+    {
+     "t": "li",
+     "html": "the file was selected pressing on the ( file) button."
+    },
+    {
+     "t": "li",
+     "html": "then using the (track frame) button we checked that the machine has the right length and width of the book mark."
+    },
+    {
+     "t": "li",
+     "html": "the last step was to press (run) and the machine started the fabrication process."
+    },
+    {
+     "t": "li",
+     "html": "it took it 10 mins to fabricate."
+    },
+    {
+     "t": "p",
+     "html": "adjusting the place of the start point"
+    },
+    {
+     "t": "p",
+     "html": "adjusting the focus"
+    },
+    {
+     "t": "p",
+     "html": "selecting the origin"
+    },
+    {
+     "t": "p",
+     "html": "starting the fabrication process."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/02.webp",
+     "w": 800,
+     "h": 1777
+    },
+    {
+     "t": "p",
+     "html": "for all the videos: <a href=\"https://drive.google.com/drive/folders/1UH3TvgCjGchwWgZ93QsHlh1sYQ7PWWyW?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">click here</a>"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "software:"
+    },
+    {
+     "t": "p",
+     "html": "A. TINKERCAD:"
+    },
+    {
+     "t": "li",
+     "html": "as we started the electronics part of the diploma, we use Tinker cad to simulate the electric circuits on it first before we assemble it with the real tools of the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Also, we use tinker cad to write the code in the form of a code block to make easier for us as a beginners in coding and using ARDUINO."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/03.webp",
+     "w": 800,
+     "h": 265
+    },
+    {
+     "t": "p",
+     "html": "B. Arduino IDE:"
+    },
+    {
+     "t": "li",
+     "html": "The open-source Arduino Software (IDE) makes it easy to write code and upload it to the board. This software can be used with any Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "Electric components:"
+    },
+    {
+     "t": "li",
+     "html": "input components: IR sensor, and the LDR sensor."
+    },
+    {
+     "t": "li",
+     "html": "output components: LED strip."
+    },
+    {
+     "t": "p",
+     "html": "Function of the input components:"
+    },
+    {
+     "t": "li",
+     "html": "IR sensor: the main function is to sense the presence of the person that will sit Infront of the lamp and send signal for it to light."
+    },
+    {
+     "t": "li",
+     "html": "LDR sensor: the main function is to sense the absence of light to allow the lamp to light up."
+    },
+    {
+     "t": "p",
+     "html": "Demo showing the circuit functioning."
+    },
+    {
+     "t": "p",
+     "html": "List of the components that were used:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino UNO."
+    },
+    {
+     "t": "li",
+     "html": "LED strip."
+    },
+    {
+     "t": "li",
+     "html": "on/off switch."
+    },
+    {
+     "t": "li",
+     "html": "IR sensor."
+    },
+    {
+     "t": "li",
+     "html": "LDR sensor."
+    },
+    {
+     "t": "li",
+     "html": "jumpers."
+    },
+    {
+     "t": "li",
+     "html": "H-bridge."
+    },
+    {
+     "t": "li",
+     "html": "breadboard."
+    },
+    {
+     "t": "li",
+     "html": "9v adaptor."
+    },
+    {
+     "t": "li",
+     "html": "DC jack"
+    },
+    {
+     "t": "li",
+     "html": "Avometer"
+    },
+    {
+     "t": "li",
+     "html": "USB cable."
+    },
+    {
+     "t": "li",
+     "html": "laptop."
+    },
+    {
+     "t": "p",
+     "html": "This was the first time to power the LED strip through the 9v adaptor dirctly, just wanted to leave this here."
+    },
+    {
+     "t": "li",
+     "html": "Power jack: has 3 terminals, 2 short ones and one long, the one that's beside the long one is the negative, and the other is positive and is connected to the + rail of the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "The on/off switch: one terminal is connected to the negative part of the power jack, the other one is connected to the negative rail of BREADBOARD."
+    },
+    {
+     "t": "li",
+     "html": "LED strip: negative is connected to the OUT 4 of the H-BRIDGE, the positive is connected to OUT3 of the h-bridge."
+    },
+    {
+     "t": "li",
+     "html": "H-bridge: (+12v) is connected to the + rail of the breadboard, GND is connected to the (-ve )rail on breadboard, and the pins beside OUT3, 4 are connected to pins 7, and 8 on Arduino respectively."
+    },
+    {
+     "t": "li",
+     "html": "Arduino: VIN pin is connected to the +ve rail of breadboard to take from the main source of power(+9v), 5V pin is connected to the other +ve rail on breadboard to power the sensors, and GND is connected to the -ve rail of the power source on breadboard."
+    },
+    {
+     "t": "li",
+     "html": "IR sensor: GND pin is connected to the -ve rail, VCC is connected to (+ve) rail (5v rail), and OUT pin is connected to pin no. 9 on Arduino."
+    },
+    {
+     "t": "li",
+     "html": "LDR sensor: GND pin is connected to the -ve rail, VCC is connected to (+ve) rail (5v rail), and OUT pin is connected to pin no. (10) on Arduino."
+    },
+    {
+     "t": "p",
+     "html": "I chose an external power supply (9V adapter) with a DC power connector and an on/off switch to disconnect or connect the electricity to the Arduino board"
+    },
+    {
+     "t": "p",
+     "html": "9 volts because the voltages that can be applied to the Arduino UNO VIN pin is from 7 to 12V, also the LED strip needs from 9 to 12 v to be able to work in full capacity. The other components of the circuit don't need more than 5 volts, so power is supplied from the DC power connector to Arduino VIN pin then the other components feed from Arduino 5V pin"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The code:"
+    },
+    {
+     "t": "p",
+     "html": "at first we define the components that are connected to the Arduino pins."
+    },
+    {
+     "t": "p",
+     "html": "as the LED strip is connected to the H- bridge, so it's defined with 2 pins ."
+    },
+    {
+     "t": "p",
+     "html": "In the void setup part we put all the inputs and outputs of the device as it's shown in the screenshot."
+    },
+    {
+     "t": "p",
+     "html": "in the void loop part i used the if condition statement to create the orders and the conditions in which the lamp will work in."
+    },
+    {
+     "t": "p",
+     "html": "As when the IR sensor sense motion and the LDR will sense that there is no light in the room the LED strip will work."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/13hlclzeJbgX-oSiPUNO4dETW38R6eMNS/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">click here to get the code</a>"
+    },
+    {
+     "t": "p",
+     "html": "The code logic:"
+    },
+    {
+     "t": "p",
+     "html": "simply it states that when the IR sensor senses motion and the LDR sensor senses that there is no light in the room signals will be sent to the output(LED strip) and the lamp will be turned on"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This is after the fabrication of the Lamp body."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/04.webp",
+     "w": 800,
+     "h": 883
+    },
+    {
+     "t": "p",
+     "html": "assembling the lamp together and mounting the circuit inside the base box, also mounting the LED strip inside the void of the lamp through sticking it by the double face tape that's found on the back of the lamp."
+    },
+    {
+     "t": "p",
+     "html": "after the connection and wiring the circuit, the IR and LDR sensor are mounted in their places, also the ON/OFF switch is mounted in its' place, as well as the power jack."
+    },
+    {
+     "t": "p",
+     "html": "this is after mounting the on/off switch in it's designed place, also the power jack in the chasse of the box."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/05.webp",
+     "w": 800,
+     "h": 410
+    },
+    {
+     "t": "p",
+     "html": "Here the IR sensor is mounted and screwed to the front face of the box, also the LDR sensor."
+    },
+    {
+     "t": "p",
+     "html": "Demo showing the Lamp functionality."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Yes, I asked for feedback from my instructor(Esraa) without whom I wouldn't be able to finish the project."
+    },
+    {
+     "t": "li",
+     "html": "She suggested that we get the LED strip, not the LED stick to make it easier for me to manipulate its' shape according to my design as till very late I wasn't sure which design I would be making( the Deathly Hallows or just a simple circle that has the 3 brothers scene together)"
+    },
+    {
+     "t": "li",
+     "html": "I Helped my peers mostly in their designs as my peer (menna) wanted to insert a picture in her design and didn't know how so i told her about the method that i used using inkscape to import an SVG file into fusion 360 design."
+    },
+    {
+     "t": "li",
+     "html": "And without the help of (Mario) I would have taken a great deal of time to properly know how the LED strip works and how to write a code that's suitable for it"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "When I got stuck the first thing to do was to search on Google and YouTube to find the solutions before I asked the instructors or my peers."
+    },
+    {
+     "t": "li",
+     "html": "Actually the most challenging part in the project was to wire the LED strip, as it require more than 5v to be powered properly, and the sensors only require 5v, to solve this problem you need to use the H-bridge to power it."
+    },
+    {
+     "t": "li",
+     "html": "but it was hard for me at first to make the wiring in the right way as the H-bridge only used with motors so all the links that i searched for only has it's connection with motors."
+    },
+    {
+     "t": "li",
+     "html": "so, (Esraa, Ibrahim and Mario) helped me to wire the LED strip and write a code to make sure that it's working properly without the presence of any sensor, this code was the same as if we are using a motor with the H-bridge."
+    },
+    {
+     "t": "li",
+     "html": "At the point of wiring the circuit, I had to stop as the led strip was connected with the H-bridge so I wasn't sure what to do, so I and the instructor (Esraa) tried to solve it together till we did."
+    },
+    {
+     "t": "li",
+     "html": "Some mistakes that others can avoid is to properly connect the jumpers to the LED strip(soldering) as mine had some problem while using the cutlery to permanently connect the wires to one of its ends, it made me so confused as I thought that there must be something wrong with the code, but the problem was with the LED strip wiring."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/06.webp",
+     "w": 763,
+     "h": 741
+    },
+    {
+     "t": "p",
+     "html": "code of the LED strip with the H-bridge."
+    },
+    {
+     "t": "p",
+     "html": "First time the LED strip works after ruining the code."
+    },
+    {
+     "t": "p",
+     "html": "Picture taken by: MENNA :)"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "If I had more time I would design the magic wand, and start the code of the laser module."
+    },
+    {
+     "t": "li",
+     "html": "Also, I would do the feature of the Bluetooth module that will make it capable of controlling the lamp through the mobile app."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Smart lamp [.f3d]"
+    },
+    {
+     "t": "p",
+     "html": "Base box [RLD]"
+    },
+    {
+     "t": "p",
+     "html": "Smart lamp [.RLD]"
+    },
+    {
+     "t": "p",
+     "html": "Code"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [Nayersamy2000@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,759 @@
+{
+ "slug": "hala-gamal-e-blox",
+ "name": "Hala Gamal",
+ "project": "E-Blox",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Education & Kids",
+ "type": "STEM & Coding Kit",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-halagamal/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-halagamal",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/hala-gamal-e-blox/cover.jpg",
+  "w": 867,
+  "h": 1011
+ },
+ "videos": [
+  {
+   "yt": "SGx-NhZfYXo"
+  }
+ ],
+ "words": 1120,
+ "thin": false,
+ "excerpt": "Inspired by littlebits, I want to make a low-cost, modular electronic kit that could be reusable to build multifunctional circuits and could be integrated with simple mechanical applications to…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/LittleBits\" rel=\"nofollow ugc noopener\" target=\"_blank\">LittleBits</a>"
+    },
+    {
+     "t": "p",
+     "html": "Inspired by littlebits, I want to make a low-cost, modular electronic kit that could be reusable to build multifunctional circuits and could be integrated with simple mechanical applications to perform multiple functions."
+    },
+    {
+     "t": "p",
+     "html": "The project idea is a pre-programmable Arduino-based kit for making DIY electronic projects. I hope that I can develop my kit during the maker diploma to be a programmable kit and compatible with different mechanical parts to control it."
+    },
+    {
+     "t": "p",
+     "html": "The description of the first version of my kit:"
+    },
+    {
+     "t": "li",
+     "html": "There will be 3 modes on my kit the user can toggle between them."
+    },
+    {
+     "t": "li",
+     "html": "The first mode is to explain the simple circuit and its components."
+    },
+    {
+     "t": "li",
+     "html": "The second mode is to explain the sensors."
+    },
+    {
+     "t": "li",
+     "html": "The third mode is to explain the energy conversion."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "CAD Process"
+    },
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/01.webp",
+     "w": 423,
+     "h": 512
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "computer-aided design software that you can use for modeling, assembly, drawing, rendering, and animation to create 3D designs. It's also a tool of choice for manufacturing, machining, and industrial design."
+    },
+    {
+     "t": "p",
+     "html": "Using Fusion 360, I started the design process through 4 phases:"
+    },
+    {
+     "t": "li",
+     "html": "Sketching: to create 2D sketches."
+    },
+    {
+     "t": "li",
+     "html": "Extruding: to produce 3D parts."
+    },
+    {
+     "t": "li",
+     "html": "Assembly: to ensure that all parts fit together before fabricating."
+    },
+    {
+     "t": "li",
+     "html": "Saving: Save each part with the extension that we will use later on fabrication."
+    },
+    {
+     "t": "h",
+     "text": "My electronic kit consists of 3 main designs:1) Base Plate 2) Control Box 3) Enclosures"
+    },
+    {
+     "t": "h",
+     "text": "1)Base Plate"
+    },
+    {
+     "t": "p",
+     "html": "This part is the base that organizes all the blocks by snapping them together with its magnets."
+    },
+    {
+     "t": "li",
+     "html": "Design"
+    },
+    {
+     "t": "p",
+     "html": "1.To start sketching, I chose the top plane."
+    },
+    {
+     "t": "p",
+     "html": "2. I drew a 200×250 mm² rectangle."
+    },
+    {
+     "t": "p",
+     "html": "3. I drew a circle with an 11.6mm diameter."
+    },
+    {
+     "t": "p",
+     "html": "4. Finally, I used a rectangular pattern to have 15 circles with a 35 mm distance between each other."
+    },
+    {
+     "t": "li",
+     "html": "Extrusion"
+    },
+    {
+     "t": "p",
+     "html": "I extruded it to 3mm, the same thickness as MDF sheets."
+    },
+    {
+     "t": "p",
+     "html": "The final design of the base plate"
+    },
+    {
+     "t": "h",
+     "text": "2) Control Box"
+    },
+    {
+     "t": "p",
+     "html": "This part is the control unit that holds the Arduino (microcontroller), LCD, and buttons (user interface) to make it easy for the user to toggle between all modes."
+    },
+    {
+     "t": "li",
+     "html": "Design"
+    },
+    {
+     "t": "p",
+     "html": "1. I started with the base part."
+    },
+    {
+     "t": "p",
+     "html": "2. I made a copy from the base to be the top of the box. I made slots for Arduino, LCD, and push buttons."
+    },
+    {
+     "t": "p",
+     "html": "3. Then, I started sketching the side part and on one of the two sides, I made 2 squares for the Arduino jacks."
+    },
+    {
+     "t": "p",
+     "html": "×2"
+    },
+    {
+     "t": "p",
+     "html": "4. Finally, I sketched the front part to fit with all the previous parts."
+    },
+    {
+     "t": "p",
+     "html": "×2"
+    },
+    {
+     "t": "li",
+     "html": "Extrusion"
+    },
+    {
+     "t": "p",
+     "html": "Repeating the same steps as in the base plate, I extruded all parts to 3mm."
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "p",
+     "html": "Front"
+    },
+    {
+     "t": "li",
+     "html": "Assembly"
+    },
+    {
+     "t": "p",
+     "html": "With the assembly feature, I could make joints between parts."
+    },
+    {
+     "t": "p",
+     "html": "I selected an edge from the top part and the other from the LCD to finally be attached."
+    },
+    {
+     "t": "p",
+     "html": "The final design of the base plate"
+    },
+    {
+     "t": "li",
+     "html": "Exporting files in a DXF format"
+    },
+    {
+     "t": "li",
+     "html": "Select the sketch you want to export as a DXF."
+    },
+    {
+     "t": "li",
+     "html": "Press the right-click button and choose (save as DXF)."
+    },
+    {
+     "t": "h",
+     "text": "3) Enclosures"
+    },
+    {
+     "t": "p",
+     "html": "1.To start sketching, I chose the top plane."
+    },
+    {
+     "t": "p",
+     "html": "2. I drew a 56×43 mm² rectangle. I made 3 holes for 3 LEDs and a slot for the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "3. I extruded the sketch to have 20 mm height."
+    },
+    {
+     "t": "p",
+     "html": "2. I drew a 200×250 mm rectangle."
+    },
+    {
+     "t": "li",
+     "html": "Exporting STL Files"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication Process"
+    },
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker CuraSlicing software to prepare the design file to be ready for printing"
+    },
+    {
+     "t": "h",
+     "text": "LaserWork"
+    },
+    {
+     "t": "p",
+     "html": "Software for laser cutting, and engraving. It's also a G-code generator."
+    },
+    {
+     "t": "h",
+     "text": "Machines"
+    },
+    {
+     "t": "h",
+     "text": "Prusa i3 MK2 3D printing machine"
+    },
+    {
+     "t": "h",
+     "text": "Morn MT3050D CO2 laser cutting machine"
+    },
+    {
+     "t": "h",
+     "text": "Material"
+    },
+    {
+     "t": "h",
+     "text": "PLA filament for 3d printing"
+    },
+    {
+     "t": "p",
+     "html": "3mm MDF wood for laser cutting"
+    },
+    {
+     "t": "h",
+     "text": "1)Base Plate"
+    },
+    {
+     "t": "h",
+     "text": "This part is a 250×200×3 mm plate so I chose laser cutting for its fabrication."
+    },
+    {
+     "t": "h",
+     "text": "Files preparing on LaserWork"
+    },
+    {
+     "t": "li",
+     "html": "After exporting my parts to Dxf files, I moved to laserwork to prepare my files for cutting."
+    },
+    {
+     "t": "li",
+     "html": "I prepared it with one layer for cutting and one for scanning and adjusted the machine's speed and power to be ready for cutting."
+    },
+    {
+     "t": "h",
+     "text": "Laser work"
+    },
+    {
+     "t": "p",
+     "html": "PS: the text on the plate is written on Corledraw."
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting Process"
+    },
+    {
+     "t": "li",
+     "html": "I opened the RLD file on the fablab PC to make sure that all parameters were ok."
+    },
+    {
+     "t": "li",
+     "html": "I turned on the machine."
+    },
+    {
+     "t": "li",
+     "html": "I adjusted the focus of the nozzle and tested it using the pulse button."
+    },
+    {
+     "t": "li",
+     "html": "I determined the origin point using the origin button to start cutting from it."
+    },
+    {
+     "t": "li",
+     "html": "I downloaded the file from the pc to the machine."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I ran the machine to start cutting."
+    },
+    {
+     "t": "h",
+     "text": "2)Control Box"
+    },
+    {
+     "t": "h",
+     "text": "Repeating the previous process, I made my box using laser-cut wood."
+    },
+    {
+     "t": "h",
+     "text": "Files preparing on LaserWork"
+    },
+    {
+     "t": "h",
+     "text": "Laser work"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutting Process"
+    },
+    {
+     "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "p",
+     "html": "Front"
+    },
+    {
+     "t": "p",
+     "html": "Final Result of Control Box"
+    },
+    {
+     "t": "h",
+     "text": "3)Enclosures"
+    },
+    {
+     "t": "li",
+     "html": "I used Ultimaker Cura to make slicing and export the g-code for the 3d printer."
+    },
+    {
+     "t": "li",
+     "html": "Parameters Adjustment. Scale: 100% Infill: 10%.Support: to save my print from failure.Adhesion: not neededLayer Height: 0.3Temperature: 215°C"
+    },
+    {
+     "t": "li",
+     "html": "Scale: 100%"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 10%."
+    },
+    {
+     "t": "li",
+     "html": "Support: to save my print from failure."
+    },
+    {
+     "t": "li",
+     "html": "Adhesion: not needed"
+    },
+    {
+     "t": "li",
+     "html": "Layer Height: 0.3"
+    },
+    {
+     "t": "li",
+     "html": "Temperature: 215°C"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/02.webp",
+     "w": 800,
+     "h": 449
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/03.webp",
+     "w": 353,
+     "h": 353
+    },
+    {
+     "t": "h",
+     "text": "Tinker CADTinkercad is a free software for 3D design, electronics, and coding, I used it to design and simulate my circuit."
+    },
+    {
+     "t": "h",
+     "text": "Components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "LEDs"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Resistors"
+    },
+    {
+     "t": "p",
+     "html": "LDR"
+    },
+    {
+     "t": "p",
+     "html": "Push buttons"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Copper wires"
+    },
+    {
+     "t": "p",
+     "html": "Input Components"
+    },
+    {
+     "t": "li",
+     "html": "LDR"
+    },
+    {
+     "t": "li",
+     "html": "Push Button"
+    },
+    {
+     "t": "li",
+     "html": "POT"
+    },
+    {
+     "t": "p",
+     "html": "Action Components"
+    },
+    {
+     "t": "li",
+     "html": "LEDs"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Others"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Resistors"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Of Control Box"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Of Enclosures"
+    },
+    {
+     "t": "p",
+     "html": "9V Battery"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "LDR Circuit"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer Circuit"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/04.webp",
+     "w": 729,
+     "h": 729
+    },
+    {
+     "t": "p",
+     "html": "LEDs Circuit"
+    },
+    {
+     "t": "p",
+     "html": "Final Result Of Components"
+    },
+    {
+     "t": "p",
+     "html": "Final Result Of Base Plate"
+    },
+    {
+     "t": "p",
+     "html": "Final Result Of Control Box"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/05.webp",
+     "w": 800,
+     "h": 644
+    },
+    {
+     "t": "video",
+     "yt": "SGx-NhZfYXo"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Ahmed Ibrahim helped me build the skeletal of my code and he helped me with snap-fit design."
+    },
+    {
+     "t": "p",
+     "html": "Maram was very supportive and helpful all the time."
+    },
+    {
+     "t": "p",
+     "html": "Hussein ( Fablab specialist), Who helped me in the maker space"
+    },
+    {
+     "t": "p",
+     "html": "Omar ( Fablab specialist), Who helped me in soldering and finding fast solutions."
+    },
+    {
+     "t": "p",
+     "html": "Rowa and Bassant supported me a lot."
+    },
+    {
+     "t": "p",
+     "html": "Finally, big thanks to all my friends in A1&amp;A2 especially Asmaa who is sharing with me all the marvelous moments I live and I am still learning a lot from you."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "At first, I felt that the project was very easy, but because I started late and did not plan well from the beginning, problems began to appear, and there was not enough time to solve them."
+    },
+    {
+     "t": "p",
+     "html": "1) It took a lot to imagine a working design for the enclosure. First, my instructor, Ahmed Ibrahim, suggested that we can use a snap-fit to close the enclosure, but I had many problems with its design. One of those problems is that I use a parametric design, so when I was trying to change dimensions, the snap-fit was damaged. Another problem was that there was interference between the parts. So I changed to using screws and nuts to close my enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Future Plan: I think I will work on snap fit design again until it works insha'Allah"
+    },
+    {
+     "t": "p",
+     "html": "2) When I found the working design for my enclosure, I made a big mistake in taking dimensions, which cost me time and material, so I had just 4 working components."
+    },
+    {
+     "t": "p",
+     "html": "The mistake is neglecting the thickness of the enclosure so always I will remind myself to remember the thickness."
+    },
+    {
+     "t": "p",
+     "html": "3) Program a button (back to the main menu)."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Learning PCB to minimize the wiring hassle."
+    },
+    {
+     "t": "li",
+     "html": "enhancing my design skills to reach the best version of enclosures"
+    },
+    {
+     "t": "li",
+     "html": "Making an enclosure for Arduino as a component of the kit."
+    },
+    {
+     "t": "li",
+     "html": "Working on the development of the code to have"
+    },
+    {
+     "t": "li",
+     "html": "User guide."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "F3D Files"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "STL Files"
+    },
+    {
+     "t": "p",
+     "html": "E-blox.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at halabntgamal@gmail.com"
+    }
+   ]
+  }
+ ]
+}

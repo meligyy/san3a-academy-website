@@ -1,0 +1,475 @@
+{
+ "slug": "dina-afifi-levitating-moon",
+ "name": "Dina Afifi",
+ "project": "Levitating Moon",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Lighting & Decor",
+ "type": "Lamp & Light",
+ "tech": "Mechanical Linkages",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-dinaafifi/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-dinaafifi",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/dina-afifi-levitating-moon/cover.jpg",
+  "w": 1000,
+  "h": 1029
+ },
+ "videos": [],
+ "words": 1610,
+ "thin": false,
+ "excerpt": "I have a deep connection with the moon and its energy. I use decor to create a harmonious, cozy atmosphere reflecting my lunar love.",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Levitating Moon"
+    },
+    {
+     "t": "h",
+     "text": "Project Ideation"
+    },
+    {
+     "t": "p",
+     "html": "I have a deep connection with the moon and its energy. I use decor to create a harmonious, cozy atmosphere reflecting my lunar love."
+    },
+    {
+     "t": "p",
+     "html": "so when I did some research about smart projects I found this<a href=\"https://dzone.com/articles/diy-wireless-magnetic-levitating-moon-lamp\" rel=\"nofollow ugc noopener\" target=\"_blank\">wireless magnetic levitating moon</a>."
+    },
+    {
+     "t": "p",
+     "html": "I liked the idea and I wanted to add some features a clock to know the time and a sensor that detects if the body of the moon closes the base turns on lights."
+    },
+    {
+     "t": "h",
+     "text": "Project Construction"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components that are mounted into the design."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 to make the sketches and the whole design."
+    },
+    {
+     "t": "h",
+     "text": "For the base :"
+    },
+    {
+     "t": "p",
+     "html": "First, I skitched the top of the base it contains 3 parts, the first a hexagon with the polygon tool and defined 6 lined dimensions 105 cm and I made a circle hole in the center for the neopixel ring and holes for the nails. Then made the joints and the t-slot hole (make it one time and use a circle pattern to make it symmetric and adjusted)"
+    },
+    {
+     "t": "p",
+     "html": "Then I make some holes for the IR at the three parts of the top, to easily mount it (used project and dimension schematic for some parts)"
+    },
+    {
+     "t": "p",
+     "html": "extrude the parts to 3mm"
+    },
+    {
+     "t": "p",
+     "html": "The second (middle) part is a hexagon shape made by a polygon tool and circles for magnets draw one 13 mm circle and use a circle pattern to make a symmetric, then skitch the holes of LEDs on the ring take its dimensions and with rectangle tool draw a square and make a circle pattern for it."
+    },
+    {
+     "t": "p",
+     "html": "Tthen, I skitched the bottom of the base into a hexagon with the polygon tool and defined 6 lined dimensions 105 cm, then made the joints and the t-slot hole (make it one time and use a circle pattern to make it symmetric and adjusted). but leave one side for the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "The last part is very simple it's for holding the magnets from falling .draw a hexagon with 80 mm dimension sides with a polygon tool, and draw a c with 85m dimension at the center of the polygon, then for the wires of the ring draw a place with rectangle tool as shown."
+    },
+    {
+     "t": "p",
+     "html": "Now draw the sides of the base,"
+    },
+    {
+     "t": "p",
+     "html": "it's six sides every side is drawn as a rectangle with the rectangle tool, and make the joints and the t-slot hole, I projected LCD and Arduino dimensions from grab cad or you may search for the dimensions <a href=\"https://www.google.com/search?q=16*2+lcd+display+dimensions&amp;sxsrf=ALiCzsa8U-hSy5uAJG2ictdGa_CyhKHWNw:1664318985606&amp;source=lnms&amp;tbm=isch&amp;sa=X&amp;ved=2ahUKEwjz8bevh7b6AhWIgv0HHXTAABMQ_AUoAXoECAIQAw&amp;biw=1366&amp;bih=617&amp;dpr=1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>, <a href=\"https://www.google.com/search?q=arduino+uno+dimensions&amp;tbm=isch&amp;ved=2ahUKEwiCy4qY5NCBAxW1picCHW7NCqcQ2-cCegQIABAA&amp;oq=arduino+uno+dimensions&amp;gs_lcp=CgNpbWcQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIGCAAQBxAeMgYIABAHEB4yBggAEAcQHjIGCAAQBxAeUOkzWOZeYIZyaABwAHgAgAHgAogBoBqSAQcwLjMuMS44mAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&amp;sclient=img&amp;ei=G0QXZcLRNrXNnsEP7pqruAo&amp;bih=617&amp;biw=1366\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>"
+    },
+    {
+     "t": "p",
+     "html": "I extruded the parts to 3 mm and dragged the grab cad component and added it to the parts, finally added a purple to the wood appearance."
+    },
+    {
+     "t": "h",
+     "text": "For the floating part :"
+    },
+    {
+     "t": "p",
+     "html": "I sketched a circle with a 133 mm diameter and made a circle hole with a diameter of 75 mm to let the lights of LEDs on the base appear, added some holes to the 3mm nails, and copied two parts of it."
+    },
+    {
+     "t": "p",
+     "html": "one part with the same design."
+    },
+    {
+     "t": "p",
+     "html": "and the other made circles to hold the magnet with a 12 mm diameter and made a circle pattern to it around the center of the big circle with a diameter of 80 mm."
+    },
+    {
+     "t": "p",
+     "html": "extruded the parts to 3mm and joined together."
+    },
+    {
+     "t": "p",
+     "html": "for 3D sticks , i drew by a rectangle tool 4*4mm square and circle of 6mm diameter and extruded to differnt lengths 40,50and 60 mm"
+    },
+    {
+     "t": "p",
+     "html": "the final design jointing all parts together."
+    },
+    {
+     "t": "h",
+     "text": "For laser parts:"
+    },
+    {
+     "t": "p",
+     "html": "Laser CAd to prepare the files"
+    },
+    {
+     "t": "p",
+     "html": "el malky laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "2 sheets of 30*50 ply wood 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "put the dxf files on laser cad and try to adjust the parts to fit the sheet."
+    },
+    {
+     "t": "p",
+     "html": "set the settings of cut at speed 20(you can put it at 15) and power 70."
+    },
+    {
+     "t": "p",
+     "html": "upload the files to the machine and let's cut some wood."
+    },
+    {
+     "t": "h",
+     "text": "For 3D parts:"
+    },
+    {
+     "t": "p",
+     "html": "I used Cura.to adjust the part"
+    },
+    {
+     "t": "p",
+     "html": "adjust the stl file in cura."
+    },
+    {
+     "t": "p",
+     "html": "glowing pla filament."
+    },
+    {
+     "t": "p",
+     "html": "set the settings with % infill, 0.15 thickness, brim, and no support and slice it save the g code."
+    },
+    {
+     "t": "p",
+     "html": "I used a Prusa i3 mk2 machine"
+    },
+    {
+     "t": "p",
+     "html": "upload the g code in the SD card, insert it into the machine, download the file, and let's fabricate."
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics & Power Management"
+    },
+    {
+     "t": "p",
+     "html": "LCD 2*16 to show the clock."
+    },
+    {
+     "t": "p",
+     "html": "I used Arduino UNO to be the MASTER MIND and control the whole circuit and its functions"
+    },
+    {
+     "t": "p",
+     "html": "relay to control the ring power to turn it on and off like a switch."
+    },
+    {
+     "t": "p",
+     "html": "RTC ds3231 to know the real-time and date"
+    },
+    {
+     "t": "p",
+     "html": "mini breadboard to connect the wires together."
+    },
+    {
+     "t": "p",
+     "html": "HC-05 Bluetooth module to control the LED."
+    },
+    {
+     "t": "p",
+     "html": "jumpers male\\ male, female \\male to connect the components."
+    },
+    {
+     "t": "p",
+     "html": "neopixel ring 16."
+    },
+    {
+     "t": "p",
+     "html": "I used fritzing to explain the circuit"
+    },
+    {
+     "t": "p",
+     "html": "the circuit with all components let's explain it simply way."
+    },
+    {
+     "t": "p",
+     "html": "first, connect the step-down, the VIN pin, and the ground of the step-down to the VIN and ground of the Arduino, and the v out of the step-down and 5v and ground of Arduino to the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "connect the Bluetooth as soft serial RX of Bluetooth to pin 2 in Arduino and of Bluetooth to pin 3 of Arduino, the ground to ground, and VCC to 5 v."
+    },
+    {
+     "t": "p",
+     "html": "I connected it in digital pins as soft serial to change the code and upload it to Arduino easily without unplug the Bluetooth every time uploading the code."
+    },
+    {
+     "t": "p",
+     "html": "FOR TIME CIRCUIT:"
+    },
+    {
+     "t": "p",
+     "html": "connect the LCD at I2c pins on Arduino, and RTC at 5A, and 4A pins of Arduino."
+    },
+    {
+     "t": "p",
+     "html": "FOR RING CIRCUIT:"
+    },
+    {
+     "t": "p",
+     "html": "now connect the relay (DC-) ground with the step-down (out-) ground, and com pin to (DC+) to 5v of step down on the breadboard, then connect to pin 9 of Arduino, and finally to VCC of LEDs ring."
+    },
+    {
+     "t": "p",
+     "html": "then connect the ring to pin 7 of Arduino and the ground of the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "Connect the IR sensor ground to ground of Arduino and VCC to 5v of Arduino on the breadboard, finally out the pin to pin 8 on Arduino"
+    },
+    {
+     "t": "p",
+     "html": "9v adaptor to power the Arduino and components."
+    },
+    {
+     "t": "p",
+     "html": "DC-DC step-down converter to convert 9v to 5 v with 1.5 Amp to power the neo pixel ring because it requires a high current."
+    },
+    {
+     "t": "h",
+     "text": "Project Programming"
+    },
+    {
+     "t": "p",
+     "html": "First I included the needed libraries for the neopixel ring ( Adafruit), RTC (RTClib.h), LCD ( liquid crystal) ad for Bluetooth (software serial. h)."
+    },
+    {
+     "t": "p",
+     "html": "For the pixel ring define pin 6."
+    },
+    {
+     "t": "p",
+     "html": "For Bluetooth define pin TX at pin 2, pin RX at pin 3."
+    },
+    {
+     "t": "p",
+     "html": "For RTC add char with weekdays to define them and call them easily in the code."
+    },
+    {
+     "t": "p",
+     "html": "At void setup, I identified the serial communication and ring start and LCD, then put a condition to begin the RTC and adjust it's time and date to the laptop time then at last I identified the pins mode with which one is input or output."
+    },
+    {
+     "t": "p",
+     "html": "for the neopixel ring mood, I mixed between simple code and hard code <a href=\"https://lastminuteengineers.com/ws2812b-arduino-tutorial/#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">This Article</a> helped me a lot, I chose snow falke code and changed the color of the LED from <a href=\"https://www.google.com/search?q=rgb+color+codes+numbers&amp;tbm=isch&amp;ved=2ahUKEwj3lo2C4tKBAxW5rycCHdc8A8cQ2-cCegQIABAA&amp;oq=rgb+color+numbers&amp;gs_lcp=CgNpbWcQARgEMgQIIxAnMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBwgAEBgQgARQAFgAYMYqaABwAHgAgAF2iAF2kgEDMC4xmAEAqgELZ3dzLXdpei1pbWfAAQE&amp;sclient=img&amp;ei=RE4YZffkGLnfnsEP1_mMuAw&amp;bih=651&amp;biw=1366\" rel=\"nofollow ugc noopener\" target=\"_blank\">the RGB palette</a>and there were examples in the \"Adfruit neopixel. h\" library called (no delays)."
+    },
+    {
+     "t": "p",
+     "html": "And define IR and relay pins."
+    },
+    {
+     "t": "p",
+     "html": "and define mills and delays with their integers which is important for the neopixel rind that controls different modes of lighting."
+    },
+    {
+     "t": "p",
+     "html": "for the clock, I set a clock void that defines the date of the day and month, the day of the week, and finally the clock time of hours and minutes.<a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-ds3231-rtc-with-arduino-and-diy-digital-clock\" rel=\"nofollow ugc noopener\" target=\"_blank\">This site</a> helped me to make the code."
+    },
+    {
+     "t": "p",
+     "html": "For void loop call clock code, and if the IR sensor is high incoming data is 6 no lights on."
+    },
+    {
+     "t": "p",
+     "html": "If IR is low the lights are on at the default mode(snowflake)"
+    },
+    {
+     "t": "p",
+     "html": "if incoming data is 1 play the first mode purple, if 2 play turquoise, if 3 play rainbow1, if 4 play rainbow10"
+    },
+    {
+     "t": "p",
+     "html": "if 5 play the default white snowflake."
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing"
+    },
+    {
+     "t": "p",
+     "html": "First, I tested the floating feature. I assembled the top of the base parts with magnets, and the floating parts with magnets and tested their float. it depends on the same polarity of magnets that make repulsion. It's balanced and move freely"
+    },
+    {
+     "t": "p",
+     "html": "then I put the components and connected them the same way explained in the fritzing circuit after checking the fabrication and every component individually."
+    },
+    {
+     "t": "p",
+     "html": "I tested the glowy parts and it was magnificent."
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "Thanks to my instructor Ahmed Atef 💐 , he was follwing up with me till the last minute and helped me alot."
+    },
+    {
+     "t": "p",
+     "html": "a big thanks to Abdalrahman oraby ✨,helped me to finish the code."
+    },
+    {
+     "t": "p",
+     "html": "and I can't forget my college encouraged me (Norhan, Mohamed Ali, and Ghareeb)."
+    },
+    {
+     "t": "p",
+     "html": "thanks to the sites i searched on it to learn more"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/results?search_query=hw+to+control+neopiel+ring+16\" rel=\"nofollow ugc noopener\" target=\"_blank\">YouTube</a> and git hub,"
+    },
+    {
+     "t": "h",
+     "text": "Overcoming Challenges"
+    },
+    {
+     "t": "p",
+     "html": "The first circuit I made was weak so I added a relay and stepped down to regulate the circuit of the ring with 9 v power, the step-down regulated the 9v and powered the neopixel ring with 5v and high current as it requires."
+    },
+    {
+     "t": "p",
+     "html": "The curve of the laser machine made the holes of the t-slot smaller than the design, and also I added new components that I wasn't mounting holes for, so I used a mini drill to adjust the design."
+    },
+    {
+     "t": "h",
+     "text": "Future Work"
+    },
+    {
+     "t": "p",
+     "html": "if there was more time I would add an Alarm &amp; day-starting message; from your mobile, you can adjust an alarm, and it won't shut down until you stand up and shake the device."
+    },
+    {
+     "t": "p",
+     "html": "I would make the floating part 3D printing Because its weight is lighter, and add more magnets that will make the repulsion stronger."
+    },
+    {
+     "t": "p",
+     "html": "i wouldmake the moon body by the glow pla"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Floating moon .f3d"
+    },
+    {
+     "t": "p",
+     "html": "DXF files"
+    },
+    {
+     "t": "p",
+     "html": "Flaoting moon. fzz"
+    },
+    {
+     "t": "p",
+     "html": "Moon code.ino"
+    },
+    {
+     "t": "p",
+     "html": "Floating moon .f3z"
+    },
+    {
+     "t": "p",
+     "html": "STL files"
+    },
+    {
+     "t": "p",
+     "html": "All parts. AI"
+    },
+    {
+     "t": "p",
+     "html": "Qirat Store"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,790 @@
+{
+ "slug": "zeyad-tarek-bluetooth-smart-controller",
+ "name": "Zeyad Tarek",
+ "project": "Bluetooth Smart Controller",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Smart Home & Automation",
+ "type": "Smart Switch & Remote",
+ "tech": "App & Wireless Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-zeyadtarek",
+ "pages": [
+  {
+   "title": "Ziad Tarek",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/home"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-5-journal"
+  },
+  {
+   "title": "Week #6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-6-journal"
+  },
+  {
+   "title": "Week #7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-7-journal"
+  },
+  {
+   "title": "Week #8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-zeyadtarek/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/zeyad-tarek-bluetooth-smart-controller/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 1887,
+ "thin": false,
+ "excerpt": "I have long been interested in smart devices that are controlled remotely, as I see them in many devices around me, and thus I was inspired to want them to be controlled via a smartphone.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I have long been interested in smart devices that are controlled remotely, as I see them in many devices around me, and thus I was inspired to want them to be controlled via a smartphone."
+    },
+    {
+     "t": "p",
+     "html": "When I got to know the Arduino and learned more about it and how the device can be controlled with it, the idea of my project came to mind, which is a car with an automatic mark that can be controlled via a Bluetooth module to select from the device. Smartphone using Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "Currently, the command can be started from the ground and controlled to another place by giving a command from the smartphone to the car and then to the desired location."
+    },
+    {
+     "t": "p",
+     "html": "A big problem has emerged, which is that it tends towards things and time, changing the form of the project and changing the form of the outputs, turning them into robots that destroy things."
+    },
+    {
+     "t": "p",
+     "html": "Robots destroying things what do we mean by that"
+    },
+    {
+     "t": "p",
+     "html": "I mean, it's a new, empty car, and at the end of the arm there is a shape of a shovel, or a shovel, which is the means that will demolish various things."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/01.webp",
+     "w": 195,
+     "h": 214
+    },
+    {
+     "t": "p",
+     "html": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "UltiMaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "RD_Work"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KCLuAIu8xPSE2HBBfzgnqgm33U3B6sGs/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1KCLuAIu8xPSE2HBBfzgnqgm33U3B6sGs/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KYGpzXZch-dFeiZ0Ef2qfM1PiQPpONo5/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1KYGpzXZch-dFeiZ0Ef2qfM1PiQPpONo5/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1A9qeGXII60Niy9iQBHf3lbgQJkGPrOPc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1A9qeGXII60Niy9iQBHf3lbgQJkGPrOPc/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "The first thing I made was the first part, which was the horizontal part of the car, and I began to take into account the presence of different things that would be installed on this part."
+    },
+    {
+     "t": "p",
+     "html": "The second part that I started making is also a horizontal part, but the horizontal part is the upper part, also taking into account that there will be something that will be attached like the letter L coming from the lower part."
+    },
+    {
+     "t": "p",
+     "html": "The letter L is the letter to which the arm will be attached."
+    },
+    {
+     "t": "p",
+     "html": "The third part, which is the face of the car, has an open slot for the battery wires to enter."
+    },
+    {
+     "t": "p",
+     "html": "The fourth part is like the third part, but this part is completely closed"
+    },
+    {
+     "t": "p",
+     "html": "The fifth part is the side part that will have the wheels"
+    },
+    {
+     "t": "p",
+     "html": "I took a copy of part 5 to make part 6 to be in the same format as part 5."
+    },
+    {
+     "t": "p",
+     "html": "This is the final form of the project, but modifications were made to the sides of the car due to the easy installation of the wheels."
+    },
+    {
+     "t": "p",
+     "html": "The design has been changed in the two side parts due to the wheels"
+    },
+    {
+     "t": "p",
+     "html": "The first thing I opened was the 360 Fusion program and started making the parts for the project and making New Component and making sure that all the lines were Fully Define. Then I started making the means of connecting the parts to each other using T Slot. Then I started making each part in the Component, then I made a Joint between each Component, then after Once you're done, start saving the project"
+    },
+    {
+     "t": "p",
+     "html": "Save DXF file for Laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "I started preparing the parts for the project on the Laser Work program. I started by adjusting the machine’s settings at 30 speed and 55 speed, then I started downloading the file."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1z0MfPfDUfi0ruA1jljNVxbxEbmSmaaJ-/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1z0MfPfDUfi0ruA1jljNVxbxEbmSmaaJ-/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1jQdA5tzIEiZDY2rcDHNjafuLK1Ephm0u/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1jQdA5tzIEiZDY2rcDHNjafuLK1Ephm0u/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "Then I started with a very important step, which is working on the three-dimensional parts in the project. They were worked on very carefully. The first design was done in Fision, then the parts were attached to Cura."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1SAMnPfbCNrLm1RbbFmOu1MjBdHbgsDJc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1SAMnPfbCNrLm1RbbFmOu1MjBdHbgsDJc/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1eT62SVgM3ZFYjb5hUt4hchQ26GpucBbC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1eT62SVgM3ZFYjb5hUt4hchQ26GpucBbC/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "DXF"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1z0MfPfDUfi0ruA1jljNVxbxEbmSmaaJ-/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1z0MfPfDUfi0ruA1jljNVxbxEbmSmaaJ-/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1jQdA5tzIEiZDY2rcDHNjafuLK1Ephm0u/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1jQdA5tzIEiZDY2rcDHNjafuLK1Ephm0u/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "STL"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1SAMnPfbCNrLm1RbbFmOu1MjBdHbgsDJc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1SAMnPfbCNrLm1RbbFmOu1MjBdHbgsDJc/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1eT62SVgM3ZFYjb5hUt4hchQ26GpucBbC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1eT62SVgM3ZFYjb5hUt4hchQ26GpucBbC/view?usp=sharing</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/02.webp",
+     "w": 800,
+     "h": 450
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/03.webp",
+     "w": 194,
+     "h": 231
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth module application"
+    },
+    {
+     "t": "p",
+     "html": "The forms of data that will be sent to the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "The type of data that will be sent to the Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "Circuit diagram"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Step Down Converter"
+    },
+    {
+     "t": "p",
+     "html": "LM298"
+    },
+    {
+     "t": "p",
+     "html": "Battery 9v"
+    },
+    {
+     "t": "h",
+     "text": "Bluetooth Module"
+    },
+    {
+     "t": "p",
+     "html": "Wires male female"
+    },
+    {
+     "t": "p",
+     "html": "the electronic circuit is an Arduino uno that takes the input from the Bluetooth module and gives an output to the dc motor to make the car moves or to the servo motor to move the arm"
+    },
+    {
+     "t": "p",
+     "html": "the most important components that makes the system smart are the Arduino and the Bluetooth module that allows me to control the system from distance"
+    },
+    {
+     "t": "p",
+     "html": "Input// Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "Output// dc motor,, servo motor"
+    },
+    {
+     "t": "p",
+     "html": "Brain// Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "software"
+    },
+    {
+     "t": "p",
+     "html": "1- Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "2- tinker cad"
+    },
+    {
+     "t": "p",
+     "html": "components and function of each"
+    },
+    {
+     "t": "p",
+     "html": "1- Arduino board: controlling the whole system"
+    },
+    {
+     "t": "p",
+     "html": "2- DC motor: making the car moves"
+    },
+    {
+     "t": "p",
+     "html": "3- servo motor: making the arm moves"
+    },
+    {
+     "t": "p",
+     "html": "4-battery 9v: power supply of the system"
+    },
+    {
+     "t": "p",
+     "html": "5-Bluetooth module: receives the input from the smartphone and send it to the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "6- LM298: controlling the speed of the DC motors"
+    },
+    {
+     "t": "p",
+     "html": "7- wires male female:"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard: connect components together"
+    },
+    {
+     "t": "p",
+     "html": "I used a battery 9 v as my power supply"
+    },
+    {
+     "t": "p",
+     "html": "I selected it according to the maximum power i will use in the electronic circuit"
+    },
+    {
+     "t": "p",
+     "html": "I used battery instead of charger because the movement of the car"
+    },
+    {
+     "t": "p",
+     "html": "To choose the right power supply for my project, I will need to consider the power requirements of each component in the project and the total power consumption of the entire system. Here are some general steps we can follow to choose the right power source for the project:"
+    },
+    {
+     "t": "p",
+     "html": "Determine the power requirements for each component: Determine the voltage and current requirements for each component in the project. This information is usually available in the component data sheet or technical specification."
+    },
+    {
+     "t": "p",
+     "html": "Calculate total power consumption: Once you determine the power requirements for each component, you can calculate the total power consumption of your system. This can be done by adding up the power requirements of each component."
+    },
+    {
+     "t": "p",
+     "html": "The first component is the servo motor, which needs a maximum of 6 volts, the second component is the Bluetooth module, which needs a maximum of 6 volts, the third component is the DC motor, which needs 9 volts, and the LM298, which needs 9 volts. I will use Step Down to output 5 volts. I will use them to feed the servo."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "char incomingdata='0';"
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Servo.h&gt;"
+    },
+    {
+     "t": "p",
+     "html": "Servo myservo;"
+    },
+    {
+     "t": "p",
+     "html": "float pos = 0;"
+    },
+    {
+     "t": "p",
+     "html": "#define IN1 A0"
+    },
+    {
+     "t": "p",
+     "html": "#define IN2 A1"
+    },
+    {
+     "t": "p",
+     "html": "#define IN3 A2"
+    },
+    {
+     "t": "p",
+     "html": "#define IN4 A3"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "Serial.begin(9600);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN1,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN2,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN3,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN4,OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.attach(9);"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(0);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "while (Serial.available() == 0) ;"
+    },
+    {
+     "t": "p",
+     "html": "incomingdata = Serial.read();"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(incomingdata);"
+    },
+    {
+     "t": "p",
+     "html": "Serial.println(pos);"
+    },
+    {
+     "t": "p",
+     "html": "if (incomingdata=='1'){"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN3,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN4,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if(incomingdata=='2')"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1,HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN3,HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN4,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "else if(incomingdata=='3')"
+    },
+    {
+     "t": "p",
+     "html": "{"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN1,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN2,HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN3,LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(IN4,HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "if (incomingdata == '5') {"
+    },
+    {
+     "t": "p",
+     "html": "pos += 22.5;"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(pos);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "} else if (incomingdata == '6') {"
+    },
+    {
+     "t": "p",
+     "html": "//pos -= 22.5;"
+    },
+    {
+     "t": "p",
+     "html": "pos -= 22.5;"
+    },
+    {
+     "t": "p",
+     "html": "myservo.write(pos);"
+    },
+    {
+     "t": "p",
+     "html": "delay(50);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "Step 1"
+    },
+    {
+     "t": "p",
+     "html": "First, I defined all the variables in my code and defined the type of data that would be sent through the Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "Step 3"
+    },
+    {
+     "t": "p",
+     "html": "The loop() function is the main body of the program that runs continuously as long as the Arduino board is powered on. The loop() function contains two main sections: reading serial input and controlling the motor and sensor outputs."
+    },
+    {
+     "t": "p",
+     "html": "The first section of the loop() function checks whether there is any data available in the serial buffer using the Serial.available() function. If there is data available, the function reads a character from the serial buffer using the Serial.read() function and stores it in the direction variable. The direction variable is then used to control the motor outputs by setting the appropriate input pins of the motor driver to the appropriate logic levels using the digitalWrite()"
+    },
+    {
+     "t": "p",
+     "html": "Step 5"
+    },
+    {
+     "t": "p",
+     "html": "Step 2"
+    },
+    {
+     "t": "p",
+     "html": "The void setup() function is a pre-defined function in the Arduino programming language that is executed once when the board is powered on or reset. The setup() function is used to initialize the board and set up any necessary configurations or variables before the main program loop begins executing in the void loop() function."
+    },
+    {
+     "t": "p",
+     "html": "In my Void Setup, I defined each IN of the motor drive and defined the servo pin, which is bin 9."
+    },
+    {
+     "t": "p",
+     "html": "Step 4"
+    },
+    {
+     "t": "p",
+     "html": "If data 1 is sent from the Bluetooth module to the Arduino, the car is stopped, if 2 is sent, the car is started forward, if 3 is sent, the car is started in reverse, and if 5 is sent, the arm is raised up and 6 is sent, the arm is lowered down."
+    },
+    {
+     "t": "p",
+     "html": "Step 6"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1_SgHVGG8wU8029UN1TI1jP1epUp4Yfbz/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1_SgHVGG8wU8029UN1TI1jP1epUp4Yfbz/view?usp=sharing</a>"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The stage of assembling the manufactured components"
+    },
+    {
+     "t": "p",
+     "html": "the beginning"
+    },
+    {
+     "t": "p",
+     "html": "Connecting motor wires"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/04.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Testing the motors"
+    },
+    {
+     "t": "p",
+     "html": "electrical circuit"
+    },
+    {
+     "t": "p",
+     "html": "Battery wires"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/05.webp",
+     "w": 800,
+     "h": 394
+    },
+    {
+     "t": "p",
+     "html": "Side assembly"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1am9TnpSgDNefNuGmFoChESVXe5_6uRX8/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1am9TnpSgDNefNuGmFoChESVXe5_6uRX8/view?usp=sharing</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1FO9PvWRW9sdXRkm1cl6IyM1stOqW3fin/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1FO9PvWRW9sdXRkm1cl6IyM1stOqW3fin/view?usp=sharing</a>"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This is the first project I was going to make, but the builder Hala told me that it is very difficult to make because the capabilities are limited and Instructor Menna also sent me video clips of different robots."
+    },
+    {
+     "t": "p",
+     "html": "She put forward the idea of this project to make it and complete it, but unfortunately there were some problems that I faced in making it, which was the amount of wood and my PLA in the diploma, and I was also unable to make it, so I thought of making something simple and easy that simulates reality and possibilities."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/md23w-abdelrahmanamin/final-project-journal\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://sites.google.com/san3atech.com/md23w-abdelrahmanamin/final-project-journal</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/final-project-journal\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/final-project-journal</a>"
+    },
+    {
+     "t": "p",
+     "html": "Student pages from Maker Winter 2023 are very valuable pages and helped me greatly"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/06.webp",
+     "w": 800,
+     "h": 394
+    },
+    {
+     "t": "p",
+     "html": "The first thing that posed a big challenge was the sides of the car, because the wheel did not fit on the right and left sides of the car, so the side that had been manufactured had to be discarded and another side with an inclined shape had to be built to place the wheel comfortably."
+    },
+    {
+     "t": "p",
+     "html": "When I built the diagonal corners, the corners were very weak, which led to them breaking, so I made another one, but without a rectangular opening in the corner."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would like to add more sensors to improve system performance"
+    },
+    {
+     "t": "p",
+     "html": "As an infrared sensor so that the arm does not collide with anything and therefore I will have great control over the arm, I will use the ultrasonic sensor to make the car detect objects on the ground more accurately and this will give me more control over the car."
+    },
+    {
+     "t": "p",
+     "html": "A sensor gives a signal when the arm holds the body, and more. I will add a clutch and a fair number of axles, and develop the project further."
+    },
+    {
+     "t": "p",
+     "html": "If I had more pieces of wood and more grams of PLA, I would have made the arm with 6 axes and I would have great control over them."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "rld,, DXF"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 1"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 2"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    }
+   ]
+  }
+ ]
+}

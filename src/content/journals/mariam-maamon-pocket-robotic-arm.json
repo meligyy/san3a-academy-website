@@ -1,0 +1,458 @@
+{
+ "slug": "mariam-maamon-pocket-robotic-arm",
+ "name": "Mariam Maamon",
+ "project": "Pocket Robotic Arm",
+ "round": "Winter 2022",
+ "roundKey": 20221,
+ "theme": "Robotics & Vehicles",
+ "type": "Robot Arm",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/view/mariam-maamon/final-project-journal",
+ "site": "https://sites.google.com/view/mariam-maamon",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/view/mariam-maamon/home"
+  },
+  {
+   "title": "Final Project Showcasing",
+   "url": "https://sites.google.com/view/mariam-maamon/final-project-showcasing"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-4-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/view/mariam-maamon/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/view/mariam-maamon/final-project-proposal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mariam-maamon-pocket-robotic-arm/cover.jpg",
+  "w": 755,
+  "h": 489
+ },
+ "videos": [
+  {
+   "yt": "gH8kPhX0Hhw"
+  }
+ ],
+ "words": 789,
+ "thin": false,
+ "excerpt": "A pocket size robotic arm to grip objects, controlled by potentiometers, inspired by MeArm design.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A pocket size robotic arm to grip objects, controlled by potentiometers, inspired by MeArm design."
+    },
+    {
+     "t": "video",
+     "yt": "gH8kPhX0Hhw"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software: Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Process:"
+    },
+    {
+     "t": "p",
+     "html": "1- Get the MeArm design from the internet"
+    },
+    {
+     "t": "p",
+     "html": "2- Redesign the base part to make the enclosure and put the electronics components"
+    },
+    {
+     "t": "p",
+     "html": "a- Edit base width to fit the Arduino and the breadboard (120 * 200)mm"
+    },
+    {
+     "t": "p",
+     "html": "b- Extrude the base (3mm thickness)."
+    },
+    {
+     "t": "p",
+     "html": "c- On the backside of the base make a new sketch to draw the enclosure backside."
+    },
+    {
+     "t": "p",
+     "html": "d- Extrude the backside (3mm thickness)."
+    },
+    {
+     "t": "p",
+     "html": "e- Combine the 2 previous parts to cut the holes in the base."
+    },
+    {
+     "t": "p",
+     "html": "f- On the base left side make a new sketch and draw the enclosure left side"
+    },
+    {
+     "t": "p",
+     "html": "g- Extrude"
+    },
+    {
+     "t": "p",
+     "html": "h- Combine to cut the base and the backside."
+    },
+    {
+     "t": "p",
+     "html": "i- Repeat the previous steps again with the right and top sides."
+    },
+    {
+     "t": "p",
+     "html": "j- Join the Arduino to the base"
+    },
+    {
+     "t": "p",
+     "html": "k- Project the Arduino sketch on the base and extrude to cut the holes (screws holes)"
+    },
+    {
+     "t": "p",
+     "html": "l- Project with the backside to make holes for the power adaptor and USB cable"
+    },
+    {
+     "t": "p",
+     "html": "m- Make holes for the potentiometers on the top."
+    },
+    {
+     "t": "p",
+     "html": "n- Finally save DXF files for each component using DXF4Laser ADD IN."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/01.webp",
+     "w": 799,
+     "h": 554
+    },
+    {
+     "t": "p",
+     "html": "1- Import DXF files to Laserwork"
+    },
+    {
+     "t": "p",
+     "html": "2- Download to the machine"
+    },
+    {
+     "t": "p",
+     "html": "3- Set the origin point and track frame"
+    },
+    {
+     "t": "p",
+     "html": "4- Select the file and Run"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/02.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Input: 3 Potentiometers"
+    },
+    {
+     "t": "li",
+     "html": "To control (Base - Arm - Gripper)"
+    },
+    {
+     "t": "p",
+     "html": "Output: 4 Servos"
+    },
+    {
+     "t": "li",
+     "html": "2 Servos for the Arm (pin 10)"
+    },
+    {
+     "t": "li",
+     "html": "1 for the Base (pin 9)"
+    },
+    {
+     "t": "li",
+     "html": "1 for the Gripper (pin 11)"
+    },
+    {
+     "t": "p",
+     "html": "Controller: Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Power source: 9V - 2A adapter"
+    },
+    {
+     "t": "p",
+     "html": "(to power the Arduino through vin pin)"
+    },
+    {
+     "t": "p",
+     "html": "Others:"
+    },
+    {
+     "t": "li",
+     "html": "Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Wires"
+    },
+    {
+     "t": "li",
+     "html": "Voltage regulator l7805cv"
+    },
+    {
+     "t": "p",
+     "html": "(to reduce voltage from 9v to 5v for servo motors)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/03.webp",
+     "w": 800,
+     "h": 751
+    },
+    {
+     "t": "li",
+     "html": "9V - 2A power adapter to power the Arduino through the vin pin"
+    },
+    {
+     "t": "li",
+     "html": "The Arduino may be damaged if the 4 servos powered by it through the 5V pin"
+    },
+    {
+     "t": "li",
+     "html": "l7805cv voltage regulator to reduce the volt from 9V to 5V"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- Include Servo library"
+    },
+    {
+     "t": "p",
+     "html": "2- Create an object for each servo (Base - Arm - Gripper)"
+    },
+    {
+     "t": "li",
+     "html": "The 2 Servos in the arm are on the same pin / the same object"
+    },
+    {
+     "t": "p",
+     "html": "3- Define potentiometer pins - Analog pins (A1-A2-A3)"
+    },
+    {
+     "t": "p",
+     "html": "4- In the setup function define servo pins - PWM pins - (9-10-11)"
+    },
+    {
+     "t": "p",
+     "html": "5- In the loop function read the values of the potentiometers by analogRead function and map it from 0 -1023 to 0 - 255 for each one"
+    },
+    {
+     "t": "p",
+     "html": "6- Output the mapped value to the servos (represents the servo angel / position) by object name.write function"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1- Test the concept itself (controlling one servo with one potentiometer) using TinkerCAD"
+    },
+    {
+     "t": "p",
+     "html": "2- Do it with physical components"
+    },
+    {
+     "t": "p",
+     "html": "3- Integrate the whole circuit (4 Servos/ 3 Potentiometers)"
+    },
+    {
+     "t": "p",
+     "html": "4- Integrate the circuit with the code"
+    },
+    {
+     "t": "p",
+     "html": "5- Integrate the arm construction parts with the 2 servos and test"
+    },
+    {
+     "t": "p",
+     "html": "6- Integrate the previous part with the base and its servo then test"
+    },
+    {
+     "t": "p",
+     "html": "7- Fix the Arduino and integrate the enclosure parts"
+    },
+    {
+     "t": "p",
+     "html": "8- When the potentiometer put into the enclosure its rotation was not the same as the servo of the base (rotate the potentiometer left to rotate the base right)"
+    },
+    {
+     "t": "p",
+     "html": "Map from (0 - 1023) to (180 - 0)."
+    },
+    {
+     "t": "p",
+     "html": "9- Fix the problem in the code"
+    },
+    {
+     "t": "p",
+     "html": "10- Integrate the claw"
+    },
+    {
+     "t": "p",
+     "html": "11- Test again"
+    },
+    {
+     "t": "p",
+     "html": "12- Finally the arm !"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/04.webp",
+     "w": 639,
+     "h": 147
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I asked for help from the instructor with fusion, He helped me a lot, and gave me some tips and tricks I will mention in points:"
+    },
+    {
+     "t": "p",
+     "html": "1- to sketch a part that will be attached to another it's better to draw on the side that will be attached with."
+    },
+    {
+     "t": "p",
+     "html": "2- after extruding to cut a hole that will be a fixing point, use combine tool, cut to cut it correctly, this is so much easy and fast."
+    },
+    {
+     "t": "p",
+     "html": "3- In fusion timeline if a step is yellow or red there is a problem or warning that must pay attention to it."
+    },
+    {
+     "t": "p",
+     "html": "4- To edit a component sketch correctly, right click on extrude block from the timeline, edit sketch"
+    },
+    {
+     "t": "li",
+     "html": "I asked a peer to help me export the dxf file from a component, and she advised to use DXF 4 laser ADD IN"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "If analog components aren't connected well or some wires removed the Arduino reads garbage data and take actions depending on it (the arm was rotating fast and a lot even if the potentiometer not rotated because it wasn't fixed well)"
+    },
+    {
+     "t": "li",
+     "html": "Remove overlapping before cutting"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Use more powerful servo motors"
+    },
+    {
+     "t": "li",
+     "html": "Control the arm by mobile app"
+    },
+    {
+     "t": "li",
+     "html": "Add a sensor, ultrasonic for example attached to the gripper to detect how the gripper is close to the object, this change needs some edits in the gripper construction parts."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "meArm.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Arm base.dxf"
+    },
+    {
+     "t": "p",
+     "html": "enclosure top.dxf"
+    },
+    {
+     "t": "p",
+     "html": "enclosure left side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "enclosure right side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "enclosure back side.dxf"
+    },
+    {
+     "t": "p",
+     "html": "Robotic arm code.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at mariamma2mon93@gmail.com"
+    }
+   ]
+  }
+ ]
+}

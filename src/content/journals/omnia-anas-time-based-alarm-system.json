@@ -1,0 +1,628 @@
+{
+ "slug": "omnia-anas-time-based-alarm-system",
+ "name": "Omnia Anas",
+ "project": "Time-Based Alarm System",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Time & Productivity",
+ "type": "Clock & Alarm",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-omniaanas/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-omniaanas",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/home"
+  },
+  {
+   "title": "Week # 1- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week-1-journal"
+  },
+  {
+   "title": "Week#2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week2-journal"
+  },
+  {
+   "title": "Week#3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week3-journal"
+  },
+  {
+   "title": "Week#5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week5-journal"
+  },
+  {
+   "title": "Week#6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week6-journal"
+  },
+  {
+   "title": "Week#7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week7-journal"
+  },
+  {
+   "title": "Week#8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/omnia-anas-time-based-alarm-system/cover.jpg",
+  "w": 1000,
+  "h": 1302
+ },
+ "videos": [
+  {
+   "yt": "MfSMQKHrTd0"
+  },
+  {
+   "yt": "vO24Dwg7V2I"
+  },
+  {
+   "yt": "yvZ7A3HdOsU"
+  },
+  {
+   "yt": "_uoHvuT731Y"
+  },
+  {
+   "yt": "CTmGpoHs054"
+  }
+ ],
+ "words": 1363,
+ "thin": false,
+ "excerpt": "https://www.instructables.com/Arduino-MP3-Alarm-Clock/ https://sunrisealarm.sourceforge.net/",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Inspo"
+    },
+    {
+     "t": "p",
+     "html": "https://www.instructables.com/Arduino-MP3-Alarm-Clock/\nhttps://sunrisealarm.sourceforge.net/"
+    },
+    {
+     "t": "h",
+     "text": "Time-Based Alarm System"
+    },
+    {
+     "t": "p",
+     "html": "The idea of this project is to make a smart Alarm Clock and night lamp , so you replace the noisy mobile alarm with tablla so you can customize the alarm sound., in shape of decorative night lamp."
+    },
+    {
+     "t": "video",
+     "yt": "MfSMQKHrTd0"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Software used :"
+    },
+    {
+     "t": "img",
+     "src": "/journals/omnia-anas-time-based-alarm-system/01.webp",
+     "w": 283,
+     "h": 283
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 - for designing."
+    },
+    {
+     "t": "p",
+     "html": "Cura - for slicing and preparing the file to be printed"
+    },
+    {
+     "t": "p",
+     "html": "RDworks - preparing the file for cutting"
+    },
+    {
+     "t": "p",
+     "html": "vecty.co - open source library for the acrylic design"
+    },
+    {
+     "t": "p",
+     "html": "First,I tested different shapes in Fusion 360 to see which design would be better for the project. I tried circle and ellipsoid, then decided on the circle."
+    },
+    {
+     "t": "p",
+     "html": "Tablla enclosure consist of 3 parts :"
+    },
+    {
+     "t": "li",
+     "html": "3D-printed cylinder."
+    },
+    {
+     "t": "li",
+     "html": "two wooden circles as covers."
+    },
+    {
+     "t": "li",
+     "html": "acrylic lamp."
+    },
+    {
+     "t": "p",
+     "html": "journey teaser:I started the design by modeling, mounting, and joining the parts in Fusion 360. I took the cylinder shape, which would be 3D printed as an STL file, into Cura to begin the printing process. I downloaded the design that would be laser cut from an open-source site called Vectric.co"
+    },
+    {
+     "t": "p",
+     "html": "I collected my components as a buzzle to see the dimensions of the enclosure that can fit all these things inside ."
+    },
+    {
+     "t": "p",
+     "html": "Sketch"
+    },
+    {
+     "t": "p",
+     "html": "-started the sketch by drawing two fully defined concentric circles with diameter 182&amp;180."
+    },
+    {
+     "t": "p",
+     "html": "-extrude the smaller circle 3 mm to be our base."
+    },
+    {
+     "t": "p",
+     "html": "-extrude vertically the 2mm between the two circles to form the body in a cylindrical shape with thickness of 2mm and height of 100mm."
+    },
+    {
+     "t": "p",
+     "html": "- then draw the top part also circle with 180 mm diameter."
+    },
+    {
+     "t": "p",
+     "html": "- added 2 small circles as a place for the joystick and pushbutton with diameter of 23 mm &amp; 17mm respectively."
+    },
+    {
+     "t": "p",
+     "html": "extrude the top 3mm and extrude cut the small inner circles."
+    },
+    {
+     "t": "p",
+     "html": "mounting"
+    },
+    {
+     "t": "p",
+     "html": "-used GrabCad website to download step files for the components to be uploaded to fusion 3560."
+    },
+    {
+     "t": "p",
+     "html": "-the components we have is breadboard, Arduino, speaker, LCD screen, nonpixel, pushbutton, Joystick."
+    },
+    {
+     "t": "p",
+     "html": "- I started by mounting the Arduino to the base and added the holes , then mount it to the cylinder for the power outlet."
+    },
+    {
+     "t": "p",
+     "html": "-then mounted the speaker to the walls , as we don't have the step file for it i draw a box with the speaker dimensions 90mm x 50 mm X 35 mm. with 4 holes ."
+    },
+    {
+     "t": "p",
+     "html": "-next is the nonpixel and LCD screen on the top ."
+    },
+    {
+     "t": "p",
+     "html": "- then overlaid the noepixel with the acrylic frame by adding a slit 3mm x 60 mm ."
+    },
+    {
+     "t": "p",
+     "html": "-uploaded the brackets from the weeks practice and mount it."
+    },
+    {
+     "t": "h",
+     "text": "Materials and machines :"
+    },
+    {
+     "t": "p",
+     "html": "fab-lab machine - PRUSA i3- mk2"
+    },
+    {
+     "t": "p",
+     "html": "PLA plastic filament"
+    },
+    {
+     "t": "img",
+     "src": "/journals/omnia-anas-time-based-alarm-system/02.webp",
+     "w": 800,
+     "h": 864
+    },
+    {
+     "t": "p",
+     "html": "fab-lab machine - El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "PLY wood 3mm ,Screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "3D design :"
+    },
+    {
+     "t": "p",
+     "html": "I exported the cylindrical body as mesh and upload it on Cura software then added the 4 brackets."
+    },
+    {
+     "t": "p",
+     "html": "i checked dimensions that it is as i want , then start preparing the file with the following settings:\n- infill 20"
+    },
+    {
+     "t": "p",
+     "html": "default layer height 0.2\n- temperature 215/ 60"
+    },
+    {
+     "t": "p",
+     "html": "-no support"
+    },
+    {
+     "t": "p",
+     "html": "the total print time was 8h so we let it to be overnight print with 80g"
+    },
+    {
+     "t": "p",
+     "html": "-To print the design we took the g-code file, after checking the parameters and edit the speed and heat ,and upload it into the machine.\n-first thing we unloaded the old filament and added the new one, started heating the nozzle and bed , the machine did calibration on the bed then the printing process started ."
+    },
+    {
+     "t": "p",
+     "html": "-I checked the first layer that it is okay."
+    },
+    {
+     "t": "p",
+     "html": "took the covers, and acrylic accesory part frame that will be laser cut on RDworks to check the paprmeters and start implemntation"
+    },
+    {
+     "t": "p",
+     "html": "In this stage, we need to check the parameters and upload the design on the machine, then adding the 3 mm sheet on the machine, set with the following parameters:"
+    },
+    {
+     "t": "p",
+     "html": "scan - power of 15 with 300 speed."
+    },
+    {
+     "t": "p",
+     "html": "cut - power of 40 with 45 speed."
+    },
+    {
+     "t": "p",
+     "html": "-making sure that it is fixed and sit flat .not skewed nor wobbling , then we checked the cutting space on the sheet by using the origin button and checked focus before starting ."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/omnia-anas-time-based-alarm-system/03.webp",
+     "w": 252,
+     "h": 183
+    },
+    {
+     "t": "p",
+     "html": "wokwi - to simulate the circuit on it"
+    },
+    {
+     "t": "p",
+     "html": "Arduini IDE software"
+    },
+    {
+     "t": "p",
+     "html": "RTC/wires/ nonpixel/ Arduino/wires/9v adaptor/regulator/LCD screen/ 5v adaptor/button/speaker/ joystick"
+    },
+    {
+     "t": "p",
+     "html": "first i built the circuit using wokwi"
+    },
+    {
+     "t": "p",
+     "html": "then applied it on Arduino and breadboard"
+    },
+    {
+     "t": "p",
+     "html": "include tests\n- test RTC for the first time"
+    },
+    {
+     "t": "li",
+     "html": "test neopixel\n- test the LCD to write what on serial for RTC\ntest buzzer alone"
+    },
+    {
+     "t": "li",
+     "html": "integrate pushbutton"
+    },
+    {
+     "t": "li",
+     "html": "test joystick with RTC"
+    },
+    {
+     "t": "li",
+     "html": "then the full code"
+    },
+    {
+     "t": "p",
+     "html": "liberarys i used"
+    },
+    {
+     "t": "p",
+     "html": "Since this is a static device, I opted for an adapter as the power source. A 5V adapter was used to power the Arduino, which in turn supplied power to most of the components. the Neopixel required worked with the same 5v didnt need another voltage source."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Pseudocode / code logic"
+    },
+    {
+     "t": "p",
+     "html": "Initialization:"
+    },
+    {
+     "t": "li",
+     "html": "Initialize RTC (Real-Time Clock) module."
+    },
+    {
+     "t": "li",
+     "html": "Initialize LCD display."
+    },
+    {
+     "t": "li",
+     "html": "Initialize NeoPixel LEDs."
+    },
+    {
+     "t": "li",
+     "html": "Set up input pins for joystick, OK button, and push buttons."
+    },
+    {
+     "t": "p",
+     "html": "Main Loop:"
+    },
+    {
+     "t": "li",
+     "html": "Read real-time from RTC."
+    },
+    {
+     "t": "li",
+     "html": "Display current time on LCD."
+    },
+    {
+     "t": "li",
+     "html": "Check for joystick input:If joystick pressed, enter setting mode."
+    },
+    {
+     "t": "li",
+     "html": "If joystick pressed, enter setting mode."
+    },
+    {
+     "t": "li",
+     "html": "In setting mode:Allow user to input desired hour, minute, and second using the Joystick :\nas when moving up the time increase , move down time decrease , move left and right to move from hours to minutes .Confirm settings when OK button is pressed."
+    },
+    {
+     "t": "li",
+     "html": "Allow user to input desired hour, minute, and second using the Joystick :\nas when moving up the time increase , move down time decrease , move left and right to move from hours to minutes ."
+    },
+    {
+     "t": "li",
+     "html": "Confirm settings when OK button is pressed."
+    },
+    {
+     "t": "li",
+     "html": "Check for push button presses:If push button pressed - case 1 , turn NeoPixel white.If push button pressed - case 2, turn NeoPixel off.If push button pressed - case 3, turn NeoPixel blue.If push button pressed - case 4, turn NeoPixel off.then iterate again"
+    },
+    {
+     "t": "li",
+     "html": "If push button pressed - case 1 , turn NeoPixel white."
+    },
+    {
+     "t": "li",
+     "html": "If push button pressed - case 2, turn NeoPixel off."
+    },
+    {
+     "t": "li",
+     "html": "If push button pressed - case 3, turn NeoPixel blue."
+    },
+    {
+     "t": "li",
+     "html": "If push button pressed - case 4, turn NeoPixel off."
+    },
+    {
+     "t": "li",
+     "html": "then iterate again"
+    },
+    {
+     "t": "li",
+     "html": "Compare current time with set time:If current time equals set time, fire buzzer."
+    },
+    {
+     "t": "li",
+     "html": "If current time equals set time, fire buzzer."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First i jointed the base with the body using two brakets"
+    },
+    {
+     "t": "p",
+     "html": "mounted the speaker"
+    },
+    {
+     "t": "p",
+     "html": "then ardino and breadboard\nfrom the top i mounted the screen , led and push button ,"
+    },
+    {
+     "t": "p",
+     "html": "i made sure that everything is working before jointing the top with the encluser."
+    },
+    {
+     "t": "p",
+     "html": "Display date and time on LCD Screen"
+    },
+    {
+     "t": "p",
+     "html": "Mount the comunents"
+    },
+    {
+     "t": "video",
+     "yt": "vO24Dwg7V2I"
+    },
+    {
+     "t": "p",
+     "html": "controlling neopixel using pushbutton"
+    },
+    {
+     "t": "video",
+     "yt": "yvZ7A3HdOsU"
+    },
+    {
+     "t": "p",
+     "html": "display date and time on lcd screen and set alarm time using joystick"
+    },
+    {
+     "t": "video",
+     "yt": "_uoHvuT731Y"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Menna was very helpful along the journey from discovering the components together and check the problem of the encoder , to the design she helped me a lot with it ."
+    },
+    {
+     "t": "p",
+     "html": "also Mego and Diaa helped me a lot in the code as me and Diaa was having similar functions with RTC and Joystick and they worked a lot on the code to modify it."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "One Challenge was using Rotary encoder ,gives unstable result as rotating once doesn't always trigger a clear reading.\nit has 3 digital pins do the following :"
+    },
+    {
+     "t": "p",
+     "html": "-CLK: Indicates rotation (0 or 1 on serial print)."
+    },
+    {
+     "t": "p",
+     "html": "-DT: Direction of rotation (0 or 1)."
+    },
+    {
+     "t": "p",
+     "html": "-SW: Button press (0 or 1) ."
+    },
+    {
+     "t": "p",
+     "html": "instead we used Joystick and it worked well with the code."
+    },
+    {
+     "t": "p",
+     "html": "Another Challenge was working with curving shape like cylinder and mount components on it , it was the first time to design something not in form of boxes so it was a bit hard at the beginning."
+    },
+    {
+     "t": "p",
+     "html": "Despite i made the diameter of the enclosure 180mm which is ig the components almost fit in and there is no place for another bracket that made the base not fully fixed to the enclosure."
+    },
+    {
+     "t": "video",
+     "yt": "CTmGpoHs054"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I will make the design myself using fusion 360 to be like cactus."
+    },
+    {
+     "t": "li",
+     "html": "add speaker and Bluetooth modules."
+    },
+    {
+     "t": "li",
+     "html": "change the whole design."
+    },
+    {
+     "t": "li",
+     "html": "use millis in the code do control the functions."
+    },
+    {
+     "t": "li",
+     "html": "add snooze function and make it act a a reminder."
+    },
+    {
+     "t": "li",
+     "html": "make it have memory to store different times ."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Design file- fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "bracket file - fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "fabrication- stl file"
+    },
+    {
+     "t": "p",
+     "html": "fabrication - gcode"
+    },
+    {
+     "t": "p",
+     "html": "Top-dxf"
+    },
+    {
+     "t": "p",
+     "html": "Base - dxf"
+    },
+    {
+     "t": "p",
+     "html": "fabrication - rld file"
+    },
+    {
+     "t": "p",
+     "html": "Frame- dxf"
+    },
+    {
+     "t": "p",
+     "html": "acrylic"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [omniaanas40@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

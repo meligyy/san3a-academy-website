@@ -1,0 +1,712 @@
+{
+ "slug": "alaa-soliman-rolly",
+ "name": "Alaa Soliman",
+ "project": "Rolly",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Health & Assistive",
+ "type": "Accessibility Aid",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-alaa-soliman",
+ "pages": [
+  {
+   "title": "Alaa Mohyeldin",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-alaa-soliman/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/alaa-soliman-rolly/cover.jpg",
+  "w": 1000,
+  "h": 564
+ },
+ "videos": [],
+ "words": 2006,
+ "thin": false,
+ "excerpt": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Similar device to Rolly."
+    },
+    {
+     "t": "p",
+     "html": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and announcing the measurement through audio feedback. It provides precise, real-time readings in centimeters, helping blind students perform laboratory and classroom measurements independently."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/alaa-soliman-rolly/01.webp",
+     "w": 800,
+     "h": 395
+    },
+    {
+     "t": "p",
+     "html": "I used Autodesk Fusion 360 to create the model and to import the electronics components."
+    },
+    {
+     "t": "p",
+     "html": "I began the design with the wheel—the core of the project and its most challenging element—because its accuracy directly determines the ruler’s resolution. From the outset, I calculated the optimal number of slits and ensured each one was cut cleanly without residue. For smooth operation, I selected a small 10 mm ball bearing instead of a plain shaft, which significantly reduced friction and provided steadier, more reliable rotation."
+    },
+    {
+     "t": "p",
+     "html": "After successful trials with the wheel and motion mechanism, I turned my attention to designing the enclosure. Before the first sketch attempt, I began by estimating the space needed for each electronic component—Arduino board, speaker, wheel sensor, and wiring. Using those dimensions as a starting point, I created fully defined 2D sketches for each side of the enclosure to lock in exact measurements and relationships."
+    },
+    {
+     "t": "p",
+     "html": "I determined the optimal speaker location by accounting for its physical dimensions, and incorporated a pattern of small front-panel openings to ensure clear sound output."
+    },
+    {
+     "t": "h",
+     "text": "Locating the locations of the internal components"
+    },
+    {
+     "t": "p",
+     "html": "On the base, I planned the internal mounting layout with the wheel’s diameter, the sensor’s slit positions, and the arrangement of the Arduino and compact breadboard all in mind."
+    },
+    {
+     "t": "p",
+     "html": "Sides"
+    },
+    {
+     "t": "p",
+     "html": "I created full-defined sketched with all features I need to include. Then, using the extrude command, I created bodies from those sketches. Further, I used the joint command to assemble the sides."
+    },
+    {
+     "t": "p",
+     "html": "Importing the Electronics"
+    },
+    {
+     "t": "p",
+     "html": "After I imported the electronics into my design, I started to arrange the, aiming to save space as much as i can. To do so, I used the projection tool to locate the positions of the electronics such as the Speaker, Arduino UNO, the wheel sensor, and the OLED."
+    },
+    {
+     "t": "p",
+     "html": "For any components whose 3D models were unavailable, I modeled equivalent objects with the same dimensions to ensure accurate fit and spacing."
+    },
+    {
+     "t": "p",
+     "html": "I used the projection command to define the holes of the OLED."
+    },
+    {
+     "t": "p",
+     "html": "I used the projection command to define the holes of the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "Side-view of the internal components"
+    },
+    {
+     "t": "p",
+     "html": "Doing the section analysis to view the available spaces for jumper wires."
+    },
+    {
+     "t": "p",
+     "html": "Importing the logo"
+    },
+    {
+     "t": "p",
+     "html": "After I made the logo design, I used Inkscape to trace map the outlines of my design and saved it as a .dxf file format."
+    },
+    {
+     "t": "p",
+     "html": "Software and materials:"
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "p",
+     "html": "I began by designing a six-sided enclosure in Fusion 360 to house the Arduino Uno, speaker, wheel sensor, and wiring. Each panel was modeled with fully defined sketches, including precise cut-outs for the ports and controls."
+    },
+    {
+     "t": "p",
+     "html": "For the wheel and sensor mounting, I created a separate 3D model in Fusion 360. This custom bracket was printed in PLA to ensure a secure fit and accurate alignment of the rotary wheel with the sensor."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting"
+    },
+    {
+     "t": "p",
+     "html": "The finalized enclosure panels were exported as DXF files and imported into the laser-cutting software. Cut lines were assigned with these parameters:"
+    },
+    {
+     "t": "li",
+     "html": "Laser Mode: Cut"
+    },
+    {
+     "t": "li",
+     "html": "Speed: 30 mm/s"
+    },
+    {
+     "t": "li",
+     "html": "Power: 50 %"
+    },
+    {
+     "t": "li",
+     "html": "Laser Mode: Speed cut"
+    },
+    {
+     "t": "li",
+     "html": "Speed: 303 mm/s"
+    },
+    {
+     "t": "li",
+     "html": "Power: 20 %"
+    },
+    {
+     "t": "p",
+     "html": "I placed the plywood sheet on the laser cutter bed and adjusted the focus height to match the material thickness."
+    },
+    {
+     "t": "p",
+     "html": "A small test pulse was run to confirm clean cuts without burning. Once verified, I sent the file to the laser cutter."
+    },
+    {
+     "t": "p",
+     "html": "After cutting, I removed the six panels, cleaned off any residue, and lightly sanded the edges for a smooth finish before assembling the box and installing the electronics along with the 3D-printed wheel-and-sensor mount."
+    },
+    {
+     "t": "p",
+     "html": "3D printing"
+    },
+    {
+     "t": "p",
+     "html": "The slicing parameters as shown in the screen"
+    },
+    {
+     "t": "li",
+     "html": "Resolution 0.2 mm"
+    },
+    {
+     "t": "li",
+     "html": "Infill Density: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Adhesion (Yes)"
+    },
+    {
+     "t": "li",
+     "html": "Support (No)"
+    },
+    {
+     "t": "p",
+     "html": "I used the Ultimaker Cura Software to prepare the *.STL file to be ready for the 3D printing."
+    },
+    {
+     "t": "p",
+     "html": "I executed the slicing and then saved the file as a *.gcode format to be ready for the 3D printer."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-soliman-rolly/02.webp",
+     "w": 800,
+     "h": 459
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The Rolly circuit is centered on an Arduino Uno microcontroller, which coordinates input from the wheel sensor and outputs real-time distance measurements through audio."
+    },
+    {
+     "t": "p",
+     "html": "Input Components"
+    },
+    {
+     "t": "p",
+     "html": "Rotary (Optical) Wheel Sensor"
+    },
+    {
+     "t": "p",
+     "html": "Function: Detects wheel rotation and converts it into digital pulses."
+    },
+    {
+     "t": "p",
+     "html": "Role in System: Measures the distance traveled as the wheel rolls along a surface."
+    },
+    {
+     "t": "p",
+     "html": "Push Buttons (Speak / Reset/Info)"
+    },
+    {
+     "t": "p",
+     "html": "Function: Provide manual control such as resetting measurements and speaking meaurements."
+    },
+    {
+     "t": "p",
+     "html": "Action (Output) Components"
+    },
+    {
+     "t": "p",
+     "html": "DFPlayer Mini MP3 Module + Speaker"
+    },
+    {
+     "t": "p",
+     "html": "Function: Plays pre-recorded audio files announcing the measured distance."
+    },
+    {
+     "t": "p",
+     "html": "OLED Display (128×64) (if used in your build)"
+    },
+    {
+     "t": "p",
+     "html": "Function: Displays live distance readings for quick visual confirmation."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-soliman-rolly/03.webp",
+     "w": 800,
+     "h": 465
+    },
+    {
+     "t": "p",
+     "html": "The Rolly device is powered by a 9 V adapter."
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno Operating Range The Uno’s jack input accepts 7 – 12 V. Its on-board regulator steps this down to a stable 5 V required by the ATmega328P, the OLED display, and the DFPlayer Mini. Therefore, a 9 V source sits safely in the middle of that range."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Overview"
+    },
+    {
+     "t": "p",
+     "html": "The sketch measures the linear distance a wheel travels and reports the measurement two ways:"
+    },
+    {
+     "t": "li",
+     "html": "OLED display shows the current distance in centimeters with two decimal places."
+    },
+    {
+     "t": "li",
+     "html": "DFPlayer Mini MP3 module speaks the measured distance aloud when a button is pressed."
+    },
+    {
+     "t": "p",
+     "html": "Libraries"
+    },
+    {
+     "t": "li",
+     "html": "Wire / Adafruit_GFX / Adafruit_SSD1306 – I²C communication and graphics to drive the 128×64 px OLED screen."
+    },
+    {
+     "t": "li",
+     "html": "SoftwareSerial – Provides an extra serial port (pins 10 &amp; 11) to communicate with the DFPlayer Mini."
+    },
+    {
+     "t": "li",
+     "html": "DFRobotDFPlayerMini – Simplifies sending play/volume commands to the MP3 module."
+    },
+    {
+     "t": "p",
+     "html": "Part of the code"
+    },
+    {
+     "t": "p",
+     "html": "Overall Function"
+    },
+    {
+     "t": "li",
+     "html": "Measure: Wheel spins → sensor pulses → interrupt counts them."
+    },
+    {
+     "t": "li",
+     "html": "Calculate: Distance = pulses × (wheel circumference ÷ pulses-per-rev)."
+    },
+    {
+     "t": "li",
+     "html": "Show: OLED updates every half second."
+    },
+    {
+     "t": "li",
+     "html": "Speak: Button presses trigger MP3 playback for the number or a welcome."
+    },
+    {
+     "t": "p",
+     "html": "Functions and Variables"
+    },
+    {
+     "t": "p",
+     "html": "The code has the following functions and variables:"
+    },
+    {
+     "t": "p",
+     "html": "Void setup:"
+    },
+    {
+     "t": "p",
+     "html": "I declared the pinmodes and the basic commands for the OLED and the MP3 module. For the sensor pin I used this resource (<a href=\"https://www.tutorialspoint.com/arduino/arduino_interrupts.htm\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>) to learn about the ISR that handles the sensor data as I learned from the online tutorials."
+    },
+    {
+     "t": "p",
+     "html": "Void loop:\nI defined three buttons: reset, speak, and welcome. When one is pressed, I either reset the pulse counter, announce the distance, or play a welcome sound. I also refresh the OLED display every half second to show the latest measured length."
+    },
+    {
+     "t": "p",
+     "html": "Void pulseCount"
+    },
+    {
+     "t": "p",
+     "html": "I wrote a short Interrupt Service Routine that runs whenever the sensor pin detects a falling edge. It uses micros() to avoid switch noise (debouncing) and then increments the pulseCount variable."
+    },
+    {
+     "t": "p",
+     "html": "Void announceNumber"
+    },
+    {
+     "t": "p",
+     "html": "This function is the “talking” part of the project. When the speak button is pressed, it builds a spoken sentence that represents the measured distance."
+    },
+    {
+     "t": "li",
+     "html": "It first turns off interrupts for a moment (noInterrupts()) so the wheel pulses can’t change pulseCount while it’s being read."
+    },
+    {
+     "t": "li",
+     "html": "The length is calculated using the formula: Distance = pulses × (wheel circumference ÷ pulses-per-rev)."
+    },
+    {
+     "t": "li",
+     "html": "The result is sperated into a whole number and fraction:"
+    },
+    {
+     "t": "li",
+     "html": "If the whole number is zero, it simply plays the audio file “zero.” Otherwise it breaks the number into digits from left to right. It finds the largest divisor of 10 (div) to isolate each digit. For example, if whole is 123, it plays “1,” then “2,” then “3.” After each digit it waits about 800 ms to give the DFPlayer time to start the next file. It plays the “point” file, then the two decimal digits individually—again with short delays. Finally it plays the file for “centimeters,” waits a second, and ends. The audio files must be pre-loaded on the DFPlayer’s SD card in folder 1 with specific file numbers: 001.mp3 through 010.mp3 for digits 0–9, 011.mp3 for “point,” 012.mp3 for “centimeters,” and so on. So if the measured distance is 12.34 cm, the playback sequence is: One Two point Three Four centimeters."
+    },
+    {
+     "t": "p",
+     "html": "Part of the code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The first trials"
+    },
+    {
+     "t": "p",
+     "html": "Testing the wheel sensor with OLED!"
+    },
+    {
+     "t": "p",
+     "html": "Testing the speaker!"
+    },
+    {
+     "t": "p",
+     "html": "Optimizing the wheel motion to make it steady and uniform!"
+    },
+    {
+     "t": "p",
+     "html": "Integration of Modules:"
+    },
+    {
+     "t": "p",
+     "html": "Internal Layout"
+    },
+    {
+     "t": "li",
+     "html": "The Arduino Uno is mounted inside the laser-cut plywood box, positioned for easy USB access."
+    },
+    {
+     "t": "li",
+     "html": "The 3D-printed wheel and sensor bracket is fixed to the enclosure’s base so the optical sensor aligns precisely with the rotary wheel."
+    },
+    {
+     "t": "p",
+     "html": "Electrical Connections"
+    },
+    {
+     "t": "li",
+     "html": "Sensor → Arduino: The optical wheel sensor’s output pin connects to Arduino digital interrupt pin 2, with VCC and GND linked to the 5 V and ground rails."
+    },
+    {
+     "t": "li",
+     "html": "DFPlayer Mini → Arduino: RX/TX pins connect to Arduino digital pins 10/11 via a SoftwareSerial interface. A small 8 Ω speaker is wired to the DFPlayer’s output."
+    },
+    {
+     "t": "li",
+     "html": "Power: A 9 V adapter powers the Arduino, which in turn supplies regulated 5 V to the sensor, DFPlayer, and OLED."
+    },
+    {
+     "t": "p",
+     "html": "Assembly Steps"
+    },
+    {
+     "t": "li",
+     "html": "Route wires through the pre-cut openings in the plywood panels."
+    },
+    {
+     "t": "li",
+     "html": "Secure the 3D-printed mount and wheel, then fasten the six panels together to complete the enclosure."
+    },
+    {
+     "t": "li",
+     "html": "Load the Arduino sketch through the Arduino IDE, ensuring the DFPlayer SD card contains the pre-recorded distance audio files (I created the Audio files using AI TTS tool in the references section below)."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-soliman-rolly/04.webp",
+     "w": 800,
+     "h": 454
+    },
+    {
+     "t": "h",
+     "text": "Proof of functionality!"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had many challenges, but I'll pick a major challenge that I enjoyed seeing it ended up resolved! The challenge was with the shaft-and-wheel combination, which made the wheel’s motion unstable. After several brainstorming sessions with friends at AUC and a range of creative ideas—none implemented yet—I chose the simplest solution: using ball bearings. Fortunately, I found 10 mm-diameter bearings that fit the wheel perfectly."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project itself was challenging. I studied many resources online and tried so many things to make this project working alhamdullah!"
+    },
+    {
+     "t": "p",
+     "html": "I’ll highlight the most time-consuming task I tackled. Initially, I was inspired by online resources to embed the audio numbers directly in the code and use the Arduino PCM library. This approach plays back uncompressed 8-bit PCM (Pulse-Code Modulation) audio through a single digital output pin and a simple low-pass filter—just a resistor and capacitor or a small speaker. The plan would have allowed me to eliminate the bulky DFPlayer and further reduce the device’s size."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-soliman-rolly/05.webp",
+     "w": 800,
+     "h": 447
+    },
+    {
+     "t": "p",
+     "html": "Plan A: Decoding the Audio files (No DFplayer)"
+    },
+    {
+     "t": "p",
+     "html": "Downloading libraries for the python code to decode the Audio files"
+    },
+    {
+     "t": "p",
+     "html": "The python code to decode the files and convert them to C++ headers so that they can be imported into the Arduino sketch as a library."
+    },
+    {
+     "t": "p",
+     "html": "Plan B: Making the audio files (with the DFplayer)"
+    },
+    {
+     "t": "p",
+     "html": "In order to create Audiofiles with clear voice numbers, I used text-to-speech AI tool as shown below."
+    },
+    {
+     "t": "p",
+     "html": "After downloading the files, I found out that there are a specs for the audio files I need to follow. So I had to make another tweaks on the generated file:"
+    },
+    {
+     "t": "p",
+     "html": "Bit rate: MP3: 8 kbps – 320 kbps"
+    },
+    {
+     "t": "p",
+     "html": "Sample rate: 8 kHz – 48 kHz (44.1 kHz is standard and works best)."
+    },
+    {
+     "t": "p",
+     "html": "Channels: Mono or Stereo (stereo was better)"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "working on improving the design and make it more smaller and user friendly. Also, I have more ideas to take the mechanism to the next level, and I will work on it very soon."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Back [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Base [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Front [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Side [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Side 2 [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Base [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "Fusion file"
+    },
+    {
+     "t": "p",
+     "html": "3D printing [gcode]"
+    },
+    {
+     "t": "p",
+     "html": "Sensor mount [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Wheel mount [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Bracket [STL]"
+    },
+    {
+     "t": "p",
+     "html": "Code"
+    },
+    {
+     "t": "p",
+     "html": "Code [INO]"
+    },
+    {
+     "t": "p",
+     "html": "Resources"
+    },
+    {
+     "t": "p",
+     "html": "Optical Encoders"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=_45VomiyUk0\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=_45VomiyUk0</a>"
+    },
+    {
+     "t": "p",
+     "html": "What is the Difference between Absolute and Incremental Encoders?"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=-Qk--Sjgq78\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=-Qk--Sjgq78</a>"
+    },
+    {
+     "t": "p",
+     "html": "Encoders types"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=4FlDxaZpqtg\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=4FlDxaZpqtg</a>"
+    },
+    {
+     "t": "p",
+     "html": "How do Scroll Wheels Work?"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=-HVKm5fIUA8\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=-HVKm5fIUA8</a>"
+    },
+    {
+     "t": "p",
+     "html": "Audio Trimmer"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://audiotrimmer.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://audiotrimmer.com/</a>"
+    },
+    {
+     "t": "p",
+     "html": "AI TTS tool"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://elevenlabs.io/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://elevenlabs.io/</a>"
+    },
+    {
+     "t": "p",
+     "html": "Audio converter"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://convert.routenote.com/mono-to-stereo\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://convert.routenote.com/mono-to-stereo</a>"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at"
+    }
+   ]
+  }
+ ]
+}

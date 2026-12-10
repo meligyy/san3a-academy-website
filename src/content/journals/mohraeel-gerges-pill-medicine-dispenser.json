@@ -1,0 +1,838 @@
+{
+ "slug": "mohraeel-gerges-pill-medicine-dispenser",
+ "name": "Mohraeel Gerges",
+ "project": "Pill Medicine Dispenser",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Health & Assistive",
+ "type": "Medication Aid",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-8"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/cover.jpg",
+  "w": 1000,
+  "h": 754
+ },
+ "videos": [],
+ "words": 2190,
+ "thin": false,
+ "excerpt": "The idea of my project is pill medicine dispenser to Improve healthcare and reduce medical errors due to incorrect or missed medication.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of my project is pill medicine dispenser to Improve healthcare and reduce medical errors due to incorrect or missed medication."
+    },
+    {
+     "t": "p",
+     "html": "Inspiration: My dad's daily medication routine inspired me to create a simpler solution. I desire to simplify medication management for individuals with chronic illnesses. I aim to design an innovative solution that consolidates daily medication into a single, organized, and accessible device. This smart medicine dispenser will improve adherence, reduce errors, and enhance quality of life for those managing ongoing health conditions."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I started by creating an initial sketch for the first side, then applied an Extrude of 3 mm (matching the thickness of the wood used)."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/01.webp",
+     "w": 484,
+     "h": 314
+    },
+    {
+     "t": "p",
+     "html": "2. After that, I made a copy of this side to create the opposite side."
+    },
+    {
+     "t": "p",
+     "html": "3. I repeated the same process for the other side and created a copy for the final side."
+    },
+    {
+     "t": "p",
+     "html": "4. Then, I began assembling the sides together using the Joints feature."
+    },
+    {
+     "t": "p",
+     "html": "5. Next, I used the Project tool for the tabs, designed the button, added screw holes, and applied an Extrude of 3 mm."
+    },
+    {
+     "t": "p",
+     "html": "6. I created a copy of it to design the top with some modifications (the top interlocks with only 2 out of the 4 sides)."
+    },
+    {
+     "t": "p",
+     "html": "7. Then, I started drawing a new part as a separator between the upper and lower parts of the box. I added tabs to assemble it into the sides and created holes and screws for these tabs in the 2 sides."
+    },
+    {
+     "t": "p",
+     "html": "8. After that, I began designing the plate that will hold the rivet inside the post. Initially, I designed it entirely as a 3D model, but Hala advised me to reduce printing time by making part of it from wood and the other part from filament."
+    },
+    {
+     "t": "p",
+     "html": "9. Therefore, I started designing the 3D part by sketching it and then applying Extrude. For the wooden part, I used the same diameter as the 3D disk and added 4 screw holes to assemble them together after fabrication."
+    },
+    {
+     "t": "p",
+     "html": "10. I started searching online for a housing for the stepper motor to help mount it inside the box. Hala also assisted me in finding a coupler to attach to the stepper motor's shaft and secure the plate to it."
+    },
+    {
+     "t": "p",
+     "html": "11. Then, I began inserting the components (such as the stepper motor, Arduino, LCD, etc.) and fixing them in their designated positions inside the box."
+    },
+    {
+     "t": "p",
+     "html": "12. I mounted the stepper motor's housing on the bottom, placed the stepper motor on top of it, attached the coupler to the stepper motor, and finally secured the plate to the coupler—all using the Joints feature."
+    },
+    {
+     "t": "p",
+     "html": "13. I placed the separator on top of the stepper motor housing and added two screw holes to secure the housing to it. I also cut out a square opening to allow the stepper motor to pass through."
+    },
+    {
+     "t": "p",
+     "html": "While doing this, I had to move the separator slightly downward, which required adjusting its tab holes in the sides to match its new position. I achieved this by using the Project tool to create new holes and deleting the old ones."
+    },
+    {
+     "t": "p",
+     "html": "14. Finally, I started mounting the components."
+    },
+    {
+     "t": "p",
+     "html": "The videos available in the library can help you with this process."
+    },
+    {
+     "t": "p",
+     "html": "First, I placed the Arduino in its appropriate position and created screw holes in the base using the Project tool. I also made openings for the adaptor and USB on the side."
+    },
+    {
+     "t": "p",
+     "html": "I mounted the LCD on the front, creating screw holes for it alongside its display opening."
+    },
+    {
+     "t": "p",
+     "html": "I added four screw holes in the base for the stepper motor and followed the same steps for the remaining components."
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting preparation Process:"
+    },
+    {
+     "t": "p",
+     "html": "In this step, I started blackening the parts I want to cut, blue is for parts I want to draw, and red for the parts I want to engrave. then I started calibrating parameters (speed-power) for this properties."
+    },
+    {
+     "t": "p",
+     "html": "The parameters for process:"
+    },
+    {
+     "t": "p",
+     "html": "cut: speed 40 power 45"
+    },
+    {
+     "t": "p",
+     "html": "engrave: speed 300 power 25"
+    },
+    {
+     "t": "p",
+     "html": "speed cut: speed 300 power 10"
+    },
+    {
+     "t": "p",
+     "html": "3D printing preparation Process:"
+    },
+    {
+     "t": "p",
+     "html": "In this step, I started preparing the file by configuring 3d printing settings like scale, infill and quality."
+    },
+    {
+     "t": "p",
+     "html": "The parameters for process:"
+    },
+    {
+     "t": "p",
+     "html": "Infill: 10%"
+    },
+    {
+     "t": "p",
+     "html": "Quality: 0.3 mm"
+    },
+    {
+     "t": "p",
+     "html": "Scale: 100%"
+    },
+    {
+     "t": "p",
+     "html": "with adhesion and support"
+    },
+    {
+     "t": "p",
+     "html": "weight: 7gm"
+    },
+    {
+     "t": "p",
+     "html": "Here's a list of softwares I used:"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "for designing the 2d and 3d parts."
+    },
+    {
+     "t": "p",
+     "html": "RDCAM"
+    },
+    {
+     "t": "p",
+     "html": "For calibrate parameters (speed-power) and prepare file for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Cura"
+    },
+    {
+     "t": "p",
+     "html": "For preparing STL file and configuring 3d printing settings like scale, infill and quality, ensuring the printing time remained under 90 minutes."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter Operation:"
+    },
+    {
+     "t": "p",
+     "html": "1. Adjusted speed and power parameters."
+    },
+    {
+     "t": "p",
+     "html": "2. Activated the machine using the 'green switch'."
+    },
+    {
+     "t": "p",
+     "html": "3. Transferred my file from the PC to machine via USB cable (by clicking \"dawnload\" in laserwork software)."
+    },
+    {
+     "t": "p",
+     "html": "4. Fixed the plywood sheet in machine."
+    },
+    {
+     "t": "p",
+     "html": "5. Selected the file by pressing \"file\" in screen and adjusted nozzle positioning using arrow keys."
+    },
+    {
+     "t": "p",
+     "html": "6. Set the origin point (where the nozzle would start cutting) by pressing 'origin'."
+    },
+    {
+     "t": "p",
+     "html": "7. Verified alignment using 'Frame'."
+    },
+    {
+     "t": "p",
+     "html": "8. Activated vacuum and initiated cutting by pressing 'start'."
+    },
+    {
+     "t": "p",
+     "html": "9. Monitored progress until completion"
+    },
+    {
+     "t": "p",
+     "html": "10. Finally, turned off the machine and ejected parts."
+    },
+    {
+     "t": "p",
+     "html": "3D Printer Operation:"
+    },
+    {
+     "t": "p",
+     "html": "1. Prepared and sliced the design file using Cura software."
+    },
+    {
+     "t": "p",
+     "html": "2. Collaborated with the lab specialist to adjust the machine's temperature settings to 215°C."
+    },
+    {
+     "t": "p",
+     "html": "3. Transferred the file to the memory card and inserted it into the 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "4. Selected the file using the navigation knob and confirmed with \"Select.\""
+    },
+    {
+     "t": "p",
+     "html": "5. Initiated printing and monitored the first layer for accurate deposition."
+    },
+    {
+     "t": "p",
+     "html": "final outcome"
+    },
+    {
+     "t": "p",
+     "html": "Here's a list of machines and materials I used:"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter machine"
+    },
+    {
+     "t": "p",
+     "html": "For cutting 2d design."
+    },
+    {
+     "t": "p",
+     "html": "3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "For printing 3d design."
+    },
+    {
+     "t": "p",
+     "html": "3mm plywood sheets"
+    },
+    {
+     "t": "p",
+     "html": "For laser-cut."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/02.webp",
+     "w": 800,
+     "h": 1056
+    },
+    {
+     "t": "p",
+     "html": "PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "For 3D-printer."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In this project, I used the RTC module as an input component to calculate and keep track of time. Additionally, I used LCD, buzzer and the stepper motor as output components to rotate specific steps, allowing the medication disc to rotate at predetermined times, display message and make alert."
+    },
+    {
+     "t": "li",
+     "html": "I started by testing the RTC module as it was my first time working with this component, and I needed to experiment with it."
+    },
+    {
+     "t": "p",
+     "html": "The connections were very simple:"
+    },
+    {
+     "t": "p",
+     "html": "VCC to 3.3 V"
+    },
+    {
+     "t": "p",
+     "html": "GND to GND"
+    },
+    {
+     "t": "p",
+     "html": "SCL to SCL of Arduino"
+    },
+    {
+     "t": "p",
+     "html": "SDA to SDA of Arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/03.webp",
+     "w": 800,
+     "h": 413
+    },
+    {
+     "t": "p",
+     "html": "simulation of rtc module wiring"
+    },
+    {
+     "t": "p",
+     "html": "2. Next, I tested the stepper motor"
+    },
+    {
+     "t": "p",
+     "html": "I connected the stepper driver to the board."
+    },
+    {
+     "t": "p",
+     "html": "Then, I connected the board to the stepper motor."
+    },
+    {
+     "t": "p",
+     "html": "The board's wires were connected as follows:"
+    },
+    {
+     "t": "p",
+     "html": "5V and GND to the Arduino's 5V and GND."
+    },
+    {
+     "t": "p",
+     "html": "9V and GND to a 9V adapter."
+    },
+    {
+     "t": "p",
+     "html": "Enable to Pin 8."
+    },
+    {
+     "t": "p",
+     "html": "Direction to Pin 9."
+    },
+    {
+     "t": "p",
+     "html": "Step to Pin 10."
+    },
+    {
+     "t": "p",
+     "html": "wiring diagram of stepper motor"
+    },
+    {
+     "t": "p",
+     "html": "3. Then, I started merging the two wiring to make the motor activate based on the RTC readings."
+    },
+    {
+     "t": "p",
+     "html": "4. Then, I added the lcd to the code,"
+    },
+    {
+     "t": "p",
+     "html": "The lcd were connected as same as the rtc:"
+    },
+    {
+     "t": "p",
+     "html": "5V and GND to the Arduino's 5V and GND."
+    },
+    {
+     "t": "p",
+     "html": "SCL to SCL of Arduino"
+    },
+    {
+     "t": "p",
+     "html": "SDA to SDA of Arduino"
+    },
+    {
+     "t": "p",
+     "html": "so, I had to add LiquidCrystal_I2C library to control the two modules in the same pins, and I also had to use mini breadboard to make this wiring."
+    },
+    {
+     "t": "p",
+     "html": "simulation of rtc module with lcd"
+    },
+    {
+     "t": "p",
+     "html": "5. finally, I added the buzzer as output to the project with the lcd and the stepper motor, connected with pin 11 and gnd of the arduino"
+    },
+    {
+     "t": "p",
+     "html": "simulation of buzzer wiring"
+    },
+    {
+     "t": "p",
+     "html": "6. I also used a bluetooth speaker motherboard to create a temporary voice assistant"
+    },
+    {
+     "t": "p",
+     "html": "the wiring of this board were: two terminals connected to the adaptor, and the other two terminals connected to the speaker"
+    },
+    {
+     "t": "p",
+     "html": "full circuit diagram"
+    },
+    {
+     "t": "p",
+     "html": "Here's a list of electronics and tools I used:"
+    },
+    {
+     "t": "p",
+     "html": "avometer"
+    },
+    {
+     "t": "p",
+     "html": "adaptors 5 v and 9v"
+    },
+    {
+     "t": "p",
+     "html": "on/off switch"
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
+     "html": "stepper motor"
+    },
+    {
+     "t": "p",
+     "html": "stepper motor driver expansion board"
+    },
+    {
+     "t": "p",
+     "html": "stepper motor driver"
+    },
+    {
+     "t": "p",
+     "html": "jumpers"
+    },
+    {
+     "t": "p",
+     "html": "rtc module"
+    },
+    {
+     "t": "p",
+     "html": "lcd"
+    },
+    {
+     "t": "p",
+     "html": "arduino uno with cable"
+    },
+    {
+     "t": "p",
+     "html": "rca female"
+    },
+    {
+     "t": "p",
+     "html": "The power source for my project consists of two separate inputs:"
+    },
+    {
+     "t": "p",
+     "html": "1. 9V for the Stepper Motor:"
+    },
+    {
+     "t": "p",
+     "html": "The stepper motor requires a higher voltage (9V-12V) to operate efficiently and provide sufficient torque."
+    },
+    {
+     "t": "p",
+     "html": "The 9V is connected directly to the stepper motor driver."
+    },
+    {
+     "t": "p",
+     "html": "2. 5V for the Arduino and Other Components:"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino Uno operates at 5V but can accept an input voltage of 7V-12V through the Vin pin. It uses an internal voltage regulator to step down the voltage to 5V."
+    },
+    {
+     "t": "p",
+     "html": "The 5V output from the Arduino is used to power other components like the RTC module and lcd."
+    },
+    {
+     "t": "p",
+     "html": "Why This Setup?"
+    },
+    {
+     "t": "p",
+     "html": "Efficiency: The stepper motor performs better at 9V, while the Arduino and other components are safe at 5V."
+    },
+    {
+     "t": "p",
+     "html": "Compatibility: This setup ensures that each component receives the appropriate voltage without overloading the system."
+    },
+    {
+     "t": "p",
+     "html": "Safety: Separating the power sources prevents voltage drops or overheating in the Arduino."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I tested the rtc module using the following code:"
+    },
+    {
+     "t": "p",
+     "html": "I began by defining its library and specifying its type."
+    },
+    {
+     "t": "p",
+     "html": "I used the Serial Monitor to ensure it was reading the time correctly."
+    },
+    {
+     "t": "p",
+     "html": "I tested the stepper motor using the following code:"
+    },
+    {
+     "t": "p",
+     "html": "I defined the pins connected to the stepper motor driver:"
+    },
+    {
+     "t": "p",
+     "html": "Enable to Pin 8 - Direction to Pin 9 - Step to Pin 10"
+    },
+    {
+     "t": "p",
+     "html": "I set the motor speed and acceleration to ensure smooth rotation."
+    },
+    {
+     "t": "p",
+     "html": "I used a loop to make the motor rotate a specific number of steps in one direction, then reverse direction."
+    },
+    {
+     "t": "p",
+     "html": "I started merging the two codes to make the motor activate based on the RTC readings, and adding the code of lcd to print the current time and a short message."
+    },
+    {
+     "t": "p",
+     "html": "Finally, I added the buzzer to the code to make a tone at the times of getting the medicine."
+    },
+    {
+     "t": "p",
+     "html": "Referances:"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.hobbycomponents.com/viewtopic.php?t=2159\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://forum.hobbycomponents.com/viewtopic.php?t=2159</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.makerguides.com/arduino-uno-and-rtc-module-ds3231/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.makerguides.com/arduino-uno-and-rtc-module-ds3231/</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://forum.arduino.cc/t/16x4-lcd-with-i2c-module-example-newbie/224062/7\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://forum.arduino.cc/t/16x4-lcd-with-i2c-module-example-newbie/224062/7</a>"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "after fabricating the 2d and 3d parts, I started painting the wood."
+    },
+    {
+     "t": "p",
+     "html": "I assembled the two parts of the plate together using screws."
+    },
+    {
+     "t": "p",
+     "html": "I mounted the coupler to the base of the plate using screws."
+    },
+    {
+     "t": "p",
+     "html": "I performed assembly and put together all the wooden parts except for the base and the top."
+    },
+    {
+     "t": "p",
+     "html": "I mounted the stepper motor inside its housing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/04.webp",
+     "w": 800,
+     "h": 981
+    },
+    {
+     "t": "p",
+     "html": "Then, I mounted the housing onto the separator part using screws."
+    },
+    {
+     "t": "p",
+     "html": "On top, I attached the coupler (which holds the dish) to the stepper motor."
+    },
+    {
+     "t": "p",
+     "html": "After that, I started mounting the components onto the base."
+    },
+    {
+     "t": "p",
+     "html": "I mounted the LCD on the front."
+    },
+    {
+     "t": "p",
+     "html": "Then, I attached the base to the box and started screwing all sides of the box."
+    },
+    {
+     "t": "p",
+     "html": "Then, I filled the plate with rivets and mounted it."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/05.webp",
+     "w": 800,
+     "h": 685
+    },
+    {
+     "t": "p",
+     "html": "Then, I attached the top part and installed the cover for its opening."
+    },
+    {
+     "t": "p",
+     "html": "demo of the project"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The biggest challenge for me was dealing with the STL file in my design. I couldn’t move or edit it until I asked my instructor, Hala, she suggested that I use the Mesh option from the top tab, then select Modify and convert the file using Convert Mesh."
+    },
+    {
+     "t": "p",
+     "html": "I also discovered an additional tip, which is to right-click on it and choose to convert it into a Component. After that, I was able to edit it, create joints, project, and move it freely."
+    },
+    {
+     "t": "p",
+     "html": "This helped me a lot because it was the most difficult part of the design for me, which is why I wanted to share this tip to benefit others."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Problem uploading code to the Arduino:"
+    },
+    {
+     "t": "p",
+     "html": "I used to face difficulty uploading code to the Arduino."
+    },
+    {
+     "t": "p",
+     "html": "I always made sure to select Arduino Uno as the Board, and I would change the Port in the software or install it and change the port of the laptop until the code uploaded successfully."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/06.webp",
+     "w": 800,
+     "h": 470
+    },
+    {
+     "t": "p",
+     "html": "2. Problem uploading Components in the design:"
+    },
+    {
+     "t": "p",
+     "html": "Uploading Components used to take a long time and sometimes wouldn’t upload at all."
+    },
+    {
+     "t": "p",
+     "html": "I opened the Component as a new file, then right-clicked on it and selected Insert into Current Design, which made the process easier."
+    },
+    {
+     "t": "p",
+     "html": "3. Problem during fabrication:"
+    },
+    {
+     "t": "p",
+     "html": "I used wood thicker than 3 mm, while the Slots and Tabs in the design were made for 3 mm openings."
+    },
+    {
+     "t": "p",
+     "html": "My instructor, Yahya, helped me solve this by using a hammer while being careful not to break the wood."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, one thing I would change/add to my project is integrating an MP3 module to create a voice assistant feature. This feature would:"
+    },
+    {
+     "t": "p",
+     "html": "Notify the user audibly when it’s time to take their medication by playing a pre-recorded message."
+    },
+    {
+     "t": "p",
+     "html": "Alert the user if the medication disc is empty, reminding them to refill it."
+    },
+    {
+     "t": "p",
+     "html": "Additionally, I would redesign the entire project to use a tube system instead of a rotating disc. This would allow for better control, ensuring that only one pill is dispensed at a time. This improvement would make the device more suitable for users with visual impairments, Alzheimer’s, or other conditions, as it would be easier and safer to use."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "codes [ino]"
+    },
+    {
+     "t": "p",
+     "html": "design [3mf]"
+    },
+    {
+     "t": "p",
+     "html": "2d parts [AI]"
+    },
+    {
+     "t": "p",
+     "html": "2d parts [dxf]"
+    },
+    {
+     "t": "p",
+     "html": "3d parts [stl]"
+    },
+    {
+     "t": "p",
+     "html": "3d parts [gcode]"
+    }
+   ]
+  }
+ ]
+}

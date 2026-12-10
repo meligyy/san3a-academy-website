@@ -1,0 +1,384 @@
+{
+ "slug": "ahmed-osama-robot-arm",
+ "name": "Ahmed Osama",
+ "project": "Robot Arm",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Robotics & Vehicles",
+ "type": "Robot Arm",
+ "tech": "Servo Motion",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-ahmedosama/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-ahmedosama",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-osama-robot-arm/cover.jpg",
+  "w": 500,
+  "h": 324
+ },
+ "videos": [
+  {
+   "yt": "_B3gWd3A_SI"
+  }
+ ],
+ "words": 1599,
+ "thin": false,
+ "excerpt": "The purpose is to help people and automate some processes. I was inspired by a Kuka robot arm I saw in the college lab.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "_B3gWd3A_SI"
+    },
+    {
+     "t": "p",
+     "html": "The purpose is to help people and automate some processes.\nI was inspired by a Kuka robot arm I saw in the college lab."
+    },
+    {
+     "t": "p",
+     "html": "A video that shows how it works:\n<a href=\"https://www.youtube.com/watch?v=xNSRmXKSI_4&amp;ab_channel=CircuitDiges\" rel=\"nofollow ugc noopener\" target=\"_blank\">A Hand Gesture Controlled Robotic Arm using Arduino</a>"
+    },
+    {
+     "t": "p",
+     "html": "A video that describes the idea and components of the project:\n<a href=\"https://www.youtube.com/watch?v=F0ZvF-FbCr0&amp;ab_channel=EbenKouao\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Robot Arm - Controlled by Hand Gestures</a>\nA video that describes the components of the project but is controlled by a smartphone:\n<a href=\"https://www.youtube.com/watch?v=_B3gWd3A_SI&amp;ab_channel=HowToMechatronics\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Robot Arm with Smartphone Control</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/ahmed-osama-robot-arm/01.webp",
+     "w": 512,
+     "h": 469
+    },
+    {
+     "t": "li",
+     "html": "I used Fusion 360 for creating and assembling the design."
+    },
+    {
+     "t": "li",
+     "html": "I divided the design into 3 main parts, the base, the sides and the links of the robot arm."
+    },
+    {
+     "t": "li",
+     "html": "I made the base according to a video I saw online and I adjusted the dimensions of the motor holder inside the base to fit a black servo motor, a metal gear one, I then made the diameter of the base to 90mm and I made the height to be about 45 mm.\nvideo Link: <a href=\"https://www.youtube.com/watch?v=GFv_cMp2HrU&amp;ab_channel=LearningWithMe\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robot arm, motor base designing using fusion 360</a>"
+    },
+    {
+     "t": "li",
+     "html": "After that, I draw a rectangular on the bottom part of the base and made holes in it to be able to put it on some fixed base later in the future."
+    },
+    {
+     "t": "li",
+     "html": "after finishing this I made an opening in the base to pass the motor wires from, this was made by making a plane on the side that was facing the wires and then drawing a rectangular that would fit the passing of the wires and then I extruded it to make the opening."
+    },
+    {
+     "t": "li",
+     "html": "The base was made to be 3D printed so it was viewed as a 3D object in fusion and then I exported it as an STL file."
+    },
+    {
+     "t": "li",
+     "html": "After that, I designed the rotating part as a circular one with a diameter of 90 mm which the 1st black motor's horn would be fixed, in this part I made a hole in the middle to fit the horn, and also, I made openings to fit the tabs of the side parts that would hold the links of the robot arm."
+    },
+    {
+     "t": "li",
+     "html": "The rotating part and the base can be considered to be one the first part of the design, although the rotating part was made to be a laser-cut."
+    },
+    {
+     "t": "li",
+     "html": "the 2nd part was to design the sides that would hold the links, I made them as rectangular parts and filleted its top to give it a nice shape, I then made tabs on every side's bottom, to fit the openings I made in the rotating part, the tabs had t-slots between them to make it fixed in place on the rotating part."
+    },
+    {
+     "t": "li",
+     "html": "On one of the sides, I draw a rectangle with the dimensions of the 2nd black motor with holes that would fix the motor in place, then I extruded the design, also this side would have the 1st link joined with the motor's horn."
+    },
+    {
+     "t": "li",
+     "html": "The 3rd part was to make the 2 links of the robot arm, for the first link I draw a rectangular shape and then made an arc at each end to smooth its movements, I made holes at each end of the link, one to be joined with motor's horn and the other would be joined with second link's motor horn."
+    },
+    {
+     "t": "li",
+     "html": "In the 2nd link, I draw it as a rectangular with openings at each end, as one end would be joined with the first link, and this opening would hold the 3rd black motor, and the other end would hold a plastic gear blue servo motor that would hold the gripper mechanism in the future."
+    },
+    {
+     "t": "li",
+     "html": "Note: The sides, the rotating part and the links are made laser-cut."
+    },
+    {
+     "t": "li",
+     "html": "Finally, I assembled all parts in Fusion 360."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Process"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Process Video"
+    },
+    {
+     "t": "p",
+     "html": "For laser cutting, I added all the dxf files I exported from fusion to be cut using the parameters as follows:"
+    },
+    {
+     "t": "li",
+     "html": "Cutting: speed 20 &amp; power 70"
+    },
+    {
+     "t": "p",
+     "html": "Then I exported these files as PLT on my laptop and then I put them on USB-drive and imported them into laser-cad on the lab specialist's laptop and then downloaded them to be cut.\nAfter downloading files to the machine, I checked the origin for the sheet and checked by pressing box button the frame that would be cut, then pressed start to begin the cutting process."
+    },
+    {
+     "t": "p",
+     "html": "3D Printing Process"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-osama-robot-arm/02.webp",
+     "w": 800,
+     "h": 622
+    },
+    {
+     "t": "p",
+     "html": "For the 3D Printing Process, I used Cura software to open the base STL file saved from fusion, and then slice the base to find that it was about 50 grams which would take about 5 hours of printing, I also made the parameters to be as the following:"
+    },
+    {
+     "t": "li",
+     "html": "Quality: Draft - 0.2 mm"
+    },
+    {
+     "t": "li",
+     "html": "Supports: Everywhere for the motors placements with a skirt adhesion for the bottom."
+    },
+    {
+     "t": "li",
+     "html": "Infill Density: 20%"
+    },
+    {
+     "t": "li",
+     "html": "Temp: 200 degree"
+    },
+    {
+     "t": "p",
+     "html": "Then I exported the file as G-Code on my laptop and then I put them on USB-drive and put it into the printer to be 3d printed.\nI prepared the machine by first changing the filament to red colour, then I preheated the machined bed, and then I chose the file to get 3d printed."
+    },
+    {
+     "t": "p",
+     "html": "3D printing Process Videos"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "I used to TinkerCad to simulate the circuit and components necessary for the project\nComponents:\nArduino Uno Board &gt;&gt; input\n3 Black Servo Motors :\n(MG995, FS5113M, FS5103B) &gt;&gt; Action\n3 Potentiometers. &gt;&gt; input\nPower Supply (SMPS 6v/4A)\nBreadboard\nJumpers and Wires"
+    },
+    {
+     "t": "p",
+     "html": "Usage:"
+    },
+    {
+     "t": "p",
+     "html": "- Power Supply: Acting as an External Power Source for the motors.\n- Servo Motors: output components in the circuit.\n- Arduino: Used as a Control Unit"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-osama-robot-arm/03.webp",
+     "w": 771,
+     "h": 500
+    },
+    {
+     "t": "p",
+     "html": "The project takes input from the potentiometers as they change in value, the angle of the motor changes, and thus enables the arm to move.\nI connected the servos +ve and -ve to an outside power source cause they take higher voltage and higher current than the Arduino can take, but I wired the signals of the servos on the PWMs pins of Arduino to control their angles accurately.\nI wired here the potentiometers +ve terminal to the Arduino 5v and the -ve to the -ve of the power source.\nI also unified the ground of the servos ground and the -ve of power source and the -ve terminal of potentiometers on the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "The power source I used, is the SMPS Power Supply 6V/4A and it was used in order to be able to supply high current and voltage to the servos, as two motors' load current is 170 mA and one is 350 mA, so this makes the power supply suitable for this project's needs."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The code can be divided into two parts:"
+    },
+    {
+     "t": "p",
+     "html": "1st part:"
+    },
+    {
+     "t": "li",
+     "html": "calling the servo library."
+    },
+    {
+     "t": "li",
+     "html": "defining the pins that the pots will be connected to."
+    },
+    {
+     "t": "li",
+     "html": "Creating variables for servo positions."
+    },
+    {
+     "t": "li",
+     "html": "defining the pins where the servos are attached."
+    },
+    {
+     "t": "p",
+     "html": "2nd part:"
+    },
+    {
+     "t": "li",
+     "html": "making each servo variable read the value of their respective potentiometers."
+    },
+    {
+     "t": "li",
+     "html": "mapping each variable for the max angle of each servo with the max value of each potentiometer."
+    },
+    {
+     "t": "li",
+     "html": "making the servos change angle according to the changing value of the potentiometer."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "So The workflow was divided according to the following points:"
+    },
+    {
+     "t": "li",
+     "html": "Tested each component individually, the 3 servos, the potentiometers, the power supply and the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The second step was testing how things are connected together, so connected the 3 servos with the 3 potentiometers and uploaded the code and tested them first in simulation, then tested in reality."
+    },
+    {
+     "t": "li",
+     "html": "Then after fabrication, tested each part separately with their servo motors."
+    },
+    {
+     "t": "li",
+     "html": "In the end, I integrated all parts together, tested the functionality of each one alone, and then all of them together."
+    },
+    {
+     "t": "p",
+     "html": "Project Demo Video"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "When starting to build, I had a problem with the potentiometers as the base continued to rotate even though I stopped the potentiometer, I then got advice from Samir who told me to connect the potentiometer on the Arduino 5v which worked perfectly."
+    },
+    {
+     "t": "p",
+     "html": "Also in the integration process, I had help from Abdalrahman Samir who helped me to adjust the holes which I put in a tall nail that connected the parallel links together, the nail also was too tall, he helped adjust the length by cutting it using a metal hand saw, he also helped me with the servo's mounting holes which were smaller than expected and he drilled to fit the nails in the lab of 3mm."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had a problem that the hole I made in the links for the servos mounting were smaller than needed, so I asked Mego about this and he told me I had to drill the servo horn and the wood to fit a 3mm nail.\nI was also confused about the length of the links so I asked my instructor Menna for advice and we discussed and decided to make them small to move smoothly.\nAlso, In the beginning, I had a problem that after I finished the designs of the robot arm to be 3D printed but the quota I had wouldn't be enough, so I asked Menna about what to do, and she told me to make the base in 3D and to make the links and other parts to be laser cut and sent me a link to help me with how to do that, which was a great help to me."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would make it to be controlled through a Bluetooth module and a smartphone app, and I would add the gripper to it to make it more perfect."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Motor base STL file"
+    },
+    {
+     "t": "p",
+     "html": "Dxf Files of rotating part, links, and sides"
+    },
+    {
+     "t": "p",
+     "html": "Fusion \"F3D\" files of the project parts"
+    },
+    {
+     "t": "p",
+     "html": "Tinker-Cad Simulation"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno Code."
+    },
+    {
+     "t": "h",
+     "text": "Get in touch: ahmedosama9619@gmail.com"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "slug": "malak-lashen-smart-tea-maker",
+ "name": "Malak Lashen",
+ "project": "Smart Tea Maker",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Kitchen & Food",
+ "type": "Kitchen Gadget",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-malak-lashen/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-malak-lashen",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-2-journal"
+  },
+  {
+   "title": "week3- journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-5-journal"
+  },
+  {
+   "title": "Week6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/final-project-showcase"
+  },
+  {
+   "title": "Copy of Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/copy-of-week-journal"
+  }
+ ],
+ "cover": {
+  "src": "/journals/malak-lashen-smart-tea-maker/cover.jpg",
+  "w": 1000,
+  "h": 1312
+ },
+ "videos": [
+  {
+   "yt": "_E0ErKZV1N8"
+  },
+  {
+   "yt": "jKDll0un5yk"
+  }
+ ],
+ "words": 2134,
+ "thin": false,
+ "excerpt": "The idea of the smart tea maker circuit came from my interest in combining everyday habits with smart automation. Tea preparation is a daily routine, and I wanted to make it easier and customizable…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The idea of the smart tea maker circuit came from my interest in combining everyday habits with smart automation. Tea preparation is a daily routine, and I wanted to make it easier and customizable using Arduino. Similar vending/coffee machines inspired me, but I customized the design to suit a simple, affordable, and educational prototype. The main objective was to create a system where a user can choose the tea strength and sugar level with the push of buttons, and the machine would automatically dispense them."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/01.webp",
+     "w": 364,
+     "h": 337
+    },
+    {
+     "t": "p",
+     "html": "For the CAD part of the project, I focused on designing the physical structure that holds the tea and sugar containers, and the mounting positions for the servo motors. The CAD design was important to ensure that the dispensing mechanism works smoothly and that all electronic components can be fixed inside a compact prototype."
+    },
+    {
+     "t": "p",
+     "html": "Software used:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360: For 3D modeling of the structure and designing holders for the servo motors and containers."
+    },
+    {
+     "t": "li",
+     "html": "AutoCAD: For 2D sketches and laser-cut layouts of the body panels."
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad Circuits: For simulating and wiring the electronic circuit before real implementation."
+    },
+    {
+     "t": "p",
+     "html": "Tools and Materials used for fabrication:"
+    },
+    {
+     "t": "li",
+     "html": "Laser cutter (for cutting the acrylic/wood panels based on the AutoCAD design)."
+    },
+    {
+     "t": "li",
+     "html": "3D printer (conta, servo holders, and joints)."
+    },
+    {
+     "t": "li",
+     "html": "Acrylic sheets or plywood (for the body structure)."
+    },
+    {
+     "t": "li",
+     "html": "M3 screws, nuts, and brackets (for assembly)."
+    },
+    {
+     "t": "p",
+     "html": "Process steps:"
+    },
+    {
+     "t": "li",
+     "html": "Started with concept sketches to decide the placement of the tea container, sugar container, and button interface."
+    },
+    {
+     "t": "li",
+     "html": "Used Fusion 360 to create the 3D model of the box, with slots for LCD, buttons, and space for the Arduino + breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Designed a servo arm in Fusion 360 to secure the MG90S servos at the correct angle for dispensing."
+    },
+    {
+     "t": "p",
+     "html": "After finishing the CAD design in Fusion 360 and AutoCAD, I moved to the fabrication stage to build the physical prototype of the smart tea dispenser. The aim was to translate the 3D model into real parts using digital fabrication tools."
+    },
+    {
+     "t": "p",
+     "html": "Softwares used:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360 / AutoCAD: For preparing the CAD files and exporting the body parts as DXF for laser cutting."
+    },
+    {
+     "t": "li",
+     "html": "Ultimaker Cura (or similar slicer): For preparing 3D printing files of the servo holders and dispensing arms."
+    },
+    {
+     "t": "p",
+     "html": "Machines and Tools used:"
+    },
+    {
+     "t": "li",
+     "html": "Laser cutter: To cut the side panels, front face (LCD + button slots), and base of the dispenser from plywood sheets."
+    },
+    {
+     "t": "li",
+     "html": "3D printer: To fabricate servo , arms, and container connectors that were customized in Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Hand tools (screwdriver): For assembling and securing the parts."
+    },
+    {
+     "t": "p",
+     "html": "Materials used:"
+    },
+    {
+     "t": "li",
+     "html": "plywood (for body structure)"
+    },
+    {
+     "t": "li",
+     "html": "PLA filament (for 3D printed parts like servo holders and arms)"
+    },
+    {
+     "t": "li",
+     "html": "M3 screws, nuts, and brackets (for assembly)"
+    },
+    {
+     "t": "li",
+     "html": "Containers (plastic cups/tubes modified to store tea and sugar)"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication steps:"
+    },
+    {
+     "t": "li",
+     "html": "Exported the 2D drawings of the body from Fusion 360/AutoCAD → cut with the laser cutter."
+    },
+    {
+     "t": "li",
+     "html": "3D printed servo holders and arms from Fusion 360 STL files."
+    },
+    {
+     "t": "li",
+     "html": "Collected and prepared the containers for tea and sugar → connected them with the 3D printed holders."
+    },
+    {
+     "t": "li",
+     "html": "Assembled the cut acrylic/wood panels using screws and nuts to form the dispenser body."
+    },
+    {
+     "t": "li",
+     "html": "Fixed the servos inside their 3D printed holders and mounted them below the containers."
+    },
+    {
+     "t": "li",
+     "html": "Installed the LCD and buttons into the front panel slots."
+    },
+    {
+     "t": "li",
+     "html": "Secured the Arduino board and wiring inside the body."
+    },
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/02.webp",
+     "w": 800,
+     "h": 603
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Electronic Circuit Description"
+    },
+    {
+     "t": "p",
+     "html": "The electronic circuit of the Smart Tea Dispenser was designed and tested first on Tinkercad Circuits, then implemented on a breadboard with the Arduino Uno. The system combines input components (push buttons) with action/output components (servo motors, LCD, buzzer), all controlled by the Arduino."
+    },
+    {
+     "t": "h",
+     "text": "Input Components"
+    },
+    {
+     "t": "li",
+     "html": "Push Buttons (4 pcs):\nThree buttons are used to select tea strength (light, medium, strong).\nOne button is used to dispense sugar (each press = 1 spoon).\nEach button is connected to a digital input pin with a pull-down resistor to ensure stable readings."
+    },
+    {
+     "t": "li",
+     "html": "Three buttons are used to select tea strength (light, medium, strong)."
+    },
+    {
+     "t": "li",
+     "html": "One button is used to dispense sugar (each press = 1 spoon)."
+    },
+    {
+     "t": "li",
+     "html": "Each button is connected to a digital input pin with a pull-down resistor to ensure stable readings."
+    },
+    {
+     "t": "h",
+     "text": "Action / Output Components"
+    },
+    {
+     "t": "li",
+     "html": "Servo Motor 1 (MG90S): Controls the tea container opening to dispense tea powder. The rotation angle and duration depend on the selected tea strength."
+    },
+    {
+     "t": "li",
+     "html": "Servo Motor 2 (MG90S): Controls the sugar container opening, each 2-second rotation adds one spoon of sugar."
+    },
+    {
+     "t": "li",
+     "html": "LCD with I2C Module: Displays the user’s selections and system messages such as “Tea Strength: Medium” or “Tea Ready.”"
+    },
+    {
+     "t": "h",
+     "text": "Controller"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno: Acts as the brain of the system. It reads input from the buttons, processes the logic, and then sends commands to the servos, LCD, and buzzer."
+    },
+    {
+     "t": "h",
+     "text": "Integration of Components"
+    },
+    {
+     "t": "li",
+     "html": "The user presses a button to select tea strength → Arduino records the input."
+    },
+    {
+     "t": "li",
+     "html": "Arduino activates Servo 1 for a specific time (1 sec = light, 2 sec = medium, 3 sec = strong)."
+    },
+    {
+     "t": "li",
+     "html": "For sugar, each press of the sugar button makes Servo 2 rotate for 2 seconds to add one spoon."
+    },
+    {
+     "t": "li",
+     "html": "During the process, the LCD displays the choices (e.g., “Strong Tea, 2 Spoons”)."
+    },
+    {
+     "t": "h",
+     "text": "Softwares and Tools used"
+    },
+    {
+     "t": "li",
+     "html": "Tinkercad Circuits: For designing and simulating the circuit virtually."
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE: For programming and uploading the control code."
+    },
+    {
+     "t": "li",
+     "html": "Breadboard + jumper wires: For prototyping and testing the circuit connections before final integration"
+    },
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/03.webp",
+     "w": 176,
+     "h": 92
+    },
+    {
+     "t": "video",
+     "yt": "_E0ErKZV1N8"
+    },
+    {
+     "t": "p",
+     "html": "The smart tea dispenser is powered using a 9V adapter connected through a step-down (buck) converter to supply the required 5V for the Arduino Uno and the connected components."
+    },
+    {
+     "t": "h",
+     "text": "Why this source was selected:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno, MG90S servos, LCD, and buzzer all operate safely at 5V."
+    },
+    {
+     "t": "li",
+     "html": "Servos can draw relatively high current when rotating, so a stable 5V regulated supply is required rather than connecting a 9V directly to the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Using a step-down converter (LM2596) allowed me to regulate the voltage down from 9V to 5V and ensure stable operation for all components without overheating or voltage drops."
+    },
+    {
+     "t": "h",
+     "text": "Final setup:"
+    },
+    {
+     "t": "li",
+     "html": "The 9V adapter is connected to the step-down converter."
+    },
+    {
+     "t": "li",
+     "html": "The converter is adjusted to output a steady 5V."
+    },
+    {
+     "t": "li",
+     "html": "The 5V output is then supplied to the Arduino’s 5V pin and shared with the LCD, servos,"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "In this project, I used an Arduino with an LCD, two servo motors, and four push buttons.\nWhen the system starts, the LCD shows a welcome message and then displays \"Ready...\" to indicate it’s waiting for input."
+    },
+    {
+     "t": "p",
+     "html": "Buttons:"
+    },
+    {
+     "t": "li",
+     "html": "Button 1 runs the tea servo for 1 second."
+    },
+    {
+     "t": "li",
+     "html": "Button 2 runs the tea servo for 2 seconds."
+    },
+    {
+     "t": "li",
+     "html": "Button 3 runs the tea servo for 3 seconds."
+    },
+    {
+     "t": "li",
+     "html": "Button 4 runs the sugar servo for 1 second."
+    },
+    {
+     "t": "p",
+     "html": "LCD Display:"
+    },
+    {
+     "t": "li",
+     "html": "When the system is powered on, the LCD first shows “Welcome!” for a short time."
+    },
+    {
+     "t": "li",
+     "html": "Then it switches to “Ready...”, indicating that the machine is waiting for input."
+    },
+    {
+     "t": "li",
+     "html": "When a button is pressed, the LCD shows the current operation, for example:\n“Tea 1 sec...” for light tea.\n“Tea 2 sec...” for medium tea.\n“Tea 3 sec...” for strong tea.\n“Sugar 1 sec...” for adding sugar."
+    },
+    {
+     "t": "li",
+     "html": "“Tea 1 sec...” for light tea."
+    },
+    {
+     "t": "li",
+     "html": "“Tea 2 sec...” for medium tea."
+    },
+    {
+     "t": "li",
+     "html": "“Tea 3 sec...” for strong tea."
+    },
+    {
+     "t": "li",
+     "html": "“Sugar 1 sec...” for adding sugar."
+    },
+    {
+     "t": "li",
+     "html": "After the process finishes, the LCD displays “Enjoy!” for a moment before returning to “Ready...”."
+    },
+    {
+     "t": "p",
+     "html": "Functions:\nThe program includes a helper function showEnjoy() that simply handles the \"Enjoy!\" message and resets the LCD back to \"Ready...\"."
+    },
+    {
+     "t": "p",
+     "html": "AI Support:\nTo improve the programming, I used artificial intelligence tools to review my code and suggest optimizations, such as simplifying functions or making the logic clearer. This helped me refine the program and ensure it ran more smoothly."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Mechanical Assembly (Body Construction)\nThe main body of the machine was designed with laser-cut wooden pieces.\nThe wooden parts were joined together using slots and screws to form a stable box structure.\nThis provided a strong frame to hold the electronic components and the dispensing mechanisms."
+    },
+    {
+     "t": "li",
+     "html": "The main body of the machine was designed with laser-cut wooden pieces."
+    },
+    {
+     "t": "li",
+     "html": "The wooden parts were joined together using slots and screws to form a stable box structure."
+    },
+    {
+     "t": "li",
+     "html": "This provided a strong frame to hold the electronic components and the dispensing mechanisms."
+    },
+    {
+     "t": "li",
+     "html": "Mounting the Electronics\nAfter the body was assembled, the LCD display and buttons were mounted on the front wooden panel to make them accessible to the user.\nThe servo motors were fixed inside the structure near the tea and sugar compartments so they could control the dispensing.\nAll electronic components were firmly secured to the wooden frame to prevent movement during operation."
+    },
+    {
+     "t": "li",
+     "html": "After the body was assembled, the LCD display and buttons were mounted on the front wooden panel to make them accessible to the user."
+    },
+    {
+     "t": "li",
+     "html": "The servo motors were fixed inside the structure near the tea and sugar compartments so they could control the dispensing."
+    },
+    {
+     "t": "li",
+     "html": "All electronic components were firmly secured to the wooden frame to prevent movement during operation."
+    },
+    {
+     "t": "li",
+     "html": "Electrical Connections\nThe push buttons, LCD, and servo motors were connected to the Arduino Uno using jumper wires.\nA breadboard was used to organize the wiring and connect the buttons with pull-up resistors (via the INPUT_PULLUP configuration).\nThe LCD was connected through the I2C interface (SDA and SCL pins), reducing wiring complexity.\nPower and ground connections were distributed to all components through the breadboard, ensuring a clean and reliable circuit."
+    },
+    {
+     "t": "li",
+     "html": "The push buttons, LCD, and servo motors were connected to the Arduino Uno using jumper wires."
+    },
+    {
+     "t": "li",
+     "html": "A breadboard was used to organize the wiring and connect the buttons with pull-up resistors (via the INPUT_PULLUP configuration)."
+    },
+    {
+     "t": "li",
+     "html": "The LCD was connected through the I2C interface (SDA and SCL pins), reducing wiring complexity."
+    },
+    {
+     "t": "li",
+     "html": "Power and ground connections were distributed to all components through the breadboard, ensuring a clean and reliable circuit."
+    },
+    {
+     "t": "li",
+     "html": "Final Integration\nOnce all components were wired, the Arduino was uploaded with the control code.\nThe system was then tested step by step: first the LCD, then the buttons, then the servos.\nAfter confirming functionality, the full system was run to demonstrate tea strength and sugar dispensing."
+    },
+    {
+     "t": "li",
+     "html": "Once all components were wired, the Arduino was uploaded with the control code."
+    },
+    {
+     "t": "li",
+     "html": "The system was then tested step by step: first the LCD, then the buttons, then the servos."
+    },
+    {
+     "t": "li",
+     "html": "After confirming functionality, the full system was run to demonstrate tea strength and sugar dispensing."
+    },
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/04.webp",
+     "w": 800,
+     "h": 1063
+    },
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/05.webp",
+     "w": 800,
+     "h": 1105
+    },
+    {
+     "t": "video",
+     "yt": "jKDll0un5yk"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I received a lot of valuable support and feedback from my peers and instructor throughout the project, which helped me reach the final outcome."
+    },
+    {
+     "t": "li",
+     "html": "My friends helped me with cutting and building a cardboard prototype of the dispenser before moving to the actual fabrication. This step was very useful to test the design in real dimensions."
+    },
+    {
+     "t": "li",
+     "html": "They also supported me in coming up with a simple and effective working idea for the project mechanism."
+    },
+    {
+     "t": "li",
+     "html": "Mostafa and John specifically helped me determine the final dimensions of the project before printing and laser cutting, which saved me from making mistakes."
+    },
+    {
+     "t": "li",
+     "html": "Esraa (my instructor) guided me with the measurements, assembly, and even coloring the final project to make it look complete and professional."
+    },
+    {
+     "t": "p",
+     "html": "I would like to sincerely thank all of them for their support and contributions. I am truly grateful for their help, encouragement, and teamwork during this project."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project was quite large and included many detailed parts, so I couldn’t simply rely on ready-made designs available online. For example, I didn’t want to use regular round containers; instead, I needed containers with one curved side and a 3 cm spacing between them so that the powders could fall directly into the cup without moving it. Because of this, I had to design special containers myself."
+    },
+    {
+     "t": "p",
+     "html": "I also had to create a customized servo arm. The standard arm size didn’t fit my nozzle opening, so I adjusted the design and scaled it up to match the nozzle while ensuring it was strong enough."
+    },
+    {
+     "t": "p",
+     "html": "Another big challenge was designing the body of the machine. Since it was large with many parts, the joints and modifications were not easy. I had to file down the wood in some places so that the slot joints would fit properly."
+    },
+    {
+     "t": "p",
+     "html": "On the electronics side, I faced some wiring problems where one part worked while another didn’t. The LCD screen also required a specific library, so I had to do extra testing and research to make it work correctly."
+    },
+    {
+     "t": "p",
+     "html": "I also made a mistake while laser-cutting the wood: I forgot to add a speed-cut adjustment in one part, so the piece didn’t cut properly. I had to redo the design and re-cut the part with the correction."
+    },
+    {
+     "t": "p",
+     "html": "Overall, I overcame these challenges through trial, research, and adjustments. For others doing a similar project, I’d recommend double-checking measurements before cutting, preparing proper joints for assembly, and testing electronics step by step to avoid confusion."
+    },
+    {
+     "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/06.webp",
+     "w": 800,
+     "h": 519
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would expand the machine’s functionality by adding hot water, milk, and mint options. This would make the machine more versatile and better suited to Egyptian tea-drinking culture, creating a truly “Egyptian-style” tea machine."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "F3D FILES"
+    },
+    {
+     "t": "p",
+     "html": "DXF/STL FILES"
+    },
+    {
+     "t": "p",
+     "html": "CODE"
+    },
+    {
+     "t": "p",
+     "html": "LinkedIn"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [malaklashen29@gmail.com ]"
+    }
+   ]
+  }
+ ]
+}

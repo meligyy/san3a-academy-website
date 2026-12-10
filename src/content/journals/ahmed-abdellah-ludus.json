@@ -1,0 +1,1641 @@
+{
+ "slug": "ahmed-abdellah-ludus",
+ "name": "Ahmed Abdellah",
+ "project": "Ludus",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-4-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ahmed-abdellah-ludus/cover.jpg",
+  "w": 1000,
+  "h": 1334
+ },
+ "videos": [
+  {
+   "yt": "jzYa94ZsFe4"
+  },
+  {
+   "yt": "ZQxzCZQrjA8"
+  },
+  {
+   "yt": "43NJVwyU0vw"
+  },
+  {
+   "yt": "IxR3E8pKk3U"
+  },
+  {
+   "yt": "gasRA3ECovc"
+  },
+  {
+   "yt": "RDWgww3LUwU"
+  },
+  {
+   "yt": "8c1acrEwxDQ"
+  },
+  {
+   "yt": "7x1P80X1V3E"
+  },
+  {
+   "yt": "BXcjfH4dsWU"
+  },
+  {
+   "yt": "0aBS6jLyvxI"
+  }
+ ],
+ "words": 5453,
+ "thin": false,
+ "excerpt": "My project, named Ludus, is an innovative twist on the classic game of Tic-Tac-Toe. It uses joystick modules and an 8×8 NeoPixel RGB LED matrix to create an interactive experience where the game is…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "jzYa94ZsFe4"
+    },
+    {
+     "t": "p",
+     "html": "Main source of inspiration"
+    },
+    {
+     "t": "video",
+     "yt": "ZQxzCZQrjA8"
+    },
+    {
+     "t": "p",
+     "html": "TICO, an XO robot"
+    },
+    {
+     "t": "p",
+     "html": "My project, named Ludus, is an innovative twist on the classic game of Tic-Tac-Toe. It uses joystick modules and an 8×8 NeoPixel RGB LED matrix to create an interactive experience where the game is played against another player or against a smart, automated system. The project transforms a simple game into an engaging, high-tech experience to make decisions and move game pieces. I’m deeply passionate about this project because it combines my interests in robotics and games, allowing me to apply my skills in programming, electronics, and robotics in a fun and practical way."
+    },
+    {
+     "t": "p",
+     "html": "Main source of inspiration is of a previous experience working as STEM instructor my students wanted to build a Tic Tac Toe game using Arduino using buttons and RGB LEDs as shown in the video attached. So not only inspired by similar projects that leverage basic AI and robotics but also by the fact that we can replace the huge number of buttons and LEDs to create interactive experiences that elevates traditional gameplay. For further context, you can find similar projects on platforms like Instructables, where enthusiasts have built robots to play Tic-Tac-Toe using basic electronics and Arduino code."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/ahmed-abdellah-ludus/01.webp",
+     "w": 400,
+     "h": 400
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD"
+    },
+    {
+     "t": "p",
+     "html": "I used a combination of Fusion 360 and LaserCAD to craft Ludus in a cabinet/arcade shape."
+    },
+    {
+     "t": "li",
+     "html": "Software:"
+    },
+    {
+     "t": "li",
+     "html": "Fusion 360 for its robust design capabilities, which allowed me to assemble detailed and precise bodies of the holder. Moreover, creating all the components of my design and join them together enabled me to have a better vision of how it would look like after the assembly."
+    },
+    {
+     "t": "li",
+     "html": "GrabCAD: A website from which electronic components were added to my project on Fusion360."
+    },
+    {
+     "t": "li",
+     "html": "LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo."
+    },
+    {
+     "t": "li",
+     "html": "Convertio: A website used to convert my chosen decoration pictures of JPEG or PNG extensions to .DXF"
+    },
+    {
+     "t": "p",
+     "html": "1. Design Process in Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "I started a new design by applying rule number #1 by saving my file and creating a new component for the arcade sides.Using the Rectangle tool, I drew one of dimensions (200*60) mmI used the Line tool to drew a line of (160 mm) on which the Neopixel and OLED will be mounted. Using the Line I extended the right side of the rectangle to close the shape of the arcade side.Using the Rectangle Tool (R) to draw tabs of dimensions (20*3) mm to fit in the base and the back sides. Using the Rectangle tool, I drew to rectangles of shown dimensions to form the T-slot. I've sketched two T-slots for both base and back sides.Using the Circle and Offset tools to form the shown hinge to have an easy access to the electronic kit inside the prototype. Using the Mirror tool to duplicate that face to form the other side but deleting one of the tabs of the base and forming the Arduino openings for mounting purposes as shown.Extruding the sketch with Extrude tool with 3mm thickness then aligning themCreating a new component for the Neopixel/OLED face, building a new sketch on the tabs of the side parts after manually aligning them and using Project tool to fit the shapes together.Using the Rectangle tool to sketch different opening on the Neopixel/OLED face for Neopixel (69*69) mm, OLED (27*19) mm and two openings of dimensions (10*10) mm for Neopixel pins. Finally extruding the shape 3 mm as well.Assembling those 3 parts together with the tool Joint to make sure that the projections are suitable. Creating a new component for Joystick modules, building a new sketch on the tabs of the side parts and using Project tool to fit the shapes together.Using the Rectangle, circle tools to sketch different opening for the Joysticks of shown dimensions and creating for circles for the Joystick module screws for mounting. I then extruded the body 3 mm.Assembling the Joystick body with the sides with the tool Joint to make sure that the projections are fitting. Creating a new component for Switch face.Using the Rectangle tool to sketch a the switch face of shown dimensions and Circle tool for the switch opening. I then extruded the body 3 mm. A T-slot was sketched to attach the face to the base and duplicated with Mirror tool.Assembling the Switch body with the sides with the tool Joint to make sure that the projections are fitting. Creating a new component for the Arcade ceiling.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I then extruded the body 3 mm.Assembling the Ceiling body with the sides &amp; Neopixel/OLED parts with the tool Joint to make sure that the projections are fitting. Creating a new component for the back rigid part and called it Back1.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I also used the Circle tool to project the T-slot openings of the side parts and then extruded the body 3 mm.Assembling the Rigid Back body with the sides &amp; Ceiling bodies with the tool Joint to make sure that the projections are fitting. Creating a new component for the back hinge.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. Projecting on the tab but making the slot 10 mm larger to make sure it fits.Building the hinge as follows; Using number of rectangles with Rectangle tool of shown dimensions and only extruding the ones which will shape the hinge of 3 mm.Assembling the Back hinge body with the sides bodies with the tool Joint to make sure that the projections are fitting. Using the Orbit tool and flipping the whole assembled Arcade body to build the base upon the Tabs and T-slots using the Project tool.Using the Circle tool to build openings for T-slots &amp; Arduino screws of shown dimensions.Assembling the Base body with the sides &amp; Switch bodies with the tool Joint to make sure that the projections are fitting. Using GrabCAD to download all the electronic components.Importing components by using Show Data Panel &gt;&gt; New Project &gt;&gt; New Folder; and I name the folder under mounting components as shown.Using the Joint tool to assemble all the electronic components, screws and nuts to make sure that my measurments were suitable.I have built a new component for the Neopixel/OLED body to cover their shape by crating a sketch on the Tabs and decorate this body. Designing Ludus logo on Canva, importing the picture as JPEG and using Convertio to convert it into a DXF file. This DXF file was imported on RDWorks."
+    },
+    {
+     "t": "li",
+     "html": "I started a new design by applying rule number #1 by saving my file and creating a new component for the arcade sides."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool, I drew one of dimensions (200*60) mm"
+    },
+    {
+     "t": "li",
+     "html": "I used the Line tool to drew a line of (160 mm) on which the Neopixel and OLED will be mounted. Using the Line I extended the right side of the rectangle to close the shape of the arcade side."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle Tool (R) to draw tabs of dimensions (20*3) mm to fit in the base and the back sides."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool, I drew to rectangles of shown dimensions to form the T-slot. I've sketched two T-slots for both base and back sides."
+    },
+    {
+     "t": "li",
+     "html": "Using the Circle and Offset tools to form the shown hinge to have an easy access to the electronic kit inside the prototype."
+    },
+    {
+     "t": "li",
+     "html": "Using the Mirror tool to duplicate that face to form the other side but deleting one of the tabs of the base and forming the Arduino openings for mounting purposes as shown."
+    },
+    {
+     "t": "li",
+     "html": "Extruding the sketch with Extrude tool with 3mm thickness then aligning them"
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for the Neopixel/OLED face, building a new sketch on the tabs of the side parts after manually aligning them and using Project tool to fit the shapes together."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool to sketch different opening on the Neopixel/OLED face for Neopixel (69*69) mm, OLED (27*19) mm and two openings of dimensions (10*10) mm for Neopixel pins. Finally extruding the shape 3 mm as well."
+    },
+    {
+     "t": "li",
+     "html": "Assembling those 3 parts together with the tool Joint to make sure that the projections are suitable."
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for Joystick modules, building a new sketch on the tabs of the side parts and using Project tool to fit the shapes together."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle, circle tools to sketch different opening for the Joysticks of shown dimensions and creating for circles for the Joystick module screws for mounting. I then extruded the body 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Joystick body with the sides with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for Switch face."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool to sketch a the switch face of shown dimensions and Circle tool for the switch opening. I then extruded the body 3 mm. A T-slot was sketched to attach the face to the base and duplicated with Mirror tool."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Switch body with the sides with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for the Arcade ceiling."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I then extruded the body 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Ceiling body with the sides &amp; Neopixel/OLED parts with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for the back rigid part and called it Back1."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I also used the Circle tool to project the T-slot openings of the side parts and then extruded the body 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Rigid Back body with the sides &amp; Ceiling bodies with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Creating a new component for the back hinge."
+    },
+    {
+     "t": "li",
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. Projecting on the tab but making the slot 10 mm larger to make sure it fits."
+    },
+    {
+     "t": "li",
+     "html": "Building the hinge as follows; Using number of rectangles with Rectangle tool of shown dimensions and only extruding the ones which will shape the hinge of 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Back hinge body with the sides bodies with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Using the Orbit tool and flipping the whole assembled Arcade body to build the base upon the Tabs and T-slots using the Project tool."
+    },
+    {
+     "t": "li",
+     "html": "Using the Circle tool to build openings for T-slots &amp; Arduino screws of shown dimensions."
+    },
+    {
+     "t": "li",
+     "html": "Assembling the Base body with the sides &amp; Switch bodies with the tool Joint to make sure that the projections are fitting."
+    },
+    {
+     "t": "li",
+     "html": "Using GrabCAD to download all the electronic components."
+    },
+    {
+     "t": "li",
+     "html": "Importing components by using Show Data Panel &gt;&gt; New Project &gt;&gt; New Folder; and I name the folder under mounting components as shown."
+    },
+    {
+     "t": "li",
+     "html": "Using the Joint tool to assemble all the electronic components, screws and nuts to make sure that my measurments were suitable."
+    },
+    {
+     "t": "li",
+     "html": "I have built a new component for the Neopixel/OLED body to cover their shape by crating a sketch on the Tabs and decorate this body."
+    },
+    {
+     "t": "li",
+     "html": "Designing Ludus logo on Canva, importing the picture as JPEG and using Convertio to convert it into a DXF file. This DXF file was imported on RDWorks."
+    },
+    {
+     "t": "p",
+     "html": "Crafting the sides with tabs, slots and the hinge"
+    },
+    {
+     "t": "p",
+     "html": "Extruding the sides"
+    },
+    {
+     "t": "p",
+     "html": "Neopixel/OLED face and body"
+    },
+    {
+     "t": "p",
+     "html": "Joystick sketch and body"
+    },
+    {
+     "t": "p",
+     "html": "Switch sketch and body"
+    },
+    {
+     "t": "p",
+     "html": "Arcade ceiling sketch and body"
+    },
+    {
+     "t": "p",
+     "html": "Back rigid part sketch and body"
+    },
+    {
+     "t": "p",
+     "html": "Back hinge part sketch and body"
+    },
+    {
+     "t": "p",
+     "html": "Assembled prototype without the base"
+    },
+    {
+     "t": "p",
+     "html": "Cool pictures of the hinge"
+    },
+    {
+     "t": "p",
+     "html": "Sketching the base"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino openings on the base"
+    },
+    {
+     "t": "p",
+     "html": "Importing components"
+    },
+    {
+     "t": "p",
+     "html": "Mounting components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-abdellah-ludus/02.webp",
+     "w": 529,
+     "h": 523
+    },
+    {
+     "t": "p",
+     "html": "Hello, Ludus!"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD"
+    },
+    {
+     "t": "p",
+     "html": "RDWorks"
+    },
+    {
+     "t": "p",
+     "html": "First trial of fabrication"
+    },
+    {
+     "t": "video",
+     "yt": "43NJVwyU0vw"
+    },
+    {
+     "t": "p",
+     "html": "First trial of fabrication process"
+    },
+    {
+     "t": "video",
+     "yt": "IxR3E8pKk3U"
+    },
+    {
+     "t": "p",
+     "html": "Successful fabrication trial"
+    },
+    {
+     "t": "video",
+     "yt": "gasRA3ECovc"
+    },
+    {
+     "t": "p",
+     "html": "Spraying at San3a"
+    },
+    {
+     "t": "li",
+     "html": "Machines:Laser Cutter:"
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutter:"
+    },
+    {
+     "t": "p",
+     "html": "I fabricated my project twice because of the size of the plywood sheet in Dokki (2.7 mm). The machine in Creativa Giza I used is \"Malky ML64 CO2 Laser Cutter.\". In FabLab the machine is El Malky ML149 CO2 Laser Cutter."
+    },
+    {
+     "t": "li",
+     "html": "Materials:All the sides of Ludus were cut on a Plywood sheet.Ludus is assembled using Tabs, screws and nuts (M3), utilising the T-slot technique."
+    },
+    {
+     "t": "li",
+     "html": "All the sides of Ludus were cut on a Plywood sheet."
+    },
+    {
+     "t": "li",
+     "html": "Ludus is assembled using Tabs, screws and nuts (M3), utilising the T-slot technique."
+    },
+    {
+     "t": "li",
+     "html": "Software:LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo.RDWorks."
+    },
+    {
+     "t": "li",
+     "html": "LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo."
+    },
+    {
+     "t": "li",
+     "html": "RDWorks."
+    },
+    {
+     "t": "li",
+     "html": "Importing to Laser Cutter Software:The design was imported into the ElMalky CO2 Laser Cutter’s software by using LaserCAD &amp; RDWorks and downloading the design into the machine files.Placement: The design was positioned on the virtual material sheet within the software to optimise the material usage and ensure correct alignment."
+    },
+    {
+     "t": "li",
+     "html": "The design was imported into the ElMalky CO2 Laser Cutter’s software by using LaserCAD &amp; RDWorks and downloading the design into the machine files."
+    },
+    {
+     "t": "li",
+     "html": "Placement: The design was positioned on the virtual material sheet within the software to optimise the material usage and ensure correct alignment."
+    },
+    {
+     "t": "li",
+     "html": "Setting Parameters:The material chosen was 3 mm plywood.Laser parameters like power, speed, and modes as shown above"
+    },
+    {
+     "t": "li",
+     "html": "The material chosen was 3 mm plywood."
+    },
+    {
+     "t": "li",
+     "html": "Laser parameters like power, speed, and modes as shown above"
+    },
+    {
+     "t": "p",
+     "html": "1. Cutting Process"
+    },
+    {
+     "t": "li",
+     "html": "Material Preparation:The plywood sheet was placed on the laser cutter's bed, and the machine was checked to ensure proper focus and alignment.The sheet was leveled, and the origin was set to match the starting point of the design using Box &amp; Origin buttons on the machine."
+    },
+    {
+     "t": "li",
+     "html": "The plywood sheet was placed on the laser cutter's bed, and the machine was checked to ensure proper focus and alignment."
+    },
+    {
+     "t": "li",
+     "html": "The sheet was leveled, and the origin was set to match the starting point of the design using Box &amp; Origin buttons on the machine."
+    },
+    {
+     "t": "li",
+     "html": "Cutting Execution:The laser cutter was started, following the paths defined in the design file.The cutting process was monitored to ensure precision and to avoid any interruptions such as material shifting or incomplete cuts."
+    },
+    {
+     "t": "li",
+     "html": "The laser cutter was started, following the paths defined in the design file."
+    },
+    {
+     "t": "li",
+     "html": "The cutting process was monitored to ensure precision and to avoid any interruptions such as material shifting or incomplete cuts."
+    },
+    {
+     "t": "p",
+     "html": "2. Post-Processing"
+    },
+    {
+     "t": "li",
+     "html": "Cleaning: Any burn marks, residue from the cutting process or even the tabs were gently sanded off with a sanding paper. A damp cloth was used to wipe off any dust or debris."
+    },
+    {
+     "t": "li",
+     "html": "Spraying: I sprayed the side, switch, joystick and back parts with black spray paint to have a better appearance and more arcade-like."
+    },
+    {
+     "t": "li",
+     "html": "Assembling: The arcade parts were assembled with tabs, screws and nuts."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/ahmed-abdellah-ludus/03.webp",
+     "w": 800,
+     "h": 373
+    },
+    {
+     "t": "p",
+     "html": "Circuit simulation on TinkerCAD"
+    },
+    {
+     "t": "h",
+     "text": "Description of the Electronic Circuit for Ludus"
+    },
+    {
+     "t": "p",
+     "html": "The electronic circuit for the Ludus integrates input components (joysticks), processing (Arduino), and action components (Neopixel LED matrix, OLED display, and buzzer) to create an interactive smart system."
+    },
+    {
+     "t": "h",
+     "text": "🛠 Components Used"
+    },
+    {
+     "t": "li",
+     "html": "Input Components:Two Joystick Modules (XY + Push Button)Used for player movement across the grid.Each player has a dedicated joystick to control their cursor.The X-axis moves the cursor left/right, and the Y-axis moves it up/down.The button press places an \"X\" or \"O\" on the board."
+    },
+    {
+     "t": "li",
+     "html": "Two Joystick Modules (XY + Push Button)Used for player movement across the grid.Each player has a dedicated joystick to control their cursor.The X-axis moves the cursor left/right, and the Y-axis moves it up/down.The button press places an \"X\" or \"O\" on the board."
+    },
+    {
+     "t": "li",
+     "html": "Used for player movement across the grid."
+    },
+    {
+     "t": "li",
+     "html": "Each player has a dedicated joystick to control their cursor."
+    },
+    {
+     "t": "li",
+     "html": "The X-axis moves the cursor left/right, and the Y-axis moves it up/down."
+    },
+    {
+     "t": "li",
+     "html": "The button press places an \"X\" or \"O\" on the board."
+    },
+    {
+     "t": "li",
+     "html": "Processing Unit:Arduino UnoReads input from the joysticks.Updates the display and Neopixel matrix accordingly.Checks for winning conditions and triggers animations when a player wins."
+    },
+    {
+     "t": "li",
+     "html": "Arduino UnoReads input from the joysticks.Updates the display and Neopixel matrix accordingly.Checks for winning conditions and triggers animations when a player wins."
+    },
+    {
+     "t": "li",
+     "html": "Reads input from the joysticks."
+    },
+    {
+     "t": "li",
+     "html": "Updates the display and Neopixel matrix accordingly."
+    },
+    {
+     "t": "li",
+     "html": "Checks for winning conditions and triggers animations when a player wins."
+    },
+    {
+     "t": "li",
+     "html": "Action Components:8×8 Neopixel LED MatrixDisplays the 3×3 Tic-Tac-Toe grid in green.Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\").Flashes the winning pattern when a player wins.OLED Display (SSD1306 128×64)Shows messages like \"Winner: Player X\".BuzzerSounds when a player wins to celebrate.Small breadboardUsed to assemble the electronic components."
+    },
+    {
+     "t": "li",
+     "html": "8×8 Neopixel LED MatrixDisplays the 3×3 Tic-Tac-Toe grid in green.Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\").Flashes the winning pattern when a player wins."
+    },
+    {
+     "t": "li",
+     "html": "Displays the 3×3 Tic-Tac-Toe grid in green."
+    },
+    {
+     "t": "li",
+     "html": "Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\")."
+    },
+    {
+     "t": "li",
+     "html": "Flashes the winning pattern when a player wins."
+    },
+    {
+     "t": "li",
+     "html": "OLED Display (SSD1306 128×64)Shows messages like \"Winner: Player X\"."
+    },
+    {
+     "t": "li",
+     "html": "Shows messages like \"Winner: Player X\"."
+    },
+    {
+     "t": "li",
+     "html": "BuzzerSounds when a player wins to celebrate."
+    },
+    {
+     "t": "li",
+     "html": "Sounds when a player wins to celebrate."
+    },
+    {
+     "t": "li",
+     "html": "Small breadboardUsed to assemble the electronic components."
+    },
+    {
+     "t": "li",
+     "html": "Used to assemble the electronic components."
+    },
+    {
+     "t": "h",
+     "text": "Integration & System Flow"
+    },
+    {
+     "t": "li",
+     "html": "Player Moves Cursor → Joystick sends an analog signal (X/Y values) to Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Processes Movement → Converts joystick input into valid moves (left/right/up/down)."
+    },
+    {
+     "t": "li",
+     "html": "Cursor Updates on Neopixel Matrix → Highlights the selected position in yellow."
+    },
+    {
+     "t": "li",
+     "html": "Player Presses Button to Select Move → Arduino checks if the position is empty."
+    },
+    {
+     "t": "li",
+     "html": "Game Board Updates → Neopixel changes color to Blue (X) or Red (O)."
+    },
+    {
+     "t": "li",
+     "html": "Win Check → If three marks align, Neopixel blinks the winning line, and the OLED displays the winner."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer Plays Celebration Sound."
+    },
+    {
+     "t": "h",
+     "text": "List of Software/Tools Used"
+    },
+    {
+     "t": "li",
+     "html": "Arduino IDE → Writing &amp; uploading the game code."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit Neopixel Library → Controlling the LED matrix."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit GFX &amp; SSD1306 Library → Managing OLED display output."
+    },
+    {
+     "t": "li",
+     "html": "TinkerCAD → Designing and simulating the circuit before implementation. I used alternatives for simulating:"
+    },
+    {
+     "t": "li",
+     "html": "Joystick modules (Motor encoder)"
+    },
+    {
+     "t": "li",
+     "html": "OLED ( LCD I2C)"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Small Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "OLED 0.96 inch"
+    },
+    {
+     "t": "p",
+     "html": "Joystick module"
+    },
+    {
+     "t": "p",
+     "html": "Neopixel 8*8"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Ludus is powered by a 7.4V DC power supply (battery)."
+    },
+    {
+     "t": "li",
+     "html": "A DC power step-down module (Buck Converter) is used to regulate the voltage."
+    },
+    {
+     "t": "li",
+     "html": "Using the potentiometer on the step-down module, the output was adjusted to 5V."
+    },
+    {
+     "t": "li",
+     "html": "An Avometer (Multimeter) was used to precisely measure and confirm the 5V output."
+    },
+    {
+     "t": "p",
+     "html": "Why 5V?"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno &amp; OLED Display operate at 5V."
+    },
+    {
+     "t": "li",
+     "html": "NeoPixel LED Matrix also requires 5V stable power for proper functionality."
+    },
+    {
+     "t": "li",
+     "html": "Joysticks work efficiently within the 5V range, avoiding damage from higher voltages."
+    },
+    {
+     "t": "li",
+     "html": "The whole circuit consumption is 0.2A (measured using the Avometer)"
+    },
+    {
+     "t": "p",
+     "html": "Tools &amp; Components Used for Power Adjustment:"
+    },
+    {
+     "t": "li",
+     "html": "On/Off switch"
+    },
+    {
+     "t": "li",
+     "html": "7.4V DC Power Adapter"
+    },
+    {
+     "t": "li",
+     "html": "DC-DC Step-Down Module (Buck Converter)"
+    },
+    {
+     "t": "li",
+     "html": "Avometer (Multimeter)"
+    },
+    {
+     "t": "li",
+     "html": "Potentiometer (on Step-Down Module)"
+    },
+    {
+     "t": "p",
+     "html": "Power Flow &amp; Integration:"
+    },
+    {
+     "t": "p",
+     "html": "When the On/Off switch is pressed"
+    },
+    {
+     "t": "li",
+     "html": "7.4V DC Input → Enters the DC Step-Down Converter."
+    },
+    {
+     "t": "li",
+     "html": "Voltage Adjusted to 5V → Confirmed using the Avometer."
+    },
+    {
+     "t": "li",
+     "html": "5V Output Distribution:Powers the Arduino Uno.Provides 5V to the OLED Display.Supplies stable 5V to the NeoPixel LED Matrix and Joystick Modules."
+    },
+    {
+     "t": "li",
+     "html": "Powers the Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "Provides 5V to the OLED Display."
+    },
+    {
+     "t": "li",
+     "html": "Supplies stable 5V to the NeoPixel LED Matrix and Joystick Modules."
+    },
+    {
+     "t": "p",
+     "html": "Power source: 7.4V Battery"
+    },
+    {
+     "t": "p",
+     "html": "DC-DC Step-down module"
+    },
+    {
+     "t": "p",
+     "html": "On/Off switch"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "RDWgww3LUwU"
+    },
+    {
+     "t": "p",
+     "html": "Joystick inspiration"
+    },
+    {
+     "t": "video",
+     "yt": "8c1acrEwxDQ"
+    },
+    {
+     "t": "p",
+     "html": "Neopixel (8*8) inspiration"
+    },
+    {
+     "t": "video",
+     "yt": "7x1P80X1V3E"
+    },
+    {
+     "t": "p",
+     "html": "OLED inspiration"
+    },
+    {
+     "t": "p",
+     "html": "Well, at the beginning I started by searching for previous projects that explain the idea of each component on its own (attached above). Testing every component output and required libraries to function properly, I started my Ludus code with the following:"
+    },
+    {
+     "t": "h",
+     "text": "1. Libraries importing:"
+    },
+    {
+     "t": "li",
+     "html": "#include &lt;Adafruit_NeoPixel.h&gt;: controls NeoPixel RGB LED matrix allowing setting individual LED colors, brightness, and animation."
+    },
+    {
+     "t": "li",
+     "html": "#include &lt;Wire.h&gt;: enables data transfer between the Arduino and OLED."
+    },
+    {
+     "t": "li",
+     "html": "#include &lt;Adafruit_GFX.h&gt;: for text writing on OLED."
+    },
+    {
+     "t": "li",
+     "html": "#include &lt;Adafruit_SSD1306.h&gt;: for allowing functions like display.print() in our code."
+    },
+    {
+     "t": "h",
+     "text": "2. Pins declaration:"
+    },
+    {
+     "t": "li",
+     "html": "PIN 6: Connects the LED matrix to pin 6."
+    },
+    {
+     "t": "li",
+     "html": "MATRIX_WIDTH 8, MATRIX_HEIGHT 8: Defines an 8x8 grid."
+    },
+    {
+     "t": "li",
+     "html": "BRIGHTNESS 40: Sets LED brightness."
+    },
+    {
+     "t": "li",
+     "html": "TIME_LIMIT 60000: Each player has 1 minute to move."
+    },
+    {
+     "t": "li",
+     "html": "JOYSTICK1_X A0, JOYSTICK1_Y A1, JOYSTICK1_BTN 2: Player 1’s joystick."
+    },
+    {
+     "t": "li",
+     "html": "JOYSTICK2_X A2, JOYSTICK2_Y A3, JOYSTICK2_BTN 3: Player 2’s joystick."
+    },
+    {
+     "t": "li",
+     "html": "BUZZER 4: Controls sound alerts."
+    },
+    {
+     "t": "li",
+     "html": "SCREEN_WIDTH 128, SCREEN_HEIGHT 64: Defines OLED resolution."
+    },
+    {
+     "t": "li",
+     "html": "OLED_RESET -1: No reset pin needed."
+    },
+    {
+     "t": "h",
+     "text": "3. Intialising variables"
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_SSD1306 display(...): Creates an OLED display object with a 128x64 resolution for showing Ludus messages."
+    },
+    {
+     "t": "li",
+     "html": "Adafruit_NeoPixel pixels(...): Defines an 8x8 LED matrix, connected to pin 6, using NeoPixel color format."
+    },
+    {
+     "t": "li",
+     "html": "int grid[3][3]: A 3x3 array storing the game board (0 = empty, 1 = Player 1, 2 = Player 2)."
+    },
+    {
+     "t": "li",
+     "html": "int cursorX = 0, cursorY = 0: The cursor starts at the top-left corner."
+    },
+    {
+     "t": "li",
+     "html": "int currentPlayer = 1: Player 1 starts first."
+    },
+    {
+     "t": "li",
+     "html": "unsigned long turnStartTime: Tracks when a player’s turn starts."
+    },
+    {
+     "t": "li",
+     "html": "unsigned long lastMoveTime = 0: Helps with joystick debounce."
+    },
+    {
+     "t": "li",
+     "html": "const int cursorMoveDelay = 300: Limits cursor movement speed (one move per 300ms)."
+    },
+    {
+     "t": "h",
+     "text": "4. Setup function"
+    },
+    {
+     "t": "li",
+     "html": "Serial.begin(9600); Starts the serial monitor for debugging and testing joystick movements."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(JOYSTICK1_BTN, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(JOYSTICK2_BTN, INPUT_PULLUP);"
+    },
+    {
+     "t": "p",
+     "html": "They both set joystick buttons as input with pull-up resistors."
+    },
+    {
+     "t": "li",
+     "html": "pinMode(BUZZER, OUTPUT); declaring the buzzer as output for sound alerts."
+    },
+    {
+     "t": "li",
+     "html": "pixels.begin();Initializes the NeoPixel LED matrix for displaying the game board."
+    },
+    {
+     "t": "li",
+     "html": "pixels.setBrightness(BRIGHTNESS);Sets the LED brightness for a better user interface and power consumption."
+    },
+    {
+     "t": "li",
+     "html": "drawGrid();Calls a function to draw the initial game grid on the NeoPixel."
+    },
+    {
+     "t": "li",
+     "html": "updateDisplay();Updates the NeoPixel to show any initial game elements."
+    },
+    {
+     "t": "li",
+     "html": "display.begin(SSD1306_SWITCHCAPVCC, 0x3C); Initializes the OLED screen with the correct address (0x3C)."
+    },
+    {
+     "t": "li",
+     "html": "display.clearDisplay(); Clears any previous content on the screen."
+    },
+    {
+     "t": "li",
+     "html": "turnStartTime = millis(); Records the starting time for tracking player turns."
+    },
+    {
+     "t": "h",
+     "text": "5. Grid Formation"
+    },
+    {
+     "t": "li",
+     "html": "drawGrid() function creates the Tic-Tac-Toe game grid on an 8×8 NeoPixel matrix."
+    },
+    {
+     "t": "li",
+     "html": "pixels.clear(); resets all LEDs."
+    },
+    {
+     "t": "li",
+     "html": "The first for loop sets green pixels ((0,255,0)) at specific x-positions (every 3rd column)."
+    },
+    {
+     "t": "li",
+     "html": "The second for loop sets green pixels at y-positions (every 3rd row)."
+    },
+    {
+     "t": "li",
+     "html": "pixels.show(); applies the changes to the LED matrix."
+    },
+    {
+     "t": "h",
+     "text": "6. Game display update"
+    },
+    {
+     "t": "p",
+     "html": "The updateDisplay() function refreshes the NeoPixel matrix by:"
+    },
+    {
+     "t": "li",
+     "html": "Clearing &amp; Redrawing the Grid."
+    },
+    {
+     "t": "li",
+     "html": "Displaying Player Moves using blue (X) and red (O) in 2×2 pixel blocks."
+    },
+    {
+     "t": "li",
+     "html": "Highlighting the Cursor in yellow."
+    },
+    {
+     "t": "li",
+     "html": "Updating the Matrix with pixels.show();."
+    },
+    {
+     "t": "h",
+     "text": "7. Joystick movement"
+    },
+    {
+     "t": "p",
+     "html": "The getJoystickMove() function reads joystick input and determines movement:"
+    },
+    {
+     "t": "li",
+     "html": "Delays movement using millis() to prevent rapid jumps."
+    },
+    {
+     "t": "li",
+     "html": "Reads joystick X &amp; Y values with analogRead()."
+    },
+    {
+     "t": "li",
+     "html": "Prints values to the Serial Monitor for debugging."
+    },
+    {
+     "t": "h",
+     "text": "8. Movement detection"
+    },
+    {
+     "t": "p",
+     "html": "This code determines joystick movement based on analog readings:"
+    },
+    {
+     "t": "li",
+     "html": "Resets movement (moveX = 0, moveY = 0)."
+    },
+    {
+     "t": "li",
+     "html": "Checks X-axis: Moves left if &lt; 400, right if &gt; 600."
+    },
+    {
+     "t": "li",
+     "html": "Checks Y-axis: Moves down if &gt; 600, up if &lt; 400."
+    },
+    {
+     "t": "li",
+     "html": "Prints movement direction for debugging."
+    },
+    {
+     "t": "li",
+     "html": "Updates last move time to control speed."
+    },
+    {
+     "t": "h",
+     "text": "9. Blinking for winners"
+    },
+    {
+     "t": "p",
+     "html": "This function blinks the winning player's color on the NeoPixel grid:"
+    },
+    {
+     "t": "li",
+     "html": "Loops 5 times to create a blinking effect."
+    },
+    {
+     "t": "li",
+     "html": "Clears the display and shows an empty grid."
+    },
+    {
+     "t": "li",
+     "html": "Pauses for 300ms, then lights up all 3×3 game positions with the winner’s color."
+    },
+    {
+     "t": "li",
+     "html": "Displays the update, waits another 300ms, and repeats."
+    },
+    {
+     "t": "h",
+     "text": "10. Declaring the winner"
+    },
+    {
+     "t": "p",
+     "html": "This function determines the winner’s color:"
+    },
+    {
+     "t": "li",
+     "html": "Declares winnerColor."
+    },
+    {
+     "t": "li",
+     "html": "If Player 1 wins, it sets the color to blue."
+    },
+    {
+     "t": "li",
+     "html": "If Player 2 wins, it sets the color to red."
+    },
+    {
+     "t": "p",
+     "html": "This color is later used to blink the winning pattern on the NeoPixel grid"
+    },
+    {
+     "t": "h",
+     "text": "11. Celebrating the game winner"
+    },
+    {
+     "t": "p",
+     "html": "This code effectively announces the winner both visually (on the OLED screen and the Neopixel matrix) and audibly (with a buzzer sound)."
+    },
+    {
+     "t": "p",
+     "html": "blinkWinner(winnerColor);"
+    },
+    {
+     "t": "li",
+     "html": "Calls a function blinkWinner(), passing winnerColor as an argument. This makes the NeoPixel blinks in the color representing the winner."
+    },
+    {
+     "t": "p",
+     "html": "display.clearDisplay();"
+    },
+    {
+     "t": "li",
+     "html": "Clears the OLED display before showing new content."
+    },
+    {
+     "t": "p",
+     "html": "display.setTextSize(2);"
+    },
+    {
+     "t": "li",
+     "html": "Sets the text size to 2 for better readability."
+    },
+    {
+     "t": "p",
+     "html": "display.setTextColor(SSD1306_WHITE);"
+    },
+    {
+     "t": "li",
+     "html": "Sets the text color to white."
+    },
+    {
+     "t": "p",
+     "html": "display.setCursor(5, 20);"
+    },
+    {
+     "t": "li",
+     "html": "Sets the cursor position at (5,20) pixels on the OLED screen."
+    },
+    {
+     "t": "p",
+     "html": "display.print(\"Player \");"
+    },
+    {
+     "t": "li",
+     "html": "Prints \"Player \" on the display."
+    },
+    {
+     "t": "p",
+     "html": "display.print(currentPlayer);"
+    },
+    {
+     "t": "li",
+     "html": "Prints the value of currentPlayer, indicating which player won."
+    },
+    {
+     "t": "p",
+     "html": "display.println(\" Wins!\");"
+    },
+    {
+     "t": "li",
+     "html": "Prints \" Wins!\" and moves to the next line."
+    },
+    {
+     "t": "p",
+     "html": "display.display();"
+    },
+    {
+     "t": "li",
+     "html": "Updates the OLED screen to show the new text."
+    },
+    {
+     "t": "p",
+     "html": "tone(BUZZER, 1000, 1000);"
+    },
+    {
+     "t": "li",
+     "html": "Generates a 1000 Hz sound on the buzzer for 1 second."
+    },
+    {
+     "t": "p",
+     "html": "delay(2000);"
+    },
+    {
+     "t": "li",
+     "html": "Pauses execution for 2 seconds to allow the message to be displayed."
+    },
+    {
+     "t": "p",
+     "html": "noTone(BUZZER);"
+    },
+    {
+     "t": "li",
+     "html": "Stops the buzzer sound."
+    },
+    {
+     "t": "h",
+     "text": "12. Restarting the game"
+    },
+    {
+     "t": "p",
+     "html": "turnStartTime = millis();"
+    },
+    {
+     "t": "li",
+     "html": "Stores the current time (in milliseconds) to track the turn duration."
+    },
+    {
+     "t": "p",
+     "html": "currentPlayer = 1;"
+    },
+    {
+     "t": "li",
+     "html": "Resets the game to start with Player 1."
+    },
+    {
+     "t": "p",
+     "html": "cursorX = 0; cursorY = 0;"
+    },
+    {
+     "t": "li",
+     "html": "Resets the cursor position to the top-left corner."
+    },
+    {
+     "t": "p",
+     "html": "memset(grid, 0, sizeof(grid));"
+    },
+    {
+     "t": "li",
+     "html": "Clears the game grid by setting all its elements to 0."
+    },
+    {
+     "t": "p",
+     "html": "updateDisplay();"
+    },
+    {
+     "t": "li",
+     "html": "Refreshes the display to reflect the reset state."
+    },
+    {
+     "t": "h",
+     "text": "13. Checking winner pattern"
+    },
+    {
+     "t": "p",
+     "html": "This function checkWinner() checks for a winner in Ludus."
+    },
+    {
+     "t": "h",
+     "text": "Breakdown:"
+    },
+    {
+     "t": "li",
+     "html": "Row Check: Loops through each row to see if all three cells contain the same non-zero value (indicating a win)."
+    },
+    {
+     "t": "li",
+     "html": "Column Check: Loops through each column to check for a vertical win."
+    },
+    {
+     "t": "li",
+     "html": "Diagonal Check: Checks both main diagonals for a win."
+    },
+    {
+     "t": "li",
+     "html": "Return Values:Returns the winning player's number if a match is found.Returns 0 if there's no winner yet."
+    },
+    {
+     "t": "li",
+     "html": "Returns the winning player's number if a match is found."
+    },
+    {
+     "t": "li",
+     "html": "Returns 0 if there's no winner yet."
+    },
+    {
+     "t": "h",
+     "text": "14. The gameplay logic"
+    },
+    {
+     "t": "p",
+     "html": "This loop() function manages the gameplay logic for a Tic-Tac-Toe game using joysticks."
+    },
+    {
+     "t": "h",
+     "text": "Breakdown:"
+    },
+    {
+     "t": "li",
+     "html": "Turn Timeout Check:If the current turn exceeds TIME_LIMIT, the turn is forfeited, and the opponent wins (declareWinner() is called)."
+    },
+    {
+     "t": "li",
+     "html": "If the current turn exceeds TIME_LIMIT, the turn is forfeited, and the opponent wins (declareWinner() is called)."
+    },
+    {
+     "t": "li",
+     "html": "Joystick Input Handling:Determines which joystick to use based on currentPlayer.Calls getJoystickMove() to get movement values (moveX, moveY).Updates the cursor position within the 3x3 grid using constrain().Refreshes the display (updateDisplay())."
+    },
+    {
+     "t": "li",
+     "html": "Determines which joystick to use based on currentPlayer."
+    },
+    {
+     "t": "li",
+     "html": "Calls getJoystickMove() to get movement values (moveX, moveY)."
+    },
+    {
+     "t": "li",
+     "html": "Updates the cursor position within the 3x3 grid using constrain()."
+    },
+    {
+     "t": "li",
+     "html": "Refreshes the display (updateDisplay())."
+    },
+    {
+     "t": "li",
+     "html": "Player Move Handling:Checks if the correct joystick button is pressed.Ensures the selected grid cell is empty before placing a move.Calls checkWinner() to determine if the move resulted in a win.Switches to the next player (currentPlayer = 3 - currentPlayer).Resets turnStartTime for the new turn."
+    },
+    {
+     "t": "li",
+     "html": "Checks if the correct joystick button is pressed."
+    },
+    {
+     "t": "li",
+     "html": "Ensures the selected grid cell is empty before placing a move."
+    },
+    {
+     "t": "li",
+     "html": "Calls checkWinner() to determine if the move resulted in a win."
+    },
+    {
+     "t": "li",
+     "html": "Switches to the next player (currentPlayer = 3 - currentPlayer)."
+    },
+    {
+     "t": "li",
+     "html": "Resets turnStartTime for the new turn."
+    },
+    {
+     "t": "h",
+     "text": "Visual Diagram"
+    },
+    {
+     "t": "p",
+     "html": "For visual learners like me here's a diagram to explain the code logic/structure and summarise the whole idea."
+    },
+    {
+     "t": "p",
+     "html": "Start &amp; Setup:"
+    },
+    {
+     "t": "li",
+     "html": "Initializes NeoPixel display, OLED screen, buzzer, and joystick inputs."
+    },
+    {
+     "t": "li",
+     "html": "Sets up the game grid and cursor position."
+    },
+    {
+     "t": "p",
+     "html": "Game Loop:"
+    },
+    {
+     "t": "li",
+     "html": "Turn Timeout Check: If a player takes too long, the turn is forfeited."
+    },
+    {
+     "t": "li",
+     "html": "Joystick Input Handling: Reads joystick movement and updates the cursor position."
+    },
+    {
+     "t": "li",
+     "html": "Move Validation: Checks if the selected grid cell is empty before placing a move."
+    },
+    {
+     "t": "li",
+     "html": "Winner Check: If a player wins, the winner is displayed, and the game resets."
+    },
+    {
+     "t": "li",
+     "html": "Switch Players: If no winner, turn switches to the next player, and the loop repeats."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To integrate Ludus’ modules, Iused tabs, screws and nuts to securely assemble the physical components, ensuring stability and alignment. The electronic modules were connected using jumper wires and secured in place within the structure."
+    },
+    {
+     "t": "h",
+     "text": "Ludus Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Mounting"
+    },
+    {
+     "t": "p",
+     "html": "Assembling the Side parts &amp; hinge."
+    },
+    {
+     "t": "h",
+     "text": "Switch Face Mounting & Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Joysitck Face Mounting &amp; Assembly"
+    },
+    {
+     "t": "p",
+     "html": "NeoPixel &amp; OLED Face Mounting &amp; Assembly"
+    },
+    {
+     "t": "h",
+     "text": "Back Face Assembly & hinge."
+    },
+    {
+     "t": "p",
+     "html": "Ludus final look."
+    },
+    {
+     "t": "p",
+     "html": "Testing confirmed smooth joystick movement, accurate NeoPixel representation, and correct turn-based logic execution."
+    },
+    {
+     "t": "video",
+     "yt": "BXcjfH4dsWU"
+    },
+    {
+     "t": "h",
+     "text": "Testing Ludus after assembly"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "As a perfectionist it took me some time to start sketching my design. But my friend, Menna Bissar helped me breaking this thinking trap and starting my design right away."
+    },
+    {
+     "t": "li",
+     "html": "I also asked for feedback about the hinge I planned to build as an easy access in the back of my arcade design, but I asked both Mohanad Mohsen and Yasen Elfeky for their feedback and they guided me with different ideas like leaving a space for the user's finger whenever they want to adjust any of the electronic components."
+    },
+    {
+     "t": "li",
+     "html": "A huge thank you to Abdelrahman Oraby and Mahmoud Walid for their constant support. I asked Abdelrahman to help me figure out the idea of the DC-DC Stepdown module and he guided me through what to with it, Yasen helped me with its connection. Abdelrahman helped with the Neopixel pins as my design required to have the pins in a specific angle."
+    },
+    {
+     "t": "p",
+     "html": "Fixing the NeoPixel pins"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "While developing Ludus, I faced several challenges, especially in code writing and integration."
+    },
+    {
+     "t": "li",
+     "html": "The first challenge was that I need to have an easy-access to the circuit and electronic components, my friend \"Menna Bissar\" suggested building a hinge in my prototype. I approached Mohanad and he helped me forming this hinge with the mentioned dimensions in the design section."
+    },
+    {
+     "t": "li",
+     "html": "My second challenge was the fact that I need a stable wire-free source of power and I used a battery and a DC-DC stepdown module."
+    },
+    {
+     "t": "li",
+     "html": "Thirdly, While developing Ludus, I faced a major issue which was that the cursor on the NeoPixel was moving diagonally only."
+    },
+    {
+     "t": "p",
+     "html": "I asked Ahmed Sami what could be the problem, he told me to check the Joystick movement directions code. Although I tried multiple times of changing the XY values, it didn't work out. While discussing this issue with my friend Menna Bissar she suggested that the problem could be within the NeoPixel code. After some research, I found that the problem was the incorrect definition of the NeoPixel grid for the Tic-Tac-Toe game. The game logic relied on a 3x3 grid, but I had to display it on an 8x8 NeoPixel matrix. Initially, I miscalculated the mapping between the game grid and the NeoPixel indices, which led to incorrectly lit LEDs, misplaced cursor movements, and a distorted game board."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-abdellah-ludus/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "Easy access through the hinge"
+    },
+    {
+     "t": "video",
+     "yt": "0aBS6jLyvxI"
+    },
+    {
+     "t": "p",
+     "html": "Cursor moving diagonally only"
+    },
+    {
+     "t": "p",
+     "html": "Debugging the joystick"
+    },
+    {
+     "t": "p",
+     "html": "The NeoPixel matrix uses a single array index to represent LED positions, while the game grid follows a row-column format. My initial approach to lighting up the LEDs was:"
+    },
+    {
+     "t": "p",
+     "html": "However, this caused the LEDs to light up in the wrong places because the game's 3x3 logic did not properly align with the 8x8 LED matrix."
+    },
+    {
+     "t": "p",
+     "html": "To correctly display the Tic-Tac-Toe grid, I had to map each 3x3 game cell to a block of four LEDs within the 8x8 matrix. Instead of lighting up a single pixel, I used a block of four LEDs per game cell:"
+    },
+    {
+     "t": "p",
+     "html": "This ensured that each game cell correctly occupied a 3x3 space on the NeoPixel matrix. The cursor logic also had to be adjusted to move in steps of 3 instead of 1:"
+    },
+    {
+     "t": "p",
+     "html": "While assembling the project using screws &amp; nuts I found that the screws I have are either short or long enough to leave the screws shank &amp; head and they were not fully stable. I made used of a classic trick which is rolling a nut within every screw before using it in assembling wooden part as shown in pictures."
+    },
+    {
+     "t": "p",
+     "html": "While assembling the Arduino side, I found that the tabs are slightly shifted of their slots. Using a Coarse sandpaper, I managed to remove those imperfections and assemble the tabs with the slots."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Play with AI mode:"
+    },
+    {
+     "t": "p",
+     "html": "Integrating an AI opponent into Ludus would elevate the game by allowing players to challenge a computer-controlled player instead of just another human."
+    },
+    {
+     "t": "p",
+     "html": "The game will be displayed to the user on a NeoPixel LED matrix and based on the user input, on an OLED screen a (You win!) or (Ludus wins!)"
+    },
+    {
+     "t": "p",
+     "html": "Difficulty Levels:"
+    },
+    {
+     "t": "p",
+     "html": "Implementing different AI strategies (Easy = random moves, Hard = Minimax)."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "XO Arcade design on Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "DXF files for arcade parts."
+    },
+    {
+     "t": "p",
+     "html": "Ludus code"
+    },
+    {
+     "t": "p",
+     "html": "Ludus code libraries"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at a.abdellah_bim@gemsedu.com"
+    }
+   ]
+  }
+ ]
+}

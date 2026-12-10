@@ -1,0 +1,709 @@
+{
+ "slug": "yosra-eslam-tono",
+ "name": "Yosra Eslam",
+ "project": "TONO",
+ "round": "Winter 2023",
+ "roundKey": 20231,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Sound & Audio",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23w-yosraeslam/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23w-yosraeslam",
+ "pages": [
+  {
+   "title": "YOSRA ESLAM ❤",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/home"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-1-journal"
+  },
+  {
+   "title": "Week 2- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-2-journal"
+  },
+  {
+   "title": "Week 3- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-3-journal"
+  },
+  {
+   "title": "Week 5- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-5-journal"
+  },
+  {
+   "title": "Week 6- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-6-journal"
+  },
+  {
+   "title": "Week 7- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-7-journal"
+  },
+  {
+   "title": "Week 8- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23w-yosraeslam/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/yosra-eslam-tono/cover.jpg",
+  "w": 1000,
+  "h": 737
+ },
+ "videos": [],
+ "words": 1340,
+ "thin": false,
+ "excerpt": "An educational toy to learn Childrens the musical tones through piano instrument.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "An educational toy to learn Childrens the musical tones through piano instrument."
+    },
+    {
+     "t": "p",
+     "html": "Because I'm interested in educational games or toys, and I think it's the perfect way to deliver information to a child. because of the interaction. it makes unlimited conversation between the child and the educational content with joy and enthusiast."
+    },
+    {
+     "t": "p",
+     "html": "There are a lot of studies about how important and how difficult to learn musical notes especially for Kids it effects really good in their growth."
+    },
+    {
+     "t": "p",
+     "html": "Inspiration: (OTOTO) is a musical invention kit which allows anyone to quickly and easily create their own electronic musical instrument. With OTOTO you can unpack the kit and make anything from a drum kit of saucepans to origami that sing when touched."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/01.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "first i upload kits from fusion library i started with lcd screen"
+    },
+    {
+     "t": "p",
+     "html": "from"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://gallery.autodesk.com/fusion360/projects/56696/lcd-display-20x4\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://gallery.autodesk.com/fusion360/projects/56696/lcd-display-20x4</a>"
+    },
+    {
+     "t": "p",
+     "html": "creating the first sketch start with the project tool I use on the LCD screen to make holes and create a rectangle for the screen then I"
+    },
+    {
+     "t": "p",
+     "html": "start taking dimensions from the push buttons and neo-pixels to sketch their holes and I used rectangler pattern to repeat them on a line"
+    },
+    {
+     "t": "p",
+     "html": "I used the dimension tool to define the dimensions between the components"
+    },
+    {
+     "t": "p",
+     "html": "then I used tools like circles, lines, and arches to create the toy's frame"
+    },
+    {
+     "t": "p",
+     "html": "I used the dimension tool and tangent relation"
+    },
+    {
+     "t": "p",
+     "html": "I used the extrude tool with a 3 mm thickness"
+    },
+    {
+     "t": "p",
+     "html": "Then create a sketch on the bottom of the top part to design the frame and the connection between the PLA and the top/bottom wooden parts"
+    },
+    {
+     "t": "p",
+     "html": "I used an offset tool with a 2mm thickness"
+    },
+    {
+     "t": "p",
+     "html": "Then I uploaded an on/off switch and"
+    },
+    {
+     "t": "p",
+     "html": "used the extrude tool with a 6.5 cm height"
+    },
+    {
+     "t": "p",
+     "html": "I create the T slots and join the switch with the rectangle frame on the wooden part"
+    },
+    {
+     "t": "p",
+     "html": "Create the T slots and use the project tool to create ports for Arduino on the wooden part"
+    },
+    {
+     "t": "p",
+     "html": "Creating tapes with a 3x30 mm"
+    },
+    {
+     "t": "p",
+     "html": "Creating holes for screws to make joint between PLA and wooden parts"
+    },
+    {
+     "t": "p",
+     "html": "Upload a push button and create a joint with the top part hole"
+    },
+    {
+     "t": "p",
+     "html": "Assembly"
+    },
+    {
+     "t": "p",
+     "html": "The final result"
+    },
+    {
+     "t": "p",
+     "html": "I used laser works to prepare the part for cutting\nit was 30 for speed 50 for power"
+    },
+    {
+     "t": "p",
+     "html": "Cutting 30 for speed 50 for power and engraving 300 for speed 20 for power with deleting the over lapse"
+    },
+    {
+     "t": "p",
+     "html": "then I uploaded the file to the machine chose the file make an origin point and tracked the frame then start"
+    },
+    {
+     "t": "p",
+     "html": "Then it fitted in its place"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/02.webp",
+     "w": 800,
+     "h": 449
+    },
+    {
+     "t": "p",
+     "html": "I used Cura to prepare the 3d printing parts"
+    },
+    {
+     "t": "p",
+     "html": "20% for infill"
+    },
+    {
+     "t": "p",
+     "html": "0.2 layer hight"
+    },
+    {
+     "t": "p",
+     "html": "10% support density"
+    },
+    {
+     "t": "p",
+     "html": "0.8X2 walls"
+    },
+    {
+     "t": "p",
+     "html": "215-degree material"
+    },
+    {
+     "t": "p",
+     "html": "first I get the file on the memory card with a reader"
+    },
+    {
+     "t": "p",
+     "html": "then I change the filament and cut its edge with 45 degree"
+    },
+    {
+     "t": "p",
+     "html": "I choose to upload it on the machine to put the filament"
+    },
+    {
+     "t": "p",
+     "html": "then choose the file and run it"
+    },
+    {
+     "t": "p",
+     "html": "It's about 7 hours and 79g"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I used"
+    },
+    {
+     "t": "p",
+     "html": "1 On/Off switch"
+    },
+    {
+     "t": "p",
+     "html": "4 push buttons"
+    },
+    {
+     "t": "p",
+     "html": "1 LCD 20x4"
+    },
+    {
+     "t": "p",
+     "html": "1 Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "4 Neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "When I push the button I hear music from the processing program"
+    },
+    {
+     "t": "p",
+     "html": "and see its musical scale on the LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "When I play the musical button I hear a piece of music and I see its scale on the LCD screen then the neo pixel lights up with each tone to learn the kid its places"
+    },
+    {
+     "t": "p",
+     "html": "Finally,"
+    },
+    {
+     "t": "p",
+     "html": "There is an On/Off switch connected with the 5 V Pin"
+    },
+    {
+     "t": "p",
+     "html": "Then I tried to connect it to a board and Arduino with 10 push buttons on pins from 2 to 13"
+    },
+    {
+     "t": "p",
+     "html": "and I connect the neo pixels serial with each other"
+    },
+    {
+     "t": "p",
+     "html": "Then I take the ground and the 5 v pin finally"
+    },
+    {
+     "t": "p",
+     "html": "I connected the output pin from neo pixels to the A3 pin on The Arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/03.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "I use the USB cable as a data cable and because of the sound, it's coming from the laptop"
+    },
+    {
+     "t": "p",
+     "html": "9v as a power source"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First, include"
+    },
+    {
+     "t": "p",
+     "html": "the libraries"
+    },
+    {
+     "t": "p",
+     "html": "for LCD I2C"
+    },
+    {
+     "t": "p",
+     "html": "for Neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "get the address of the LCD(0X27)"
+    },
+    {
+     "t": "p",
+     "html": "Then define the Neo pin(A3)"
+    },
+    {
+     "t": "p",
+     "html": "define the number of the Neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "(10)"
+    },
+    {
+     "t": "p",
+     "html": "now define variables"
+    },
+    {
+     "t": "p",
+     "html": "for buttons for counter"
+    },
+    {
+     "t": "p",
+     "html": "Then setup"
+    },
+    {
+     "t": "p",
+     "html": "serial and pixel begin"
+    },
+    {
+     "t": "p",
+     "html": "define the push button as INPUT_PULLUP"
+    },
+    {
+     "t": "p",
+     "html": "and initialize the LCD"
+    },
+    {
+     "t": "p",
+     "html": "turn on the backlight"
+    },
+    {
+     "t": "p",
+     "html": "Then setup"
+    },
+    {
+     "t": "p",
+     "html": "in the beginning, the LCD screen will give the kid instructions (like how to play)"
+    },
+    {
+     "t": "p",
+     "html": "so we will set the cursor and write"
+    },
+    {
+     "t": "p",
+     "html": "Void loop"
+    },
+    {
+     "t": "p",
+     "html": "in the beginning the neo pixels"
+    },
+    {
+     "t": "p",
+     "html": "turned off"
+    },
+    {
+     "t": "p",
+     "html": "now if the kid pushes button 1(La button) it will print the letter (a) on the serial monitor and print (La)"
+    },
+    {
+     "t": "p",
+     "html": "on the LCD screen then clear the screen"
+    },
+    {
+     "t": "p",
+     "html": "if the kid pushes button 2(Sol button) it will print the letter (b) on the serial monitor and print (Sol)"
+    },
+    {
+     "t": "p",
+     "html": "on the LCD screen then clear the screen"
+    },
+    {
+     "t": "p",
+     "html": "If I push the love button once it will give me (the first half of the love story music) and will show me the buttons with lights and will tell me its names on the LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "so I can repeat it after easily"
+    },
+    {
+     "t": "p",
+     "html": "If I push the same button(the love button) again it will give me ( the second half of the love story music) and will show me the buttons with lights and will tell me its names on the LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "so I can repeat it after easily"
+    },
+    {
+     "t": "p",
+     "html": "I used processing to get the piano sound from the laptop"
+    },
+    {
+     "t": "p",
+     "html": "First, we will import the minim library"
+    },
+    {
+     "t": "p",
+     "html": "and import processing serial"
+    },
+    {
+     "t": "p",
+     "html": "then define variables for each one"
+    },
+    {
+     "t": "p",
+     "html": "and create an object from a serial class"
+    },
+    {
+     "t": "p",
+     "html": "define a variable for the data we received from the serial port"
+    },
+    {
+     "t": "p",
+     "html": "Load tones"
+    },
+    {
+     "t": "p",
+     "html": "define the Arduino port (9600)"
+    },
+    {
+     "t": "p",
+     "html": "We write this to make sure don't do anything except if data is available"
+    },
+    {
+     "t": "p",
+     "html": "This is mean if data isn't null print the value coming from Arduino"
+    },
+    {
+     "t": "p",
+     "html": "If the value = letter(a)"
+    },
+    {
+     "t": "p",
+     "html": "play the song (40)"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "10 push buttons on pins from 2 to 13 /ground"
+    },
+    {
+     "t": "p",
+     "html": "and I connect the neo pixels module serial"
+    },
+    {
+     "t": "p",
+     "html": "with each other"
+    },
+    {
+     "t": "p",
+     "html": "then I take the ground and the 5 v pin finally"
+    },
+    {
+     "t": "p",
+     "html": "I connected the output pin from neo pixels to the A3 pin on The Arduino"
+    },
+    {
+     "t": "p",
+     "html": "first, connect the LCD i2c module then connect"
+    },
+    {
+     "t": "p",
+     "html": "the SCL on A5 pin"
+    },
+    {
+     "t": "p",
+     "html": "The SDA on A4 pin"
+    },
+    {
+     "t": "p",
+     "html": "and VCC with the 5 v pin"
+    },
+    {
+     "t": "p",
+     "html": "finally, ground"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/04.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "h",
+     "text": "Sharing & Collaboration"
+    },
+    {
+     "t": "p",
+     "html": "When the kid pushes the button the neo pixels light up 🔳"
+    },
+    {
+     "t": "p",
+     "html": "because the neo pixels light up just when the kid is pushing the pieces of music not the single tone."
+    },
+    {
+     "t": "p",
+     "html": "and I helped them to solve problems after the fabrication"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/05.webp",
+     "w": 390,
+     "h": 253
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "There was a problem with controlling each neo pixel individually with the adafruit library"
+    },
+    {
+     "t": "p",
+     "html": "The solution"
+    },
+    {
+     "t": "p",
+     "html": "to makeing it easy to control with adafruit library"
+    },
+    {
+     "t": "p",
+     "html": "First"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(0, pixels.Color(0, 0, 150)); //0 IS the neo number in the serial connection so if I want to control them I'll call them as its position on the serial connection"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "p",
+     "html": "delay(700);"
+    },
+    {
+     "t": "p",
+     "html": "pixels.setPixelColor(6, pixels.Color(0, 0, 0)); // if I want the neo to get off I have to make its color (0,0,0) and then show them"
+    },
+    {
+     "t": "p",
+     "html": "pixels.show();"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yosra-eslam-tono/06.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "The LCD screen holes after fabrication it was a little bit narrow"
+    },
+    {
+     "t": "p",
+     "html": "The solution"
+    },
+    {
+     "t": "p",
+     "html": "I sand it with files"
+    },
+    {
+     "t": "p",
+     "html": "Too many jumpers so"
+    },
+    {
+     "t": "p",
+     "html": "The solution"
+    },
+    {
+     "t": "p",
+     "html": "I connected the neo pixels serial to decrease the jumpers"
+    },
+    {
+     "t": "p",
+     "html": "and I get a smaller breadboard"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I'll make LCD screen more interactive with the kid"
+    },
+    {
+     "t": "p",
+     "html": "The LCD screen will guide him in detail about the musical note"
+    },
+    {
+     "t": "p",
+     "html": "and tell him if he doing great with more musical pieces and buttons"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "File Name [processing ]"
+    },
+    {
+     "t": "p",
+     "html": "File Name [Arduino ]"
+    },
+    {
+     "t": "p",
+     "html": "File Name [STL]"
+    },
+    {
+     "t": "p",
+     "html": "File Name [DXF]"
+    },
+    {
+     "t": "p",
+     "html": "File Name [F3D]"
+    },
+    {
+     "t": "p",
+     "html": "Pastel color"
+    },
+    {
+     "t": "p",
+     "html": "Drawing with pencil"
+    },
+    {
+     "t": "p",
+     "html": "Mixed media technique"
+    },
+    {
+     "t": "p",
+     "html": "Markers"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at yosraeslam052@gmail.com"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instagram.com/invites/contact/?i=ofmpv1zvfd95&amp;utm_content=wiozgy\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instagram.com/invites/contact/?i=ofmpv1zvfd95&amp;utm_content=wiozgy</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.behance.net/yosraeslamb9d8\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.behance.net/yosraeslamb9d8</a>"
+    }
+   ]
+  }
+ ]
+}

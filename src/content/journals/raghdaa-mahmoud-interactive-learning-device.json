@@ -1,0 +1,1154 @@
+{
+ "slug": "raghdaa-mahmoud-interactive-learning-device",
+ "name": "Raghdaa Mahmoud",
+ "project": "Interactive Learning Device",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Education & Kids",
+ "type": "Learning Game",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud",
+ "pages": [
+  {
+   "title": "Raghdaa M. Zidan",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/home"
+  },
+  {
+   "title": "Week 0- Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-3-journal"
+  },
+  {
+   "title": "Week 4 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-4-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-raghdaamahmoud/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/raghdaa-mahmoud-interactive-learning-device/cover.jpg",
+  "w": 1000,
+  "h": 754
+ },
+ "videos": [
+  {
+   "yt": "qAw9PHKU7eM"
+  }
+ ],
+ "words": 2245,
+ "thin": false,
+ "excerpt": "Knowledge is attained not just by receiving information, but also by engaging the learner in problem-solving activities to actively build mental models.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Knowledge is attained not just by receiving information, but also by engaging the learner in problem-solving activities to actively build mental models."
+    },
+    {
+     "t": "p",
+     "html": "The purpose of the project is educational and entertaining at the same time, to help explain the blood circulation in an interactive way through play, which helps students with different learning styles."
+    },
+    {
+     "t": "p",
+     "html": "I care about this because I am a teacher and I hope this project could help students with learning disabilities and also it could be an indirect way of informal assessment inside the classroom ."
+    },
+    {
+     "t": "video",
+     "yt": "qAw9PHKU7eM"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/Arduino-Marble-Maze/\" rel=\"nofollow ugc noopener\" target=\"_blank\">The project link on Instructable</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Steps of designing the maze:"
+    },
+    {
+     "t": "p",
+     "html": "Using the software Fusion 360 I will design the maze which contains many parts:"
+    },
+    {
+     "t": "li",
+     "html": "Mase base."
+    },
+    {
+     "t": "li",
+     "html": "Maze sides."
+    },
+    {
+     "t": "li",
+     "html": "Maze frame."
+    },
+    {
+     "t": "li",
+     "html": "Maze component box."
+    },
+    {
+     "t": "li",
+     "html": "Maze second base."
+    },
+    {
+     "t": "p",
+     "html": "Note:"
+    },
+    {
+     "t": "p",
+     "html": "Before you start using Fusion360, take accurate dimensions of your components (ask google!🤓) and make a prototype for your design before you start after creating a hand-drawn sketch or cardboard prototype ,to make sure to get a rough idea of what you want your case to look like."
+    },
+    {
+     "t": "li",
+     "html": "Mase base &amp; Maze sides:"
+    },
+    {
+     "t": "li",
+     "html": "Open Fusion 360 then save and rename the file before starting."
+    },
+    {
+     "t": "li",
+     "html": "Choose Create component, select a plane (Top,Right ,left,bottom,...) then create sketch, don’t forget to rename them( Creating a new component is an important step before sketching any parts of the design and finish sketch is an important step too )."
+    },
+    {
+     "t": "li",
+     "html": "I started my design with a rectangle from the origin to be fully defined."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle) from the create menu to draw the base."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle/circle) from the create menu to draw the T-slots and the grooves of the X-slots and the tool create center point to fully define them, then extrude the entire sketch 3mm."
+    },
+    {
+     "t": "li",
+     "html": "Use Fillet tool to adjust the edges."
+    },
+    {
+     "t": "li",
+     "html": "Finish the sketch and extrude it."
+    },
+    {
+     "t": "li",
+     "html": "Add appearance from MODIFY menu."
+    },
+    {
+     "t": "li",
+     "html": "To draw the right side:"
+    },
+    {
+     "t": "li",
+     "html": "Create new component and rename it ."
+    },
+    {
+     "t": "li",
+     "html": "Create new sketch and click on the right plane and start from the origin."
+    },
+    {
+     "t": "li",
+     "html": "use the same previous tools of making the base to make the side"
+    },
+    {
+     "t": "li",
+     "html": "To draw the other side:"
+    },
+    {
+     "t": "li",
+     "html": "You don't need to draw a new one, right click on the component (copy &gt;&gt; Activate the parent component and paste)"
+    },
+    {
+     "t": "li",
+     "html": "Maze frame &amp; Maze component box:"
+    },
+    {
+     "t": "li",
+     "html": "Create new component &gt;&gt;Rename it &gt;&gt;New sketch."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle) from the create menu to draw the base."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle/circle) from the create menu to draw the T-slots and the grooves of the X-slots and the tool create center point to fully define them, then extrude the entire sketch 3mm."
+    },
+    {
+     "t": "li",
+     "html": "Maze second base and the maze body:"
+    },
+    {
+     "t": "li",
+     "html": "Create new component &gt;&gt;Rename it &gt;&gt;New sketch."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle) from the create menu to draw the base."
+    },
+    {
+     "t": "li",
+     "html": "I used (rectangle/circle) from the create menu to draw the T-slots and the grooves of the X-slots and the tool create center point to fully define them, then extrude the entire sketch 3mm."
+    },
+    {
+     "t": "p",
+     "html": "To assemble the design parts:"
+    },
+    {
+     "t": "li",
+     "html": "Choose Joint from ASSEMBLE menu select a specific (point ,line, surface,..) and select the other part then edit its angle and position(The selected point should be accurate and specific)."
+    },
+    {
+     "t": "li",
+     "html": "Exporting the components and mounting:"
+    },
+    {
+     "t": "li",
+     "html": "using <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> site."
+    },
+    {
+     "t": "li",
+     "html": "Sign up a new account and search for your components from library."
+    },
+    {
+     "t": "li",
+     "html": "Download the *.STEP file and Upload it to your design on Fusion."
+    },
+    {
+     "t": "li",
+     "html": "Drag the file &gt;&gt; select the sketch&gt;&gt; create project &gt;&gt;Trace the area&gt;&gt; Extrude."
+    },
+    {
+     "t": "li",
+     "html": "I used extrude all to make the screw hole and reach the same position in the other side and extrude it too."
+    },
+    {
+     "t": "li",
+     "html": "The maze designing:"
+    },
+    {
+     "t": "li",
+     "html": "I drew the maze using create(line / rectangle /circle) then fillet the edges."
+    },
+    {
+     "t": "li",
+     "html": "Then make offset many times."
+    },
+    {
+     "t": "li",
+     "html": "Extrude 0.7m"
+    },
+    {
+     "t": "li",
+     "html": "to write words ( create &gt;&gt;Text&gt;&gt;Finish sketch &gt;&gt;Extrude)"
+    },
+    {
+     "t": "p",
+     "html": "The final design of the maze"
+    },
+    {
+     "t": "p",
+     "html": "The final design joining of the maze"
+    },
+    {
+     "t": "p",
+     "html": "Preparing the file using Ultimaker Cura software:"
+    },
+    {
+     "t": "li",
+     "html": "To save the file as *.STL file:"
+    },
+    {
+     "t": "p",
+     "html": "Right click on the body &gt;&gt;Save As Mesh, then a side menu appears, choose :"
+    },
+    {
+     "t": "li",
+     "html": "Format: STL (Binary)"
+    },
+    {
+     "t": "li",
+     "html": "Unit type: mm"
+    },
+    {
+     "t": "li",
+     "html": "Refinement: High"
+    },
+    {
+     "t": "li",
+     "html": "Name and save the file."
+    },
+    {
+     "t": "li",
+     "html": "Drag the file into Cura Software."
+    },
+    {
+     "t": "li",
+     "html": "Select the machine Prusai3 Mk2."
+    },
+    {
+     "t": "li",
+     "html": "Choose the filament Generic PLA."
+    },
+    {
+     "t": "li",
+     "html": "Make sure the dimensions are correct."
+    },
+    {
+     "t": "li",
+     "html": "Prepare the *.STL file (Profile, Strength, Adhesion, Support) before slicing."
+    },
+    {
+     "t": "li",
+     "html": "Then preview and slice."
+    },
+    {
+     "t": "li",
+     "html": "Resolution= 0.2 mm (D raft)"
+    },
+    {
+     "t": "li",
+     "html": "Strength = 20%"
+    },
+    {
+     "t": "li",
+     "html": "Support = Off"
+    },
+    {
+     "t": "li",
+     "html": "Adhesion=Off"
+    },
+    {
+     "t": "li",
+     "html": "Export the .gcode of the file and rename the file mentioning its weight/time/color and layer height."
+    },
+    {
+     "t": "li",
+     "html": "Now it is ready for the 3d printing :)."
+    },
+    {
+     "t": "p",
+     "html": "3D printing:"
+    },
+    {
+     "t": "li",
+     "html": "After slicing the file using Ultimaker Cura software, save as a *.gcode file and copy it into SD card."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that your machine is already exist in Cura or add it."
+    },
+    {
+     "t": "li",
+     "html": "Insert the SD card in the machine."
+    },
+    {
+     "t": "li",
+     "html": "Press the Control Knob to access the Main Menu."
+    },
+    {
+     "t": "li",
+     "html": "Load the filament after cutting its tip (the cut angle= 45)."
+    },
+    {
+     "t": "li",
+     "html": "Choose Load the filament from the menu."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that the filament temperature range includes the 210°C"
+    },
+    {
+     "t": "li",
+     "html": "Press the control knob to choose your file."
+    },
+    {
+     "t": "li",
+     "html": "Wait for heating and start printing."
+    },
+    {
+     "t": "li",
+     "html": "Don't touch the Nossle or the bed during the printing process."
+    },
+    {
+     "t": "p",
+     "html": "UltiMaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "To slice the design for 3d printing"
+    },
+    {
+     "t": "p",
+     "html": "Bracket 3d printing :"
+    },
+    {
+     "t": "p",
+     "html": "The bracket parameters :"
+    },
+    {
+     "t": "li",
+     "html": "Weight = 4 gm"
+    },
+    {
+     "t": "li",
+     "html": "Time = 20 min."
+    },
+    {
+     "t": "p",
+     "html": "Maze 3d printing :"
+    },
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/01.webp",
+     "w": 597,
+     "h": 462
+    },
+    {
+     "t": "p",
+     "html": "The maze part 1 parameters :"
+    },
+    {
+     "t": "li",
+     "html": "Weight = 24 gm"
+    },
+    {
+     "t": "li",
+     "html": "Time = 1:58:00"
+    },
+    {
+     "t": "p",
+     "html": "Maze part 1"
+    },
+    {
+     "t": "p",
+     "html": "The maze part 2 parameters :"
+    },
+    {
+     "t": "li",
+     "html": "Weight = 12gm"
+    },
+    {
+     "t": "li",
+     "html": "Time = 53 min."
+    },
+    {
+     "t": "p",
+     "html": "Maze part 2"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting machine and Materials:"
+    },
+    {
+     "t": "p",
+     "html": "In this project, I will use PLy wood because, it includes medium-density fibreboard (MDF), oriented strand board (OSB), and particle board (or chipboard)"
+    },
+    {
+     "t": "p",
+     "html": "PLY wood sheets (3 mm)"
+    },
+    {
+     "t": "p",
+     "html": "El Malky laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "For laser cutting :"
+    },
+    {
+     "t": "p",
+     "html": "To prepare the file for Laser cutting:"
+    },
+    {
+     "t": "li",
+     "html": "Download Save DXF for Laser cutting software."
+    },
+    {
+     "t": "li",
+     "html": "Restart Fusion 360."
+    },
+    {
+     "t": "li",
+     "html": "Choose Save DXF for Laser cutting from create menu."
+    },
+    {
+     "t": "li",
+     "html": "Select the parts you want to save as DXF file."
+    },
+    {
+     "t": "li",
+     "html": "At first, I prepared the file using laser work."
+    },
+    {
+     "t": "li",
+     "html": "Select the lines you want to (cut, speed cut, scan)"
+    },
+    {
+     "t": "li",
+     "html": "Double click on the color to adjust the speed and power (black is for cutting (speed=30, power=55),"
+    },
+    {
+     "t": "li",
+     "html": "Choose Delete overlap from the tool bar."
+    },
+    {
+     "t": "li",
+     "html": "save and download into a flash memory ."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that the machine is ON"
+    },
+    {
+     "t": "li",
+     "html": "I inserted the flash memory into the PC of the laser cutting machine."
+    },
+    {
+     "t": "li",
+     "html": "Download the file, rename it and choose it from the list on the machine's screen."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that your design beside the origin point."
+    },
+    {
+     "t": "li",
+     "html": "Fix the Plywood sheet in its appropriate place ."
+    },
+    {
+     "t": "li",
+     "html": "Use the arrow keys to move the machine head (Nozzle) to the top-left corner or the Start point."
+    },
+    {
+     "t": "li",
+     "html": "Adjust the space between the machine head (Nozzle) and the plywood sheet ."
+    },
+    {
+     "t": "li",
+     "html": "Frame to preview the space of work(to make sure that the design fits and the cutting area will be capable of containing our design. )."
+    },
+    {
+     "t": "li",
+     "html": "Check the machine focus by pressing the Pulse button."
+    },
+    {
+     "t": "li",
+     "html": "Make sure that the chiller is ON"
+    },
+    {
+     "t": "li",
+     "html": "Close the machine door and start ."
+    },
+    {
+     "t": "li",
+     "html": "Don't touch the Nossel and keep the door closed during the implementation process."
+    },
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/02.webp",
+     "w": 800,
+     "h": 616
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/03.webp",
+     "w": 600,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "adapter5 volt"
+    },
+    {
+     "t": "p",
+     "html": "adapter 9 volt"
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
+    },
+    {
+     "t": "p",
+     "html": "DC Jack to terminal block converter"
+    },
+    {
+     "t": "p",
+     "html": "( AVO ) Multi-meter"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Resistor"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "Screw and nuts"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Servo motor"
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
+     "html": "Joy stick module"
+    },
+    {
+     "t": "p",
+     "html": "Touch sensor"
+    },
+    {
+     "t": "h",
+     "text": "1-Prepare the components & search for each component data sheet."
+    },
+    {
+     "t": "p",
+     "html": "2- Test all the components using the AVO meter to make sure they are working well."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all\" rel=\"nofollow ugc noopener\" target=\"_blank\">How to use a Multimeter (Avometer)?</a>"
+    },
+    {
+     "t": "p",
+     "html": "3- Mount them on the breadboard as shown in figure1."
+    },
+    {
+     "t": "p",
+     "html": "Testing the servo motors"
+    },
+    {
+     "t": "p",
+     "html": "Testing the touch sensor and buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Before starting I made the simulation or wiring of the circuit using <a href=\"https://fritzing.org/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fritzing</a> site."
+    },
+    {
+     "t": "h",
+     "text": "Dowenload Fritzing Link"
+    },
+    {
+     "t": "li",
+     "html": "Because: Fritzing is an<a href=\"https://en.wikipedia.org/wiki/Open-source_hardware\" rel=\"nofollow ugc noopener\" target=\"_blank\">open-source hardware initiative</a> that makes electronics accessible as a creative material for anyone. it allows users to document their prototypes, share them with others, teach electronics in a classroom, and layout and manufacture professional PCBs."
+    },
+    {
+     "t": "p",
+     "html": "Figure1. The circuit wiring using fritzing"
+    },
+    {
+     "t": "p",
+     "html": "The circuit Design:"
+    },
+    {
+     "t": "li",
+     "html": "There are 2 power sources in the circuit :"
+    },
+    {
+     "t": "li",
+     "html": "5 volt adapter for the 2 servos ."
+    },
+    {
+     "t": "li",
+     "html": "9 volt adapter for the Arduino attached to Vin pin."
+    },
+    {
+     "t": "li",
+     "html": "The other components will be connected to 5v pin of the arduino."
+    },
+    {
+     "t": "li",
+     "html": "Note : All the circuit ground is common ground."
+    },
+    {
+     "t": "li",
+     "html": "Unplug the 2 power sources during uploading the code to keep your laptop and Arduino safe."
+    },
+    {
+     "t": "p",
+     "html": "Wiring the 2servos and the joy stick"
+    },
+    {
+     "t": "h",
+     "text": "Input components:"
+    },
+    {
+     "t": "li",
+     "html": "Joy stick."
+    },
+    {
+     "t": "li",
+     "html": "Touch sensor."
+    },
+    {
+     "t": "h",
+     "text": "Action components:"
+    },
+    {
+     "t": "li",
+     "html": "Two servo motors."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer."
+    },
+    {
+     "t": "li",
+     "html": "LED."
+    },
+    {
+     "t": "li",
+     "html": "LCD."
+    },
+    {
+     "t": "h",
+     "text": "My project is a bout a maze game and the player has to move the marble out of the maze to go to the blood stream ( Heart >>Lung>>Heart>>body), the maze is attached to two servo motors and by using the joystick module the 2 servo motors will move in both X axis and Y axis, Once the marble enters the heart and, touch the sensor(sensor1), the blue Led will be ON(as indication of de oxygenated blood) and the buzzer will make sound and when the marble get out of the heart and ,touch the sensor(sensor 2), the red led will be On (as indication of oxygenated blood) and once the marble finishes the path the LCD will demonstrate messages (Congratulations)to the player."
+    },
+    {
+     "t": "p",
+     "html": "I used 5 volt adapter for the 2 servo motors and 9 volt adapter for the Arduino and the other components will get 5volt from it ."
+    },
+    {
+     "t": "p",
+     "html": "9 volt adapter"
+    },
+    {
+     "t": "p",
+     "html": "5 volt adapter"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "By using Arduino software (IDE) from the site <a href=\"https://www.arduino.cc/en/software\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.arduino.cc/en/software</a>."
+    },
+    {
+     "t": "p",
+     "html": "The open-source Arduino Software (IDE) is an open-source software, which makes it easy to write code and upload it to any Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "1"
+    },
+    {
+     "t": "p",
+     "html": "2"
+    },
+    {
+     "t": "p",
+     "html": "3"
+    },
+    {
+     "t": "p",
+     "html": "4"
+    },
+    {
+     "t": "h",
+     "text": "Code Design:"
+    },
+    {
+     "t": "li",
+     "html": "The project code is an integration between many codes in the links below:"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://arduinogetstarted.com/tutorials/arduino-joystick-servo-motor\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino - joystick - servomotor</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://arduinogetstarted.com/tutorials/arduino-touch-sensor-piezo-buzzer\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino - Touch sensor - Piezo buzzer</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://en.wikiversity.org/wiki/Arduino_Sketch_Merge\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Sketch Merge</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.youtube.com/watch?v=nepj56gusuk\" rel=\"nofollow ugc noopener\" target=\"_blank\">How to Combine Two Arduino Sketches</a>"
+    },
+    {
+     "t": "p",
+     "html": "The Code description:"
+    },
+    {
+     "t": "li",
+     "html": "Make sure that you have installed the following libraries:"
+    },
+    {
+     "t": "li",
+     "html": "&lt;Servo.h&gt;"
+    },
+    {
+     "t": "li",
+     "html": "&lt;Wire.h&gt;"
+    },
+    {
+     "t": "li",
+     "html": "&lt;LiquidCrystal_I2C.h&gt;"
+    },
+    {
+     "t": "li",
+     "html": "Use \"const int\" for the components"
+    },
+    {
+     "t": "li",
+     "html": "Define the outputs and inputs in the void setup and"
+    },
+    {
+     "t": "li",
+     "html": "Add function initiate to the void setup,"
+    },
+    {
+     "t": "p",
+     "html": "the LCD displays welcoming message\"Body Maze GAME\"."
+    },
+    {
+     "t": "li",
+     "html": "The movement of the maze is controlled by 2 servo motors (pin2 &amp; pin3) into X and Y axis by adjusting the Joy stick module pinA0 &amp;pinA1 using the map function in the void loop."
+    },
+    {
+     "t": "li",
+     "html": "Using if condition in the void loop, the sensors on (pins 5,6) will control the buzzer (pin8) and 2 LED s ( pin9 &amp; pin10); the senor on (pin7) will control the LCD to write a congratulation message."
+    },
+    {
+     "t": "p",
+     "html": "Steps:"
+    },
+    {
+     "t": "li",
+     "html": "Connect Arduino to a laptop or PC."
+    },
+    {
+     "t": "li",
+     "html": "Open Arduino IDE select the board and port."
+    },
+    {
+     "t": "li",
+     "html": "Install all the libraries mentioned above."
+    },
+    {
+     "t": "li",
+     "html": "Write the code and verify."
+    },
+    {
+     "t": "li",
+     "html": "Click Upload button to upload the code to the Arduino board."
+    },
+    {
+     "t": "li",
+     "html": "Unplug the Arduino from the Laptop after uploading the code because it has already an external power source."
+    },
+    {
+     "t": "p",
+     "html": "Testing the code before mounting the components"
+    },
+    {
+     "t": "p",
+     "html": "The code *.ino file"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Using screw driver, screw and nuts I started joining the 2 sides and the base then the component box sides except the cover join it after mounting the components (Bread board &amp; Arduino)."
+    },
+    {
+     "t": "li",
+     "html": "Assemble the floating bracket sides with the motors."
+    },
+    {
+     "t": "li",
+     "html": "Assemble the #D printed maze to it's base then join it with the rest of the maze."
+    },
+    {
+     "t": "p",
+     "html": "The project minimum features :"
+    },
+    {
+     "t": "li",
+     "html": "My project is a maze game that is controlled using a joystick and can move in the x-axis and the y-axis , using two servo motors , one is placed on the side stand and the other is placed on the 3D maze frame, the idea of the game is that the player should move the marble out of the maze (the beginning will be from start point )to join the blood stream , which starts from Heart."
+    },
+    {
+     "t": "li",
+     "html": "Once the marble enters the heart section and hits touch sensor1, the buzzer will beep and the blue LED will be ON(blue LED as indication of de-oxygenated blood )."
+    },
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/04.webp",
+     "w": 800,
+     "h": 1363
+    },
+    {
+     "t": "li",
+     "html": "When the marble enters the lungs section,and hits touch sensor2, the buzzer will beep and the red LED will be ON (Red LED as indication of oxygenated blood)."
+    },
+    {
+     "t": "li",
+     "html": "When the marbel reaches the end point (Finish/sensor 3), the LCD will display Congratulation message to the player."
+    },
+    {
+     "t": "li",
+     "html": "No losers in my educational game because mistakes are opportunities for learning🤗 the player could repeat😃."
+    },
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/05.webp",
+     "w": 800,
+     "h": 934
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I always got feedback from my instructors <a href=\"https://sites.google.com/san3atech.com/hala-gamal/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hala gamal</a> &amp; <a href=\"https://sites.google.com/san3atech.com/menna-elbadry/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Menna Elbadry</a> , they helped me alot 🥰💞"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/esraa-rageh/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Esraa Rageh</a> helped me a lot, she made me a favor that I never forget🌹💞"
+    },
+    {
+     "t": "li",
+     "html": "My dear colleague <a href=\"https://sites.google.com/san3atech.com/md23s-esraaelmoghazy\" rel=\"nofollow ugc noopener\" target=\"_blank\">Esraa El moghazy</a> supported me a lot in all my depression times🥰."
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://sites.google.com/san3atech.com/asmaa-saied/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Asmaa Saied</a>💞 always offers help and support without my request."
+    },
+    {
+     "t": "li",
+     "html": "The magic genie <a href=\"https://sites.google.com/san3atech.com/abdelrahman-oraby/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Abdelrahman Orabi</a> (Thanks for everything🏆)."
+    },
+    {
+     "t": "p",
+     "html": "AbdelRahman preparing the touch sensor for me"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The 3D design of the maze was very long and didn't fit in the Cura work plane and was not able to be sliced."
+    },
+    {
+     "t": "img",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/06.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "The solution :"
+    },
+    {
+     "t": "p",
+     "html": "I watched the video below and it was helpful"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.youtube.com/watch?v=nWFNEO9xVCU\" rel=\"nofollow ugc noopener\" target=\"_blank\">If The Part Too Big for 3D Print — Fusion 360 Season 2 EP6</a>"
+    },
+    {
+     "t": "p",
+     "html": "Despite I took long time to adjust the step down convertor to 5 volt, it didn't provide the circuit with the efficient current, So I used 2 adapters(5 volt &amp; 9 volt ) instead."
+    },
+    {
+     "t": "p",
+     "html": "The servo motors rotate 360 degree and this is an abnormal behavior especially the coding is right."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would like to :"
+    },
+    {
+     "t": "li",
+     "html": "Add red and blue LED strip instead of the LED s pic.1."
+    },
+    {
+     "t": "li",
+     "html": "Add MP3 module (to make heart beating sound )."
+    },
+    {
+     "t": "li",
+     "html": "Add 3D printed heart and lungs instead of the words ."
+    },
+    {
+     "t": "li",
+     "html": "Make the heart and lungs areas more clear as champers (room)pic.2"
+    },
+    {
+     "t": "li",
+     "html": "Draw the maze outlines like the human body outline using geometric patterns (geometric patterns will make the design fully defined much easier)pic.3."
+    },
+    {
+     "t": "p",
+     "html": "Pic.1"
+    },
+    {
+     "t": "p",
+     "html": "Pic.2"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Bracket 70 degree .stl File"
+    },
+    {
+     "t": "p",
+     "html": "Maze part1.stl File"
+    },
+    {
+     "t": "p",
+     "html": "Maze part2 .stl File"
+    },
+    {
+     "t": "p",
+     "html": "Width.dxf file"
+    },
+    {
+     "t": "p",
+     "html": "Maze project .f3z File"
+    },
+    {
+     "t": "p",
+     "html": "*.f3d files"
+    },
+    {
+     "t": "p",
+     "html": "Base1 .dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Box back.dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Box cover .dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Box face.dxf file"
+    },
+    {
+     "t": "p",
+     "html": "Maze frame 1.dxf file"
+    },
+    {
+     "t": "p",
+     "html": "The code *.ino file"
+    },
+    {
+     "t": "p",
+     "html": "Left side .dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Right side.dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Maze 2.dxf File"
+    },
+    {
+     "t": "p",
+     "html": "Maze 2 side1.dxf file"
+    },
+    {
+     "t": "p",
+     "html": "Maze 2 side2.dxf file"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at raghdaa1420@gmail.com"
+    }
+   ]
+  }
+ ]
+}

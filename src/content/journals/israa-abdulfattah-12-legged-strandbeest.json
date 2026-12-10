@@ -1,0 +1,920 @@
+{
+ "slug": "israa-abdulfattah-12-legged-strandbeest",
+ "name": "Israa Abdulfattah",
+ "project": "12-Legged Strandbeest",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Robotics & Vehicles",
+ "type": "Walking Robot",
+ "tech": "Mechanical Linkages",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah",
+ "pages": [
+  {
+   "title": "Israa Al-Qareh",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-journal"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/week-8-journal"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-israaabdulfattah/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/israa-abdulfattah-12-legged-strandbeest/cover.jpg",
+  "w": 1000,
+  "h": 480
+ },
+ "videos": [
+  {
+   "yt": "VDPz-pgwL9M"
+  },
+  {
+   "yt": "XrEN1oszq_Y"
+  },
+  {
+   "yt": "g7_ODr_3DTc"
+  }
+ ],
+ "words": 1901,
+ "thin": false,
+ "excerpt": "A 12-legged Strandbeest. My project is inspired by Theo Jansen's mechanism that converts the circular motion of a motor's shaft to a special motion mechanism that looks like a spider using a special…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "video",
+     "yt": "VDPz-pgwL9M"
+    },
+    {
+     "t": "p",
+     "html": "A 12-legged Strandbeest. My project is inspired by <a href=\"https://www.youtube.com/@strandbeestfilm\" rel=\"nofollow ugc noopener\" target=\"_blank\">Theo Jansen</a>'s mechanism that converts the circular motion of a motor's shaft to a special motion mechanism that looks like a spider using a special geometrical leg design."
+    },
+    {
+     "t": "p",
+     "html": "It can move in different directions by the concept of differential steering."
+    },
+    {
+     "t": "p",
+     "html": "What interested me in this project is that we can play with it in addition to using it for educational purposes."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "softwares"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/01.webp",
+     "w": 283,
+     "h": 300
+    },
+    {
+     "t": "p",
+     "html": "fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Laserworks"
+    },
+    {
+     "t": "p",
+     "html": "Cura"
+    },
+    {
+     "t": "p",
+     "html": "Stage 1: Design Theo Jansesn's leg (fusion 360)"
+    },
+    {
+     "t": "p",
+     "html": "leg system has special dimensions that should be followed to work properly."
+    },
+    {
+     "t": "p",
+     "html": "These dimensions will be used to be the distance from the center of holes in each joint of the leg."
+    },
+    {
+     "t": "p",
+     "html": "fusion 360 is used to draw 2 concentric circles, with diameters of 3.2mm and 9.2mm, at eat corner of this leg mechanism as follows:"
+    },
+    {
+     "t": "p",
+     "html": "dimensions reference"
+    },
+    {
+     "t": "p",
+     "html": "inner circle is of diameter 3.2mm. outer circle is of diameter 9.2mm"
+    },
+    {
+     "t": "p",
+     "html": "distance between the centers of the holes equals the length of each joint"
+    },
+    {
+     "t": "p",
+     "html": "Design spacers to adjust the layer of our leg joints. this helps in with the stability of our Strandbeest"
+    },
+    {
+     "t": "p",
+     "html": "Stage 2: Design the gear system"
+    },
+    {
+     "t": "p",
+     "html": "14 teeth main gear: we need to design a gear such that the distance between its center and another hole on the edge equals 15mm (the dimension of the joint m from the reference)"
+    },
+    {
+     "t": "p",
+     "html": "from UTILITIES menu, choose scripts and Add-Ins"
+    },
+    {
+     "t": "p",
+     "html": "select the last choice, SpurGear."
+    },
+    {
+     "t": "p",
+     "html": "enter the number of teeth needed and change the module parameter until we reach a proper diameter"
+    },
+    {
+     "t": "p",
+     "html": "the gear will be drawn automatically. then we add the edge hole manually"
+    },
+    {
+     "t": "p",
+     "html": "9 teeth middle gear: We need this gear's teeth to be of the same size as the 14 teeth gear. (we decrease the Module parameter by 0.1 JUST TO DECREASE FRICTION). We need to leave all the parameters the same as the other gear except for the Hole Diameter and Number of Teeth for them to be attached."
+    },
+    {
+     "t": "p",
+     "html": "change the Hole Diameter to be appropriate with the M6 threaded rod"
+    },
+    {
+     "t": "p",
+     "html": "Stage 3: Design our main body parts"
+    },
+    {
+     "t": "p",
+     "html": "1- Servo shaft part 1:"
+    },
+    {
+     "t": "p",
+     "html": "M6 nut hole"
+    },
+    {
+     "t": "p",
+     "html": "8.8mm is the distance between the hole of servo shaft and the center (measure using vernier calliper)"
+    },
+    {
+     "t": "p",
+     "html": "mirroring"
+    },
+    {
+     "t": "p",
+     "html": "welldefined"
+    },
+    {
+     "t": "p",
+     "html": "final sketch"
+    },
+    {
+     "t": "p",
+     "html": "extruded design"
+    },
+    {
+     "t": "p",
+     "html": "2- Servo shaft part 2:"
+    },
+    {
+     "t": "p",
+     "html": "draw the holes"
+    },
+    {
+     "t": "p",
+     "html": "mirroring"
+    },
+    {
+     "t": "p",
+     "html": "final sketch"
+    },
+    {
+     "t": "p",
+     "html": "extruded design"
+    },
+    {
+     "t": "p",
+     "html": "3- Side base:"
+    },
+    {
+     "t": "p",
+     "html": "make sure that distances between the holes are appropriate with Theo Jansen's dimensions and appropriate with the sizes of our gear system"
+    },
+    {
+     "t": "p",
+     "html": "4- Servo enclosure side:"
+    },
+    {
+     "t": "p",
+     "html": "draw the basic dimensions"
+    },
+    {
+     "t": "p",
+     "html": "add extra slot for the wires of the servo"
+    },
+    {
+     "t": "p",
+     "html": "add 2 holes to fix the servo and 2 slots to assemble the front part with"
+    },
+    {
+     "t": "p",
+     "html": "final sketch"
+    },
+    {
+     "t": "p",
+     "html": "5- Servo enclosure front:"
+    },
+    {
+     "t": "p",
+     "html": "t-slot dimensions"
+    },
+    {
+     "t": "p",
+     "html": "mirroring"
+    },
+    {
+     "t": "p",
+     "html": "add an opening slot for the t-slot"
+    },
+    {
+     "t": "p",
+     "html": "6- Body top:"
+    },
+    {
+     "t": "p",
+     "html": "components box with enough space to carry the Arduino board inside"
+    },
+    {
+     "t": "p",
+     "html": "Draw squares to separate between each layer of legs"
+    },
+    {
+     "t": "p",
+     "html": "add holes for the t-slots of the Side layers"
+    },
+    {
+     "t": "p",
+     "html": "select the parts to be extruded without trimming any line to maintain the well-defined property"
+    },
+    {
+     "t": "p",
+     "html": "Stage 4: Use Laserworks to prepare all the needed parts for fabrication"
+    },
+    {
+     "t": "p",
+     "html": "construction lines appear in Laserworks and should be deleted before fabrication."
+    },
+    {
+     "t": "p",
+     "html": "color the holes with a different color."
+    },
+    {
+     "t": "p",
+     "html": "align all parts appropriately inside a rectangle of the same size as the available plywood to reduce our plywood usage."
+    },
+    {
+     "t": "p",
+     "html": "delete overlap"
+    },
+    {
+     "t": "p",
+     "html": "Machines and Tools"
+    },
+    {
+     "t": "p",
+     "html": "Prusa 3D printer"
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood sheet"
+    },
+    {
+     "t": "p",
+     "html": "Blue PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "before downloading the .stl file to El Malky Laser Cutter, we select only the color of the holes and download"
+    },
+    {
+     "t": "p",
+     "html": "cutting the holes at first"
+    },
+    {
+     "t": "p",
+     "html": "unselect holes and select the outlines color. cutting the outlines on another turn. (this technique is JUST FOR SAFETY)"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing"
+    },
+    {
+     "t": "p",
+     "html": "nozzle parameter edited from the machine to be 215"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/02.webp",
+     "w": 800,
+     "h": 692
+    },
+    {
+     "t": "p",
+     "html": "print 1 foot at first to ensure there is no errors, then print the other 3."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Softwares"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/03.webp",
+     "w": 453,
+     "h": 453
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.office.com/launch/PowerPoint/\" rel=\"nofollow ugc noopener\" target=\"_blank\">PowerPoint</a>"
+    },
+    {
+     "t": "p",
+     "html": "Electronic components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO - USB cable"
+    },
+    {
+     "t": "p",
+     "html": "HC-05 Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "2 Servo Motors 360 degree continuous Rotation SG-90"
+    },
+    {
+     "t": "p",
+     "html": "rechargeable 7.4V lithium battery with BMS"
+    },
+    {
+     "t": "p",
+     "html": "9V power adapter (for testing) and to recharge our lithium battery"
+    },
+    {
+     "t": "p",
+     "html": "on-off switch"
+    },
+    {
+     "t": "p",
+     "html": "1 330 Ohms &amp; 1 1K Ohm resistances"
+    },
+    {
+     "t": "p",
+     "html": "mini breadboard"
+    },
+    {
+     "t": "p",
+     "html": "5V voltage regulator"
+    },
+    {
+     "t": "p",
+     "html": "screw terminal block to female DC power adapter"
+    },
+    {
+     "t": "p",
+     "html": "male-male jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "male-female jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Our action components are 2 continuous 360 micro-sized servos responsible for giving our project the needed torque to move. We used two servos to control the robot with the differential steering technique. Powered by a 7.4V lithium battery but using a 5V voltage regulator."
+    },
+    {
+     "t": "p",
+     "html": "A Bluetooth module is used as an input to enable connection via mobile app GUI. The 5V pin in the Arduino board powers it (to reduce the load on the 5V voltage regulator)."
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO is used as the brain that connects them. It is powered by the VIN pin from the 7.4V lithium battery."
+    },
+    {
+     "t": "p",
+     "html": "We connect an on-off switch to the +ve wire of the battery."
+    },
+    {
+     "t": "p",
+     "html": "Test each component separately"
+    },
+    {
+     "t": "p",
+     "html": "test Bluetooth with serial monitor separately (SUCCEED)"
+    },
+    {
+     "t": "p",
+     "html": "test the right motor on pin 10"
+    },
+    {
+     "t": "p",
+     "html": "(POSITIONAL SERVO WILL BE REPLACED)"
+    },
+    {
+     "t": "p",
+     "html": "test the left motor on pin 11"
+    },
+    {
+     "t": "p",
+     "html": "(POSITIONAL SERVO WILL BE REPLACED)"
+    },
+    {
+     "t": "p",
+     "html": "test a 360 continuous sg-90 servo (FUNCTIONAL)"
+    },
+    {
+     "t": "p",
+     "html": "Circuit design"
+    },
+    {
+     "t": "li",
+     "html": "we use a screenshot of the Tinkercad circuit and a picture of the electronic component that is not found in Tinkercad (HC-05 Bluetooth module)."
+    },
+    {
+     "t": "li",
+     "html": "Use this <a href=\"https://www.remove.bg/\" rel=\"nofollow ugc noopener\" target=\"_blank\">background remover</a> to remove the white background and insert the pictures in a PowerPoint slide."
+    },
+    {
+     "t": "li",
+     "html": "Complete the wiring using lines from Insert menu."
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad circuit"
+    },
+    {
+     "t": "p",
+     "html": "PowerPoint circuit"
+    },
+    {
+     "t": "p",
+     "html": "Construct the actual circuit"
+    },
+    {
+     "t": "p",
+     "html": "final circuit without a scwitch"
+    },
+    {
+     "t": "p",
+     "html": "final circuit with switch"
+    },
+    {
+     "t": "p",
+     "html": "final circuit using 360 continuous sg-90 servos"
+    },
+    {
+     "t": "p",
+     "html": "Stage 1: we use a 9V power adapter in the testing stages and to recharge the lithuim battery"
+    },
+    {
+     "t": "p",
+     "html": "Stage 2: we implement the final circuit with an external lithium battery."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Stage 1: Psuedo code / simple algorithm"
+    },
+    {
+     "t": "p",
+     "html": "To control our Strandbeest, we will use the <a href=\"https://play.google.com/store/apps/details?id=com.broxcode.arduinobluetoothfree&amp;pli=1\" rel=\"nofollow ugc noopener\" target=\"_blank\">Android Bluetooth Control GUI</a> to control it. We choose the buttons interface as follows:"
+    },
+    {
+     "t": "li",
+     "html": "When button 1 is pressed &gt;&gt; rotate the left servo AntiClock Wise while the right servo is off &gt;&gt; our strandbeest will go Right"
+    },
+    {
+     "t": "li",
+     "html": "When button 2 is pressed &gt;&gt; rotate the right servo Clock Wise while the left servo is off &gt;&gt; our strandbeest will go Left"
+    },
+    {
+     "t": "li",
+     "html": "When button 3 is pressed &gt;&gt; rotate the right servo AntiClock Wise and the left servo Clock Wise &gt;&gt; our strandbeest will go Backward"
+    },
+    {
+     "t": "li",
+     "html": "When button 4 is pressed &gt;&gt; rotate the right servo Clock Wise and the left servo AntiClock Wise &gt;&gt; our strandbeest will go Forward"
+    },
+    {
+     "t": "li",
+     "html": "when button 5 is pressed &gt;&gt; rotate the right servo AntiClock Wise while the left servo is off &gt;&gt; our strandbeest will go Left Backward"
+    },
+    {
+     "t": "li",
+     "html": "when button 6 is pressed &gt;&gt; rotate the left servo Clock Wise while the right servo is off &gt;&gt; our strandbeest will go Right Backward"
+    },
+    {
+     "t": "p",
+     "html": "Stage 2: Testing each component"
+    },
+    {
+     "t": "p",
+     "html": "simple code to check the reading of our Bluetooth module with Serial monitor"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Checker"
+    },
+    {
+     "t": "p",
+     "html": "This code to test the type of our motor."
+    },
+    {
+     "t": "p",
+     "html": "A positional servo will go to 180, wait 5 Secs, go to 0, wait 5Secs and so on."
+    },
+    {
+     "t": "p",
+     "html": "A continuous servo will rotate Clockwise for 5Secs, then rotate Anti Clockwise for 5 Secs and so on."
+    },
+    {
+     "t": "p",
+     "html": "test servo type"
+    },
+    {
+     "t": "p",
+     "html": "Stage 3: Full Code"
+    },
+    {
+     "t": "p",
+     "html": "Full Code .ino file"
+    },
+    {
+     "t": "p",
+     "html": "Code reference"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Tools"
+    },
+    {
+     "t": "p",
+     "html": "M3 screws - nuts - spacers"
+    },
+    {
+     "t": "p",
+     "html": "M3+M6 closable nuts"
+    },
+    {
+     "t": "p",
+     "html": "M6 threaded rod"
+    },
+    {
+     "t": "p",
+     "html": "M6 nuts"
+    },
+    {
+     "t": "p",
+     "html": "Sandpaper"
+    },
+    {
+     "t": "p",
+     "html": "hand sanding tools"
+    },
+    {
+     "t": "p",
+     "html": "2 10mm nut wrench for M6 nuts"
+    },
+    {
+     "t": "p",
+     "html": "2 needle nose pliers for M3 nuts"
+    },
+    {
+     "t": "p",
+     "html": "Stage 1: testing mechanism using a DC (functional leg system)"
+    },
+    {
+     "t": "p",
+     "html": "here, the mechanism worked well with only one leg side implemented"
+    },
+    {
+     "t": "p",
+     "html": "here, we implemented 2 leg sides. It stopped frequently because there is a little space separating them. also, it cant balance standing an a surface."
+    },
+    {
+     "t": "p",
+     "html": "by adding feet from foam clay, it can balance on a surface"
+    },
+    {
+     "t": "p",
+     "html": "Stage 2: Test the Gear system"
+    },
+    {
+     "t": "p",
+     "html": "Stage 3: assemble the final design with one layer of legs"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/04.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Stage 4: Assemble the Full body of our strandbeest"
+    },
+    {
+     "t": "p",
+     "html": "3 parts attached to servo shaft"
+    },
+    {
+     "t": "p",
+     "html": "Attach the threaded rod with a nut from the other side. Make it super tight (we call it sandwich/squeezing technique)"
+    },
+    {
+     "t": "p",
+     "html": "Used a zip tie to attach our Servo to its enclosure because the appropriate screw size weren't available"
+    },
+    {
+     "t": "p",
+     "html": "Assemble the front and back of the components box"
+    },
+    {
+     "t": "p",
+     "html": "Insert the electric circuit and add the top part"
+    },
+    {
+     "t": "p",
+     "html": "Assemble the side layer with its 4 t-slots"
+    },
+    {
+     "t": "p",
+     "html": "insert 2 layers of the middle 9 teeth gear in between 2 M6 nuts tightened strongly (sandwich/squeezing technique)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/05.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "add the 2 legs attached to their 14 teeth gear"
+    },
+    {
+     "t": "p",
+     "html": "Motion Testing shots"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Received lots of help and suggestions from my instructors, colleagues, MD alumni, and also from family members."
+    },
+    {
+     "t": "li",
+     "html": "adding feet to the 3assaleya was inspired by my younger brother Salah ElDeen"
+    },
+    {
+     "t": "li",
+     "html": "the name of my 3assaleya stranbeest is suggested by my instructor <a href=\"https://sites.google.com/san3atech.com/menna-allah-galal/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Menna allah Galal</a>"
+    },
+    {
+     "t": "li",
+     "html": "achieving balance and stability"
+    },
+    {
+     "t": "li",
+     "html": "coding and checking motors"
+    },
+    {
+     "t": "li",
+     "html": "tightening up the gear system"
+    },
+    {
+     "t": "p",
+     "html": "Lots of appreciation for the people who collaborated with me throughout the journey"
+    },
+    {
+     "t": "p",
+     "html": "Thankful to the maker community worldwide where their references helped me a lot"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://www.heise.de/select/make/2016/1/softlinks/xg4g?wt_mc=pred.red.make.make012016.016.softlink.softlink\" rel=\"nofollow ugc noopener\" target=\"_blank\">Make Magazine</a>"
+    },
+    {
+     "t": "li",
+     "html": "<a href=\"https://fabricreator.wixsite.com/fabricreator/strandbeest\" rel=\"nofollow ugc noopener\" target=\"_blank\">STRANDBEEST | FABRICREATOR</a>"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Laser cutting small pieces with holes. the laser cutter cuts the outer line before one of the holes then the piece falls to the bottom of the laser cutter without the hole being cut."
+    },
+    {
+     "t": "p",
+     "html": "To fix this, the lab specialist suggested coloring the holes with a different color on Laserworks and arranging it in the first order. IT DIDN'T WORK"
+    },
+    {
+     "t": "p",
+     "html": "What worked with me was coloring the holes with a different color on Laserworks then selecting only the color of the holes and downloading to the machine. further illustrations in the Laser cutting section above."
+    },
+    {
+     "t": "p",
+     "html": "Stability of Jansen's leg joints."
+    },
+    {
+     "t": "li",
+     "html": "adding appropriate spacers to each joint"
+    },
+    {
+     "t": "li",
+     "html": "use appropriate screw length with a lock nut or 2 regular nuts squeezed together."
+    },
+    {
+     "t": "li",
+     "html": "use 2 layers of joints c and f in each leg"
+    },
+    {
+     "t": "img",
+     "src": "/journals/israa-abdulfattah-12-legged-strandbeest/06.webp",
+     "w": 387,
+     "h": 448
+    },
+    {
+     "t": "p",
+     "html": "Cons of using DC motors"
+    },
+    {
+     "t": "li",
+     "html": "It has less torque than the Servo motors"
+    },
+    {
+     "t": "li",
+     "html": "each motor has a different maximum speed which makes it difficult to move in a straight line. if we used only one motor and connected it to both sides its torque would be decreased"
+    },
+    {
+     "t": "li",
+     "html": "the wooden part connected to its shaft is not stable"
+    },
+    {
+     "t": "p",
+     "html": "found 2 different dimension references of the micro servos."
+    },
+    {
+     "t": "p",
+     "html": "to overcome this, we measured its dimensions using a vernier caliper."
+    },
+    {
+     "t": "p",
+     "html": "My 2 micro servos didn't rotate 360 degrees with the test code."
+    },
+    {
+     "t": "p",
+     "html": "after lots of discussions with my colleagues and googling, I realized that my servos are positional not continuous servos. testing both of them illustrated in the Electronics &amp; Power Management section"
+    },
+    {
+     "t": "video",
+     "yt": "XrEN1oszq_Y"
+    },
+    {
+     "t": "p",
+     "html": "Servo motors aren't strong enough to move on a surface."
+    },
+    {
+     "t": "p",
+     "html": "removed the lithium battery to decrease the load as it is the heaviest component in our project. It worked better without the battery."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Add an Ultrasonic sensor and a code to make 3assaleya stop its motion when facing an obstacle."
+    },
+    {
+     "t": "li",
+     "html": "Design a cat head enclosure for the Ultrasonics sensor to give it more character."
+    },
+    {
+     "t": "video",
+     "yt": "g7_ODr_3DTc"
+    },
+    {
+     "t": "p",
+     "html": "Use inter screws with appropriate lengths to give our strandbeest more stiffness and stability."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Jansen leg joints .DXF files"
+    },
+    {
+     "t": "p",
+     "html": "body .DXF parts"
+    },
+    {
+     "t": "p",
+     "html": ".f3d files"
+    },
+    {
+     "t": "p",
+     "html": "Full Code .ino file"
+    },
+    {
+     "t": "p",
+     "html": "Tinkercad circuit"
+    },
+    {
+     "t": "p",
+     "html": "PowerPoint circuit"
+    }
+   ]
+  }
+ ]
+}

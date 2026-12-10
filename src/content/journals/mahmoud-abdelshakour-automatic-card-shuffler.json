@@ -1,0 +1,519 @@
+{
+ "slug": "mahmoud-abdelshakour-automatic-card-shuffler",
+ "name": "Mahmoud Abdelshakour",
+ "project": "Automatic Card Shuffler",
+ "round": "Summer 2023",
+ "roundKey": 20232,
+ "theme": "Games & Toys",
+ "type": "Arcade & Tabletop Game",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [
+  {
+   "yt": "qhTWpqXn1gA"
+  },
+  {
+   "yt": "vu-wYl1FCXw"
+  }
+ ],
+ "words": 1077,
+ "thin": false,
+ "excerpt": "I love playing card games, but one thing that can get repetitive and dull is shuffling the cards over and over again. It's a necessary part of the game but can take away from the excitement. That's…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I love playing card games, but one thing that can get repetitive and dull is shuffling the cards over and over again. It's a necessary part of the game but can take away from the excitement. That's why I came up with an awesome idea: the Cardgame Shuffler! you split the deck in half, put it in the two sides of the machine, and let it shuffle the cards for you!"
+    },
+    {
+     "t": "video",
+     "yt": "qhTWpqXn1gA"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The Software used for design is Fusion360"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/01.webp",
+     "w": 320,
+     "h": 63
+    },
+    {
+     "t": "p",
+     "html": "I started the design by making it into two Main Parts"
+    },
+    {
+     "t": "p",
+     "html": "The First Part is a card block"
+    },
+    {
+     "t": "p",
+     "html": "Which Includes a Sensor"
+    },
+    {
+     "t": "p",
+     "html": "-DC Motor"
+    },
+    {
+     "t": "p",
+     "html": "-And the place for the cards"
+    },
+    {
+     "t": "p",
+     "html": "I started by making a component inside the main component and I named it ''Cards Block''"
+    },
+    {
+     "t": "p",
+     "html": "at the beginning I started to make the 4 sides and connect them with Xslots together"
+    },
+    {
+     "t": "p",
+     "html": "Then I Projected the Middle Part."
+    },
+    {
+     "t": "p",
+     "html": "and Made two rectangles for the wheels Finally I mounted all the components in the case"
+    },
+    {
+     "t": "p",
+     "html": "The Whole Deisgn"
+    },
+    {
+     "t": "p",
+     "html": "Mounting IR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "X-Slots for joining"
+    },
+    {
+     "t": "p",
+     "html": "The Second Part is a Base"
+    },
+    {
+     "t": "p",
+     "html": "that includes"
+    },
+    {
+     "t": "p",
+     "html": "-Arduino"
+    },
+    {
+     "t": "p",
+     "html": "-an ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "a DC Jack"
+    },
+    {
+     "t": "p",
+     "html": "-An h-Bridge"
+    },
+    {
+     "t": "p",
+     "html": "-a BreadBoard and its Frame"
+    },
+    {
+     "t": "p",
+     "html": "I started by making another component inside the main component and I named it ''The Base''"
+    },
+    {
+     "t": "p",
+     "html": "at the beginning I started the 4 sides and connect them with Xslots together"
+    },
+    {
+     "t": "p",
+     "html": "Then I Projected the Top &amp; Ground"
+    },
+    {
+     "t": "p",
+     "html": "I made two circles in the top face to make the wires goes easily to the cards block"
+    },
+    {
+     "t": "p",
+     "html": "and i made place for each component in its side"
+    },
+    {
+     "t": "p",
+     "html": "Whole Design"
+    },
+    {
+     "t": "p",
+     "html": "Mounted Components"
+    },
+    {
+     "t": "p",
+     "html": "Sketches"
+    },
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "Laser Machine"
+    },
+    {
+     "t": "p",
+     "html": "3mm Polywood"
+    },
+    {
+     "t": "p",
+     "html": "Preparing Files"
+    },
+    {
+     "t": "p",
+     "html": "The First Step was to save each side separately on fusion using the Save DXF for laser extension you can download it from <a href=\"https://apps.autodesk.com/FUSION/en/Detail/Index?id=7634902334100976871&amp;os=Win64&amp;appLang=en\" rel=\"nofollow ugc noopener\" target=\"_blank\">HERE</a>"
+    },
+    {
+     "t": "p",
+     "html": "Then I imported the design into LaserWorks and nested all the Parts together and edited the cutting parametars."
+    },
+    {
+     "t": "p",
+     "html": "The Cutting Parameters was:"
+    },
+    {
+     "t": "p",
+     "html": "The Min Power 50"
+    },
+    {
+     "t": "p",
+     "html": "The Max Power 55"
+    },
+    {
+     "t": "p",
+     "html": "Speed 30"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication on Laser Cutter Machine"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/02.webp",
+     "w": 738,
+     "h": 1156
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Brain"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/03.webp",
+     "w": 225,
+     "h": 126
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno the brain of the circuit to control the whole circuit by taking inputs from the sensors ( IR/ Switch) and giving orders to the action components ( DC Motor / LCD )"
+    },
+    {
+     "t": "p",
+     "html": "INPUT Components"
+    },
+    {
+     "t": "p",
+     "html": "IR Sensor"
+    },
+    {
+     "t": "p",
+     "html": "To Sense when the cards are put in their place"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "To turn on and off the whole circuit"
+    },
+    {
+     "t": "p",
+     "html": "Action Components"
+    },
+    {
+     "t": "p",
+     "html": "DC Motor"
+    },
+    {
+     "t": "p",
+     "html": "To make the wheels rotates and make the cards goes down"
+    },
+    {
+     "t": "p",
+     "html": "LCD Screen"
+    },
+    {
+     "t": "p",
+     "html": "To display a welcoming message to the user and tell him to put the cards"
+    },
+    {
+     "t": "h",
+     "text": "Wiring"
+    },
+    {
+     "t": "p",
+     "html": "H-Bridge Wiring"
+    },
+    {
+     "t": "p",
+     "html": "Gnd taking from -ve rail in the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "VCC-- Taking from 9V Rail in the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "The left channel for the Motor and right one for the other motor"
+    },
+    {
+     "t": "p",
+     "html": "each motor connected with Arduino through 3 pins ( 2 for the directions and the third one for the speed)"
+    },
+    {
+     "t": "p",
+     "html": "LCD Wiring"
+    },
+    {
+     "t": "p",
+     "html": "GND taking from the -ve rail in the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "VCC from the 5v rail in the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "SDA to pin A4 in the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "SCL to pin A5 in the Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Wiring Diagram"
+    },
+    {
+     "t": "p",
+     "html": "I have selected a 9V adapter with a DC power connector and an on/off switch to control the flow of electricity to the Arduino board. The choice of 9 volts is based on the voltage range that can be safely applied to the Arduino UNO VIN pin, which is typically between 7 to 12V."
+    },
+    {
+     "t": "p",
+     "html": "To power the other components in the circuit that only require 5 volts, the power is supplied from the DC power connector to the Arduino VIN pin. The Arduino board then regulates this voltage to 5V and provides it to the other components through its 5V pin."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Here we define each component in the project with a pin in the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Here we define the components as Inputs or outputs"
+    },
+    {
+     "t": "p",
+     "html": "and make the LCD display a message that appears when the circuit turns on"
+    },
+    {
+     "t": "p",
+     "html": "Here we need the IR sensor number 1 to read that cards are in their place, the motor will work and the wheels will rotate until all the cards go down and then the IR sensor will sense low so it will give the command to the motor to stop and same as with the IR sensor 2 it will control the other motor"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Testing"
+    },
+    {
+     "t": "p",
+     "html": "Here I was testing that the wheels can make the cards move and i was testing the friction"
+    },
+    {
+     "t": "p",
+     "html": "Here i wrote the code of the H-bridge to control two motors and it works!"
+    },
+    {
+     "t": "h",
+     "text": "Mounting"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the LCD Screen in the Base"
+    },
+    {
+     "t": "p",
+     "html": "Mounting Arduino/Hbridge/Breadboard using screws and nuts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/04.webp",
+     "w": 800,
+     "h": 283
+    },
+    {
+     "t": "p",
+     "html": "Mounting the ON/OFF switch / DC Jack"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/05.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "p",
+     "html": "Project assembled"
+    },
+    {
+     "t": "h",
+     "text": "Demo"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I would like to express my sincere gratitude to my instructor, Menna elBadry. Throughout this project, she has been by my side, guiding me every step of the way and offering troubleshooting assistance whenever I encountered difficulties. I am also incredibly thankful to Hala Gamal for her invaluable help in writing the code, especially when I was struggling with the IR sensor part."
+    },
+    {
+     "t": "p",
+     "html": "I am truly grateful for the unwavering support of my friends, Nouran Sameh and Menna Galal. They have been my companions throughout this entire journey, offering their unwavering support through the ups and downs. In the final stages of the project, Nouran's contribution in creating a perfect and amazing prototype was invaluable. Menna, on the other hand, played a crucial role in the design and testing process."
+    },
+    {
+     "t": "p",
+     "html": "I cannot thank these individuals enough for their continuous encouragement and assistance. Their presence has made this project both enjoyable and successful."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Friction Challenge"
+    },
+    {
+     "t": "p",
+     "html": "When I first started working on the Cardgame Shuffler, I encountered a problem. The cards would touch the wheels, but they wouldn't move because both surfaces were smooth. There was no friction between them. To fix this, I tried using rubber bands to increase the friction, and it worked! However, the rubber bands didn't look very nice."
+    },
+    {
+     "t": "p",
+     "html": "So, I decided to replace the rubber bands with white foam. The foam still provided enough friction to shuffle the cards, but it also made the shuffler look better. Now, the Cardgame Shuffler not only works well but also has a cool white foam design. It's a simple solution that makes shuffling cards easier and more enjoyable."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Make A distribution feature that takes a number of players and the servo motor rotates and through a card for each player"
+    },
+    {
+     "t": "p",
+     "html": "Maybe I will do it in the future!"
+    },
+    {
+     "t": "video",
+     "yt": "vu-wYl1FCXw"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Final Project -Fusion"
+    },
+    {
+     "t": "p",
+     "html": "Final Project Dxf"
+    },
+    {
+     "t": "p",
+     "html": "Final.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at Mahmouddabdelshakour@gmail.com"
+    }
+   ]
+  }
+ ]
+}

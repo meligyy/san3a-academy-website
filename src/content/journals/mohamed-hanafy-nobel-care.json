@@ -1,0 +1,938 @@
+{
+ "slug": "mohamed-hanafy-nobel-care",
+ "name": "Mohamed Hanafy",
+ "project": "Nobel Care",
+ "round": "Summer 2024",
+ "roundKey": 20242,
+ "theme": "Health & Assistive",
+ "type": "Medication Aid",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy",
+ "pages": [
+  {
+   "title": "I'M THE DOCTOR !",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/home"
+  },
+  {
+   "title": "Journal Weeks",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks"
+  },
+  {
+   "title": "Week #0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-0-journal"
+  },
+  {
+   "title": "Week #1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-1-journal"
+  },
+  {
+   "title": "Week #2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-2-journal"
+  },
+  {
+   "title": "Week #3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-3-journal"
+  },
+  {
+   "title": "Week #5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-5-journal"
+  },
+  {
+   "title": "Week #6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-6-journal"
+  },
+  {
+   "title": "Week #7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-7-journal"
+  },
+  {
+   "title": "Week #8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/journal-weeks/week-8-journal"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/final-project"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24s-mohamedhanafy/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-hanafy-nobel-care/cover.jpg",
+  "w": 1000,
+  "h": 648
+ },
+ "videos": [],
+ "words": 3704,
+ "thin": false,
+ "excerpt": "The Medication Reminder Alarm is designed to help individuals, especially the elderly or those with busy schedules, take their medications on time through simple auditory and visual alerts. Inspired…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Nobel Care 💙"
+    },
+    {
+     "t": "h",
+     "text": "Your Trusted partner for Timely Medication"
+    },
+    {
+     "t": "p",
+     "html": "The Medication Reminder Alarm is designed to help individuals, especially the elderly or those with busy schedules, take their medications on time through simple auditory and visual alerts. Inspired by my parents' struggles with remembering their medications, this project offers a physical, tech-free solution that ensures timely reminders, addressing the common issue of missed doses that can lead to serious health complications. Unlike mobile apps like Medisafe or MyTherapy, which require smartphones and can be challenging for less tech-savvy users, this device provides a straightforward, reliable reminder system. Similar projects like PillDrill and MedMinder combine medication storage with reminder systems, but this project focuses on ease of use and accessibility without needing a digital interface."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Start a New Design: Open fusion 360 software and begin a new design project."
+    },
+    {
+     "t": "li",
+     "html": "Save File: Immediately save the file with a relevant name \"Final Project\"."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Base): Make a new component named \"Base.\""
+    },
+    {
+     "t": "li",
+     "html": "Base Sketch: Create a 140 mm diameter circle for the base and add three holes for mounting the Arduino Uno."
+    },
+    {
+     "t": "li",
+     "html": "Extrude the Base: Extrude the base sketch by 3 mm (the thickness of plywood)."
+    },
+    {
+     "t": "li",
+     "html": "Edit Appearance: Apply a plywood texture or material to the base to give it a realistic look."
+    },
+    {
+     "t": "li",
+     "html": "Insert Arduino Uno: Import the Arduino Uno model from the external library and align it on the base using joints."
+    },
+    {
+     "t": "li",
+     "html": "Insert Breadboard: Import a breadboard model from the external library."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Outer Shell 1): Create a new component and name it \"Outer Shell 1.\""
+    },
+    {
+     "t": "li",
+     "html": "Outer Shell Sketch: Sketch a 140 mm diameter circle for the outer shell with a 2 mm wall thickness. The inner diameter should be 138 mm."
+    },
+    {
+     "t": "li",
+     "html": "Design 4 Holders: Design four internal holders to attach to the base."
+    },
+    {
+     "t": "li",
+     "html": "Extrude the Shell and Holders: Extrude the shell to 40 mm in height and extrude the holders to 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Sketch for USB and Plug Holes: Create sketches for the Arduino USB and plug openings and perform an extrude cut on the outer shell."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Middle Base Joints): Make a new component named \"Middle Base Joints.\""
+    },
+    {
+     "t": "li",
+     "html": "Middle Base Joints Sketch: Sketch three joints with holes on one side."
+    },
+    {
+     "t": "li",
+     "html": "Extrude One Side: Extrude one side of the joints by 4 mm."
+    },
+    {
+     "t": "li",
+     "html": "Sketch the Opposite Side: Sketch the holes on the opposite side of the joints."
+    },
+    {
+     "t": "li",
+     "html": "Extrude the Other Side: Extrude the other side by 8 mm."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Outer Shell 2): Make a new component named \"Outer Shell 2.\""
+    },
+    {
+     "t": "li",
+     "html": "Outer Shell 2 Sketch: Sketch a 140 mm diameter outer shell with a 2 mm wall thickness (same as \"Outer Shell 1\")."
+    },
+    {
+     "t": "li",
+     "html": "Extrude Outer Shell 2: Extrude the shell to 18.5 mm and the holders to 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Forgotten Holder Holes: Go back and add the missing holes for the shell holders."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Middle Base): Create a component named \"Middle Base.\""
+    },
+    {
+     "t": "li",
+     "html": "Middle Base Sketch: Sketch three joints with holes, aligned with the \"Middle Base Joints.\""
+    },
+    {
+     "t": "li",
+     "html": "Project Joints Holes: Project the holes from the middle base joints to the middle base."
+    },
+    {
+     "t": "li",
+     "html": "Extrude Middle Base: Extrude the middle base by 3 mm."
+    },
+    {
+     "t": "li",
+     "html": "Combine Shells: Combine \"Outer Shell 1\" and \"Outer Shell 2\" into a single shell."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Inner Shell): Create a new component and name it \"Inner Shell.\""
+    },
+    {
+     "t": "li",
+     "html": "Inner Shell Sketch: Sketch a 103 mm diameter circle for the inner shell with a 6 mm thickness."
+    },
+    {
+     "t": "li",
+     "html": "Extrude Inner Shell: Extrude the inner shell to 12.5 mm."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (User Panel): Make a new component and name it \"User Panel.\""
+    },
+    {
+     "t": "li",
+     "html": "User Panel Sketch: Sketch spaces for the LCD, LEDs, buzzer, push buttons, rotary encoder, and mounting holes for bolts."
+    },
+    {
+     "t": "li",
+     "html": "Extrude User Panel: Extrude the user panel by 3 mm (plywood thickness)."
+    },
+    {
+     "t": "li",
+     "html": "Insert LCD I2C Model: Insert the LCD I2C model from the library and align it with the user panel using joints."
+    },
+    {
+     "t": "li",
+     "html": "Forgotten Joints Holes: Add the missing holes for the middle base joints in the shell."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Slots): Make a new component named \"Slots.\""
+    },
+    {
+     "t": "li",
+     "html": "Slot Sketch: Create a sketch for the slots."
+    },
+    {
+     "t": "li",
+     "html": "Extrude Slots: Extrude the slots by 3 mm (plywood thickness)."
+    },
+    {
+     "t": "li",
+     "html": "Circular Pattern for Holes: Create a circular pattern for the holes on the middle base."
+    },
+    {
+     "t": "li",
+     "html": "Circular Pattern for Slots: Create a circular pattern for seven slots and attach them to the middle base."
+    },
+    {
+     "t": "li",
+     "html": "Insert Push Buttons: Insert the push buttons from the library and align them on the user panel."
+    },
+    {
+     "t": "li",
+     "html": "Insert Rotary Encoder: Insert the rotary encoder model from the library and align it on the user panel."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Cover Plate): Make a new component named \"Cover Plate.\""
+    },
+    {
+     "t": "li",
+     "html": "Cover Plate Sketch: Sketch the cover plate, including a hole for a finger pull."
+    },
+    {
+     "t": "li",
+     "html": "Combine Middle Base and Inner Shell: Combine the middle base with the inner shell to print as a single piece."
+    },
+    {
+     "t": "li",
+     "html": "Create a New Component (Table): Make a new component and name it \"Table.\""
+    },
+    {
+     "t": "li",
+     "html": "Table Sketch: Sketch the table with dimensions of 500x500 mm."
+    },
+    {
+     "t": "li",
+     "html": "Check Design Integrity: Review the entire design for any issues, ensuring all components fit correctly and all holes, joints, and alignments are accurate."
+    },
+    {
+     "t": "li",
+     "html": "Render Photo: Set up the design for rendering, adjust lighting, camera angle, and materials, then take a high-quality rendering photo of the assembled design."
+    },
+    {
+     "t": "li",
+     "html": "Save Final File: Save the completed design file with a final version name for future reference and exporting."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-hanafy-nobel-care/01.webp",
+     "w": 283,
+     "h": 300
+    },
+    {
+     "t": "p",
+     "html": "Rendering shot"
+    },
+    {
+     "t": "li",
+     "html": "Preparation for Fabrication:File Export: I exported the design as a .dxf and .stl file from Fusion 360 to ensure compatibility with the laser cutting machine and 3D printing machine."
+    },
+    {
+     "t": "h",
+     "text": "Preparation for Fabrication:"
+    },
+    {
+     "t": "li",
+     "html": "File Export: I exported the design as a .dxf and .stl file from Fusion 360 to ensure compatibility with the laser cutting machine and 3D printing machine."
+    },
+    {
+     "t": "li",
+     "html": "Fabrication with Laser Cutter:Software Used: Laser cutter control software RDWorks to prepare the design for cutting.Settings: set the laser kerf to 0.1 mm to account for material removal during the cutting process. 45 for power and 40 for speed for cutting Cutting Process: The laser cutter was used to cut out the base, slots, and user panel. Plywood was placed on the laser bed, and the machine cut the parts according to the design file."
+    },
+    {
+     "t": "h",
+     "text": "Fabrication with Laser Cutter:"
+    },
+    {
+     "t": "li",
+     "html": "Software Used: Laser cutter control software RDWorks to prepare the design for cutting."
+    },
+    {
+     "t": "li",
+     "html": "Settings: set the laser kerf to 0.1 mm to account for material removal during the cutting process. 45 for power and 40 for speed for cutting"
+    },
+    {
+     "t": "li",
+     "html": "Cutting Process: The laser cutter was used to cut out the base, slots, and user panel. Plywood was placed on the laser bed, and the machine cut the parts according to the design file."
+    },
+    {
+     "t": "li",
+     "html": "Fabrication with 3D Printing:Software Used: Cura to convert the 3D model into a format compatible with the 3D printer.Settings: The outer shell, inner shell, and middle base were prepared for 3D printing. I set the material to PLA (or another filament), adjusted the layer height for a balance between quality and print time, and ensured proper infill for strength. was resolution 0.3 mm Printing Process: After slicing the model, the file was sent to the 3D printer. The shells and middle base were printed layer by layer to the exact specifications, with the necessary holes and joints already incorporated into the design.Material Used: PLA filament"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication with 3D Printing:"
+    },
+    {
+     "t": "li",
+     "html": "Software Used: Cura to convert the 3D model into a format compatible with the 3D printer."
+    },
+    {
+     "t": "li",
+     "html": "Settings: The outer shell, inner shell, and middle base were prepared for 3D printing. I set the material to PLA (or another filament), adjusted the layer height for a balance between quality and print time, and ensured proper infill for strength. was resolution 0.3 mm"
+    },
+    {
+     "t": "li",
+     "html": "Printing Process: After slicing the model, the file was sent to the 3D printer. The shells and middle base were printed layer by layer to the exact specifications, with the necessary holes and joints already incorporated into the design."
+    },
+    {
+     "t": "li",
+     "html": "Material Used: PLA filament"
+    },
+    {
+     "t": "li",
+     "html": "Assembly of the fabrication parts first:"
+    },
+    {
+     "t": "li",
+     "html": "Materials Used: The cut plywood parts, and 3D printed parts.Tools Used:Screwdrivers for assembly.Glue for fixing parts where necessary.Screws for securing parts to the base, middle base and user panel.Process: After cutting, I assembled the parts by following the design. The holders attached the shells to the base."
+    },
+    {
+     "t": "li",
+     "html": "Materials Used: The cut plywood parts, and 3D printed parts."
+    },
+    {
+     "t": "li",
+     "html": "Tools Used:Screwdrivers for assembly.Glue for fixing parts where necessary.Screws for securing parts to the base, middle base and user panel."
+    },
+    {
+     "t": "li",
+     "html": "Screwdrivers for assembly."
+    },
+    {
+     "t": "li",
+     "html": "Glue for fixing parts where necessary."
+    },
+    {
+     "t": "li",
+     "html": "Screws for securing parts to the base, middle base and user panel."
+    },
+    {
+     "t": "li",
+     "html": "Process: After cutting, I assembled the parts by following the design. The holders attached the shells to the base."
+    },
+    {
+     "t": "p",
+     "html": "fabricated parts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-hanafy-nobel-care/02.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "p",
+     "html": "Final assembly without electronics"
+    },
+    {
+     "t": "p",
+     "html": "Plywood fabricated"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Input Components:"
+    },
+    {
+     "t": "li",
+     "html": "Push Buttons:Function: Used as input devices to trigger specific actions like confirming user input or snoozing or rejecting action.Integration: Connected to the Arduino’s digital input pins. When pressed, they send a HIGH signal to the microcontroller, which then processes the input."
+    },
+    {
+     "t": "li",
+     "html": "Function: Used as input devices to trigger specific actions like confirming user input or snoozing or rejecting action."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Connected to the Arduino’s digital input pins. When pressed, they send a HIGH signal to the microcontroller, which then processes the input."
+    },
+    {
+     "t": "li",
+     "html": "Rotary Encoder:Function: Used to adjust settings such as selecting between options or changing the duration of alarms.Integration: Connected to both digital and interrupt pins on the Arduino to detect rotation and clicks, allowing fine-tuned control over the system."
+    },
+    {
+     "t": "li",
+     "html": "Function: Used to adjust settings such as selecting between options or changing the duration of alarms."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Connected to both digital and interrupt pins on the Arduino to detect rotation and clicks, allowing fine-tuned control over the system."
+    },
+    {
+     "t": "li",
+     "html": "RTC (Real-Time Clock) Module:Function: Keeps track of the current time, even when the system is powered off. This ensures that time-based operations as our case setting alarms, are accurate.Integration: Connected to the Arduino via I2C (SDA and SCL pins), the RTC provides real-time data that the microcontroller can use to trigger events, such as activating a buzzer or updating the display based on a specific time."
+    },
+    {
+     "t": "li",
+     "html": "Function: Keeps track of the current time, even when the system is powered off. This ensures that time-based operations as our case setting alarms, are accurate."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Connected to the Arduino via I2C (SDA and SCL pins), the RTC provides real-time data that the microcontroller can use to trigger events, such as activating a buzzer or updating the display based on a specific time."
+    },
+    {
+     "t": "h",
+     "text": "Output Components:"
+    },
+    {
+     "t": "li",
+     "html": "LCD Display (I2C):Function: Displays system information, such as time from the RTC, and message for user interactions.Integration: The LCD is connected to the Arduino via I2C communication (SDA and SCL pins). The microcontroller sends commands to display relevant information, such as the status of inputs and system notifications."
+    },
+    {
+     "t": "li",
+     "html": "Function: Displays system information, such as time from the RTC, and message for user interactions."
+    },
+    {
+     "t": "li",
+     "html": "Integration: The LCD is connected to the Arduino via I2C communication (SDA and SCL pins). The microcontroller sends commands to display relevant information, such as the status of inputs and system notifications."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer:Function: Produces sound notifications or alarms. It’s used to alert the user when specific events occur, like an alarm going off at a set time (with the help of the RTC).Integration: Connected to a digital output pin on the Arduino. The microcontroller controls it by sending HIGH signals, triggering the buzzer to emit sound."
+    },
+    {
+     "t": "li",
+     "html": "Function: Produces sound notifications or alarms. It’s used to alert the user when specific events occur, like an alarm going off at a set time (with the help of the RTC)."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Connected to a digital output pin on the Arduino. The microcontroller controls it by sending HIGH signals, triggering the buzzer to emit sound."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED:Function: Provides visual feedback by changing colors based on the state of the system or user interactions. The color changes with each push of a button.Integration: Connected to three PWM pins on the Arduino (one for each color channel: Red, Green, Blue). The microcontroller controls the color by adjusting the PWM signals, enabling the RGB LED to display different colors in response to button presses."
+    },
+    {
+     "t": "li",
+     "html": "Function: Provides visual feedback by changing colors based on the state of the system or user interactions. The color changes with each push of a button."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Connected to three PWM pins on the Arduino (one for each color channel: Red, Green, Blue). The microcontroller controls the color by adjusting the PWM signals, enabling the RGB LED to display different colors in response to button presses."
+    },
+    {
+     "t": "h",
+     "text": "3. Microcontroller:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno:Function: The brain of the system. It processes the inputs from the buttons, sensors, rotary encoder, and RTC, and controls the outputs to the buzzer, LCD, and RGB LED.Integration: All input and output components are connected to the Arduino’s pins (both digital and analog). It receives input data, processes it according to the program, and sends appropriate signals to output components."
+    },
+    {
+     "t": "li",
+     "html": "Function: The brain of the system. It processes the inputs from the buttons, sensors, rotary encoder, and RTC, and controls the outputs to the buzzer, LCD, and RGB LED."
+    },
+    {
+     "t": "li",
+     "html": "Integration: All input and output components are connected to the Arduino’s pins (both digital and analog). It receives input data, processes it according to the program, and sends appropriate signals to output components."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-hanafy-nobel-care/03.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
+     "t": "p",
+     "html": "555 IC as RTC and OpAmp as Rotary Encoder"
+    },
+    {
+     "t": "h",
+     "text": "9V DC Adapter"
+    },
+    {
+     "t": "h",
+     "text": "How I Selected the Suitable Power Source:"
+    },
+    {
+     "t": "li",
+     "html": "Voltage Requirements: The Arduino Uno requires an input voltage between 7-12V, and the 9V DC adapter falls within this range, providing enough voltage to power both the Arduino and all connected components."
+    },
+    {
+     "t": "li",
+     "html": "Current Requirements: The current demand of the connected components (LCD, push buttons, LEDs, rotary encoder, buzzer) is relatively low, and the 9V adapter can easily supply the necessary current without overloading the system."
+    },
+    {
+     "t": "li",
+     "html": "Reliability and Stability: A DC adapter provides a steady power supply, making it ideal for prolonged use, testing, and development. Unlike batteries, it doesn’t require recharging or replacement, ensuring continuous operation."
+    },
+    {
+     "t": "h",
+     "text": "Power Supply Setup:"
+    },
+    {
+     "t": "li",
+     "html": "The 9V DC adapter connects to the Arduino Uno via its barrel jack, which then regulates the voltage down to 5V to power the connected components. This method ensures a reliable and continuous power supply for the entire system during testing and operation."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "A clock that displays time and date while triggering alarms, handling button presses, and controlling an RGB LED."
+    },
+    {
+     "t": "h",
+     "text": "1. Alarm Handling:"
+    },
+    {
+     "t": "li",
+     "html": "Alarm One triggers every minute (60 seconds), printing \"Alarm One Rings\" and \"Simulated as 8 hours\" on the LCD, while activating a buzzer and a red blinking LED."
+    },
+    {
+     "t": "li",
+     "html": "Alarm Two triggers every 1.5 minutes (90 seconds), displaying \"Alarm Two Rings\" and \"Simulated as 12 hours\" with the same buzzer and LED behavior."
+    },
+    {
+     "t": "li",
+     "html": "Alarms are implemented using time checks in the handleAlarms() function. Each alarm checks if enough time has passed (currentMillis - lastAlarmMillis) since it last rang."
+    },
+    {
+     "t": "h",
+     "text": "2. Button Handling:"
+    },
+    {
+     "t": "li",
+     "html": "Button 1 and Button 2 control specific actions. When pressed:Button 1 turns off the buzzer, lights up the green LED for 3 seconds, and prints \"Pills taken!\" on the LCD.Button 2 displays \"Don't skip meds!\" and turns on the red LED."
+    },
+    {
+     "t": "li",
+     "html": "Button 1 turns off the buzzer, lights up the green LED for 3 seconds, and prints \"Pills taken!\" on the LCD."
+    },
+    {
+     "t": "li",
+     "html": "Button 2 displays \"Don't skip meds!\" and turns on the red LED."
+    },
+    {
+     "t": "li",
+     "html": "The handleButtonPress() function handles the debouncing and actions for these buttons. Debouncing ensures that only one press is registered even if the button is pressed quickly multiple times."
+    },
+    {
+     "t": "h",
+     "text": "3. Snooze Feature:"
+    },
+    {
+     "t": "li",
+     "html": "A snooze button is provided to silence the alarm for 10 seconds while turning the RGB LED yellow. After 10 seconds, the snoozed alarm is reactivated."
+    },
+    {
+     "t": "li",
+     "html": "This is handled in the handleSnoozeButton() function, which sets the alarm back on after the snooze duration ends."
+    },
+    {
+     "t": "h",
+     "text": "4. Buzzer and LED Behavior:"
+    },
+    {
+     "t": "li",
+     "html": "The buzzer is triggered by the alarms and is turned off when a button is pressed or snooze is activated."
+    },
+    {
+     "t": "li",
+     "html": "The red LED blinks when an alarm is active, using the blinkRedLED() function that toggles the LED on and off at a 500 ms interval."
+    },
+    {
+     "t": "li",
+     "html": "Green LED lights up for 3 seconds when Button 1 is pressed, and the red LED lights up for Button 2."
+    },
+    {
+     "t": "h",
+     "text": "5. Display and Update Management:"
+    },
+    {
+     "t": "li",
+     "html": "The LCD constantly updates to show the current time and date (displayTimeAndDate() function)."
+    },
+    {
+     "t": "li",
+     "html": "Different screens are displayed depending on the state of the system: alarm screens, button press messages, or snooze status. The updateLCD() function manages these states."
+    },
+    {
+     "t": "h",
+     "text": "6. Debouncing:"
+    },
+    {
+     "t": "li",
+     "html": "To avoid multiple button presses being registered too quickly, a debounce mechanism is implemented. It checks if enough time (50 ms) has passed since the last button press to accept another."
+    },
+    {
+     "t": "h",
+     "text": "7. Simplification and Modularity:"
+    },
+    {
+     "t": "li",
+     "html": "Functions such as handleAlarms(), handleButtonPress(), and updateLCD() help modularize and simplify the code. Each function focuses on a single task, making the program easier to manage and extend."
+    },
+    {
+     "t": "h",
+     "text": "Problems Faced:"
+    },
+    {
+     "t": "li",
+     "html": "There were issues with the LCD library and RTC library versions, requiring adjustments in the initialization and handling of alarms."
+    },
+    {
+     "t": "li",
+     "html": "Button debouncing and preventing multiple buzzer deactivations were also tackled."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Modules Overview"
+    },
+    {
+     "t": "p",
+     "html": "The project involves several interconnected modules, including:"
+    },
+    {
+     "t": "li",
+     "html": "Arduino (Main Controller): Handles all inputs, outputs, and communication."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED: Provides visual feedback through different color lighting."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer: Provides audible alerts."
+    },
+    {
+     "t": "li",
+     "html": "LCD Display: Shows real-time temperature and humidity data, along with system status messages."
+    },
+    {
+     "t": "li",
+     "html": "Push Buttons: Trigger actions such as turning off the buzzer or confirming an alert."
+    },
+    {
+     "t": "h",
+     "text": "2. Integration of Modules"
+    },
+    {
+     "t": "li",
+     "html": "Power Supply: The Arduino is powered by a 9V DC adapter. The Bluetooth module, RGB LED, DHT11 sensor, and buzzer are powered via the Arduino's 5V and GND pins."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED: Connected to PWM pins (Pin 9, 10, and 11). The color is changed based on input commands from the Bluetooth module."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer: Connected to a digital pin (Pin 2). It is triggered by the Arduino based on alarm conditions and can be turned off using the push button."
+    },
+    {
+     "t": "li",
+     "html": "LCD Display: Uses I2C communication (SDA to A5, SCL to A4) to display data. The LCD displays the current temperature and humidity, as well as status messages when actions are performed (e.g., alerts)"
+    },
+    {
+     "t": "p",
+     "html": "Wiring Connections:"
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Module: VCC to 5V, GND to GND, RX to Pin 0, TX to Pin 1."
+    },
+    {
+     "t": "li",
+     "html": "RGB LED: Red to Pin 9, Green to Pin 10, Blue to Pin 11, GND to GND."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer: Positive to Pin 2, Negative to GND."
+    },
+    {
+     "t": "li",
+     "html": "DHT11: VCC to 5V, GND to GND, Signal to Pin 4."
+    },
+    {
+     "t": "li",
+     "html": "LCD Display: SDA to A3, SCL to A2."
+    },
+    {
+     "t": "h",
+     "text": "3. Testing Results"
+    },
+    {
+     "t": "p",
+     "html": "After integrating the modules, I performed several tests to verify the functionality:"
+    },
+    {
+     "t": "li",
+     "html": "RGB LED Test: The LED changed colors based on commands sent via Bluetooth. For example, sending the command 'Red' turned the LED red, and so on for green and blue. All colors displayed as expected."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer Test: The buzzer rang for 3 seconds when triggered. Pressing the push button successfully turned off the buzzer."
+    },
+    {
+     "t": "h",
+     "text": "4. Demo Video"
+    },
+    {
+     "t": "p",
+     "html": "The demo video will showcase the following:"
+    },
+    {
+     "t": "li",
+     "html": "Real-time display of time and date data on the LCD."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer activation and deactivation using the push button."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "1. Seeking Feedback"
+    },
+    {
+     "t": "p",
+     "html": "I actively sought feedback from colleagues, Instructors, and my friends during the development process. This feedback was critical in refining the project's functionality and design."
+    },
+    {
+     "t": "li",
+     "html": "Instructors Feedback: My Instructor, Ahmed Sami, provided valuable ideas in design some I took as holders of the shell to base and some as bigger designs I didn't take, Abdelrahman Orabi also for the cover plate design to make it only for protection for the pills only not for the user panel and pills."
+    },
+    {
+     "t": "p",
+     "html": "2. How I Helped My Peers"
+    },
+    {
+     "t": "li",
+     "html": "Code Optimization Advice: I helped my peers optimize their Arduino code,"
+    },
+    {
+     "t": "li",
+     "html": "Circuit Troubleshooting: During group discussions, I assisted others by troubleshooting wiring issues related to push-button debouncing and incorrect LCD addressing, which were causing their displays to malfunction."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "1. Getting Stuck: Where I Turned for Help ( الحقني يا عرابي )"
+    },
+    {
+     "t": "p",
+     "html": "Throughout the project, I encountered various challenges in different aspects like design, coding, and especially fabrication."
+    },
+    {
+     "t": "li",
+     "html": "Mentor Support: When I struggled with fabrication, I go to Abdelrahman Orabi and here is a photo of how we try again and again to get the final fabricational parts."
+    },
+    {
+     "t": "h",
+     "text": "2. Pausing for Research or Learning"
+    },
+    {
+     "t": "li",
+     "html": "Rotary Encoder: When adding the rotary encoder, I had to stop and research how to properly implement it for changing alarm durations. I watched tutorials and read Arduino guides to understand how to debounce and read the encoder correctly, preventing erratic behavior when turning it. the references and videos was provided by Omnia Anas."
+    },
+    {
+     "t": "h",
+     "text": "3. Common Mistakes, Pitfalls, and Challenges"
+    },
+    {
+     "t": "h",
+     "text": "Design"
+    },
+    {
+     "t": "li",
+     "html": "Middle Base &amp; Slots: Initially, the middle base had too many slots, which affected UX. I reduced the number of slots for better structure and space efficiency."
+    },
+    {
+     "t": "li",
+     "html": "User Panel: The original panel layout was cluttered. I spaced out the buttons and LCD for improved usability and visibility."
+    },
+    {
+     "t": "li",
+     "html": "Hinge Design: I initially included a hinge mechanism, but it added complexity and bulk. I removed it in favor of a simpler cover design for easier assembly."
+    },
+    {
+     "t": "h",
+     "text": "Coding"
+    },
+    {
+     "t": "li",
+     "html": "Improper Timing Logic: One of the pitfalls I faced was not properly managing timing intervals for the alarms, which caused them to overlap and malfunction. When programming alarms, make sure to account for precise intervals and avoid overlapping conditions by using timers like millis() instead of delay(), which blocks other processes."
+    },
+    {
+     "t": "li",
+     "html": "Ignoring Debouncing: When working with push buttons, I initially faced issues with false triggering due to button bouncing. To prevent this, implement debouncing in both hardware (using capacitors or resistors) and software (by writing code to ignore rapid state changes)."
+    },
+    {
+     "t": "h",
+     "text": "Fabrication (3D and Laser Cutting)"
+    },
+    {
+     "t": "li",
+     "html": "Ignoring Tolerances: A common mistake during 3D printing and laser cutting is failing to account for material thickness and tolerance. In 3D printing, leaving tight fits without proper tolerance may cause the parts to not fit together correctly. Similarly, for laser cutting."
+    },
+    {
+     "t": "h",
+     "text": "Summary of Key Lessons"
+    },
+    {
+     "t": "li",
+     "html": "Plan your wiring and layout carefully to avoid messy connections."
+    },
+    {
+     "t": "li",
+     "html": "Research before implementing unfamiliar components like rotary encoders or Bluetooth modules."
+    },
+    {
+     "t": "li",
+     "html": "Account for tolerances in both 3D printing and laser cutting to ensure smooth assembly."
+    },
+    {
+     "t": "li",
+     "html": "Use timers like millis() in Arduino instead of delay() to keep your system responsive."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-hanafy-nobel-care/04.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "Sleep"
+    },
+    {
+     "t": "li",
+     "html": "If I had more time, I would focus on refining the user interface by integrating a bluetooth app for easier control and navigation. This would replace physical buttons and make the system more intuitive. Additionally, I would enhance the aesthetic design by incorporating sleeker, more ergonomic 3D-printed parts, improving both the device’s functionality and user experience."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Arduino code"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 design"
+    },
+    {
+     "t": "p",
+     "html": "Outer shell 3D printed"
+    },
+    {
+     "t": "p",
+     "html": "Inner shell and middle base 3D printed"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutting parts"
+    },
+    {
+     "t": "h",
+     "text": "Bow ties are cool"
+    }
+   ]
+  }
+ ]
+}

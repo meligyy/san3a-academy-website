@@ -1,0 +1,2072 @@
+{
+ "slug": "mostafa-labib-custom-digital-chess-clock",
+ "name": "Mostafa Labib",
+ "project": "Custom Digital Chess Clock",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Games & Toys",
+ "type": "Timer & Focus Device",
+ "tech": "Controls & Interaction",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-mostafa-labib",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mostafa-labib-custom-digital-chess-clock/cover.jpg",
+  "w": 1000,
+  "h": 657
+ },
+ "videos": [
+  {
+   "yt": "u_3yA4_tGnA"
+  },
+  {
+   "yt": "PaDzTGQbyes"
+  },
+  {
+   "yt": "IKsrVICI7Qs"
+  },
+  {
+   "yt": "OlW0mP7wm3Q"
+  },
+  {
+   "yt": "i2pK4Ykv1jg"
+  }
+ ],
+ "words": 5250,
+ "thin": false,
+ "excerpt": "Purpose: make chess clocks affordable and available in Egypt.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is a custom digital chess clock."
+    },
+    {
+     "t": "p",
+     "html": "Purpose: make chess clocks affordable and available in Egypt."
+    },
+    {
+     "t": "p",
+     "html": "Commercial clocks are often too expensive or outdated."
+    },
+    {
+     "t": "p",
+     "html": "I care because I’m passionate about chess and want to help the local community."
+    },
+    {
+     "t": "p",
+     "html": "It’s also a chance to learn electronics, coding, and design."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Tool chain"
+    },
+    {
+     "t": "h",
+     "text": "Fusion"
+    },
+    {
+     "t": "p",
+     "html": "Introduction to Fusion 360\nFusion 360 is a 3D design software by Autodesk that combines CAD, CAM, and CAE tools in one platform. It’s used to create 2D sketches, 3D models, and prepare files for manufacturing like 3D printing or laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "Designing the Front Face\nI used Fusion 360 to design the front face of the glasses by creating a 2D sketch. After finishing the sketch, I exported it as a DXF file to be used for laser cutting."
+    },
+    {
+     "t": "p",
+     "html": "Designing the Arms\nNext, I designed the arms of the glasses in 3D. Once complete, I saved the model as a mesh (STL file), which was then prepared for 3D printing using Cura."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/01.webp",
+     "w": 800,
+     "h": 573
+    },
+    {
+     "t": "h",
+     "text": "3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "To prepare our 3D designs for printing, we rely on UltiMaker Cura 5.10.1. This software acts as our \"slicer,\" taking our 3D models and translating them into the G-code that's sent directly to the 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "Machines:"
+    },
+    {
+     "t": "p",
+     "html": "Creality Ender 3 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Materials:"
+    },
+    {
+     "t": "p",
+     "html": "PLA: it is the most common material and made from organic materials, easy to print with as it doesn't need special environment and available in many colors."
+    },
+    {
+     "t": "h",
+     "text": "Laser cut"
+    },
+    {
+     "t": "p",
+     "html": "Software:"
+    },
+    {
+     "t": "p",
+     "html": "Our design process involved LaserWorkV6, which we used to prepare the 2D designs, convert DXF files into the necessary SLD format, and fine-tune the laser cutter settings."
+    },
+    {
+     "t": "p",
+     "html": "Machine:"
+    },
+    {
+     "t": "p",
+     "html": "El Malky laser cutter machine."
+    },
+    {
+     "t": "p",
+     "html": "Material:"
+    },
+    {
+     "t": "p",
+     "html": "For this project, we selected 3mm plywood, a material known for its ease of cutting and durability."
+    },
+    {
+     "t": "h",
+     "text": "Design Process"
+    },
+    {
+     "t": "p",
+     "html": "First Step"
+    },
+    {
+     "t": "p",
+     "html": "I searched for projects similar to mine to use as a reference and found this suitable <a href=\"https://www.instructables.com/Arduino-Nano-Chess-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">project</a>."
+    },
+    {
+     "t": "p",
+     "html": "I started by making a 2D sketch of the button plate. Then, I extruded it by"
+    },
+    {
+     "t": "p",
+     "html": "Next, I created the side plates. I designed one side first, then copied and paste new component. This ensured I had two separate, unconnected parts."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created the back plate. I based its design on the other plates, using the 'Project' tool to copy their tabs."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created the front plate. I based its design on the other plates, using the 'Project' tool to copy their tabs."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created the Top plate. I based its design on the other plates, using the 'Project' tool to copy their tabs."
+    },
+    {
+     "t": "p",
+     "html": "Next, I created the Display plate. I based its design on the other plates, using Project tool to copy their tabs."
+    },
+    {
+     "t": "p",
+     "html": "Next, I inserted the electronic components to check their fit within the enclosure. However, the battery was too large, so I had to scale the sketch."
+    },
+    {
+     "t": "p",
+     "html": "I designed the base for the chess clock buttons by creating a 2D sketch and then extruding it symmetrically from a mid-plane."
+    },
+    {
+     "t": "p",
+     "html": "With the base complete, I then modeled the button on top of it."
+    },
+    {
+     "t": "p",
+     "html": "In order to mount the limit switch to the base, I first designed a bracket."
+    },
+    {
+     "t": "p",
+     "html": "Then, I did a section analysis to check if the movement was working properly."
+    },
+    {
+     "t": "video",
+     "yt": "u_3yA4_tGnA"
+    },
+    {
+     "t": "h",
+     "text": "Preparation process"
+    },
+    {
+     "t": "h",
+     "text": "2D Parts"
+    },
+    {
+     "t": "p",
+     "html": "After designing the chess clock in Fusion 360, I exported the 2D sketch as a DXF file and imported it into LaserWorkV6 for job setup. This critical stage involved verifying the design and assigning the machine parameters for two distinct operations. For all perimeter cuts, I set the parameters to 65% power and 15 mm/s speed. For the surface engraving, I used a Scan setting of 35% power and 300 mm/s speed. Once all toolpaths were configured, I converted the file to the required RLD format, making it ready for the machine."
+    },
+    {
+     "t": "h",
+     "text": "3D Parts"
+    },
+    {
+     "t": "p",
+     "html": "After finalizing the design of the chess clock button in Fusion 360, I exported the model as an STL mesh. I then imported this file into Ultimaker Cura to configure the slicer settings for printing. To achieve a good balance between strength, speed, and material use, I set the layer height resolution to 0.2mm and the infill density to 20%. Once the printing profile was fine-tuned, I sliced the model and saved the resulting G-code for the 3D printer."
+    },
+    {
+     "t": "h",
+     "text": "Development process"
+    },
+    {
+     "t": "h",
+     "text": "laser cut"
+    },
+    {
+     "t": "li",
+     "html": "import our project to the machine (DXFformat)"
+    },
+    {
+     "t": "li",
+     "html": "make sure the plywood sheet is aligned"
+    },
+    {
+     "t": "li",
+     "html": "Make sure the focus length is appropriate."
+    },
+    {
+     "t": "li",
+     "html": "set the origin"
+    },
+    {
+     "t": "li",
+     "html": "click frame to check the size"
+    },
+    {
+     "t": "li",
+     "html": "click start to cut the project"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/02.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
+    },
+    {
+     "t": "li",
+     "html": "put the g.code file on the printer's SD Card"
+    },
+    {
+     "t": "li",
+     "html": "make sure the build Plate is clear ."
+    },
+    {
+     "t": "li",
+     "html": "pre-heat the nozzle"
+    },
+    {
+     "t": "li",
+     "html": "make sure the filament is pointed"
+    },
+    {
+     "t": "li",
+     "html": "select the file on the printer."
+    },
+    {
+     "t": "li",
+     "html": "start printing"
+    },
+    {
+     "t": "video",
+     "yt": "PaDzTGQbyes"
+    },
+    {
+     "t": "h",
+     "text": "laser cut process"
+    },
+    {
+     "t": "h",
+     "text": "Fabricated parts"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/03.webp",
+     "w": 539,
+     "h": 539
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
+    },
+    {
+     "t": "h",
+     "text": "Arduino Bluetooth Controller"
+    },
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "h",
+     "text": "Hardware Component"
+    },
+    {
+     "t": "h",
+     "text": "Arduino UNO"
+    },
+    {
+     "t": "h",
+     "text": "Dc Power Jack"
+    },
+    {
+     "t": "h",
+     "text": "Push Buttons"
+    },
+    {
+     "t": "h",
+     "text": "Mini breadboard"
+    },
+    {
+     "t": "h",
+     "text": "Jumper wires"
+    },
+    {
+     "t": "h",
+     "text": "ON/OFF switch"
+    },
+    {
+     "t": "h",
+     "text": "Buzzer"
+    },
+    {
+     "t": "h",
+     "text": "LCD I2C"
+    },
+    {
+     "t": "h",
+     "text": "Lithium-ion battery"
+    },
+    {
+     "t": "h",
+     "text": "Resistors"
+    },
+    {
+     "t": "h",
+     "text": "Bluetooth module"
+    },
+    {
+     "t": "h",
+     "text": "Circuit simulation"
+    },
+    {
+     "t": "h",
+     "text": "First Step"
+    },
+    {
+     "t": "p",
+     "html": "power connection"
+    },
+    {
+     "t": "li",
+     "html": "A black wire connects the Arduino’s GND pin to the negative (–) rail of the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "A red wire connects the Arduino’s 5V pin to one side pin of the slide switch."
+    },
+    {
+     "t": "li",
+     "html": "The common pin of the switch is connected to the positive (+) rail of the breadboard."
+    },
+    {
+     "t": "h",
+     "text": "Second Step"
+    },
+    {
+     "t": "p",
+     "html": "First button"
+    },
+    {
+     "t": "li",
+     "html": "One side → Negative (GND) rail"
+    },
+    {
+     "t": "li",
+     "html": "Other side → Arduino A1 pin"
+    },
+    {
+     "t": "p",
+     "html": "Second button"
+    },
+    {
+     "t": "li",
+     "html": "One side → Negative (GND) rail"
+    },
+    {
+     "t": "li",
+     "html": "Other side → Arduino A2 pin"
+    },
+    {
+     "t": "p",
+     "html": "Third button"
+    },
+    {
+     "t": "li",
+     "html": "One side → Negative (GND) rail"
+    },
+    {
+     "t": "li",
+     "html": "Other side → Arduino A3 pin"
+    },
+    {
+     "t": "h",
+     "text": "Third Step"
+    },
+    {
+     "t": "li",
+     "html": "GND → Negative rail"
+    },
+    {
+     "t": "li",
+     "html": "VCC → Positive rail (5V)"
+    },
+    {
+     "t": "li",
+     "html": "TXD (Bluetooth) → Arduino pin 0 (RX)"
+    },
+    {
+     "t": "li",
+     "html": "RXD (Bluetooth) → Arduino pin 1 (TX)"
+    },
+    {
+     "t": "p",
+     "html": "⚠️ through a voltage divider, because Arduino TX is 5V, but the Bluetooth RX pin only tolerates 3.3V max."
+    },
+    {
+     "t": "p",
+     "html": "👉 The divider made:"
+    },
+    {
+     "t": "li",
+     "html": "1 resistor 1kΩ (between Arduino TX and Bluetooth RX)"
+    },
+    {
+     "t": "li",
+     "html": "1 resistor 2kΩ (between Bluetooth RX and GND)"
+    },
+    {
+     "t": "p",
+     "html": "This drops the 5V down to ~3.3V, safe for the Bluetooth module."
+    },
+    {
+     "t": "h",
+     "text": "Fourth Step"
+    },
+    {
+     "t": "p",
+     "html": "LCD Connection"
+    },
+    {
+     "t": "li",
+     "html": "GND → Negative rail"
+    },
+    {
+     "t": "li",
+     "html": "VCC → Positive rail"
+    },
+    {
+     "t": "li",
+     "html": "SDL → Arduino pin A5"
+    },
+    {
+     "t": "li",
+     "html": "SDA → Arduino pin A4"
+    },
+    {
+     "t": "h",
+     "text": "Fifth Step"
+    },
+    {
+     "t": "h",
+     "text": "Buzzer Connection"
+    },
+    {
+     "t": "li",
+     "html": "Negative (–) pin → Arduino GND / Negative rail of breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Positive (+) pin → Arduino digital pin 11"
+    },
+    {
+     "t": "h",
+     "text": "Sixth Step"
+    },
+    {
+     "t": "p",
+     "html": "Add Player Buttons"
+    },
+    {
+     "t": "li",
+     "html": "First button: one side → GND, other side → pin 2, with an external pull-up resistor to 5V."
+    },
+    {
+     "t": "li",
+     "html": "Second button: one side → GND, other side → pin 3, with an external pull-up resistor to 5V."
+    },
+    {
+     "t": "p",
+     "html": "Inputs"
+    },
+    {
+     "t": "li",
+     "html": "Two Player Buttons"
+    },
+    {
+     "t": "li",
+     "html": "One for White player"
+    },
+    {
+     "t": "li",
+     "html": "One for Black player"
+    },
+    {
+     "t": "li",
+     "html": "Three Control Buttons"
+    },
+    {
+     "t": "li",
+     "html": "Increment Button"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Increment by 1Long click → Continuous increment"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Increment by 1"
+    },
+    {
+     "t": "li",
+     "html": "Long click → Continuous increment"
+    },
+    {
+     "t": "li",
+     "html": "Action Button"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Pause/Resume timer (Manual Mode)Double click → Change modeLong click → Reset/Start timer"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Pause/Resume timer (Manual Mode)"
+    },
+    {
+     "t": "li",
+     "html": "Double click → Change mode"
+    },
+    {
+     "t": "li",
+     "html": "Long click → Reset/Start timer"
+    },
+    {
+     "t": "li",
+     "html": "Decrement Button"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Decrement by 1Long click → Continuous decrement"
+    },
+    {
+     "t": "li",
+     "html": "Single click → Decrement by 1"
+    },
+    {
+     "t": "li",
+     "html": "Long click → Continuous decrement"
+    },
+    {
+     "t": "li",
+     "html": "Wireless Input (Bluetooth HC-05"
+    },
+    {
+     "t": "li",
+     "html": "Receives commands to: set timer, increment, decrement, apply bonus, apply delay until bonus, pause, reset, etc."
+    },
+    {
+     "t": "p",
+     "html": "Outputs"
+    },
+    {
+     "t": "li",
+     "html": "LCD Screen → Displays timer countdown, mode, and status."
+    },
+    {
+     "t": "li",
+     "html": "Buzzer → Beeps when the timer finishes or when specific events occur."
+    },
+    {
+     "t": "p",
+     "html": "Controls"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF Switch → Powers the circuit."
+    },
+    {
+     "t": "li",
+     "html": "Push Buttons → Managed via the OneButton library for single, double, and long presses."
+    },
+    {
+     "t": "li",
+     "html": "Bluetooth Remote Commands → Alternative way to configure and control."
+    },
+    {
+     "t": "p",
+     "html": "Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "9V Battery → Powers Arduino through VIN pin or power jack."
+    },
+    {
+     "t": "p",
+     "html": "Full Circuit <a href=\"https://drive.google.com/file/d/1eSkZwLP1nVAyXDD91ZtSwePiivyMmuS_/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Link</a>"
+    },
+    {
+     "t": "h",
+     "text": "Circuit implementation"
+    },
+    {
+     "t": "p",
+     "html": "First, we gathered the required components: jumpers, small breadboard, Arduino, on/off switch, push button, limit switch ,Bluetooth module, buzzer ,and battery ."
+    },
+    {
+     "t": "p",
+     "html": "Connect the buzzer’s negative (–) pin to the Arduino GND and the positive (+) pin to Arduino digital pin 11."
+    },
+    {
+     "t": "p",
+     "html": "Connect GND and 5V to the breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Use a black wire to connect the Arduino GND pin → negative (–) rail of the breadboard."
+    },
+    {
+     "t": "li",
+     "html": "Use a red wire to connect the Arduino 5V pin → positive (+) rail of the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "To safely connect the Arduino TX (5V) to the Bluetooth module RX (3.3V max), I used a voltage divider:"
+    },
+    {
+     "t": "li",
+     "html": "1 kΩ resistor between Arduino TX and Bluetooth RX"
+    },
+    {
+     "t": "li",
+     "html": "2 kΩ resistor (Two resistor 1 kΩ in series) between Bluetooth RX and GND"
+    },
+    {
+     "t": "p",
+     "html": "This drops the 5V signal down to approximately 3.3V, making it safe for the Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "Then, connect the Bluetooth module exactly as the same way we did in our Fritzing simulator."
+    },
+    {
+     "t": "p",
+     "html": "Then, we connected four wires to the LCD exactly as the same way we did in our Fritzing simulator."
+    },
+    {
+     "t": "p",
+     "html": "Then, we connected the yellow (SCL) and orange (SDA ) wires to Arduino pins A4 and A5, just like in the circuit simulation."
+    },
+    {
+     "t": "p",
+     "html": "Next, For each pushbutton, one leg will connect to this ground rail on the breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Next, I'll wire push buttons between an individual analog pin and Ground, while the remaining one will connect to a digital pin and Ground."
+    },
+    {
+     "t": "p",
+     "html": "Next, upload the code to the Arduino but Before uploading, disconnect the TX and RX pins of the Bluetooth module or the upload will fail."
+    },
+    {
+     "t": "p",
+     "html": "The Arduino is powered through the VIN pin or the power jack using a rechargeable Lithium-ion battery. We can rely on the Arduino’s onboard voltage regulator since none of the connected components require higher voltage or current."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Timer Class Pseudocode"
+    },
+    {
+     "t": "p",
+     "html": "CLASS Timer"
+    },
+    {
+     "t": "p",
+     "html": "Properties:"
+    },
+    {
+     "t": "li",
+     "html": "endTime: A number representing the future timestamp when the timer will finish."
+    },
+    {
+     "t": "li",
+     "html": "pauseTime: A number representing the timestamp when the timer was paused."
+    },
+    {
+     "t": "li",
+     "html": "lastSecondMark: A number representing the timestamp of the last full second passed."
+    },
+    {
+     "t": "li",
+     "html": "isRunning: A boolean indicating if the timer is active."
+    },
+    {
+     "t": "li",
+     "html": "isPaused: A boolean indicating if the timer is paused."
+    },
+    {
+     "t": "p",
+     "html": "Methods:"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE Constructor()"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN Set endTime, pauseTime, lastSecondMark to 0. Set isRunning and isPaused to false. END"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE start(time)"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN Calculate total duration in milliseconds from the input time structure. Set endTime = current system time + total duration. Set lastSecondMark = current system time. Set isRunning to true. Set isPaused to false. END"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE stop()"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN Set isRunning to false. Set isPaused to false. Reset endTime and pauseTime to 0. END"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE pause()"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN IF isRunning is true AND isPaused is false THEN Set pauseTime = current system time. Set isPaused to true. END IF END"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE resume()"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN IF isRunning is true AND isPaused is true THEN Calculate pausedDuration = current system time - pauseTime. Increase endTime by pausedDuration. Set isPaused to false. END IF END"
+    },
+    {
+     "t": "p",
+     "html": "FUNCTION isFinished() -&gt; returns boolean"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN IF isRunning is false OR isPaused is true THEN RETURN false. END IF RETURN (current system time &gt;= endTime). END"
+    },
+    {
+     "t": "p",
+     "html": "FUNCTION hasOneSecondPassed() -&gt; returns boolean"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN IF isRunning is false OR isPaused is true THEN RETURN false. END IF"
+    },
+    {
+     "t": "p",
+     "html": "IF (current system time - lastSecondMark) &gt;= 1000 THEN"
+    },
+    {
+     "t": "p",
+     "html": "Increase lastSecondMark by 1000."
+    },
+    {
+     "t": "p",
+     "html": "RETURN true."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "RETURN false."
+    },
+    {
+     "t": "p",
+     "html": "END"
+    },
+    {
+     "t": "p",
+     "html": "FUNCTION getRemaining() -&gt; returns time structure"
+    },
+    {
+     "t": "p",
+     "html": "BEGIN IF isRunning is false THEN RETURN a time structure of 00:00:00. END IF"
+    },
+    {
+     "t": "p",
+     "html": "DECLARE remainingMs as a number."
+    },
+    {
+     "t": "p",
+     "html": "IF isPaused is true THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set remainingMs = endTime - pauseTime."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "IF current system time &gt;= endTime THEN"
+    },
+    {
+     "t": "p",
+     "html": "RETURN a time structure of 00:00:00."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "Set remainingMs = endTime - current system time."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "Convert remainingMs to total seconds."
+    },
+    {
+     "t": "p",
+     "html": "Calculate hours, minutes, and seconds from total seconds."
+    },
+    {
+     "t": "p",
+     "html": "RETURN a new time structure with the calculated values."
+    },
+    {
+     "t": "p",
+     "html": "END END CLASS"
+    },
+    {
+     "t": "p",
+     "html": "CLASS ChessTimer INHERITS FROM Timer"
+    },
+    {
+     "t": "p",
+     "html": "PROTECTED MEMBERS: fischerIncrementSeconds: INTEGER, default 0 bonusMinutes: INTEGER, default 0 movesUntilBonus: INTEGER, default 0"
+    },
+    {
+     "t": "p",
+     "html": "PRIVATE METHODS: METHOD increase(seconds: INTEGER) // Adds the given number of seconds to the end time. EndTime = EndTime + (seconds * 1000) END METHOD"
+    },
+    {
+     "t": "p",
+     "html": "PUBLIC METHODS: METHOD setTimeControls(movesForBonus: INTEGER, bonusMins: INTEGER, incrementSecs: INTEGER) // Sets the parameters for the time control. movesUntilBonus = movesForBonus bonusMinutes = bonusMins fischerIncrementSeconds = incrementSecs END METHOD"
+    },
+    {
+     "t": "p",
+     "html": "METHOD pause() OVERRIDE"
+    },
+    {
+     "t": "p",
+     "html": "// Apply Fischer increment."
+    },
+    {
+     "t": "p",
+     "html": "increase(fischerIncrementSeconds)"
+    },
+    {
+     "t": "p",
+     "html": "// Decrement move counter for bonus time."
+    },
+    {
+     "t": "p",
+     "html": "movesUntilBonus = movesUntilBonus - 1"
+    },
+    {
+     "t": "p",
+     "html": "// Apply bonus time if the required number of moves has been reached."
+    },
+    {
+     "t": "p",
+     "html": "IF movesUntilBonus IS 0 THEN"
+    },
+    {
+     "t": "p",
+     "html": "increase(bonusMinutes * 60)"
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// Call the pause method of the parent Timer class."
+    },
+    {
+     "t": "p",
+     "html": "CALL SUPER.pause()"
+    },
+    {
+     "t": "p",
+     "html": "END METHOD"
+    },
+    {
+     "t": "p",
+     "html": "CLASS ChessClock"
+    },
+    {
+     "t": "p",
+     "html": "PRIVATE MEMBERS:"
+    },
+    {
+     "t": "p",
+     "html": "WhitePlayer: ChessTimer"
+    },
+    {
+     "t": "p",
+     "html": "BlackPlayer: ChessTimer"
+    },
+    {
+     "t": "p",
+     "html": "isWhiteTurn: BOOLEAN"
+    },
+    {
+     "t": "p",
+     "html": "PUBLIC METHODS:"
+    },
+    {
+     "t": "p",
+     "html": "constructor()"
+    },
+    {
+     "t": "p",
+     "html": "// Initializes timers and sets turn to White."
+    },
+    {
+     "t": "p",
+     "html": "setTimeControls(moves, bonus, increment)"
+    },
+    {
+     "t": "p",
+     "html": "// Applies time settings to both player timers."
+    },
+    {
+     "t": "p",
+     "html": "SetWhite(time), SetBlack(time)"
+    },
+    {
+     "t": "p",
+     "html": "// Sets the starting time for a player (starts paused)."
+    },
+    {
+     "t": "p",
+     "html": "StartWhite()"
+    },
+    {
+     "t": "p",
+     "html": "// Begins the game by resuming White's timer."
+    },
+    {
+     "t": "p",
+     "html": "switchTurn()"
+    },
+    {
+     "t": "p",
+     "html": "// Pauses the current player's timer."
+    },
+    {
+     "t": "p",
+     "html": "// Resumes the other player's timer."
+    },
+    {
+     "t": "p",
+     "html": "// Toggles the isWhiteTurn flag."
+    },
+    {
+     "t": "p",
+     "html": "getWhiteRemainingTime() -&gt; returns time"
+    },
+    {
+     "t": "p",
+     "html": "getBlackRemainingTime() -&gt; returns time"
+    },
+    {
+     "t": "p",
+     "html": "// Returns the time left for the specified player."
+    },
+    {
+     "t": "p",
+     "html": "isWhiteTimeFinished() -&gt; returns boolean"
+    },
+    {
+     "t": "p",
+     "html": "isBlackTimeFinished() -&gt; returns boolean"
+    },
+    {
+     "t": "p",
+     "html": "// Checks if the specified player's time has run out."
+    },
+    {
+     "t": "p",
+     "html": "pause(): Pauses the currently active timer."
+    },
+    {
+     "t": "p",
+     "html": "resume(): Resumes the currently active timer."
+    },
+    {
+     "t": "p",
+     "html": "stop(): Stops both timers completely."
+    },
+    {
+     "t": "p",
+     "html": "reset(): Resets timers and turn to the initial state."
+    },
+    {
+     "t": "p",
+     "html": "END CLASS"
+    },
+    {
+     "t": "p",
+     "html": "// --- 1. GLOBAL VARIABLES AND STATES ---"
+    },
+    {
+     "t": "p",
+     "html": "// Define hardware pins for buttons, buzzer, etc. // Define global objects: LCD screen, Chess Clock logic, Button handlers."
+    },
+    {
+     "t": "p",
+     "html": "// Define clock state variables:"
+    },
+    {
+     "t": "p",
+     "html": "// - WhiteSetTimer, BlackSetTimer (to hold time during setup)"
+    },
+    {
+     "t": "p",
+     "html": "// - selectedTimeField (which part of the time is being edited: H, M, or S)"
+    },
+    {
+     "t": "p",
+     "html": "// - selectedTcField (which time control is being edited: increment, bonus)"
+    },
+    {
+     "t": "p",
+     "html": "// - currentStatus (SETTING, READY, RUNNING, PAUSED, GAME_OVER) // - currentMode (BUTTONS or BLUETOOTH)"
+    },
+    {
+     "t": "p",
+     "html": "// - fischerIncrementSeconds, bonusMinutes, movesUntilBonus"
+    },
+    {
+     "t": "p",
+     "html": "// - needsDisplayUpdate (a flag to refresh the screen)"
+    },
+    {
+     "t": "p",
+     "html": "// --- 2. SETUP PROCEDURE --- PROCEDURE SETUP: Initialize Serial communication. Initialize LCD screen and turn on backlight. Display a startup message (\"Chess Clock\", \"Ready!\")."
+    },
+    {
+     "t": "p",
+     "html": "// Link button events to their handler functions:"
+    },
+    {
+     "t": "li",
+     "html": "Player Buttons:Attach Click event for White Player Button to WhitePlayerButtonClick.Attach Click event for Black Player Button to BlackPlayerButtonClick."
+    },
+    {
+     "t": "li",
+     "html": "Attach Click event for White Player Button to WhitePlayerButtonClick."
+    },
+    {
+     "t": "li",
+     "html": "Attach Click event for Black Player Button to BlackPlayerButtonClick."
+    },
+    {
+     "t": "li",
+     "html": "Setting Buttons:Attach Click and Long Press events for Increment, Action, and Decrement buttons to their respective handler functions. END PROCEDURE"
+    },
+    {
+     "t": "li",
+     "html": "Attach Click and Long Press events for Increment, Action, and Decrement buttons to their respective handler functions. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- 3. MAIN LOOP --- PROCEDURE MAIN_LOOP: // This loop runs continuously."
+    },
+    {
+     "t": "p",
+     "html": "// 1. Check for button presses. Poll all buttons (Player buttons, Increment, Action, Decrement)."
+    },
+    {
+     "t": "p",
+     "html": "// 2. Check for Bluetooth commands if in the correct mode. IF currentMode is BLUETOOTH THEN CALL handleBluetoothCommands(). END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --3 - Display Logic Pseudocode"
+    },
+    {
+     "t": "p",
+     "html": "// --- Helper Functions for LCD Output ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE printTimeToLcd(WhiteTime, BlackTime, rowNumber): // Formats and prints the time for both players on a specific LCD row. Create a formatted string: \"H:MM:SS H:MM:SS\" using the hours, minutes, and seconds from WhiteTime and BlackTime. Set the LCD cursor to column 0 on the given rowNumber. Print the formatted string to the LCD. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE showLcdMessage(line1, line2, duration): // Displays a temporary message on the LCD for a set duration. Clear the LCD screen. Print line1 on the first row. Print line2 on the second row. Print the same message to the Serial monitor for debugging. Pause execution for the specified duration in milliseconds. Set the global 'needsDisplayUpdate' flag to TRUE to force a screen refresh afterward. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Main Display State Handlers ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE displayRunningTimer: // Handles the screen updates while the clock is ticking or paused. IF either the White player's time or Black player's time has run out THEN Set 'whiteLost' variable based on whose time is finished. Set 'needsDisplayUpdate' flag to TRUE. Change the global 'currentStatus' to GAME_OVER. CALL displayGameOver(). EXIT PROCEDURE. END IF"
+    },
+    {
+     "t": "p",
+     "html": "// To prevent screen flicker, only update the display ~4 times per second. IF 250 milliseconds have passed since the last display update THEN Record the current time as the 'lastDisplayUpdate' time. CALL printTimeToLcd with the current remaining time for both players."
+    },
+    {
+     "t": "p",
+     "html": "IF the global 'currentStatus' is PAUSED THEN"
+    },
+    {
+     "t": "p",
+     "html": "Display the text \"(PAUSED)\" on the second line of the LCD."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE displayGameOver: // Handles the screen and buzzer when one player's time runs out."
+    },
+    {
+     "t": "p",
+     "html": "// This section runs only ONCE when the game ends. IF the 'needsDisplayUpdate' flag is TRUE THEN Clear the LCD screen. IF 'whiteLost' is TRUE THEN Display \"Black Wins!\" ELSE Display \"White Wins!\" END IF Display \"Press any button\" on the second line. Reset the 'buzzCount' to 0. Set 'needsDisplayUpdate' flag to FALSE. END IF"
+    },
+    {
+     "t": "p",
+     "html": "// This section runs repeatedly to make the buzzer sound. IF 'buzzCount' is less than 10 AND 500 milliseconds have passed since the last buzz THEN Toggle the buzzer's power (turn it on if it was off, and off if it was on). Record the current time as the 'lastBuzzTime'. Increment the 'buzzCount'. ELSE IF 'buzzCount' has reached 10 THEN Make sure the buzzer is turned off. END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Flashing/Blinking Effect Handlers ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE LCDSettingFlash: // Creates a blinking effect for the time digit currently being edited."
+    },
+    {
+     "t": "p",
+     "html": "// Every 500 milliseconds, toggle a local 'needsUpdate' flag. IF 500 milliseconds have passed since the last update THEN Invert the 'needsUpdate' flag (TRUE becomes FALSE, FALSE becomes TRUE). // Also toggle the global flag to force the main loop to redraw the screen. Invert the global 'needsDisplayUpdate' flag. END IF"
+    },
+    {
+     "t": "p",
+     "html": "// If the 'needsUpdate' flag is TRUE, temporarily erase the selected digit. IF 'needsUpdate' is TRUE THEN SWITCH on the currently 'selectedTimeField': CASE White's Hours: Print a blank space over the hours digit for White. CASE White's Minutes: Print blank spaces over the minutes digits for White. CASE White's Seconds: Print blank spaces over the seconds digits for White. CASE Black's Hours: Print a blank space over the hours digit for Black. CASE Black's Minutes: Print blank spaces over the minutes digits for Black. CASE Black's Seconds: Print blank spaces over the seconds digits for Black. END SWITCH END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE LCDTcSettingFlash: // Creates a blinking effect for the time control value currently being edited. // This logic is identical to LCDSettingFlash but uses the 'selectedTcField'."
+    },
+    {
+     "t": "p",
+     "html": "IF 500 milliseconds have passed since the last update THEN Invert a local 'needsUpdate' flag. Invert the global 'needsDisplayUpdate' flag. END IF"
+    },
+    {
+     "t": "p",
+     "html": "IF 'needsUpdate' is TRUE THEN SWITCH on the currently 'selectedTcField': CASE Increment: Print blank spaces over the increment value. CASE Bonus Minutes: Print blank spaces over the bonus minutes value. CASE Moves for Bonus: Print blank spaces over the moves value. END SWITCH END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --4- Bluetooth Command Handler Pseudocode"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE handleBluetoothCommands: // This function is called repeatedly in the main loop if the clock is in BLUETOETOOTH mode."
+    },
+    {
+     "t": "p",
+     "html": "// 1. Read Input IF data is available on the Serial port THEN Read the incoming line of text into a string variable 'input'. Trim any leading/trailing whitespace from 'input'. Convert 'input' to all uppercase letters to make commands case-insensitive."
+    },
+    {
+     "t": "p",
+     "html": "// If the line was empty, do nothing."
+    },
+    {
+     "t": "p",
+     "html": "IF 'input' has no length THEN"
+    },
+    {
+     "t": "p",
+     "html": "EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// 2. Process Commands"
+    },
+    {
+     "t": "p",
+     "html": "// Use an IF/ELSE IF structure to check the command."
+    },
+    {
+     "t": "p",
+     "html": "// --- SET Command (sets time for BOTH players) ---"
+    },
+    {
+     "t": "p",
+     "html": "IF 'input' starts with \"SET:\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF the 'currentStatus' is not SETTING THEN"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Stop timer first\")."
+    },
+    {
+     "t": "p",
+     "html": "EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "Attempt to parse hours, minutes, and seconds from the 'input' string."
+    },
+    {
+     "t": "p",
+     "html": "IF parsing is successful AND the time values are valid (e.g., minutes &lt; 60) THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set WhiteSetTimer to the parsed time."
+    },
+    {
+     "t": "p",
+     "html": "Set BlackSetTimer to the parsed time."
+    },
+    {
+     "t": "p",
+     "html": "Update the LCD to show the new time settings."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Invalid time format/value\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- SET_WHITE Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' starts with \"SET_WHITE:\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF the 'currentStatus' is not SETTING THEN"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Stop timer first\")."
+    },
+    {
+     "t": "p",
+     "html": "EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "Attempt to parse hours, minutes, and seconds."
+    },
+    {
+     "t": "p",
+     "html": "IF parsing is successful AND time values are valid THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set WhiteSetTimer to the parsed time."
+    },
+    {
+     "t": "p",
+     "html": "Update the LCD."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Invalid time format/value\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- SET_BLACK Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' starts with \"SET_BLACK:\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "// (Logic is the same as SET_WHITE, but for BlackSetTimer)"
+    },
+    {
+     "t": "p",
+     "html": "IF the 'currentStatus' is not SETTING THEN"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Stop timer first\")."
+    },
+    {
+     "t": "p",
+     "html": "EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "Attempt to parse hours, minutes, and seconds."
+    },
+    {
+     "t": "p",
+     "html": "IF parsing is successful AND time values are valid THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set BlackSetTimer to the parsed time."
+    },
+    {
+     "t": "p",
+     "html": "Update the LCD."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Invalid time format/value\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- START Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' is exactly \"START\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is SETTING or READY THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF the timer values are valid (not zero) THEN"
+    },
+    {
+     "t": "p",
+     "html": "Apply the time control settings (increment, bonus) to the clock."
+    },
+    {
+     "t": "p",
+     "html": "Set the final times for both players in the chess clock logic."
+    },
+    {
+     "t": "p",
+     "html": "Change 'currentStatus' to RUNNING."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Timer Started!\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Set time first\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Already running\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- PAUSE Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' is exactly \"PAUSE\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is RUNNING THEN"
+    },
+    {
+     "t": "p",
+     "html": "Pause the chess clock."
+    },
+    {
+     "t": "p",
+     "html": "Change 'currentStatus' to PAUSED."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Timer Paused\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Not running\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- RESUME Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' is exactly \"RESUME\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is PAUSED THEN"
+    },
+    {
+     "t": "p",
+     "html": "Resume the chess clock."
+    },
+    {
+     "t": "p",
+     "html": "Change 'currentStatus' to RUNNING."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Timer Resumed\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Not paused\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- STOP Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' is exactly \"STOP\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is RUNNING, PAUSED, or GAME_OVER THEN"
+    },
+    {
+     "t": "p",
+     "html": "Stop and reset the chess clock."
+    },
+    {
+     "t": "p",
+     "html": "Change 'currentStatus' to SETTING."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Timer Stopped\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Not running\", \"\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- SET_INC Command (Fischer Increment) ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' starts with \"SET_INC:\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "Attempt to parse the increment value (in seconds) from 'input'."
+    },
+    {
+     "t": "p",
+     "html": "IF the value is valid (e.g., 0-59) THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set the 'fischerIncrementSeconds' variable."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Increment Set\", \"Per move: [value]s\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Invalid increment\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- SET_DELAY Command (Bonus Time) ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' starts with \"SET_DELAY:\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "Attempt to parse \"MOVES=X,MINS=Y\" format."
+    },
+    {
+     "t": "p",
+     "html": "IF parsing is successful AND values are valid THEN"
+    },
+    {
+     "t": "p",
+     "html": "Set 'movesUntilBonus' and 'bonusMinutes' variables."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Delay Set OK\", \"Add [Y] min after [X]\")."
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Error:\", \"Invalid format/values\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "// --- HELP Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'input' is exactly \"HELP\" THEN"
+    },
+    {
+     "t": "p",
+     "html": "Print a list of all available commands to the Serial monitor."
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Commands sent to\", \"Serial Monitor\")."
+    },
+    {
+     "t": "p",
+     "html": "// --- Unknown Command ---"
+    },
+    {
+     "t": "p",
+     "html": "ELSE"
+    },
+    {
+     "t": "p",
+     "html": "showLcdMessage(\"Unknown command\", \"Send 'HELP'\")."
+    },
+    {
+     "t": "p",
+     "html": "END IF"
+    },
+    {
+     "t": "p",
+     "html": "END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --5- Button Callback Logic Pseudocode"
+    },
+    {
+     "t": "p",
+     "html": "// --- Player Button Functions ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE switchPlayerTurn(isWhiteButtonPressed): // Handles the logic when either the left or right player button is pressed."
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is RUNNING THEN // Game is active, so switch turns. IF isWhiteButtonPressed is the same as the current player's turn THEN // Ignore the press if it's the same player pressing their button again. EXIT PROCEDURE. END IF Call chessClock.switchTurn()."
+    },
+    {
+     "t": "p",
+     "html": "ELSE IF 'currentStatus' is READY THEN // This is the first move of the game. IF isWhiteButtonPressed is TRUE THEN // This allows players to swap sides before the game starts. Swap the physical button objects (whitePlayerButton and blackPlayerButton). Swap the player timers inside the chess clock logic by calling chessClock.SwapPlayers(). END IF Change 'currentStatus' to RUNNING. Start the White player's timer. END IF"
+    },
+    {
+     "t": "p",
+     "html": "Update the LCD to show whose turn it is to move. Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE WhitePlayerButtonClick: // Wrapper for the left button press. Print \"WhitePlayerButtonClick\" to Serial for debugging. CALL switchPlayerTurn(TRUE). Set 'isWhite' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE BlackPlayerButtonClick: // Wrapper for the right button press. Print \"BlackPlayerButtonClick\" to Serial for debugging. CALL switchPlayerTurn(FALSE). Set 'isWhite' flag to FALSE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- General &amp; Settings Button Functions ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE resetFromFinishedState: // Resets the clock to its initial state after a game is over. Clear the LCD. Reset the chess clock logic. Turn off the buzzer. Change 'currentStatus' to SETTING. Reset the 'selectedTimeField' to the first option (White's Hours). Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Increment Button (+) Callbacks ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE incrementClick: IF 'currentStatus' is GAME_OVER THEN CALL resetFromFinishedState(). EXIT PROCEDURE. END IF"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentMode' is not BUTTONS THEN EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is SETTING THEN // Increment the currently selected time field (H, M, or S for White/Black). SWITCH on 'selectedTimeField': CASE Hours: Increment hours, wrap around from 9 to 0. CASE Minutes: Increment minutes, wrap around from 59 to 0. CASE Seconds: Increment seconds, wrap around from 59 to 0. END SWITCH ELSE IF 'currentStatus' is SETTINGS_TIMECONTROL THEN // Increment the currently selected time control value. SWITCH on 'selectedTcField': CASE Increment: Increment 'fischerIncrementSeconds', wrap from 59 to 0. CASE Bonus Minutes: Increment 'bonusMinutes', wrap from 59 to 0. CASE Moves for Bonus: Increment 'movesUntilBonus', wrap from 99 to 0. END SWITCH END IF Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE incrementLongPress: // Called repeatedly by the button library during a long press. CALL incrementClick(). Delay for 50 milliseconds to control the speed. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Action/Mode Button (Middle) Callbacks ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE actionClick: // Handles a single short press of the middle button. IF 'currentStatus' is GAME_OVER THEN CALL resetFromFinishedState(). EXIT PROCEDURE. END IF"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is SETTING AND 'currentMode' is BUTTONS THEN // Cycle through the time fields to edit (H:M:S for White, then H:M:S for Black). Advance 'selectedTimeField' to the next value in the enum. ELSE IF 'currentStatus' is SETTINGS_TIMECONTROL AND 'currentMode' is BUTTONS THEN // Cycle through the time control fields to edit (Increment, Bonus Mins, Bonus Moves). Advance 'selectedTcField' to the next value in the enum. ELSE IF 'currentStatus' is RUNNING THEN // Pause the game. Pause the chess clock. Change 'currentStatus' to PAUSED. ELSE IF 'currentStatus' is PAUSED THEN // Resume the game. Resume the chess clock. Change 'currentStatus' to RUNNING. END IF Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE actionDoubleClick: // Handles a double press of the middle button. IF 'currentStatus' is SETTING or SETTINGS_TIMECONTROL THEN // Switch between BUTTONS and BLUETOOTH modes. Toggle the 'currentMode'. Print the new mode name to the Serial monitor for debugging. Set 'needsDisplayUpdate' flag to TRUE. END IF END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE actionLongPressStart: // Handles a long press of the middle button to confirm settings or stop the game. IF 'currentStatus' is SETTING THEN IF TimervaluesIsRight() is TRUE THEN // Advance from setting time to setting time controls. Change 'currentStatus' to SETTINGS_TIMECONTROL. Print \"Set time control.\" to Serial. ELSE Print \"Cannot set: Timer is zero.\" to Serial. END IF ELSE IF 'currentStatus' is SETTINGS_TIMECONTROL THEN // Confirm all settings and get ready to play. Apply time control settings to the chess clock. Set the final times for White and Black. Pause the clock immediately (game starts when a player makes the first move). Change 'currentStatus' to READY. Print \"Time set. Ready to start.\" to Serial. ELSE IF 'currentStatus' is RUNNING, PAUSED, or READY THEN // Acts as a \"STOP\" or \"RESET\" button during a game. Clear the LCD. Reset the chess clock logic. Change 'currentStatus' back to SETTING. Print \"Timer stopped.\" to Serial. END IF Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Decrement Button (-) Callbacks ---"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE decrementClick: // Logic is the inverse of incrementClick. IF 'currentStatus' is GAME_OVER THEN CALL resetFromFinishedState(). EXIT PROCEDURE. END IF"
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentMode' is not BUTTONS THEN EXIT PROCEDURE."
+    },
+    {
+     "t": "p",
+     "html": "IF 'currentStatus' is SETTING THEN // Decrement the currently selected time field. SWITCH on 'selectedTimeField': CASE Hours: Decrement hours, wrap around from 0 to 9. CASE Minutes: Decrement minutes, wrap around from 0 to 59. CASE Seconds: Decrement seconds, wrap around from 0 to 59. END SWITCH ELSE IF 'currentStatus' is SETTINGS_TIMECONTROL THEN // Decrement the currently selected time control value. SWITCH on 'selectedTcField': CASE Increment: Decrement 'fischerIncrementSeconds', wrap from 0 to 59. CASE Bonus Minutes: Decrement 'bonusMinutes', wrap from 0 to 59. CASE Moves for Bonus: Decrement 'movesUntilBonus', wrap from 0 to 99. END SWITCH END IF Set 'needsDisplayUpdate' flag to TRUE. END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "PROCEDURE decrementLongPress: // Called repeatedly during a long press. CALL decrementClick(). END PROCEDURE"
+    },
+    {
+     "t": "p",
+     "html": "// --- Utility Functions ---"
+    },
+    {
+     "t": "p",
+     "html": "FUNCTION TimervaluesIsRight: // Checks if the time set for both players is valid to start a game. isWhiteTimeValid = (WhiteSetTimer.hours &gt; 0) OR (WhiteSetTimer.minutes &gt; 0) OR (WhiteSetTimer.seconds &gt; 1). isBlackTimeValid = (BlackSetTimer.hours &gt; 0) OR (BlackSetTimer.minutes &gt; 0) OR (BlackSetTimer.seconds &gt; 1). RETURN (isWhiteTimeValid AND isBlackTimeValid). END FUNCTION"
+    },
+    {
+     "t": "p",
+     "html": "Pulse 50% of this code is based on my assignments from weeks 7 and 8, while the remaining portion has been customized to implement the timer functionality for the chess clock. Most of my use of AI tools has been for naming conversions and display formatting. I also occasionally use them to remove unused functions and clean up the code, but not for core logic. I do not use AI to generate code."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Testing component"
+    },
+    {
+     "t": "video",
+     "yt": "IKsrVICI7Qs"
+    },
+    {
+     "t": "h",
+     "text": "Test Bluetooth"
+    },
+    {
+     "t": "video",
+     "yt": "OlW0mP7wm3Q"
+    },
+    {
+     "t": "h",
+     "text": "Test LCD & Bluetooth & Buzzer"
+    },
+    {
+     "t": "h",
+     "text": "Assembly"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/05.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "h",
+     "text": "Outcome"
+    },
+    {
+     "t": "video",
+     "yt": "i2pK4Ykv1jg"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My peer, Youssef, ran into a common fabrication issue where the machine was cutting the external outline of his part before cutting the internal features. This caused the piece to drop out of the main sheet of material, making it impossible for the machine to then cut the inner holes and lines accurately."
+    },
+    {
+     "t": "p",
+     "html": "I suggested he adjust the order of operations in the software. The correct method is to program the machine to cut all internal features first, and only after they are complete, cut the final external outline last. This ensures the part remains stable until all the detailed work is finished."
+    },
+    {
+     "t": "p",
+     "html": "On the front and display plate, the angle between them is not 90 degrees, which creates an intersection. My initial plan was to use sandpaper to fix this, but my instructor, Manar, suggested a better solution: printing a bracket with the same angle between the two plates, as shown in the second image."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Code challenges"
+    },
+    {
+     "t": "li",
+     "html": "I faced an error while uploading the code to Arduino because Timer.h was included in both the ChessTimer file and the Chess_clock_code.ino file. I resolved it by removing the duplicate include from Chess_clock_code.ino."
+    },
+    {
+     "t": "li",
+     "html": "I faced another issue with the displayGameOver() function. It was supposed to show the winner on the screen and play a sound. The sound worked fine, but the display didn’t update. The problem occurred because in displayRunningTimer, the first step was to check if the game had ended and then determine the winner. At that point, needsDisplayUpdate was set to true. However, when control returned to the display update routine, needsDisplayUpdate was reset to false again, preventing the screen from refreshing."
+    },
+    {
+     "t": "p",
+     "html": "To fix this, I called displayGameOver() directly inside displayRunningTimer right after setting needsDisplayUpdate = true. This ensured the display updated correctly and showed the winner as intended."
+    },
+    {
+     "t": "li",
+     "html": "In the third image, the function should flash the active setting section, but instead it hides it. The issue comes from writing:"
+    },
+    {
+     "t": "p",
+     "html": "needsUpdate != needsUpdate;"
+    },
+    {
+     "t": "p",
+     "html": "This line only compares the variable with itself, which always returns false, and the result is never stored. In other words, it does nothing."
+    },
+    {
+     "t": "p",
+     "html": "What I should have written is:"
+    },
+    {
+     "t": "p",
+     "html": "needsUpdate = !needsUpdate;"
+    },
+    {
+     "t": "p",
+     "html": "This correctly assigns the opposite of the current value back to the variable, toggling it between true and false each time. That way, the flashing effect works as intended."
+    },
+    {
+     "t": "li",
+     "html": "I had a problem where, if a player clicked the button multiple times, the switchPlayerTurn function was called each time. What I actually wanted was for it to be called only once per turn."
+    },
+    {
+     "t": "p",
+     "html": "To solve this, I first needed a way to know which player was calling the function. I created a separate function for each player, and inside those functions, I called switchPlayerTurn with a parameter that indicates which player triggered it. Then, I introduced an isWhite variable to track whose turn it was."
+    },
+    {
+     "t": "p",
+     "html": "If the wrong player tries to call the function, nothing happens. This ensures the turn only switches when the correct player clicks, preventing multiple unwanted calls."
+    },
+    {
+     "t": "h",
+     "text": "Fibraction challenges"
+    },
+    {
+     "t": "h",
+     "text": "Part 1: Display Plate"
+    },
+    {
+     "t": "li",
+     "html": "Problem: The first version of the display plate was cut as a mirror image, with the left and right sides reversed."
+    },
+    {
+     "t": "li",
+     "html": "Solution: I corrected the orientation by flipping the design horizontally in the software and then re-cut the plate successfully."
+    },
+    {
+     "t": "h",
+     "text": "Part 2: Main Body Plate"
+    },
+    {
+     "t": "li",
+     "html": "Problem: I initially forgot to include a slot for the on/off power switch in the design."
+    },
+    {
+     "t": "li",
+     "html": "Solution: I adjusted the digital file to add the necessary cutout and re-cut the part to accommodate the switch."
+    },
+    {
+     "t": "h",
+     "text": "Part 3: Bracket Mount"
+    },
+    {
+     "t": "li",
+     "html": "Problem: On the third piece, a pre-cut hole intended for a mounting bracket was in the wrong position."
+    },
+    {
+     "t": "li",
+     "html": "Solution: To fix this efficiently, I made a manual adjustment by drilling a new hole in the correct location."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "if i have more time later, i will work on detecting movements on every single square to be more precise and turn the physical board into a digital board so you can watch live matches from away city or country."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Chess clock V2.f3z"
+    },
+    {
+     "t": "p",
+     "html": "3D parts files"
+    },
+    {
+     "t": "p",
+     "html": "2D parts files"
+    },
+    {
+     "t": "p",
+     "html": "code files"
+    },
+    {
+     "t": "h",
+     "text": "Feel free to contact me . 😊"
+    }
+   ]
+  }
+ ]
+}

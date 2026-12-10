@@ -1,0 +1,400 @@
+{
+ "slug": "abdullah-helal-smart-door-lock",
+ "name": "Abdullah Helal",
+ "project": "Smart Door Lock",
+ "round": "Summer 2022",
+ "roundKey": 20222,
+ "theme": "Safety & Security",
+ "type": "Lock & Safe",
+ "tech": "RFID & Access Control",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md22s-abdullahhelal",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/home"
+  },
+  {
+   "title": "Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-journal"
+  },
+  {
+   "title": "نسخة من Week # – Journal",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/نسخة-من-week-journal"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-1"
+  },
+  {
+   "title": "n",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/n"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md22s-abdullahhelal/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/abdullah-helal-smart-door-lock/cover.jpg",
+  "w": 1000,
+  "h": 1362
+ },
+ "videos": [],
+ "words": 954,
+ "thin": false,
+ "excerpt": "My project idea is a smart door lock that work by fingerprint sensor or keypad. this video inspired me to do so",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project idea is a smart door lock that work by fingerprint sensor or keypad. this video inspired me to do so"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtu.be/mxyYTI83Olo\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/mxyYTI83Olo</a>"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project consists of 3 parts face, back and side"
+    },
+    {
+     "t": "p",
+     "html": "First: face : I designed it to be smart and contain the fingerprint, lcd and keypad and mount them to the design after adding from grabcad to make suitable dimensions"
+    },
+    {
+     "t": "p",
+     "html": "second: back: it was designed to contain the solenoid lock and arduino"
+    },
+    {
+     "t": "p",
+     "html": "Third : the side: first it was designed as part of the face but when printing I found that it would need more supports so I cut it off the face to be a single part"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-helal-smart-door-lock/01.webp",
+     "w": 800,
+     "h": 349
+    },
+    {
+     "t": "p",
+     "html": "the back which solenoid lock and arduino are mounting on"
+    },
+    {
+     "t": "p",
+     "html": "this side was cut from the face to reduce the supports"
+    },
+    {
+     "t": "p",
+     "html": "face representing the interface of the design and containing lcd,keypad and finger print sensor"
+    },
+    {
+     "t": "p",
+     "html": "for 3d printing:"
+    },
+    {
+     "t": "li",
+     "html": "after designing the parts in fusion 360, I saved them as stl files and opened them in cura software for slicing."
+    },
+    {
+     "t": "li",
+     "html": "I sliced the back part and saved it to the printer card as .gcode file with temp. 215*c , infill 10% and layer heigh 0.3mm without any supports, and started printing."
+    },
+    {
+     "t": "li",
+     "html": "It was supposed for back to take 4h and 66g ,but at nearly 50% of the printing process, I found that the part is rigid and stable so I decided to stop the printer to save time and material."
+    },
+    {
+     "t": "li",
+     "html": "In slicing the face, I found it needed much supports ,so the lab specialist Moiz suggested cutting one side of the face off to reduce supports and making it later as a single part. I made it as the same parameters of the back part and it took 6h50m so I left it to be printed in the lab and received it the next day."
+    },
+    {
+     "t": "p",
+     "html": "for laser cutting:"
+    },
+    {
+     "t": "li",
+     "html": "after designing in fusion 360, I saved the sketches as .dxf files and opened them in rd works software to setup power and speed."
+    },
+    {
+     "t": "li",
+     "html": "I set the power as 30 and speed 25 and saved it to the flash memory to open in the laser machine."
+    },
+    {
+     "t": "li",
+     "html": "I chose my file, copied it to mem, set origin and track the file."
+    },
+    {
+     "t": "li",
+     "html": "after all is well, I ran the machine."
+    },
+    {
+     "t": "li",
+     "html": "I made the side which were cut with laser cutting machine."
+    },
+    {
+     "t": "li",
+     "html": "I also made a part to be as a door to mount the project on it"
+    },
+    {
+     "t": "p",
+     "html": "face in cura"
+    },
+    {
+     "t": "p",
+     "html": "design of door in rd works"
+    },
+    {
+     "t": "p",
+     "html": "rd works for laser cutting"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-helal-smart-door-lock/02.webp",
+     "w": 800,
+     "h": 405
+    },
+    {
+     "t": "p",
+     "html": "I didn't make it till end!"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The input is fingerprint sensor and out put is solenoid lock."
+    },
+    {
+     "t": "p",
+     "html": "when the I touch sensor the solenoid will open"
+    },
+    {
+     "t": "p",
+     "html": "first I made this circuit and tested without any coding by connecting the adaptor and removing it and the solenoid worked properly"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-helal-smart-door-lock/03.webp",
+     "w": 800,
+     "h": 393
+    },
+    {
+     "t": "p",
+     "html": "then, I made this circuit"
+    },
+    {
+     "t": "p",
+     "html": "Adding the finger print sensor and testing"
+    },
+    {
+     "t": "p",
+     "html": "My proiect can be operated with 2 power source (3*3.7v batteries) or (12VDC adabtor)"
+    },
+    {
+     "t": "p",
+     "html": "During testing, I used the adabtor because the batteries weren't bought yet but in finally I used the batteries in order to make it portable"
+    },
+    {
+     "t": "p",
+     "html": "I used 12v because the solenoid lock work with it and didn't work properly with 9v"
+    },
+    {
+     "t": "p",
+     "html": "I depended on the video for the connection <a href=\"https://www.youtube.com/watch?v=UWRHiHX0Qmc\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=UWRHiHX0Qmc</a>"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "first I downloaded adafruit fingerprint library then enrolled my fingerprint using enroll then used the finger library."
+    },
+    {
+     "t": "p",
+     "html": "second I connected the solenoid lock to relay pin 11 and gave it order high and low and tested if it worked"
+    },
+    {
+     "t": "p",
+     "html": "enrolling"
+    },
+    {
+     "t": "p",
+     "html": "total code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I had to assemble the cut side with the face using glue because It wasn't taken into consideration to be cut."
+    },
+    {
+     "t": "p",
+     "html": "Other parts was designed to be assembled using detachable joiners"
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-helal-smart-door-lock/04.webp",
+     "w": 800,
+     "h": 1306
+    },
+    {
+     "t": "p",
+     "html": "using detachable joiners to assemble the face with the back and door"
+    },
+    {
+     "t": "p",
+     "html": "I tested the fingerprint sensor after uploading its code and worked correctly."
+    },
+    {
+     "t": "p",
+     "html": "I tested the keypad separately and it worked correctly"
+    },
+    {
+     "t": "p",
+     "html": "I wish I could operate them together to achieve the complete feature but when merging the 2 codes together the circuit didn't work so I made it with the minimum feature only"
+    },
+    {
+     "t": "p",
+     "html": "testing the fingerprint"
+    },
+    {
+     "t": "p",
+     "html": "testing the keypad"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "-I asked my friends for feedback and listened to their opinions, Islam liked it and Ashmawy advised me to make a box to mount the lock on it ,but it was too late and I didn't have time."
+    },
+    {
+     "t": "p",
+     "html": "-I'm really grateful to my friend Yasen who inspired me to use threaded inserts to assemble parts together and helped me to add them"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "All people were helpful, I asked my instructors in ODC (Mohanad, Menna, Sherif and Esraa) for different problems and they helped me all, also my friend Yasen helped me greatly in adding threaded inserts in the body"
+    },
+    {
+     "t": "p",
+     "html": "Also the lab specialist Rowa and Moiz helped me greatly in slicing and making supports"
+    },
+    {
+     "t": "p",
+     "html": "-In adding the fingerprint sensor, I found myself in need to learn more about it, I searched on google for its datasheet and wiring, I did that also with the solenoid lock and found that I would use relay module"
+    },
+    {
+     "t": "p",
+     "html": "-I advise anyone who want to make this project to make sure that the parts you are adding from grabcad is same as you are using in real in order not to face any problems with the design, search for datasheets for electronic objects in order not to burn and don't forget to make a space for the wires."
+    },
+    {
+     "t": "img",
+     "src": "/journals/abdullah-helal-smart-door-lock/05.webp",
+     "w": 800,
+     "h": 998
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "I would add blutooth module"
+    },
+    {
+     "t": "p",
+     "html": "-I would add RFID module or replace it with the keypad"
+    },
+    {
+     "t": "p",
+     "html": "-I would make a box and mount things on it"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "design"
+    },
+    {
+     "t": "p",
+     "html": "files.stl"
+    },
+    {
+     "t": "p",
+     "html": "files.dxf"
+    },
+    {
+     "t": "p",
+     "html": "File Name [F3z]"
+    },
+    {
+     "t": "p",
+     "html": ".ino"
+    },
+    {
+     "t": "p",
+     "html": "enroll.ino"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at [abdallahhamdyshaker@gmail.com]"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1160 @@
+{
+ "slug": "mohamed-atef-al72ona-bgd-smoke-alarm",
+ "name": "Mohamed Atef",
+ "project": "Al72ona Bgd Smoke Alarm",
+ "round": "Winter 2024",
+ "roundKey": 20241,
+ "theme": "Safety & Security",
+ "type": "Safety Detector",
+ "tech": "Environmental Sensing",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md24w-mohamedatef/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md24w-mohamedatef",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/home"
+  },
+  {
+   "title": "Week 1",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-1"
+  },
+  {
+   "title": "Week 2",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-2"
+  },
+  {
+   "title": "Week 3",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-3"
+  },
+  {
+   "title": "Week 5",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-5"
+  },
+  {
+   "title": "Week 6",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-6"
+  },
+  {
+   "title": "Week 7",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-7"
+  },
+  {
+   "title": "Week 8",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md24w-mohamedatef/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/cover.jpg",
+  "w": 1000,
+  "h": 564
+ },
+ "videos": [
+  {
+   "yt": "bjlucu-llfs"
+  },
+  {
+   "yt": "ZH3iWNQAKpc"
+  },
+  {
+   "yt": "SnwD9li6AnE"
+  }
+ ],
+ "words": 2688,
+ "thin": false,
+ "excerpt": "Nowadays, smoke is everywhere around us and every fire starts with a spark that's why we have to be proactive and move towards prevention.",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Nowadays, smoke is everywhere around us and every fire starts with a spark that's why we have to be proactive and move towards prevention."
+    },
+    {
+     "t": "p",
+     "html": "The Alarm is our Way of Prevention"
+    },
+    {
+     "t": "p",
+     "html": "It has a simple principle which is sensing the amount of smoke."
+    },
+    {
+     "t": "p",
+     "html": "if this amount is more than permissible, it will make a noise to alert."
+    },
+    {
+     "t": "p",
+     "html": "Easy but effective"
+    },
+    {
+     "t": "p",
+     "html": "That's why I care about it since it can save lives and money."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/01.webp",
+     "w": 576,
+     "h": 373
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 is the Software Used to design the Enclosure"
+    },
+    {
+     "t": "p",
+     "html": "Before Starting Drawing, I assigned the dimensions of the enclosure to be"
+    },
+    {
+     "t": "p",
+     "html": "Length = 16 Cm"
+    },
+    {
+     "t": "p",
+     "html": "Width = 7 cm"
+    },
+    {
+     "t": "p",
+     "html": "Height = 7 Cm"
+    },
+    {
+     "t": "li",
+     "html": "started by the first rule of making a new component for the side and then drawing it to be 70 mm X 70 mm"
+    },
+    {
+     "t": "li",
+     "html": "made the alignment slot to the side and Box Joints for the Top"
+    },
+    {
+     "t": "p",
+     "html": "3. Extruded the side with a thickness of 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "4. Copy the side and Paste new it in the Parent component"
+    },
+    {
+     "t": "p",
+     "html": "Now we have 2 sides"
+    },
+    {
+     "t": "p",
+     "html": "5. Made some Sketch edits on the other side and added the T-slot"
+    },
+    {
+     "t": "p",
+     "html": "6.Extrude cut for the slot"
+    },
+    {
+     "t": "p",
+     "html": "7. Made an opening for the On / Off Switch and extrude Cut it"
+    },
+    {
+     "t": "p",
+     "html": "8. Draw the Back side of the enclosure to be 160 mm x 70 mm"
+    },
+    {
+     "t": "p",
+     "html": "then made alignment, T slot, and Box joint on the top"
+    },
+    {
+     "t": "p",
+     "html": "9. Extruded the side by 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "10. Copy the back and Paste it as a New Component the Rename it as it will be the front Side"
+    },
+    {
+     "t": "p",
+     "html": "11. Chose the Component of the Front and make a sketch on it for the LED, Push Button, and Sensor then Extrude the Cut for it with 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "I took The Measurement For them using the Vernier in the Lab"
+    },
+    {
+     "t": "p",
+     "html": "12. Assembeled the 4 sides Together which will help check the alignment and projected some components to draw the base"
+    },
+    {
+     "t": "p",
+     "html": "13. Now we have the base ready to make a projection From it"
+    },
+    {
+     "t": "p",
+     "html": "14. Make a new component for the base"
+    },
+    {
+     "t": "p",
+     "html": "15. Made a new sketch and select the plane to sketch on"
+    },
+    {
+     "t": "p",
+     "html": "16. From the Create list, we chose the projection and projected the slots"
+    },
+    {
+     "t": "p",
+     "html": "17. Now we have the base ready to project it"
+    },
+    {
+     "t": "p",
+     "html": "18. we draw the rectangle for the base and the opening for the M3"
+    },
+    {
+     "t": "p",
+     "html": "screws"
+    },
+    {
+     "t": "p",
+     "html": "19. we give the Base its dimensions to be 95 mm x 175 mm and fully define it"
+    },
+    {
+     "t": "p",
+     "html": "20. Extruded the base by 3 mm and assembled it with the other side to check how it fits and its perfectly fit"
+    },
+    {
+     "t": "p",
+     "html": "21. Repeat the same Projection Steps for the Top and fully define it"
+    },
+    {
+     "t": "p",
+     "html": "22. Extruded the Top by 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "23. Assembled the Top with the other side to check how it fits and its perfectly fit"
+    },
+    {
+     "t": "li",
+     "html": "Now it is time to Mount the other components like the Arduino and the sensor"
+    },
+    {
+     "t": "li",
+     "html": "I downloaded the Arduino component from the sheet shared with us by the instructors"
+    },
+    {
+     "t": "p",
+     "html": "24. Uploaded the Components"
+    },
+    {
+     "t": "li",
+     "html": "There is a site called Grabcad, and the instructors told us about where we can find some of the components we need to insert into our design"
+    },
+    {
+     "t": "li",
+     "html": "I looked for the MQ2 Sensor but later it turned out that its dimensions weren't correct so I took the dimensions using the vernier"
+    },
+    {
+     "t": "p",
+     "html": "25. The Arduino has been successfuly uploded so i inserted it to the design"
+    },
+    {
+     "t": "p",
+     "html": "26. Mounted the Arduino to the Base of the enclosure and make sure that there is a gap of 2.5 mm between the Arduino and the base"
+    },
+    {
+     "t": "p",
+     "html": "26. Adjusted the position of the Arduino that it will help me to make a projection then grounded the arduino"
+    },
+    {
+     "t": "p",
+     "html": "27. Made a new sketch on the base and made a projection for the 4 holes of the Arduino then extruded cut of 3 mm for them"
+    },
+    {
+     "t": "p",
+     "html": "now we have the Arduino fixation holes"
+    },
+    {
+     "t": "p",
+     "html": "28. Projected the Power source and USB to make an opening for them on the side"
+    },
+    {
+     "t": "p",
+     "html": "29. Extrude cut for them"
+    },
+    {
+     "t": "p",
+     "html": "Now the Arduino is fully mounted"
+    },
+    {
+     "t": "p",
+     "html": "30. Insert Previously drawn bracket to the design"
+    },
+    {
+     "t": "p",
+     "html": "31. adjusted the bracket position then made joint between the bracket and the bod"
+    },
+    {
+     "t": "p",
+     "html": "31. Chose the component of the FACE, made a sketch on it, and projected for the bracket hole"
+    },
+    {
+     "t": "p",
+     "html": "32. Finish the sketch and extrude the cut for the bracket by 3 mm"
+    },
+    {
+     "t": "p",
+     "html": "31. Repeat the same steps of projection and cut for the side"
+    },
+    {
+     "t": "p",
+     "html": "Here is the Look of the final Box"
+    },
+    {
+     "t": "p",
+     "html": "Adding some Appearance To it"
+    },
+    {
+     "t": "p",
+     "html": "Here is the final Look of the Box"
+    },
+    {
+     "t": "p",
+     "html": "Here is the Look of the final Box"
+    },
+    {
+     "t": "p",
+     "html": "Adding some Appearance To it"
+    },
+    {
+     "t": "p",
+     "html": "F3d File"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cut"
+    },
+    {
+     "t": "p",
+     "html": "Tools &amp; Software"
+    },
+    {
+     "t": "p",
+     "html": "RDwork laser software"
+    },
+    {
+     "t": "p",
+     "html": "3 mm ply wood"
+    },
+    {
+     "t": "p",
+     "html": "Laser Machine"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "After designing the parts using Fusion 360, we export them as DXF files to import them to RDWorks Software so we can set the parameters and the laser machine can deal with them"
+    },
+    {
+     "t": "li",
+     "html": "first, we import the Top part"
+    },
+    {
+     "t": "li",
+     "html": "assign the cut parameters with a Balck color to be :"
+    },
+    {
+     "t": "p",
+     "html": "speed = 40mm/s"
+    },
+    {
+     "t": "p",
+     "html": "Power from 30 to 35"
+    },
+    {
+     "t": "p",
+     "html": "Then adjust the parameters for the speed cut"
+    },
+    {
+     "t": "p",
+     "html": "we assign the speed-cut parameters with a red color to be"
+    },
+    {
+     "t": "p",
+     "html": "speed = 315 mm/s"
+    },
+    {
+     "t": "p",
+     "html": "Power from 25 to 30"
+    },
+    {
+     "t": "p",
+     "html": "after that, we adjust the parameters for the engraving"
+    },
+    {
+     "t": "p",
+     "html": "we assign the engraving parameters with a green color to be"
+    },
+    {
+     "t": "p",
+     "html": "speed = 250 mm/s"
+    },
+    {
+     "t": "p",
+     "html": "Power to be 25"
+    },
+    {
+     "t": "p",
+     "html": "then I made a graph hatch to check the engraved area"
+    },
+    {
+     "t": "p",
+     "html": "The final step is to add the other parts"
+    },
+    {
+     "t": "li",
+     "html": "Import them one after one"
+    },
+    {
+     "t": "li",
+     "html": "Move Them to the left top corner (near the origin) to make sure the nozzle will start from the origin so we can save material and better utilize the sheet."
+    },
+    {
+     "t": "li",
+     "html": "Set their sides to the black color which refers to the cut parameters as desired"
+    },
+    {
+     "t": "li",
+     "html": "save the file in the format of rld"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication"
+    },
+    {
+     "t": "li",
+     "html": "Headed to the lab with the rld file"
+    },
+    {
+     "t": "li",
+     "html": "Check the parameters with the Specialist"
+    },
+    {
+     "t": "li",
+     "html": "Adjust the cut, scan, and speed cut parameters"
+    },
+    {
+     "t": "li",
+     "html": "Downloaded the file to the machine"
+    },
+    {
+     "t": "li",
+     "html": "Fixed the sheet and opened the blower"
+    },
+    {
+     "t": "li",
+     "html": "Adjusted the clearance of the nozzle."
+    },
+    {
+     "t": "li",
+     "html": "identify the origin point on the wood sheet."
+    },
+    {
+     "t": "li",
+     "html": "choose the file from the machine memory."
+    },
+    {
+     "t": "li",
+     "html": "frame to simulate the size of the cut on the sheet."
+    },
+    {
+     "t": "li",
+     "html": "Press enter to start the process."
+    },
+    {
+     "t": "p",
+     "html": "Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "This is the output of the cutting process"
+    },
+    {
+     "t": "p",
+     "html": "Video for the laser cut"
+    },
+    {
+     "t": "video",
+     "yt": "bjlucu-llfs"
+    },
+    {
+     "t": "p",
+     "html": "3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "Tools &amp; Software"
+    },
+    {
+     "t": "p",
+     "html": "Cura Software"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Prusa 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "CURA Software"
+    },
+    {
+     "t": "p",
+     "html": "we have the bracket previously drawn and designed"
+    },
+    {
+     "t": "li",
+     "html": "open the STL file using Cura software"
+    },
+    {
+     "t": "li",
+     "html": "choose the printer Prusa MK3 and the PLA"
+    },
+    {
+     "t": "li",
+     "html": "check the bracket orientation and size (both are good to go)"
+    },
+    {
+     "t": "li",
+     "html": "Choose a Brim as a Build Plate Adhesion"
+    },
+    {
+     "t": "li",
+     "html": "choose the Infill density to be 20"
+    },
+    {
+     "t": "li",
+     "html": "choose the layer height to be .3 (Extra fast)"
+    },
+    {
+     "t": "li",
+     "html": "choose the printing temperature to be 215"
+    },
+    {
+     "t": "li",
+     "html": "slice it to see it will take 16 minutes and 3 grams"
+    },
+    {
+     "t": "li",
+     "html": "save the G-Code to the Card"
+    },
+    {
+     "t": "li",
+     "html": "insert the card containing the code to the machine"
+    },
+    {
+     "t": "li",
+     "html": "select the file"
+    },
+    {
+     "t": "li",
+     "html": "start printing and wait for it"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/02.webp",
+     "w": 800,
+     "h": 733
+    },
+    {
+     "t": "p",
+     "html": "After 16 minutes, finally we have the brackets"
+    },
+    {
+     "t": "p",
+     "html": "STL File"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Circuit Components"
+    },
+    {
+     "t": "li",
+     "html": "Arduino Uno (Processing Unit)"
+    },
+    {
+     "t": "li",
+     "html": "MQ2 Sensor (Input)"
+    },
+    {
+     "t": "li",
+     "html": "5-volt Adaptor (Power source)"
+    },
+    {
+     "t": "li",
+     "html": "ON/OFF Switch (Input)"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer (Output)"
+    },
+    {
+     "t": "li",
+     "html": "LED (Output)"
+    },
+    {
+     "t": "li",
+     "html": "Push Button (Input)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/03.webp",
+     "w": 800,
+     "h": 664
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "The processor that receives the input, processes it, and gives the desirable output"
+    },
+    {
+     "t": "p",
+     "html": "MQ2 Sensor"
+    },
+    {
+     "t": "p",
+     "html": "as a sensing element for the alarm"
+    },
+    {
+     "t": "p",
+     "html": "(Input)"
+    },
+    {
+     "t": "p",
+     "html": "5 volt Adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Power source"
+    },
+    {
+     "t": "p",
+     "html": "Mini Board"
+    },
+    {
+     "t": "p",
+     "html": "to connect the electronic circuit without soldering"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "Start and Stop of the alarm"
+    },
+    {
+     "t": "p",
+     "html": "(Input)"
+    },
+    {
+     "t": "p",
+     "html": "Male Jumper"
+    },
+    {
+     "t": "p",
+     "html": "For Connection"
+    },
+    {
+     "t": "p",
+     "html": "Female Jumper"
+    },
+    {
+     "t": "p",
+     "html": "For Connection"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Alarm Sound"
+    },
+    {
+     "t": "p",
+     "html": "(Output)"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "as Indication Light"
+    },
+    {
+     "t": "p",
+     "html": "(Output)"
+    },
+    {
+     "t": "p",
+     "html": "Resistance"
+    },
+    {
+     "t": "p",
+     "html": "LED Metal Cover"
+    },
+    {
+     "t": "p",
+     "html": "to carry the LED light"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
+     "t": "p",
+     "html": "to reset the circuit and stop the alarm"
+    },
+    {
+     "t": "p",
+     "html": "(Input)"
+    },
+    {
+     "t": "p",
+     "html": "The Circuit"
+    },
+    {
+     "t": "p",
+     "html": "The main component of the circuit is the MQ2 Sensor (Input)."
+    },
+    {
+     "t": "p",
+     "html": "It has 4 terminal"
+    },
+    {
+     "t": "li",
+     "html": "VCC ( +ve 5 volt)"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "Digital output"
+    },
+    {
+     "t": "li",
+     "html": "analog output"
+    },
+    {
+     "t": "p",
+     "html": "in our circuit, we will be using the analog output terminal connecting it to the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Simulation using TinkerCad"
+    },
+    {
+     "t": "p",
+     "html": "Since there is no MQ2 sensor in Tinkercad, we will try to mock it using a PIR sensor which has 3 terminal"
+    },
+    {
+     "t": "li",
+     "html": "VCC ( +ve 5 volt)"
+    },
+    {
+     "t": "li",
+     "html": "Ground"
+    },
+    {
+     "t": "li",
+     "html": "output"
+    },
+    {
+     "t": "p",
+     "html": "so we will consider the output as the analog output of the MQ2 Sensor"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve 5 volt of the Arduino to the +ve rail of the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connect the Ground of the Arduino to the -ve rail of the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve and -ve of the sensor to the +ve and -ve of the board then connect the Signal Terminal to the A0 Terminal of the Arduino (Input signal)"
+    },
+    {
+     "t": "li",
+     "html": "The -ve of the Buzzer is connected to the -ve of the board and the +ve of the Buzzer is connected to PIN6 of the Arduino (Output signal)"
+    },
+    {
+     "t": "li",
+     "html": "Connect the -ve of the LED to the -ve of the board and the +ve of the LED to PIN11 of the Arduino (Output signal)"
+    },
+    {
+     "t": "li",
+     "html": "Connect the 1st terminal of the slide switch to the +ve of the board and the 2nd terminal of the slide switch to the -ve of the board then connect the 3rd terminal of the switch to the PIN 10 of the Arduino (Input signal)"
+    },
+    {
+     "t": "li",
+     "html": "Connect the 1st Terminal of the Push Button to the +ve of the Board and the other Terminal to PIN 9 of the Arduino (Input signal)"
+    },
+    {
+     "t": "p",
+     "html": "Circuit Wiring"
+    },
+    {
+     "t": "li",
+     "html": "Connected the +ve(5Volt) PIN of the Arduino to a row in the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connected the -ve(Ground) PIN of the Arduino to another row in the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connected the -ve of the buzzer to the -ve of the Board"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve (VCC) of the Sensor to the +ve of the board, - ve (Ground ) of the Sensor to the -ve of the board, and the analog input terminal to the A0 PIN of the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of the buzzer to PIN 6 of the Arduino (To be OUTPUT)"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of the LED to PIN 11 of the Arduino (To be OUTPUT) and the -ve of the LED with the current limiting resistance connected in series to it with the Ground of the Board."
+    },
+    {
+     "t": "li",
+     "html": "Connected the 1st Terminal of the Push Button to the -ve row of the Board and the other terminal to PIN 9 of the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Connected the 1st Terminal of the ON/OFF Switch to the -ve row of the Board and the other terminal to PIN 10 of the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "note"
+    },
+    {
+     "t": "p",
+     "html": "Both the switch and the button are connected to the Ground because we are using INPUT_PULLUP in the Code we write to adjust its functionality (This is how we have been taught through the diploma)"
+    },
+    {
+     "t": "p",
+     "html": "The Power source is a 9 Volt adaptor to power the Arduino through the power port (Black Socket) of the Arduino (Not the USB cable) since the circuit contains :"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "MQ2 sensor"
+    },
+    {
+     "t": "li",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "and the operating voltage for them is 5Volt"
+    },
+    {
+     "t": "p",
+     "html": "so I'll power them through the Arduino using the 5-volt output from it"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The code starts with defining the variables that we are going to use throughout the code"
+    },
+    {
+     "t": "p",
+     "html": "I defined the variables and assigned a value to each variable"
+    },
+    {
+     "t": "p",
+     "html": "After defining the variables, we have the void setup in which we"
+    },
+    {
+     "t": "li",
+     "html": "Start the serial monitor"
+    },
+    {
+     "t": "li",
+     "html": "Make the desired delay for the sensor to warm up"
+    },
+    {
+     "t": "li",
+     "html": "Print the message that states the sensor is warming up"
+    },
+    {
+     "t": "li",
+     "html": "Define the inputs and outputs attached to Arduino Pins"
+    },
+    {
+     "t": "li",
+     "html": "add the INPUT_PULLUP for the switch and the button since they have two terminals, one of them connected to the Ground and the other connected to Arduino PIN, and in this case, since it's connected to the Ground, we have To use INPUT_PULLUP with them to adjust it (I made it like this similar to the way we have been taught through the diploma)"
+    },
+    {
+     "t": "p",
+     "html": "After the void setup, the void loop takes a turn"
+    },
+    {
+     "t": "p",
+     "html": "in the void loop, we have a smoke_detector attached to pin A0 which is considered analog input, and to make it easy to deal with this signal, we define another variable called senso_read and assign its value to the analog value coming from the sensor in A0"
+    },
+    {
+     "t": "p",
+     "html": "then we print this value on the serial monitor"
+    },
+    {
+     "t": "p",
+     "html": "Here we're dealing with the condition of the circuit"
+    },
+    {
+     "t": "p",
+     "html": "This one states that if the on/off switch is OFF(0 State), it sends a HIGH signal to the Arduino, the alarm will be OFF"
+    },
+    {
+     "t": "p",
+     "html": "The other condition is when the switch is on(state of 1) and the sensor read is above the permissible limit we stated"
+    },
+    {
+     "t": "p",
+     "html": "we have 2 cases"
+    },
+    {
+     "t": "li",
+     "html": "If the push button is pressed, A LOW Signal is sent to Arduino, and the alarm will stop working."
+    },
+    {
+     "t": "li",
+     "html": "if the button is unpressed, A HIGH Signal is sent to Arduino and the alarm will give a beep sound and the red LED will light up"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Code"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "This is the Output came from the the laser machine and i will assemble it"
+    },
+    {
+     "t": "p",
+     "html": "first Step"
+    },
+    {
+     "t": "li",
+     "html": "Fixed the Arduino to the Base of the box using Screws and tightened them to prevent it from moving."
+    },
+    {
+     "t": "li",
+     "html": "Assembled the first side which contains the opening for Arduino to the base using the T-Slot"
+    },
+    {
+     "t": "p",
+     "html": "Second Step"
+    },
+    {
+     "t": "li",
+     "html": "Assembled the other side containing the on/off switch to the base using the T-Slot"
+    },
+    {
+     "t": "li",
+     "html": "Connected the +ve(5Volt) PIN of the Arduino to a row in the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connected the -ve(Ground) PIN of the Arduino to another row in the Breadboard"
+    },
+    {
+     "t": "li",
+     "html": "Connected the -ve of the buzzer to the -ve of the Board"
+    },
+    {
+     "t": "p",
+     "html": "Third Step"
+    },
+    {
+     "t": "li",
+     "html": "Fixed the Push button, the sensor, and the LED Metal cover to the Front Face"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve (VCC) of the Sensor to the +ve of the board, - ve (Ground ) of the Sensor to the -ve of the board, and the analog input terminal to the A0 PIN of the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of the buzzer to PIN 6 of the Arduino (To be OUTPUT)"
+    },
+    {
+     "t": "li",
+     "html": "Connect the +ve of the LED to PIN 11 of the Arduino (To be OUTPUT) and the -ve of the LED with the current limiting resistance connected in series to it with the Ground of the Board."
+    },
+    {
+     "t": "li",
+     "html": "Connected the 1st Terminal of the Push Button to the -ve row of the Board and the other terminal to PIN 9 of the Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Connected the 1st Terminal of the ON/OFF Switch to the -ve row of the Board and the other terminal to PIN 10 of the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "note"
+    },
+    {
+     "t": "p",
+     "html": "Both the switch and the button are connected to the Ground because we are using INPUT_PULLUP in the Code we write to adjust its functionality (This is how we have been taught through the diploma)"
+    },
+    {
+     "t": "p",
+     "html": "Finally"
+    },
+    {
+     "t": "li",
+     "html": "Assembled the front Face to the base using T-slot"
+    },
+    {
+     "t": "li",
+     "html": "Fixed the Brackets to the corners of the box"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/04.webp",
+     "w": 800,
+     "h": 591
+    },
+    {
+     "t": "p",
+     "html": "This is the Final look of the box after"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/05.webp",
+     "w": 765,
+     "h": 757
+    },
+    {
+     "t": "p",
+     "html": "Videos demonstrate the functionality of the project after integrating the electronic components inside the designed enclosure"
+    },
+    {
+     "t": "video",
+     "yt": "ZH3iWNQAKpc"
+    },
+    {
+     "t": "video",
+     "yt": "SnwD9li6AnE"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Reaching this point, this is an end to a chapter not the of the story"
+    },
+    {
+     "t": "p",
+     "html": "I would like to thank everyone who participated in this journey, especially Esraa Rageh, for her constant help and efforts in finding solutions."
+    },
+    {
+     "t": "p",
+     "html": "She assisted me by providing research sources for the project and examples from previous projects."
+    },
+    {
+     "t": "p",
+     "html": "Abd El Rahman for his assistance in solving the problems we encountered when using the 3D Printers"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I looked for 2 of my physical components on the Grabcad website importing them to the drawing and making the steps of projection till I reached the final point."
+    },
+    {
+     "t": "p",
+     "html": "After Cutting, I found out that the Dimensions are wrong and there was a misalignment in the holes."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-atef-al72ona-bgd-smoke-alarm/06.webp",
+     "w": 347,
+     "h": 225
+    },
+    {
+     "t": "p",
+     "html": "I tried to make the hole fit but I couldn't"
+    },
+    {
+     "t": "p",
+     "html": "so the instructor (ESRAA) suggested taking the dimensions using a vernier and re edit the sketch"
+    },
+    {
+     "t": "p",
+     "html": "so I have done this and it worked"
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Adding a Screen to display the calibration process of the sensor and also display the smoke density"
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    }
+   ]
+  }
+ ]
+}

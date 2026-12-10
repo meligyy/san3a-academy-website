@@ -1,0 +1,1233 @@
+{
+ "slug": "ebram-gadelrb-8-legged-walking-robot",
+ "name": "Ebram Gadelrb",
+ "project": "8-Legged Walking Robot",
+ "round": "Summer 2025",
+ "roundKey": 20252,
+ "theme": "Robotics & Vehicles",
+ "type": "Walking Robot",
+ "tech": "Mechanical Linkages",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/final-project/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/home"
+  },
+  {
+   "title": "Week 1 – Alabasta Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-1-alabasta-saga"
+  },
+  {
+   "title": "Week 2 – Sky Island Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-2-sky-island-saga"
+  },
+  {
+   "title": "Week 3 – Water 7 Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-3-water-7-saga"
+  },
+  {
+   "title": "Week 5 – Thriller Bark Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-5-thriller-bark-saga"
+  },
+  {
+   "title": "Week 6 – Summit War Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-6-summit-war-saga"
+  },
+  {
+   "title": "Week 7 – Fish-Man Island Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-7-fish-man-island-saga"
+  },
+  {
+   "title": "Week 8 – Dressrosa Saga",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/weeks/week-8-dressrosa-saga"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/final-project/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25s-ebram-gadelrb/final-project/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/ebram-gadelrb-8-legged-walking-robot/cover.jpg",
+  "w": 1000,
+  "h": 1000
+ },
+ "videos": [
+  {
+   "yt": "XDn6Cj4p-Z8"
+  }
+ ],
+ "words": 2717,
+ "thin": false,
+ "excerpt": "My project is an eight-legged walking robot inspired by the Theo Jansen mechanism, controlled through a mobile phone. Unlike traditional wheeled robots that struggle on rough terrain, this design…",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project is an eight-legged walking robot inspired by the Theo Jansen mechanism, controlled through a mobile phone. Unlike traditional wheeled robots that struggle on rough terrain, this design walks in a way that feels more natural and adaptable. What makes it even more exciting is that it won’t just move mechanically—it will have a sense of personality, showing expressions on a screen and reacting with sounds, making the interaction playful and engaging."
+    },
+    {
+     "t": "p",
+     "html": "I care about this project because legged motion has always fascinated me. It brings together engineering and art, creating something that feels alive—more like a creature than a machine. At the same time, I wanted to reimagine what a remote-controlled toy could look like. Instead of just another car with wheels, why not a robot that walks on eight legs? That complexity can spark curiosity, especially in children, by introducing them to more complex mechanisms early on. I believe exposure like this can broaden their imagination, fuel creativity, and inspire curiosity about how things work."
+    },
+    {
+     "t": "p",
+     "html": "The inspiration came from Theo Jansen’s Strandbeests, those mesmerizing kinetic sculptures that stride gracefully across beaches without using wheels. Adapting that concept into a playful, controllable robot feels like bringing together functionality, creativity, and imagination into one project."
+    },
+    {
+     "t": "video",
+     "yt": "XDn6Cj4p-Z8"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Software"
+    },
+    {
+     "t": "p",
+     "html": "Software Used: Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360 was the main tool for designing the robot. I used it to create the 3D models of the structure, simulate the Theo Jansen mechanism, and ensure that the moving parts had proper clearances. It also allowed me to assemble the full robot digitally before starting the physical build, saving time and avoiding design errors."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/01.webp",
+     "w": 800,
+     "h": 337
+    },
+    {
+     "t": "p",
+     "html": "Website"
+    },
+    {
+     "t": "p",
+     "html": "Website Used: Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "GrabCAD provided access to accurate CAD models of electronic components such as the Arduino Uno, ultrasonic sensor, and DC yellow motors. Importing these models into Fusion 360 helped me check proper fit, spacing, and integration of electronics with the mechanical frame, ensuring everything would align correctly in the final assembly."
+    },
+    {
+     "t": "p",
+     "html": "Source of Inspiration"
+    },
+    {
+     "t": "p",
+     "html": "YouTube Video"
+    },
+    {
+     "t": "p",
+     "html": "System Parts"
+    },
+    {
+     "t": "p",
+     "html": "1) Theo Jansen Mechanism"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 8 Theo Jansen Mechanism"
+    },
+    {
+     "t": "p",
+     "html": "The walking mechanism is composed of several link assemblies that combine to form the Theo Jansen leg system. Each part was modeled in Fusion 360 using precise link lengths to ensure a smooth and stable walking motion. Below are the links' names and dimensions:"
+    },
+    {
+     "t": "h",
+     "text": "Leg F (×2)"
+    },
+    {
+     "t": "h",
+     "text": "Leg C (×2)"
+    },
+    {
+     "t": "h",
+     "text": "Leg K (×1)"
+    },
+    {
+     "t": "h",
+     "text": "Leg J (×1)"
+    },
+    {
+     "t": "h",
+     "text": "Leg J Extensions (×2)"
+    },
+    {
+     "t": "h",
+     "text": "Triangle Body Leg (×1)"
+    },
+    {
+     "t": "h",
+     "text": "Triangle Leg Leg (×1)"
+    },
+    {
+     "t": "p",
+     "html": "After extruding each sketch to a thickness of 3 mm and completing the assembly, the following structure is obtained:"
+    },
+    {
+     "t": "p",
+     "html": "Theo Jansen Mechanism (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "2) Theo Jansen Spur Gear Package"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting and 3D Printing"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 8 Theo Jansen Spur Gear Package"
+    },
+    {
+     "t": "p",
+     "html": "Each gear was designed with a thickness of 6 mm. To achieve this using the laser cutting, the gear was cut twice at 3 mm each. An additional 3 mm extension was added, along with a 3D-printed spacer (2 mm) to ensure proper alignment and spacing."
+    },
+    {
+     "t": "h",
+     "text": "Spur Gear 14 Teeth (x16)"
+    },
+    {
+     "t": "p",
+     "html": "Module (m): 2.914 mm"
+    },
+    {
+     "t": "p",
+     "html": "Number of Teeth (z): 14"
+    },
+    {
+     "t": "p",
+     "html": "Tool Used: Add-In: “Spur Gear” Generator on Fusion"
+    },
+    {
+     "t": "h",
+     "text": "Spur Gear 14 Teeth Extension _ 3mm (x8)"
+    },
+    {
+     "t": "h",
+     "text": "Spur Gear 14 Teeth Spacer _ 2mm (x8)"
+    },
+    {
+     "t": "p",
+     "html": "After assembling these parts along with the Theo Jansen Mechanism, we obtain the following:"
+    },
+    {
+     "t": "p",
+     "html": "Theo Jansen Spur Gear Package (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "3) Main Gear + System Holder"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 4x2 Main Gears and 4 System Holders"
+    },
+    {
+     "t": "h",
+     "text": "Main Gear 9 Teeth (x8)"
+    },
+    {
+     "t": "p",
+     "html": "Module (m): 2.914 mm"
+    },
+    {
+     "t": "p",
+     "html": "Number of Teeth (z): 9"
+    },
+    {
+     "t": "p",
+     "html": "Tool Used: Add-In: “Spur Gear” Generator on Fusion"
+    },
+    {
+     "t": "h",
+     "text": "System Holder (x4)"
+    },
+    {
+     "t": "p",
+     "html": "Main Gear + System Holder (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "4) Main Base"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 1"
+    },
+    {
+     "t": "h",
+     "text": "Main Base"
+    },
+    {
+     "t": "p",
+     "html": "Main Base (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "5) Enclosure"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 1 Enclosure"
+    },
+    {
+     "t": "h",
+     "text": "Back Wall (x1)"
+    },
+    {
+     "t": "p",
+     "html": "Back Wall (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Side Wall (x2)"
+    },
+    {
+     "t": "p",
+     "html": "Side Wall (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Front Wall (Back Wall + A few add-ons)"
+    },
+    {
+     "t": "p",
+     "html": "Front Wall (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "6) Top"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 1"
+    },
+    {
+     "t": "h",
+     "text": "Main Dimensions"
+    },
+    {
+     "t": "h",
+     "text": "Openings for Bluetooth Module"
+    },
+    {
+     "t": "h",
+     "text": "Opening for Wiring"
+    },
+    {
+     "t": "p",
+     "html": "Top (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "7) Holders"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: Laser Cutting"
+    },
+    {
+     "t": "h",
+     "text": "Amount: 1"
+    },
+    {
+     "t": "h",
+     "text": "Motor Driver Holder (x1)Note: Use the projections of the Motor Driver to make openings for bolts and wires"
+    },
+    {
+     "t": "p",
+     "html": "Motor Driver Holder (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Breadboard Holder (x1)"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard Holder (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "8) Other Parts"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Method: 3D Printing"
+    },
+    {
+     "t": "h",
+     "text": "DC Motor Holder (x2)"
+    },
+    {
+     "t": "p",
+     "html": "DC Motor Holder (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Bluetooth Module Holder (x1)"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module Holder (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Coupler (x2)"
+    },
+    {
+     "t": "p",
+     "html": "Coupler (.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Main Holders Spacer (x4)"
+    },
+    {
+     "t": "p",
+     "html": "Main Holders Spacer(.F3D)"
+    },
+    {
+     "t": "h",
+     "text": "Ultrasonic Holder (x1)"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Holder (.F3D)"
+    },
+    {
+     "t": "p",
+     "html": "9) Other Materials"
+    },
+    {
+     "t": "p",
+     "html": "M3 Bolts and Nuts with different lengths"
+    },
+    {
+     "t": "p",
+     "html": "M3 Bolts and Nuts with different lengths\n(x4 Bolts + x8 Nuts)"
+    },
+    {
+     "t": "p",
+     "html": "6mm Metal Rod (x1)"
+    },
+    {
+     "t": "p",
+     "html": "606ZZ 6 x 17 x 6 mm Deep Groove Ball Bearing (x4)"
+    },
+    {
+     "t": "p",
+     "html": "Final Assembly"
+    },
+    {
+     "t": "p",
+     "html": "Machines Used"
+    },
+    {
+     "t": "h",
+     "text": "For 3D Printing"
+    },
+    {
+     "t": "li",
+     "html": "Software Used: Ultimaker Cura"
+    },
+    {
+     "t": "li",
+     "html": "Printer Model: Prusa i3 Mk3/Mk3s"
+    },
+    {
+     "t": "li",
+     "html": "Material Used: PLA filament"
+    },
+    {
+     "t": "p",
+     "html": "I sliced the model using Ultimaker Cura, then uploaded the G-code to a Prusa i3 Mk3/Mk3s for printing, using PLA filament as the material."
+    },
+    {
+     "t": "p",
+     "html": "Prusa i3 Mk3/Mk3s"
+    },
+    {
+     "t": "h",
+     "text": "For Laser Cutting"
+    },
+    {
+     "t": "li",
+     "html": "Software Used: RDWorks"
+    },
+    {
+     "t": "li",
+     "html": "Printer Model: El Malky ML149 CO₂ Laser Cutter"
+    },
+    {
+     "t": "li",
+     "html": "Material Used: 3mm Plywood"
+    },
+    {
+     "t": "p",
+     "html": "I used RDWorks for design, the El Malky ML149 CO₂ Laser Cutter for cutting, and 3mm plywood as the material—it’s sturdy, clean to cut, and perfect for detailed designs."
+    },
+    {
+     "t": "p",
+     "html": "El Malky ML149 CO₂ Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Fabrication Process"
+    },
+    {
+     "t": "p",
+     "html": "For Laser Cutting Preparation"
+    },
+    {
+     "t": "p",
+     "html": "After exporting the glasses frame sketch as DXF format, I imported the file into RDWorks. I set the appropriate parameters for each line and adjusted the cutting settings to 30.0 for speed and 50 for power. Finally, I exported the design as a .ai file and sent it to the El Malky ML149 CO₂ Laser Cutter for fabrication."
+    },
+    {
+     "t": "p",
+     "html": "Sheet 1 (.ai)"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 2 (.ai)"
+    },
+    {
+     "t": "p",
+     "html": "DXF Files"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Process and Result"
+    },
+    {
+     "t": "p",
+     "html": "To implement the laser cutting part of the assignment, we first downloaded the design file to the laser machine and selected it from the interface. Before starting the cut, we made sure to attach the stabilizer and carefully adjust the distance between the laser head and the board—a small detail that makes a big difference in the final result."
+    },
+    {
+     "t": "p",
+     "html": "Once everything was set up, we started the cutting process, and the machine followed the design precisely. After the piece was cut, I used brown spray paint to give it a more polished and finished look."
+    },
+    {
+     "t": "p",
+     "html": "3D Printing Fabrication Process"
+    },
+    {
+     "t": "p",
+     "html": "For 3D Printing Preparation"
+    },
+    {
+     "t": "p",
+     "html": "I exported the model as an STL file, then used Ultimaker Cura to prepare it for printing with the following settings:"
+    },
+    {
+     "t": "li",
+     "html": "Layer Height: 0.2 mm"
+    },
+    {
+     "t": "li",
+     "html": "Infill: 100% (Since the strength of the components was crucial)"
+    },
+    {
+     "t": "li",
+     "html": "Adhesion: Enabled"
+    },
+    {
+     "t": "li",
+     "html": "Support: Normal – Touching Buildplate"
+    },
+    {
+     "t": "li",
+     "html": "Estimated Weight: 55 g"
+    },
+    {
+     "t": "li",
+     "html": "Estimated Print Time: 6 hours and 16 minutes"
+    },
+    {
+     "t": "p",
+     "html": "I also adjusted the heat settings based on the lab instructor’s recommendations.\nOnce everything was ready, I exported the .gcode file and copied it to the printer’s SD card — and it was ready to go!"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/02.webp",
+     "w": 800,
+     "h": 399
+    },
+    {
+     "t": "p",
+     "html": "STL Files"
+    },
+    {
+     "t": "p",
+     "html": "gcode File"
+    },
+    {
+     "t": "p",
+     "html": "3D printing Process"
+    },
+    {
+     "t": "p",
+     "html": "To start the implementation, we first exported the G-code for our design and copied it to the 3D printer’s SD card. After inserting the card into the printer, we selected the correct file from the menu."
+    },
+    {
+     "t": "p",
+     "html": "Before hitting start, we made sure the printer bed was clean and clear of any debris. Once everything was set, we pressed Start, and the printer began working—building the design layer by layer based on the G-code instructions. In the end, we were able to see our digital model turned into a real, physical object."
+    },
+    {
+     "t": "p",
+     "html": "It was a simple but satisfying process, especially seeing the final result take shape in front of us."
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Components"
+    },
+    {
+     "t": "h",
+     "text": "Input Components"
+    },
+    {
+     "t": "h",
+     "text": "1) Ultrasonic Sensor (HC-SR04)"
+    },
+    {
+     "t": "li",
+     "html": "Function: Measures distance to obstacles by sending ultrasonic pulses and calculating the echo time."
+    },
+    {
+     "t": "li",
+     "html": "Role: Provides real-time feedback to avoid collisions."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/03.webp",
+     "w": 700,
+     "h": 447
+    },
+    {
+     "t": "h",
+     "text": "2) Bluetooth Module"
+    },
+    {
+     "t": "li",
+     "html": "Function: Wireless communication interface to receive commands from a smartphone or computer."
+    },
+    {
+     "t": "li",
+     "html": "Role: Allows the user to control or configure the robot remotely."
+    },
+    {
+     "t": "h",
+     "text": "Control Components (Brain of the System)"
+    },
+    {
+     "t": "h",
+     "text": "1) Arduino Uno (Microcontroller)"
+    },
+    {
+     "t": "p",
+     "html": "Function: Central controller that processes sensor input and executes decision-making logic (program code)."
+    },
+    {
+     "t": "p",
+     "html": "Role:"
+    },
+    {
+     "t": "li",
+     "html": "Reads sensor data (ultrasonic distance, Bluetooth commands)."
+    },
+    {
+     "t": "li",
+     "html": "Makes decisions (move forward, stop, step back, turn, play sound, etc.)."
+    },
+    {
+     "t": "li",
+     "html": "Sends control signals to the action components (motors, buzzer, LEDs)."
+    },
+    {
+     "t": "p",
+     "html": "Integration: Acts as the bridge between inputs and actions — it is the “brain” of the smart system."
+    },
+    {
+     "t": "h",
+     "text": "Action Components"
+    },
+    {
+     "t": "h",
+     "text": "1) Yellow DC Motors (x2)"
+    },
+    {
+     "t": "li",
+     "html": "Function: Provide motion to the robot."
+    },
+    {
+     "t": "li",
+     "html": "Role: Move forward, backward, or turn depending on control signals."
+    },
+    {
+     "t": "li",
+     "html": "Driven by: Motor driver."
+    },
+    {
+     "t": "h",
+     "text": "2) Motor Driver L298N"
+    },
+    {
+     "t": "li",
+     "html": "Function: Acts as a power interface between Arduino and DC motors."
+    },
+    {
+     "t": "li",
+     "html": "Role: Amplifies low-power Arduino control signals into high-current signals that drive motors."
+    },
+    {
+     "t": "h",
+     "text": "3) Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Function: Produces sound alerts or fun tones."
+    },
+    {
+     "t": "li",
+     "html": "Role: Indicates events (like obstacle detected, idle sound, or startup greeting)."
+    },
+    {
+     "t": "h",
+     "text": "4) LEDs"
+    },
+    {
+     "t": "li",
+     "html": "Function: Visual indicators for system states (e.g., ON/OFF status, obstacle detected, Bluetooth connected)."
+    },
+    {
+     "t": "li",
+     "html": "Integration: Arduino turns LEDs on/off or blinks them depending on conditions."
+    },
+    {
+     "t": "p",
+     "html": "Software Used"
+    },
+    {
+     "t": "h",
+     "text": "Fritzing"
+    },
+    {
+     "t": "li",
+     "html": "Function: Used to design and document the electronic circuit of the system."
+    },
+    {
+     "t": "li",
+     "html": "Description: Fritzing is an open-source software that allows you to create circuit diagrams, breadboard views, and PCB layouts in a visual and beginner-friendly way. In this project, Fritzing was used to represent the wiring of Arduino with sensors, motors, and other components for clear documentation and prototyping."
+    },
+    {
+     "t": "p",
+     "html": "Circuit"
+    },
+    {
+     "t": "h",
+     "text": "1. Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "I started with the Arduino Uno and a 9V battery. The battery powers both the Arduino and the motor driver: one connection goes directly to the motor driver for the motors, and another goes in parallel to the Arduino itself. (In Fritzing this parallel link isn’t shown, but in practice it’s just a simple split)."
+    },
+    {
+     "t": "h",
+     "text": "2. Motor Driver and Motors"
+    },
+    {
+     "t": "p",
+     "html": "The motor driver (L298N) controls the two DC motors. Since the Arduino cannot supply enough current on its own, the driver acts as an interface."
+    },
+    {
+     "t": "li",
+     "html": "The enable pins (ENA and ENB) are connected to Arduino PWM pins, so I can control speed."
+    },
+    {
+     "t": "li",
+     "html": "The input pins (IN1–IN4) are connected to Arduino digital pins, which control direction."
+    },
+    {
+     "t": "h",
+     "text": "3. LEDs"
+    },
+    {
+     "t": "p",
+     "html": "On a breadboard, I added four LEDs (green, yellow, red, and white). Each one has a 220Ω resistor to prevent damage. They were connected to pins A5, D4, D3, and D2 on the Arduino, with their grounds tied back to Arduino GND. These LEDs act as status indicators."
+    },
+    {
+     "t": "h",
+     "text": "4. Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "The buzzer is connected to pin D5. Because it’s on a PWM pin, I can program it to play different tones instead of just one flat beep, which makes the robot more interactive."
+    },
+    {
+     "t": "h",
+     "text": "5. Bluetooth Module"
+    },
+    {
+     "t": "p",
+     "html": "The Bluetooth module (HC-05) allows wireless communication."
+    },
+    {
+     "t": "li",
+     "html": "VCC → 5V, GND → GND."
+    },
+    {
+     "t": "li",
+     "html": "TX → Arduino RX, RX → Arduino TX."
+    },
+    {
+     "t": "p",
+     "html": "This lets me send commands from my phone app to the robot."
+    },
+    {
+     "t": "h",
+     "text": "5. Bluetooth Module"
+    },
+    {
+     "t": "p",
+     "html": "The ultrasonic sensor (HC-SR04) is used for obstacle detection."
+    },
+    {
+     "t": "li",
+     "html": "VCC → 5V, GND → GND."
+    },
+    {
+     "t": "li",
+     "html": "Trig → Arduino D12, Echo → Arduino D13."
+    },
+    {
+     "t": "p",
+     "html": "By sending and receiving sound pulses, the Arduino can calculate how far an object is."
+    },
+    {
+     "t": "h",
+     "text": "Lithium-Ion 18650 Battery Pack (with BMS)"
+    },
+    {
+     "t": "p",
+     "html": "The power source for the project is a rechargeable lithium-ion battery pack (18650 cells with a Battery Management System). This pack was chosen because it provides a higher capacity and longer runtime compared to a regular 9V battery. It can safely power both the Arduino Uno and the motor driver through a parallel connection."
+    },
+    {
+     "t": "p",
+     "html": "The integrated BMS ensures safety by protecting the cells from overcharging, over-discharging, and short circuits. This makes the system more reliable and reduces the risk of damage to components."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Mobile App Design &amp; Programming"
+    },
+    {
+     "t": "h",
+     "text": "Platform Used"
+    },
+    {
+     "t": "h",
+     "text": "MIT App Inventor"
+    },
+    {
+     "t": "h",
+     "text": "Description"
+    },
+    {
+     "t": "p",
+     "html": "MIT App Inventor is a free, web-based development platform created by the Massachusetts Institute of Technology. It allows users to build fully functional Android applications using a block-based visual programming language. Instead of writing traditional code, developers drag and drop logical blocks to define the app’s behavior. This makes it especially useful for rapid prototyping, educational projects, and IoT/robotics applications where mobile interaction is required."
+    },
+    {
+     "t": "h",
+     "text": "Purpose in This Project"
+    },
+    {
+     "t": "p",
+     "html": "In this project, I used MIT App Inventor to create a custom Bluetooth control app for the robot. While there are many generic Bluetooth controller apps available, most of them only send a single signal per button press. This is inefficient and unsuitable for our robot because we need continuous control—for example, the robot should keep moving forward as long as the forward button is pressed, not just after one click."
+    },
+    {
+     "t": "p",
+     "html": "MIT App Inventor allowed us to design an app where:"
+    },
+    {
+     "t": "li",
+     "html": "Continuous signals are sent to the Arduino via Bluetooth while a button is held down."
+    },
+    {
+     "t": "li",
+     "html": "Multiple dedicated buttons can be customized for movement (forward, backward, left, right) and other actions (stop, LEDs, buzzer)."
+    },
+    {
+     "t": "li",
+     "html": "The interface is simple and intuitive, tailored specifically to our hardware setup."
+    },
+    {
+     "t": "p",
+     "html": "By choosing MIT App Inventor, I ensured smooth, real-time control of the robot, something not possible with off-the-shelf Bluetooth terminal apps."
+    },
+    {
+     "t": "h",
+     "text": "App Design"
+    },
+    {
+     "t": "h",
+     "text": "Step 1 – Interface Design"
+    },
+    {
+     "t": "p",
+     "html": "Added control buttons, customized their color, text, and position for easy use."
+    },
+    {
+     "t": "h",
+     "text": "Step 2 – Connectivity"
+    },
+    {
+     "t": "p",
+     "html": "Integrated Bluetooth with a timer for continuous signals and a ListPicker to select devices."
+    },
+    {
+     "t": "h",
+     "text": "Step 3 – Final Result"
+    },
+    {
+     "t": "h",
+     "text": "App Programming"
+    },
+    {
+     "t": "h",
+     "text": "Block 1"
+    },
+    {
+     "t": "p",
+     "html": "Handles Bluetooth connection. When a device is selected from the ListPicker, the app attempts to connect. If successful, it sends the message “Connected”; otherwise, it sends “Failed”."
+    },
+    {
+     "t": "h",
+     "text": "Block 2"
+    },
+    {
+     "t": "p",
+     "html": "Initializes the timer settings (condition and interval) and defines the global variable CurrentCommand."
+    },
+    {
+     "t": "h",
+     "text": "Block 3 (Repeated for each Button)"
+    },
+    {
+     "t": "p",
+     "html": "Controls the Forward button. While pressed, it continuously sends “F”. When released, it sends “S” to stop the motors until another command is given."
+    },
+    {
+     "t": "h",
+     "text": "Block 4"
+    },
+    {
+     "t": "p",
+     "html": "This block is used to keep sending the signal while the button is pushed"
+    },
+    {
+     "t": "h",
+     "text": "Final Code Blocks"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Programming"
+    },
+    {
+     "t": "h",
+     "text": "Source of Inspiration"
+    },
+    {
+     "t": "p",
+     "html": "My source of inspiration is Wall-E. I love how Wall-E has such a cute and fun personality, even without speaking words. I try to give my robot a similar vibe—playful, expressive, and full of character—so it feels alive and enjoyable to interact with."
+    },
+    {
+     "t": "h",
+     "text": "Code Explaination"
+    },
+    {
+     "t": "li",
+     "html": "Global Variables &amp; Pin Definitions"
+    },
+    {
+     "t": "p",
+     "html": "This part sets up all the “parts” of your robot. It tells the Arduino which pins control the motors, the buzzer, and the ultrasonic sensor. It also sets an initial command ('S') so the robot knows to stay still when it first powers on."
+    },
+    {
+     "t": "h",
+     "text": "2. Setup Function"
+    },
+    {
+     "t": "p",
+     "html": "Think of this as your robot “waking up.” It sets all the pins as inputs or outputs, starts the Serial connection for Bluetooth, prints a starting message so you know it’s alive, and makes sure the motors are stopped at the very beginning (because that is a problem I faced where the Robot just takes off which could damage it)."
+    },
+    {
+     "t": "h",
+     "text": "3. Main Loop"
+    },
+    {
+     "t": "li",
+     "html": "Checks if a Bluetooth command has arrived."
+    },
+    {
+     "t": "li",
+     "html": "Measures the distance to anything in front using the ultrasonic sensor."
+    },
+    {
+     "t": "li",
+     "html": "If something is too close, it calls the obstacle handler."
+    },
+    {
+     "t": "li",
+     "html": "Otherwise, it looks at the command and decides what to do—move forward, backward, turn, curve, or even show emotions like happy, sad, or angry."
+    },
+    {
+     "t": "li",
+     "html": "If the command is unknown, it stops by default to be safe."
+    },
+    {
+     "t": "h",
+     "text": "4. Motor Control Functions"
+    },
+    {
+     "t": "p",
+     "html": "They tell the motors exactly how to move:"
+    },
+    {
+     "t": "li",
+     "html": "stopMotors() – freeze in place"
+    },
+    {
+     "t": "li",
+     "html": "forward() / backward() – move straight forward"
+    },
+    {
+     "t": "li",
+     "html": "right() / left() – rotate in place"
+    },
+    {
+     "t": "li",
+     "html": "forwardLeft() / forwardRight() – move in a curved path"
+    },
+    {
+     "t": "p",
+     "html": "Each function sets the motor directions and speed to match the movement."
+    },
+    {
+     "t": "h",
+     "text": "5. Ultrasonic Sensor Functions"
+    },
+    {
+     "t": "li",
+     "html": "getDistance() – measures how far an object is in front."
+    },
+    {
+     "t": "li",
+     "html": "handleObstacle() – stops the robot, plays a scanning sound, backs up a little, and keeps checking until it’s safe to move again."
+    },
+    {
+     "t": "h",
+     "text": "6. Emotion Functions"
+    },
+    {
+     "t": "p",
+     "html": "The functions happy(), sad(), angry() – stop the motors, pause briefly, and then play the corresponding sound to express an emotion."
+    },
+    {
+     "t": "h",
+     "text": "7. Sound Functions (AI-Generated)"
+    },
+    {
+     "t": "li",
+     "html": "soundPowerUp() – startup tune to let you know the robot is ready."
+    },
+    {
+     "t": "li",
+     "html": "soundObstacle() – scanning beep when something is too close."
+    },
+    {
+     "t": "li",
+     "html": "happySound(), sadSound(), angrySound() – unique sound patterns to match each emotion."
+    },
+    {
+     "t": "p",
+     "html": "The robot’s sounds were generated with AI help. The AI suggested tone sequences for emotions like happy, sad, and angry. I tested and tweaked them on the buzzer to avoid harsh tones and make them expressive."
+    },
+    {
+     "t": "p",
+     "html": "Lesson learned: AI gives creative ideas fast, but human adjustment is needed to make them sound good on real hardware. Now the robot has a playful, personality-driven “voice.”"
+    },
+    {
+     "t": "p",
+     "html": "Code (.ino)"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Integration Steps"
+    },
+    {
+     "t": "p",
+     "html": "Step 1 : Mounted and prepared the elctronics components to be tested"
+    },
+    {
+     "t": "p",
+     "html": "Step 2: Prepared the motor driver and the two motors and then tested them using a simple movement code"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Step 3: connected the Bluetooth module to test the response of the motors"
+    },
+    {
+     "t": "p",
+     "html": "Step 4: Mounted all electronic parts to do a full enclosure"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/05.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "Step 5: Fully assembled the Robot after testing all the electronic components"
+    },
+    {
+     "t": "h",
+     "text": "Demo"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Challenge 1 – Robot Movement Control"
+    },
+    {
+     "t": "p",
+     "html": "At first, it was difficult to achieve smooth, continuous control of the robot using standard Bluetooth apps, since they only sent single signals per click. This was solved by designing a custom mobile app in MIT App Inventor, which allowed continuous commands while a button is pressed."
+    },
+    {
+     "t": "h",
+     "text": "Challenge 2 – Shaft Rotation Friction"
+    },
+    {
+     "t": "p",
+     "html": "The main shaft connected to the motor faced high friction when in contact with the wooden frame, causing inefficient rotation. The issue was resolved by mounting bearings, which reduced friction and allowed smoother, more reliable movement."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ebram-gadelrb-8-legged-walking-robot/06.webp",
+     "w": 612,
+     "h": 530
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "li",
+     "html": "App Layout Upgrade – Improve the mobile app interface with clearer button icons (arrows, stop sign, etc.) and maybe add vibration feedback when a button is pressed for a more polished user experience."
+    },
+    {
+     "t": "li",
+     "html": "Battery Level Indicator – Add a simple voltage sensor to monitor the 9V battery and use the app or LEDs to alert when the power is low."
+    },
+    {
+     "t": "li",
+     "html": "Obstacle Distance Display – Instead of only reacting to obstacles, show the measured distance from the ultrasonic sensor on the app screen in real time."
+    },
+    {
+     "t": "li",
+     "html": "Speed Control – Add buttons in the app to adjust the robot’s movement speed (slow, medium, fast) for better handling."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Full 3D Model (.iges)"
+    },
+    {
+     "t": "p",
+     "html": "Circuit File (.fzz)"
+    },
+    {
+     "t": "p",
+     "html": "Code (.ino)"
+    },
+    {
+     "t": "h",
+     "text": "So... let’s get in touch already!✨"
+    },
+    {
+     "t": "p",
+     "html": "Instagram"
+    },
+    {
+     "t": "p",
+     "html": "Facebook"
+    },
+    {
+     "t": "p",
+     "html": "Linkedin"
+    }
+   ]
+  }
+ ]
+}

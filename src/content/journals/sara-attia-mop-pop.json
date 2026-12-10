@@ -1,0 +1,1311 @@
+{
+ "slug": "sara-attia-mop-pop",
+ "name": "Sara Attia",
+ "project": "Mop Pop",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Robotics & Vehicles",
+ "type": "Cleaning Robot",
+ "tech": "Motors & Pumps",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-saramohamed/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-saramohamed",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/home"
+  },
+  {
+   "title": "Week # 0 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-0-journal"
+  },
+  {
+   "title": "Week 1 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-1-journal"
+  },
+  {
+   "title": "Week 2 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-2-journal"
+  },
+  {
+   "title": "Week 3 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-3-journal"
+  },
+  {
+   "title": "Week 5 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-5-journal"
+  },
+  {
+   "title": "Week 6 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-6-journal"
+  },
+  {
+   "title": "Week 7 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-7-journal"
+  },
+  {
+   "title": "Week 8 – Journal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/week-8-journal"
+  },
+  {
+   "title": "Green Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/green-final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-saramohamed/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/sara-attia-mop-pop/cover.jpg",
+  "w": 1000,
+  "h": 750
+ },
+ "videos": [],
+ "words": 2588,
+ "thin": false,
+ "excerpt": "I was inspired by the idea of automating everyday household chores to save time and effort. Cleaning floors manually can be tedious, especially for busy individuals or those with mobility challenges.…",
+ "parts": [
+  {
+   "key": "intro",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "\" Mop Pop \""
+    }
+   ]
+  },
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "I was inspired by the idea of automating everyday household chores to save time and effort. Cleaning floors manually can be tedious, especially for busy individuals or those with mobility challenges. Seeing robotic vacuum cleaners like Roomba and industrial cleaning machines motivated me to create a simpler, more accessible version that integrates both sweeping and mopping functions."
+    },
+    {
+     "t": "p",
+     "html": "Mop Pop is designed to detect obstacles using an ultrasonic sensor, navigate efficiently, and operate a spinning mop to clean surfaces. The goal is to develop an affordable and functional robotic assistant that can help maintain cleanliness in homes and small spaces."
+    },
+    {
+     "t": "p",
+     "html": "Here are some similar projects for inspiration:"
+    },
+    {
+     "t": "li",
+     "html": "Robotic Vacuum Cleaners like Roomba, which navigate autonomously."
+    },
+    {
+     "t": "li",
+     "html": "DIY Arduino Cleaning Robots, which use simple electronics to automate floor cleaning."
+    },
+    {
+     "t": "li",
+     "html": "Industrial Floor Cleaning Machines, which use rotating mops for deep cleaning."
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "For designing Mop Pop, I used Fusion 360 to create the CAD model and ensure all components fit together before fabrication. my Inspiration in this design was the walk down robot."
+    },
+    {
+     "t": "p",
+     "html": "Step 1: Creating the Sketch"
+    },
+    {
+     "t": "p",
+     "html": "I started by opening a new sketch in Fusion 360 and saved the file as \"Final Project.\" I began by drawing a 25 cm diameter (250 mm) circle for the base. After sketching, I made sure that all parts were fully defined to avoid any unexpected changes in dimensions during modifications."
+    },
+    {
+     "t": "p",
+     "html": "Step 2: Designing Openings &amp; Slots"
+    },
+    {
+     "t": "li",
+     "html": "Base Layer: Added cutouts for wheels, the coaster wheel, and slots for the motor extension to hold the mop."
+    },
+    {
+     "t": "li",
+     "html": "Top Layer: Included holes and slots, along with a circle cutout for the power switch."
+    },
+    {
+     "t": "li",
+     "html": "Front Side: Created two holes for the ultrasonic sensor and a circular opening for battery recharging."
+    },
+    {
+     "t": "li",
+     "html": "Back Side: Added a rectangular opening to accommodate the motor extension."
+    },
+    {
+     "t": "li",
+     "html": "Left &amp; Right Sides: Designed T-slots for extra structural support."
+    },
+    {
+     "t": "p",
+     "html": "Step 3: Extrusion &amp; 3D Assembly"
+    },
+    {
+     "t": "li",
+     "html": "Each part was extruded to 3mm thickness to match the wooden sheet used for fabrication."
+    },
+    {
+     "t": "li",
+     "html": "I uploaded electronic components (Arduino, motor driver, gearbox, wheels, etc.) into Fusion 360 to check their mounting positions and ensure proper alignment."
+    },
+    {
+     "t": "li",
+     "html": "Screw and nut placements were projected for accurate hole positioning."
+    },
+    {
+     "t": "li",
+     "html": "Changed the appearance to wood to visualize the final structure."
+    },
+    {
+     "t": "li",
+     "html": "Assembled all components in Fusion 360 to preview the final design."
+    },
+    {
+     "t": "p",
+     "html": "By completing these steps and ensuring all sketches were fully defined, I guaranteed that Mop Pop's design was precise, functional, and ready for fabrication."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "h",
+     "text": "Fabrication Steps for Mop Pop’s Wooden Frame"
+    },
+    {
+     "t": "li",
+     "html": "Preparing the Design File:\nI saved my design as a DXF file and transferred it to a flash drive.Then, I uploaded it onto the FAB Lab’s PC for processing."
+    },
+    {
+     "t": "li",
+     "html": "I saved my design as a DXF file and transferred it to a flash drive."
+    },
+    {
+     "t": "li",
+     "html": "Then, I uploaded it onto the FAB Lab’s PC for processing."
+    },
+    {
+     "t": "li",
+     "html": "Setting Up in RD Works:\nI opened the DXF file in RD Works to adjust the design.To minimize material waste, I carefully arranged the parts.I set the laser cutting power to 45 and speed to 40, optimized for my wooden sheet."
+    },
+    {
+     "t": "li",
+     "html": "I opened the DXF file in RD Works to adjust the design."
+    },
+    {
+     "t": "li",
+     "html": "To minimize material waste, I carefully arranged the parts."
+    },
+    {
+     "t": "li",
+     "html": "I set the laser cutting power to 45 and speed to 40, optimized for my wooden sheet."
+    },
+    {
+     "t": "li",
+     "html": "Laser Cutting Process:\nI sent the final design to the laser cutter by clicking Download in RD Works.I turned on the laser cutter and its vacuum system.I placed my wooden sheet on the laser bed and secured it with clips.Using the Frame function, I checked the placement of the design.I ensured the laser focus was correctly adjusted."
+    },
+    {
+     "t": "li",
+     "html": "I sent the final design to the laser cutter by clicking Download in RD Works."
+    },
+    {
+     "t": "li",
+     "html": "I turned on the laser cutter and its vacuum system."
+    },
+    {
+     "t": "li",
+     "html": "I placed my wooden sheet on the laser bed and secured it with clips."
+    },
+    {
+     "t": "li",
+     "html": "Using the Frame function, I checked the placement of the design."
+    },
+    {
+     "t": "li",
+     "html": "I ensured the laser focus was correctly adjusted."
+    },
+    {
+     "t": "li",
+     "html": "Executing the Cut:\nI closed the laser cutter door for safety.Pressed Start, and the cutting process began.The entire cutting process took approximately 2 minutes."
+    },
+    {
+     "t": "li",
+     "html": "I closed the laser cutter door for safety."
+    },
+    {
+     "t": "li",
+     "html": "Pressed Start, and the cutting process began."
+    },
+    {
+     "t": "li",
+     "html": "The entire cutting process took approximately 2 minutes."
+    },
+    {
+     "t": "p",
+     "html": "This method ensured precision and minimized material waste, making the fabrication process efficient."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1eXpLzeQkLTHH7OF4t6c-IH-Jge3umzoW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video 1</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1GzpsS6myjShPEd6jQ2rNnP9h162pQtk6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video 2</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1mbSdObFpG2S60maeQslKEHn5FAmwEj1Z/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video 3</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1xx1Bw7uQckdxAyX60JbdQNjUloaqKEFS/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video 4</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-attia-mop-pop/01.webp",
+     "w": 474,
+     "h": 307
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-attia-mop-pop/02.webp",
+     "w": 474,
+     "h": 165
+    },
+    {
+     "t": "p",
+     "html": "SIDES"
+    },
+    {
+     "t": "p",
+     "html": "BASE"
+    },
+    {
+     "t": "p",
+     "html": "TOP"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The Mop Pop robot is a smart cleaning system that integrates multiple electronic components to enable autonomous movement, obstacle detection, and floor mopping. Below is a breakdown of its circuit design, input and action components, and integration."
+    },
+    {
+     "t": "h",
+     "text": "1. Software & Tools Used"
+    },
+    {
+     "t": "li",
+     "html": "Software: Arduino IDE (for coding), Fusion 360 (for 3D design), Fritzing (for simulation)"
+    },
+    {
+     "t": "li",
+     "html": "Hardware Components:Microcontroller: Arduino UnoMotor Driver: L298N Motors: Two gearbox motors for movement, one DC motor for moppingSensors: HC-SR04 ultrasonic sensorSwitch: Manual ON/OFF controlPower Source: Lithium battery (7.4V or 12V)"
+    },
+    {
+     "t": "li",
+     "html": "Microcontroller: Arduino Uno"
+    },
+    {
+     "t": "li",
+     "html": "Motor Driver: L298N"
+    },
+    {
+     "t": "li",
+     "html": "Motors: Two gearbox motors for movement, one DC motor for mopping"
+    },
+    {
+     "t": "li",
+     "html": "Sensors: HC-SR04 ultrasonic sensor"
+    },
+    {
+     "t": "li",
+     "html": "Switch: Manual ON/OFF control"
+    },
+    {
+     "t": "li",
+     "html": "Power Source: Lithium battery (7.4V or 12V)"
+    },
+    {
+     "t": "h",
+     "text": "2. Input & Action Components"
+    },
+    {
+     "t": "h",
+     "text": "Input Components (Sensors & Controls)"
+    },
+    {
+     "t": "p",
+     "html": "These components provide data or user input for the system to function."
+    },
+    {
+     "t": "p",
+     "html": "1.Ultrasonic Sensor (HC-SR04) → Obstacle Detection"
+    },
+    {
+     "t": "li",
+     "html": "Measures distance using ultrasonic waves."
+    },
+    {
+     "t": "li",
+     "html": "Helps the robot avoid obstacles and navigate."
+    },
+    {
+     "t": "li",
+     "html": "Connected to Arduino (Trigger &amp; Echo pins)."
+    },
+    {
+     "t": "p",
+     "html": "2. Switch (Manual ON/OFF Control) → Activates/Deactivates System"
+    },
+    {
+     "t": "li",
+     "html": "Turns the circuit on or off manually."
+    },
+    {
+     "t": "li",
+     "html": "Connected to the battery or Arduino power input."
+    },
+    {
+     "t": "h",
+     "text": "Action Components (Motors & Outputs)"
+    },
+    {
+     "t": "p",
+     "html": "These components perform the physical actions based on input data."
+    },
+    {
+     "t": "p",
+     "html": "1.Motor Driver (L298N) → Controls Movement Motors"
+    },
+    {
+     "t": "li",
+     "html": "Sends power to two gearbox motors based on Arduino signals."
+    },
+    {
+     "t": "li",
+     "html": "Allows forward, backward, left, and right movement."
+    },
+    {
+     "t": "li",
+     "html": "Connected to Arduino and battery."
+    },
+    {
+     "t": "p",
+     "html": "2.Gearbox Motors + Wheels → Robot Movement"
+    },
+    {
+     "t": "li",
+     "html": "Drive the wheels for autonomous navigation."
+    },
+    {
+     "t": "li",
+     "html": "Receive signals from the motor driver."
+    },
+    {
+     "t": "p",
+     "html": "3. Mop DC Motor → Spins the Mop"
+    },
+    {
+     "t": "li",
+     "html": "Cleans the floor while the robot moves."
+    },
+    {
+     "t": "li",
+     "html": "Controlled via motor driver or relay module."
+    },
+    {
+     "t": "p",
+     "html": "4. Battery (Lithium 7.4V or 12V) → Powers the System"
+    },
+    {
+     "t": "li",
+     "html": "Supplies energy to Arduino and motors."
+    },
+    {
+     "t": "h",
+     "text": "3. How the Components Integrate to Form a Smart System"
+    },
+    {
+     "t": "p",
+     "html": "1.Power ON:"
+    },
+    {
+     "t": "li",
+     "html": "User flips the switch ON, activating Arduino and motor driver."
+    },
+    {
+     "t": "p",
+     "html": "2. Obstacle Detection:"
+    },
+    {
+     "t": "li",
+     "html": "The ultrasonic sensor continuously measures distance."
+    },
+    {
+     "t": "li",
+     "html": "If no obstacle is detected → The robot moves forward."
+    },
+    {
+     "t": "li",
+     "html": "If an obstacle is detected → The robot stops, reverses, and turns."
+    },
+    {
+     "t": "p",
+     "html": "3.Mopping Action:"
+    },
+    {
+     "t": "li",
+     "html": "When the robot moves, the mop motor turns ON."
+    },
+    {
+     "t": "li",
+     "html": "If movement stops, the mop motor turns OFF."
+    },
+    {
+     "t": "p",
+     "html": "4.Continuous Navigation:"
+    },
+    {
+     "t": "li",
+     "html": "The process repeats, ensuring autonomous cleaning."
+    },
+    {
+     "t": "h",
+     "text": "4. Circuit Wiring Summary"
+    },
+    {
+     "t": "h",
+     "text": "Motor Driver (L298N) Connections"
+    },
+    {
+     "t": "p",
+     "html": "+12V"
+    },
+    {
+     "t": "p",
+     "html": "Lithium Battery Positive"
+    },
+    {
+     "t": "p",
+     "html": "GND"
+    },
+    {
+     "t": "p",
+     "html": "Arduino GND &amp; Battery Negative"
+    },
+    {
+     "t": "p",
+     "html": "5V"
+    },
+    {
+     "t": "p",
+     "html": "Arduino 5V (L298N’s onboard regulator supplies 5V)"
+    },
+    {
+     "t": "p",
+     "html": "ENA"
+    },
+    {
+     "t": "p",
+     "html": "Arduino PWM Pin 9 (Speed control for Left Motor)"
+    },
+    {
+     "t": "p",
+     "html": "ENB"
+    },
+    {
+     "t": "p",
+     "html": "Arduino PWM Pin 10 (Speed control for Right Motor)"
+    },
+    {
+     "t": "p",
+     "html": "IN1"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 5 (Left Motor Forward)"
+    },
+    {
+     "t": "p",
+     "html": "IN2"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 6 (Left Motor Backward)"
+    },
+    {
+     "t": "p",
+     "html": "IN3"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 3 (Right Motor Forward)"
+    },
+    {
+     "t": "p",
+     "html": "IN4"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 4 (Right Motor Backward)"
+    },
+    {
+     "t": "p",
+     "html": "OUT1"
+    },
+    {
+     "t": "p",
+     "html": "Left Motor Terminal 1"
+    },
+    {
+     "t": "p",
+     "html": "OUT2"
+    },
+    {
+     "t": "p",
+     "html": "Left Motor Terminal 2"
+    },
+    {
+     "t": "p",
+     "html": "OUT3"
+    },
+    {
+     "t": "p",
+     "html": "Right Motor Terminal 1"
+    },
+    {
+     "t": "p",
+     "html": "OUT4"
+    },
+    {
+     "t": "p",
+     "html": "Right Motor Terminal 2"
+    },
+    {
+     "t": "h",
+     "text": "DC Mop Motor Connection"
+    },
+    {
+     "t": "p",
+     "html": "Mop Motor"
+    },
+    {
+     "t": "p",
+     "html": "Connect to L298N OUT3 &amp; OUT4 OR directly to Arduino Pin 7 (with MOSFET or relay)"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 7"
+    },
+    {
+     "t": "p",
+     "html": "Controls mop motor (on/off)"
+    },
+    {
+     "t": "h",
+     "text": "Switch (ON/OFF)"
+    },
+    {
+     "t": "li",
+     "html": "Middle Pin → Arduino Pin 2 (Input)"
+    },
+    {
+     "t": "li",
+     "html": "One Side → GND"
+    },
+    {
+     "t": "li",
+     "html": "Other Side → 5V (if using INPUT_PULLUP in code)"
+    },
+    {
+     "t": "h",
+     "text": "Ultrasonic Sensor (HC-SR04)"
+    },
+    {
+     "t": "p",
+     "html": "VCC"
+    },
+    {
+     "t": "p",
+     "html": "Arduino 5V"
+    },
+    {
+     "t": "p",
+     "html": "GND"
+    },
+    {
+     "t": "p",
+     "html": "Arduino GND"
+    },
+    {
+     "t": "p",
+     "html": "Trig"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 9"
+    },
+    {
+     "t": "p",
+     "html": "Echo"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Pin 10"
+    },
+    {
+     "t": "h",
+     "text": "Power Connections"
+    },
+    {
+     "t": "li",
+     "html": "Connect the battery’s positive (+) to L298N’s +12V."
+    },
+    {
+     "t": "li",
+     "html": "Connect battery’s negative (-) to L298N’s GND."
+    },
+    {
+     "t": "li",
+     "html": "Connect L298N’s 5V output to Arduino’s 5V pin (if using onboard regulator) or VIN."
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-attia-mop-pop/03.webp",
+     "w": 316,
+     "h": 89
+    },
+    {
+     "t": "p",
+     "html": "Fritzing File"
+    },
+    {
+     "t": "p",
+     "html": "For Mop Pop, I used a 5V adapter to charge a lithium battery, which is designed to be charged at 5V and outputs 7.5V."
+    },
+    {
+     "t": "p",
+     "html": "Why I Chose This Power Source:"
+    },
+    {
+     "t": "li",
+     "html": "The 5V adapter ensures safe and efficient charging of the lithium battery."
+    },
+    {
+     "t": "li",
+     "html": "The 7.5V output from the battery provides sufficient power for the motors and other electronic components in my robot."
+    },
+    {
+     "t": "li",
+     "html": "Lithium batteries are lightweight, rechargeable, and provide a stable power supply, making them ideal for mobile robots."
+    },
+    {
+     "t": "p",
+     "html": "Components and Tools Used:"
+    },
+    {
+     "t": "li",
+     "html": "Power Source: 5V Adapter + Lithium Battery (5V input, 7.5V output)"
+    },
+    {
+     "t": "li",
+     "html": "Microcontroller: Arduino"
+    },
+    {
+     "t": "li",
+     "html": "Motor Driver: To regulate power for the motors"
+    },
+    {
+     "t": "li",
+     "html": "Motors: DC motors for movement and mop rotation"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic Sensor: For obstacle detection"
+    },
+    {
+     "t": "li",
+     "html": "Software: Arduino IDE for coding and RD Works for laser cutting"
+    },
+    {
+     "t": "p",
+     "html": "This setup ensures that Mop Pop operates efficiently while maintaining a balance between power consumption and performance."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "The project was programmed using Arduino IDE, with the code written in C++ to control the movement, obstacle detection, and mop activation. The main functions include motor control, ultrasonic sensor readings, and switch operation."
+    },
+    {
+     "t": "p",
+     "html": "The Code was taken from different open source websites for each component in order to customize the code for my project. also, I already test my components before using them to make sure that they are working properly using www.instructables.com and Arduino websites to code the components."
+    },
+    {
+     "t": "p",
+     "html": "1. Initial Setup"
+    },
+    {
+     "t": "p",
+     "html": "The first step was defining the pins for each component, including the motor driver, ultrasonic sensor, mop motor, and switch."
+    },
+    {
+     "t": "p",
+     "html": "#define SWITCH_PIN 2 // Main power switch"
+    },
+    {
+     "t": "p",
+     "html": "#define TRIG_PIN 9 // Ultrasonic sensor trigger"
+    },
+    {
+     "t": "p",
+     "html": "#define ECHO_PIN 10 // Ultrasonic sensor echo"
+    },
+    {
+     "t": "p",
+     "html": "#define LEFT_MOTOR_FORWARD 5"
+    },
+    {
+     "t": "p",
+     "html": "#define LEFT_MOTOR_BACKWARD 6"
+    },
+    {
+     "t": "p",
+     "html": "#define RIGHT_MOTOR_FORWARD 3"
+    },
+    {
+     "t": "p",
+     "html": "#define RIGHT_MOTOR_BACKWARD 4"
+    },
+    {
+     "t": "p",
+     "html": "#define MOP_MOTOR 7 // DC motor for mop"
+    },
+    {
+     "t": "p",
+     "html": "In the setup function, I initialized all the components as inputs or outputs:"
+    },
+    {
+     "t": "p",
+     "html": "void setup() {"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(SWITCH_PIN, INPUT_PULLUP); // Switch input"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(TRIG_PIN, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ECHO_PIN, INPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LEFT_MOTOR_FORWARD, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LEFT_MOTOR_BACKWARD, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(RIGHT_MOTOR_FORWARD, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(RIGHT_MOTOR_BACKWARD, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "pinMode(MOP_MOTOR, OUTPUT);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "2. Obstacle Detection Using Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "To avoid collisions, the ultrasonic sensor measures distance and helps the robot change direction when needed."
+    },
+    {
+     "t": "p",
+     "html": "long getDistance() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(TRIG_PIN, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(2);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(TRIG_PIN, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "delayMicroseconds(10);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(TRIG_PIN, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "long duration = pulseIn(ECHO_PIN, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "long distance = duration * 0.034 / 2; // Convert time to cm"
+    },
+    {
+     "t": "p",
+     "html": "return distance;"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "3. Motor Control Functions"
+    },
+    {
+     "t": "p",
+     "html": "To control movement, I created separate functions for moving forward, backward, and stopping."
+    },
+    {
+     "t": "p",
+     "html": "void moveForward() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_FORWARD, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void moveBackward() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_FORWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void stopMovement() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_FORWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "4. Mop Motor Control"
+    },
+    {
+     "t": "p",
+     "html": "The mop motor is activated when the robot is moving and stopped when the robot stops."
+    },
+    {
+     "t": "p",
+     "html": "void activateMop() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(MOP_MOTOR, HIGH);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "void stopMop() {"
+    },
+    {
+     "t": "p",
+     "html": "digitalWrite(MOP_MOTOR, LOW);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "5. Main Loop with Switch &amp; Obstacle Avoidance"
+    },
+    {
+     "t": "p",
+     "html": "The loop function checks if the switch is ON and moves the robot while avoiding obstacles."
+    },
+    {
+     "t": "p",
+     "html": "void loop() {"
+    },
+    {
+     "t": "p",
+     "html": "if (digitalRead(SWITCH_PIN) == HIGH) { // If switch is ON"
+    },
+    {
+     "t": "p",
+     "html": "long distance = getDistance();"
+    },
+    {
+     "t": "p",
+     "html": "if (distance &gt; 20) { // No obstacle detected"
+    },
+    {
+     "t": "p",
+     "html": "moveForward();"
+    },
+    {
+     "t": "p",
+     "html": "activateMop();"
+    },
+    {
+     "t": "p",
+     "html": "} else { // Obstacle detected"
+    },
+    {
+     "t": "p",
+     "html": "stopMovement();"
+    },
+    {
+     "t": "p",
+     "html": "stopMop();"
+    },
+    {
+     "t": "p",
+     "html": "moveBackward();"
+    },
+    {
+     "t": "p",
+     "html": "delay(500);"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "p",
+     "html": "} else { // If switch is OFF, stop everything"
+    },
+    {
+     "t": "p",
+     "html": "stopMovement();"
+    },
+    {
+     "t": "p",
+     "html": "stopMop();"
+    },
+    {
+     "t": "p",
+     "html": "}"
+    },
+    {
+     "t": "h",
+     "text": "How the Code Works"
+    },
+    {
+     "t": "li",
+     "html": "The switch turns the robot on or off."
+    },
+    {
+     "t": "li",
+     "html": "The ultrasonic sensor measures the distance in front of the robot."
+    },
+    {
+     "t": "li",
+     "html": "If the path is clear, the robot moves forward and activates the mop motor."
+    },
+    {
+     "t": "li",
+     "html": "If an obstacle is detected, the robot stops, reverses, and then tries again."
+    },
+    {
+     "t": "li",
+     "html": "When the switch is OFF, the robot completely stops, conserving battery power."
+    },
+    {
+     "t": "p",
+     "html": "Code file"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "To bring Mop Pop to life, I carefully connected and programmed each module to work together:"
+    },
+    {
+     "t": "li",
+     "html": "Power System:\nThe 5V adapter charges the lithium battery, which provides 7.5V to the system.The battery powers the Arduino, motor driver, and sensors."
+    },
+    {
+     "t": "li",
+     "html": "The 5V adapter charges the lithium battery, which provides 7.5V to the system."
+    },
+    {
+     "t": "li",
+     "html": "The battery powers the Arduino, motor driver, and sensors."
+    },
+    {
+     "t": "li",
+     "html": "Motor Control:\nTwo gearbox DC motors with wheels are connected to the motor driver, controlled by Arduino to move the robot forward, backward, and turn.A separate DC motor drives the mop mechanism, activated by Arduino when cleaning mode is on."
+    },
+    {
+     "t": "li",
+     "html": "Two gearbox DC motors with wheels are connected to the motor driver, controlled by Arduino to move the robot forward, backward, and turn."
+    },
+    {
+     "t": "li",
+     "html": "A separate DC motor drives the mop mechanism, activated by Arduino when cleaning mode is on."
+    },
+    {
+     "t": "li",
+     "html": "Obstacle Detection with Ultrasonic Sensor:\nThe ultrasonic sensor detects obstacles and sends signals to the Arduino.The Arduino processes the data and adjusts movement accordingly, preventing collisions."
+    },
+    {
+     "t": "li",
+     "html": "The ultrasonic sensor detects obstacles and sends signals to the Arduino."
+    },
+    {
+     "t": "li",
+     "html": "The Arduino processes the data and adjusts movement accordingly, preventing collisions."
+    },
+    {
+     "t": "li",
+     "html": "Arduino Programming:\nThe code was written in Arduino IDE to coordinate the movement, obstacle avoidance, and mop activation."
+    },
+    {
+     "t": "li",
+     "html": "The code was written in Arduino IDE to coordinate the movement, obstacle avoidance, and mop activation."
+    },
+    {
+     "t": "p",
+     "html": "Testing Results"
+    },
+    {
+     "t": "li",
+     "html": "Movement Test: The wheels and motors responded correctly to programmed commands, allowing Mop Pop to navigate smoothly."
+    },
+    {
+     "t": "li",
+     "html": "Obstacle Avoidance Test: The ultrasonic sensor successfully detected objects and redirected the robot."
+    },
+    {
+     "t": "li",
+     "html": "Mopping Function Test: The DC motor-powered mop rotated as expected, effectively cleaning the surface."
+    },
+    {
+     "t": "li",
+     "html": "Power Efficiency Test: The lithium battery provided sufficient power for continuous operation."
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes, I asked Ahmed and Farida for their feedback during the design process. Initially, I planned to flip the two front gearbox motors to support two mop disks while having two wheels at the back. However, Ahmed pointed out that this setup wouldn't allow the robot to move properly."
+    },
+    {
+     "t": "p",
+     "html": "Based on this feedback, I modified the design to include:"
+    },
+    {
+     "t": "li",
+     "html": "One mop disk instead of two."
+    },
+    {
+     "t": "li",
+     "html": "Two wheels for movement and one coaster wheel for balance."
+    },
+    {
+     "t": "li",
+     "html": "One DC motor to power the mop."
+    },
+    {
+     "t": "p",
+     "html": "This change improved stability and maneuverability, ensuring that Mop Pop could move and clean efficiently."
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "During the project, I faced a few challenges that required problem-solving and research."
+    },
+    {
+     "t": "p",
+     "html": "When I got stuck, I turned to Ahmed and Farida for feedback, especially when designing the wheel and mop placement. I also referred to online resources, Arduino forums, and tutorials to troubleshoot wiring and motor control issues."
+    },
+    {
+     "t": "p",
+     "html": "One major challenge was deciding on the best wheel configuration. Initially, I planned to flip the two gearbox motors to support two mop disks, but after testing and discussing with Ahmed, I realized this setup would prevent the robot from moving properly. This led me to redesign the structure with one mop, two wheels, and a coaster wheel for balance."
+    },
+    {
+     "t": "p",
+     "html": "Another issue was adjusting the laser-cut design. I had to ensure precise measurements to avoid material waste and rework. Learning how to properly set up RDWorks and the laser cutter settings (power 45, speed 40) helped me get clean and accurate cuts."
+    },
+    {
+     "t": "h",
+     "text": "Tips for Others Doing This Project"
+    },
+    {
+     "t": "li",
+     "html": "Test your motor and wheel placement early to avoid redesigning later."
+    },
+    {
+     "t": "li",
+     "html": "Double-check power requirements to ensure components receive the correct voltage."
+    },
+    {
+     "t": "li",
+     "html": "Research different navigation methods if you're adding sensors for movement."
+    },
+    {
+     "t": "li",
+     "html": "Be precise with laser cutting"
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-attia-mop-pop/04.webp",
+     "w": 410,
+     "h": 266
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would definitely use a 3D printer to create a ring-shaped enclosure between the two wooden sandwich layers. This would add height, protecting internal components and giving Mop Pop a more stable and polished design."
+    },
+    {
+     "t": "p",
+     "html": "Additionally, I would:"
+    },
+    {
+     "t": "li",
+     "html": "Add a Water Spray System: Integrating a servo motor to control a water spray nozzle, allowing Mop Pop to dispense water before mopping for better cleaning."
+    },
+    {
+     "t": "li",
+     "html": "Improve Navigation: Using line-following sensors or an IMU for smoother movement and obstacle detection."
+    },
+    {
+     "t": "li",
+     "html": "Optimize Power Efficiency: Upgrading to a higher-capacity lithium battery for longer runtime."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "Code file"
+    },
+    {
+     "t": "p",
+     "html": "Fritzing File"
+    },
+    {
+     "t": "p",
+     "html": "TOP"
+    },
+    {
+     "t": "p",
+     "html": "BASE"
+    },
+    {
+     "t": "p",
+     "html": "SIDES"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "h",
+     "text": "Get in touch at saraattia3@gmail.com"
+    }
+   ]
+  }
+ ]
+}

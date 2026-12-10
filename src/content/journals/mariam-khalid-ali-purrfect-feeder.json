@@ -1,0 +1,680 @@
+{
+ "slug": "mariam-khalid-ali-purrfect-feeder",
+ "name": "Mariam Khalid Ali",
+ "project": "Purrfect Feeder",
+ "round": "Winter 2025",
+ "roundKey": 20251,
+ "theme": "Pet Care",
+ "type": "Pet Care Device",
+ "tech": "Automation & Scheduling",
+ "kind": "journal",
+ "source": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/final-project-journal",
+ "site": "https://sites.google.com/san3atech.com/md25w-mariamkhalid",
+ "pages": [
+  {
+   "title": "Home",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/home"
+  },
+  {
+   "title": "Weeks",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks"
+  },
+  {
+   "title": "week 1",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-1"
+  },
+  {
+   "title": "week 2",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-2"
+  },
+  {
+   "title": "week 3",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-3"
+  },
+  {
+   "title": "week 5",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-5"
+  },
+  {
+   "title": "week 6",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-6"
+  },
+  {
+   "title": "week 7",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-7"
+  },
+  {
+   "title": "week 8",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/weeks/week-8"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/final-project-proposal"
+  },
+  {
+   "title": "Final Project Showcase",
+   "url": "https://sites.google.com/san3atech.com/md25w-mariamkhalid/final-project-showcase"
+  }
+ ],
+ "cover": {
+  "src": "/journals/mariam-khalid-ali-purrfect-feeder/cover.jpg",
+  "w": 886,
+  "h": 1280
+ },
+ "videos": [],
+ "words": 1248,
+ "thin": false,
+ "excerpt": "",
+ "parts": [
+  {
+   "key": "ideation",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "My project will be \"Smart Pet Feeder\":"
+    },
+    {
+     "t": "li",
+     "html": "Purpose:\nThe Smart Pet Feeder ensures pets are fed on time and in the right amounts, even when their owners are away. It prevents overfeeding, keeps pets healthy, and makes life easier for busy pet owners."
+    },
+    {
+     "t": "li",
+     "html": "Inspiration:\nPets never say no to food, which can lead to overeating if not managed. This project was inspired by the idea that pets deserve consistent care, even when life gets busy for their owners."
+    },
+    {
+     "t": "p",
+     "html": "Reference Video"
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "CAD Process on Fusion 360"
+    },
+    {
+     "t": "li",
+     "html": "Designing the Box Structure :"
+    },
+    {
+     "t": "li",
+     "html": "I started by designing the sides of the box."
+    },
+    {
+     "t": "li",
+     "html": "The dimensions of each side are 233.5 mm in height and 220 mm in width (excluding the X slots)."
+    },
+    {
+     "t": "li",
+     "html": "The X slots were designed with a thickness of 6 mm and included 3 mm cuttings for the slot."
+    },
+    {
+     "t": "li",
+     "html": "The tabs themselves have a height of 3 mm and a width of 85 mm, positioned at the top and bottom of the side panels."
+    },
+    {
+     "t": "p",
+     "html": "Upper X-Slot Side"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-khalid-ali-purrfect-feeder/01.webp",
+     "w": 800,
+     "h": 515
+    },
+    {
+     "t": "p",
+     "html": "Lower X-Slot Side"
+    },
+    {
+     "t": "p",
+     "html": "2. Creating the Base :"
+    },
+    {
+     "t": "li",
+     "html": "After designing the side panels, I designed the bottom base by projecting the tabs after joining them."
+    },
+    {
+     "t": "li",
+     "html": "The base dimensions are 240 mm x 240 mm."
+    },
+    {
+     "t": "p",
+     "html": "bottom base"
+    },
+    {
+     "t": "p",
+     "html": "bottom base with arduino mounted"
+    },
+    {
+     "t": "p",
+     "html": "3. Mounting Components"
+    },
+    {
+     "t": "li",
+     "html": "I mounted the Arduino board and projected openings for nuts and nails to secure it and the arduino ports as well."
+    },
+    {
+     "t": "li",
+     "html": "On the front side, I mounted the ultrasonic sensor and used an extrude cut to create its opening."
+    },
+    {
+     "t": "p",
+     "html": "4. Designing the Feeding Tube"
+    },
+    {
+     "t": "li",
+     "html": "I inserted a 3D tube into the model to guide the top cover's design."
+    },
+    {
+     "t": "p",
+     "html": "The tube was created as follows:"
+    },
+    {
+     "t": "li",
+     "html": "I started with two arcs: one with a radius of 170 mm and the other with a radius of 112 mm."
+    },
+    {
+     "t": "li",
+     "html": "I then extended the shape with a 70 mm straight line."
+    },
+    {
+     "t": "li",
+     "html": "On the perpendicular plane, I sketched two concentric circles with radii of 50 mm and 40 mm, then performed a sweep operation along the path created earlier."
+    },
+    {
+     "t": "p",
+     "html": "step 1"
+    },
+    {
+     "t": "p",
+     "html": "step 2"
+    },
+    {
+     "t": "p",
+     "html": "step 3 sweep"
+    },
+    {
+     "t": "p",
+     "html": "Front part with nails opening same for the top"
+    },
+    {
+     "t": "p",
+     "html": "5. Designing the Top Cover"
+    },
+    {
+     "t": "li",
+     "html": "After inserting the 3D tube, I projected the opening and tabs to create the top cover."
+    },
+    {
+     "t": "li",
+     "html": "I designed a simple circular cover that can be manually rotated to keep the food fresh by sealing the top lid."
+    },
+    {
+     "t": "p",
+     "html": "6. Designing the Front Cover"
+    },
+    {
+     "t": "li",
+     "html": "The front part includes a movable cover controlled by a servo motor, which will regulate the food dispensing mechanism."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Process"
+    },
+    {
+     "t": "p",
+     "html": "Rdworks : I sent the dxf files to Mahmoud our lab specialist and adjusted them on his laptop , as LaserCad and Rdworks softwares are not applicable with my laptop."
+    },
+    {
+     "t": "p",
+     "html": "Parameters"
+    },
+    {
+     "t": "p",
+     "html": "Cutting :"
+    },
+    {
+     "t": "p",
+     "html": "Speed: 13 , Power: 65"
+    },
+    {
+     "t": "p",
+     "html": "Speed Cut:"
+    },
+    {
+     "t": "p",
+     "html": "Speed: 200 , Power: 20"
+    },
+    {
+     "t": "p",
+     "html": "box_petFeeder .dxf files"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-khalid-ali-purrfect-feeder/02.webp",
+     "w": 471,
+     "h": 303
+    },
+    {
+     "t": "p",
+     "html": "Malky ML64 Machine For Fabrication"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing Process"
+    },
+    {
+     "t": "p",
+     "html": "The tube is supposed to be printed overnight ( not done yet ) , so i just prepared the files."
+    },
+    {
+     "t": "p",
+     "html": "3D Tube .stl files"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Electronics Components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno --&gt; Controller"
+    },
+    {
+     "t": "li",
+     "html": "The main microcontroller that processes inputs and controls outputs."
+    },
+    {
+     "t": "p",
+     "html": "9V Power Adapter --&gt; Power Supply"
+    },
+    {
+     "t": "li",
+     "html": "Provides power to the Arduino and connected components."
+    },
+    {
+     "t": "p",
+     "html": "Arduino R3"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-khalid-ali-purrfect-feeder/03.webp",
+     "w": 211,
+     "h": 225
+    },
+    {
+     "t": "p",
+     "html": "jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "330 ohm resistor"
+    },
+    {
+     "t": "p",
+     "html": "Input :"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module (HC-05) :"
+    },
+    {
+     "t": "li",
+     "html": "Receives commands from the mobile app to control modes (immediate feeding or pet detection)."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor:"
+    },
+    {
+     "t": "li",
+     "html": "Measures the distance to detect if the pet is near the feeder."
+    },
+    {
+     "t": "p",
+     "html": "hc-05 bt module"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "Action components :"
+    },
+    {
+     "t": "p",
+     "html": "Servo Motor :"
+    },
+    {
+     "t": "li",
+     "html": "Controls the food dispensing mechanism and gate movement."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "li",
+     "html": "Produces a beep sound to alert the pet when food is available."
+    },
+    {
+     "t": "p",
+     "html": "MicroServo metal gear"
+    },
+    {
+     "t": "p",
+     "html": "buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Connections"
+    },
+    {
+     "t": "p",
+     "html": "Action Components"
+    },
+    {
+     "t": "li",
+     "html": "buzzer : +ve --&gt; 5V arduino / -ve --&gt; GND"
+    },
+    {
+     "t": "li",
+     "html": "servo motor :"
+    },
+    {
+     "t": "p",
+     "html": "VCC --&gt; 5V rail"
+    },
+    {
+     "t": "p",
+     "html": "GND --&gt; GND"
+    },
+    {
+     "t": "p",
+     "html": "Signal --&gt; pin 9"
+    },
+    {
+     "t": "p",
+     "html": "Input Components"
+    },
+    {
+     "t": "li",
+     "html": "bluetooth module :"
+    },
+    {
+     "t": "p",
+     "html": "VCC --&gt; 5V rail"
+    },
+    {
+     "t": "p",
+     "html": "GND --&gt; GND"
+    },
+    {
+     "t": "p",
+     "html": "TX --&gt; pin 0 ( resistors added )"
+    },
+    {
+     "t": "p",
+     "html": "RX --&gt; pin 1"
+    },
+    {
+     "t": "p",
+     "html": "Input Components"
+    },
+    {
+     "t": "li",
+     "html": "Ultrasonic sensor"
+    },
+    {
+     "t": "p",
+     "html": "VCC --&gt; 5V rail"
+    },
+    {
+     "t": "p",
+     "html": "GND --&gt; GND"
+    },
+    {
+     "t": "p",
+     "html": "Trig --&gt; pin 6"
+    },
+    {
+     "t": "p",
+     "html": "Echo --&gt; pin 7 (resistors added same way as the bt module)"
+    },
+    {
+     "t": "p",
+     "html": "Actual Wiring"
+    },
+    {
+     "t": "p",
+     "html": "The project uses a 9V adapter as the primary power source. A voltage regulator is added to step down the voltage for the Bluetooth module and ultrasonic sensor, ensuring they operate safely at their required voltage levels."
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First iterations where made on week 8 code , updates where made to make it suitable for the project."
+    },
+    {
+     "t": "p",
+     "html": "Explanation for Code :"
+    },
+    {
+     "t": "li",
+     "html": "Library Inclusion &amp; Pin Definitions"
+    },
+    {
+     "t": "li",
+     "html": "The Servo library is included to control the servo motor."
+    },
+    {
+     "t": "li",
+     "html": "Pins are defined for the ultrasonic sensor (TRIG &amp; ECHO), buzzer, and servo motor."
+    },
+    {
+     "t": "li",
+     "html": "A mode variable is used to determine how the gate should operate."
+    },
+    {
+     "t": "li",
+     "html": "Setup Function"
+    },
+    {
+     "t": "li",
+     "html": "Trigger Pin (TRIG) as output --&gt; pin 6"
+    },
+    {
+     "t": "li",
+     "html": "Echo Pin (ECHO) as input --&gt; pin 7"
+    },
+    {
+     "t": "li",
+     "html": "Buzzer Pin as output pin --&gt; 8"
+    },
+    {
+     "t": "li",
+     "html": "The servo motor is initialized and set to 115° (closed position)."
+    },
+    {
+     "t": "li",
+     "html": "Main Loop"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Command Handling:"
+    },
+    {
+     "t": "p",
+     "html": "The system listens for commands from the Bluetooth module:"
+    },
+    {
+     "t": "li",
+     "html": "'1' → Mode 1: Opens the gate instantly."
+    },
+    {
+     "t": "li",
+     "html": "'2' → Mode 2: Waits for pet detection before opening the gate."
+    },
+    {
+     "t": "li",
+     "html": "A beep sound is played upon receiving a valid command."
+    },
+    {
+     "t": "p",
+     "html": "Mode 2: Pet Detection Logic:"
+    },
+    {
+     "t": "p",
+     "html": "The ultrasonic sensor continuously measures distance."
+    },
+    {
+     "t": "li",
+     "html": "If a pet is detected within 2 cm to 40 cm, the gate opens once and then closes."
+    },
+    {
+     "t": "li",
+     "html": "The gateOpened flag prevents multiple openings in Mode 2."
+    },
+    {
+     "t": "li",
+     "html": "The mode resets to 0 after the gate operation."
+    },
+    {
+     "t": "p",
+     "html": ".ino code file"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "First Stage : I worked on the electronics , after finishing the wiring and everything on the breadboard and made sure everything is well functioning."
+    },
+    {
+     "t": "p",
+     "html": "Second Stage : Assembling the model and mounting the components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-khalid-ali-purrfect-feeder/04.webp",
+     "w": 800,
+     "h": 584
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-khalid-ali-purrfect-feeder/05.webp",
+     "w": 800,
+     "h": 1111
+    },
+    {
+     "t": "p",
+     "html": "Power Supply: The 9V adapter provides power, and a voltage regulator ensures that the Bluetooth module and ultrasonic sensor get the correct voltage."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor : Used to detect the pet's presence. If the pet is within range, the sensor triggers the servo motor."
+    },
+    {
+     "t": "p",
+     "html": "Servo Motor: Controls the gate mechanism by opening when the pet is detected."
+    },
+    {
+     "t": "p",
+     "html": "Buzzer: Beeps once when the pet detection mode is activated, signaling the pet."
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth Module: Allows remote control via a mobile app or serial input."
+    },
+    {
+     "t": "p",
+     "html": "Demo Video"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Yes, I asked for feedback during the design phase of the 3D-printed tube. Mohanad and Yasen suggested making the tube steeper so that the food could slide down more easily, which improved the dispensing efficiency."
+    },
+    {
+     "t": "p",
+     "html": "Additionally, Rabab helped enhance the overall design by adding a cat image and text, making it look more visually appealing. Shokraan ya Ms. Rabab!"
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Challenges and Problem-Solving"
+    },
+    {
+     "t": "p",
+     "html": "Designing the 3D Tube:"
+    },
+    {
+     "t": "li",
+     "html": "Initially, I watched a YouTube video to understand how to design the 3D-printed tube. After adjusting the design to fit the box model, I was later informed that it couldn't be printed as intended. Mohanad then suggested using a ready-made tube instead and designing a bracket to hold it in place, which was a more practical solution."
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor Issues:"
+    },
+    {
+     "t": "li",
+     "html": "I encountered problems with the ultrasonic sensor readings, which were inconsistent. After some research, I found that adding a resistor or a voltage divider to the echo pin could stabilize the readings and improve accuracy."
+    },
+    {
+     "t": "p",
+     "html": "Lesson:"
+    },
+    {
+     "t": "li",
+     "html": "Before designing for 3D printing, confirm printability early on to avoid redesigning later."
+    },
+    {
+     "t": "li",
+     "html": "If an electronic component isn't working as expected, research voltage and wiring adjustments before assuming it's defective."
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "If I had more time, I would invest more effort in improving the design aesthetics to make it look nicer and more polished. Additionally, I would consider adding more features, such as a integrating weight sensors to track food levels automatically and letting the user control dispensing portions from the mobile phone."
+    },
+    {
+     "t": "h",
+     "text": "Final Project Design Files"
+    },
+    {
+     "t": "p",
+     "html": "box_design .f3z files"
+    },
+    {
+     "t": "h",
+     "text": "nothing else for now ;)"
+    }
+   ]
+  }
+ ]
+}
