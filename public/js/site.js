@@ -585,19 +585,22 @@
       header.addEventListener('focusin', function () { d.body.classList.remove('hdr-tucked'); });
     }
   }
-  // ---- program pages: In person / Online toggle (html[data-delivery]); ?mode=online opens the online view ----
-  var modeBtns = d.querySelectorAll('[data-mode-set]');
-  if (modeBtns.length) {
+  // ---- program pages: In person / Online toggle (html[data-delivery]). ?mode=online opens the online view (set in
+  // <head> before first paint); the toggle keeps the address in step, and Back / Forward bring the view with it ----
+  var modeInputs = d.querySelectorAll('input[data-mode-set]');
+  if (modeInputs.length) {
     var modeStatus = d.querySelector('[data-mode-status]');
+    var urlMode = function () { return /[?&]mode=online(&|$)/.test(location.search) ? 'online' : 'inperson'; };
     var setMode = function (m, user) {
       if (m === 'online') d.documentElement.setAttribute('data-delivery', 'online'); else d.documentElement.removeAttribute('data-delivery');
-      modeBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-mode-set') === m ? 'true' : 'false'); });
+      modeInputs.forEach(function (r) { r.checked = r.value === m; });
       if (!user) return;
       if (modeStatus) modeStatus.textContent = modeStatus.getAttribute(m === 'online' ? 'data-online' : 'data-inperson') || '';
       try { var u = new URL(location.href); if (m === 'online') u.searchParams.set('mode', 'online'); else u.searchParams.delete('mode'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
     };
-    modeBtns.forEach(function (b) { b.addEventListener('click', function () { setMode(b.getAttribute('data-mode-set'), true); }); });
-    setMode(d.documentElement.getAttribute('data-delivery') === 'online' ? 'online' : 'inperson', false);
+    modeInputs.forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setMode(r.value, true); }); });
+    window.addEventListener('popstate', function () { setMode(urlMode(), false); });
+    setMode(urlMode(), false);
   }
   var mobileApply = d.querySelector('[data-mobile-apply]');
   // the bar steps aside when its own section is on screen: #apply on program pages, #enquire on /partners/
@@ -1066,7 +1069,7 @@
   }
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-track]');
-    if (a) track(a.getAttribute('data-track'), { link_text: (a.textContent || '').trim().slice(0, 60) });
+    if (a) track(a.getAttribute('data-track'), { link_text: (((a.labels && a.labels[0]) || a).textContent || '').trim().slice(0, 60) });
   });
   var seen = {};
   window.addEventListener('message', function (e) {
@@ -1111,7 +1114,8 @@
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hf[k] = q.get(k); });
       window.Tally.openPopup(fid, {
         layout: 'modal', width: 680, overlay: true, hiddenFields: hf,
-        onClose: function () { try { a.focus({ preventScroll: true }); } catch (err) {} },
+        // focus goes back to the link, or to the menu button when the link was in the phone menu (closed by now)
+        onClose: function () { try { var back = a.getClientRects().length ? a : (a.closest('[data-drawer]') && d.querySelector('[data-drawer-toggle]')); if (back) back.focus({ preventScroll: true }); } catch (err) {} },
       });
     };
     a.addEventListener('click', function (e) {

@@ -986,15 +986,26 @@ html[lang="ar"] .pg-list figcaption { line-height: 1.6; }
 html:not([data-delivery="online"]) [data-mode="online"] { display: none !important; }
 html[data-delivery="online"] [data-mode="inperson"],
 html[data-delivery="online"] .apply-wrap > #apply-form { display: none !important; }
-.mode-toggle { display: inline-flex; flex-wrap: wrap; gap: 4px; margin: 22px 0 0; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.1); box-shadow: inset 0 0 0 1px rgba(255,255,255,.24); }
-.mode-toggle button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: .95rem; line-height: 1.2; cursor: pointer; transition: background .2s, color .2s; }
-.mode-toggle button svg { flex: none; width: 18px; height: 18px; }
-.mode-toggle button:hover { background: rgba(255,255,255,.12); }
-.mode-toggle button[aria-pressed="true"] { background: #fff; color: var(--night); }
-.mode-toggle button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+/* the toggle is two radios ("How you join"), right under the breadcrumb: nothing above it swaps, so it never moves */
+.mode-toggle { display: inline-flex; flex-wrap: wrap; gap: 4px; min-inline-size: 0; margin: 0 0 18px; padding: 4px; border: 0; border-radius: 999px; background: rgba(255,255,255,.1); box-shadow: inset 0 0 0 1px rgba(255,255,255,.24); }
+.mode-toggle .mt { position: relative; display: inline-flex; }
+/* each radio covers its own pill (the whole pill is the target); the face beside it shows focus and the choice */
+.mode-toggle .mt-input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.mode-toggle .mt-face { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; color: #fff; font-weight: 700; font-size: .95rem; line-height: 1.2; transition: background .2s, color .2s; }
+.mode-toggle .mt-face svg { flex: none; width: 18px; height: 18px; }
+.mode-toggle .mt:hover .mt-face { background: rgba(255,255,255,.12); }
+/* the chosen view comes from html[data-delivery] (set in <head>), so the pill is right from the first frame */
+html:not([data-delivery="online"]) .mode-toggle .mt-in .mt-face,
+html[data-delivery="online"] .mode-toggle .mt-on .mt-face { background: #fff; color: var(--night); }
+.mode-toggle .mt-input:focus-visible + .mt-face { outline: 3px solid #fff; outline-offset: 2px; }
 .mode-toggle .soon-pill { margin-inline-start: 2px; }
-.mode-toggle + .sr-only + .ph-cta { margin-top: 18px; }
-@media (prefers-reduced-motion: reduce) { .mode-toggle button { transition: none; } }
+.no-js .mode-toggle { display: none; } /* without JavaScript the page stays in person */
+@media (prefers-reduced-motion: reduce) { .mode-toggle .mt-face { transition: none; } }
+@media (forced-colors: active) {
+  .mode-toggle .mt-face { border: 1px solid transparent; }
+  html:not([data-delivery="online"]) .mode-toggle .mt-in .mt-face,
+  html[data-delivery="online"] .mode-toggle .mt-on .mt-face { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
+}
 .ol-points { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
 .ol-points li { display: flex; gap: 10px; align-items: flex-start; font-size: var(--fs-sm); line-height: 1.45; color: var(--ink-2); }
 .ol-points svg { flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--detail); }

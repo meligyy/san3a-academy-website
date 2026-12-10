@@ -156,27 +156,38 @@
       },
       {
         "q": "Will four sessions be enough?",
-        "a": "The goal of this bootcamp isn’t to make you an IoT expert in four sessions; it’s to give you a solid foundation and the confidence to keep building."
+        "a": "The goal of this bootcamp isn’t to make you an IoT expert in four sessions; it’s to give you a solid foundation and the confidence to keep building.",
+        "mode": "inperson"
       },
       {
         "q": "When and where does it happen?",
-        "a": "In person at Fab Lab Egypt in Maadi, Cairo: one 4-hour session a week, usually on Saturday evenings. Your advisor confirms the dates of the next round."
+        "a": "In person at Fab Lab Egypt in Maadi, Cairo: one 4-hour session a week, usually on Saturday evenings. Your advisor confirms the dates of the next round.",
+        "mode": "inperson"
+      },
+      {
+        "q": "When and where does it happen?",
+        "a": "Online. Its format, schedule, kit and fees are announced when it opens; tap “Get notified” on this page and we’ll tell you first.",
+        "mode": "online"
       },
       {
         "q": "Do I need to buy components?",
-        "a": "No. We lend you an IoT kit for the bootcamp — ESP32 board, sensors, relay, water pump and LCD — and you return it at the end."
+        "a": "No. We lend you an IoT kit for the bootcamp — ESP32 board, sensors, relay, water pump and LCD — and you return it at the end.",
+        "mode": "inperson"
       },
       {
         "q": "Will I work alone or in a team?",
-        "a": "You build each session’s system hands-on, and the final project is a team project that you build, test and present together."
+        "a": "You build each session’s system hands-on, and the final project is a team project that you build, test and present together.",
+        "mode": "inperson"
       },
       {
         "q": "Is it certified?",
-        "a": "Yes. Participants who complete the bootcamp and the final project receive a certificate of completion from San3a Academy."
+        "a": "Yes. Participants who complete the bootcamp and the final project receive a certificate of completion from San3a Academy.",
+        "mode": "inperson"
       },
       {
         "q": "Who teaches it?",
-        "a": "Experienced engineering and technology educators with hands-on expertise in IoT, embedded systems, electronics and physical computing."
+        "a": "Experienced engineering and technology educators with hands-on expertise in IoT, embedded systems, electronics and physical computing.",
+        "mode": "inperson"
       },
       {
         "q": "IoT Explorers or Physical AI?",
@@ -184,11 +195,18 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens."
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens.",
+        "mode": "inperson"
       },
       {
         "q": "How do I register and pay?",
-        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer.",
+        "mode": "inperson"
+      },
+      {
+        "q": "How do I register and pay?",
+        "a": "The online version isn’t open yet. Tap “Get notified” on this page and leave your details: we’ll tell you first when it opens, with its dates, fees and how to pay.",
+        "mode": "online"
       }
     ],
     "careers": {
@@ -357,27 +375,38 @@
       },
       {
         "q": "هل ٤ سيشنز كفاية؟",
-        "a": "هدف المعسكر مش إنه يخليك خبير IoT في ٤ سيشنز؛ هدفه يديك أساس قوي والثقة إنك تكمّل تبني بنفسك."
+        "a": "هدف المعسكر مش إنه يخليك خبير IoT في ٤ سيشنز؛ هدفه يديك أساس قوي والثقة إنك تكمّل تبني بنفسك.",
+        "mode": "inperson"
       },
       {
         "q": "المعسكر امتى وفين؟",
-        "a": "حضوري في فاب لاب إيچيبت بالمعادي، القاهرة: سيشن واحدة ٤ ساعات كل أسبوع، غالبًا يوم السبت بالليل. المستشار بيأكدلك مواعيد الدفعة الجاية."
+        "a": "حضوري في فاب لاب إيچيبت بالمعادي، القاهرة: سيشن واحدة ٤ ساعات كل أسبوع، غالبًا يوم السبت بالليل. المستشار بيأكدلك مواعيد الدفعة الجاية.",
+        "mode": "inperson"
+      },
+      {
+        "q": "المعسكر امتى وفين؟",
+        "a": "أونلاين. نظامه ومواعيده والكيت والرسوم بتتعلن أول ما يفتح؛ دوس «بلّغني أول ما يفتح» في الصفحة دي وهنبلّغك أول واحد.",
+        "mode": "online"
       },
       {
         "q": "لازم أشتري مكونات؟",
-        "a": "لأ. بنوفرلك كيت IoT تستخدمه طول المعسكر — بوردة ESP32 وحساسات وريليه ومضخة مية وشاشة LCD — وبترجّعه في الآخر."
+        "a": "لأ. بنوفرلك كيت IoT تستخدمه طول المعسكر — بوردة ESP32 وحساسات وريليه ومضخة مية وشاشة LCD — وبترجّعه في الآخر.",
+        "mode": "inperson"
       },
       {
         "q": "هشتغل لوحدي ولا في فريق؟",
-        "a": "بتبني نظام كل سيشن بإيدك، والمشروع النهائي مشروع جماعي بتبنوه وتختبروه وتعرضوه مع بعض."
+        "a": "بتبني نظام كل سيشن بإيدك، والمشروع النهائي مشروع جماعي بتبنوه وتختبروه وتعرضوه مع بعض.",
+        "mode": "inperson"
       },
       {
         "q": "المعسكر عليه شهادة؟",
-        "a": "أيوه. اللي بيخلّص المعسكر والمشروع النهائي بياخد شهادة إتمام من صنعة أكاديمي."
+        "a": "أيوه. اللي بيخلّص المعسكر والمشروع النهائي بياخد شهادة إتمام من صنعة أكاديمي.",
+        "mode": "inperson"
       },
       {
         "q": "مين اللي بيدرّس؟",
-        "a": "مدربين في الهندسة والتكنولوجيا عندهم خبرة عملية في إنترنت الأشياء والأنظمة المدمجة والإلكترونيات والحوسبة الفيزيائية."
+        "a": "مدربين في الهندسة والتكنولوجيا عندهم خبرة عملية في إنترنت الأشياء والأنظمة المدمجة والإلكترونيات والحوسبة الفيزيائية.",
+        "mode": "inperson"
       },
       {
         "q": "IoT Explorers ولا Physical AI؟",
@@ -385,11 +414,18 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح."
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح.",
+        "mode": "inperson"
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
-        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي.",
+        "mode": "inperson"
+      },
+      {
+        "q": "أسجّل وأدفع إزاي؟",
+        "a": "النسخة الأونلاين لسه مفتحتش. دوس «بلّغني أول ما يفتح» في الصفحة دي وسيب بياناتك، وهنبلّغك أول ما تفتح بمواعيدها ورسومها وطرق الدفع.",
+        "mode": "online"
       }
     ],
     "careers": {
@@ -427,7 +463,7 @@
     "en": {
       "statusLabel": "Online · coming soon",
       "formatLabel": "Online",
-      "location": "Online, from anywhere",
+      "location": "Online",
       "nextStart": "Opening soon",
       "lead": "An online version of IoT Explorers is on the way. Leave your details and we’ll tell you first when it opens, with its schedule and fees.",
       "requirements": [
@@ -441,7 +477,7 @@
     "ar": {
       "statusLabel": "أونلاين · قريبًا",
       "formatLabel": "أونلاين",
-      "location": "أونلاين، من أي مكان",
+      "location": "أونلاين",
       "nextStart": "بيفتح قريبًا",
       "lead": "نسخة أونلاين من IoT Explorers جاية في السكة. سيب بياناتك وهنبلّغك أول ما تفتح، بمواعيدها ورسومها.",
       "requirements": [

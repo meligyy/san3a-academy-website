@@ -1,15 +1,22 @@
 ---
 import { ldjson } from '../lib/seo.js';
-interface Props { items: { q: string; a: string }[]; schema?: boolean }
+// mode: on a program page with an In person / Online toggle, an item can belong to one view only
+// ('inperson' or 'online'); items without a mode show in both views
+interface Props { items: { q: string; a: string; mode?: 'inperson' | 'online' }[]; schema?: boolean }
 const { items = [], schema = true } = Astro.props;
-const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
+// the FAQPage data describes the page as it loads: the in-person view
+const ldItems = items.filter((i) => i.mode !== 'online');
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: ldItems.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };
+// the first question of each view starts open
+const firstIn = items.findIndex((i) => i.mode !== 'online');
+const firstOn = items.findIndex((i) => i.mode !== 'inperson');
 ---
 <div class="faq">
   {items.map((i, n) => (
-    <details open={n === 0}>
+    <details open={n === firstIn || n === firstOn} data-mode={i.mode}>
       <summary>{i.q}</summary>
       <div class="a" set:html={i.a} />
     </details>
   ))}
 </div>
-{schema && items.length > 0 && <script type="application/ld+json" set:html={ldjson(ld)} />}{/* answers may contain HTML: '<' escaped */}
+{schema && ldItems.length > 0 && <script type="application/ld+json" set:html={ldjson(ld)} />}{/* answers may contain HTML: '<' escaped */}

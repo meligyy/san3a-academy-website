@@ -30,8 +30,10 @@ interface Props {
   imageAlt?: string;       // alt text of `image` for link previews (default: the alt written for that photo)
   published?: string;      // article pages: YYYY-MM-DD (article:published_time)
   modified?: string;       // article pages: YYYY-MM-DD (article:modified_time)
+  delivery?: boolean;      // program pages with an In person / Online toggle: ?mode=online opens the online view
+  fontLatin?: boolean;     // Arabic pages with Latin words in the first screen: preload Alexandria's Latin subset too
 }
-const { lang, title, description, path, image, audience, noindex = false, type = 'website', schema, altPath, program, imageAlt, published, modified } = Astro.props;
+const { lang, title, description, path, image, audience, noindex = false, type = 'website', schema, altPath, program, imageAlt, published, modified, delivery = false, fontLatin = false } = Astro.props;
 const L = s(lang);
 // the virtual-learning waitlist form (Tally), opened as a popup by site.js; the link opens it in a new tab without JS
 const virtualForm = site.tally.virtual?.[lang] || site.tally.virtual?.en;
@@ -104,7 +106,7 @@ const liveConfig = {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
     <style is:inline set:html={fontCss(lang, path)} />
-    {fontPreloads(lang).map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
+    {fontPreloads(lang, { latin: fontLatin }).map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <meta name="description" content={desc} />
     <link rel="canonical" href={canonical} />
     {altPath !== null && <link rel="alternate" hreflang="en" href={enUrl} />}
@@ -136,6 +138,8 @@ const liveConfig = {
     <meta name="twitter:image" content={ogImage} />
     {og.alt && <meta name="twitter:image:alt" content={og.alt} />}
     <script is:inline>document.documentElement.classList.remove('no-js');</script>
+    {/* before anything paints, so the header, badges and summary never show the other view first */}
+    {delivery && <script is:inline>if (/[?&]mode=online(&|$)/.test(location.search)) document.documentElement.setAttribute('data-delivery', 'online');</script>}
     <script is:inline define:vars={{ liveConfig }}>window.SAN3A_LIVE = liveConfig;</script>
     <script type="application/ld+json" set:html={ldjson(graph)} />
     {site.ga4Id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`}></script>}
@@ -145,13 +149,13 @@ const liveConfig = {
   <body data-audience={audience} data-program={program}>
     <a class="skip-link" href="#main">{L.skip}</a>
     {/* announcement: virtual learning is coming (owner's news); "Get notified" opens the virtual-learning waitlist form as a popup */}
-    <div class="announce">
+    <aside class="announce" aria-label={lang === 'ar' ? 'إعلان' : 'Announcement'}>
       <div class="container announce-inner">
         <span class="announce-k">{lang === 'ar' ? 'قريبًا' : 'Coming soon'}</span>
         <span class="announce-t"><span class="announce-long">{L.announce_virtual}</span><span class="announce-short">{L.announce_short}</span></span>
         <a class="announce-a" href={virtualHref('announce')} target="_blank" rel="noopener" data-tally-popup={virtualForm} data-tally-lazy data-source="virtual_announce" data-track="virtual_notify">{L.announce_cta}<span class="sr-only">: {L.announce_virtual}</span> <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></a>
       </div>
-    </div>
+    </aside>
     <Header lang={lang} path={path} altPath={altPath} program={program} audience={audience} />
     <main id="main">
       <slot />

@@ -140,9 +140,11 @@ const heroSrc = heroOwn || p.image || '/images/photos/instructor-demo.jpg';
 const heroFocus = byLang(p.heroFocus) || p.imageFocus;
 // In person / Online (owner, 2026-12): a program with an `online` block gets a toggle in the hero. The online view
 // swaps the status, facts, call to action, requirements, fees and apply block (html[data-delivery="online"]).
-// While the online round isn't open (status 'soon'), its call to action is the online waitlist.
+// Only status 'soon' exists so far: every online call to action is the waitlist and the copy says it opens soon.
+// Opening the online round needs its own apply form and copy first, so any other status stops the build.
+if (p.online && (p.online.status || 'soon') !== 'soon') throw new Error(`${p.slug}: online.status "${p.online.status}" isn't supported yet (only "soon"); add the online apply form and open-state copy first`);
 const onl = p.online ? (p.online[lang] || p.online.en) : null;
-const onlSoon = !!onl && (p.online.status || 'soon') === 'soon';
+const onlSoon = !!onl;
 const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
 const onlHref = waitForm ? `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${p.slug}` : interestHref;
 const onlAttrs = waitForm ? { target: '_blank', rel: 'noopener', 'data-tally-popup': waitForm, 'data-source': `online_${p.slug}` } : {};
@@ -165,8 +167,12 @@ const onlHeroFacts = onl ? [
 // what each view shows: on a page without an online version, nothing is marked
 const IN = onl ? { 'data-mode': 'inperson' } : {};
 const ON = { 'data-mode': 'online' };
+// projects may belong to one view (mode); a page without an online version shows the in-person ones.
+// A project's number counts only the projects of its own view.
+const projs = (c.projects || []).filter((x) => onl || x.mode !== 'online');
+const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'online'; return projs.slice(0, i + 1).filter((x) => x.mode !== v).length; };
 ---
-<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} noindex={!isListed(p)} schema={courseSchema} program={p.slug}>
+<Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} noindex={!isListed(p)} schema={courseSchema} program={p.slug} delivery={!!onl} fontLatin={lang === 'ar'}>
   <section class="ph" data-audience={pathOf(p.audience)}>
     {/* heroImage: a hero photo of its own when the card photo doesn't suit the wide, half-dark hero */}
     <div class="ph-bg"><Img src={heroSrc} alt={(heroOwn ? c.heroImageAlt : c.imageAlt) || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={heroFocus ? `object-position:${heroFocus}` : undefined} /></div>
@@ -174,6 +180,19 @@ const ON = { 'data-mode': 'online' };
       <div class="ph-grid">
         <div>
           <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_programs, href: '/programs/' }, { label: c.title }]} />
+          {onl && (
+            <>
+              {/* one choice of two: radios. It sits above everything it swaps, so it never moves under the pointer.
+                  ?mode=online is applied in <head> before first paint (Base: delivery); site.js does the rest. */}
+              <fieldset class="mode-toggle">
+                <legend class="sr-only">{L.delivery_label}</legend>
+                <label class="mt mt-in"><input class="mt-input" type="radio" name="delivery" value="inperson" checked autocomplete="off" data-mode-set="inperson" data-track="delivery_toggle" /><span class="mt-face"><Icon name="pin" />{L.delivery_inperson}</span></label>
+                <label class="mt mt-on"><input class="mt-input" type="radio" name="delivery" value="online" autocomplete="off" data-mode-set="online" data-track="delivery_toggle" /><span class="mt-face"><Icon name="laptop" />{L.delivery_online}{onlSoon && <span class="soon-pill">{L.soon_pill}</span>}</span></label>
+              </fieldset>
+              <script is:inline>(function () { if (document.documentElement.getAttribute('data-delivery') !== 'online') return; var r = document.querySelector('.mode-toggle input[value="online"]'); if (r) r.checked = true; })();</script>
+              <p class="sr-only" aria-live="polite" data-mode-status data-online={L.delivery_showing_online} data-inperson={L.delivery_showing_inperson}></p>
+            </>
+          )}
           <div class="badges">
             {p.flagship && <span class="badge badge--flagship"><Icon name="award" />{L.flagship}</span>}
             <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
@@ -186,17 +205,6 @@ const ON = { 'data-mode': 'online' };
           {c.tagline && <p class="tagline">{c.tagline}</p>}
           {c.summary && <p class="summary" {...IN}>{c.summary}</p>}
           {onl?.lead && <p class="summary" {...ON}>{onl.lead}</p>}
-          {onl && (
-            <>
-              {/* ?mode=online opens the online view before the page paints (site.js does the rest) */}
-              <script is:inline>if (/[?&]mode=online(&|$)/.test(location.search)) document.documentElement.setAttribute('data-delivery', 'online');</script>
-              <div class="mode-toggle" role="group" aria-label={L.delivery_label}>
-                <button type="button" aria-pressed="true" data-mode-set="inperson" data-track="delivery_toggle"><Icon name="pin" />{L.delivery_inperson}</button>
-                <button type="button" aria-pressed="false" data-mode-set="online" data-track="delivery_toggle"><Icon name="laptop" />{L.delivery_online}{onlSoon && <span class="soon-pill">{L.soon_pill}</span>}</button>
-              </div>
-              <p class="sr-only" aria-live="polite" data-mode-status data-online={L.delivery_showing_online} data-inperson={L.delivery_showing_inperson}></p>
-            </>
-          )}
           <div class="ph-cta">
             <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} {...IN}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
             {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
@@ -219,7 +227,7 @@ const ON = { 'data-mode': 'online' };
               ))}
             </ul>
           )}
-          {hasFees && <a class="facts-more" href="#fees">{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
+          {hasFees && <a class="facts-more" href="#fees" {...IN}>{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
         </aside>
       </div>
     </div>
@@ -238,10 +246,12 @@ const ON = { 'data-mode': 'online' };
       <div>
         <span class="eyebrow"><span class="diamond"></span>{L.overview}</span>
         <h2 class="h-xl">{c.overviewTitle || L.what_youll_learn}</h2>
-        {c.overview && <div class="prose" set:html={c.overview} />}
+        {c.overview && <div class="prose" set:html={c.overview} {...(onl?.overview ? IN : {})} />}
+        {onl?.overview && <div class="prose" set:html={onl.overview} {...ON} />}
         {has(c.learn) && (
-          <ul class="learn-list mt-3">{c.learn.map((x) => <li>{x}</li>)}</ul>
+          <ul class="learn-list mt-3" {...(has(onl?.learn) ? IN : {})}>{c.learn.map((x) => <li>{x}</li>)}</ul>
         )}
+        {has(onl?.learn) && <ul class="learn-list mt-3" {...ON}>{onl.learn.map((x) => <li>{x}</li>)}</ul>}
       </div>
       <div>
         <div class="card card-pad details-card" {...IN}>
@@ -252,7 +262,7 @@ const ON = { 'data-mode': 'online' };
         </div>
         {onl && (
           <div class="card card-pad details-card ol-card" {...ON}>
-            <h3 class="h-sm">{L.online_how}</h3>
+            <h3 class="h-sm">{has(onl.points) ? L.online_how : L.online_card}</h3>
             {has(onl.points) ? (
               <ul class="ol-points">{onl.points.map((x) => <li><Icon name="check" />{x}</li>)}</ul>
             ) : onl.lead && <p class="muted">{onl.lead}</p>}
@@ -262,9 +272,15 @@ const ON = { 'data-mode': 'online' };
           </div>
         )}
         {has(c.skills) && (
-          <div class="card card-pad">
+          <div class="card card-pad" {...(has(onl?.skills) ? IN : {})}>
             <h3 class="h-sm">{L.skills}</h3>
             <div class="flex wrap gap-1 mt-2">{c.skills.map((k) => <span class="chip">{k}</span>)}</div>
+          </div>
+        )}
+        {has(onl?.skills) && (
+          <div class="card card-pad" {...ON}>
+            <h3 class="h-sm">{L.skills}</h3>
+            <div class="flex wrap gap-1 mt-2">{onl.skills.map((k) => <span class="chip">{k}</span>)}</div>
           </div>
         )}
         {has(c.outcomes) && !hasCareers && (
@@ -298,7 +314,7 @@ const ON = { 'data-mode': 'online' };
           <div class="ol-journey" {...ON}>
             {onl.journey.map((part, i) => (
               <div class="ol-part">
-                <p class="ol-part-h"><span class="num ltr">{idx(i + 1, lang, 2)}</span><span>{part.title}<small>{part.meta}</small></span></p>
+                <h3 class="ol-part-h"><span class="num ltr">{idx(i + 1, lang, 2)}</span><span>{part.title}<small>{part.meta}</small></span></h3>
                 <ol class="ol-steps">{part.items.map((x) => <li>{x}</li>)}</ol>
               </div>
             ))}
@@ -331,9 +347,9 @@ const ON = { 'data-mode': 'online' };
           <h2 class="h-xl">{c.projectsTitle || L.projects_title}</h2>
         </div></div>
         <div class="grid grid-3">
-          {c.projects.map((pr, i) => (
-            <div class="proj">
-              <span class="k">{lang === 'ar' ? 'مشروع' : 'PROJECT'} <span class="ltr">{idx(i + 1, lang, 2)}</span></span>
+          {projs.map((pr, i) => (
+            <div class="proj" data-mode={onl ? pr.mode : undefined}>
+              <span class="k">{lang === 'ar' ? 'مشروع' : 'PROJECT'} <span class="ltr">{idx(projNo(i), lang, 2)}</span></span>
               <h3>{pr.title}</h3>
               <p>{pr.body}</p>
             </div>
@@ -473,8 +489,10 @@ const ON = { 'data-mode': 'online' };
     <section id="fees" class="section">
       <div class="container">
         <div class="section-head"><div>
-          <span class="eyebrow"><span class="diamond"></span>{c.price ? L.fees_title : L.included_title}</span>
-          <h2 class="h-xl">{c.fees?.title || L.fees_title}</h2>
+          <span class="eyebrow" {...IN}><span class="diamond"></span>{c.price ? L.fees_title : L.included_title}</span>
+          <h2 class="h-xl" {...IN}>{c.fees?.title || L.fees_title}</h2>
+          {onl && <span class="eyebrow" {...ON}><span class="diamond"></span>{L.fees}</span>}
+          {onl && <h2 class="h-xl" {...ON}>{L.online_fees_title}</h2>}
         </div></div>
         {onl && (
           <div class="fees" {...ON}>
@@ -511,7 +529,7 @@ const ON = { 'data-mode': 'online' };
           <span class="eyebrow"><span class="diamond"></span>{L.faq}</span>
           <h2 class="h-xl">{L.faq_title}</h2>
         </div></div>
-        <Faq items={c.faq} />
+        <Faq items={onl ? c.faq : c.faq.filter((x) => x.mode !== 'online').map(({ mode, ...x }) => x)} />
       </div>
     </section>
   )}

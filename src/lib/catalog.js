@@ -71,6 +71,8 @@ export function searchIndex(p, lang, L, Lother) {
     Lother?.[`audience_${p.audience}`], Lother?.[`type_${p.type}`], Lother?.[`format_${p.format}`],
     SYN.audience[p.audience], SYN.format[p.format], p.funded ? SYN.cost.funded : '',
     p.type, p.slug.replace(/-/g, ' '),
+    // a program with an online version (its card says "Online soon") is found by "online" too
+    ...(p.online ? [SYN.format.online, L.online_soon, Lother?.online_soon, p.online[lang]?.formatLabel, p.online[lang]?.h1Desc, (lang === 'ar' ? p.online.en : p.online.ar)?.formatLabel] : []),
   ];
   const text = norm(parts.filter(Boolean).join(' '));
   TRANSLIT.forEach(([re, ar]) => { if (re.test(text)) parts.push(ar); });

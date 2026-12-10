@@ -98,7 +98,9 @@ export function fontCss(lang, path) {
   return out.join('\n');
 }
 
-/** Fonts the first screen needs, fetched in parallel with the CSS. */
-export function fontPreloads(lang) {
-  return (lang === 'ar' ? ['alexandria-arabic'] : ['montserrat-latin', 'source-sans-3-latin']).map((f) => url(`/fonts/${f}.woff2`));
+/** Fonts the first screen needs, fetched in parallel with the CSS. latin: an Arabic page whose first screen has
+ * Latin words (program names such as ESP32, IoT, TinyML) also needs Alexandria's Latin subset early, or the hero's
+ * lines can re-wrap when it arrives. */
+export function fontPreloads(lang, { latin = false } = {}) {
+  return (lang === 'ar' ? ['alexandria-arabic', ...(latin ? ['alexandria-latin'] : [])] : ['montserrat-latin', 'source-sans-3-latin']).map((f) => url(`/fonts/${f}.woff2`));
 }

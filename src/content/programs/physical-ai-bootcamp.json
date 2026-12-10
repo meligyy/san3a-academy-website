@@ -114,7 +114,13 @@
       },
       {
         "title": "Your autonomous edge device",
-        "body": "The capstone: a device that senses, decides with its on-board model and acts — offline."
+        "body": "The capstone: a device that senses, decides with its on-board model and acts — offline.",
+        "mode": "inperson"
+      },
+      {
+        "title": "Your own AI project",
+        "body": "The final project: from a real problem to a working demo, with your model running on your laptop or on the ESP32-S3 itself.",
+        "mode": "online"
       }
     ],
     "whoFor": [
@@ -166,23 +172,48 @@
     "faq": [
       {
         "q": "Do I need AI or programming experience?",
-        "a": "No prior machine-learning experience is needed. You should be comfortable using a computer and bring a laptop. If you’ve never worked with code or electronics before, our team may suggest starting with <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a>."
+        "a": "No prior machine-learning experience is needed. You should be comfortable using a computer and bring a laptop. If you’ve never worked with code or electronics before, our team may suggest starting with <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a>.",
+        "mode": "inperson"
+      },
+      {
+        "q": "Do I need AI or programming experience?",
+        "a": "No. Part A starts from the basics: your first circuit and your first program in San3a Bench, in your browser. You only need to be comfortable using a computer.",
+        "mode": "online"
       },
       {
         "q": "How long is it, and when are the sessions?",
-        "a": "Six 4-hour sessions — 24 in-person hours — on two evenings a week, so a round takes about three weeks. Sessions usually start at 6 PM; your advisor confirms the days of the next round."
+        "a": "Six 4-hour sessions — 24 in-person hours — on two evenings a week, so a round takes about three weeks. Sessions usually start at 6 PM; your advisor confirms the days of the next round.",
+        "mode": "inperson"
+      },
+      {
+        "q": "How long is it, and when are the sessions?",
+        "a": "17 live sessions of 2 hours each on Google Meet: 5 in Part A, in your browser, and 12 in Part B, with the ESP32-S3 kit. Days and times are announced when the online round opens.",
+        "mode": "online"
       },
       {
         "q": "Does the AI run in the cloud?",
-        "a": "You train your first models in Google Teachable Machine and connect their predictions to hardware. Then you deploy a model on the ESP32-S3 itself with TinyML, so your final device runs offline. Along the way you learn when cloud AI or edge AI makes more sense."
+        "a": "You train your first models in Google Teachable Machine and connect their predictions to hardware. Then you deploy a model on the ESP32-S3 itself with TinyML, so your final device runs offline. Along the way you learn when cloud AI or edge AI makes more sense.",
+        "mode": "inperson"
+      },
+      {
+        "q": "Does the AI run in the cloud?",
+        "a": "You train your first models in Google Teachable Machine and connect their predictions to the board. Then you run a TinyML model on the ESP32-S3 itself, so it works without the laptop. Your final project can run its model on your laptop or on the board.",
+        "mode": "online"
       },
       {
         "q": "Do I need to buy hardware?",
-        "a": "No. We lend you an ESP32-S3 kit with sensors and actuators for the bootcamp, and you return it at the end."
+        "a": "No. We lend you an ESP32-S3 kit with sensors and actuators for the bootcamp, and you return it at the end.",
+        "mode": "inperson"
+      },
+      {
+        "q": "Do I need to buy hardware?",
+        "a": "Not for Part A: it runs in San3a Bench, a circuit simulator in your browser. Part B uses an ESP32-S3 kit; how you get it is shared when you register.",
+        "mode": "online"
       },
       {
         "q": "Will I get a certificate?",
-        "a": "Yes. You receive a San3a Academy certificate confirming that you completed the Introduction to Physical AI course and its 24 in-person training hours."
+        "a": "Yes. You receive a San3a Academy certificate confirming that you completed the Introduction to Physical AI course and its 24 in-person training hours.",
+        "mode": "inperson"
       },
       {
         "q": "Physical AI or IoT Explorers?",
@@ -190,11 +221,23 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens."
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens.",
+        "mode": "inperson"
+      },
+      {
+        "q": "I don’t live in Cairo — can I join?",
+        "a": "Yes. The online version will run live on Google Meet, so you can join from home. How you get the ESP32-S3 kit for Part B is shared when you register.",
+        "mode": "online"
       },
       {
         "q": "How do I register and pay?",
-        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer."
+        "a": "Fill in the short form on this page. An advisor calls you within 24 hours, then sends you the round dates, fees and payment options on WhatsApp. You can pay by online payment link, InstaPay, Vodafone Cash or bank transfer.",
+        "mode": "inperson"
+      },
+      {
+        "q": "How do I register and pay?",
+        "a": "The online round isn’t open yet. Tap “Get notified” on this page and leave your details: we’ll tell you first when it opens, with its dates, fees and how to pay.",
+        "mode": "online"
       }
     ],
     "careers": {
@@ -322,7 +365,13 @@
       },
       {
         "title": "جهازك الذكي المستقل",
-        "body": "مشروع التخرج: جهاز بيحس، ويقرر بالنموذج اللي عليه، ويتصرف — أوفلاين."
+        "body": "مشروع التخرج: جهاز بيحس، ويقرر بالنموذج اللي عليه، ويتصرف — أوفلاين.",
+        "mode": "inperson"
+      },
+      {
+        "title": "مشروعك الذكي",
+        "body": "المشروع النهائي: من مشكلة حقيقية لديمو شغّال، والنموذج بتاعك بيشتغل على اللابتوب أو على ESP32-S3 نفسها.",
+        "mode": "online"
       }
     ],
     "whoFor": [
@@ -374,23 +423,48 @@
     "faq": [
       {
         "q": "محتاج خبرة في الذكاء الاصطناعي أو البرمجة؟",
-        "a": "مش محتاج أي خبرة سابقة في التعلم الآلي. المهم تكون متعود تستخدم الكمبيوتر وتجيب لابتوب. ولو عمرك ما اشتغلت على كود أو إلكترونيات، فريقنا ممكن يقترح عليك تبدأ بكورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a>."
+        "a": "مش محتاج أي خبرة سابقة في التعلم الآلي. المهم تكون متعود تستخدم الكمبيوتر وتجيب لابتوب. ولو عمرك ما اشتغلت على كود أو إلكترونيات، فريقنا ممكن يقترح عليك تبدأ بكورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a>.",
+        "mode": "inperson"
+      },
+      {
+        "q": "محتاج خبرة في الذكاء الاصطناعي أو البرمجة؟",
+        "a": "لأ. الجزء الأول بيبدأ من الأساسيات: أول دايرة وأول برنامج ليك على San3a Bench في المتصفح. كل اللي محتاجه إنك تكون متعود تستخدم الكمبيوتر.",
+        "mode": "online"
       },
       {
         "q": "المعسكر مدته قد إيه والسيشنز امتى؟",
-        "a": "٦ سيشنز كل واحدة ٤ ساعات — ٢٤ ساعة حضوري — يومين في الأسبوع بالليل، يعني الدفعة بتاخد حوالي ٣ أسابيع. السيشنز غالبًا بتبدأ الساعة ٦ م، والمستشار بيأكدلك أيام الدفعة الجاية."
+        "a": "٦ سيشنز كل واحدة ٤ ساعات — ٢٤ ساعة حضوري — يومين في الأسبوع بالليل، يعني الدفعة بتاخد حوالي ٣ أسابيع. السيشنز غالبًا بتبدأ الساعة ٦ م، والمستشار بيأكدلك أيام الدفعة الجاية.",
+        "mode": "inperson"
+      },
+      {
+        "q": "المعسكر مدته قد إيه والسيشنز امتى؟",
+        "a": "١٧ سيشن لايف على Google Meet، كل سيشن ساعتين: ٥ في الجزء الأول على المتصفح، و١٢ في الجزء التاني بكيت ESP32-S3. الأيام والمواعيد بتتعلن أول ما الدفعة الأونلاين تفتح.",
+        "mode": "online"
       },
       {
         "q": "الذكاء الاصطناعي بيشتغل على السحابة؟",
-        "a": "بتدرّب أول نماذجك على Google Teachable Machine وتربط توقعاتها بالهاردوير. وبعدها تنزّل نموذج على ESP32-S3 نفسها بتقنية TinyML، فجهازك النهائي بيشتغل أوفلاين. وفي السكة بتتعلم امتى الذكاء الاصطناعي على السحابة أنسب وامتى على الجهاز نفسه."
+        "a": "بتدرّب أول نماذجك على Google Teachable Machine وتربط توقعاتها بالهاردوير. وبعدها تنزّل نموذج على ESP32-S3 نفسها بتقنية TinyML، فجهازك النهائي بيشتغل أوفلاين. وفي السكة بتتعلم امتى الذكاء الاصطناعي على السحابة أنسب وامتى على الجهاز نفسه.",
+        "mode": "inperson"
+      },
+      {
+        "q": "الذكاء الاصطناعي بيشتغل على السحابة؟",
+        "a": "بتدرّب أول نماذجك على Google Teachable Machine وتربط توقعاتها بالبوردة. وبعدها بتشغّل نموذج TinyML على ESP32-S3 نفسها، فيشتغل من غير اللابتوب. ومشروعك النهائي ممكن يشغّل النموذج بتاعه على اللابتوب أو على البوردة.",
+        "mode": "online"
       },
       {
         "q": "لازم أشتري هاردوير؟",
-        "a": "لأ. بنوفرلك كيت ESP32-S3 بالحساسات والمشغّلات تستخدمه طول المعسكر، وبترجّعه في الآخر."
+        "a": "لأ. بنوفرلك كيت ESP32-S3 بالحساسات والمشغّلات تستخدمه طول المعسكر، وبترجّعه في الآخر.",
+        "mode": "inperson"
+      },
+      {
+        "q": "لازم أشتري هاردوير؟",
+        "a": "مش للجزء الأول: بيشتغل على San3a Bench، محاكي دوائر في المتصفح. الجزء التاني محتاج كيت ESP32-S3، وبنقولك إزاي تاخده لما تسجّل.",
+        "mode": "online"
       },
       {
         "q": "هاخد شهادة؟",
-        "a": "أيوه. بتاخد شهادة من صنعة أكاديمي بتأكد إنك خلّصت كورس مقدمة في الذكاء الاصطناعي التطبيقي (Introduction to Physical AI) و٢٤ ساعة تدريب حضوري."
+        "a": "أيوه. بتاخد شهادة من صنعة أكاديمي بتأكد إنك خلّصت كورس مقدمة في الذكاء الاصطناعي التطبيقي (Introduction to Physical AI) و٢٤ ساعة تدريب حضوري.",
+        "mode": "inperson"
       },
       {
         "q": "Physical AI ولا IoT Explorers؟",
@@ -398,11 +472,23 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح."
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح.",
+        "mode": "inperson"
+      },
+      {
+        "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
+        "a": "أيوه. النسخة الأونلاين هتبقى لايف على Google Meet، فتقدر تحضر من البيت. وبنقولك إزاي تاخد كيت ESP32-S3 للجزء التاني لما تسجّل.",
+        "mode": "online"
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
-        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي."
+        "a": "املأ الاستمارة القصيرة في الصفحة دي. مستشار من فريقنا هيكلمك خلال ٢٤ ساعة، وبعدها يبعتلك مواعيد الدفعة والرسوم وطرق الدفع على واتساب. تقدر تدفع بلينك دفع أونلاين أو InstaPay أو فودافون كاش أو تحويل بنكي.",
+        "mode": "inperson"
+      },
+      {
+        "q": "أسجّل وأدفع إزاي؟",
+        "a": "الدفعة الأونلاين لسه مفتحتش. دوس «بلّغني أول ما يفتح» في الصفحة دي وسيب بياناتك، وهنبلّغك أول ما تفتح بمواعيدها ورسومها وطرق الدفع.",
+        "mode": "online"
       }
     ],
     "careers": {
@@ -442,14 +528,14 @@
       "statusLabel": "Online · coming soon",
       "duration": "17 live sessions · 2 hours each",
       "formatLabel": "Online · live on Google Meet",
-      "location": "Online, from anywhere",
+      "location": "Online, from home",
       "nextStart": "Opening soon",
-      "lead": "The online version runs live on Google Meet. You start in San3a Bench, a circuit simulator in your browser, then build with your own ESP32-S3 kit and finish with an AI project of your own.",
+      "lead": "The online version will run live on Google Meet. You start in San3a Bench, a circuit simulator in your browser, then build with an ESP32-S3 kit at home and finish with an AI project of your own.",
       "points": [
         "Live 2-hour sessions for up to 12 learners, with two instructors",
         "Part A: 5 foundation sessions in San3a Bench, in your browser, with no kit needed yet",
-        "Part B: 12 sessions with your ESP32-S3 kit: sound, image and sensor AI, then TinyML on the board",
-        "Short videos before each session, and a recording if you miss one",
+        "Part B: 12 sessions with the ESP32-S3 kit: sound and image AI, sensor data, then TinyML models running on the board",
+        "Practice videos before every Part A session and some Part B sessions, and a recording if you miss one",
         "An individual final project, from a real problem to a working demo"
       ],
       "requirements": [
@@ -472,7 +558,7 @@
           ]
         },
         {
-          "title": "Part B · Physical AI with your kit",
+          "title": "Part B · Physical AI with the kit",
           "meta": "12 sessions · ESP32-S3",
           "items": [
             "From the simulator to a real board",
@@ -485,21 +571,42 @@
         }
       ],
       "syllabusTitle": "17 live sessions, from your browser to on-device AI",
-      "syllabusLead": "Part A runs in San3a Bench, in your browser. Part B adds your ESP32-S3 kit and AI models, and ends with your own project.",
-      "h1Desc": "Hands-on AI, TinyML & ESP32 course, live online"
+      "syllabusLead": "Part A runs in San3a Bench, in your browser. Part B adds the ESP32-S3 kit and AI models, and ends with your own project.",
+      "h1Desc": "Hands-on AI, TinyML & ESP32 course, live online",
+      "overview": "<p>Physical AI is artificial intelligence that senses the real world and acts in it. In the online version you learn it the way engineers build it: Sense → Think → Act. You start in San3a Bench, writing and running code for the ESP32-S3 in a circuit simulator in your browser, then move to the real board.</p><p>With the kit, you train sound and image models, turn sensor data into rules and then into a dataset of your own, and run a TinyML model on the ESP32-S3 itself. You finish with an individual project, from a real problem to a working demo.</p>",
+      "learn": [
+        "What Physical AI is: devices that sense, think and act",
+        "Write and run C++ for the ESP32-S3 in San3a Bench, first in the browser simulator, then on the real board",
+        "Read inputs and sensors and turn them into decisions in code",
+        "Train sound and image models, then control the board with your voice and with images",
+        "Turn sensor readings into rules, then collect a dataset of your own",
+        "Run your first TinyML model on the ESP32-S3 and build a fully autonomous system",
+        "Take a real problem to a working demo in an individual final project"
+      ],
+      "skills": [
+        "Physical AI",
+        "Machine learning",
+        "TinyML",
+        "Google Teachable Machine",
+        "TensorFlow Lite",
+        "ESP32-S3",
+        "Embedded C++",
+        "San3a Bench",
+        "Sensors & actuators"
+      ]
     },
     "ar": {
       "statusLabel": "أونلاين · قريبًا",
       "duration": "١٧ سيشن لايف · ساعتين للسيشن",
       "formatLabel": "أونلاين · لايف على Google Meet",
-      "location": "أونلاين، من أي مكان",
+      "location": "أونلاين، من البيت",
       "nextStart": "بيفتح قريبًا",
-      "lead": "النسخة الأونلاين لايف على Google Meet. بتبدأ على San3a Bench، محاكي دوائر بيشتغل في المتصفح، وبعدها بتبني بكيت ESP32-S3 بتاعك، وبتختم بمشروع ذكاء اصطناعي من فكرتك.",
+      "lead": "النسخة الأونلاين هتبقى لايف على Google Meet. بتبدأ على San3a Bench، محاكي دوائر بيشتغل في المتصفح، وبعدها بتبني بكيت ESP32-S3 في البيت، وبتختم بمشروع ذكاء اصطناعي من فكرتك.",
       "points": [
         "سيشنز لايف مدتها ساعتين، لحد ١٢ متعلم مع اتنين مدربين",
         "الجزء الأول: ٥ سيشنز أساسيات على San3a Bench في المتصفح، من غير ما تحتاج كيت",
-        "الجزء التاني: ١٢ سيشن بكيت ESP32-S3: ذكاء اصطناعي للصوت والصورة والحساسات، وبعدها TinyML على البوردة",
-        "فيديوهات قصيرة قبل كل سيشن، وتسجيل لو فاتك سيشن",
+        "الجزء التاني: ١٢ سيشن بكيت ESP32-S3: ذكاء اصطناعي للصوت والصورة، وبيانات الحساسات، وبعدها نماذج TinyML على البوردة",
+        "فيديوهات تتفرج عليها قبل كل سيشنز الجزء الأول وبعض سيشنز الجزء التاني، وتسجيل لو فاتك سيشن",
         "مشروع نهائي فردي، من مشكلة حقيقية لديمو شغّال"
       ],
       "requirements": [
@@ -522,21 +629,42 @@
           ]
         },
         {
-          "title": "الجزء التاني · Physical AI بالكيت بتاعك",
+          "title": "الجزء التاني · Physical AI بالكيت",
           "meta": "١٢ سيشن · ESP32-S3",
           "items": [
             "من المحاكي للبوردة الحقيقية",
             "ذكاء الصوت: علّم الآلة تسمع، وبعدها تحكّم في البوردة بصوتك",
-            "ذكاء الصورة: الداتا هي اللي بتعمل الموديل، وبعدها أنظمة بتتحكم فيها الصور",
-            "الحساسات: قواعد من بيانات الحساسات، وبعدها الداتاسيت بتاعتك",
-            "الذكاء على البوردة (Edge AI): أول موديل TinyML ليك، وبعدها نظام بيشتغل لوحده تمامًا",
+            "ذكاء الصورة: البيانات هي اللي بتعمل النموذج، وبعدها أنظمة بتتحكم فيها الصور",
+            "الحساسات: قواعد من بيانات الحساسات، وبعدها الـdataset بتاعتك",
+            "الذكاء على البوردة (Edge AI): أول نموذج TinyML ليك، وبعدها نظام بيشتغل لوحده تمامًا",
             "المشروع النهائي: من المشكلة للخطة، وبعدها البناء والتشغيل، وبعدها التحسين والعرض"
           ]
         }
       ],
       "syllabusTitle": "١٧ سيشن لايف، من المتصفح للذكاء الاصطناعي على البوردة",
-      "syllabusLead": "الجزء الأول على San3a Bench في المتصفح. والجزء التاني بيضيف كيت ESP32-S3 بتاعك وموديلات الذكاء الاصطناعي، وبيخلص بمشروعك.",
-      "h1Desc": "كورس عملي في الذكاء الاصطناعي وTinyML وESP32، لايف أونلاين"
+      "syllabusLead": "الجزء الأول على San3a Bench في المتصفح. والجزء التاني بيضيف كيت ESP32-S3 ونماذج الذكاء الاصطناعي، وبيخلص بمشروعك.",
+      "h1Desc": "كورس عملي في الذكاء الاصطناعي وTinyML وESP32، لايف أونلاين",
+      "overview": "<p>الذكاء الاصطناعي المادي (Physical AI)، واللي بنسميه في صنعة «الذكاء الاصطناعي التطبيقي»، هو ذكاء اصطناعي بيحس بالعالم الحقيقي وبيتصرف فيه. في النسخة الأونلاين هتتعلمه بنفس طريقة المهندسين: تحس ← تفكر ← تتصرف. بتبدأ على San3a Bench، بتكتب كود ESP32-S3 وتشغّله على محاكي دوائر في المتصفح، وبعدها تنقل للبوردة الحقيقية.</p><p>بالكيت، بتدرّب نماذج للصوت والصورة، وتحوّل بيانات الحساسات لقواعد وبعدها لـdataset بتاعتك، وتشغّل نموذج TinyML على ESP32-S3 نفسها. وبتختم بمشروع فردي، من مشكلة حقيقية لديمو شغّال.</p>",
+      "learn": [
+        "يعني إيه Physical AI: أجهزة بتحس وبتفكر وبتتصرف",
+        "تكتب كود C++‎ لـESP32-S3 وتشغّله على San3a Bench، الأول على المحاكي في المتصفح وبعدها على البوردة الحقيقية",
+        "تقرا المدخلات والحساسات وتحوّلها لقرارات في الكود",
+        "تدرّب نماذج للصوت والصورة، وبعدها تتحكم في البوردة بصوتك وبالصور",
+        "تحوّل قراءات الحساسات لقواعد، وبعدها تجمع dataset بتاعتك",
+        "تشغّل أول نموذج TinyML ليك على ESP32-S3 وتبني نظام بيشتغل لوحده تمامًا",
+        "توصل من مشكلة حقيقية لديمو شغّال في مشروع نهائي فردي"
+      ],
+      "skills": [
+        "الذكاء الاصطناعي التطبيقي",
+        "التعلم الآلي",
+        "TinyML",
+        "Google Teachable Machine",
+        "TensorFlow Lite",
+        "ESP32-S3",
+        "C++‎ للأنظمة المدمجة",
+        "San3a Bench",
+        "الحساسات والمشغّلات"
+      ]
     }
   }
 }
