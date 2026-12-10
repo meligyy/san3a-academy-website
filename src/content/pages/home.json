@@ -19,8 +19,8 @@
       "ar": "اتعلّم بإيدك"
     },
     "lead": {
-      "en": "Hands-on courses, bootcamps and a diploma in electronics, IoT, AI and digital fabrication.",
-      "ar": "كورسات ومعسكرات ودبلومة عملية في الإلكترونيات وإنترنت الأشياء والذكاء الاصطناعي والتصنيع الرقمي."
+      "en": "Hands-on diplomas, bootcamps and courses in electronics, IoT, AI and digital fabrication. Teaching makers in Cairo since 2015, with 1,000+ alumni.",
+      "ar": "دبلومة ومعسكرات وكورسات عملية في الإلكترونيات وإنترنت الأشياء والذكاء الاصطناعي والتصنيع الرقمي. بنعلّم الميكرز في القاهرة من ٢٠١٥، وعندنا أكتر من ١٠٠٠ خريج."
     },
     "ctaPrimary": {
       "en": "Explore programs",
@@ -242,23 +242,12 @@
           {
             "href": "/partners/#businesses-team-bootcamps",
             "title": {
-              "en": "Upskilling bootcamps for your team",
-              "ar": "معسكرات تطوير مهارات لفريقك"
+              "en": "Courses & bootcamps for your team",
+              "ar": "كورسات ومعسكرات لفريقك"
             },
             "meta": {
               "en": "IoT, embedded systems, CAD, Physical AI",
               "ar": "إنترنت الأشياء والأنظمة المدمجة والـCAD والذكاء الاصطناعي"
-            }
-          },
-          {
-            "href": "/partners/#businesses-team-day",
-            "title": {
-              "en": "A team day at Fab Lab Egypt",
-              "ar": "يوم لفريقك في فاب لاب إيچيبت"
-            },
-            "meta": {
-              "en": "Half or full day, hands-on",
-              "ar": "نص يوم أو يوم كامل، عملي"
             }
           },
           {
@@ -358,7 +347,11 @@
       {
         "n": "42%",
         "en": "of Maker Diploma graduates found a better job",
-        "ar": "من خريجي دبلومة الميكر لقوا شغل أفضل"
+        "ar": "من خريجي دبلومة الميكر لقوا شغل أفضل",
+        "src": {
+          "en": "Maker Diploma graduate survey, July 2026",
+          "ar": "استبيان خريجي دبلومة الميكر، يوليو ٢٠٢٦"
+        }
       }
     ],
     "stories": [
@@ -371,6 +364,17 @@
         "role": {
           "en": "Engineer & business owner",
           "ar": "مهندس وصاحب بيزنس"
+        }
+      },
+      {
+        "slug": "layla-a",
+        "pull": {
+          "en": "…now I’m more confident than ever that I want to keep learning, growing, and building my future in the STEM field.",
+          "ar": "…دلوقتي أنا واثقة أكتر من أي وقت إني عايزة أكمّل تعلّم وأكبر وأبني مستقبلي في مجالات STEM."
+        },
+        "role": {
+          "en": "Girls Make 2025 participant",
+          "ar": "مشاركة في Girls Make ٢٠٢٥"
         }
       },
       {
@@ -393,6 +397,17 @@
         "role": {
           "en": "STEAM educator",
           "ar": "معلمة STEAM"
+        }
+      },
+      {
+        "slug": "joudy-w",
+        "pull": {
+          "en": "I discovered how much I love hardware and 3D design, and how exciting it feels to bring ideas to life with my own hands.",
+          "ar": "اكتشفت قد إيه بحب الهاردوير والتصميم ثلاثي الأبعاد، وقد إيه ممتع إني أحوّل الأفكار لحقيقة بإيديا."
+        },
+        "role": {
+          "en": "Girls Make 2025 participant",
+          "ar": "مشاركة في Girls Make ٢٠٢٥"
         }
       },
       {
@@ -447,8 +462,8 @@
   },
   "partners": {
     "eyebrow": {
-      "en": "Partners & funders",
-      "ar": "شركاء وداعمين"
+      "en": "Success partners",
+      "ar": "شركاء النجاح"
     },
     "title": {
       "en": "Built with partners who believe in making",
@@ -461,8 +476,8 @@
       "ar": "خلّي التعلّم بالممارسة يوصل لمؤسستك"
     },
     "text": {
-      "en": "Team bootcamps, team days at Fab Lab Egypt, sponsored seats, graduate hiring, teacher training and makerspaces, designed with you and delivered by our team.",
-      "ar": "معسكرات لفرق العمل، وأيام لفريقك في فاب لاب إيچيبت، ورعاية مقاعد، وتوظيف خريجين، وتدريب مدرسين، ومعامل تصنيع، بنصممها معاك وفريقنا بينفّذها."
+      "en": "Team courses and bootcamps, sponsored seats, graduate hiring, teacher training and makerspaces, designed with you and delivered by our team.",
+      "ar": "كورسات ومعسكرات لفرق العمل، ورعاية مقاعد، وتوظيف خريجين، وتدريب مدرسين، ومعامل تصنيع، بنصممها معاك وفريقنا بينفّذها."
     },
     "cta": {
       "en": "Work with us",
@@ -511,8 +526,8 @@
       "ar": "إزاي بنعلّم"
     },
     "title": {
-      "en": "Hands first, theory last.",
-      "ar": "إيدك الأول، والنظري بعدين."
+      "en": "Learn by doing.",
+      "ar": "اتعلّم بالممارسة."
     },
     "lead": {
       "en": "You build real things from the first session.",
@@ -554,8 +569,8 @@
             "ar": "أدوات محاكاة"
           }
         ],
-        "image": "/images/photos/md-learner-wiring-sensors.jpg",
-        "focus": "50% 55%",
+        "image": "/images/photos/kit-laser-cut-enclosure-arduino-lcd.jpg",
+        "focus": "50% 50%",
         "badge": {
           "en": "Kit-based learning",
           "ar": "تعلّم بالكيت"
@@ -609,6 +624,32 @@
             "tag": {
               "en": "3D printing",
               "ar": "طباعة ثلاثية الأبعاد"
+            }
+          }
+        ],
+        "journals": [
+          {
+            "image": "/images/photos/journal-alaa-elboushy.jpg",
+            "url": "https://sites.google.com/san3atech.com/md24s-alaaelboushy/final-project-journal",
+            "name": {
+              "en": "Alaa Elboushy",
+              "ar": "آلاء البوشي"
+            },
+            "project": {
+              "en": "RoPot, a moving planter",
+              "ar": "RoPot، أصيص زرع بيتحرك"
+            }
+          },
+          {
+            "image": "/images/photos/journal-toka-osama.jpg",
+            "url": "https://sites.google.com/san3atech.com/md24s-tokaosama/final-project-showcase",
+            "name": {
+              "en": "Toka Osama",
+              "ar": "تقى أسامة"
+            },
+            "project": {
+              "en": "Magic Cube, a touch-sensitive light box",
+              "ar": "Magic Cube، علبة نور بتحس باللمس"
             }
           }
         ]

@@ -33,19 +33,21 @@ const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.fu
   <div class="pcard-media">
     <Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes={imgSizes} loading="lazy" decoding="async" style={p.imageFocus ? `object-position:${p.imageFocus}` : undefined} />
     <div class="badges">
-      <span class={`badge ${badgeClass}`} id={`${id}-s`}>{L[statusKey] || L.status_open}</span>
-      {p.funded && <span class="badge badge--red" id={`${id}-f`}>{L.cost_funded}</span>}
+      <span class={`badge ${badgeClass}`} id={`${id}-s`}>{c.statusLabel || L[statusKey] || L.status_open}</span>
+      {p.funded && <span class="badge badge--red" id={`${id}-f`}>{c.deliveredWith || L.cost_funded}</span>}
     </div>
   </div>
   <div class="pcard-bar" data-audience={pathOf(p.audience)}></div>
   <div class="pcard-body">
-    <span class="pcard-kicker">{L[`audience_${pathOf(p.audience)}`]} · {L[`type_${p.type}`] || p.type}</span>
+    {/* educators' programs say so (feedback, 2026-12); everything else sits under Learners */}
+    <span class="pcard-kicker">{p.audience === 'educators' ? L.for_educators : L[`audience_${pathOf(p.audience)}`]} · {L[`type_${p.type}`] || p.type}</span>
     {wide ? <H><a href={href}>{c.title}</a></H> : <H id={`${id}-t`}>{c.title}</H>}
     <p>{c.short}</p>
     {(f.start || f.price) && (
       <div class="pcard-when">
         {f.start && <span><Icon name="calendar" />{f.start}</span>}
         {f.price && <span><Icon name="money" />{f.price}</span>}
+        {f.price && <span class="pcard-inst">{L.instalments}</span>}
       </div>
     )}
     <div class="pcard-meta">

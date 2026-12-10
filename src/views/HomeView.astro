@@ -43,7 +43,7 @@ const HJ = {
   print: '<svg viewBox="0 0 64 64" fill="none" stroke-width="3" stroke-linecap="round"><path d="M32 5v14M26 14l6 6 6-6" stroke="currentColor"/><path d="M20 27h24M18 33h28M18 39h28M18 45h28M20 51h24" stroke="#CF2027"/><path d="M12 57h40" stroke="currentColor"/></svg>',
 };
 const homeStories = (H.proof.stories || [])
-  .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x && x.image ? { x, pull: t(e.pull, lang) || t(x.quoteShort || x.quote, lang), role: t(e.role || x.role, lang) } : null; })
+  .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: t(e.pull, lang) || t(x.quoteShort || x.quote, lang), role: t(e.role || x.role, lang) } : null; }) // no photo: a letter avatar
   .filter(Boolean);
 // Find your pathway: each stop is a program (name, type and length, price) or an organisations offer;
 // a closed program drops out of its pathway, and a pathway left with fewer than two stops is not offered
@@ -94,7 +94,8 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <div class="hero-cta">
           <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/')}>{t(H.hero.ctaPrimary, lang)} <Icon name="arrow" class="arrow" /></a>
           {/* the LMS: "Learn online" opens the sign-in page (accounts open with the LMS) */}
-          <a class="btn btn-lg btn-text" href={lp(lang, '/login/')} data-track="lms_hero_click">{t(H.hero.ctaSecondary, lang)}</a>
+          {/* the online courses (LMS) aren't open yet: say so on the button (feedback, 2026-12) */}
+          <a class="btn btn-lg btn-text" href={lp(lang, '/login/')} data-track="lms_hero_click">{t(H.hero.ctaSecondary, lang)}<span class="sr-only">, </span><span class="soon-pill">{L.soon_pill}</span></a>
         </div>
       </div>
       <div class="hero-media">
@@ -150,6 +151,17 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
       </div>
     )}
     <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
+  </section>
+
+  {/* Who we are, briefly: the academy's five pillars (feedback, 2026-12: they lived only on the Impact page) */}
+  <section class="pillars-band" aria-labelledby="pl-h">
+    <div class="container pl-inner">
+      <h2 class="pl-h" id="pl-h"><span class="diamond"></span>{ar ? 'اللي بنقف عشانه' : 'What we stand for'}</h2>
+      <ul class="pl-list">
+        {site.pillars.map((pl, i) => <li><Icon name={['level', 'spark', 'tool', 'users', 'heart'][i] || 'check'} /><span>{ar ? pl.ar : pl.en}</span></li>)}
+      </ul>
+      <a class="link-arrow pl-more" href={lp(lang, '/impact/')}>{ar ? 'أثرنا' : 'Our impact'} <Icon name="arrow" class="arrow" /></a>
+    </div>
   </section>
 
   {/* Find your pathway: "I'm a…" chips; each draws a road of up to three stops (start here, level up, go further).
@@ -248,7 +260,24 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
                   {sl.badge && <span class="hwt-badge"><Icon name="tool" />{t(sl.badge, lang)}</span>}
                 </div>
               )}
-              {sl.projects && (
+              {/* real Maker Journals (feedback, 2026-12), each opening the alumna's public journal */}
+              {sl.journals && (
+                <div class="hwt-vis hwt-journal">
+                  <div class="hj-bar" aria-hidden="true"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
+                  <ul class="hj-real">
+                    {sl.journals.map((j) => (
+                      <li>
+                        <a class="hj-shot" href={j.url} target="_blank" rel="noopener">
+                          <Img src={j.image} alt="" sizes="(max-width: 760px) 42vw, 220px" loading="lazy" decoding="async" />
+                          <span class="hj-cap"><b>{t(j.name, lang)}</b><span>{t(j.project, lang)}</span></span>
+                          <span class="sr-only"> ({L.new_tab})</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {sl.projects && !sl.journals && (
                 <div class="hwt-vis hwt-journal" aria-hidden="true">
                   <div class="hj-bar"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
                   <div class="hj-grid">
@@ -301,6 +330,8 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
           <li>
             <span class="n ltr" data-count data-count-delay={k * 140}>{st.n}</span>
             <span class="l">{statLabel(st[lang], lang)}</span>
+            {/* every number has its source (feedback, 2026-12): the survey behind the 42% */}
+            {st.src && <span class="src">{ar ? 'المصدر: ' : 'Source: '}{t(st.src, lang)}</span>}
           </li>
         ))}
       </ul>
@@ -311,7 +342,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
               <svg class="ts-mark" viewBox="0 0 56 40" aria-hidden="true" focusable="false"><g fill="currentColor"><circle cx="12" cy="28" r="12"/><path d="M0 28C0 13 7 3 20 0l2 5C13 8 9 15 9 24z"/><circle cx="42" cy="28" r="12"/><path d="M30 28C30 13 37 3 50 0l2 5C43 8 39 15 39 24z"/></g></svg>
               <blockquote class="ts-q"><p>{o.pull}</p></blockquote>
               <figcaption class="ts-who">
-                <Img class="ts-av" src={o.x.image} alt="" sizes="72px" loading="lazy" decoding="async" width="72" height="72" style={o.x.imageFocus ? `object-position:${o.x.imageFocus}` : undefined} />
+{o.x.image ? <Img class="ts-av" src={o.x.image} alt={o.x.imageAlt ? t(o.x.imageAlt, lang) : t(o.x.name, lang)} sizes="72px" loading="lazy" decoding="async" width="72" height="72" style={o.x.imageFocus ? `object-position:${o.x.imageFocus}` : undefined} /> : <span class="ts-av ts-av--txt" aria-hidden="true">{Array.from(t(o.x.name, lang))[0]}</span>}
                 <span><a class="ts-name" href={lp(lang, `/stories/#${o.x.slug}`)}>{t(o.x.name, lang)}<span class="sr-only"> · {L.full_story}</span></a><span class="ts-role">{o.role}</span></span>
               </figcaption>
             </figure>

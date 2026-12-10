@@ -13,7 +13,7 @@ import { url, lp, pctOf, idx, statLabel } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
-import { programs, stories, cases, pathOf, isListed } from '../lib/content.js';
+import { programs, stories, cases, pathOf, isListed, altFor } from '../lib/content.js';
 
 interface Props { lang: 'en' | 'ar'; program: any }
 const { lang, program: p } = Astro.props;
@@ -57,6 +57,7 @@ const tabs = [
   ['overview', L.overview, true],
   ['syllabus', L.syllabus, has(c.modules)],
   ['projects', L.projects, has(c.projects)],
+  ['careers', L.careers_tab, has(c.careers?.roles)],
   ['who', L.who_tab, has(c.whoFor) || has(c.requirements)],
   // no published amount: don't promise fees in the tab
   ['fees', c.price ? L.fees_title : L.included_title, hasFees],
@@ -68,7 +69,7 @@ const facts = [
   ['clock', L.duration, c.duration],
   ['laptop', L.format, c.formatLabel || (p.format ? L[`format_${p.format}`] : '')],
   ['level', p.audience === 'kids' ? L.age : L.level, c.level],
-  ['calendar', L.next_start, nextStart || L.next_start_fallback],
+  ['calendar', L.next_start, nextStart || (p.status === 'rolling' ? L.next_start_rolling : L.next_start_fallback)],
   ['users', L.schedule, c.schedule],
   ['pin', L.location, c.location],
   ['globe', L.language, c.language],
@@ -83,7 +84,7 @@ const heroFacts = [
   ['laptop', L.format, cut(c.formatLabel || (p.format ? L[`format_${p.format}`] : ''))],
   ['level', p.audience === 'kids' ? L.age : L.level, cut(c.level)],
   ['globe', L.language, cut(c.language)],
-  ['calendar', L.next_start, nextStart ? cut(nextStart) : L.next_start_fallback],
+  ['calendar', L.next_start, nextStart ? cut(nextStart) : p.status === 'rolling' ? L.next_start_rolling : L.next_start_fallback],
   ['money', L.fees, c.price || L.fees_fallback],
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v }));
 
@@ -123,10 +124,21 @@ const courseSchema = {
   },
 };
 const progCase = cases.find((x) => x.program === p.slug);
+// Careers (feedback, 2026-12): roles and industries from the program file, and where named graduates work now
+// (their published stories; the role without the "· Maker Diploma graduate" tail)
+const gradRole = (x) => String(x.role?.[lang] || x.role?.en || '').split(' · ').filter((r) => !/Maker Diploma (graduate|alumn)|خريج(ة)? دبلومة الميكر/.test(r)).join(' · ');
+const careerGrads = (p.careerGraduates || []).map((sl) => stories.find((x) => x.slug === sl)).filter(Boolean).map((x) => ({ slug: x.slug, name: x.name[lang] || x.name.en, role: gradRole(x) }));
+// hero photo: the card photo, or a hero of its own (heroImage), which may differ by language so the subject
+// sits on the side the text leaves open (right in English, left in Arabic)
+const byLang = (v) => (v && typeof v === 'object' ? v[lang] || v.en : v);
+const heroOwn = byLang(p.heroImage);
+const heroSrc = heroOwn || p.image || '/images/photos/instructor-demo.jpg';
+const heroFocus = byLang(p.heroFocus) || p.imageFocus;
 ---
 <Base lang={lang} title={c.seoTitle || c.title} description={c.seoDescription || c.short} path={path} image={p.image} audience={pathOf(p.audience)} noindex={!isListed(p)} schema={courseSchema} program={p.slug}>
   <section class="ph" data-audience={pathOf(p.audience)}>
-    <div class="ph-bg"><Img src={p.image || '/images/photos/instructor-demo.jpg'} alt={c.imageAlt || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={(p.heroFocus || p.imageFocus) ? `object-position:${p.heroFocus || p.imageFocus}` : undefined} /></div>
+    {/* heroImage: a hero photo of its own when the card photo doesn't suit the wide, half-dark hero */}
+    <div class="ph-bg"><Img src={heroSrc} alt={(heroOwn ? c.heroImageAlt : c.imageAlt) || ''} sizes="100vw" loading="eager" fetchpriority="high" decoding="async" style={heroFocus ? `object-position:${heroFocus}` : undefined} /></div>
     <div class="container">
       <div class="ph-grid">
         <div>
@@ -135,8 +147,8 @@ const progCase = cases.find((x) => x.program === p.slug);
             {p.flagship && <span class="badge badge--flagship"><Icon name="award" />{L.flagship}</span>}
             <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
-            <span class:list={['badge', statusClass]}>{L[statusKey] || L.status_open}</span>
-            {p.funded && <span class="badge">{L.funded_badge}</span>}
+            <span class:list={['badge', statusClass]}>{c.statusLabel || L[statusKey] || L.status_open}</span>
+            {p.funded && <span class="badge">{c.deliveredWith || L.funded_badge}</span>}
           </div>
           <h1>{c.title}{c.h1Desc && <span class="h1-desc"><span class="sr-only"> — </span>{c.h1Desc}</span>}</h1>
           {c.tagline && <p class="tagline">{c.tagline}</p>}
@@ -146,6 +158,8 @@ const progCase = cases.find((x) => x.program === p.slug);
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
+          {/* the round's hook next to the button, e.g. early-bird and student discounts (feedback, 2026-12) */}
+          {c.heroNote && <p class="ph-note"><Icon name="money" />{c.heroNote}</p>}
         </div>
         <aside class="facts-card" aria-label={L.key_facts}>
           <ul class="info-list">
@@ -162,8 +176,11 @@ const progCase = cases.find((x) => x.program === p.slug);
   <div data-hero-end></div>
 
   <nav class="subnav" data-subnav aria-label={L.program_sections}>
-    <div class="container">
-      {tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+    {/* the tabs scroll; Apply stays at the end of this pinned bar on tablets and desktops, so the main action is
+        always one click away (feedback, 2026-12); phones have the bottom apply bar instead */}
+    <div class="container subnav-row">
+      <div class="subnav-tabs">{tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}</div>
+      <a class="btn btn-primary btn-sm subnav-apply" href={applyHref} data-track={applyTrack}>{formId ? L.apply_now : L.register_interest}</a>
     </div>
   </nav>
 
@@ -249,12 +266,67 @@ const progCase = cases.find((x) => x.program === p.slug);
             </div>
           ))}
         </div>
+        {/* real capstones from past graduation exhibitions (feedback, 2026-12: the section had no photos) */}
+        {has(p.gallery) && (
+          <div class="proj-gallery">
+            <h3 class="h-sm">{L.gallery_title}</h3>
+            <ul class="pg-list">
+              {p.gallery.map((g) => (
+                <li>
+                  <figure>
+                    <Img src={g.image} alt={altFor(g.image, lang)} sizes="(max-width: 680px) 46vw, (max-width: 1024px) 23vw, 280px" loading="lazy" decoding="async" style={g.focus ? `object-position:${g.focus}` : undefined} />
+                    <figcaption>{g[lang] || g.en}</figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  {has(c.careers?.roles) && (
+    <section id="careers" class="section section--alt careers">
+      <div class="container">
+        <div class="section-head"><div>
+          <span class="eyebrow"><span class="diamond"></span>{L.careers_tab}</span>
+          <h2 class="h-xl">{L.careers_title}</h2>
+          <p class="lead">{L.careers_lead}</p>
+        </div></div>
+        <div class="cr-grid">
+          <div>
+            <h3 class="h-sm">{p.type === 'diploma' ? L.careers_roles : L.careers_roles_first}</h3>
+            <ul class="cr-roles">
+              {c.careers.roles.map((r) => (
+                <li class="cr-role"><Icon name="level" diamond /><div><b>{r.title}</b><p>{r.body}</p></div></li>
+              ))}
+            </ul>
+          </div>
+          <div class="cr-side">
+            {has(c.careers.industries) && (
+              <div class="card card-pad">
+                <h3 class="h-sm">{L.careers_industries}</h3>
+                <ul class="cr-chips">{c.careers.industries.map((x) => <li class="chip">{x}</li>)}</ul>
+              </div>
+            )}
+            {careerGrads.length > 0 && (
+              <div class="card card-pad">
+                <h3 class="h-sm">{L.careers_grads}</h3>
+                <ul class="cr-grads">
+                  {careerGrads.map((g) => <li><a href={lp(lang, `/stories/#${g.slug}`)}>{g.name}</a><span>{g.role}</span></li>)}
+                </ul>
+              </div>
+            )}
+          </div>
+        </div>
+        <p class="cr-note">{L.careers_note}</p>
       </div>
     </section>
   )}
 
   {(has(c.whoFor) || has(c.requirements)) && (
-    <section id="who" class="section section--alt">
+    <section id="who" class:list={['section', !has(c.careers?.roles) && 'section--alt']}>
       <div class="container">
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{L.who_for}</span>

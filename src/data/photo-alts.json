@@ -1,68 +1,322 @@
 {
-  "/images/photos/bc-cad-laser-cutter-loading.jpg": {"en": "Learner placing a plywood sheet on the bed of a laser cutter.", "ar": "متعلم يضع لوح خشب أبلكاش على سرير ماكينة القطع بالليزر."},
-  "/images/photos/bc-esp32-smart-home-project.jpg": {"en": "Learner smiling as she presents her cardboard smart-home model with an ESP32 board inside.", "ar": "متعلمة تبتسم وهي تعرض نموذج منزل ذكي من الكرتون بداخله لوحة ESP32."},
-  "/images/photos/bc-iot-block-coding-sensors.jpg": {"en": "Learner writing block-based code for a sensor circuit wired on a breadboard.", "ar": "متعلمة تكتب كودًا بالكتل البرمجية لدائرة حساسات موصّلة على لوحة التجارب."},
-  "/images/photos/bc-iot-mentor-breadboard-wiring.jpg": {"en": "Mentor guiding two learners as they wire sensors on a breadboard during an IoT session.", "ar": "مرشدة توجّه متعلمَين أثناء توصيل الحساسات على لوحة التجارب في جلسة إنترنت الأشياء."},
-  "/images/photos/bc-jewelry-learners-ring-mandrel.jpg": {"en": "Two learners bending wire around a ring mandrel at an outdoor jewelry workshop table.", "ar": "متعلمتان تشكّلان السلك حول قالب الخواتم على طاولة ورشة المجوهرات في الهواء الطلق."},
-  "/images/photos/bc-jewelry-wire-ring-pliers.jpg": {"en": "Hands shaping a brass-wire ring with jewelry pliers.", "ar": "يدان تشكّلان خاتمًا من سلك النحاس الأصفر باستخدام زرادية المجوهرات."},
-  "/images/photos/bc-lab-wide-iot-session.jpg": {"en": "Learners building and coding projects in the San3a Academy lab while a mentor checks their work.", "ar": "متعلمون يبنون مشروعاتهم ويبرمجونها في معمل صنعة أكاديمي بينما تتابع مرشدة عملهم."},
-  "/images/photos/bc-physical-ai-ml-cycle-lesson.jpg": {"en": "Instructor explaining the machine learning cycle next to a slide in a Physical AI session.", "ar": "مدرّب يشرح دورة تعلّم الآلة بجوار شاشة العرض في جلسة الذكاء الاصطناعي المادي."},
-  "/images/photos/bc-physical-ai-webcam-servo-coding.jpg": {"en": "Learners programming a webcam and servo motors on a laptop during the Physical AI bootcamp.", "ar": "متعلمتان تبرمجان كاميرا ويب ومحركات سيرفو على الحاسوب خلال معسكر الذكاء الاصطناعي المادي."},
-  "/images/photos/edu-design-thinking-flipchart.jpg": {"en": "Educator mapping ideas on a design-thinking flipchart covered with notes and sticky labels", "ar": "مُعلّم يدوّن أفكاره على لوحة ورقية لمنهجية التفكير التصميمي مليئة بالملاحظات"},
-  "/images/photos/edu-graduate-proud-attendance-device.jpg": {"en": "Smiling teacher holding the classroom attendance and evaluation device he built", "ar": "معلّم مبتسم يحمل جهاز تسجيل الحضور والتقييم الصفّي الذي صنعه بنفسه"},
-  "/images/photos/edu-graduate-sensor-box-aswan.jpg": {"en": "Teacher graduate presenting her laser-cut box with an ultrasonic sensor", "ar": "معلّمة خريجة تعرض صندوقها المقطوع بالليزر المزوّد بحسّاس الموجات فوق الصوتية"},
-  "/images/photos/edu-graduates-celebrating-cairo.jpg": {"en": "EduMakers teacher graduates and mentors celebrating together at their project table", "ar": "معلّمون خريجون من برنامج EduMakers مع مرشديهم يحتفلون معًا عند طاولة مشاريعهم"},
-  "/images/photos/edu-quiz-bee-laser-cut-project.jpg": {"en": "Laser-cut wooden classroom device with buttons and an LCD screen built by a teacher graduate", "ar": "جهاز صفّي خشبي مقطوع بالليزر بأزرار وشاشة عرض، صنعه أحد المعلّمين الخريجين"},
-  "/images/photos/edu-teacher-coding-arduino-kit.jpg": {"en": "Teacher programming an Arduino kit on a laptop during an EduMakers training session", "ar": "معلّم يبرمج لوحة أردوينو على حاسوبه خلال جلسة تدريب في برنامج EduMakers"},
-  "/images/photos/edu-teacher-explaining-project-exhibition.jpg": {"en": "Teacher explaining her project to visitors at the EduMakers graduation exhibition", "ar": "معلّمة تشرح مشروعها للزوار في معرض تخرّج برنامج EduMakers"},
-  "/images/photos/edu-teachers-arduino-assessment-lab.jpg": {"en": "Teachers wiring an LED matrix to an Arduino and coding it during a hands-on assessment", "ar": "معلّمات يوصّلن مصفوفة إضاءة بلوحة أردوينو ويبرمجنها خلال تقييم عملي"},
-  "/images/photos/edu-teachers-joyful-3d-printed-parts.jpg": {"en": "Three teachers smiling as they show the 3D-printed parts they designed", "ar": "ثلاث معلّمات يبتسمن وهنّ يعرضن قطعًا صمّمنها وطبعنها بالطباعة ثلاثية الأبعاد"},
-  "/images/photos/edu-teachers-writing-reflection-cards.jpg": {"en": "Teachers writing ideas on activity cards during a group reflection session", "ar": "معلّمات يكتبن أفكارهنّ على بطاقات نشاط خلال جلسة تأمل جماعية"},
-  "/images/photos/edu-trainer-teaching-3d-design.jpg": {"en": "Trainer explaining a 3D enclosure design to teachers working on laptops in the lab", "ar": "مدرّبة تشرح تصميمًا ثلاثي الأبعاد لعلبة أمام معلّمين يعملون على حواسيبهم في المعمل"},
-  "/images/photos/gen-boy-cnc-foam-piece.jpg": {"en": "A smiling boy holds up a blue foam piece cut on a CNC machine during a community evening event.", "ar": "طفل مبتسم يرفع قطعة من الفوم الأزرق مقطوعة بآلة CNC خلال فعالية مسائية مجتمعية."},
-  "/images/photos/gen-community-iftar-laughter.jpg": {"en": "Community members laugh together around wooden tables at an evening iftar gathering in a garden courtyard.", "ar": "أفراد من المجتمع يضحكون معًا حول طاولات خشبية خلال إفطار جماعي مسائي في فناء حديقة."},
-  "/images/photos/gen-family-circuit-workshop.jpg": {"en": "Children, teens and parents wire LEDs onto wooden boards side by side at a long workshop table.", "ar": "أطفال ومراهقون وأولياء أمور يوصلون مصابيح LED على ألواح خشبية جنبًا إلى جنب حول طاولة ورشة طويلة."},
-  "/images/photos/gen-family-makerspace-session.jpg": {"en": "Parents, children and mentors build cardboard and circuit projects at shared tables in a makerspace lined with tools and a CNC machine.", "ar": "أولياء أمور وأطفال ومرشدون يصنعون مشاريع من الكرتون والدوائر الكهربائية حول طاولات مشتركة في مساحة تصنيع مليئة بالأدوات وآلة CNC."},
-  "/images/photos/gen-funder-visit-group-hq.jpg": {"en": "Visiting partners and team members pose together on the stone steps outside the San3a Tech building.", "ar": "شركاء زائرون وأعضاء من الفريق يلتقطون صورة جماعية على الدرج الحجري أمام مبنى صنعة تك."},
-  "/images/photos/gen-makeathon-team-projects.jpg": {"en": "Four learners smile while holding their makeathon projects: a laser-cut robot car and breadboard circuits.", "ar": "أربعة متعلمين يبتسمون وهم يحملون مشاريعهم في الميكاثون: سيارة روبوت مقطوعة بالليزر ودوائر على لوحات التجارب."},
-  "/images/photos/gen-marquetry-star-maker.jpg": {"en": "A smiling woman holds up a star she made from coloured wood veneer at a marquetry workshop.", "ar": "سيدة مبتسمة ترفع نجمة صنعتها من قشرة خشب ملوّنة في ورشة لتطعيم الخشب."},
-  "/images/photos/gen-rc-plane-workshop-group.jpg": {"en": "Young makers and mentors smile while holding up a large blue-and-white model airplane at a hands-on workshop.", "ar": "صنّاع شباب ومرشدون يبتسمون وهم يرفعون نموذج طائرة كبيرًا باللونين الأزرق والأبيض خلال ورشة عملية."},
-  "/images/photos/gm-finished-projects-lineup.jpg": {"en": "Colourful laser-cut projects built by Girls Make teams, including a smart compost bin and educational game boxes.", "ar": "مشروعات ملوّنة مقطوعة بالليزر صنعتها فرق Girls Make، منها سلة سماد ذكية وصناديق ألعاب تعليمية."},
-  "/images/photos/gm-girl-proud-swing-prototype.jpg": {"en": "A smiling girl holds up a popsicle-stick swing she prototyped during a Girls Make session.", "ar": "فتاة مبتسمة تعرض نموذج أرجوحة صنعته من أعواد خشبية خلال جلسة Girls Make."},
-  "/images/photos/gm-girls-assembling-engraved-arduino-box.jpg": {"en": "Two Girls Make participants assemble a laser-engraved wooden enclosure and wire its Arduino electronics.", "ar": "مشاركتان في Girls Make تجمّعان صندوقًا خشبيًا محفورًا بالليزر وتوصّلان دوائر الأردوينو الخاصة به."},
-  "/images/photos/gm-girls-wiring-robot-car.jpg": {"en": "Three girls connect wires and a wheel to the Arduino board of a small robot car.", "ar": "ثلاث فتيات يوصّلن الأسلاك وعجلة بلوحة أردوينو لسيارة روبوت صغيرة."},
-  "/images/photos/gm-mentor-session-sponsor-banner.jpg": {"en": "A mentor talks a team of girls through their project plan in front of the Girls Make sponsor and partners banner.", "ar": "مرشدة تناقش خطة المشروع مع فريق من الفتيات أمام لافتة Girls Make التي تحمل شعارات الراعي والشركاء."},
-  "/images/photos/gm-painting-pharaonic-panel.jpg": {"en": "Hands paint laser-engraved pharaonic patterns on a wooden project panel.", "ar": "أيادٍ تلوّن زخارف فرعونية محفورة بالليزر على لوح خشبي لمشروع."},
-  "/images/photos/gm-team-assembling-laser-cut-enclosure.jpg": {"en": "Three girls fit together the laser-cut wooden panels of their team project.", "ar": "ثلاث فتيات يركّبن الألواح الخشبية المقطوعة بالليزر لمشروع فريقهن."},
-  "/images/photos/gm-team-design-session-laptop.jpg": {"en": "Three girls smile as they review their design work on a laptop during a Girls Make session.", "ar": "ثلاث فتيات يبتسمن وهن يراجعن عملهن التصميمي على حاسوب محمول خلال جلسة Girls Make."},
-  "/images/photos/gm-team-presenting-compost-project.jpg": {"en": "A team of three girls presents its smart compost bin project to fellow participants.", "ar": "فريق من ثلاث فتيات يعرض مشروع سلة السماد الذكية أمام زميلاتهن."},
-  "/images/photos/kids-boys-block-coding.jpg": {"en": "Two boys write block-based code on laptops in the studio", "ar": "طفلان يكتبان برامج بلغة الكتل على أجهزة الحاسوب في الاستوديو"},
-  "/images/photos/kids-boys-building-cardboard-city.jpg": {"en": "Two boys build a large cardboard city model together in the studio", "ar": "طفلان يبنيان معًا نموذج مدينة كبيرًا من الكرتون في الاستوديو"},
-  "/images/photos/kids-finished-collage-project.jpg": {"en": "Top view of a child's finished collage with clouds, pebbles and sea animals", "ar": "منظر علوي لمشروع كولاج مكتمل لطفل يضم سحبًا وحصى وحيوانات بحرية"},
-  "/images/photos/kids-girl-3d-pen.jpg": {"en": "A girl concentrates while drawing with a 3D pen", "ar": "طفلة تركّز أثناء الرسم بقلم الطباعة ثلاثية الأبعاد"},
-  "/images/photos/kids-girl-coding-microbit.jpg": {"en": "A girl codes a micro:bit program in a block editor on a laptop", "ar": "طفلة تبرمج لوحة مايكروبت باستخدام محرر الكتل على حاسوب محمول"},
-  "/images/photos/kids-girl-hot-glue-build.jpg": {"en": "A girl uses a hot glue gun to assemble a cardboard model", "ar": "طفلة تستخدم مسدس الغراء الساخن لتجميع نموذج من الكرتون"},
-  "/images/photos/kids-girl-proud-with-project.jpg": {"en": "A smiling girl stands with her finished circuit collage project", "ar": "طفلة مبتسمة تقف بجانب مشروعها المكتمل من الكولاج والدوائر"},
-  "/images/photos/kids-girls-with-instructor.jpg": {"en": "Two smiling girls stand with their instructor at the workbench", "ar": "طفلتان مبتسمتان تقفان مع مدربتهما بجانب طاولة العمل"},
-  "/images/photos/kids-gluing-cardboard-houses.jpg": {"en": "A girl glues small cardboard houses onto green artificial grass", "ar": "طفلة تلصق بيوتًا صغيرة من الكرتون على عشب صناعي أخضر"},
-  "/images/photos/kids-mentor-cardboard-city-build.jpg": {"en": "A facilitator helps a boy add green turf to a cardboard city model", "ar": "ميسّرة تساعد طفلًا في إضافة عشب أخضر إلى نموذج مدينة من الكرتون"},
-  "/images/photos/kids-mentor-laser-cutter.jpg": {"en": "A mentor shows a boy how to operate a laser cutter control panel", "ar": "مرشد يوضح لطفل كيفية تشغيل لوحة التحكم في ماكينة القطع بالليزر"},
-  "/images/photos/kids-smart-city-robot-cars.jpg": {"en": "Finished cardboard smart-city models with small robot cars on display", "ar": "نماذج مدن ذكية مكتملة من الكرتون مع سيارات روبوت صغيرة معروضة"},
-  "/images/photos/md-best-project-awards.jpg": {"en": "Graduates hold certificates and best-presentation trophies beside their instructors on stage.", "ar": "خريجون يحملون الشهادات وجوائز أفضل عرض بجوار مدربيهم على المسرح."},
-  "/images/photos/md-certificates-celebration.jpg": {"en": "Graduates laugh and hold up their certificates with their instructors during the ceremony.", "ar": "خريجون يضحكون ويرفعون شهاداتهم مع مدربيهم خلال حفل التخرج."},
-  "/images/photos/md-class-of-2026-group.jpg": {"en": "The Maker Diploma Class of 2026 gathers on stage with certificates after the graduation ceremony.", "ar": "دفعة 2026 من دبلومة الميكر تجتمع على المسرح بشهاداتها بعد حفل التخرج."},
-  "/images/photos/md-coding-microcontroller.jpg": {"en": "Learners program a microcontroller on a laptop surrounded by electronics kits in the San3a lab.", "ar": "متعلمون يبرمجون متحكمًا دقيقًا على الحاسوب وسط عُدد الإلكترونيات في معمل صنعة."},
-  "/images/photos/md-graduate-presenting-project.jpg": {"en": "A graduate explains her prototype to a visitor at the Maker Diploma graduation exhibition.", "ar": "خريجة تشرح نموذجها الأولي لأحد الزوار في معرض تخرج دبلومة الميكر."},
-  "/images/photos/md-graduation-exhibition-courtyard.jpg": {"en": "Visitors crowd the university courtyard to explore graduates' projects at the Maker Diploma exhibition.", "ar": "زوار يملؤون فناء الجامعة لاستكشاف مشاريع الخريجين في معرض دبلومة الميكر."},
-  "/images/photos/md-lab-session-prototyping.jpg": {"en": "Maker Diploma learners build and program electronics around a busy table in the San3a lab.", "ar": "متعلمو دبلومة الميكر يبنون ويبرمجون الإلكترونيات حول طاولة مزدحمة في معمل صنعة."},
-  "/images/photos/md-learner-wiring-sensors.jpg": {"en": "A learner wires sensors and jumper cables at a workbench while a teammate programs on a laptop.", "ar": "متعلمة توصّل الحساسات والأسلاك على طاولة العمل بينما يبرمج زميلها على الحاسوب."},
-  "/images/photos/md-maker-wiring-breadboard.jpg": {"en": "A young maker wires a breadboard circuit beside his laptop during a Maker Diploma lab session.", "ar": "صانع شاب يوصّل دائرة على لوحة التجارب بجوار حاسوبه خلال جلسة عملية في دبلومة الميكر."},
-  "/images/photos/md-mentor-guiding-circuit.jpg": {"en": "An instructor leans in to help a learner connect a circuit while a teammate watches.", "ar": "مدرب ينحني لمساعدة متعلم في توصيل دائرة كهربائية بينما تتابع زميلته."},
-  "/images/og-home.jpg": {"en": "San3a Academy: learn by making. A smart home hub, a robot car and 3D-printed jewelry on the brand's plum background", "ar": "صنعة أكاديمي: اتعلّم بإيدك. جهاز بيت ذكي وعربية روبوت ومجوهرات مطبوعة بالطباعة ثلاثية الأبعاد على خلفية الهوية"},
-  "/images/photos/hero-smart-device.jpg": {"en": "A smart device prototype in a laser-cut wooden case, with a small screen, an RFID card reader and an ESP32 board inside", "ar": "نموذج جهاز ذكي في علبة خشب مقصوصة بالليزر، فيه شاشة صغيرة وقارئ كروت RFID ولوحة ESP32"},
-  "/images/photos/hero-ai-robot-car.jpg": {"en": "A small robot car with a camera, an ultrasonic sensor and an ESP32 board on a four-wheel chassis", "ar": "عربية روبوت صغيرة بكاميرا وحساس موجات فوق صوتية ولوحة ESP32 على شاسيه بأربع عجلات"},
-  "/images/photos/hero-3d-print-jewelry.jpg": {"en": "A 3D-printed ring model beside the finished brass ring and a matching geometric pendant", "ar": "نموذج خاتم مطبوع بالطباعة ثلاثية الأبعاد جنب الخاتم النحاس النهائي وسلسلة بنفس الشكل الهندسي"},
-  "/images/photos/out-robot-car-build.jpg": {"en": "A robot car build: a geared motor and wheel held over its controller board, with block code on the laptop behind", "ar": "تجميع عربية روبوت: موتور بعجلة فوق لوحة التحكم، وكود بالبلوكات على اللابتوب وراها"},
-  "/images/photos/md-rfid-project-demo.jpg": {"en": "A hand taps an RFID tag on a laser-cut wooden homework-tracker prototype with an LCD screen.", "ar": "يد تمرّر بطاقة RFID على نموذج خشبي مقطوع بالليزر لتتبّع الواجبات مزوّد بشاشة LCD."},
-  "/images/photos/md-smart-home-model-exhibition.jpg": {"en": "Two Maker Diploma graduates fine-tune their laser-cut smart home model at the graduation exhibition.", "ar": "خريجان من دبلومة الميكر يضبطان نموذج منزل ذكي مقطوع بالليزر في معرض التخرج."}
+  "/images/photos/bc-cad-laser-cutter-loading.jpg": {
+    "en": "Learner placing a plywood sheet on the bed of a laser cutter.",
+    "ar": "متعلم يضع لوح خشب أبلكاش على سرير ماكينة القطع بالليزر."
+  },
+  "/images/photos/bc-esp32-smart-home-project.jpg": {
+    "en": "Learner smiling as she presents her cardboard smart-home model with an ESP32 board inside.",
+    "ar": "متعلمة تبتسم وهي تعرض نموذج منزل ذكي من الكرتون بداخله لوحة ESP32."
+  },
+  "/images/photos/bc-iot-block-coding-sensors.jpg": {
+    "en": "Learner writing block-based code for a sensor circuit wired on a breadboard.",
+    "ar": "متعلمة تكتب كودًا بالكتل البرمجية لدائرة حساسات موصّلة على لوحة التجارب."
+  },
+  "/images/photos/bc-iot-mentor-breadboard-wiring.jpg": {
+    "en": "Mentor guiding two learners as they wire sensors on a breadboard during an IoT session.",
+    "ar": "مرشدة توجّه متعلمَين أثناء توصيل الحساسات على لوحة التجارب في جلسة إنترنت الأشياء."
+  },
+  "/images/photos/bc-jewelry-learners-ring-mandrel.jpg": {
+    "en": "Two learners bending wire around a ring mandrel at an outdoor jewelry workshop table.",
+    "ar": "متعلمتان تشكّلان السلك حول قالب الخواتم على طاولة ورشة المجوهرات في الهواء الطلق."
+  },
+  "/images/photos/bc-jewelry-wire-ring-pliers.jpg": {
+    "en": "Hands shaping a brass-wire ring with jewelry pliers.",
+    "ar": "يدان تشكّلان خاتمًا من سلك النحاس الأصفر باستخدام زرادية المجوهرات."
+  },
+  "/images/photos/bc-lab-wide-iot-session.jpg": {
+    "en": "Learners building and coding projects in the San3a Academy lab while a mentor checks their work.",
+    "ar": "متعلمون يبنون مشروعاتهم ويبرمجونها في معمل صنعة أكاديمي بينما تتابع مرشدة عملهم."
+  },
+  "/images/photos/bc-physical-ai-ml-cycle-lesson.jpg": {
+    "en": "Instructor explaining the machine learning cycle next to a slide in a Physical AI session.",
+    "ar": "مدرّب يشرح دورة تعلّم الآلة بجوار شاشة العرض في جلسة الذكاء الاصطناعي المادي."
+  },
+  "/images/photos/bc-physical-ai-webcam-servo-coding.jpg": {
+    "en": "Learners programming a webcam and servo motors on a laptop during the Physical AI bootcamp.",
+    "ar": "متعلمتان تبرمجان كاميرا ويب ومحركات سيرفو على الحاسوب خلال معسكر الذكاء الاصطناعي المادي."
+  },
+  "/images/photos/edu-design-thinking-flipchart.jpg": {
+    "en": "Educator mapping ideas on a design-thinking flipchart covered with notes and sticky labels",
+    "ar": "مُعلّم يدوّن أفكاره على لوحة ورقية لمنهجية التفكير التصميمي مليئة بالملاحظات"
+  },
+  "/images/photos/edu-graduate-proud-attendance-device.jpg": {
+    "en": "Smiling teacher holding the classroom attendance and evaluation device he built",
+    "ar": "معلّم مبتسم يحمل جهاز تسجيل الحضور والتقييم الصفّي الذي صنعه بنفسه"
+  },
+  "/images/photos/edu-graduate-sensor-box-aswan.jpg": {
+    "en": "Teacher graduate presenting her laser-cut box with an ultrasonic sensor",
+    "ar": "معلّمة خريجة تعرض صندوقها المقطوع بالليزر المزوّد بحسّاس الموجات فوق الصوتية"
+  },
+  "/images/photos/edu-graduates-celebrating-cairo.jpg": {
+    "en": "EduMakers teacher graduates and mentors celebrating together at their project table",
+    "ar": "معلّمون خريجون من برنامج EduMakers مع مرشديهم يحتفلون معًا عند طاولة مشاريعهم"
+  },
+  "/images/photos/edu-quiz-bee-laser-cut-project.jpg": {
+    "en": "Laser-cut wooden classroom device with buttons and an LCD screen built by a teacher graduate",
+    "ar": "جهاز صفّي خشبي مقطوع بالليزر بأزرار وشاشة عرض، صنعه أحد المعلّمين الخريجين"
+  },
+  "/images/photos/edu-teacher-coding-arduino-kit.jpg": {
+    "en": "Teacher programming an Arduino kit on a laptop during an EduMakers training session",
+    "ar": "معلّم يبرمج لوحة أردوينو على حاسوبه خلال جلسة تدريب في برنامج EduMakers"
+  },
+  "/images/photos/edu-teacher-explaining-project-exhibition.jpg": {
+    "en": "Teacher explaining her project to visitors at the EduMakers graduation exhibition",
+    "ar": "معلّمة تشرح مشروعها للزوار في معرض تخرّج برنامج EduMakers"
+  },
+  "/images/photos/edu-teachers-arduino-assessment-lab.jpg": {
+    "en": "Teachers wiring an LED matrix to an Arduino and coding it during a hands-on assessment",
+    "ar": "معلّمات يوصّلن مصفوفة إضاءة بلوحة أردوينو ويبرمجنها خلال تقييم عملي"
+  },
+  "/images/photos/edu-teachers-joyful-3d-printed-parts.jpg": {
+    "en": "Three teachers smiling as they show the 3D-printed parts they designed",
+    "ar": "ثلاث معلّمات يبتسمن وهنّ يعرضن قطعًا صمّمنها وطبعنها بالطباعة ثلاثية الأبعاد"
+  },
+  "/images/photos/edu-teachers-writing-reflection-cards.jpg": {
+    "en": "Teachers writing ideas on activity cards during a group reflection session",
+    "ar": "معلّمات يكتبن أفكارهنّ على بطاقات نشاط خلال جلسة تأمل جماعية"
+  },
+  "/images/photos/edu-trainer-teaching-3d-design.jpg": {
+    "en": "Trainer explaining a 3D enclosure design to teachers working on laptops in the lab",
+    "ar": "مدرّبة تشرح تصميمًا ثلاثي الأبعاد لعلبة أمام معلّمين يعملون على حواسيبهم في المعمل"
+  },
+  "/images/photos/gen-boy-cnc-foam-piece.jpg": {
+    "en": "A smiling boy holds up a blue foam piece cut on a CNC machine during a community evening event.",
+    "ar": "طفل مبتسم يرفع قطعة من الفوم الأزرق مقطوعة بآلة CNC خلال فعالية مسائية مجتمعية."
+  },
+  "/images/photos/gen-community-iftar-laughter.jpg": {
+    "en": "Community members laugh together around wooden tables at an evening iftar gathering in a garden courtyard.",
+    "ar": "أفراد من المجتمع يضحكون معًا حول طاولات خشبية خلال إفطار جماعي مسائي في فناء حديقة."
+  },
+  "/images/photos/gen-family-circuit-workshop.jpg": {
+    "en": "Children, teens and parents wire LEDs onto wooden boards side by side at a long workshop table.",
+    "ar": "أطفال ومراهقون وأولياء أمور يوصلون مصابيح LED على ألواح خشبية جنبًا إلى جنب حول طاولة ورشة طويلة."
+  },
+  "/images/photos/gen-family-makerspace-session.jpg": {
+    "en": "Parents, children and mentors build cardboard and circuit projects at shared tables in a makerspace lined with tools and a CNC machine.",
+    "ar": "أولياء أمور وأطفال ومرشدون يصنعون مشاريع من الكرتون والدوائر الكهربائية حول طاولات مشتركة في مساحة تصنيع مليئة بالأدوات وآلة CNC."
+  },
+  "/images/photos/gen-funder-visit-group-hq.jpg": {
+    "en": "Visiting partners and team members pose together on the stone steps outside the San3a Tech building.",
+    "ar": "شركاء زائرون وأعضاء من الفريق يلتقطون صورة جماعية على الدرج الحجري أمام مبنى صنعة تك."
+  },
+  "/images/photos/gen-makeathon-team-projects.jpg": {
+    "en": "Four learners smile while holding their makeathon projects: a laser-cut robot car and breadboard circuits.",
+    "ar": "أربعة متعلمين يبتسمون وهم يحملون مشاريعهم في الميكاثون: سيارة روبوت مقطوعة بالليزر ودوائر على لوحات التجارب."
+  },
+  "/images/photos/gen-marquetry-star-maker.jpg": {
+    "en": "A smiling woman holds up a star she made from coloured wood veneer at a marquetry workshop.",
+    "ar": "سيدة مبتسمة ترفع نجمة صنعتها من قشرة خشب ملوّنة في ورشة لتطعيم الخشب."
+  },
+  "/images/photos/gen-rc-plane-workshop-group.jpg": {
+    "en": "Young makers and mentors smile while holding up a large blue-and-white model airplane at a hands-on workshop.",
+    "ar": "صنّاع شباب ومرشدون يبتسمون وهم يرفعون نموذج طائرة كبيرًا باللونين الأزرق والأبيض خلال ورشة عملية."
+  },
+  "/images/photos/gm-finished-projects-lineup.jpg": {
+    "en": "Colourful laser-cut projects built by Girls Make teams, including a smart compost bin and educational game boxes.",
+    "ar": "مشروعات ملوّنة مقطوعة بالليزر صنعتها فرق Girls Make، منها سلة سماد ذكية وصناديق ألعاب تعليمية."
+  },
+  "/images/photos/gm-girl-proud-swing-prototype.jpg": {
+    "en": "A smiling girl holds up a popsicle-stick swing she prototyped during a Girls Make session.",
+    "ar": "فتاة مبتسمة تعرض نموذج أرجوحة صنعته من أعواد خشبية خلال جلسة Girls Make."
+  },
+  "/images/photos/gm-girls-assembling-engraved-arduino-box.jpg": {
+    "en": "Two Girls Make participants assemble a laser-engraved wooden enclosure and wire its Arduino electronics.",
+    "ar": "مشاركتان في Girls Make تجمّعان صندوقًا خشبيًا محفورًا بالليزر وتوصّلان دوائر الأردوينو الخاصة به."
+  },
+  "/images/photos/gm-girls-wiring-robot-car.jpg": {
+    "en": "Three girls connect wires and a wheel to the Arduino board of a small robot car.",
+    "ar": "ثلاث فتيات يوصّلن الأسلاك وعجلة بلوحة أردوينو لسيارة روبوت صغيرة."
+  },
+  "/images/photos/gm-mentor-session-sponsor-banner.jpg": {
+    "en": "A mentor talks a team of girls through their project plan in front of the Girls Make sponsor and partners banner.",
+    "ar": "مرشدة تناقش خطة المشروع مع فريق من الفتيات أمام لافتة Girls Make التي تحمل شعارات الراعي والشركاء."
+  },
+  "/images/photos/gm-painting-pharaonic-panel.jpg": {
+    "en": "Hands paint laser-engraved pharaonic patterns on a wooden project panel.",
+    "ar": "أيادٍ تلوّن زخارف فرعونية محفورة بالليزر على لوح خشبي لمشروع."
+  },
+  "/images/photos/gm-team-assembling-laser-cut-enclosure.jpg": {
+    "en": "Three girls fit together the laser-cut wooden panels of their team project.",
+    "ar": "ثلاث فتيات يركّبن الألواح الخشبية المقطوعة بالليزر لمشروع فريقهن."
+  },
+  "/images/photos/gm-team-design-session-laptop.jpg": {
+    "en": "Three girls smile as they review their design work on a laptop during a Girls Make session.",
+    "ar": "ثلاث فتيات يبتسمن وهن يراجعن عملهن التصميمي على حاسوب محمول خلال جلسة Girls Make."
+  },
+  "/images/photos/gm-team-presenting-compost-project.jpg": {
+    "en": "A team of three girls presents its smart compost bin project to fellow participants.",
+    "ar": "فريق من ثلاث فتيات يعرض مشروع سلة السماد الذكية أمام زميلاتهن."
+  },
+  "/images/photos/kids-boys-block-coding.jpg": {
+    "en": "Two boys write block-based code on laptops in the studio",
+    "ar": "طفلان يكتبان برامج بلغة الكتل على أجهزة الحاسوب في الاستوديو"
+  },
+  "/images/photos/kids-boys-building-cardboard-city.jpg": {
+    "en": "Two boys build a large cardboard city model together in the studio",
+    "ar": "طفلان يبنيان معًا نموذج مدينة كبيرًا من الكرتون في الاستوديو"
+  },
+  "/images/photos/kids-finished-collage-project.jpg": {
+    "en": "Top view of a child's finished collage with clouds, pebbles and sea animals",
+    "ar": "منظر علوي لمشروع كولاج مكتمل لطفل يضم سحبًا وحصى وحيوانات بحرية"
+  },
+  "/images/photos/kids-girl-3d-pen.jpg": {
+    "en": "A girl concentrates while drawing with a 3D pen",
+    "ar": "طفلة تركّز أثناء الرسم بقلم الطباعة ثلاثية الأبعاد"
+  },
+  "/images/photos/kids-girl-coding-microbit.jpg": {
+    "en": "A girl codes a micro:bit program in a block editor on a laptop",
+    "ar": "طفلة تبرمج لوحة مايكروبت باستخدام محرر الكتل على حاسوب محمول"
+  },
+  "/images/photos/kids-girl-hot-glue-build.jpg": {
+    "en": "A girl uses a hot glue gun to assemble a cardboard model",
+    "ar": "طفلة تستخدم مسدس الغراء الساخن لتجميع نموذج من الكرتون"
+  },
+  "/images/photos/kids-girl-proud-with-project.jpg": {
+    "en": "A smiling girl stands with her finished circuit collage project",
+    "ar": "طفلة مبتسمة تقف بجانب مشروعها المكتمل من الكولاج والدوائر"
+  },
+  "/images/photos/kids-girls-with-instructor.jpg": {
+    "en": "Two smiling girls stand with their instructor at the workbench",
+    "ar": "طفلتان مبتسمتان تقفان مع مدربتهما بجانب طاولة العمل"
+  },
+  "/images/photos/kids-gluing-cardboard-houses.jpg": {
+    "en": "A girl glues small cardboard houses onto green artificial grass",
+    "ar": "طفلة تلصق بيوتًا صغيرة من الكرتون على عشب صناعي أخضر"
+  },
+  "/images/photos/kids-mentor-cardboard-city-build.jpg": {
+    "en": "A facilitator helps a boy add green turf to a cardboard city model",
+    "ar": "ميسّرة تساعد طفلًا في إضافة عشب أخضر إلى نموذج مدينة من الكرتون"
+  },
+  "/images/photos/kids-mentor-laser-cutter.jpg": {
+    "en": "A mentor shows a boy how to operate a laser cutter control panel",
+    "ar": "مرشد يوضح لطفل كيفية تشغيل لوحة التحكم في ماكينة القطع بالليزر"
+  },
+  "/images/photos/kids-smart-city-robot-cars.jpg": {
+    "en": "Finished cardboard smart-city models with small robot cars on display",
+    "ar": "نماذج مدن ذكية مكتملة من الكرتون مع سيارات روبوت صغيرة معروضة"
+  },
+  "/images/photos/md-best-project-awards.jpg": {
+    "en": "Graduates hold certificates and best-presentation trophies beside their instructors on stage.",
+    "ar": "خريجون يحملون الشهادات وجوائز أفضل عرض بجوار مدربيهم على المسرح."
+  },
+  "/images/photos/md-certificates-celebration.jpg": {
+    "en": "Graduates laugh and hold up their certificates with their instructors during the ceremony.",
+    "ar": "خريجون يضحكون ويرفعون شهاداتهم مع مدربيهم خلال حفل التخرج."
+  },
+  "/images/photos/md-class-of-2026-group.jpg": {
+    "en": "The Maker Diploma Class of 2026 gathers on stage with certificates after the graduation ceremony.",
+    "ar": "دفعة 2026 من دبلومة الميكر تجتمع على المسرح بشهاداتها بعد حفل التخرج."
+  },
+  "/images/photos/md-coding-microcontroller.jpg": {
+    "en": "Learners program a microcontroller on a laptop surrounded by electronics kits in the San3a lab.",
+    "ar": "متعلمون يبرمجون متحكمًا دقيقًا على الحاسوب وسط عُدد الإلكترونيات في معمل صنعة."
+  },
+  "/images/photos/md-graduate-presenting-project.jpg": {
+    "en": "A graduate explains her prototype to a visitor at the Maker Diploma graduation exhibition.",
+    "ar": "خريجة تشرح نموذجها الأولي لأحد الزوار في معرض تخرج دبلومة الميكر."
+  },
+  "/images/photos/md-graduation-exhibition-courtyard.jpg": {
+    "en": "Visitors crowd the university courtyard to explore graduates' projects at the Maker Diploma exhibition.",
+    "ar": "زوار يملؤون فناء الجامعة لاستكشاف مشاريع الخريجين في معرض دبلومة الميكر."
+  },
+  "/images/photos/md-lab-session-prototyping.jpg": {
+    "en": "Maker Diploma learners build and program electronics around a busy table in the San3a lab.",
+    "ar": "متعلمو دبلومة الميكر يبنون ويبرمجون الإلكترونيات حول طاولة مزدحمة في معمل صنعة."
+  },
+  "/images/photos/md-learner-wiring-sensors.jpg": {
+    "en": "A learner wires sensors and jumper cables at a workbench while a teammate programs on a laptop.",
+    "ar": "متعلمة توصّل الحساسات والأسلاك على طاولة العمل بينما يبرمج زميلها على الحاسوب."
+  },
+  "/images/photos/md-maker-wiring-breadboard.jpg": {
+    "en": "A young maker wires a breadboard circuit beside his laptop during a Maker Diploma lab session.",
+    "ar": "صانع شاب يوصّل دائرة على لوحة التجارب بجوار حاسوبه خلال جلسة عملية في دبلومة الميكر."
+  },
+  "/images/photos/md-mentor-guiding-circuit.jpg": {
+    "en": "An instructor leans in to help a learner connect a circuit while a teammate watches.",
+    "ar": "مدرب ينحني لمساعدة متعلم في توصيل دائرة كهربائية بينما تتابع زميلته."
+  },
+  "/images/og-home.jpg": {
+    "en": "San3a Academy: learn by making. A smart home hub, a robot car and 3D-printed jewelry on the brand's plum background",
+    "ar": "صنعة أكاديمي: اتعلّم بإيدك. جهاز بيت ذكي وعربية روبوت ومجوهرات مطبوعة بالطباعة ثلاثية الأبعاد على خلفية الهوية"
+  },
+  "/images/photos/hero-smart-device.jpg": {
+    "en": "A smart device prototype in a laser-cut wooden case, with a small screen, an RFID card reader and an ESP32 board inside",
+    "ar": "نموذج جهاز ذكي في علبة خشب مقصوصة بالليزر، فيه شاشة صغيرة وقارئ كروت RFID ولوحة ESP32"
+  },
+  "/images/photos/hero-ai-robot-car.jpg": {
+    "en": "A small robot car with a camera, an ultrasonic sensor and an ESP32 board on a four-wheel chassis",
+    "ar": "عربية روبوت صغيرة بكاميرا وحساس موجات فوق صوتية ولوحة ESP32 على شاسيه بأربع عجلات"
+  },
+  "/images/photos/hero-3d-print-jewelry.jpg": {
+    "en": "A 3D-printed ring model beside the finished brass ring and a matching geometric pendant",
+    "ar": "نموذج خاتم مطبوع بالطباعة ثلاثية الأبعاد جنب الخاتم النحاس النهائي وسلسلة بنفس الشكل الهندسي"
+  },
+  "/images/photos/out-robot-car-build.jpg": {
+    "en": "A robot car build: a geared motor and wheel held over its controller board, with block code on the laptop behind",
+    "ar": "تجميع عربية روبوت: موتور بعجلة فوق لوحة التحكم، وكود بالبلوكات على اللابتوب وراها"
+  },
+  "/images/photos/md-rfid-project-demo.jpg": {
+    "en": "A hand taps an RFID tag on a laser-cut wooden homework-tracker prototype with an LCD screen.",
+    "ar": "يد تمرّر بطاقة RFID على نموذج خشبي مقطوع بالليزر لتتبّع الواجبات مزوّد بشاشة LCD."
+  },
+  "/images/photos/md-smart-home-model-exhibition.jpg": {
+    "en": "Two Maker Diploma graduates fine-tune their laser-cut smart home model at the graduation exhibition.",
+    "ar": "خريجان من دبلومة الميكر يضبطان نموذج منزل ذكي مقطوع بالليزر في معرض التخرج."
+  },
+  "/images/photos/md-exhibition-smart-home-cuppy.jpg": {
+    "en": "Two Maker Diploma graduates smile behind their exhibition table, with their laser-cut Smart Home model and Cuppy, a box with a screen and an RFID reader.",
+    "ar": "خريجتين من دبلومة الميكر بيبتسموا ورا ترابيزة العرض، ومعاهم نموذج «البيت الذكي» المقطوع بالليزر و«Cuppy»، علبة بشاشة وقارئ RFID."
+  },
+  "/images/photos/bc-esp32-sensor-project-learners.jpg": {
+    "en": "Two learners show their ESP32 project: a dev board wired to a lit LED bar and infrared, ultrasonic, humidity and water-level sensors.",
+    "ar": "متعلمتين بيعرضوا مشروعهم بالـESP32: بوردة موصّلة بشريط LED منوّر وحساسات أشعة تحت الحمراء وموجات فوق صوتية ورطوبة ومستوى مياه."
+  },
+  "/images/photos/bc-iot-relay-circuit-thumbs-up.jpg": {
+    "en": "Three learners give a thumbs-up beside their Arduino Nano and relay circuit; one holds a small fan.",
+    "ar": "تلات متعلمين رافعين صوابعهم جنب دايرة Arduino Nano وريليه، وواحدة ماسكة مروحة صغيرة."
+  },
+  "/images/photos/bc-physical-ai-robot-arm-servos.jpg": {
+    "en": "A 3D-printed robotic arm driven by micro servos on a laser-cut base, wired to an Arduino Uno and a Bluetooth module.",
+    "ar": "دراع روبوت مطبوع ثلاثي الأبعاد بيتحرك بموتورات سيرفو صغيرة على قاعدة مقطوعة بالليزر، وموصّل بـArduino Uno وموديول Bluetooth."
+  },
+  "/images/photos/kit-laser-cut-enclosure-arduino-lcd.jpg": {
+    "en": "Hands assemble a laser-cut enclosure kit with an Arduino Uno, an LCD screen and a red button, following the wiring steps on a phone.",
+    "ar": "إيدين بتركّب كيت علبة مقطوعة بالليزر فيها Arduino Uno وشاشة LCD وزرار أحمر، ماشية على خطوات التوصيل من الموبايل."
+  },
+  "/images/photos/org-learners-laughing-fab-lab.jpg": {
+    "en": "Four young adults laugh together around a laptop in the fab lab, with a 3D printer and a laser cutter behind them.",
+    "ar": "أربع شباب بيضحكوا مع بعض حوالين لابتوب في الفاب لاب، ووراهم طابعة ثلاثية الأبعاد وماكينة قص بالليزر."
+  },
+  "/images/photos/md-exhibition-smart-home-build.jpg": {
+    "en": "Two Maker Diploma graduates work on their laser-cut Smart Home model, with sensors in its rooms, at the graduation exhibition.",
+    "ar": "خريجين من دبلومة الميكر بيشتغلوا على نموذج «البيت الذكي» المقطوع بالليزر، بحساسات في أوضه، في معرض التخرج."
+  },
+  "/images/photos/md-capstone-re-hand-prosthetic.jpg": {
+    "en": "A Maker Diploma graduate adjusts Re-Hand, her 3D-printed prosthetic hand prototype, at the graduation exhibition.",
+    "ar": "خريجة من دبلومة الميكر بتظبط «Re-Hand»، النموذج الأولي ليد صناعية مطبوعة ثلاثي الأبعاد، في معرض التخرج."
+  },
+  "/images/photos/md-capstone-ze7o-robot-car.jpg": {
+    "en": "A smiling Maker Diploma graduate holds ZE7O, his robot car with sensors.",
+    "ar": "خريج من دبلومة الميكر مبتسم وماسك «ZE7O»، عربية الروبوت بتاعته بالحساسات."
+  },
+  "/images/photos/md-capstone-fun-factory-box.jpg": {
+    "en": "A smiling Maker Diploma graduate holds her Fun Factory Box, a laser-cut busy board with gears, games, buttons and a screen.",
+    "ar": "خريجة من دبلومة الميكر مبتسمة وماسكة «Fun Factory Box»، لوحة أنشطة مقطوعة بالليزر فيها تروس وألعاب وزراير وشاشة."
+  },
+  "/images/photos/journal-alaa-elboushy.jpg": {
+    "en": "The Final Project Journal page of Alaa Elboushy’s Maker Journal, with her inspiration for a moving planter.",
+    "ar": "صفحة «Final Project Journal» في الـMaker Journal بتاع آلاء البوشي، وفيها الإلهام لأصيص الزرع اللي بيتحرك."
+  },
+  "/images/photos/journal-toka-osama.jpg": {
+    "en": "The Final Project Showcase page of Toka Osama’s Maker Journal: Magic Cube.",
+    "ar": "صفحة «Final Project Showcase» في الـMaker Journal بتاع تقى أسامة: Magic Cube."
+  },
+  "/images/photos/md-hero-3sam-ltr.jpg": {
+    "en": "3SAM the Humanoid, a Maker Diploma capstone with 3D-printed animatronic eyes, beside its Best Integration trophy at the graduation exhibition.",
+    "ar": "«3SAM the Humanoid»، مشروع تخرج من دبلومة الميكر بعيون متحركة مطبوعة ثلاثي الأبعاد، جنب كأس «أفضل دمج» في معرض التخرج."
+  },
+  "/images/photos/md-hero-3sam-rtl.jpg": {
+    "en": "3SAM the Humanoid, a Maker Diploma capstone with 3D-printed animatronic eyes, beside its Best Integration trophy at the graduation exhibition.",
+    "ar": "«3SAM the Humanoid»، مشروع تخرج من دبلومة الميكر بعيون متحركة مطبوعة ثلاثي الأبعاد، جنب كأس «أفضل دمج» في معرض التخرج."
+  }
 }

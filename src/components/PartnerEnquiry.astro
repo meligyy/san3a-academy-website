@@ -14,8 +14,8 @@ const ar = lang === 'ar';
 const pf = site.tally && site.tally.partner;
 const formId = pf ? (typeof pf === 'string' ? pf : pf[lang] || pf.en) : null;
 const asks = ar
-  ? ['مؤسستك ودورك فيها', 'عايزين تعملوا إيه: تدريب لفريقكم، أو يوم لفريقكم في فاب لاب إيچيبت، أو رعاية مقاعد أو برنامج، أو توظيف خريجين، أو تدريب مدرسين، أو إنشاء معمل تصنيع', 'لمين: كام شخص، وفين', 'التوقيت اللي في دماغكم والميزانية التقريبية']
-  : ['Your organisation and your role', 'What you’d like to do: train your team, plan a team day at Fab Lab Egypt, sponsor seats or a program, hire graduates, train educators or build a makerspace', 'Who it’s for: how many people, and where', 'Your timeline and a rough budget'];
+  ? ['مؤسستك ودورك فيها', 'عايزين تعملوا إيه: تدريب لفريقكم، أو رعاية مقاعد أو برنامج، أو توظيف خريجين، أو تدريب مدرسين، أو إنشاء معمل تصنيع', 'لمين: كام شخص، وفين', 'التوقيت اللي في دماغكم والميزانية التقريبية']
+  : ['Your organisation and your role', 'What you’d like to do: train your team, sponsor seats or a program, hire graduates, train educators or build a makerspace', 'Who it’s for: how many people, and where', 'Your timeline and a rough budget'];
 const subject = ar ? 'شراكة مع صنعة أكاديمي' : 'Partnership with San3a Academy';
 const body = (ar ? 'أهلًا فريق الشراكات،\n\n' : 'Hello partnerships team,\n\n') + asks.map((a) => `${a}:\n`).join('\n');
 const mail = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

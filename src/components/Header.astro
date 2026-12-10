@@ -38,8 +38,9 @@ const catalog = lp(lang, '/programs/');
 const applyHref = onProgram ? '#apply-form'
   : `${catalog}#catalog`;
 const interest = onProgram && !withForm;
-const applyLabel = interest ? L.register_interest : L.apply_now;
-const applyShort = interest ? (lang === 'ar' ? 'سجّل' : 'Register') : L.apply_short;
+// off a program page it opens the catalog, so it says "Find your program" (feedback, 2026-12), not "Apply now"
+const applyLabel = !onProgram ? L.find_program : interest ? L.register_interest : L.apply_now;
+const applyShort = !onProgram ? L.find_short : interest ? (lang === 'ar' ? 'سجّل' : 'Register') : L.apply_short;
 const applyTrack = onProgram ? (withForm ? 'apply_click' : 'interest_click') : undefined;
 
 // active states: the Programs trigger lights up across the catalog and program pages; dropdown

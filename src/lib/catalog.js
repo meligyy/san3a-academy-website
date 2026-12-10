@@ -111,6 +111,8 @@ export function cardFacts(p, lang, L, today = new Date().toISOString().slice(0, 
   if (p.status !== 'soon' && p.status !== 'closed' && !roundPast) {
     const when = firstPart(c.nextStart) || (roundStart ? shortDate(roundStart, lang) : '');
     if (when) start = (L.card_starts || `${L.starts} {d}`).replace('{d}', when);
+    // rolling programs have no single date: say how rounds work (feedback, 2026-12)
+    else if (p.status === 'rolling' && L.next_start_rolling) start = L.next_start_rolling;
   }
   const price = !p.funded && c.price ? c.price : '';
   let who = c.eligibility || c.level || '';

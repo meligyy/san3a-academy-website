@@ -42,6 +42,7 @@ const T = ar ? {
   switch_up: 'جديد هنا؟', switch_up_a: 'اعمل حساب', switch_in: 'عندك حساب؟', switch_in_a: 'ادخل',
   soon_t: 'الحسابات هتفتح مع منصة التعلّم قريب جدًا', soon_b: 'تسجيل الدخول هيشتغل هنا أول ما الكورسات الأونلاين تبدأ. سيب إيميلك وهنبلّغك أول واحد.',
   soon_btn: 'بلّغني أول ما تفتح', soon_alt: 'شوف البرامج',
+  pre_t: 'الكورسات الأونلاين والحسابات بتفتح قريب.', pre_a: 'بلّغني أول ما تفتح',
   aside_k: 'حساب صنعة أكاديمي', aside_t: 'تعلّمك كله في مكان واحد', aside_soon: 'قريبًا', with: 'كمّل بحساب', back: 'رجوع',
   aside_1: 'كورساتك ومواعيد جلساتك', aside_2: 'تقدّمك مشروع ورا مشروع', aside_3: 'شهاداتك جاهزة للمشاركة',
 } : {
@@ -64,6 +65,7 @@ const T = ar ? {
   switch_up: 'New here?', switch_up_a: 'Create an account', switch_in: 'Already have an account?', switch_in_a: 'Sign in',
   soon_t: 'Accounts open with our LMS, very soon', soon_b: 'Sign-in will work here the day our online courses launch. Leave your email and we’ll tell you first.',
   soon_btn: 'Notify me when it opens', soon_alt: 'Explore programs',
+  pre_t: 'Online courses and accounts open soon.', pre_a: 'Get notified',
   aside_k: 'San3a Academy account', aside_t: 'All your learning in one place', aside_soon: 'Coming soon', with: 'Continue with', back: 'Back',
   aside_1: 'Your courses and session dates', aside_2: 'Your progress, project by project', aside_3: 'Certificates, ready to share',
 };
@@ -112,6 +114,10 @@ const ICON = {
       </aside>
 
       <div class="auth-card">
+        {/* coming soon, said up front (feedback, 2026-12: the page looked live) */}
+        {cfg.mode === 'soon' && waitForm && (
+          <p class="auth-pre"><Icon name="spark" /><span>{T.pre_t} <a href={`https://tally.so/r/${waitForm}?lang=${lang}&source=lms_login_top`} target="_blank" rel="noopener" data-tally-popup={waitForm} data-source="lms_login_top" data-track="lms_waitlist">{T.pre_a}</a></span></p>
+        )}
         <div class="seg auth-tabs" role="group" aria-label={T.tabs}>
           <button type="button" data-auth-tab="signin" aria-pressed="true">{T.tab_in}</button>
           <button type="button" data-auth-tab="signup" aria-pressed="false">{T.tab_up}</button>
@@ -231,6 +237,10 @@ const ICON = {
 
   /* the card */
   .auth-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: 0 18px 44px rgba(36,13,24,.08); padding: clamp(18px, 3svh, 32px) clamp(18px, 2.6vw, 32px); }
+  .auth-pre { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 14px; padding: 9px 12px; border-radius: var(--radius-sm); background: var(--tint-red); color: #7A1016; font-size: .88rem; line-height: 1.45; }
+  .auth-pre :global(svg) { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--red); }
+  .auth-pre a { color: inherit; font-weight: 700; text-underline-offset: 2px; }
+  @media (max-height: 720px) { .auth-pre { margin-bottom: 10px; padding: 6px 10px; font-size: .84rem; } }
   .auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: var(--paper-alt); margin-bottom: var(--gap); }
   .auth-tabs button { min-height: 40px; border: 0; background: transparent; border-radius: 999px; font: inherit; font-weight: 700; color: var(--ink-3); cursor: pointer; }
   .auth-tabs button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(36,13,24,.12); }
