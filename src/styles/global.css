@@ -1312,16 +1312,26 @@ html[lang="ar"] .prose { max-width: 34rem; } /* ch follows Alexandria's very wid
 @media (max-width: 560px) { .btn { white-space: normal; text-align: center; } }
 
 /* pillars */
-/* home: the five pillars as one slim band under the hero */
-.pillars-band { background: #fff; border-bottom: 1px solid var(--line); padding: clamp(16px, 2vw, 22px) 0; }
-.pl-inner { display: flex; align-items: center; flex-wrap: wrap; gap: 10px clamp(14px, 2vw, 24px); }
-.pl-h { flex-basis: 100%; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 -2px; font-family: var(--f-body); font-size: var(--fs-label); font-weight: 800; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--detail); white-space: nowrap; }
-html[lang="ar"] .pl-h { letter-spacing: 0; font-size: .95rem; }
-.pl-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
-.pl-list li { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 999px; background: var(--tint-blush); color: var(--ink); font-weight: 700; font-size: .85rem; line-height: 1.3; }
-.pl-list svg { flex: none; width: 18px; height: 18px; color: var(--red); }
-.pl-more { white-space: nowrap; }
-@media (max-width: 760px) { .pl-list li { font-size: .85rem; padding: 6px 11px; } .pl-more { width: 100%; } }
+/* home: the five pillars under the hero, each with its one-line meaning */
+.pillars-home { background: #fff; padding: clamp(30px, 3.6vw, 48px) 0 clamp(28px, 3.4vw, 44px); border-bottom: 1px solid var(--line); }
+.pl-head { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; margin-bottom: clamp(18px, 2.2vw, 26px); }
+.pl-head .eyebrow { margin: 0; }
+.pl-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.pl-grid li { min-width: 0; padding: 2px clamp(14px, 1.8vw, 26px); border-inline-start: 1px solid var(--line); }
+.pl-grid li:first-child { padding-inline-start: 0; border-inline-start: 0; }
+.pl-grid li:last-child { padding-inline-end: 0; }
+.pl-grid .dicon { width: 40px; height: 40px; margin-bottom: 14px; color: var(--red); }
+.pl-grid h3 { margin: 0 0 6px; font-family: var(--f-sub); font-weight: 700; font-size: 1.04rem; line-height: 1.3; color: var(--ink); text-wrap: balance; }
+.pl-grid p { margin: 0; font-size: .9rem; line-height: 1.5; color: var(--ink-2); }
+html[lang="ar"] .pl-grid p { line-height: 1.7; }
+@media (max-width: 1080px) { .pl-grid li { padding-inline: 12px; } .pl-grid h3 { font-size: .98rem; } .pl-grid p { font-size: .86rem; } }
+/* phones and tablets in portrait: one swipeable row of cards (the next card peeks in) */
+@media (max-width: 860px) {
+  .pl-grid { display: grid; grid-auto-flow: column; grid-auto-columns: min(74%, 290px); grid-template-columns: none; gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 2px var(--gutter) 10px; scrollbar-width: none; }
+  .pl-grid::-webkit-scrollbar { display: none; }
+  .pl-grid li, .pl-grid li:first-child, .pl-grid li:last-child { scroll-snap-align: start; padding: 18px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+  .pl-grid .dicon { width: 34px; height: 34px; margin-bottom: 10px; }
+}
 .pillars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
 .pillar { padding: 22px 18px 6px; border-inline-start: 1px solid var(--line); }
 .pillar:first-child { border-inline-start: 0; }

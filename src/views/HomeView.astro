@@ -153,14 +153,23 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
     <div class="hero-stripes" aria-hidden="true">{[1,2,3,4,5,6,7,8].map((n) => <span style={`--n:${n}`}></span>)}</div>
   </section>
 
-  {/* Who we are, briefly: the academy's five pillars (feedback, 2026-12: they lived only on the Impact page) */}
-  <section class="pillars-band" aria-labelledby="pl-h">
-    <div class="container pl-inner">
-      <h2 class="pl-h" id="pl-h"><span class="diamond"></span>{ar ? 'اللي بنقف عشانه' : 'What we stand for'}</h2>
-      <ul class="pl-list">
-        {site.pillars.map((pl) => <li><Icon name={pl.icon || 'check'} /><span>{ar ? pl.ar : pl.en}</span></li>)}
+  {/* Who we are, briefly: the academy's five pillars, each with what it means (feedback, 2026-12: they lived only on
+      the Impact page). Five even columns on desktop; phones swipe through them. */}
+  <section class="pillars-home" aria-labelledby="pl-h">
+    <div class="container">
+      <div class="pl-head">
+        <h2 class="eyebrow" id="pl-h"><span class="diamond"></span>{ar ? 'اللي بنقف عشانه' : 'What we stand for'}</h2>
+        <a class="link-arrow" href={lp(lang, '/impact/')}>{ar ? 'أثرنا' : 'Our impact'} <Icon name="arrow" class="arrow" /></a>
+      </div>
+      <ul class="pl-grid">
+        {site.pillars.map((pl) => (
+          <li>
+            <Icon name={pl.icon || 'check'} diamond />
+            <h3>{ar ? pl.ar : pl.en}</h3>
+            <p>{ar ? pl.dar : pl.den}</p>
+          </li>
+        ))}
       </ul>
-      <a class="link-arrow pl-more" href={lp(lang, '/impact/')}>{ar ? 'أثرنا' : 'Our impact'} <Icon name="arrow" class="arrow" /></a>
     </div>
   </section>
 
