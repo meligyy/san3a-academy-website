@@ -2121,10 +2121,20 @@ html[lang="ar"] .hwt-more { letter-spacing: 0; text-transform: none; font-size: 
 .hj-item em { display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; font-style: normal; font-weight: 700; font-size: .76rem; color: #1E7A43; }
 .hj-item em svg { width: 13px; height: 13px; }
 /* the community: graduates' faces, then the numbers */
-.hc-faces { display: flex; flex-wrap: wrap; align-items: center; padding-inline-start: 10px; }
-.hc-face, .hc-more { width: 56px; height: 56px; border-radius: 50%; margin-inline-start: -10px; box-shadow: 0 0 0 3px #3B1421; object-fit: cover; background: rgba(255,255,255,.12); }
+.hc-faces { list-style: none; display: flex; flex-wrap: wrap; align-items: center; margin: 0; padding: 0; padding-inline-start: 10px; }
+.hc-faces li { display: flex; }
+/* every face links to that member's story; the red people icon to all stories */
+.hc-face-a, .hc-more { position: relative; display: block; flex: none; width: 56px; height: 56px; border-radius: 50%; margin-inline-start: -10px; box-shadow: 0 0 0 3px #3B1421; transition: transform .18s ease, box-shadow .18s ease; }
+.hc-face { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: rgba(255,255,255,.12); }
 .hc-more { display: grid; place-items: center; background: var(--red); color: #fff; }
 .hc-more svg { width: 24px; height: 24px; }
+.hc-face-a:hover, .hc-face-a:focus-visible, .hc-more:hover, .hc-more:focus-visible { z-index: 2; transform: translateY(-4px) scale(1.08); box-shadow: 0 0 0 3px #fff; }
+.hc-face-a:focus-visible, .hc-more:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+/* the name shows above the face on hover and keyboard focus */
+.hc-tip { position: absolute; bottom: calc(100% + 10px); inset-inline-start: 50%; translate: -50% 0; z-index: 3; padding: 5px 10px; border-radius: 8px; background: #fff; color: var(--night); font-size: .8rem; font-weight: 700; line-height: 1.2; white-space: nowrap; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .15s ease; }
+html[dir="rtl"] .hc-tip { translate: 50% 0; }
+.hc-face-a:hover .hc-tip, .hc-face-a:focus-visible .hc-tip, .hc-more:hover .hc-tip, .hc-more:focus-visible .hc-tip { opacity: 1; visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .hc-face-a, .hc-more, .hc-tip { transition: none; } .hc-face-a:hover, .hc-face-a:focus-visible, .hc-more:hover, .hc-more:focus-visible { transform: none; } }
 .hc-stats { list-style: none; display: flex; flex-wrap: wrap; gap: 14px 36px; margin: 22px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(255,255,255,.16); }
 .hc-stats b { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(2rem, 3.4vw, 2.8rem); line-height: 1; color: #fff; }
 .hc-stats span { display: block; margin-top: 6px; color: var(--on-dark-2); font-size: .95rem; }
@@ -2144,7 +2154,7 @@ html[lang="ar"] .hwt-more { letter-spacing: 0; text-transform: none; font-size: 
   .hj-item { padding: 7px; }
   .hj-item b { font-size: .78rem; }
   .hj-tag { display: none; }
-  .hc-face, .hc-more { width: 46px; height: 46px; }
+  .hc-face-a, .hc-more { width: 46px; height: 46px; }
 }
 
 .hwt-card--community .hwt-t { color: #fff; }

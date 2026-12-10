@@ -303,10 +303,19 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
               )}
               {sl.stats && (
                 <div class="hwt-vis hwt-comm">
-                  <div class="hc-faces" aria-hidden="true">
-                    {faces.map((f) => <Img class="hc-face" src={f.image} alt="" sizes="56px" width="56" height="56" loading="lazy" decoding="async" style={f.imageFocus ? `object-position:${f.imageFocus}` : undefined} />)}
-                    <span class="hc-more"><Icon name="users" /></span>
-                  </div>
+                  {/* each face opens that member's story (owner, 2026-12: "clickable for members"); the people icon opens them all */}
+                  <ul class="hc-faces">
+                    {faces.map((f) => (
+                      <li>
+                        <a class="hc-face-a" href={lp(lang, `/stories/#${f.slug}`)}>
+                          <Img class="hc-face" src={f.image} alt={t(f.name, lang)} sizes="56px" width="56" height="56" loading="lazy" decoding="async" style={f.imageFocus ? `object-position:${f.imageFocus}` : undefined} />
+                          <span class="sr-only"> · {L.full_story}</span>
+                          <span class="hc-tip" aria-hidden="true">{t(f.name, lang)}</span>
+                        </a>
+                      </li>
+                    ))}
+                    <li><a class="hc-more" href={lp(lang, '/stories/')}><Icon name="users" /><span class="sr-only">{L.all_stories}</span><span class="hc-tip" aria-hidden="true">{L.all_stories}</span></a></li>
+                  </ul>
                   <ul class="hc-stats">{sl.stats.map((st) => <li><b class="ltr">{st.n}</b><span>{st[lang] || st.en}</span></li>)}</ul>
                 </div>
               )}
