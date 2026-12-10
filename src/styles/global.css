@@ -992,6 +992,14 @@ html[lang="ar"] .pg-list figcaption { line-height: 1.6; }
 @media (max-width: 680px) { .pg-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* careers (feedback, 2026-12): roles, industries and where graduates are now, with a plain disclaimer */
+.cr-out { margin-bottom: clamp(22px, 3vw, 34px); }
+.cr-stats { list-style: none; margin: 0; padding: clamp(16px, 2vw, 22px) 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.cr-stats li { display: flex; align-items: baseline; gap: 12px; padding: 10px clamp(14px, 2vw, 24px); border-inline-start: 1px solid var(--line-2); }
+.cr-stats li:nth-child(3n + 1) { border-inline-start: 0; }
+.cr-stats b { flex: none; min-width: 3.2ch; font-family: Montserrat, var(--f-display); font-weight: 800; font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1; color: var(--red); }
+.cr-stats span { font-size: var(--fs-sm); line-height: 1.4; color: var(--ink-2); }
+.cr-src { margin: 8px 0 0; font-size: var(--fs-meta); color: var(--ink-3); }
+@media (max-width: 760px) { .cr-stats { grid-template-columns: minmax(0, 1fr); padding: 6px 0; } .cr-stats li { border-inline-start: 0; padding-block: 8px; } .cr-stats li + li { border-top: 1px solid var(--line-2); } }
 .cr-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
 .cr-grid .h-sm { margin: 0 0 12px; }
 .cr-roles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

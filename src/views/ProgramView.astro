@@ -46,12 +46,16 @@ const curated = (p.related || []).map(bySlug).filter((x) => x && x.slug !== p.sl
 const fill = programs.filter((x) => isListed(x) && x.slug !== p.slug && x.audience === p.audience && !x.funded && !curated.includes(x));
 const related = [...curated, ...fill].slice(0, 3);
 const progStories = stories.filter((x) => x.program === p.slug && x.quote && (!c.testimonial || (x.name?.en !== c.testimonial.name && x.name?.ar !== c.testimonial.name))).slice(0, 3);
+// one quotes section (feedback, 2026-12: a shorter page): with graduates' stories, the testimonial is one of the three
+const tq = c.testimonial?.quote ? { quote: c.testimonial.quote, name: c.testimonial.name, role: c.testimonial.role } : null;
+const quotes = progStories.length ? [...(tq ? [tq] : []), ...progStories.map((x) => ({ quote: x.quote[lang] || x.quote.en, name: x.name[lang] || x.name.en, role: x.role[lang] || x.role.en }))].slice(0, 3) : [];
 
 // A dated round that has already started is not "next" any more: drop the stale date (page and schema).
 const roundStart = p.nextRound?.start;
 const roundPast = !!roundStart && roundStart < today;
 const nextStart = roundPast ? '' : c.nextStart;
 const hasFees = !!(c.price || c.fees);
+const hasCareers = has(c.careers?.roles);
 
 const tabs = [
   ['overview', L.overview, true],
@@ -207,7 +211,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
             <div class="flex wrap gap-1 mt-2">{c.skills.map((k) => <span class="chip">{k}</span>)}</div>
           </div>
         )}
-        {has(c.outcomes) && (
+        {has(c.outcomes) && !hasCareers && (
           <div class="grid grid-2 mt-3">
             {c.outcomes.map((o) => (
               <div class="card card-pad">
@@ -218,7 +222,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
             ))}
           </div>
         )}
-        {c.outcomesSource && <p class="muted mt-1 fs-meta">{c.outcomesSource}</p>}
+        {c.outcomesSource && !hasCareers && <p class="muted mt-1 fs-meta">{c.outcomesSource}</p>}
       </div>
     </div>
   </section>
@@ -294,6 +298,15 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
           <h2 class="h-xl">{L.careers_title}</h2>
           <p class="lead">{L.careers_lead}</p>
         </div></div>
+        {/* graduate outcomes sit here, next to the roles (they were in Overview) */}
+        {has(c.outcomes) && (
+          <div class="cr-out">
+            <ul class="cr-stats">
+              {c.outcomes.map((o) => <li><b class="ltr num-accent" data-count>{o.n}</b><span>{statLabel(o.label, lang)}</span></li>)}
+            </ul>
+            {c.outcomesSource && <p class="cr-src">{c.outcomesSource}</p>}
+          </div>
+        )}
         <div class="cr-grid">
           <div>
             <h3 class="h-sm">{p.type === 'diploma' ? L.careers_roles : L.careers_roles_first}</h3>
@@ -340,7 +353,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
     </section>
   )}
 
-  {c.testimonial && c.testimonial.quote && (
+  {tq && quotes.length === 0 && (
     <section class="section section--tight">
       <div class="container" style="max-width:960px">
         <figure class="quote">
@@ -352,7 +365,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
     </section>
   )}
 
-  {progStories.length > 0 && (
+  {quotes.length > 0 && (
     <section class="section section--night">
       <div class="container">
         <div class="section-head"><div>
@@ -362,10 +375,10 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
           <a class="btn btn-outline" href={lp(lang, '/stories/')}>{L.all_stories} <Icon name="arrow" class="arrow" /></a>
         </div>
         <div class="grid grid-3">
-          {progStories.map((x) => (
+          {quotes.map((x) => (
             <figure style="margin:0;border-top:3px solid var(--red);padding-top:18px">
-              <blockquote style="margin:0 0 14px;font-family:var(--f-sub);font-weight:700;font-size:1.08rem;color:#fff;line-height:1.45">“{x.quote[lang] || x.quote.en}”</blockquote>
-              <figcaption style="color:var(--on-dark-2);font-size:var(--fs-sm)"><b style="color:#fff">{x.name[lang] || x.name.en}</b><br />{x.role[lang] || x.role.en}</figcaption>
+              <blockquote style="margin:0 0 14px;font-family:var(--f-sub);font-weight:700;font-size:1.08rem;color:#fff;line-height:1.45">“{x.quote}”</blockquote>
+              <figcaption style="color:var(--on-dark-2);font-size:var(--fs-sm)"><b style="color:#fff">{x.name}</b><br />{x.role}</figcaption>
             </figure>
           ))}
         </div>
