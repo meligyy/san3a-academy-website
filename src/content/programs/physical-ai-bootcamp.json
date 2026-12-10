@@ -94,7 +94,13 @@
     "projects": [
       {
         "title": "Voice-controlled lights",
-        "body": "Train a sound model and switch NeoPixel lights with your voice."
+        "body": "Train a sound model and switch NeoPixel lights with your voice.",
+        "mode": "inperson"
+      },
+      {
+        "title": "Voice-controlled light",
+        "body": "Train a sound model and turn the board’s RGB light red, blue or green with your voice.",
+        "mode": "online"
       },
       {
         "title": "Rock-paper-scissors classifier",
@@ -102,11 +108,23 @@
       },
       {
         "title": "Trash classifier",
-        "body": "An image model that sorts waste into categories."
+        "body": "An image model that sorts waste into categories.",
+        "mode": "inperson"
       },
       {
         "title": "Banknote classifier",
-        "body": "An image model that recognises banknotes."
+        "body": "An image model that recognises banknotes.",
+        "mode": "inperson"
+      },
+      {
+        "title": "Voice-controlled door",
+        "body": "Train “open” and “close” as a sound model and open or close the servo door with your voice.",
+        "mode": "online"
+      },
+      {
+        "title": "Image-controlled fan",
+        "body": "An image model that turns the fan on when it sees a cup and off when it sees nothing.",
+        "mode": "online"
       },
       {
         "title": "Motion-based model",
@@ -252,7 +270,7 @@
         },
         {
           "title": "Junior Creative Technologist",
-          "body": "Uses your image and sound model, NeoPixel and servo skills to build interactive experiences."
+          "body": "Uses your image and sound model, RGB lighting and servo skills to build interactive experiences."
         },
         {
           "title": "Data Annotation Specialist",
@@ -345,7 +363,13 @@
     "projects": [
       {
         "title": "إضاءة بتتحكم فيها بصوتك",
-        "body": "تدرّب نموذج صوت وتشغّل إضاءة NeoPixel بصوتك."
+        "body": "تدرّب نموذج صوت وتشغّل إضاءة NeoPixel بصوتك.",
+        "mode": "inperson"
+      },
+      {
+        "title": "إضاءة بتتحكم فيها بصوتك",
+        "body": "تدرّب نموذج صوت وتخلّي إضاءة الـRGB اللي على البوردة حمرا أو زرقا أو خضرا بصوتك.",
+        "mode": "online"
       },
       {
         "title": "مصنّف حجرة ورقة مقص",
@@ -353,11 +377,23 @@
       },
       {
         "title": "مصنّف المخلفات",
-        "body": "نموذج صور بيفرز المخلفات لأنواع."
+        "body": "نموذج صور بيفرز المخلفات لأنواع.",
+        "mode": "inperson"
       },
       {
         "title": "مصنّف العملات الورقية",
-        "body": "نموذج صور بيتعرف على العملات الورقية."
+        "body": "نموذج صور بيتعرف على العملات الورقية.",
+        "mode": "inperson"
+      },
+      {
+        "title": "باب بيتحكم فيه بصوتك",
+        "body": "تدرّب نموذج صوت على «افتح» و«اقفل» وتفتح باب السيرفو أو تقفله بصوتك.",
+        "mode": "online"
+      },
+      {
+        "title": "مروحة بتتحكم فيها بالصور",
+        "body": "نموذج صور بيشغّل المروحة لما يشوف كوباية، ويطفيها لما مايشوفش حاجة.",
+        "mode": "online"
       },
       {
         "title": "نموذج بيفهم الحركة",
@@ -503,7 +539,7 @@
         },
         {
           "title": "تقني مبدع جونيور",
-          "body": "بتستخدم مهاراتك في نماذج الصور والصوت وإضاءة NeoPixel والسيرفو علشان تبني تجارب تفاعلية."
+          "body": "بتستخدم مهاراتك في نماذج الصور والصوت وإضاءة الـRGB والسيرفو علشان تبني تجارب تفاعلية."
         },
         {
           "title": "أخصائي Data Annotation",

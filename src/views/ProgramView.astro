@@ -345,6 +345,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{L.projects}</span>
           <h2 class="h-xl">{c.projectsTitle || L.projects_title}</h2>
+          {onl?.projectsNote && <p class="ol-note" {...ON}>{onl.projectsNote}</p>}
         </div></div>
         <div class="grid grid-3">
           {projs.map((pr, i) => (
