@@ -135,4 +135,4 @@ San3a Academy is the education arm of San3a Tech, and its sister brand Fab Lab E
 
 A realistic making side income is built in this order: skills, one product, ten orders, honest pricing, a portfolio, and only then a machine. That keeps your risk small while you learn what people will pay for. A machine can always come later; the ability to design something people want is what makes it pay.
 
-**Ready to build the skills behind a making side income? [Apply to the Maker Diploma](../../programs/maker-diploma/)**: the Winter 2027 cohort starts on 14 December 2026, and the San3a Academy team will follow up with your next steps.
+**Ready to build the skills behind a making side income? [Apply to the Maker Diploma](../../programs/maker-diploma/)**: applications are open for the Summer 2027 cohort, which starts on 28 June 2027, and the San3a Academy team will follow up with your next steps.

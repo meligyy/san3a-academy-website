@@ -93,7 +93,7 @@ export function countText(n, lang, L) {
 
 export const arDigits = (v) => String(v).replace(/[0-9]/g, (c) => AR_DIGITS[+c]);
 
-const firstPart = (v) => String(v || '').split(' · ')[0].trim();
+const firstPart = (v) => String(v || '').split(/ · |، /)[0].trim(); // Arabic lists use '، '
 const AGE_EN = /^((?:adults?|ages?|aged)\s+\d+\s*(?:\+|[–-]\s*\d+)?)/i;
 const AGE_AR = /^((?:ال)?سن\s+(?:من\s+)?[٠-٩\d]+\s*(?:سنة\s*فأكتر|لـ?\s*[٠-٩\d]+\s*سنة))/;
 

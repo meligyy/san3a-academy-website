@@ -528,7 +528,7 @@
 
   // ---- program sub-nav: scroll spy (keeps the active tab in view), edge fades, header tuck + mobile apply bar ----
   var subnav = d.querySelector('[data-subnav]');
-  var subStrip = subnav && (subnav.querySelector('.subnav-tabs') || subnav.querySelector('.container')); // program pages scroll .subnav-tabs
+  var subStrip = subnav && subnav.querySelector('.container');
   var heroEnd = d.querySelector('[data-hero-end]');
   if (subnav && subStrip) {
     var spyItems = Array.prototype.slice.call(subStrip.querySelectorAll('a[href^="#"]:not(.btn)'))

@@ -93,8 +93,8 @@ const heroFacts = [
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v }));
 
 // Mobile apply bar: the deciding facts (start + cost), not the title the visitor already knows.
-const firstPart = (v) => String(v || '').split(' · ')[0].trim();
-const barLead = p.status === 'soon' ? L.status_soon : nextStart ? `${L.starts} ${firstPart(nextStart)}` : p.status === 'rolling' ? L.status_rolling : '';
+const firstPart = (v) => String(v || '').split(/ · |، /)[0].trim();
+const barLead = p.status === 'soon' ? (c.statusLabel || L.status_soon) : nextStart ? `${L.starts} ${firstPart(nextStart)}` : p.status === 'rolling' ? L.status_rolling : '';
 const barFacts = [barLead, c.price, firstPart(c.duration)].filter(Boolean).slice(0, 2);
 
 const statusKey = `status_${p.status || 'open'}`;
@@ -199,7 +199,7 @@ const ON = { 'data-mode': 'online' };
           )}
           <div class="ph-cta">
             <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} {...IN}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
-            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify} <Icon name="arrow" class="arrow" /></a>}
+            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
@@ -228,12 +228,8 @@ const ON = { 'data-mode': 'online' };
   <div data-hero-end></div>
 
   <nav class="subnav" data-subnav aria-label={L.program_sections}>
-    {/* the tabs scroll; Apply stays at the end of this pinned bar on tablets and desktops, so the main action is
-        always one click away (feedback, 2026-12); phones have the bottom apply bar instead */}
-    <div class="container subnav-row">
-      <div class="subnav-tabs">{tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}</div>
-      <a class="btn btn-primary btn-sm subnav-apply" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
-      {onl && <a class="btn btn-primary btn-sm subnav-apply" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}</a>}
+    <div class="container">
+      {tabs.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
     </div>
   </nav>
 
@@ -484,7 +480,7 @@ const ON = { 'data-mode': 'online' };
             <div class="card card-pad">
               <div class="price">{onl.price || L.online_fee_fallback}</div>
               <p class="muted">{L.online_fees_body}</p>
-              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}</a>
+              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>
             </div>
           </div>
         )}
@@ -547,7 +543,7 @@ const ON = { 'data-mode': 'online' };
           <div class="interest-card ol-apply" {...ON}>
             <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
             {onl.lead && <p class="muted">{onl.lead}</p>}
-            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify} <Icon name="arrow" class="arrow" /></a>
+            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>
           </div>
         </>
       )}
@@ -584,6 +580,6 @@ const ON = { 'data-mode': 'online' };
     <span class="m-facts" {...IN}>{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
     <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
     {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{onl.duration && <span class="m-f">{cut(onl.duration)}</span>}</span>}
-    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}</a>}
+    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>}
   </div>
 </Base>

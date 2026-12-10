@@ -130,7 +130,7 @@ The fastest way to settle the 3D printing vs laser cutting debate is to use both
 If you're looking for hands-on rapid prototyping training in Egypt, here are two ways in:
 
 - **[CAD & Digital Fabrication](../../programs/cad-digital-fabrication/)**: learn to design in CAD and make with laser cutters and 3D printers through hands-on projects.
-- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program of about 11 weeks, with a full module on CAD, Laser & 3D Printing, that takes you from idea to working prototype. No prior technical experience is needed, and the Winter 2027 cohort is enrolling now.
+- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program of about 11 weeks, with a full module on CAD, Laser & 3D Printing, that takes you from idea to working prototype. No prior technical experience is needed, and applications are open for the Summer 2027 cohort.
 
 All our courses are 100% practical and project-based. Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details. Curious where 3D printing can take you beyond plastic parts? See how a printed model becomes a cast piece in [From 3D Print to Jewelry](../from-3d-print-to-jewelry/).
 

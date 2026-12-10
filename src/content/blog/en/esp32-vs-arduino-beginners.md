@@ -132,7 +132,7 @@ The fastest way to learn is to wire, upload, fail, fix and finally watch your ow
 If you're looking for an ESP32 course in Egypt, there are two ways in:
 
 - **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: a hybrid program for beginners where you learn the ESP32 board and build your own smart device in 10 weeks.
-- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program (about 11 weeks) that takes you from idea to working prototype, with modules including Electricity & Circuits, Microcontroller Programming and Device Communication. No prior technical experience is needed, and the Winter 2027 cohort is enrolling now.
+- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program (about 11 weeks) that takes you from idea to working prototype, with modules including Electricity & Circuits, Microcontroller Programming and Device Communication. No prior technical experience is needed, and applications are open for the Summer 2027 cohort.
 
 Signing up for ESP32 for Beginners starts with a short form, and our team follows up on WhatsApp with dates, fees and details; the Maker Diploma has its own application and interview. Thinking further ahead? Our [embedded systems career roadmap](../embedded-systems-career-roadmap/) shows where these skills lead.
 

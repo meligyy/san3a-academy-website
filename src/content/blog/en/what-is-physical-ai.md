@@ -113,7 +113,7 @@ Physical AI is learned with your hands, and that's how San3a Academy teaches. We
 If you're looking for an AI robotics course in Egypt, two programs fit:
 
 - **[Physical AI Bootcamp](../../programs/physical-ai-bootcamp/)** explores tangible AI applications beyond the screen: AI you can see, touch and test on a workbench.
-- **[Maker Diploma](../../programs/maker-diploma/)**, our flagship hybrid program of about 11 weeks, builds the foundation underneath: smart device fundamentals, CAD with laser cutting and 3D printing, electricity and circuits, microcontroller programming and device communication, ending in a working capstone prototype. No prior technical experience is needed, and the Winter 2027 cohort is enrolling now.
+- **[Maker Diploma](../../programs/maker-diploma/)**, our flagship hybrid program of about 11 weeks, builds the foundation underneath: smart device fundamentals, CAD with laser cutting and 3D printing, electricity and circuits, microcontroller programming and device communication, ending in a working capstone prototype. No prior technical experience is needed, and applications are open for the Summer 2027 cohort.
 
 Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details.
 

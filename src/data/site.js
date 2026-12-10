@@ -107,10 +107,10 @@ export const site = {
   jobStat: { n: '42%', en: 'of graduates said the Maker Diploma helped them find a better job.', ar: 'من الخريجين قالوا إن دبلومة الميكر ساعدتهم يلاقوا شغل أفضل.', source: { en: 'San3a Academy graduate survey', ar: 'استبيان خريجي صنعة أكاديمي' } },
 
   pillars: [
-    { en: 'Employability & Upskilling', ar: 'التوظيف وتطوير المهارات', den: 'Skills that get people hired — proven by the projects they build.', dar: 'مهارات بتفتح أبواب الشغل — وبيثبتها المشروع اللي بتبنيه.' },
-    { en: 'Innovation in Education', ar: 'الابتكار في التعليم', den: 'New ways to teach and learn, tested in our own studios first.', dar: 'طرق جديدة للتعليم والتعلّم، بنجربها في ستوديوهاتنا الأول.' },
-    { en: 'STEAM & Creative Learning', ar: 'STEAM والتعلّم الإبداعي', den: 'Science, technology, engineering, art and maths, learned by making.', dar: 'العلوم والتكنولوجيا والهندسة والفنون والرياضيات، بنتعلمها بالتصنيع.' },
-    { en: 'Community & Sustainability', ar: 'المجتمع والاستدامة', den: 'Makers who repair, reuse and build for their own communities.', dar: 'صُنّاع بيصلّحوا ويعيدوا الاستخدام ويبنوا لمجتمعاتهم.' },
-    { en: 'Access & Inclusion', ar: 'الإتاحة والشمول', den: 'Scholarships, women in tech and programs beyond Cairo.', dar: 'منح، ودعم للبنات في التكنولوجيا، وبرامج خارج القاهرة.' },
+    { icon: 'level', en: 'Employability & Upskilling', ar: 'التوظيف وتطوير المهارات', den: 'Skills that get people hired — proven by the projects they build.', dar: 'مهارات بتفتح أبواب الشغل — وبيثبتها المشروع اللي بتبنيه.' },
+    { icon: 'spark', en: 'Innovation in Education', ar: 'الابتكار في التعليم', den: 'New ways to teach and learn, tested in our own studios first.', dar: 'طرق جديدة للتعليم والتعلّم، بنجربها في ستوديوهاتنا الأول.' },
+    { icon: 'tool', en: 'STEAM & Creative Learning', ar: 'STEAM والتعلّم الإبداعي', den: 'Science, technology, engineering, art and maths, learned by making.', dar: 'العلوم والتكنولوجيا والهندسة والفنون والرياضيات، بنتعلمها بالتصنيع.' },
+    { icon: 'users', en: 'Community & Sustainability', ar: 'المجتمع والاستدامة', den: 'Makers who repair, reuse and build for their own communities.', dar: 'صُنّاع بيصلّحوا ويعيدوا الاستخدام ويبنوا لمجتمعاتهم.' },
+    { icon: 'heart', en: 'Access & Inclusion', ar: 'الإتاحة والشمول', den: 'Scholarships, women in tech and programs beyond Cairo.', dar: 'منح، ودعم للبنات في التكنولوجيا، وبرامج خارج القاهرة.' },
   ],
 };

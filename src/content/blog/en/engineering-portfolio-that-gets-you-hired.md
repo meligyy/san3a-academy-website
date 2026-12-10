@@ -124,4 +124,4 @@ To choose which skills to showcase, read our guide to the [hands-on tech skills 
 
 You don't need ten projects or a perfect website to begin. You need one real problem, one well-documented build and a clear story about what you learned. Photograph every stage, publish it with a solid README, rehearse your walkthrough, then do it again.
 
-**Ready to build an anchor project worth showing?** [Apply for the Winter 2027 Maker Diploma cohort](../../programs/maker-diploma/), and the San3a Academy team will follow up with your next steps.
+**Ready to build an anchor project worth showing?** [Apply for the Summer 2027 Maker Diploma cohort](../../programs/maker-diploma/), and the San3a Academy team will follow up with your next steps.

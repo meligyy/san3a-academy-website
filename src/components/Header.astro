@@ -42,6 +42,10 @@ const interest = onProgram && !withForm;
 const applyLabel = !onProgram ? L.find_program : interest ? L.register_interest : L.apply_now;
 const applyShort = !onProgram ? L.find_short : interest ? (lang === 'ar' ? 'سجّل' : 'Register') : L.apply_short;
 const applyTrack = onProgram ? (withForm ? 'apply_click' : 'interest_click') : undefined;
+// a program with an online version (owner, 2026-12): in its online view the same button offers the online waitlist
+const progOnline = onProgram && prog.online ? (prog.online[lang] || prog.online.en) : null;
+const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
+const onlineApply = progOnline && waitForm ? { href: `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${prog.slug}`, form: waitForm, source: `online_${prog.slug}` } : null;
 
 // active states: the Programs trigger lights up across the catalog and program pages; dropdown
 // triggers light up when one of their pages is current
@@ -189,7 +193,8 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       <a class="lang-switch" href={switchHref} lang={other} hreflang={other} title={L.lang_switch_label} data-keep-state={keepState}><Flag lang={other} /><span class="sr-only">{L.lang_switch}</span></a>
       {/* Sign in: the account page (/login/), which signs people in with Google, Apple, Facebook or email */}
       <a class="btn btn-outline btn-sm btn-signin" href={lp(lang, '/login/')} aria-current={path === '/login/' ? 'page' : undefined} data-track="signin_click">{signinLabel}</a>
-      <a class="btn btn-primary btn-sm btn-apply" href={applyHref} data-track={applyTrack}><span class="lbl-long">{applyLabel}</span><span class="lbl-short">{applyShort}</span></a>
+      <a class="btn btn-primary btn-sm btn-apply" href={applyHref} data-track={applyTrack} data-mode={onlineApply ? 'inperson' : undefined}><span class="lbl-long">{applyLabel}</span><span class="lbl-short">{applyShort}</span></a>
+      {onlineApply && <a class="btn btn-primary btn-sm btn-apply" href={onlineApply.href} target="_blank" rel="noopener" data-tally-popup={onlineApply.form} data-source={onlineApply.source} data-track="online_waitlist" data-mode="online"><span class="lbl-long">{L.online_notify}</span><span class="lbl-short">{L.online_notify_short}</span><span class="sr-only"> ({L.opens_form})</span></a>}
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-toggle data-label-open={L.menu} data-label-close={L.close_menu}>
         <span class="sr-only" data-drawer-label>{L.menu}</span><Icon name="menu" class="i-open" /><Icon name="close" class="i-close" />
       </button>
@@ -234,7 +239,8 @@ const progCurrent = (p) => (path === `/programs/${p.slug}/` ? 'page' : undefined
       </ul>
     </div>
     <div class="drawer-cta">
-      <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack}>{applyLabel}</a>
+      <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} data-mode={onlineApply ? 'inperson' : undefined}>{applyLabel}</a>
+      {onlineApply && <a class="btn btn-primary btn-lg" href={onlineApply.href} target="_blank" rel="noopener" data-tally-popup={onlineApply.form} data-source={onlineApply.source} data-track="online_waitlist" data-mode="online">{L.online_notify}<span class="sr-only"> ({L.opens_form})</span></a>}
     </div>
   </nav>
 </header>

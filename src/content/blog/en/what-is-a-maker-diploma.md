@@ -21,7 +21,7 @@ faq:
   - q: "What do I leave the Maker Diploma with?"
     a: "You leave with a working prototype from your capstone project and a certificate that can be verified online."
   - q: "How do I apply, and can I pay in installments?"
-    a: "You apply through a short form, go through screening and an interview, and then pay once accepted. Installment and early-bird options exist, and the Winter 2027 cohort is enrolling now."
+    a: "You apply through a short form, go through screening and an interview, and then pay once accepted. Instalment and early-bird options exist, and applications are open for the Summer 2027 cohort."
 ---
 
 You have an idea for a device. Maybe it's a sensor that warns your family when the water tank is nearly empty, a smarter display for a shop or a small tool that would make your daily work easier. You've watched the tutorials. You may even have bought an Arduino kit that is now gathering dust. And you're still stuck in the gap between "I have an idea" and "I built something that works." A **maker diploma** is designed to close exactly that gap. In this guide, we explain what a maker diploma in Egypt actually involves, how San3a Academy's 11-week program is structured, who it suits and what graduates report happened next.
@@ -114,10 +114,10 @@ Admission takes four simple steps:
 3. **Acceptance,** after which the team shares your next steps.
 4. **Payment,** with installment and early-bird options available.
 
-Cohorts run in summer and winter, and the **Winter 2027 cohort is enrolling now**. Because early-bird options exist, it pays to apply early. Before you do, jot down one or two problems you'd love to solve. You don't need a finished idea; you need curiosity and a starting point.
+Cohorts run in summer and winter, and **applications are open for the Summer 2027 cohort**, which starts on 28 June 2027. Because early-bird options exist, it pays to apply early. Before you do, jot down one or two problems you'd love to solve. You don't need a finished idea; you need curiosity and a starting point.
 
 ## From idea to working prototype: your next step
 
 A maker diploma isn't about collecting another certificate. It's about the moment something you imagined lights up, moves or sends its first message, because you designed it, made it and coded it yourself. As San3a puts it: "We exist to turn potential into possibility." If you've been stuck between idea and prototype, 11 weeks is a short time to close that gap.
 
-**Ready to start? [Apply for the Winter 2027 Maker Diploma cohort](../../programs/maker-diploma/)**, and our team will follow up with dates, fees and everything you need to know.
+**Ready to start? [Apply for the Summer 2027 Maker Diploma cohort](../../programs/maker-diploma/)**, and our team will follow up with dates, fees and everything you need to know.

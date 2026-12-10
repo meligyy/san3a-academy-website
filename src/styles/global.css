@@ -936,20 +936,11 @@ html:has([data-subnav]) main .section:where(:not(.section--alt, .section--night,
 .subnav .container::-webkit-scrollbar { display: none; }
 .subnav a { padding: 14px 12px; text-decoration: none; font-weight: 600; color: var(--ink-2); white-space: nowrap; border-bottom: 3px solid transparent; font-size: .96rem; }
 .subnav a:hover, .subnav a.is-active { color: var(--ink); border-bottom-color: var(--red); }
-/* program pages: the tabs scroll inside .subnav-tabs and Apply stays at the end of the pinned bar */
-.subnav .subnav-row { overflow: visible; gap: 16px; }
-.subnav-tabs { flex: 1; min-width: 0; display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-.subnav-tabs::-webkit-scrollbar { display: none; }
-.subnav .subnav-apply { flex: none; min-height: 40px; padding: .4em 1.1em; border-bottom: 0; color: #fff; }
-.subnav .subnav-apply:hover { color: #fff; }
-@media (max-width: 760px) { .subnav .subnav-apply { display: none; } }
-/* tablets and desktops: that Apply replaces the header's on a program page (the hero has its own button) */
-@media (min-width: 761px) { body:has(.subnav-apply) .header-actions .btn-apply { display: none; } }
 /* phones: the strip fades at an edge that has more tabs behind it */
 @media (max-width: 760px) {
-  :is(.subnav .container, .subnav-tabs).fade-l { -webkit-mask-image: linear-gradient(90deg, transparent, #000 28px); mask-image: linear-gradient(90deg, transparent, #000 28px); }
-  :is(.subnav .container, .subnav-tabs).fade-r { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
-  :is(.subnav .container, .subnav-tabs).fade-l.fade-r { -webkit-mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); }
+  .subnav .container.fade-l { -webkit-mask-image: linear-gradient(90deg, transparent, #000 28px); mask-image: linear-gradient(90deg, transparent, #000 28px); }
+  .subnav .container.fade-r { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  .subnav .container.fade-l.fade-r { -webkit-mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent, #000 28px, #000 calc(100% - 28px), transparent); }
   /* program pages: the site header slides away while scrolling down (site.js), leaving only the sub-nav */
   body.hdr-tuck .site-header { transition: transform .25s ease; }
   body.hdr-tuck .subnav { transition: top .25s ease; }

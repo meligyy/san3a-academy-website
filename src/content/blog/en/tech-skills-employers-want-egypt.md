@@ -122,4 +122,4 @@ Prefer to start smaller? [ESP32 for Beginners](../../programs/esp32-for-beginner
 
 The hands-on tech skills employers in Egypt are looking for aren't a secret: prototyping, embedded and IoT work, CAD and fabrication, sensor data, problem-solving, teamwork and documentation, tied together in a portfolio. What sets candidates apart is evidence. Start with one real problem, build it, document it and share it. Then do it again.
 
-**Ready to turn your skills into proof?** [Apply for the Winter 2027 Maker Diploma cohort](../../programs/maker-diploma/), and the San3a Academy team will follow up with your next steps.
+**Ready to turn your skills into proof?** [Apply for the Summer 2027 Maker Diploma cohort](../../programs/maker-diploma/), and the San3a Academy team will follow up with your next steps.

@@ -158,7 +158,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
     <div class="container pl-inner">
       <h2 class="pl-h" id="pl-h"><span class="diamond"></span>{ar ? 'اللي بنقف عشانه' : 'What we stand for'}</h2>
       <ul class="pl-list">
-        {site.pillars.map((pl, i) => <li><Icon name={['level', 'spark', 'tool', 'users', 'heart'][i] || 'check'} /><span>{ar ? pl.ar : pl.en}</span></li>)}
+        {site.pillars.map((pl) => <li><Icon name={pl.icon || 'check'} /><span>{ar ? pl.ar : pl.en}</span></li>)}
       </ul>
       <a class="link-arrow pl-more" href={lp(lang, '/impact/')}>{ar ? 'أثرنا' : 'Our impact'} <Icon name="arrow" class="arrow" /></a>
     </div>

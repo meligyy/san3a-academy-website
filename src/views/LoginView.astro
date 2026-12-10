@@ -116,7 +116,7 @@ const ICON = {
       <div class="auth-card">
         {/* coming soon, said up front (feedback, 2026-12: the page looked live) */}
         {cfg.mode === 'soon' && waitForm && (
-          <p class="auth-pre"><Icon name="spark" /><span>{T.pre_t} <a href={`https://tally.so/r/${waitForm}?lang=${lang}&source=lms_login_top`} target="_blank" rel="noopener" data-tally-popup={waitForm} data-source="lms_login_top" data-track="lms_waitlist">{T.pre_a}</a></span></p>
+          <p class="auth-pre"><Icon name="spark" /><span>{T.pre_t} <a href={`https://tally.so/r/${waitForm}?lang=${lang}&source=lms_login_top`} target="_blank" rel="noopener" data-tally-popup={waitForm} data-source="lms_login_top" data-track="lms_waitlist">{T.pre_a}<span class="sr-only"> ({L.opens_form})</span></a></span></p>
         )}
         <div class="seg auth-tabs" role="group" aria-label={T.tabs}>
           <button type="button" data-auth-tab="signin" aria-pressed="true">{T.tab_in}</button>

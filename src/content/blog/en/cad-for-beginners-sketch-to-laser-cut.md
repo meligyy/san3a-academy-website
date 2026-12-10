@@ -113,7 +113,7 @@ Reading about kerf helps; watching your first part press-fit perfectly is when i
 If you're looking for a CAD course in Cairo, here are two ways in:
 
 - **[CAD & Digital Fabrication](../../programs/cad-digital-fabrication/)**: learn to design in CAD and make with laser cutters and 3D printers through hands-on projects.
-- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program of about 11 weeks, with a full module on CAD, Laser & 3D Printing, that takes you from idea to working prototype. No prior technical experience is needed, and the Winter 2027 cohort is enrolling now.
+- **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program of about 11 weeks, with a full module on CAD, Laser & 3D Printing, that takes you from idea to working prototype. No prior technical experience is needed, and applications are open for the Summer 2027 cohort.
 
 All our courses are 100% practical and project-based. Registration starts with a short form, and our team follows up on WhatsApp with dates, fees and details. Every design you make is also portfolio material; see our guide to an [engineering portfolio that gets you hired](../engineering-portfolio-that-gets-you-hired/).
 
