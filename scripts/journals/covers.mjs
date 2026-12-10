@@ -1,0 +1,36 @@
+// Maker Journals importer, step 6: write the showcase covers (from covers.py) and a contact sheet to check them.
+// Replace covers with the showcase photo where one was found; update the cover size in the content file.
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
+const require = createRequire(path.join(REPO, 'package.json'));
+const sharp = require('sharp');
+const SP = path.resolve(process.env.JOURNALS_WORK || path.join(REPO, '.journals-work'));
+let n = 0;
+for (const f of fs.readdirSync(`${SP}/showcase`)) {
+  const slug = f.replace(/\.jpg$/, '');
+  const cf = `${REPO}/src/content/journals/${slug}.json`;
+  if (!fs.existsSync(cf)) continue;
+  const j = JSON.parse(fs.readFileSync(cf, 'utf8'));
+  let buf;
+  try { buf = await sharp(`${SP}/showcase/${f}`).rotate().resize({ width: 1000, withoutEnlargement: true }).jpeg({ quality: 72, progressive: true, mozjpeg: true }).toBuffer(); } catch { continue; }
+  const m = await sharp(buf).metadata();
+  if (m.width < 400) continue; // too small to be a cover
+  fs.mkdirSync(`${REPO}/public/journals/${slug}`, { recursive: true });
+  fs.writeFileSync(`${REPO}/public/journals/${slug}/cover.jpg`, buf);
+  j.cover = { src: `/journals/${slug}/cover.jpg`, w: m.width, h: m.height };
+  fs.writeFileSync(cf, JSON.stringify(j, null, 1) + '\n');
+  n++;
+}
+console.log('covers replaced', n);
+// contact sheet of all covers (for a visual check)
+const files = fs.readdirSync(`${REPO}/src/content/journals`).map((f) => JSON.parse(fs.readFileSync(`${REPO}/src/content/journals/${f}`, 'utf8'))).filter((j) => j.cover);
+const W = 160, H = 120, cols = 16;
+const tiles = [];
+for (const [i, j] of files.entries()) {
+  const t = await sharp(`${REPO}/public${j.cover.src}`).resize(W, H, { fit: 'cover' }).toBuffer();
+  tiles.push({ input: t, left: (i % cols) * W, top: Math.floor(i / cols) * H });
+}
+await sharp({ create: { width: cols * W, height: Math.ceil(files.length / cols) * H, channels: 3, background: '#fff' } }).composite(tiles).jpeg({ quality: 70 }).toFile(`${SP}/contact.jpg`);
+console.log('sheet', files.length);
