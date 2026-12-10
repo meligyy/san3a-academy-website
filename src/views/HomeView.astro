@@ -161,7 +161,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         <h2 class="eyebrow" id="pl-h"><span class="diamond"></span>{ar ? 'اللي بنقف عشانه' : 'What we stand for'}</h2>
         <a class="link-arrow" href={lp(lang, '/impact/')}>{ar ? 'أثرنا' : 'Our impact'} <Icon name="arrow" class="arrow" /></a>
       </div>
-      <ul class="pl-grid">
+      <ul class="pl-grid" aria-labelledby="pl-h" tabindex="0">
         {site.pillars.map((pl) => (
           <li>
             <Icon name={pl.icon || 'check'} diamond />

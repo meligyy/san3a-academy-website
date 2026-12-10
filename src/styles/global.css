@@ -1323,6 +1323,8 @@ html[lang="ar"] .prose { max-width: 34rem; } /* ch follows Alexandria's very wid
 .pl-grid .dicon { width: 40px; height: 40px; margin-bottom: 14px; color: var(--red); }
 .pl-grid h3 { margin: 0 0 6px; font-family: var(--f-sub); font-weight: 700; font-size: 1.04rem; line-height: 1.3; color: var(--ink); text-wrap: balance; }
 .pl-grid p { margin: 0; font-size: .9rem; line-height: 1.5; color: var(--ink-2); }
+/* on phones the row scrolls sideways: it takes keyboard focus (tabindex) so arrow keys can scroll it */
+.pl-grid:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; border-radius: var(--radius); }
 html[lang="ar"] .pl-grid p { line-height: 1.7; }
 @media (max-width: 1080px) { .pl-grid li { padding-inline: 12px; } .pl-grid h3 { font-size: .98rem; } .pl-grid p { font-size: .86rem; } }
 /* phones and tablets in portrait: one swipeable row of cards (the next card peeks in) */
