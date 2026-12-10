@@ -1024,6 +1024,9 @@ html[data-delivery="online"] .apply-wrap > #apply-form { display: none !importan
 .cr-role b { display: block; font-family: var(--f-sub); font-size: 1.02rem; line-height: 1.3; color: var(--ink); }
 .cr-role p { margin: 4px 0 0; font-size: var(--fs-sm); line-height: 1.45; color: var(--ink-2); }
 .cr-side { display: grid; gap: 14px; }
+.cr-ind { margin-top: clamp(18px, 2.4vw, 26px); }
+.cr-grid--solo { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1100px) { .cr-grid--solo .cr-roles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .cr-side .card { margin: 0; }
 .cr-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .cr-grads { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }

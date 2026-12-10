@@ -376,7 +376,8 @@ const ON = { 'data-mode': 'online' };
             {c.outcomesSource && <p class="cr-src">{c.outcomesSource}</p>}
           </div>
         )}
-        <div class="cr-grid">
+        {/* roles, then the industries under them; named graduates, where a program has them, sit beside */}
+        <div class:list={['cr-grid', careerGrads.length === 0 && 'cr-grid--solo']}>
           <div>
             <h3 class="h-sm">{p.type === 'diploma' ? L.careers_roles : L.careers_roles_first}</h3>
             <ul class="cr-roles">
@@ -384,23 +385,23 @@ const ON = { 'data-mode': 'online' };
                 <li class="cr-role"><Icon name="level" diamond /><div><b>{r.title}</b><p>{r.body}</p></div></li>
               ))}
             </ul>
-          </div>
-          <div class="cr-side">
             {has(c.careers.industries) && (
-              <div class="card card-pad">
+              <div class="cr-ind">
                 <h3 class="h-sm">{L.careers_industries}</h3>
                 <ul class="cr-chips">{c.careers.industries.map((x) => <li class="chip">{x}</li>)}</ul>
               </div>
             )}
-            {careerGrads.length > 0 && (
+          </div>
+          {careerGrads.length > 0 && (
+            <div class="cr-side">
               <div class="card card-pad">
                 <h3 class="h-sm">{L.careers_grads}</h3>
                 <ul class="cr-grads">
                   {careerGrads.map((g) => <li><a href={lp(lang, `/stories/#${g.slug}`)}>{g.name}</a><span>{g.role}</span></li>)}
                 </ul>
               </div>
-            )}
-          </div>
+            </div>
+          )}
         </div>
         <p class="cr-note">{L.careers_note}</p>
       </div>
