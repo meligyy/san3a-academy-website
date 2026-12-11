@@ -313,6 +313,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-hero-in--one { grid-template-columns: minmax(0, 780px); }
   .jr-hero .eyebrow { color: var(--blush); }
   .jr-title { margin: 10px 0 12px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2.1rem, 4.2vw, 3.5rem); line-height: 1.05; color: #fff; text-wrap: balance; overflow-wrap: anywhere; }
+  :global(html[dir="rtl"]) .jr-title { text-align: right; } /* an English title lines up with the Arabic around it */
   .jr-by { margin: 0; font-size: 1.04rem; color: var(--on-dark-2); }
   .jr-by b { color: #fff; }
   .jr-dot { margin-inline: 8px; color: var(--on-dark-3); }
