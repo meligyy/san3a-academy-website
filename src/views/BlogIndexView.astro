@@ -30,7 +30,7 @@ const T = ar
   : { featured: 'Featured articles', recent: 'Recent articles', search: 'Search articles', none: 'No articles match. Try another word.', popular: 'Popular programs', all: 'All programs' };
 // Maker Journals (owner, 2026-12): a section of the blog of its own (/blog/journals/), linked from the topics row
 // and shown as a short row of the newest round's projects
-const jLatest = journals.filter((j) => j.cover).slice(0, 4);
+const jLatest = journals.filter((j) => j.cover && !j.thin).slice(0, 4);
 const J = ar
   ? { name: 'يوميات الميكرز', lead: `${num(journals.length, lang, true)} مشروع تخرج من دبلومة الميكر، موثّقين بإيد أصحابها.`, all: 'شوف كل اليوميات', new: 'جديد' }
   : { name: 'Maker Journals', lead: `${num(journals.length, lang, true)} Maker Diploma final projects, documented by the makers themselves.`, all: 'Browse all journals', new: 'New' };

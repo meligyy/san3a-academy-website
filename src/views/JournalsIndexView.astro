@@ -43,11 +43,10 @@ const schema = {
   '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': pageUrl + '#page', url: pageUrl, name: T.title, inLanguage: lang,
   isPartOf: { '@type': 'Blog', '@id': S.page(lang, '/blog/') + '#blog' },
   about: { '@type': 'Course', '@id': S.page(lang, '/programs/maker-diploma/') + '#course' },
-  mainEntity: { '@type': 'ItemList', numberOfItems: journals.length, itemListElement: journals.slice(0, 30).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: S.page(lang, `/blog/journals/${j.slug}/`), name: j.project || j.name })) },
+  mainEntity: { '@type': 'ItemList', numberOfItems: journals.length, itemListElement: journals.filter((j) => !j.thin).slice(0, 30).map((j, i) => ({ '@type': 'ListItem', position: i + 1, url: S.page(lang, `/blog/journals/${j.slug}/`), name: j.project || j.name })) },
 };
-const cover = journals.find((j) => j.cover)?.cover?.src;
 ---
-<Base lang={lang} title={T.seo} description={T.desc} path="/blog/journals/" image={cover} schema={schema}>
+<Base lang={lang} title={T.seo} description={T.desc} path="/blog/journals/" schema={schema}>
   <section class="jx-top">
     <div class="container">
       <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.title }]} />

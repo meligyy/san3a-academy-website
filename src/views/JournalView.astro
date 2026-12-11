@@ -53,7 +53,7 @@ const firstVideoHref = yt ? `https://www.youtube.com/watch?v=${yt.yt}` : j.video
 const i = journals.findIndex((x) => x.slug === j.slug);
 const prev = i > 0 ? journals[i - 1] : null;
 const next = i < journals.length - 1 ? journals[i + 1] : null;
-const related = journals.filter((x) => x.slug !== j.slug && x.theme && x.theme === j.theme && x.cover).sort((a, b) => (b.round === j.round) - (a.round === j.round) || b.roundKey - a.roundKey).slice(0, 3);
+const related = journals.filter((x) => x.slug !== j.slug && x.theme && x.theme === j.theme && x.cover && !x.thin).sort((a, b) => (b.round === j.round) - (a.round === j.round) || b.roundKey - a.roundKey).slice(0, 3);
 const desc = ar
   ? `${title} لـ${j.name}: مشروع تخرج في دبلومة الميكر (${round})، من الفكرة لنموذج متجرّب، زي ما اتكتب في اليوميات.`
   : `${title} by ${j.name}: a Maker Diploma final project (${round}), from idea to tested prototype, in the maker’s own words.`;
@@ -73,7 +73,7 @@ const schema = {
 if (schema.video) delete schema.video; // no upload dates on file; a VideoObject without one is invalid
 const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}’s Maker Journal`;
 ---
-<Base lang={lang} title={seoTitle} description={desc} path={`/blog/journals/${j.slug}/`} image={j.cover?.src} imageAlt={j.cover ? T.photo(title) : undefined} schema={schema} noindex={j.thin} type="article">
+<Base lang={lang} title={seoTitle} description={desc} path={`/blog/journals/${j.slug}/`} image={j.og} imageAlt={j.og ? T.photo(title) : undefined} schema={schema} noindex={j.thin} type="article">
   <article class="jr">
     <header class="jr-hero">
       <div class:list={['container', 'jr-hero-in', !j.cover && 'jr-hero-in--one']}>
