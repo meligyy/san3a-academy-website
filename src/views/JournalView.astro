@@ -341,18 +341,19 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-layout { --tl: 64px; display: grid; grid-template-columns: 236px minmax(0, 784px); gap: clamp(24px, 3.4vw, 56px); justify-content: center; padding-block: clamp(32px, 4.4vw, 64px); }
   .jr-layout--one { grid-template-columns: minmax(0, 784px); }
   .jr-now { display: none; }
-  .jr-rail { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; max-height: calc(100vh - var(--header-h) - 56px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .jr-rail { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; max-height: calc(100vh - var(--header-h) - 56px); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
   .jr-rail-h { margin: 0 0 12px; padding-inline: 10px; font-family: var(--f-body); font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
   .jr-rail ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-  .jr-rail a { --f: 0; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: baseline; gap: 0 8px; padding: 8px 10px 9px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: .93rem; line-height: 1.3; transition: background-color .25s, color .25s; }
-  .jr-rail a:hover { background: var(--paper-alt); color: var(--ink); }
+  .jr-rail ol a { --f: 0; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: baseline; gap: 0 8px; padding: 8px 10px 9px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: .93rem; line-height: 1.3; transition: background-color .25s, color .25s; }
+  .jr-rail ol a:hover { background: var(--paper-alt); color: var(--ink); }
   .jr-rail .n { font-family: var(--f-display); font-size: .74rem; font-weight: 800; color: var(--ink-3); font-variant-numeric: tabular-nums; transition: color .25s; }
   .jr-rail .bar { grid-column: 2; height: 2px; margin-top: 7px; border-radius: 2px; background: var(--line); overflow: hidden; }
   .jr-rail .bar::after { content: ""; display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--f)); transform-origin: left center; }
   :global(html[dir="rtl"]) .jr-rail .bar::after { transform-origin: right center; background: linear-gradient(270deg, var(--red), var(--crimson)); }
-  .jr-rail a.is-done .n { color: var(--red); }
-  .jr-rail a.is-active { background: var(--tint-blush); color: var(--ink); font-weight: 700; }
-  .jr-rail a.is-active .n { color: var(--red); }
+  .jr-rail ol a.is-done .n { color: var(--red); }
+  .jr-rail ol a.is-active { background: var(--tint-blush); color: var(--ink); box-shadow: inset 3px 0 0 var(--red); }
+  :global(html[dir="rtl"]) .jr-rail ol a.is-active { box-shadow: inset -3px 0 0 var(--red); }
+  .jr-rail ol a.is-active .n { color: var(--red); }
   .jr-rail-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 18px 0 0; padding: 14px 10px 0; border-top: 1px solid var(--line); font-size: .86rem; color: var(--ink-2); }
   .jr-rail-foot b { color: var(--ink); font-variant-numeric: tabular-nums; }
   .jr-rail-foot a { margin-inline-start: auto; color: var(--red); font-weight: 700; text-decoration: none; white-space: nowrap; }
@@ -394,9 +395,8 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-gal--n .jr-fig { grid-column: span var(--span, 2); }
   .jr-fig { margin: 0; --d: 0ms; transition-delay: var(--d); }
   .jr-zoom { position: relative; display: block; overflow: hidden; border-radius: var(--radius); background: var(--paper-alt); }
-  .jr-gal--1 .jr-zoom { display: flex; justify-content: center; }
   .jr-fig img { display: block; width: 100%; height: auto; transition: transform 1.1s var(--ease), clip-path 1s var(--ease); clip-path: inset(0 0 14% 0); transform: scale(1.05); }
-  .jr-gal--1 .jr-fig img { width: auto; max-width: 100%; max-height: min(72vh, 620px); }
+  .jr-gal--1 .jr-fig img { max-height: min(72vh, 620px); object-fit: contain; }
   .jr-gal--n .jr-fig img { aspect-ratio: 4 / 3; object-fit: cover; }
   .jr-fig.is-in img { clip-path: inset(0); transform: none; }
   .jr-zoom:hover img { transform: scale(1.03); }
@@ -499,11 +499,11 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-cta-in p { margin: 0; max-width: 60ch; color: var(--on-dark-2); }
 
   /* the photo viewer */
-  .jr-lb { width: 100vw; max-width: none; height: 100vh; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(20, 7, 13, .94); color: #fff; }
+  .jr-lb { width: 100vw; max-width: none; height: 100vh; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: rgba(20, 7, 13, .94); color: #fff; }
   .jr-lb[open] { display: grid; place-items: center; }
   .jr-lb::backdrop { background: rgba(20, 7, 13, .6); }
   .jr-lb-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 64px 72px 56px; max-width: 100%; max-height: 100%; }
-  .jr-lb-fig img { display: block; max-width: min(1100px, 100%); max-height: calc(100vh - 150px); width: auto; height: auto; border-radius: 10px; box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+  .jr-lb-fig img { display: block; max-width: min(1100px, 100%); max-height: calc(100vh - 160px); width: auto; height: auto; border-radius: 10px; box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
   .jr-lb-fig figcaption { font-size: .9rem; color: var(--on-dark-2); text-align: center; }
   .jr-lb-btn { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 50%; background: rgba(255, 255, 255, .08); color: #fff; cursor: pointer; transition: background-color .2s; }
   .jr-lb-btn:hover, .jr-lb-btn:focus-visible { background: rgba(255, 255, 255, .2); }
@@ -531,7 +531,9 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     .jr-now-bar { position: absolute; inset-inline: 0; bottom: -1px; height: 3px; background: transparent; }
     .jr-now-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--p, 0)); transform-origin: left center; }
     :global(html[dir="rtl"]) .jr-now-bar i { transform-origin: right center; }
-    .jr-now ol { list-style: none; margin: 0; padding: 4px var(--gutter) 14px; display: grid; gap: 2px; max-height: 60vh; overflow-y: auto; }
+    .jr-now ol { position: absolute; top: 100%; inset-inline: 0; list-style: none; margin: 0; padding: 4px var(--gutter) 14px; display: grid; gap: 2px; max-height: 60vh; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(36, 13, 24, .45); }
+    /* without JavaScript nothing closes the menu after a pick, so it stays at the top of the article */
+    :global(.no-js) .jr-now { position: relative; top: auto; }
     .jr-now ol a { display: flex; gap: 10px; align-items: baseline; padding: 9px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; }
     .jr-now ol a .n { font-family: var(--f-display); font-size: .74rem; font-weight: 800; color: var(--ink-3); }
     .jr-now ol a.is-active { background: var(--tint-blush); color: var(--ink); font-weight: 700; }
@@ -541,7 +543,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     .jr-part::before, .jr-part::after { top: 19px; bottom: -19px; }
     .jr-hero-in { grid-template-columns: minmax(0, 1fr); }
     .jr-cover-wrap { order: -1; }
-    .jr-cover { transform: none; }
+    .jr-cover, :global(html[dir="rtl"]) .jr-cover { transform: none; }
     .jr-cover img { max-height: min(40vh, 400px); }
     .jr-rel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
@@ -569,11 +571,14 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   :global(html[dir="rtl"] .jr-progress i) { transform-origin: right center; background: linear-gradient(270deg, var(--red), var(--crimson)); }
   @media (max-width: 1023px) {
     :global(.jr-progress) { display: none; }
-    :global(html:has(.jr-now)) { scroll-padding-top: calc(var(--header-h) + 68px); }
+    /* a jump to a chapter lands below the chapter menu (on the chapters, not the page: the page's own room at the
+       top would make the sticky menu scroll the page when it takes keyboard focus) */
+    .jr-part { scroll-margin-top: 56px; }
   }
   /* reduced motion: no lean, no wipes; the reading bar and the chapter dots still follow the reader */
   @media (prefers-reduced-motion: reduce) {
     .jr-cover { transform: none !important; }
     .jr-fig img { clip-path: none; transform: none; }
   }
+  :global(.no-js) .jr-fig img { clip-path: none; transform: none; }
 </style>

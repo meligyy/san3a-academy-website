@@ -38,6 +38,15 @@
   if (meter) meter.hidden = false;
   var hero = art.querySelector('[data-jr-hero]'), cover = art.querySelector('[data-jr-cover]');
   var active = null, frame = 0;
+  // a chapter you jump to (from the rail, the menu or a shared #link) stays the current one until you scroll on your
+  // own: a short chapter's top lands under the header, above the line that otherwise decides
+  var pinned = null;
+  var pinHash = function () {
+    var id = decodeURIComponent(location.hash.slice(1));
+    pinned = id && parts.some(function (p) { return p.id === id; }) ? id : null;
+    sched();
+  };
+  var unpin = function () { if (pinned) { pinned = null; sched(); } };
   var mark = function (sec, on) {
     [rail[sec.id], menu[sec.id]].forEach(function (a) {
       if (!a) return;
@@ -63,6 +72,7 @@
       if (pct) pct.textContent = digits(Math.round(p * 100)) + (ar ? '٪' : '%');
     }
     var cur = null;
+    var pin = pinned && d.getElementById(pinned);
     parts.forEach(function (sec) {
       var r = sec.getBoundingClientRect();
       var f = clamp((line - r.top) / Math.max(1, r.height));
@@ -73,6 +83,7 @@
       var a = rail[sec.id];
       if (a) { a.style.setProperty('--f', f.toFixed(4)); a.classList.toggle('is-done', f > 0.995); }
     });
+    if (pin && parts.indexOf(pin) >= 0) cur = pin;
     if (cur !== active) {
       if (active) mark(active, false);
       active = cur;
@@ -96,6 +107,15 @@
   w.addEventListener('scroll', sched, { passive: true });
   w.addEventListener('resize', sched);
   w.addEventListener('load', sched);
+  w.addEventListener('hashchange', pinHash);
+  ['wheel', 'touchmove', 'mousedown', 'keydown'].forEach(function (ev) {
+    w.addEventListener(ev, function (e) { if (ev !== 'keydown' || /^(Arrow|Page|Home|End| )/.test(e.key)) unpin(); }, { passive: true });
+  });
+  // a chapter link to the chapter already in the address still counts as a jump
+  each('.jr-rail a[href^="#"], .jr-now a[href^="#"]', function (a) {
+    a.addEventListener('click', function () { pinned = a.getAttribute('href').slice(1); sched(); });
+  });
+  if (location.hash) pinHash();
   update();
 
   // the chapter menu (phones) closes when a chapter is picked, on Escape and on a tap outside it
@@ -105,25 +125,7 @@
     d.addEventListener('click', function (e) { if (now.open && !now.contains(e.target)) now.open = false; });
   }
 
-  // ---- the journal in numbers: they count up once, when they come into view ----
-  var stats = art.querySelector('[data-jr-stats]');
-  if (stats && !reduce && 'IntersectionObserver' in w && w.requestAnimationFrame) {
-    var nums = Array.prototype.slice.call(stats.querySelectorAll('[data-count]'));
-    nums.forEach(function (b) { b.textContent = digits(0); });
-    var sio = new IntersectionObserver(function (es) {
-      if (!es.some(function (e) { return e.isIntersecting; })) return;
-      sio.disconnect();
-      var t0 = 0, dur = 1200;
-      var step = function (t) {
-        if (!t0) t0 = t;
-        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-        nums.forEach(function (b) { b.textContent = digits(Math.round(+b.getAttribute('data-count') * e)); });
-        if (k < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    }, { threshold: 0.3 });
-    sio.observe(stats);
-  }
+  // (the journal in numbers count up through site.js, like every [data-count] number on the site)
 
   // ---- code boxes: long ones open folded with "Show all"; Copy puts the code on the clipboard ----
   var pres = [];
