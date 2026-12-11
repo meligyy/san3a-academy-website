@@ -1093,10 +1093,20 @@ html[data-delivery="online"] .mode-toggle .mt-on .mt-face { background: #fff; co
   .apply-wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "form" "steps"; grid-template-rows: none; row-gap: 24px; }
   .apply-steps .steps { margin-top: 8px; }
 }
-/* desktop: the steps stay in view beside the long form while it is filled in (feedback audit, 2026-12), on
-   screens tall enough to show them whole under the sticky header and sub-nav */
-@media (min-width: 1024px) and (min-height: 900px) {
-  .apply-steps { position: sticky; top: calc(var(--header-h) + var(--subnav-h, 0px) + 24px); }
+/* desktop: the steps stay in view beside the long form while it is filled in (feedback audit, 2026-12).
+   site.js picks the fullest version that fits under the sticky header and sub-nav: the full timeline, a
+   tighter one (.is-compact), or the step titles only (.is-titles, the details kept for screen readers);
+   when none fits, the full timeline stays in place */
+@media (min-width: 1024px) {
+  .apply-steps.is-sticky { position: sticky; top: calc(var(--header-h) + var(--subnav-h, 0px) + 16px); }
+  .apply-steps.is-compact .steps { margin-top: 14px; }
+  .apply-steps.is-compact .step { padding-bottom: 10px; }
+  .apply-steps.is-compact .step::before { top: 42px; }
+  .apply-steps.is-compact .step p { font-size: .88rem; line-height: 1.45; }
+  .apply-steps.is-compact .shape-cluster { display: none; }
+  .apply-steps.is-titles .step { padding-bottom: 6px; }
+  .apply-steps.is-titles .step::before { top: 40px; bottom: 0; }
+  .apply-steps.is-titles .step p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 /* "Apply" lands on the form itself, clear of the sticky header + sub-nav (html pads by both on program
    pages, see .subnav); phones tuck the header away while scrolling down, so the form lands just under the sub-nav */

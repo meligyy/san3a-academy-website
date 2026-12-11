@@ -241,10 +241,42 @@
   };
   keepLinks.forEach(function (a) {
     a.addEventListener('click', function () { a.href = a.href.split(/[?#]/)[0] + location.search + location.hash; });
+    // right before a middle-click, long-press, right-click or keyboard focus, too
+    ['pointerdown', 'contextmenu', 'focus'].forEach(function (ev) { a.addEventListener(ev, syncKeep); });
   });
   syncKeep();
   window.addEventListener('hashchange', syncKeep);
   window.addEventListener('popstate', syncKeep);
+  // other scripts change the address too (the journals filters, the sign-in tabs): follow every change
+  if (keepLinks.length && window.history && history.replaceState) {
+    ['replaceState', 'pushState'].forEach(function (k) {
+      var orig = history[k];
+      history[k] = function () { var r = orig.apply(history, arguments); try { syncKeep(); } catch (err) {} return r; };
+    });
+  }
+
+  // ---- program pages: the How-to-join steps stay in view beside the form, when the whole column fits ----
+  var applySteps = d.querySelector('.apply-steps');
+  if (applySteps && window.matchMedia) {
+    var wideMq = window.matchMedia('(min-width: 1024px)');
+    var fitSteps = function () {
+      applySteps.classList.remove('is-sticky', 'is-compact', 'is-titles');
+      if (!wideMq.matches || !applySteps.offsetHeight) return;
+      var root = getComputedStyle(d.documentElement);
+      var room = window.innerHeight - (parseFloat(root.getPropertyValue('--header-h')) || 0) - (parseFloat(root.getPropertyValue('--subnav-h')) || 0) - 16 - 12;
+      // the fullest version of the steps that fits beside the form, kept in view; none fits: the full steps, in place
+      var levels = [[], ['is-compact'], ['is-compact', 'is-titles']];
+      for (var k = 0; k < levels.length; k++) {
+        levels[k].forEach(function (c) { applySteps.classList.add(c); });
+        if (applySteps.offsetHeight <= room) { applySteps.classList.add('is-sticky'); return; }
+      }
+      applySteps.classList.remove('is-compact', 'is-titles');
+    };
+    fitSteps();
+    window.addEventListener('resize', fitSteps);
+    window.addEventListener('load', fitSteps);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(fitSteps);
+  }
 
   // ---- reveal on scroll ----
   if ('IntersectionObserver' in window) {
@@ -607,6 +639,7 @@
         try { var u = new URL(location.href); if (m === 'online') u.searchParams.set('mode', 'online'); else u.searchParams.delete('mode'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
       }
       syncKeep();
+      if (fitSteps) fitSteps(); // the steps show only in the in-person view
     };
     modeInputs.forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setMode(r.value, true); }); });
     window.addEventListener('popstate', function () { setMode(urlMode(), false); });

@@ -68,9 +68,9 @@ def unwrap(href):
         bits = [href[a:b] for a, b in zip(cut, cut[1:] + [len(href)])]
         ids = set()
         for x in bits:
-            m = re.search(r'/(?:file/)?d/([A-Za-z0-9_-]{20,})', x) or re.search(r'[?&]id=([A-Za-z0-9_-]{20,})', x)
+            m = re.search(r'/(?:file/)?d/([A-Za-z0-9_-]{20,})', x) or re.search(r'/folders/([A-Za-z0-9_-]{20,})', x) or re.search(r'[?&]id=([A-Za-z0-9_-]{20,})', x)
             ids.add(m.group(1) if m else x)
-        if len(ids) == 1: return bits[0]
+        if len(ids) == 1: return re.sub(r'(%20|%2C|[\s,;|-])+$', '', bits[0])
     return href
 
 def link(href, inner):
@@ -130,7 +130,7 @@ def embed(src, label):
     name = clean(re.sub(r'^\s*(drive|document|spreadsheet|presentation|drive folder|video)\s*,?\s*', '', label or '', flags=re.I))
     m = re.search(r'drive\.google\.com/file/d/([A-Za-z0-9_-]{20,})', src)
     if m:
-        if VIDEO_EXT.search(name): return {'drive': m.group(1)}
+        if VIDEO_EXT.search(name): return {'drive': m.group(1), 'name': name}
         if re.search(r'\.(gif|png|jpe?g|webp|heic)\s*$', name, re.I): return None
         return {'href': f'https://drive.google.com/file/d/{m.group(1)}/view', 'text': f'{name or "File"} (Google Drive)'}
     m = re.search(r'docs\.google\.com/(document|spreadsheets|presentation)/d/([A-Za-z0-9_-]{20,})', src)
@@ -186,9 +186,9 @@ def parse_html(key, text):
                     continue
                 emb = embed(src, el.get('aria-label', ''))
                 if emb and emb.get('drive'):
-                    if ('d:' + emb['drive']) not in videos: videos.append('d:' + emb['drive']); cur['blocks'].append({'t': 'video', 'drive': emb['drive']})
-                elif emb:
-                    cur['blocks'].append({'t': 'p', 'html': link(emb['href'], html.escape(emb['text'], quote=False))})
+                    if ('d:' + emb['drive']) not in videos: videos.append('d:' + emb['drive']); cur['blocks'].append({'t': 'video', 'drive': emb['drive'], 'name': emb['name']})
+                elif emb:  # 'gen': a line the importer wrote; it goes if its link can't be opened
+                    cur['blocks'].append({'t': 'p', 'gen': True, 'html': link(emb['href'], html.escape(emb['text'], quote=False))})
                 continue
             if el.name == 'a':  # a Google Sites link card (a link with its page's title) outside any paragraph
                 if 'TqzB8b' not in (el.get('class') or []) or el.find_parent(['p', 'li', 'h1', 'h2', 'h3']): continue
@@ -196,9 +196,17 @@ def parse_html(key, text):
                 if not href.startswith(('http://', 'https://')): continue
                 t = el.select_one('.nWW5Nb')
                 txt = clean(t.get_text(' ') if t else el.get_text(' '))
-                if re.search(r'youtu\.?be', unwrap(href)) and re.match(r'(whatsapp video|vid[_ -]?\d|img[_ -]?\d|\d{6,})', txt, re.I):
-                    txt = 'Video on YouTube'  # a phone's file name as the video's title
-                if txt: cur['blocks'].append({'t': 'p', 'html': link(href, html.escape(unwrap(txt) if txt.startswith('http') else txt, quote=False))})
+                if re.match(r'(log ?in|sign ?in)\b', txt, re.I):  # the link opens a sign-in page: it goes, with the line pointing to it
+                    prev = cur['blocks'][-1] if cur['blocks'] else None
+                    if prev and prev['t'] == 'p' and '<a ' not in prev['html'] and len(re.sub(r'<[^>]+>', '', prev['html']).split()) <= 12 \
+                            and re.search(r'(⬇️|⬇|👇|\blink|\bhere|\bbelow|:)\s*$', re.sub(r'<[^>]+>', '', prev['html']).strip(), re.I):
+                        cur['blocks'].pop()
+                    continue
+                if re.search(r'youtu\.?be', unwrap(href)) and (re.match(r'(whatsapp video|vid[_ -]?\d|img[_ -]?\d|\d{6,})', txt, re.I)
+                        or re.fullmatch(r'[\d\u0660-\u0669]{1,2}\s+\S+\s+[\d\u0660-\u0669]{4}', txt) or re.match(r'(https?://|www\.)?(m\.)?youtu', txt, re.I)):
+                    txt = 'Video on YouTube'  # convert.mjs writes it in Arabic in an Arabic journal
+                    cur['blocks'].append({'t': 'p', 'gen': True, 'ytcard': True, 'html': link(href, txt)})
+                elif txt: cur['blocks'].append({'t': 'p', 'gen': True, 'html': link(href, html.escape(unwrap(txt) if txt.startswith('http') else txt, quote=False))})
                 continue
             if el.name in ('h1', 'h2', 'h3'):
                 txt = heading_text(el)

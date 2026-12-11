@@ -10,6 +10,8 @@ cache_f = SP + '/links.json'
 cache = json.load(open(cache_f)) if os.path.exists(cache_f) else {}
 authors_f = SP + '/yt-authors.json'
 authors = json.load(open(authors_f)) if os.path.exists(authors_f) else {}
+titles_f = SP + '/yt-titles.json'  # video titles: "Watch the demo" prefers the maker's final demo
+titles = json.load(open(titles_f)) if os.path.exists(titles_f) else {}
 RECHECK = '--recheck' in sys.argv
 yt_checked = set(cache.get('_yt_checked', []))
 
@@ -32,22 +34,23 @@ def oembed(vid):
     r = subprocess.run(['curl', '-s', '-w', '\n%{http_code}', '--max-time', '25',
                         f'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={vid}&format=json'], capture_output=True, text=True)
     body, _, code = r.stdout.rpartition('\n')
-    author = ''
+    author = title = ''
     if code == '200':
-        try: author = json.loads(body).get('author_name', '')
+        try: j = json.loads(body); author, title = j.get('author_name', ''), j.get('title', '')
         except Exception: pass
-    return code, author
+    return code, author, title
 
 def check(u):
     if u.startswith('yt:'):
-        if u in cache and (u[3:] in authors or cache[u] != 'ok') and not (RECHECK and cache[u] != 'ok'): return u, cache[u]
-        code, author = oembed(u[3:])
+        if u in cache and ((u[3:] in authors and u[3:] in titles) or cache[u] != 'ok') and not (RECHECK and cache[u] != 'ok'): return u, cache[u]
+        code, author, title = oembed(u[3:])
         if author: authors[u[3:]] = author
+        if title: titles[u[3:]] = title
         return u, 'ok' if code == '200' else 'bad ' + code
     m = YT_LINK.match(u)
     if m:  # a YouTube link in the text: gone (403/404) loses its link; 401 (embedding off) still plays on YouTube
         if u in cache and u in yt_checked and not (RECHECK and cache[u] != 'ok'): return u, cache[u]
-        code, _ = oembed(m.group(5))
+        code, _, _ = oembed(m.group(5))
         return u, 'bad ' + code if code in ('403', '404') else 'ok'
     if u in cache and not (RECHECK and cache[u].startswith('bad') and cache[u] != 'bad malformed'): return u, cache[u]
     if not re.match(r'^https?://[^/\s]+\.[a-z]{2,}(/|$)', u, re.I) or u.count('https://') + u.count('http://') > 1:
@@ -68,6 +71,7 @@ with concurrent.futures.ThreadPoolExecutor(8) as ex:
 cache['_yt_checked'] = sorted(yt_checked | {u for u in todo if YT_LINK.match(u)})
 json.dump(cache, open(cache_f, 'w'), indent=1)
 json.dump(authors, open(authors_f, 'w'), indent=1, ensure_ascii=False)
+json.dump(titles, open(titles_f, 'w'), indent=1, ensure_ascii=False)
 bad = [u for u in todo if cache[u] != 'ok']
 print(len(todo), 'checked;', len(bad), 'not reachable without sign-in, removed or malformed')
 print('videos unavailable:', sum(1 for u in bad if u.startswith('yt:')), '· YouTube links in the text gone:', sum(1 for u in bad if YT_LINK.match(u)),

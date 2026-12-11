@@ -1,12 +1,23 @@
 {
  "_about": "Journals, lines and photos left out by hand (convert.mjs, covers.mjs; see README.md). skip: the whole journal; drop: lines matching these patterns (case-insensitive); images: photos that aren't the maker's, by fingerprint (manifest.json); cover: 'build', 'showcase', 'none' or a photo's fingerprint; demo: a video id for 'Watch the demo', or 'none'.",
+ "abdelrahman-atef-the-lotus-kinetic-sculpture": {
+  "images": [
+   "c1cdcf8181819181"
+  ]
+ },
  "ahmed-abdellah-ludus": {
   "images": [
+   "00187c7e7e3e1000",
    "810006fffe00061e"
   ]
  },
  "ahmed-osama-robot-arm": {
   "cover": "build"
+ },
+ "ahmed-talha-solar-panel-sun-tracker": {
+  "images": [
+   "ffffffcf43010003"
+  ]
  },
  "alaa-elboushy-bringing-nature-home": {
   "drop": [
@@ -22,8 +33,19 @@
    "001c7c7fef5e1000"
   ]
  },
+ "alaa-wahba-one-octave-piano": {
+  "images": [
+   "c100003801cbffff"
+  ]
+ },
  "amal-gaballah-shape-matcher": {
   "cover": "showcase"
+ },
+ "aya-omar-agricultural-robot-car": {
+  "drop": [
+   "^Laser ?cut ?Top$",
+   "^Laser ?servo housing$"
+  ]
  },
  "aya-shawky-hand-resistance-rehab-device": {
   "images": [
@@ -32,7 +54,8 @@
  },
  "aya-soudi-mediocare": {
   "images": [
-   "1c1c1e3e3e3c1c18"
+   "1c1c1e3e3e3c1c18",
+   "ff878581818383e3"
   ]
  },
  "basmala-ibrahim-robot-vending-machine": {
@@ -40,8 +63,23 @@
    "ff383838783880f8"
   ]
  },
+ "esraa-elsayed-interactive-learning-device": {
+  "images": [
+   "c786040c89d9fbef"
+  ]
+ },
  "ester-michael-homework-board": {
   "cover": "f7c1c0c0e1e1c1f3"
+ },
+ "fatma-samir-automatic-plant-watering": {
+  "drop": [
+   "^Sokara \\("
+  ]
+ },
+ "hanaa-ezzat-scarab-robot-vacuum": {
+  "images": [
+   "fa8c80c1c3676f7f"
+  ]
  },
  "haneen-faris-dr-shalaby-nurse-robot": {
   "cover": "build"
@@ -88,7 +126,8 @@
  },
  "mai-mahmoud-smart-cooking-scale": {
   "images": [
-   "af8bb92141a1933c"
+   "af8bb92141a1933c",
+   "ff818181818181ff"
   ]
  },
  "malak-lashen-smart-tea-maker": {
@@ -108,6 +147,11 @@
  "mina-apd-elnor-bluetooth-speaker": {
   "images": [
    "ffa38b818585c0ef"
+  ]
+ },
+ "mohamed-al-henawy-hydroheart": {
+  "drop": [
+   "say hi to me"
   ]
  },
  "mohamed-ali-basketball-alarm-clock": {
@@ -137,6 +181,11 @@
    "e181c18387efe1e1"
   ]
  },
+ "mostafa-orabi-switch-controller": {
+  "images": [
+   "8604048d89d9f9ff"
+  ]
+ },
  "nada-harag-upcycled-product-design": {
   "images": [
    "9d3df1f9f9898d00"
@@ -146,6 +195,11 @@
   "images": [
    "1838b07878e36371",
    "f1f8f8f0f8c080fb"
+  ]
+ },
+ "nirvane-talha-kinetic-origami-shelters": {
+  "images": [
+   "c786040d89d9fbef"
   ]
  },
  "omar-bouh-helper-robot": {
@@ -167,6 +221,11 @@
  "rehab-mahmoud-mongiz-nazillak-aho": {
   "cover": "fefff6f640607e7a"
  },
+ "salwa-soliman-rafeeq": {
+  "images": [
+   "f9c1820284cd89e9"
+  ]
+ },
  "samir-walaa-enclosed-outdoor-space": {
   "images": [
    "ff990080818081c3"
@@ -177,5 +236,10 @@
  },
  "youssef-abdelmaksoud-automated-kitchen-tool": {
   "skip": true
+ },
+ "zeyad-tarek-bluetooth-smart-controller": {
+  "images": [
+   "ff810d80808080ff"
+  ]
  }
 }

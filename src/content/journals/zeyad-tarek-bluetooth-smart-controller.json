@@ -63,7 +63,7 @@
   }
  },
  "videos": [],
- "words": 1709,
+ "words": 1705,
  "thin": false,
  "excerpt": "I have long been interested in smart devices that are controlled remotely, as I see them in many devices around me, and thus I was inspired to want them to be controlled via a smartphone.",
  "parts": [
@@ -207,12 +207,6 @@
      "html": "Circuit diagram"
     },
     {
-     "t": "img",
-     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/02.webp",
-     "w": 277,
-     "h": 227
-    },
-    {
      "t": "p",
      "html": "Arduino Uno"
     },
@@ -335,6 +329,12 @@
     {
      "t": "p",
      "html": "The first component is the servo motor, which needs a maximum of 6 volts, the second component is the Bluetooth module, which needs a maximum of 6 volts, the third component is the DC motor, which needs 9 volts, and the LM298, which needs 9 volts. I will use Step Down to output 5 volts. I will use them to feed the servo."
+    },
+    {
+     "t": "img",
+     "src": "/journals/zeyad-tarek-bluetooth-smart-controller/02.webp",
+     "w": 800,
+     "h": 802
     }
    ]
   },
@@ -588,10 +588,6 @@
     {
      "t": "p",
      "html": "If data 1 is sent from the Bluetooth module to the Arduino, the car is stopped, if 2 is sent, the car is started forward, if 3 is sent, the car is started in reverse, and if 5 is sent, the arm is raised up and 6 is sent, the arm is lowered down."
-    },
-    {
-     "t": "p",
-     "html": "Step 6"
     }
    ]
   },
@@ -633,10 +629,6 @@
     {
      "t": "p",
      "html": "Battery wires"
-    },
-    {
-     "t": "p",
-     "html": "Side assembly"
     }
    ]
   },
