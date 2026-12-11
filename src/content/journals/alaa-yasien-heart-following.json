@@ -636,40 +636,18 @@
      "html": "1- including the library of LCD 12C and speaker library \"DFRobotDFPlayerMini.h\""
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include \"Arduino.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include \"DFRobotDFPlayerMini.h\""
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n#include \"Arduino.h\"\n#include \"DFRobotDFPlayerMini.h\""
     },
     {
      "t": "p",
      "html": "2- defining each part with its pin by adding integrs for each part"
     },
     {
-     "t": "p",
-     "html": "int right_ventricle = 3; // Arduino pin connected to LED's pin"
-    },
-    {
-     "t": "p",
-     "html": "int left_ventricle = 6; // Arduino pin connected to LED's pin"
-    },
-    {
-     "t": "p",
-     "html": "int right_atrium = 2; // Arduino pin connected to LED's pin"
-    },
-    {
-     "t": "p",
-     "html": "int left_atrium = 5;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int right_ventricle = 3; // Arduino pin connected to LED's pin\nint left_ventricle = 6; // Arduino pin connected to LED's pin\nint right_atrium = 2; // Arduino pin connected to LED's pin\nint left_atrium = 5;"
     },
     {
      "t": "p",
@@ -680,28 +658,9 @@
      "html": "#if (defined(ARDUINO_AVR_UNO) || defined(ESP8266)) // Using a soft serial port"
     },
     {
-     "t": "p",
-     "html": "#include &lt;SoftwareSerial.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "SoftwareSerial softSerial(/*rx =*/10, /*tx =*/11);"
-    },
-    {
-     "t": "p",
-     "html": "#define FPSerial softSerial"
-    },
-    {
-     "t": "p",
-     "html": "#else"
-    },
-    {
-     "t": "p",
-     "html": "#define FPSerial Serial1"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <SoftwareSerial.h>\nSoftwareSerial softSerial(/*rx =*/10, /*tx =*/11);\n#define FPSerial softSerial\n#else\n#define FPSerial Serial1\n#endif"
     },
     {
      "t": "p",
@@ -712,112 +671,58 @@
      "html": "#if (defined ESP32)"
     },
     {
-     "t": "p",
-     "html": "FPSerial.begin(9600, SERIAL_8N1, /*rx =*/D3, /*tx =*/D2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "FPSerial.begin(9600, SERIAL_8N1, /*rx =*/D3, /*tx =*/D2);\n#else\nFPSerial.begin(9600);\n#endif\nSerial.println();\nSerial.println(F(\"DFRobot DFPlayer Mini Demo\"));\nSerial.println(F(\"Initializing DFPlayer ... (May take 3~5 seconds)\"));"
     },
     {
      "t": "p",
-     "html": "#else"
-    },
-    {
-     "t": "p",
-     "html": "FPSerial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println();"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(F(\"DFRobot DFPlayer Mini Demo\"));"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(F(\"Initializing DFPlayer ... (May take 3~5 seconds)\")); to initialize the speaker after 3to 5 sec"
+     "html": "to initialize the speaker after 3to 5 sec"
     },
     {
      "t": "p",
      "html": "4- so add the function to make action if it's not working, print the message"
     },
     {
-     "t": "p",
-     "html": "if (!myDFPlayer.begin(FPSerial, /*isACK = */ true, /*doReset = */ true)) { //Use serial to communicate with mp3."
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(F(\"Unable to begin:\"));"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(F(\"1.Please recheck the connection!\"));"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(F(\"2.Please insert the SD card!\"));"
-    },
-    {
-     "t": "p",
-     "html": "while (true) {"
-    },
-    {
-     "t": "p",
-     "html": "delay(0); // Code to compatible with ESP8266 watch dog."
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (!myDFPlayer.begin(FPSerial, /*isACK = */ true, /*doReset = */ true)) { //Use serial to communicate with mp3.\nSerial.println(F(\"Unable to begin:\"));\nSerial.println(F(\"1.Please recheck the connection!\"));\nSerial.println(F(\"2.Please insert the SD card!\"));\nwhile (true) {\ndelay(0); // Code to compatible with ESP8266 watch dog."
     },
     {
      "t": "p",
      "html": "5- define inputs and outputs, by write pinmode for every part which compensation in the word in previous step, and write its input or output"
     },
     {
-     "t": "p",
-     "html": "Serial.begin(9600);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);\nlcd.init(); // initialize serial to initialize the LCD\n//turn on the backlight and print the message\nlcd.backlight();"
     },
     {
      "t": "p",
-     "html": "lcd.init(); // initialize serial to initialize the LCD"
+     "html": "to turn on the backlight of LCD"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(0, 0);"
     },
     {
      "t": "p",
-     "html": "//turn on the backlight and print the message"
+     "html": "to choose the area in LCD"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.print(\"start \");"
     },
     {
      "t": "p",
-     "html": "lcd.backlight(); to turn on the backlight of LCD"
+     "html": "write ' start the journey'"
     },
     {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0); to choose the area in LCD"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"start \"); write ' start the journey'"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\" the journey\");"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(right_ventricle, INPUT); // set arduino pin to input mode"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(left_ventricle, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(right_atrium, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(left_atrium, INPUT);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(0, 1);\nlcd.print(\" the journey\");\npinMode(right_ventricle, INPUT); // set arduino pin to input mode\npinMode(left_ventricle, INPUT);\npinMode(right_atrium, INPUT);\npinMode(left_atrium, INPUT);"
     },
     {
      "t": "p",
@@ -828,48 +733,54 @@
      "html": "add integres to 4 parts with digital read so in the functions I'll use the name of part nor digitalread"
     },
     {
-     "t": "p",
-     "html": "int touch_R_ventricle = digitalRead(right_ventricle); // read new state"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int touch_R_ventricle = digitalRead(right_ventricle); // read new state\nint touch_L_ventricle = digitalRead(left_ventricle);\nint touch_R_atrium = digitalRead(right_atrium);\nint touch_L_atrium = digitalRead(left_atrium);\nif (touch_L_atrium == HIGH) {"
     },
     {
      "t": "p",
-     "html": "int touch_L_ventricle = digitalRead(left_ventricle);"
+     "html": "if I touch the left atrium"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.println(\"The sensor is being touched\");"
     },
     {
      "t": "p",
-     "html": "int touch_R_atrium = digitalRead(right_atrium);"
+     "html": "the serial will print that the sensor is being touched"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.clear();"
     },
     {
      "t": "p",
-     "html": "int touch_L_atrium = digitalRead(left_atrium);"
+     "html": "clear the screen after the phrase of ' start the journey'"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(0, 0);"
     },
     {
      "t": "p",
-     "html": "if (touch_L_atrium == HIGH) { if I touch the left atrium"
+     "html": "select the new area"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.print(\"the left atrium\");"
     },
     {
      "t": "p",
-     "html": "Serial.println(\"The sensor is being touched\"); the serial will print that the sensor is being touched"
+     "html": "and LCD appears the name of touched part 'the left atrium'"
     },
     {
-     "t": "p",
-     "html": "lcd.clear(); clear the screen after the phrase of ' start the journey'"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0); select the new area"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"the left atrium\"); and LCD appears the name of touched part 'the left atrium'"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volume(30); //Set volume value. From 0 to 30 to select the volume of sound from 0 to 30"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.play(1); //Play the first mp3 choose the number of sound you want to play it"
+     "t": "code",
+     "lang": "arduino",
+     "text": "myDFPlayer.volume(30); //Set volume value. From 0 to 30 to select the volume of sound from 0 to 30\nmyDFPlayer.play(1); //Play the first mp3 choose the number of sound you want to play it"
     },
     {
      "t": "p",

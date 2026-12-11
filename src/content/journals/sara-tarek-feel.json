@@ -271,20 +271,9 @@
      "html": "in void set up Initiating hardware components and setting the state for every used pin."
     },
     {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "Servo1.attach(servoPin);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(BTmodulePin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(servoPin, OUTPUT);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);\nServo1.attach(servoPin);\npinMode(BTmodulePin, OUTPUT);\npinMode(servoPin, OUTPUT);"
     },
     {
      "t": "p",
@@ -299,44 +288,27 @@
      "html": "Part 6: Creating a loop to handle the program while no data is coming, and how to handle if any data came."
     },
     {
-     "t": "p",
-     "html": "while (Serial.available() == 0);"
-    },
-    {
-     "t": "p",
-     "html": "incomingData = Serial.read();"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(incomingData);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "while (Serial.available() == 0);\nincomingData = Serial.read();\nSerial.println(incomingData);"
     },
     {
      "t": "p",
      "html": "Part 7: Powering the BT when having certain input."
     },
     {
-     "t": "p",
-     "html": "if (incomingData == '1')"
-    },
-    {
-     "t": "p",
-     "html": "Servo1.write(0);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (incomingData == '1')\nServo1.write(0);"
     },
     {
      "t": "p",
      "html": "Part 8: Powering the servo when having certain input."
     },
     {
-     "t": "p",
-     "html": "else if (incomingData == '2')"
-    },
-    {
-     "t": "p",
-     "html": "Servo1.write(90)"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000)"
+     "t": "code",
+     "lang": "arduino",
+     "text": "else if (incomingData == '2')\nServo1.write(90)\ndelay(1000)"
     },
     {
      "t": "p",

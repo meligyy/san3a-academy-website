@@ -666,19 +666,19 @@
     },
     {
      "t": "p",
-     "html": "lcd.init(); → turn LCD on"
+     "html": "<code>lcd.init();</code> → turn LCD on"
     },
     {
      "t": "p",
-     "html": "lcd.backlight(); → light up LCD"
+     "html": "<code>lcd.backlight();</code> → light up LCD"
     },
     {
      "t": "p",
-     "html": "dht.begin(); → turn on temperature sensor"
+     "html": "<code>dht.begin();</code> → turn on temperature sensor"
     },
     {
      "t": "p",
-     "html": "Serial.begin(9600); → open communication with computer"
+     "html": "<code>Serial.begin(9600);</code> → open communication with computer"
     },
     {
      "t": "p",
@@ -689,8 +689,9 @@
      "html": "1- From DHT library"
     },
     {
-     "t": "p",
-     "html": "float temp = dht.readTemperature();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "float temp = dht.readTemperature();"
     },
     {
      "t": "p",

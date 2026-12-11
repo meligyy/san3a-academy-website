@@ -471,8 +471,13 @@
      "html": "void setup Here we define the variables and buttons that we have as input. We read a value from them and based on them we do a specific action, which is to output a sound with the word denoting it."
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "and also define the volume level as we can see myDFPlayer.volume(20); Also, we can define mySoftwareSerial by typing mySoftwareSerial.begin(9600);"
+    },
+    {
      "t": "p",
-     "html": "and also define the volume level as we can see myDFPlayer.volume(20); Also, we can define mySoftwareSerial by typing mySoftwareSerial.begin(9600); And tell him that you can not read it out that there is a problem as we see"
+     "html": "And tell him that you can not read it out that there is a problem as we see"
     },
     {
      "t": "p",
@@ -487,24 +492,40 @@
      "html": "After that, I started displaying each of the letters in the location in which it should be in order for the useful sentence to be formed through a good function"
     },
     {
-     "t": "p",
-     "html": "lcd. createChar(1, b); And here I am creating a variable that will be written to a specific location"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd. createChar(1, b);"
     },
     {
      "t": "p",
-     "html": "lcd.setCursor(10, 0); Here I set the character's location"
+     "html": "And here I am creating a variable that will be written to a specific location"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(10, 0);"
     },
     {
      "t": "p",
-     "html": "lcd. write(1); And now I say to him, Go to write the letter in the site that has been indicated"
+     "html": "Here I set the character's location"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd. write(1);"
+    },
+    {
+     "t": "p",
+     "html": "And now I say to him, Go to write the letter in the site that has been indicated"
     },
     {
      "t": "p",
      "html": "From there, we play the sound that we want to output with the sentence that was created in the past and in the same function by using the function"
     },
     {
-     "t": "p",
-     "html": "myDFPlayer. play(4);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "myDFPlayer. play(4);"
     }
    ]
   },

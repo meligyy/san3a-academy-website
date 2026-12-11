@@ -268,68 +268,27 @@
      "html": "I added the libraries needed to run LCD screen:"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27,16,2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\nLiquidCrystal_I2C lcd(0x27,16,2);"
     },
     {
      "t": "li",
      "html": "I defined the pins of pushbttons and LEDs and I added integers for score, correct button and correct shape:"
     },
     {
-     "t": "p",
-     "html": "int buzzerPin = 3;"
-    },
-    {
-     "t": "p",
-     "html": "int greenPin = 4;"
-    },
-    {
-     "t": "p",
-     "html": "int redPin = 5;"
-    },
-    {
-     "t": "p",
-     "html": "int squarePin = 6;"
-    },
-    {
-     "t": "p",
-     "html": "int rectPin = 7;"
-    },
-    {
-     "t": "p",
-     "html": "int triPin = 8;"
-    },
-    {
-     "t": "p",
-     "html": "int circlePin = 9;"
-    },
-    {
-     "t": "p",
-     "html": "int score=0;"
-    },
-    {
-     "t": "p",
-     "html": "int correctButton;"
-    },
-    {
-     "t": "p",
-     "html": "int selectedShape;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int buzzerPin = 3;\nint greenPin = 4;\nint redPin = 5;\nint squarePin = 6;\nint rectPin = 7;\nint triPin = 8;\nint circlePin = 9;\nint score=0;\nint correctButton;\nint selectedShape;"
     },
     {
      "t": "li",
      "html": "I copied and pasted the arrays of all shapes I needed, each array with its name for example:"
     },
     {
-     "t": "p",
-     "html": "byte square5[] = {0b11111,0b10001,0b10001,0b10001,0b11111,0b00000,0b00000,0b00000};"
+     "t": "code",
+     "lang": "arduino",
+     "text": "byte square5[] = {0b11111,0b10001,0b10001,0b10001,0b11111,0b00000,0b00000,0b00000};"
     },
     {
      "t": "li",
@@ -340,48 +299,18 @@
      "html": "I added randomSeed(analogRead(0)) to random seed LCD shapes and I saved first 4 shapes on different places on LCD screen:"
     },
     {
-     "t": "p",
-     "html": "lcd.createChar(0, square5);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(1, rectangle1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(2, triangle1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(3, circle);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.createChar(0, square5);\nlcd.createChar(1, rectangle1);\nlcd.createChar(2, triangle1);\nlcd.createChar(3, circle);"
     },
     {
      "t": "li",
      "html": "I defined the pinmode of all pushbuttons as INPUT_PULLUP and of leds as OUTPUT:"
     },
     {
-     "t": "p",
-     "html": "pinMode(greenPin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(redPin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(squarePin, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(rectPin, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(triPin, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(circlePin, INPUT_PULLUP);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(greenPin, OUTPUT);\npinMode(redPin, OUTPUT);\npinMode(squarePin, INPUT_PULLUP);\npinMode(rectPin, INPUT_PULLUP);\npinMode(triPin, INPUT_PULLUP);\npinMode(circlePin, INPUT_PULLUP);"
     },
     {
      "t": "li",
@@ -396,76 +325,18 @@
      "html": "To show random shapes:"
     },
     {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(7,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.write(selectedShape);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.clear();\nlcd.setCursor(7,0);\nlcd.write(selectedShape);"
     },
     {
      "t": "li",
      "html": "We made a while loop to ensure that the responses of right and wrong answers will start only after detection of pressed button and we defined pushbuttons with numbers identical to previous characters as following:"
     },
     {
-     "t": "p",
-     "html": "while (true) {"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(squarePin) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "correctButton = 0;"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (digitalRead(rectPin) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "correctButton = 1;"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (digitalRead(triPin) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "correctButton = 2;"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "}else if (digitalRead(circlePin) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "correctButton = 3;"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "while (true) {\nif (digitalRead(squarePin) == LOW) {\ncorrectButton = 0;\nbreak;\n} else if (digitalRead(rectPin) == LOW) {\ncorrectButton = 1;\nbreak;\n} else if (digitalRead(triPin) == LOW) {\ncorrectButton = 2;\nbreak;\n}else if (digitalRead(circlePin) == LOW) {\ncorrectButton = 3;\nbreak;\n}"
     },
     {
      "t": "li",
@@ -478,148 +349,9 @@
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "if (correctButton == selectedShape) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(greenPin, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(greenPin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Correct!\");"
-    },
-    {
-     "t": "p",
-     "html": "selectedShape = random(0, 4);"
-    },
-    {
-     "t": "p",
-     "html": "score++;"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(7,1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(score);"
-    },
-    {
-     "t": "p",
-     "html": "if(score==4)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(0, square4);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(1, rectangle2);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(2, triangle2);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(3, circle2);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (score == 8)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "score =0;"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(0, square5);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(1, rectangle1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(2, triangle1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.createChar(3, circle);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000); // Display \"Correct!\" for 1 second"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(redPin, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(redPin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Try Again\");"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000); // Display \"Try Again\" for 1 second"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (correctButton == selectedShape) {\ndigitalWrite(greenPin, HIGH);\ndelay(1000);\ndigitalWrite(greenPin, LOW);\nlcd.clear();\nlcd.setCursor(0, 0);\nlcd.print(\"Correct!\");\nselectedShape = random(0, 4);\nscore++;\nlcd.setCursor(7,1);\nlcd.print(score);\nif(score==4)\n{\nlcd.createChar(0, square4);\nlcd.createChar(1, rectangle2);\nlcd.createChar(2, triangle2);\nlcd.createChar(3, circle2);\n}\nelse if (score == 8)\n{\nscore =0;\nlcd.createChar(0, square5);\nlcd.createChar(1, rectangle1);\nlcd.createChar(2, triangle1);\nlcd.createChar(3, circle);\n}\ndelay(1000); // Display \"Correct!\" for 1 second\n} else {\ndigitalWrite(redPin, HIGH);\ndelay(1000);\ndigitalWrite(redPin, LOW);\nlcd.clear();\nlcd.setCursor(0, 0);\nlcd.print(\"Try Again\");\ndelay(1000); // Display \"Try Again\" for 1 second\n}"
     },
     {
      "t": "li",

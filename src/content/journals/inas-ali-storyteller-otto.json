@@ -321,19 +321,19 @@
     },
     {
      "t": "li",
-     "html": "mx.clear(); → Clears the screen before drawing to prevent remnants of previous images."
+     "html": "<code>mx.clear();</code> → Clears the screen before drawing to prevent remnants of previous images."
     },
     {
      "t": "li",
-     "html": "for (int row = 0; row &lt; 8; row++) → Iterates through each row (0 = top row)."
+     "html": "<code>for (int row = 0; row &lt; 8; row++)</code> → Iterates through each row (0 = top row)."
     },
     {
      "t": "li",
-     "html": "for (int col = 0; col &lt; 16; col++) → Iterates through each column from left to right."
+     "html": "<code>for (int col = 0; col &lt; 16; col++)</code> → Iterates through each column from left to right."
     },
     {
      "t": "li",
-     "html": "bitRead(sprite[row], 15 - col) → Reads the required bit value from the uint16_t value for the current row:"
+     "html": "<code>bitRead(sprite[row], 15 - col)</code> → Reads the required bit value from the uint16_t value for the current row:"
     },
     {
      "t": "li",
@@ -347,27 +347,52 @@
     },
     {
      "t": "li",
-     "html": "mx.setPoint(row, col, pix); → Sets a pixel (ON/OFF) at the coordinates (row, col) on the display."
+     "html": "<code>mx.setPoint(row, col, pix);</code> → Sets a pixel (ON/OFF) at the coordinates (row, col) on the display."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "parola.begin();"
     },
     {
      "t": "li",
-     "html": "parola.begin(); Initializes the MD_Parola library and its underlying hardware."
+     "html": "Initializes the MD_Parola library and its underlying hardware."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "parola.displayClear();"
     },
     {
      "t": "li",
-     "html": "parola.displayClear(); Clears any text/state within the Parola library."
+     "html": "Clears any text/state within the Parola library."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "mx.begin();"
     },
     {
      "t": "li",
-     "html": "mx.begin(); Initializes the MD_MAX72XX library (SPI communication and internal variables)."
+     "html": "Initializes the MD_MAX72XX library (SPI communication and internal variables)."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "mx.control(MD_MAX72XX::INTENSITY, 5);"
     },
     {
      "t": "li",
-     "html": "mx.control(MD_MAX72XX::INTENSITY, 5); Sets the brightness intensity for the MAX7219."
+     "html": "Sets the brightness intensity for the MAX7219."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "mx.clear();"
     },
     {
      "t": "li",
-     "html": "mx.clear(); Physically clears the LED matrix."
+     "html": "Physically clears the LED matrix."
     },
     {
      "t": "p",

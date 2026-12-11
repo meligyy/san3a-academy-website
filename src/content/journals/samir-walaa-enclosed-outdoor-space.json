@@ -305,76 +305,18 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "p",
-     "html": "#include &lt;Servo.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "Servo servo[4];"
-    },
-    {
-     "t": "p",
-     "html": "int servoPins[] = {9, 10, 11, 12};"
-    },
-    {
-     "t": "p",
-     "html": "int IR[] = {4, 5, 6, 7};"
-    },
-    {
-     "t": "p",
-     "html": "int obj = 0;"
-    },
-    {
-     "t": "p",
-     "html": "const int LDR = A0 ;"
-    },
-    {
-     "t": "p",
-     "html": "int pot = A1;"
-    },
-    {
-     "t": "p",
-     "html": "int angle;"
-    },
-    {
-     "t": "p",
-     "html": "int modeslider = 2;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Servo.h>\nServo servo[4];\nint servoPins[] = {9, 10, 11, 12};\nint IR[] = {4, 5, 6, 7};\nint obj = 0;\nconst int LDR = A0 ;\nint pot = A1;\nint angle;\nint modeslider = 2;"
     },
     {
      "t": "p",
      "html": "First I add the servo library to the code, then define the servo pins and Ir sensor pins in array and add the rest of components pins."
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(modeslider, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LDR, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0 ; i &lt; 4 ; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].attach(i + 9);"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].write(0);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\nSerial.begin(9600);\npinMode(modeslider, INPUT_PULLUP);\npinMode(LDR, INPUT);\nfor (int i = 0 ; i < 4 ; i++) {\nservo[i].attach(i + 9);\nservo[i].write(0);\n}"
     },
     {
      "t": "p",
@@ -389,60 +331,9 @@
      "html": "define the servos in for statement and make servos write 0."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "angle = analogRead(pot);"
-    },
-    {
-     "t": "p",
-     "html": "angle = map(angle, 0, 1023, 10, 180);"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead (modeslider) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Seating Mode\");"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0 ; i &lt; 4 ; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "obj = digitalRead(IR[i]);"
-    },
-    {
-     "t": "p",
-     "html": "servos(obj, i);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Manual Mode\");"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0 ; i &lt; 4 ; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].write(angle);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nangle = analogRead(pot);\nangle = map(angle, 0, 1023, 10, 180);\nif (digitalRead (modeslider) == LOW) {\nSerial.println(\"Seating Mode\");\nfor (int i = 0 ; i < 4 ; i++) {\nobj = digitalRead(IR[i]);\nservos(obj, i);\n}\n} else {\nSerial.println(\"Manual Mode\");\nfor (int i = 0 ; i < 4 ; i++) {\nservo[i].write(angle);\n}"
     },
     {
      "t": "p",
@@ -461,44 +352,9 @@
      "html": "if slide switch send low signal(Enter in seating mode) else (Enter in manual mode)"
     },
     {
-     "t": "p",
-     "html": "void servos(int Reading , int servoPin) {"
-    },
-    {
-     "t": "p",
-     "html": "if (Reading == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(180);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"object\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(0);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"Empty\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void servos(int Reading , int servoPin) {\nif (Reading == LOW) {\nservo[servoPin].write(180);\nSerial.print(\"object\");\nSerial.println(servoPin - 9);\n} else {\nservo[servoPin].write(0);\nSerial.print(\"Empty\");\nSerial.println(servoPin - 9);\n}"
     },
     {
      "t": "li",
@@ -575,44 +431,9 @@
    "key": "sharing",
    "blocks": [
     {
-     "t": "p",
-     "html": "void servos(int Reading , int servoPin) {"
-    },
-    {
-     "t": "p",
-     "html": "if (Reading == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(180);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"object\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(0);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"Empty\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void servos(int Reading , int servoPin) {\nif (Reading == LOW) {\nservo[servoPin].write(180);\nSerial.print(\"object\");\nSerial.println(servoPin - 9);\n} else {\nservo[servoPin].write(0);\nSerial.print(\"Empty\");\nSerial.println(servoPin - 9);\n}"
     },
     {
      "t": "li",
@@ -648,44 +469,9 @@
      "html": "and this<a href=\"https://forum.arduino.cc/t/custom-void-functions-how-to-use-them/631054\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a> about how to use custom void."
     },
     {
-     "t": "p",
-     "html": "void servos(int Reading , int servoPin) {"
-    },
-    {
-     "t": "p",
-     "html": "if (Reading == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(180);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"object\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "servo[servoPin].write(0);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"Empty\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(servoPin - 9);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void servos(int Reading , int servoPin) {\nif (Reading == LOW) {\nservo[servoPin].write(180);\nSerial.print(\"object\");\nSerial.println(servoPin - 9);\n} else {\nservo[servoPin].write(0);\nSerial.print(\"Empty\");\nSerial.println(servoPin - 9);\n}"
     }
    ]
   },

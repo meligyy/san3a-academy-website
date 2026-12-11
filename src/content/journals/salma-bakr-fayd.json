@@ -509,8 +509,9 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;\n#include &lt;LiquidCrystal_I2C.h&gt;\n#include &lt;Servo.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n#include <Servo.h>"
     },
     {
      "t": "li",
@@ -527,8 +528,9 @@
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 20, 4);\nServo rewardServo;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "LiquidCrystal_I2C lcd(0x27, 20, 4);\nServo rewardServo;"
     },
     {
      "t": "li",
@@ -549,24 +551,9 @@
      "text": "2: Define pins"
     },
     {
-     "t": "p",
-     "html": "const int buttonHappy = 2;"
-    },
-    {
-     "t": "p",
-     "html": "const int buttonSad = 3;"
-    },
-    {
-     "t": "p",
-     "html": "const int buttonAngry = 7;"
-    },
-    {
-     "t": "p",
-     "html": "const int buttonCalm = 8;"
-    },
-    {
-     "t": "p",
-     "html": "const int buttonConfirm = 9;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int buttonHappy = 2;\nconst int buttonSad = 3;\nconst int buttonAngry = 7;\nconst int buttonCalm = 8;\nconst int buttonConfirm = 9;"
     },
     {
      "t": "li",
@@ -577,24 +564,9 @@
      "html": "Each button has its own pin → so Arduino knows which feeling was pressed."
     },
     {
-     "t": "p",
-     "html": "const int ledHappy = 13;"
-    },
-    {
-     "t": "p",
-     "html": "const int ledSad = 12;"
-    },
-    {
-     "t": "p",
-     "html": "const int ledAngry = 11;"
-    },
-    {
-     "t": "p",
-     "html": "const int ledCalm = A3;"
-    },
-    {
-     "t": "p",
-     "html": "const int ledNeutral = A4;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int ledHappy = 13;\nconst int ledSad = 12;\nconst int ledAngry = 11;\nconst int ledCalm = A3;\nconst int ledNeutral = A4;"
     },
     {
      "t": "li",
@@ -605,8 +577,9 @@
      "html": "Each LED will light up when Arduino decides which card the user should pull."
     },
     {
-     "t": "p",
-     "html": "const int servoPin = 10;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int servoPin = 10;"
     },
     {
      "t": "li",
@@ -617,8 +590,9 @@
      "text": "3: Variables for logic"
     },
     {
-     "t": "p",
-     "html": "int currentEmotion = -1;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int currentEmotion = -1;"
     },
     {
      "t": "li",
@@ -629,12 +603,9 @@
      "html": "-1 means nothing selected yet."
     },
     {
-     "t": "p",
-     "html": "String questionsHappy[] = {...};"
-    },
-    {
-     "t": "p",
-     "html": "String questionsSad[] = {...};"
+     "t": "code",
+     "lang": "arduino",
+     "text": "String questionsHappy[] = {...};\nString questionsSad[] = {...};"
     },
     {
      "t": "li",
@@ -649,8 +620,9 @@
      "text": "4: Setup function"
     },
     {
-     "t": "p",
-     "html": "void setup() {\nlcd.init();\nlcd.backlight()\nrewardServo.attach(servoPin);\nrewardServo.write(0);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\nlcd.init();\nlcd.backlight()\nrewardServo.attach(servoPin);\nrewardServo.write(0);"
     },
     {
      "t": "li",
@@ -667,12 +639,9 @@
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "pinMode(buttonHappy, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(buttonSad, INPUT_PULLUP);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(buttonHappy, INPUT_PULLUP);\npinMode(buttonSad, INPUT_PULLUP);"
     },
     {
      "t": "li",
@@ -683,28 +652,18 @@
      "html": "Means Arduino will wait until they are pressed"
     },
     {
-     "t": "p",
-     "html": "pinMode(ledHappy, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(ledSad, OUTPUT);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(ledHappy, OUTPUT);\npinMode(ledSad, OUTPUT);"
     },
     {
      "t": "li",
      "html": "All LEDs set as outputs (they will light up when Arduino tells them)."
     },
     {
-     "t": "p",
-     "html": "lcd.setCursor(0,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Welcome to Fayd\");"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(0,0);\nlcd.print(\"Welcome to Fayd\");\ndelay(2000);"
     },
     {
      "t": "li",
@@ -715,24 +674,18 @@
      "text": "5: Main loop"
     },
     {
-     "t": "p",
-     "html": "lcd.setCursor(0,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"How do you feel?\");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.setCursor(0,0);\nlcd.print(\"How do you feel?\");"
     },
     {
      "t": "li",
      "html": "First message always → “How do you feel today?”."
     },
     {
-     "t": "p",
-     "html": "if (digitalRead(buttonHappy) == LOW) currentEmotion = 0;"
-    },
-    {
-     "t": "p",
-     "html": "else if (digitalRead(buttonSad) == LOW) currentEmotion = 1;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (digitalRead(buttonHappy) == LOW) currentEmotion = 0;\nelse if (digitalRead(buttonSad) == LOW) currentEmotion = 1;"
     },
     {
      "t": "li",
@@ -751,8 +704,9 @@
      "text": "6: Ask questions"
     },
     {
-     "t": "p",
-     "html": "askQuestions(currentEmotion);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "askQuestions(currentEmotion);"
     },
     {
      "t": "li",
@@ -771,12 +725,9 @@
      "text": "7: Decide which LED"
     },
     {
-     "t": "p",
-     "html": "if (currentEmotion == 0) digitalWrite(ledHappy, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "else if (currentEmotion == 1) digitalWrite(ledSad, HIGH);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (currentEmotion == 0) digitalWrite(ledHappy, HIGH);\nelse if (currentEmotion == 1) digitalWrite(ledSad, HIGH);"
     },
     {
      "t": "li",
@@ -811,28 +762,9 @@
      "text": "9: Servo reward"
     },
     {
-     "t": "p",
-     "html": "if (confirmed) {"
-    },
-    {
-     "t": "p",
-     "html": "rewardServo.write(90);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Here is your reward!\");"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000);"
-    },
-    {
-     "t": "p",
-     "html": "rewardServo.write(0);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (confirmed) {\nrewardServo.write(90);\nlcd.print(\"Here is your reward!\");\ndelay(2000);\nrewardServo.write(0);\n}"
     },
     {
      "t": "li",
@@ -847,20 +779,9 @@
      "text": "10: End cycle"
     },
     {
-     "t": "p",
-     "html": "lcd.print(\"Return card\");"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000);"
-    },
-    {
-     "t": "p",
-     "html": "turnOffAllLeds();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Have a nice day!\");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.print(\"Return card\");\ndelay(2000);\nturnOffAllLeds();\nlcd.print(\"Have a nice day!\");"
     },
     {
      "t": "li",

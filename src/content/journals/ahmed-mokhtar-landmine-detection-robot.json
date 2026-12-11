@@ -527,48 +527,27 @@
      "html": "Similarly, the magnetic sensor, LED, buzzer, and other components are defined with their respective pins so that the code knows which pins to read from or write to when interacting with these components. This also helps to ensure that the components are wired correctly and consistently, which can prevent errors and make the code more reliable."
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>"
     },
     {
      "t": "li",
      "html": "These lines include the necessary libraries for interfacing with an I2C LCD display."
     },
     {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
     },
     {
      "t": "li",
      "html": "This line sets the I2C address of the LCD and initializes a LiquidCrystal object called \"lcd\" with 16 columns and 2 rows."
     },
     {
-     "t": "p",
-     "html": "#define ENA 3"
-    },
-    {
-     "t": "p",
-     "html": "#define IN1 4"
-    },
-    {
-     "t": "p",
-     "html": "#define IN2 5"
-    },
-    {
-     "t": "p",
-     "html": "#define IN3 6"
-    },
-    {
-     "t": "p",
-     "html": "#define IN4 8"
-    },
-    {
-     "t": "p",
-     "html": "#define ENB 9"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define ENA 3\n#define IN1 4\n#define IN2 5\n#define IN3 6\n#define IN4 8\n#define ENB 9"
     },
     {
      "t": "li",
@@ -576,7 +555,7 @@
     },
     {
      "t": "p",
-     "html": "#define Sensor A0"
+     "html": "<code>#define Sensor A0</code>"
     },
     {
      "t": "li",
@@ -584,7 +563,7 @@
     },
     {
      "t": "p",
-     "html": "#define BUZZER 11"
+     "html": "<code>#define BUZZER 11</code>"
     },
     {
      "t": "li",
@@ -592,7 +571,7 @@
     },
     {
      "t": "p",
-     "html": "#define LED 7"
+     "html": "<code>#define LED 7</code>"
     },
     {
      "t": "li",
@@ -615,84 +594,164 @@
      "html": "Additionally, the setup() function initializes the serial communication between the Arduino board and the computer using the Serial.begin() function. This sets the baud rate for the serial communication to be (9600) bps (bits per second) and prepares the board to send and receive data through the serial port."
     },
     {
-     "t": "li",
-     "html": "Serial.begin(9600) initializes the serial communication with a baud rate of 9600. This is the rate at which data is transmitted and received between the Arduino and the Bluetooth module."
+     "t": "p",
+     "html": "Serial.begin(9600)"
     },
     {
      "t": "li",
-     "html": "pinMode(ENA, OUTPUT) sets the mode of the ENA pin to output. This pin controls the speed of the motor connected to the L298N driver on the left side."
+     "html": "initializes the serial communication with a baud rate of 9600. This is the rate at which data is transmitted and received between the Arduino and the Bluetooth module."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ENA, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(IN1, OUTPUT) sets the mode of the IN1 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+     "html": "sets the mode of the ENA pin to output. This pin controls the speed of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN1, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(IN2, OUTPUT) sets the mode of the IN2 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+     "html": "sets the mode of the IN1 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN2, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(IN3, OUTPUT) sets the mode of the IN3 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+     "html": "sets the mode of the IN2 pin to output. This pin controls the direction of the motor connected to the L298N driver on the left side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN3, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(IN4, OUTPUT) sets the mode of the IN4 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+     "html": "sets the mode of the IN3 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(IN4, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(ENB, OUTPUT) sets the mode of the ENB pin to output. This pin controls the speed of the motor connected to the L298N driver on the right side."
+     "html": "sets the mode of the IN4 pin to output. This pin controls the direction of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(ENB, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(Sensor, INPUT) sets the mode of the Sensor pin to input. This pin is used to read the value from the magnetic sensor."
+     "html": "sets the mode of the ENB pin to output. This pin controls the speed of the motor connected to the L298N driver on the right side."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(Sensor, INPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(BUZZER, OUTPUT) sets the mode of the BUZZER pin to output. This pin is used to control the buzzer."
+     "html": "sets the mode of the Sensor pin to input. This pin is used to read the value from the magnetic sensor."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(BUZZER, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "pinMode(LED, OUTPUT) sets the mode of the LED pin to output. This pin is used to control the LED."
+     "html": "sets the mode of the BUZZER pin to output. This pin is used to control the buzzer."
+    },
+    {
+     "t": "p",
+     "html": "pinMode(LED, OUTPUT)"
     },
     {
      "t": "li",
-     "html": "lcd.init() initializes the LCD display."
+     "html": "sets the mode of the LED pin to output. This pin is used to control the LED."
+    },
+    {
+     "t": "p",
+     "html": "lcd.init()"
     },
     {
      "t": "li",
-     "html": "lcd.clear() clears the LCD display."
+     "html": "initializes the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear()"
     },
     {
      "t": "li",
-     "html": "lcd.backlight() turns on the backlight of the LCD display."
+     "html": "clears the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight()"
     },
     {
      "t": "li",
-     "html": "lcd.setCursor(0, 0) sets the cursor position to the first row and first column of the LCD display."
+     "html": "turns on the backlight of the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "lcd.setCursor(0, 0)"
     },
     {
      "t": "li",
-     "html": "lcd.print(\"Hello Makers\") displays the text \"Hello Makers\" on the LCD display."
+     "html": "sets the cursor position to the first row and first column of the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"Hello Makers\")"
     },
     {
      "t": "li",
-     "html": "delay(1000) adds a delay of 1 second to the program."
+     "html": "displays the text \"Hello Makers\" on the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "delay(1000)"
     },
     {
      "t": "li",
-     "html": "lcd.clear() clears the LCD display."
+     "html": "adds a delay of 1 second to the program."
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear()"
     },
     {
      "t": "li",
-     "html": "lcd.print(\"I'm Kuzmos\") displays the text \"I'm Kuzmos\" on the LCD display."
+     "html": "clears the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "lcd.print(\"I'm Kuzmos\")"
     },
     {
      "t": "li",
-     "html": "delay(1000) adds another delay of 1 second to the program."
+     "html": "displays the text \"I'm Kuzmos\" on the LCD display."
+    },
+    {
+     "t": "p",
+     "html": "delay(1000)"
     },
     {
      "t": "li",
-     "html": "lcd.clear() clears the LCD display again."
+     "html": "adds another delay of 1 second to the program."
+    },
+    {
+     "t": "p",
+     "html": "lcd.clear()"
+    },
+    {
+     "t": "li",
+     "html": "clears the LCD display again."
     },
     {
      "t": "p",
@@ -715,12 +774,20 @@
      "html": "Robot Movement Code"
     },
     {
-     "t": "li",
-     "html": "if (Serial.available() &gt; 0) checks if there is any data available to be read from the serial buffer."
+     "t": "p",
+     "html": "<code>if (Serial.available() &gt; 0)</code>"
     },
     {
      "t": "li",
-     "html": "char direction = Serial.read() reads a character from the serial buffer and stores it in the variable direction."
+     "html": "checks if there is any data available to be read from the serial buffer."
+    },
+    {
+     "t": "p",
+     "html": "char direction = Serial.read()"
+    },
+    {
+     "t": "li",
+     "html": "reads a character from the serial buffer and stores it in the variable direction."
     },
     {
      "t": "li",
@@ -755,72 +822,27 @@
      "html": "For example, the if statement for the 'S' (stop) direction sets all of the input pins to a low logic level and sets the motor speeds to zero using the analogWrite() function."
     },
     {
-     "t": "p",
-     "html": "int sensorValue = analogRead(Sensor);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int sensorValue = analogRead(Sensor);"
     },
     {
      "t": "p",
      "html": "This line uses the `analogRead()` function to read the value of the magnetic sensor connected to the `Sensor` analog input pin and store the value in the `sensorValue` variable."
     },
     {
-     "t": "p",
-     "html": "if (sensorValue &gt; 50) {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Stay Away\");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Mines nearby\");"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(led, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "tone(buzzer, 255); 255 Hz}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (sensorValue > 50) {\nlcd.clear();\nlcd.backlight();\nlcd.setCursor(0, 0);\nlcd.print(\"Stay Away\");\nlcd.setCursor(0, 1);\nlcd.print(\"Mines nearby\");\ndigitalWrite(led, HIGH);\ntone(buzzer, 255); 255 Hz}"
     },
     {
      "t": "p",
      "html": "This `if` statement checks if the value of `sensorValue` is greater than 50. If it is, the code within the curly braces is executed. This code clears the LCD screen with `lcd.clear()`, turns on the backlight with `lcd.backlight()`, sets the cursor position on the first row of the LCD with `lcd.setCursor(0, 0)`, prints the text \"Stay Away\" on the first row of the LCD with `lcd.print(\"Stay Away\")`, prints the text \"Mines nearby\" on the second row of the LCD with `lcd.print(\"Mines nearby\")`, turns on the LED with `digitalWrite(led, HIGH)`, and turns on the buzzer with `tone(buzzer, 255)`. The `tone()` function generates a tone with a frequency of 255 Hz on the `buzzer` pin."
     },
     {
-     "t": "p",
-     "html": "if (sensorValue &lt; 50) {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.noBacklight();"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(led, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "noTone(buzzer); }"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (sensorValue < 50) {\nlcd.clear();\nlcd.noBacklight();\ndigitalWrite(led, LOW);\nnoTone(buzzer); }"
     },
     {
      "t": "p",

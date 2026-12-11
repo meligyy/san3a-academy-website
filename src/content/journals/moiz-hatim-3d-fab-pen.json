@@ -828,32 +828,18 @@
      "html": "For the second segment this <a href=\"https://learn.adafruit.com/thermistor/using-a-thermistor\" rel=\"nofollow ugc noopener\" target=\"_blank\">codes</a> were very helpful to understand the calculations of the thermistor and give output in degree Celsius. And tested it by using 10K resistor but did not work, after more research I found out that in my project 100K thermistor was being used so, instead of 10Kohms 100Kohms resistor was used and it worked properly."
     },
     {
-     "t": "p",
-     "html": "Then added all the calculations under a function called “void sensor” and tested with heater to run it very minimal around 100 degress. For accessing these calculations simply use function calling feature sensor(temp); and then Serial.println(temp);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Then added all the calculations under a function called “void sensor” and tested with heater to run it very minimal around 100 degress. For accessing these calculations simply use function calling feature sensor(temp); and then Serial.println(temp);"
     },
     {
      "t": "p",
      "html": "The best is yet to come, the integration between them. As the code gets more complicated and requires more and more complex commands as reading the temperature all times with rotation of the motor was very challenging. After discussing and debating for days on this topic new library was introduced to this project for which it helped to meet that requirement which is “<a href=\"https://github.com/thomasfredericks/Metro-Arduino-Wiring\" rel=\"nofollow ugc noopener\" target=\"_blank\">Metro</a>” simply replace the delay time of reading temperature with this code. if (serialMetro.check() == 1)"
     },
     {
-     "t": "p",
-     "html": "{sensor(temp);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(temp);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"temp:\");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(temp);}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "{sensor(temp);\nSerial.println(temp);\nlcd.setCursor(0, 0);\nlcd.print(\"temp:\");\nlcd.print(temp);}"
     },
     {
      "t": "p",

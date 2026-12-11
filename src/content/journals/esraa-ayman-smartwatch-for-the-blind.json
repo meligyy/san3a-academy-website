@@ -577,60 +577,9 @@
      "html": "In the void setup, I defined pin 6 to be the input (IR sensor ) because it senses the objects and pin 7 to be the output (buzzer) it makes a sound when the IR sensor senses the object. Then in the void loop, I asked the IR sensor if it was sensing any object then the buzzer would make a sound else, the buzzer would not work."
     },
     {
-     "t": "p",
-     "html": "void setup()"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(6, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(7, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop()"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(6) == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(7, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(7, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(10); // Delay a little bit to improve simulation performance"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup()\n{\npinMode(6, INPUT);\npinMode(7, OUTPUT);\n}\nvoid loop()\n{\nif (digitalRead(6) == 0) {\ndigitalWrite(7, HIGH);\n} else {\ndigitalWrite(7, LOW);\n}\ndelay(10); // Delay a little bit to improve simulation performance\n}"
     },
     {
      "t": "p",
@@ -645,128 +594,9 @@
      "html": "I started by including some important libraries for the DF player mini then I defined the RX and TX of the code and asked him if it was connected to print okay and display a certain voice record.Also I defined the IR sensor to be in pin 6 and is input"
     },
     {
-     "t": "p",
-     "html": "#include \"SoftwareSerial.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include \"DFRobotDFPlayerMini.h\""
-    },
-    {
-     "t": "p",
-     "html": "// Use pins 2 and 3 to communicate with DFPlayer Mini"
-    },
-    {
-     "t": "p",
-     "html": "static const uint8_t PIN_MP3_TX = 2; // Connects to module's RX"
-    },
-    {
-     "t": "p",
-     "html": "static const uint8_t PIN_MP3_RX = 3; // Connects to module's TX"
-    },
-    {
-     "t": "p",
-     "html": "SoftwareSerial softwareSerial(PIN_MP3_RX, PIN_MP3_TX);"
-    },
-    {
-     "t": "p",
-     "html": "const int wirePin = 4;"
-    },
-    {
-     "t": "p",
-     "html": "const int endPin = 5;"
-    },
-    {
-     "t": "p",
-     "html": "// Create the Player object"
-    },
-    {
-     "t": "p",
-     "html": "DFRobotDFPlayerMini player;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(wirePin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(endPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "//pinMode(6, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "// Init USB serial port for debugging"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "// Init serial port for DFPlayer Mini"
-    },
-    {
-     "t": "p",
-     "html": "softwareSerial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000);"
-    },
-    {
-     "t": "p",
-     "html": "if (player.begin(softwareSerial)) {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"OK\");"
-    },
-    {
-     "t": "p",
-     "html": "player.volume(30);"
-    },
-    {
-     "t": "p",
-     "html": "player.play(04);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "//player.play(02);"
-    },
-    {
-     "t": "p",
-     "html": "// Set volume to maximum (0 to 30)."
-    },
-    {
-     "t": "p",
-     "html": "//player.volume(30);"
-    },
-    {
-     "t": "p",
-     "html": "// Play the first MP3 file on the SD card"
-    },
-    {
-     "t": "p",
-     "html": "//player.play(2);"
-    },
-    {
-     "t": "p",
-     "html": "// Start communication with DFPlayer Mini"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include \"SoftwareSerial.h\"\n#include \"DFRobotDFPlayerMini.h\"\n// Use pins 2 and 3 to communicate with DFPlayer Mini\nstatic const uint8_t PIN_MP3_TX = 2; // Connects to module's RX\nstatic const uint8_t PIN_MP3_RX = 3; // Connects to module's TX\nSoftwareSerial softwareSerial(PIN_MP3_RX, PIN_MP3_TX);\nconst int wirePin = 4;\nconst int endPin = 5;\n// Create the Player object\nDFRobotDFPlayerMini player;\nvoid setup() {\npinMode(wirePin, INPUT);\npinMode(endPin, INPUT);\n//pinMode(6, INPUT);\n// Init USB serial port for debugging\nSerial.begin(9600);\n// Init serial port for DFPlayer Mini\nsoftwareSerial.begin(9600);\ndelay(1000);\nif (player.begin(softwareSerial)) {\nSerial.println(\"OK\");\nplayer.volume(30);\nplayer.play(04);\n}\n//player.play(02);\n// Set volume to maximum (0 to 30).\n//player.volume(30);\n// Play the first MP3 file on the SD card\n//player.play(2);\n// Start communication with DFPlayer Mini\n}"
     },
     {
      "t": "h",
@@ -777,40 +607,9 @@
      "html": "I just told him if there is some thing infront of the sensor display a specific record telling the person to watch out and if there is nothing infront of him display another record to tell the person that he/she can keep going"
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(6) == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "player.play(01);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else {"
-    },
-    {
-     "t": "p",
-     "html": "player.play(02);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(10);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nif (digitalRead(6) == 0) {\nplayer.play(01);\n}\nelse {\nplayer.play(02);\n}\ndelay(10);\n}"
     }
    ]
   },

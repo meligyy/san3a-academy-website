@@ -558,11 +558,11 @@
     },
     {
      "t": "li",
-     "html": "displayCurrentTime(): Shows the current date and time on the LCD."
+     "html": "<code>displayCurrentTime()</code>: Shows the current date and time on the LCD."
     },
     {
      "t": "li",
-     "html": "updateCursor(): Moves the cursor to the correct time-setting field."
+     "html": "<code>updateCursor()</code>: Moves the cursor to the correct time-setting field."
     },
     {
      "t": "li",
@@ -570,7 +570,7 @@
     },
     {
      "t": "li",
-     "html": "displayTime(): Displays the alarm time for editing."
+     "html": "<code>displayTime()</code>: Displays the alarm time for editing."
     },
     {
      "t": "p",
@@ -720,22 +720,26 @@
     },
     {
      "t": "li",
-     "html": "displayCurrentTime(): Displays the current date and time on the LCD.",
+     "html": "<code>displayCurrentTime()</code>: Displays the current date and time on the LCD.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "updateCursor(): Updates the LCD cursor based on which field (hour, minute) is being edited.",
+     "html": "<code>updateCursor()</code>: Updates the LCD cursor based on which field (hour, minute) is being edited.",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "increaseValue()"
+    },
+    {
+     "t": "li",
+     "html": "and decreaseValue(): Adjust the hour and minute values when the user moves the joystick up or down.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "increaseValue() and decreaseValue(): Adjust the hour and minute values when the user moves the joystick up or down.",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "displayTime(): Displays the current alarm time being set on the LCD during the time-setting mode.",
+     "html": "<code>displayTime()</code>: Displays the current alarm time being set on the LCD during the time-setting mode.",
      "lvl": 1
     },
     {

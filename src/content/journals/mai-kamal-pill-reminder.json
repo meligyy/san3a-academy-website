@@ -557,36 +557,18 @@
      "html": "1-LCD:"
     },
     {
-     "t": "p",
-     "html": "#include&lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include&lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include<LiquidCrystal_I2C.h>\n#include<Wire.h>\nLiquidCrystal_I2C lcd(0x27, 16, 2);"
     },
     {
      "t": "p",
      "html": "2-Keypad:"
     },
     {
-     "t": "p",
-     "html": "#include&lt;Keypad.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "const int ROW_NUM = 4; //four rows"
-    },
-    {
-     "t": "p",
-     "html": "const int COLUMN_NUM = 3; //three columns"
-    },
-    {
-     "t": "p",
-     "html": "char keys[ROW_NUM][COLUMN_NUM] = {"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include<Keypad.h>\nconst int ROW_NUM = 4; //four rows\nconst int COLUMN_NUM = 3; //three columns\nchar keys[ROW_NUM][COLUMN_NUM] = {"
     },
     {
      "t": "p",
@@ -601,44 +583,27 @@
      "html": "{'7','8','9'},"
     },
     {
-     "t": "p",
-     "html": "{'*','0','#'}"
-    },
-    {
-     "t": "p",
-     "html": "};"
-    },
-    {
-     "t": "p",
-     "html": "byte pin_rows[ROW_NUM] = {8, 7, 6, 5};"
-    },
-    {
-     "t": "p",
-     "html": "byte pin_column[COLUMN_NUM] = {4, 3, 2};"
-    },
-    {
-     "t": "p",
-     "html": "Keypad keypad = Keypad( makeKeymap(keys), pin_rows, pin_column, ROW_NUM, COLUMN_NUM );"
+     "t": "code",
+     "lang": "arduino",
+     "text": "{'*','0','#'}\n};\nbyte pin_rows[ROW_NUM] = {8, 7, 6, 5};\nbyte pin_column[COLUMN_NUM] = {4, 3, 2};\nKeypad keypad = Keypad( makeKeymap(keys), pin_rows, pin_column, ROW_NUM, COLUMN_NUM );"
     },
     {
      "t": "p",
      "html": "3-EEPROM:"
     },
     {
-     "t": "p",
-     "html": "#include&lt;EEPROM.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include<EEPROM.h>"
     },
     {
      "t": "p",
      "html": "4-RTC:"
     },
     {
-     "t": "p",
-     "html": "#include &lt;TimeLib.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;DS1307RTC.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <TimeLib.h>\n#include <DS1307RTC.h>"
     },
     {
      "t": "p",
@@ -661,76 +626,27 @@
      "html": "Using : lcd.clear(), lcd.print(), lcd.setCursor():"
     },
     {
-     "t": "p",
-     "html": "//------interface------- //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear(); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0,1); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\" *-del #-back\"); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0,0); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Time: \"); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(8,0); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\":\"); //"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(6,0); //"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//------interface------- //\nlcd.clear(); //\nlcd.setCursor(0,1); //\nlcd.print(\" *-del #-back\"); //\nlcd.setCursor(0,0); //\nlcd.print(\"Time: \"); //\nlcd.setCursor(8,0); //\nlcd.print(\":\"); //\nlcd.setCursor(6,0); //"
     },
     {
      "t": "p",
      "html": "create variable to save the inserted time later:"
     },
     {
-     "t": "p",
-     "html": "String copier;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "String copier;"
     },
     {
      "t": "p",
      "html": "Making a way to wait the user with our rules(function):"
     },
     {
-     "t": "p",
-     "html": "char key = ;"
-    },
-    {
-     "t": "p",
-     "html": "//------wait-input---------"
-    },
-    {
-     "t": "p",
-     "html": "key = NO_KEY;"
-    },
-    {
-     "t": "p",
-     "html": "while(key == NO_KEY)"
-    },
-    {
-     "t": "p",
-     "html": "{key = keypad.getKey();}"
-    },
-    {
-     "t": "p",
-     "html": "//-----------------------------"
+     "t": "code",
+     "lang": "arduino",
+     "text": "char key = ;\n//------wait-input---------\nkey = NO_KEY;\nwhile(key == NO_KEY)\n{key = keypad.getKey();}\n//-----------------------------"
     },
     {
      "t": "p",
@@ -749,48 +665,18 @@
      "html": "So:"
     },
     {
-     "t": "p",
-     "html": "lcd.print(key);"
-    },
-    {
-     "t": "p",
-     "html": "copier = copier + key;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.print(key);\ncopier = copier + key;"
     },
     {
      "t": "p",
      "html": "inserting number should jump after “:” symbol so we will use length of variable copier to do that"
     },
     {
-     "t": "p",
-     "html": "if(copier.length() != 2) {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(key);"
-    },
-    {
-     "t": "p",
-     "html": "copier = copier + key;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(9,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(key);"
-    },
-    {
-     "t": "p",
-     "html": "copier = copier + \":\" + key; }"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if(copier.length() != 2) {\nlcd.print(key);\ncopier = copier + key;\n}\nelse {\nlcd.setCursor(9,0);\nlcd.print(key);\ncopier = copier + \":\" + key; }"
     },
     {
      "t": "p",
@@ -813,40 +699,9 @@
      "html": "This function made to save time alarm for each room character by character."
     },
     {
-     "t": "p",
-     "html": "//-----------set-the-time-in-EEPROM---(function)-------------------------------"
-    },
-    {
-     "t": "p",
-     "html": "void set_in_EEPROM(int start_pos, int end_pos , int extra_pos, String times)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "for(int i = start_pos ; i &lt; end_pos ; i++)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(times[i]);"
-    },
-    {
-     "t": "p",
-     "html": "EEPROM.update(i, times[i - extra_pos]);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "//-----------------------------------------------------------------------------"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//-----------set-the-time-in-EEPROM---(function)-------------------------------\nvoid set_in_EEPROM(int start_pos, int end_pos , int extra_pos, String times)\n{\nfor(int i = start_pos ; i < end_pos ; i++)\n{\nSerial.print(times[i]);\nEEPROM.update(i, times[i - extra_pos]);\n}\n//-----------------------------------------------------------------------------"
     },
     {
      "t": "p",
@@ -865,52 +720,9 @@
      "html": "Almost the same idea of set_in_EEPROM function"
     },
     {
-     "t": "p",
-     "html": "//--------------getting-epprom-time----------------------------------------------"
-    },
-    {
-     "t": "p",
-     "html": "String get_from_EEPROM(int start_pos, int end_pos)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "String tim_back;"
-    },
-    {
-     "t": "p",
-     "html": "for(int i = start_pos ; i &lt; end_pos ; i++)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "char letter = EEPROM.read(i);"
-    },
-    {
-     "t": "p",
-     "html": "tim_back = tim_back + letter;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "return(tim_back);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "//-------------------------------------------------------------------------------"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//--------------getting-epprom-time----------------------------------------------\nString get_from_EEPROM(int start_pos, int end_pos)\n{\nString tim_back;\nfor(int i = start_pos ; i < end_pos ; i++)\n{\nchar letter = EEPROM.read(i);\ntim_back = tim_back + letter;\n}\nreturn(tim_back);\n}\n//-------------------------------------------------------------------------------"
     },
     {
      "t": "p",
@@ -921,76 +733,27 @@
      "html": "A way to back in case you don’t want to set time"
     },
     {
-     "t": "p",
-     "html": "//-------back--------------"
-    },
-    {
-     "t": "p",
-     "html": "if (key == '#')"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"ok!...\");"
-    },
-    {
-     "t": "p",
-     "html": "delay(500);"
-    },
-    {
-     "t": "p",
-     "html": "switch(room_num)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "case '1': return(String(get_from_EEPROM(0, 5)));"
-    },
-    {
-     "t": "p",
-     "html": "case '2': return(String(get_from_EEPROM(5, 10)));"
-    },
-    {
-     "t": "p",
-     "html": "case '3': return(String(get_from_EEPROM(10, 15)));"
-    },
-    {
-     "t": "p",
-     "html": "case '4': return(String(get_from_EEPROM(15, 20)));"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//-------back--------------\nif (key == '#')\n{\nlcd.clear();\nlcd.print(\"ok!...\");\ndelay(500);\nswitch(room_num)\n{\ncase '1': return(String(get_from_EEPROM(0, 5)));\ncase '2': return(String(get_from_EEPROM(5, 10)));\ncase '3': return(String(get_from_EEPROM(10, 15)));\ncase '4': return(String(get_from_EEPROM(15, 20)));\n}"
     },
     {
      "t": "p",
      "html": "Condition for breaking while loop:"
     },
     {
-     "t": "p",
-     "html": "if(copier.length() == 5)"
-    },
-    {
-     "t": "p",
-     "html": "break;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if(copier.length() == 5)\nbreak;"
     },
     {
      "t": "p",
      "html": "finally return copier:"
     },
     {
-     "t": "p",
-     "html": "return (copier);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "return (copier);"
     },
     {
      "t": "p",

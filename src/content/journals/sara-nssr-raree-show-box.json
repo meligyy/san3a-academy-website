@@ -531,36 +531,18 @@
      "html": "The Neo pixel and on-off switch code."
     },
     {
-     "t": "p",
-     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#ifdef __AVR__"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;avr/power.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Adafruit_NeoPixel.h>\n#ifdef __AVR__\n#include <avr/power.h>\n#endif"
     },
     {
      "t": "p",
      "html": "Libraries: The code begins by including the necessary libraries. Adafruit_NeoPixel.h library is used for controlling the NeoPixel ring."
     },
     {
-     "t": "p",
-     "html": "#define PIN 6"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS 8"
-    },
-    {
-     "t": "p",
-     "html": "#define BUTTON_PIN 7"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define PIN 6\n#define NUMPIXELS 8\n#define BUTTON_PIN 7"
     },
     {
      "t": "p",
@@ -575,32 +557,9 @@
      "html": "BUTTON_PIN: This defines the pin to which the push button is connected. It's pin 7"
     },
     {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "int delayval = 500;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.begin(); // This initializes the NeoPixel library."
-    },
-    {
-     "t": "p",
-     "html": "// Set button pin as input"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(BUTTON_PIN, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);\nint delayval = 500;\nvoid setup() {\npixels.begin(); // This initializes the NeoPixel library.\n// Set button pin as input\npinMode(BUTTON_PIN, INPUT_PULLUP);\n}"
     },
     {
      "t": "p",
@@ -611,60 +570,9 @@
      "html": "It sets the BUTTON_PIN as an input with the internal pull-up resistor enabled, indicating that the button is connected to ground when pressed."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// Check if the button is pressed"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(BUTTON_PIN) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "// Open the LEDs"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(i, pixels.Color(255,255,255)); // Moderately bright green color."
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show(); // This sends the updated pixel color to the hardware."
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else {"
-    },
-    {
-     "t": "p",
-     "html": "// Close the LEDs"
-    },
-    {
-     "t": "p",
-     "html": "pixels.clear(); // Turn off all LEDs"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show(); // Update NeoPixel ring"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n// Check if the button is pressed\nif (digitalRead(BUTTON_PIN) == LOW) {\n// Open the LEDs\nfor(int i=0; i<NUMPIXELS; i++) {\npixels.setPixelColor(i, pixels.Color(255,255,255)); // Moderately bright green color.\n}\npixels.show(); // This sends the updated pixel color to the hardware.\n}\nelse {\n// Close the LEDs\npixels.clear(); // Turn off all LEDs\npixels.show(); // Update NeoPixel ring\n}"
     },
     {
      "t": "p",
@@ -687,28 +595,18 @@
      "html": "The Stepper motor and pushbutton code."
     },
     {
-     "t": "p",
-     "html": "#include &lt;Stepper.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Stepper.h>"
     },
     {
      "t": "p",
      "html": "Libraries: The code includes the Stepper.h library, which provides functions to control a stepper motor."
     },
     {
-     "t": "p",
-     "html": "int stepsPerRevolution=100; // stepping space"
-    },
-    {
-     "t": "p",
-     "html": "Stepper myStepper(stepsPerRevolution,2,4);"
-    },
-    {
-     "t": "p",
-     "html": "int motSpeed=100; // speed"
-    },
-    {
-     "t": "p",
-     "html": "int buttonPin = 5;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int stepsPerRevolution=100; // stepping space\nStepper myStepper(stepsPerRevolution,2,4);\nint motSpeed=100; // speed\nint buttonPin = 5;"
     },
     {
      "t": "p",
@@ -727,28 +625,9 @@
      "html": "buttonPin: This variable specifies the pin to which the push button is connected. It's set to pin 5."
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "// Set the push button pin as input"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(buttonPin, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "// Set the speed of the stepper motor"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.setSpeed(100);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\n// Set the push button pin as input\npinMode(buttonPin, INPUT_PULLUP);\n// Set the speed of the stepper motor\nmyStepper.setSpeed(100);\n}"
     },
     {
      "t": "p",
@@ -767,40 +646,9 @@
      "html": "The speed of the stepper motor is set using myStepper.setSpeed(motSpeed)."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// Read the state of the push button"
-    },
-    {
-     "t": "p",
-     "html": "int buttonState = digitalRead(buttonPin);"
-    },
-    {
-     "t": "p",
-     "html": "// If the button is pressed (active low), move the stepper motor"
-    },
-    {
-     "t": "p",
-     "html": "if (buttonState == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "// Move the stepper motor one step clockwise"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.step(500);"
-    },
-    {
-     "t": "p",
-     "html": "delay(5); // Delay for smoother movement (adjust as needed)"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n// Read the state of the push button\nint buttonState = digitalRead(buttonPin);\n// If the button is pressed (active low), move the stepper motor\nif (buttonState == LOW) {\n// Move the stepper motor one step clockwise\nmyStepper.step(500);\ndelay(5); // Delay for smoother movement (adjust as needed)\n}"
     },
     {
      "t": "p",
@@ -823,228 +671,9 @@
      "html": "<a href=\"https://youtube.com/shorts/kElcQO0KK7I\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video on YouTube</a>"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Stepper.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#ifdef __AVR__"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;avr/power.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
-    },
-    {
-     "t": "p",
-     "html": "// Which pin on the Arduino is connected to the NeoPixels?"
-    },
-    {
-     "t": "p",
-     "html": "// On a Trinket or Gemma we suggest changing this to 1"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN 6"
-    },
-    {
-     "t": "p",
-     "html": "// How many NeoPixels are attached to the Arduino?"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS 8"
-    },
-    {
-     "t": "p",
-     "html": "// Pin for the push button"
-    },
-    {
-     "t": "p",
-     "html": "#define BUTTON_PIN 7"
-    },
-    {
-     "t": "p",
-     "html": "// When we setup the NeoPixel library, we tell it how many pixels, and which pin to use to send signals."
-    },
-    {
-     "t": "p",
-     "html": "// Note that for older NeoPixel strips you might need to change the third parameter--see the strandtest"
-    },
-    {
-     "t": "p",
-     "html": "// example for more information on possible values."
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "int delayval = 500; // delay for half a second"
-    },
-    {
-     "t": "p",
-     "html": "int stepsPerRevolution = 100; // stepping space"
-    },
-    {
-     "t": "p",
-     "html": "Stepper myStepper(stepsPerRevolution, 2, 4);"
-    },
-    {
-     "t": "p",
-     "html": "int motSpeed = 100; // speed"
-    },
-    {
-     "t": "p",
-     "html": "int buttonPin = 5;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "// Set the push button pin as input"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(buttonPin, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "// Set the speed of the stepper motor"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.setSpeed(100);"
-    },
-    {
-     "t": "p",
-     "html": "// This is for Trinket 5V 16MHz, you can remove these three lines if you are not using a Trinket"
-    },
-    {
-     "t": "p",
-     "html": "#if defined (__AVR_ATtiny85__)"
-    },
-    {
-     "t": "p",
-     "html": "if (F_CPU == 16000000) clock_prescale_set(clock_div_1);"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
-    },
-    {
-     "t": "p",
-     "html": "// End of trinket special code"
-    },
-    {
-     "t": "p",
-     "html": "pixels.begin(); // This initializes the NeoPixel library."
-    },
-    {
-     "t": "p",
-     "html": "// Set button pin as input"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(BUTTON_PIN, INPUT_PULLUP);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// Read the state of the push button"
-    },
-    {
-     "t": "p",
-     "html": "int buttonState = digitalRead(buttonPin);"
-    },
-    {
-     "t": "p",
-     "html": "// If the button is pressed (active low), move the stepper motor"
-    },
-    {
-     "t": "p",
-     "html": "if (buttonState == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "// Move the stepper motor one step clockwise"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.step(500);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// Check if the button is pressed"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(BUTTON_PIN) == LOW) {"
-    },
-    {
-     "t": "p",
-     "html": "// Open the LEDs"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(i, pixels.Color(255,255,255)); // Moderately bright green color."
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show(); // This sends the updated pixel color to the hardware."
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else {"
-    },
-    {
-     "t": "p",
-     "html": "// Close the LEDs"
-    },
-    {
-     "t": "p",
-     "html": "pixels.clear(); // Turn off all LEDs"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show(); // Update NeoPixel ring"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Stepper.h>\n#include <Adafruit_NeoPixel.h>\n#ifdef __AVR__\n#include <avr/power.h>\n#endif\n// Which pin on the Arduino is connected to the NeoPixels?\n// On a Trinket or Gemma we suggest changing this to 1\n#define PIN 6\n// How many NeoPixels are attached to the Arduino?\n#define NUMPIXELS 8\n// Pin for the push button\n#define BUTTON_PIN 7\n// When we setup the NeoPixel library, we tell it how many pixels, and which pin to use to send signals.\n// Note that for older NeoPixel strips you might need to change the third parameter--see the strandtest\n// example for more information on possible values.\nAdafruit_NeoPixel pixels = Adafruit_NeoPixel(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);\nint delayval = 500; // delay for half a second\nint stepsPerRevolution = 100; // stepping space\nStepper myStepper(stepsPerRevolution, 2, 4);\nint motSpeed = 100; // speed\nint buttonPin = 5;\nvoid setup() {\n// Set the push button pin as input\npinMode(buttonPin, INPUT_PULLUP);\n// Set the speed of the stepper motor\nmyStepper.setSpeed(100);\n// This is for Trinket 5V 16MHz, you can remove these three lines if you are not using a Trinket\n#if defined (__AVR_ATtiny85__)\nif (F_CPU == 16000000) clock_prescale_set(clock_div_1);\n#endif\n// End of trinket special code\npixels.begin(); // This initializes the NeoPixel library.\n// Set button pin as input\npinMode(BUTTON_PIN, INPUT_PULLUP);\n}\nvoid loop() {\n// Read the state of the push button\nint buttonState = digitalRead(buttonPin);\n// If the button is pressed (active low), move the stepper motor\nif (buttonState == LOW) {\n// Move the stepper motor one step clockwise\nmyStepper.step(500);\n}\n// Check if the button is pressed\nif (digitalRead(BUTTON_PIN) == LOW) {\n// Open the LEDs\nfor(int i=0; i<NUMPIXELS; i++) {\npixels.setPixelColor(i, pixels.Color(255,255,255)); // Moderately bright green color.\n}\npixels.show(); // This sends the updated pixel color to the hardware.\n}\nelse {\n// Close the LEDs\npixels.clear(); // Turn off all LEDs\npixels.show(); // Update NeoPixel ring\n}"
     },
     {
      "t": "p",

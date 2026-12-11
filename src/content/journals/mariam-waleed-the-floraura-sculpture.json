@@ -848,60 +848,9 @@
      "html": "1. LDR module + RGB led strip + relay module:"
     },
     {
-     "t": "p",
-     "html": "int LDRsensor = 6;"
-    },
-    {
-     "t": "p",
-     "html": "int RGBstrip= 5;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "// put your setup code here, to run once:"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(6, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(5, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// put your main code here, to run repeatedly:"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(6) == HIGH) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,HIGH);// turn relay ON"
-    },
-    {
-     "t": "p",
-     "html": "if(digitalRead(6) == LOW){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int LDRsensor = 6;\nint RGBstrip= 5;\nvoid setup() {\n// put your setup code here, to run once:\npinMode(6, INPUT);\npinMode(5, OUTPUT);\n}\nvoid loop() {\n// put your main code here, to run repeatedly:\nif (digitalRead(6) == HIGH) {\ndigitalWrite(5,HIGH);// turn relay ON\nif(digitalRead(6) == LOW){\ndigitalWrite(5,LOW);\n}"
     },
     {
      "t": "p",
@@ -916,120 +865,9 @@
      "html": "2. Sound sensor + Small Geared DC Motor 6Vdc (100 RPM) + H-bridge"
     },
     {
-     "t": "p",
-     "html": "int motorpin1 = 5;"
-    },
-    {
-     "t": "p",
-     "html": "int motorpin2 = 6;"
-    },
-    {
-     "t": "p",
-     "html": "int sensorPin = 10;"
-    },
-    {
-     "t": "p",
-     "html": "boolean val = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int flag = 0;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin1, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin2, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(sensorPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "val = digitalRead(sensorPin);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(val);"
-    },
-    {
-     "t": "p",
-     "html": "delay(50);"
-    },
-    {
-     "t": "p",
-     "html": "// when the sensor detects a signal above the threshold value, LED flashes"
-    },
-    {
-     "t": "p",
-     "html": "if (val == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "flag = !flag;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"flag=\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(flag);"
-    },
-    {
-     "t": "p",
-     "html": "if (flag == 0){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (flag == 1){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int motorpin1 = 5;\nint motorpin2 = 6;\nint sensorPin = 10;\nboolean val = 0;\nint flag = 0;\nvoid setup() {\npinMode(motorpin1, OUTPUT);\npinMode(motorpin2, OUTPUT);\npinMode(sensorPin, INPUT);\nSerial.begin(9600);\n}\nvoid loop() {\nval = digitalRead(sensorPin);\nSerial.println(val);\ndelay(50);\n// when the sensor detects a signal above the threshold value, LED flashes\nif (val == 0) {\nflag = !flag;\n}\nSerial.print(\"flag=\");\nSerial.println(flag);\nif (flag == 0){\ndigitalWrite(motorpin1, HIGH);\ndigitalWrite(motorpin2, LOW);\n}\nelse if (flag == 1){\ndigitalWrite(motorpin1, LOW);\ndigitalWrite(motorpin2, LOW);\n}"
     },
     {
      "t": "p",
@@ -1040,44 +878,18 @@
      "html": "1. LDR module + RGB led strip + relay module:"
     },
     {
-     "t": "p",
-     "html": "int LDRsensor = 6;"
-    },
-    {
-     "t": "p",
-     "html": "int RGBstrip= 5;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int LDRsensor = 6;\nint RGBstrip= 5;"
     },
     {
      "t": "p",
      "html": "These lines declare the variables that will be used in the code. int LDRsensor and int RGBstrip are the pins on the Arduino that are connected to the RGB led strip and the LDR sensor."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// put your main code here, to run repeatedly:"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(6) == HIGH) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,HIGH);// turn relay ON"
-    },
-    {
-     "t": "p",
-     "html": "if(digitalRead(6) == LOW){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n// put your main code here, to run repeatedly:\nif (digitalRead(6) == HIGH) {\ndigitalWrite(5,HIGH);// turn relay ON\nif(digitalRead(6) == LOW){\ndigitalWrite(5,LOW);\n}"
     },
     {
      "t": "p",
@@ -1092,36 +904,9 @@
      "html": "Pin 5 is set to OUTPUT mode. This means that the Arduino can control the voltage on this pin."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// put your main code here, to run repeatedly:"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(6) == HIGH) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,HIGH);// turn relay ON"
-    },
-    {
-     "t": "p",
-     "html": "if(digitalRead(6) == LOW){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(5,LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "}}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n// put your main code here, to run repeatedly:\nif (digitalRead(6) == HIGH) {\ndigitalWrite(5,HIGH);// turn relay ON\nif(digitalRead(6) == LOW){\ndigitalWrite(5,LOW);\n}\n}}"
     },
     {
      "t": "p",
@@ -1160,52 +945,18 @@
      "html": "2. Sound sensor + Small Geared DC Motor 6Vdc (100 RPM) + H-bridge"
     },
     {
-     "t": "p",
-     "html": "int motorpin1 = 5;"
-    },
-    {
-     "t": "p",
-     "html": "int motorpin2 = 6;"
-    },
-    {
-     "t": "p",
-     "html": "int sensorPin = 10;"
-    },
-    {
-     "t": "p",
-     "html": "boolean val = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int flag = 0;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int motorpin1 = 5;\nint motorpin2 = 6;\nint sensorPin = 10;\nboolean val = 0;\nint flag = 0;"
     },
     {
      "t": "p",
      "html": "These lines declare the variables that will be used in the code. motorpin1 and motorpin2 are the pins on the Arduino that are connected to the H-bridge. sensorPin is the pin on the Arduino that is connected to the sound sensor. val is a Boolean variable that is used to store the value of the sound sensor. flag is an integer variable that is used to control the state of the motor."
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin1, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin2, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(sensorPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\npinMode(motorpin1, OUTPUT);\npinMode(motorpin2, OUTPUT);\npinMode(sensorPin, INPUT);\nSerial.begin(9600);\n}"
     },
     {
      "t": "p",
@@ -1224,76 +975,9 @@
      "html": "The serial port is initialized to communicate with the computer at a rate of 9600."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "val = digitalRead(sensorPin);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(val);"
-    },
-    {
-     "t": "p",
-     "html": "delay(50);"
-    },
-    {
-     "t": "p",
-     "html": "// when the sensor detects a signal above the threshold value, LED flashes"
-    },
-    {
-     "t": "p",
-     "html": "if (val == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "flag = !flag;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"flag=\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(flag);"
-    },
-    {
-     "t": "p",
-     "html": "if (flag == 0){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (flag == 1){"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nval = digitalRead(sensorPin);\nSerial.println(val);\ndelay(50);\n// when the sensor detects a signal above the threshold value, LED flashes\nif (val == 0) {\nflag = !flag;\n}\nSerial.print(\"flag=\");\nSerial.println(flag);\nif (flag == 0){\ndigitalWrite(motorpin1, HIGH);\ndigitalWrite(motorpin2, LOW);\n}\nelse if (flag == 1){\ndigitalWrite(motorpin1, LOW);\ndigitalWrite(motorpin2, LOW);\n}"
     },
     {
      "t": "p",
@@ -1324,160 +1008,9 @@
      "html": "(In this code i changed the the LDR module into an analogue pin on the Arduino and added certain values to be read by the Arduino to act upon it )"
     },
     {
-     "t": "p",
-     "html": "int LDRsensor = A0;"
-    },
-    {
-     "t": "p",
-     "html": "int RGBstrip= 5;"
-    },
-    {
-     "t": "p",
-     "html": "int motorpin1 = 9;"
-    },
-    {
-     "t": "p",
-     "html": "int motorpin2 = 11;"
-    },
-    {
-     "t": "p",
-     "html": "int sensorPin = 10;"
-    },
-    {
-     "t": "p",
-     "html": "boolean val = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int flag = 0;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "// put your setup code here, to run once:"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LDRsensor, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(RGBstrip, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin1, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(motorpin2, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(sensorPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// read the value of the LDR sensor"
-    },
-    {
-     "t": "p",
-     "html": "int LDRval = analogRead(LDRsensor);"
-    },
-    {
-     "t": "p",
-     "html": "// turn on the RGB strip if the LDR sensor detects darkness"
-    },
-    {
-     "t": "p",
-     "html": "if (LDRval &lt; 500) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RGBstrip, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RGBstrip, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// read the value of the sound sensor"
-    },
-    {
-     "t": "p",
-     "html": "val = digitalRead(sensorPin);"
-    },
-    {
-     "t": "p",
-     "html": "// if the sound sensor detects a clap, toggle the flag variable"
-    },
-    {
-     "t": "p",
-     "html": "if (val == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "flag = !flag;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// control the motor based on the flag variable"
-    },
-    {
-     "t": "p",
-     "html": "if (flag == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "} else if (flag == 1) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin1, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(motorpin2, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int LDRsensor = A0;\nint RGBstrip= 5;\nint motorpin1 = 9;\nint motorpin2 = 11;\nint sensorPin = 10;\nboolean val = 0;\nint flag = 0;\nvoid setup() {\n// put your setup code here, to run once:\npinMode(LDRsensor, INPUT);\npinMode(RGBstrip, OUTPUT);\npinMode(motorpin1, OUTPUT);\npinMode(motorpin2, OUTPUT);\npinMode(sensorPin, INPUT);\nSerial.begin(9600);\n}\nvoid loop() {\n// read the value of the LDR sensor\nint LDRval = analogRead(LDRsensor);\n// turn on the RGB strip if the LDR sensor detects darkness\nif (LDRval < 500) {\ndigitalWrite(RGBstrip, HIGH);\n} else {\ndigitalWrite(RGBstrip, LOW);\n}\n// read the value of the sound sensor\nval = digitalRead(sensorPin);\n// if the sound sensor detects a clap, toggle the flag variable\nif (val == 0) {\nflag = !flag;\n}\n// control the motor based on the flag variable\nif (flag == 0) {\ndigitalWrite(motorpin1, HIGH);\ndigitalWrite(motorpin2, LOW);\n} else if (flag == 1) {\ndigitalWrite(motorpin1, LOW);\ndigitalWrite(motorpin2, LOW);\n}"
     },
     {
      "t": "p",

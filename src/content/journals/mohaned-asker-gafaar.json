@@ -726,468 +726,54 @@
      "text": "Arduino IDE"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Otto.h&gt; // The Otto library"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Otto.h> // The Otto library"
     },
     {
      "t": "p",
      "html": "Otto Otto;"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Servo.h&gt; // The Servo library"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Oscillator.h&gt; // The Oscillator library make the servos move smoothly"
-    },
-    {
-     "t": "p",
-     "html": "#define N_SERVOS 4"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Servo.h> // The Servo library\n#include <Oscillator.h> // The Oscillator library make the servos move smoothly\n#define N_SERVOS 4"
     },
     {
      "t": "p",
      "html": "Oscillator servo[N_SERVOS];"
     },
     {
-     "t": "p",
-     "html": "unsigned long int matrix;"
-    },
-    {
-     "t": "p",
-     "html": "char val;"
-    },
-    {
-     "t": "p",
-     "html": "#define CLK A1 // Clock pin"
-    },
-    {
-     "t": "p",
-     "html": "#define CS A2 // Chip Select pin"
-    },
-    {
-     "t": "p",
-     "html": "#define DIN A3 // Data In pin"
-    },
-    {
-     "t": "p",
-     "html": "#define Orientation 4// 8x8 LED Matrix orientation Top = 1, Bottom = 2, Left = 3, Right = 4"
-    },
-    {
-     "t": "p",
-     "html": "#define LeftLeg 2 // left leg pin, servo[0]"
-    },
-    {
-     "t": "p",
-     "html": "#define RightLeg 3 // right leg pin, servo[1]"
-    },
-    {
-     "t": "p",
-     "html": "#define LeftFoot 4 // left foot pin, servo[2]"
-    },
-    {
-     "t": "p",
-     "html": "#define RightFoot 5 // right foot pin, servo[3]"
-    },
-    {
-     "t": "p",
-     "html": "#define Buzzer 13 //buzzer pin"
-    },
-    {
-     "t": "p",
-     "html": "void moonWalkLeft(int steps, int T = 1000);"
-    },
-    {
-     "t": "p",
-     "html": "void moonWalkRight(int steps, int T = 1000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "unsigned long int matrix;\nchar val;\n#define CLK A1 // Clock pin\n#define CS A2 // Chip Select pin\n#define DIN A3 // Data In pin\n#define Orientation 4// 8x8 LED Matrix orientation Top = 1, Bottom = 2, Left = 3, Right = 4\n#define LeftLeg 2 // left leg pin, servo[0]\n#define RightLeg 3 // right leg pin, servo[1]\n#define LeftFoot 4 // left foot pin, servo[2]\n#define RightFoot 5 // right foot pin, servo[3]\n#define Buzzer 13 //buzzer pin\nvoid moonWalkLeft(int steps, int T = 1000);\nvoid moonWalkRight(int steps, int T = 1000);"
     },
     {
      "t": "p",
      "html": "----------------------------------------------------------"
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(8, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(9, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.initMATRIX( DIN, CS, CLK, Orientation);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.init(LeftLeg, RightLeg, LeftFoot, RightFoot, true, Buzzer);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.home();"
-    },
-    {
-     "t": "p",
-     "html": "Otto.writeText ( \"HI\", 80); // limited to CAPITAL LETTERS NUMBERS : ; &lt; &gt; = @, MAX.9 characters"
-    },
-    {
-     "t": "p",
-     "html": "Otto.clearMouth();"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\npinMode(8, OUTPUT);\npinMode(9, INPUT);\nOtto.initMATRIX( DIN, CS, CLK, Orientation);\nSerial.begin(9600);\nOtto.init(LeftLeg, RightLeg, LeftFoot, RightFoot, true, Buzzer);\nOtto.home();\nOtto.writeText ( \"HI\", 80); // limited to CAPITAL LETTERS NUMBERS : ; < > = @, MAX.9 characters\nOtto.clearMouth();\n}"
     },
     {
      "t": "p",
      "html": "----------------------------------------------------------"
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "matrix = 0b010010111111111111011110001100;"
-    },
-    {
-     "t": "p",
-     "html": "Otto.putMouth(matrix, false);"
-    },
-    {
-     "t": "p",
-     "html": "if (ultrasound_distance_simple() &lt; 20) {"
-    },
-    {
-     "t": "p",
-     "html": "Otto.sing(S_surprise);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.walk(3, 1000, 1);// BACKWARD"
-    },
-    {
-     "t": "p",
-     "html": "Otto.turn(3, 1000, -1); // LEFT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.clearMouth();"
-    },
-    {
-     "t": "p",
-     "html": "Otto.writeText ( \"OH NO\", 80); // limited to CAPITAL LETTERS NUMBERS : ; &lt; &gt; = @, MAX.9 characters"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if (Serial.available()) {"
-    },
-    {
-     "t": "p",
-     "html": "val = Serial.read();"
-    },
-    {
-     "t": "p",
-     "html": "if (val == '1') {"
-    },
-    {
-     "t": "p",
-     "html": "Otto.sing(S_superHappy);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.moonwalker(3, 1000, 25, -1); //LEFT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.moonwalker(3, 1000, 25, 1); //RIGHT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.clearMouth();"
-    },
-    {
-     "t": "p",
-     "html": "Otto.writeText(\"YEAH\", 80);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (val == '2') {"
-    },
-    {
-     "t": "p",
-     "html": "Otto.sing(S_OhOoh2);"
-    },
-    {
-     "t": "p",
-     "html": "Otto.crusaito(1, 1000, 25, -1); //LEFT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.crusaito(1, 1000, 25, 1); //RIGHT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.moonwalker(1, 1000, 25, 1); //RIGHT"
-    },
-    {
-     "t": "p",
-     "html": "Otto.clearMouth();"
-    },
-    {
-     "t": "p",
-     "html": "Otto.writeText(\"YEAH\", 80);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(val);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "Otto.home();"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nmatrix = 0b010010111111111111011110001100;\nOtto.putMouth(matrix, false);\nif (ultrasound_distance_simple() < 20) {\nOtto.sing(S_surprise);\nOtto.walk(3, 1000, 1);// BACKWARD\nOtto.turn(3, 1000, -1); // LEFT\nOtto.clearMouth();\nOtto.writeText ( \"OH NO\", 80); // limited to CAPITAL LETTERS NUMBERS : ; < > = @, MAX.9 characters\n}\nif (Serial.available()) {\nval = Serial.read();\nif (val == '1') {\nOtto.sing(S_superHappy);\nOtto.moonwalker(3, 1000, 25, -1); //LEFT\nOtto.moonwalker(3, 1000, 25, 1); //RIGHT\nOtto.clearMouth();\nOtto.writeText(\"YEAH\", 80);\n}\nelse if (val == '2') {\nOtto.sing(S_OhOoh2);\nOtto.crusaito(1, 1000, 25, -1); //LEFT\nOtto.crusaito(1, 1000, 25, 1); //RIGHT\nOtto.moonwalker(1, 1000, 25, 1); //RIGHT\nOtto.clearMouth();\nOtto.writeText(\"YEAH\", 80);\n}\nSerial.print(val);\n}\nOtto.home();\n}"
     },
     {
      "t": "p",
      "html": "----------------------------------------------------------"
     },
     {
-     "t": "p",
-     "html": "long ultrasound_distance_simple() {"
-    },
-    {
-     "t": "p",
-     "html": "long duration, distance;"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(8, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(2);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(8, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(10);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(8, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "duration = pulseIn(9, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "distance = duration * 0.034 / 2;"
-    },
-    {
-     "t": "p",
-     "html": "return distance;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void oscillate(int A[N_SERVOS], int O[N_SERVOS], int T, double phase_diff[N_SERVOS]) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; 4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].SetO(O[i]);"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].SetA(A[i]);"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].SetT(T);"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].SetPh(phase_diff[i]);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "double ref = millis();"
-    },
-    {
-     "t": "p",
-     "html": "for (double x = ref; x &lt; T + ref; x = millis()) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; 4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "servo[i].refresh();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void turnLeft(int steps, int T) {"
-    },
-    {
-     "t": "p",
-     "html": "int A[4] = {20, 20, 10, 30};"
-    },
-    {
-     "t": "p",
-     "html": "int O[4] = {0, 0, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "double phase_diff[4] = {DEG2RAD(0), DEG2RAD(0), DEG2RAD(90), DEG2RAD(90)};"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; steps; i++)oscillate(A, O, T, phase_diff);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void turnRight(int steps, int T) {"
-    },
-    {
-     "t": "p",
-     "html": "int A[4] = {20, 20, 30, 10};"
-    },
-    {
-     "t": "p",
-     "html": "int O[4] = {0, 0, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "double phase_diff[4] = {DEG2RAD(0), DEG2RAD(0), DEG2RAD(90), DEG2RAD(90)};"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; steps; i++)oscillate(A, O, T, phase_diff);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void moonWalkRight(int steps, int T) {"
-    },
-    {
-     "t": "p",
-     "html": "int A[4] = {25, 25, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "int O[4] = { -15 , 15, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "double phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 + 120), DEG2RAD(90), DEG2RAD(90)};"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; steps; i++)oscillate(A, O, T, phase_diff);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void moonWalkLeft(int steps, int T) {"
-    },
-    {
-     "t": "p",
-     "html": "int A[4] = {25, 25, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "int O[4] = { -15, 15, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "double phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 - 120), DEG2RAD(90), DEG2RAD(90)};"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; steps; i++)oscillate(A, O, T, phase_diff);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void crusaito(int steps, int T) {"
-    },
-    {
-     "t": "p",
-     "html": "int A[4] = {25, 25, 30, 30};"
-    },
-    {
-     "t": "p",
-     "html": "int O[4] = { - 15, 15, 0, 0};"
-    },
-    {
-     "t": "p",
-     "html": "double phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 + 120), DEG2RAD(90), DEG2RAD(90)};"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; steps; i++)oscillate(A, O, T, phase_diff);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "long ultrasound_distance_simple() {\nlong duration, distance;\ndigitalWrite(8, LOW);\ndelayMicroseconds(2);\ndigitalWrite(8, HIGH);\ndelayMicroseconds(10);\ndigitalWrite(8, LOW);\nduration = pulseIn(9, HIGH);\ndistance = duration * 0.034 / 2;\nreturn distance;\n}\nvoid oscillate(int A[N_SERVOS], int O[N_SERVOS], int T, double phase_diff[N_SERVOS]) {\nfor (int i = 0; i < 4; i++) {\nservo[i].SetO(O[i]);\nservo[i].SetA(A[i]);\nservo[i].SetT(T);\nservo[i].SetPh(phase_diff[i]);\n}\ndouble ref = millis();\nfor (double x = ref; x < T + ref; x = millis()) {\nfor (int i = 0; i < 4; i++) {\nservo[i].refresh();\n}\nvoid turnLeft(int steps, int T) {\nint A[4] = {20, 20, 10, 30};\nint O[4] = {0, 0, 0, 0};\ndouble phase_diff[4] = {DEG2RAD(0), DEG2RAD(0), DEG2RAD(90), DEG2RAD(90)};\nfor (int i = 0; i < steps; i++)oscillate(A, O, T, phase_diff);\n}\nvoid turnRight(int steps, int T) {\nint A[4] = {20, 20, 30, 10};\nint O[4] = {0, 0, 0, 0};\ndouble phase_diff[4] = {DEG2RAD(0), DEG2RAD(0), DEG2RAD(90), DEG2RAD(90)};\nfor (int i = 0; i < steps; i++)oscillate(A, O, T, phase_diff);\n}\nvoid moonWalkRight(int steps, int T) {\nint A[4] = {25, 25, 0, 0};\nint O[4] = { -15 , 15, 0, 0};\ndouble phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 + 120), DEG2RAD(90), DEG2RAD(90)};\nfor (int i = 0; i < steps; i++)oscillate(A, O, T, phase_diff);\n}\nvoid moonWalkLeft(int steps, int T) {\nint A[4] = {25, 25, 0, 0};\nint O[4] = { -15, 15, 0, 0};\ndouble phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 - 120), DEG2RAD(90), DEG2RAD(90)};\nfor (int i = 0; i < steps; i++)oscillate(A, O, T, phase_diff);\n}\nvoid crusaito(int steps, int T) {\nint A[4] = {25, 25, 30, 30};\nint O[4] = { - 15, 15, 0, 0};\ndouble phase_diff[4] = {DEG2RAD(0), DEG2RAD(180 + 120), DEG2RAD(90), DEG2RAD(90)};\nfor (int i = 0; i < steps; i++)oscillate(A, O, T, phase_diff);\n}"
     },
     {
      "t": "p",

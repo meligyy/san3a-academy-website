@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { groupCode } from './code.mjs';
 const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const require = createRequire(path.join(REPO, 'package.json'));
 const sharp = require('sharp');
@@ -277,6 +278,7 @@ for (const f of files) {
     if (pages.some((y) => y.url === x.href)) continue;
     pages.push({ title: x.title.replace(/\s+-\s*/g, ' – ').replace(/\s+/g, ' ').trim(), url: x.href });
   }
+  for (const p of parts) p.blocks = groupCode(p.blocks); // the maker's code, in code boxes (code.mjs)
   const firstP = (parts.find((p) => p.key === 'ideation') || parts[0] || { blocks: [] }).blocks.find((b) => b.t === 'p' && words(b.html) > 8);
   let excerpt = firstP ? strip(firstP.html).replace(/\s+/g, ' ').trim() : '';
   if (excerpt.length > 200) excerpt = excerpt.slice(0, 200).replace(/\s+\S*$/, '') + '…';

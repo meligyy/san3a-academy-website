@@ -2,6 +2,12 @@
 // One Maker Journal (owner, 2026-12): a graduate's final-project journal rebuilt from their public Google Site,
 // in their own words (English, as they wrote it), with a selection of their photos and a link to the full
 // journal and its weekly pages. Section names come from the journal template, in the page language.
+// The page reads as chapters on a timeline: a reading bar under the header, a chapter rail that follows the
+// reader (a chapter menu on phones), each chapter's line filling as it is read, and the maker's code in code
+// boxes (coloured at build time, src/lib/codehl.js). public/js/journal.js runs it; without JavaScript, or with
+// reduced motion, everything is there and still.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -9,44 +15,89 @@ import { url, lp } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { seo } from '../lib/seo.js';
 import { journals, roundLabel, label, partTitle } from '../lib/journals.js';
+import { highlight, LANG_LABEL } from '../lib/codehl.js';
 
 interface Props { lang: 'en' | 'ar'; j: any }
 const { lang, j } = Astro.props;
 const L = s(lang);
 const ar = lang === 'ar';
+const num = (n) => (ar ? String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(n));
+// Arabic counted nouns: 3–10 take the plural, other counts the singular ("٢ فيديو", "١٢ صورة")
+const arN = (n, pl, sg) => (n >= 3 && n <= 10 ? pl : sg);
 const T = ar
   ? {
       kicker: 'Maker Journal', journals: 'يوميات الميكرز', by: 'بقلم', fp: 'مشروع تخرج في دبلومة الميكر', untitled: 'مشروع التخرج',
-      demo: 'شوف فيديو المشروع', full: 'اليوميات كاملة على Google Sites', toc: 'في الصفحة دي', video: 'شغّل الفيديو',
-      videoDrive: 'شوف الفيديو على Google Drive', note: (n) => `دي مختارات من يوميات ${n}، منقولة زي ما اتكتبت. اليوميات كاملة، بكل الصور وصفحات كل أسبوع، موجودة على Google Sites.`,
+      demo: 'شوف فيديو المشروع', full: 'اليوميات كاملة على Google Sites', toc: 'في اليوميات دي', video: 'شغّل الفيديو',
+      videoDrive: 'شوف الفيديو', ytSub: 'YouTube · بيشتغل هنا', driveSub: 'Google Drive · بيفتح في تبويب جديد',
+      note: (n) => `دي مختارات من يوميات ${n}، منقولة زي ما اتكتبت. اليوميات كاملة، بكل الصور وصفحات كل أسبوع، موجودة على Google Sites.`,
       more: 'باقي صفحات اليوميات', related: 'يوميات تانية من نفس المجال', all: 'كل يوميات الميكرز', prev: 'المشروع اللي قبله', next: 'المشروع اللي بعده',
       ctaK: 'دبلومة الميكر', ctaT: 'عايز تبني مشروعك؟', ctaP: 'المشروع ده اتبنى في دبلومة الميكر: من الفكرة لنموذج شغّال في ١١ أسبوع.', ctaB: 'اعرف أكتر عن دبلومة الميكر',
       photo: (p) => `صورة من يوميات ${j.name}: ${p}`,
+      chapter: (i, n) => `الفصل ${num(i)} من ${num(n)}`,
+      stats: { chapters: (n) => arN(n, 'فصول', 'فصل'), photos: (n) => arN(n, 'صور', 'صورة'), videos: (n) => arN(n, 'فيديوهات', 'فيديو'), code: (n) => arN(n, 'سطور كود', 'سطر كود'), mins: (n) => arN(n, 'دقايق قراءة', 'دقيقة قراءة') },
+      statsLabel: 'اليوميات بالأرقام', code: 'كود', lines: (n) => `${num(n)} ${arN(n, 'سطور', 'سطر')}`,
+      copy: 'انسخ', copied: 'اتنسخ', copyLabel: 'انسخ الكود', showAll: (n) => `اعرض الـ${num(n)} سطر كلهم`, showLess: 'اعرض أقل',
+      read: 'اتقرا', top: 'لأول الصفحة', zoom: 'كبّر الصورة', lbClose: 'اقفل', lbPrev: 'الصورة اللي قبلها', lbNext: 'الصورة اللي بعدها', lbOf: 'من',
     }
   : {
       kicker: 'Maker Journal', journals: 'Maker Journals', by: 'By', fp: 'Maker Diploma final project', untitled: 'Final project',
       demo: 'Watch the demo', full: 'Full Maker Journal on Google Sites', toc: 'In this journal', video: 'Play the video',
-      videoDrive: 'Watch the video on Google Drive', note: (n) => `A selection from ${n}’s journal, in the maker’s own words. The full journal, with every photo and the weekly journals, is on Google Sites.`,
+      videoDrive: 'Watch the video', ytSub: 'YouTube · plays here', driveSub: 'Google Drive · opens in a new tab',
+      note: (n) => `A selection from ${n}’s journal, in the maker’s own words. The full journal, with every photo and the weekly journals, is on Google Sites.`,
       more: 'More pages from this journal', related: 'More journals on this theme', all: 'All Maker Journals', prev: 'Previous journal', next: 'Next journal',
       ctaK: 'Maker Diploma', ctaT: 'Want to build your own?', ctaP: 'This project was built in the Maker Diploma: from an idea to a working prototype in 11 weeks.', ctaB: 'About the Maker Diploma',
       photo: (p) => `Photo from ${j.name}’s journal: ${p}`,
+      chapter: (i, n) => `Chapter ${i} of ${n}`,
+      stats: { chapters: (n) => (n === 1 ? 'chapter' : 'chapters'), photos: (n) => (n === 1 ? 'photo' : 'photos'), videos: (n) => (n === 1 ? 'video' : 'videos'), code: (n) => (n === 1 ? 'line of code' : 'lines of code'), mins: () => 'min read' },
+      statsLabel: 'The journal in numbers', code: 'Code', lines: (n) => `${n} ${n === 1 ? 'line' : 'lines'}`,
+      copy: 'Copy', copied: 'Copied', copyLabel: 'Copy the code', showAll: (n) => `Show all ${n} lines`, showLess: 'Show less',
+      read: 'read', top: 'Back to top', zoom: 'Open the photo larger', lbClose: 'Close', lbPrev: 'Previous photo', lbNext: 'Next photo', lbOf: 'of',
     };
 const title = j.project || T.untitled;
 const round = roundLabel(j.round, lang);
 const tags = [j.theme, j.type, j.tech].filter(Boolean).map((x) => label(x, lang));
-// consecutive list items make one list
+const ICON = { intro: 'journal', ideation: 'bulb', construction: 'ruler', electronics: 'chip', programming: 'code', integration: 'layers', sharing: 'chat', challenges: 'alert', future: 'rocket', files: 'file' };
+const COLLAPSE = 28; // a code box longer than this opens folded (journal.js), with a "Show all" button
+
+// the journal in numbers (hero)
+const all = j.parts.flatMap((p) => p.blocks);
+const nCode = all.filter((b) => b.t === 'code').reduce((n, b) => n + b.text.split('\n').length, 0);
+const stats = [
+  [j.parts.length > 1 ? j.parts.length : 0, T.stats.chapters],
+  [all.filter((b) => b.t === 'img').length, T.stats.photos],
+  [all.filter((b) => b.t === 'video').length, T.stats.videos],
+  [nCode, T.stats.code],
+  [Math.max(1, Math.round((j.words || 0) / 200)), T.stats.mins],
+].filter(([n]) => n > 0);
+
+// consecutive list items make one list; consecutive photos make one gallery
 const groups = (blocks) => {
   const out = [];
   for (const b of blocks) {
     const last = out[out.length - 1];
-    if (b.t === 'li') { if (last && last.t === 'ul') last.items.push(b); else out.push({ t: 'ul', items: [b] }); } else out.push(b);
+    if (b.t === 'li') { if (last && last.t === 'ul') last.items.push(b); else out.push({ t: 'ul', items: [b] }); }
+    else if (b.t === 'img') { if (last && last.t === 'imgs') last.items.push(b); else out.push({ t: 'imgs', items: [b] }); }
+    else out.push(b);
   }
   return out;
+};
+// a gallery is rows of three photos on a six-column grid; two or four photos go in pairs, and a last row of one
+// becomes two pairs, so no row is left with a lone photo
+const span = (n, N) => {
+  if (N === 2 || N === 4) return 3;
+  const r = N % 3, tail = r === 1 ? 4 : r === 2 ? 2 : 0;
+  return n >= N - tail ? 3 : 2;
 };
 // a paragraph written in Arabic reads right to left inside the English journal
 const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); if (/[;{}]|\/\/|\w\(/.test(t)) return false; return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
 const body = (h) => h.replace(/\n/g, '<br>').replace(/<\/a>/g, `<span class="sr-only" lang="${lang}"> (${L.new_tab})</span></a>`);
-let vidN = 0;
+let vidN = 0, codeN = 0;
+// a code box: its coloured lines, language and size; long boxes open folded (journal.js)
+const prep = (b) => {
+  if (b.t !== 'code') return b;
+  const h = highlight(b.text, b.lang);
+  return { ...b, html: h.html, lines: h.lines, lab: (LANG_LABEL[b.lang] || LANG_LABEL.code)[lang], slim: h.lines < 3, fold: h.lines > COLLAPSE, id: `jr-code-${++codeN}` };
+};
 // the hero's demo: a video from the maker's Integration & testing part (the importer picks it; inspiration videos never)
 const yt = j.demo?.yt ? j.demo : null;
 const demoHref = j.demo?.yt ? `https://www.youtube.com/watch?v=${j.demo.yt}` : j.demo?.drive ? `https://drive.google.com/file/d/${j.demo.drive}/view` : null;
@@ -69,17 +120,17 @@ const schema = {
   isPartOf: { '@type': 'CollectionPage', '@id': S.page(lang, '/blog/journals/') + '#page' },
   about: { '@type': 'Course', '@id': S.page(lang, '/programs/maker-diploma/') + '#course' },
   ...(j.theme ? { keywords: [j.theme, j.type, j.tech].filter(Boolean).join(', ') } : {}),
-  ...(yt ? { video: { '@type': 'VideoObject', name: title, embedUrl: `https://www.youtube-nocookie.com/embed/${yt.yt}`, thumbnailUrl: `https://i.ytimg.com/vi/${yt.yt}/hqdefault.jpg`, uploadDate: undefined } } : {}),
 };
-if (schema.video) delete schema.video; // no upload dates on file; a VideoObject without one is invalid
 const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}’s Maker Journal`;
+const jsv = (f) => { try { return crypto.createHash('sha1').update(fs.readFileSync(`public/js/${f}`)).digest('hex').slice(0, 10); } catch { return '1'; } };
+const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle(p.key, lang) }));
 ---
 <Base lang={lang} title={seoTitle} description={desc} path={`/blog/journals/${j.slug}/`} image={j.og} imageAlt={j.og ? T.photo(title) : undefined} schema={schema} noindex={j.thin} type="article">
-  <article class="jr">
-    <header class="jr-hero">
+  <article class="jr" data-journal data-copied={T.copied}>
+    <header class="jr-hero" data-jr-hero>
       <div class:list={['container', 'jr-hero-in', !j.cover && 'jr-hero-in--one']}>
         <div class="jr-hero-txt">
-          <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title }]} />
+          <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title }]} />
           <span class="eyebrow"><span class="diamond"></span>{T.kicker} · {round}</span>
           <h1 class="jr-title" lang="en" dir="auto">{title}</h1>
           <p class="jr-by">{T.by} <b lang="en" dir="auto">{j.name}</b><span class="jr-dot" aria-hidden="true">·</span>{T.fp}</p>
@@ -90,36 +141,104 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
           </div>
         </div>
         {j.cover && (
-          <figure class="jr-cover">
-            <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt={T.photo(title)} fetchpriority="high" decoding="async" />
-          </figure>
+          <div class="jr-cover-wrap">
+            <figure class="jr-cover" data-jr-cover>
+              <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt={T.photo(title)} fetchpriority="high" decoding="async" />
+            </figure>
+          </div>
         )}
       </div>
+      {stats.length > 0 && (
+        <div class="container">
+          <ul class="jr-stats" aria-label={T.statsLabel} data-jr-stats>
+            {stats.map(([n, w]) => <li><b data-count={n} style={`min-width:${String(n).length}ch`}>{num(n)}</b><span>{w(n)}</span></li>)}
+          </ul>
+        </div>
+      )}
     </header>
 
-    <div class:list={['container', 'jr-layout', j.parts.length < 2 && 'jr-layout--one']}>
-      {j.parts.length > 1 && (
-        <nav class="jr-toc" aria-labelledby="jr-toc-h">
-          <h2 class="jr-toc-h" id="jr-toc-h">{T.toc}</h2>
-          <ol>{j.parts.map((p) => <li><a href={`#${p.key}`}>{partTitle(p.key, lang)}</a></li>)}</ol>
-        </nav>
+    <div class:list={['container', 'jr-layout', chapters.length < 2 && 'jr-layout--one']}>
+      {chapters.length > 1 && (
+        <>
+          {/* phones and tablets: the chapter you are in, opening to the list of chapters */}
+          <details class="jr-now" data-jr-now>
+            <summary>
+              <span class="jr-now-k">{T.toc}</span>
+              <span class="jr-now-t" data-jr-now-t>{chapters[0].title}</span>
+              <Icon name="chevron" class="jr-now-chev" />
+              <span class="jr-now-bar" aria-hidden="true"><i></i></span>
+            </summary>
+            <ol>{chapters.map((c) => <li><a href={`#${c.key}`}><span class="n">{num(String(c.n).padStart(2, '0'))}</span>{c.title}</a></li>)}</ol>
+          </details>
+          {/* wide screens: a chapter rail beside the text */}
+          <nav class="jr-rail" aria-labelledby="jr-rail-h">
+            <h2 class="jr-rail-h" id="jr-rail-h">{T.toc}</h2>
+            <ol>
+              {chapters.map((c) => (
+                <li><a href={`#${c.key}`}><span class="n">{num(String(c.n).padStart(2, '0'))}</span><span class="t">{c.title}</span><span class="bar" aria-hidden="true"></span></a></li>
+              ))}
+            </ol>
+            <p class="jr-rail-foot" data-jr-meter hidden>
+              <svg class="jr-ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" /><circle class="jr-ring-v" cx="18" cy="18" r="15.5" pathLength="100" /></svg>
+              <span><b data-jr-pct>{ar ? '٠٪' : '0%'}</b> {T.read}</span>
+              <a href="#top" data-jr-top>{T.top}</a>
+            </p>
+          </nav>
+        </>
       )}
       <div class="jr-body">
-        {j.parts.map((p) => (
-          <section class="jr-part" id={p.key} aria-labelledby={`h-${p.key}`}>
-            <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
+        {j.parts.map((p, k) => (
+          <section class="jr-part" id={p.key} aria-labelledby={`h-${p.key}`} data-jr-part>
+            <header class="jr-part-head reveal">
+              <span class="jr-part-dot" aria-hidden="true"><Icon name={ICON[p.key] || 'journal'} /></span>
+              <div>
+                {chapters.length > 1 && <span class="jr-part-k">{T.chapter(k + 1, chapters.length)}</span>}
+                <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
+              </div>
+            </header>
             <div class="jr-text" dir="ltr">
-              {groups(p.blocks).map((b) => (
+              {groups(p.blocks).map(prep).map((b) => (
                 b.t === 'h' ? (b.html ? <h3 dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} /> : <h3 dir="auto" lang={rtl(b.text) ? 'ar' : 'en'}>{b.text}</h3>)
                 : b.t === 'p' ? <p dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} />
                 : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} dir="auto" lang={rtl(li.html) ? 'ar' : 'en'} set:html={body(li.html)} />)}</ul>
-                : b.t === 'img' ? <figure class="jr-fig"><img src={url(b.src)} width={b.w} height={b.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" /></figure>
+                : b.t === 'imgs' ? (
+                  <div class:list={['jr-gal', b.items.length === 1 ? 'jr-gal--1' : 'jr-gal--n']}>
+                    {b.items.map((im, n) => (
+                      <figure class:list={['jr-fig', 'reveal', b.items.length % 2 && n === 0 && 'jr-fig--lead']} style={`--d:${Math.min(n, 5) * 70}ms;--span:${span(n, b.items.length)}`}>
+                        <a class="jr-zoom" href={url(im.src)} data-lb>
+                          <img src={url(im.src)} width={im.w} height={im.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" />
+                          <span class="jr-zoom-i"><Icon name="expand" /><span class="sr-only">{T.zoom}</span></span>
+                        </a>
+                      </figure>
+                    ))}
+                  </div>
+                )
+                : b.t === 'code' ? (
+                  <figure class:list={['jr-code', b.slim && 'jr-code--slim', 'reveal']} dir="ltr" data-code>
+                    <figcaption class:list={['jr-code-bar', b.slim && 'sr-only']}>
+                      <span class="jr-code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="jr-code-lang" lang={lang} dir="auto">{T.code} · {b.lab}</span>
+                      <span class="jr-code-n" lang={lang} dir="auto">{T.lines(b.lines)}</span>
+                    </figcaption>
+                    <pre id={b.id} tabindex="0" data-lines={b.lines} data-fold={b.fold ? '' : undefined}><code set:html={b.html} /></pre>
+                    <button type="button" class="jr-code-copy" data-copy-btn hidden lang={lang}><Icon name="copy" /><span data-copy-t>{T.copy}</span><span class="sr-only"> ({T.copyLabel})</span></button>
+                    {b.fold && <button type="button" class="jr-code-more" data-more aria-expanded="true" aria-controls={b.id} hidden lang={lang} data-all={T.showAll(b.lines)}>{T.showLess}</button>}
+                  </figure>
+                )
                 : b.t === 'video' && b.yt ? (
-                  <a class="jr-video" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${++vidN} (YouTube)`}>
-                    <span class="jr-video-play"><Icon name="play" /></span><span>{T.video}</span><span class="sr-only" data-newtab> (YouTube, {L.new_tab})</span>
+                  <a class="jr-vid reveal" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${++vidN} (YouTube)`}>
+                    <span class="jr-vid-play"><Icon name="play" /></span>
+                    <span class="jr-vid-t"><b lang={lang}>{T.video}</b><small lang={lang}>{T.ytSub}</small></span>
+                    <span class="sr-only" data-newtab lang={lang}> (YouTube, {L.new_tab})</span>
                   </a>
                 )
-                : b.t === 'video' && b.drive ? <a class="jr-video jr-video--link" href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener"><span class="jr-video-play"><Icon name="play" /></span><span>{T.videoDrive}</span><span class="sr-only"> ({L.new_tab})</span></a>
+                : b.t === 'video' && b.drive ? (
+                  <a class="jr-vid jr-vid--link reveal" href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener">
+                    <span class="jr-vid-play"><Icon name="play" /></span>
+                    <span class="jr-vid-t"><b lang={lang}>{T.videoDrive}</b><small lang={lang}>{T.driveSub}</small></span>
+                    <Icon name="arrow" class="jr-vid-go" />
+                  </a>
+                )
                 : null
               ))}
             </div>
@@ -133,11 +252,20 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
           </div>
         )}
         <nav class="jr-pn" aria-label={T.journals}>
-          {prev ? <a class="jr-pn-a" href={lp(lang, `/blog/journals/${prev.slug}/`)} rel="prev"><span>{T.prev}</span><b lang="en" dir="auto">{prev.project || prev.name}</b></a> : <span></span>}
-          {next ? <a class="jr-pn-a jr-pn-a--next" href={lp(lang, `/blog/journals/${next.slug}/`)} rel="next"><span>{T.next}</span><b lang="en" dir="auto">{next.project || next.name}</b></a> : <span></span>}
+          {prev ? <a class="jr-pn-a" href={lp(lang, `/blog/journals/${prev.slug}/`)} rel="prev"><span>{T.prev}</span><b lang="en" dir="auto">{prev.project || prev.name}</b><Icon name="arrow" class="jr-pn-i" /></a> : <span></span>}
+          {next ? <a class="jr-pn-a jr-pn-a--next" href={lp(lang, `/blog/journals/${next.slug}/`)} rel="next"><span>{T.next}</span><b lang="en" dir="auto">{next.project || next.name}</b><Icon name="arrow" class="jr-pn-i" /></a> : <span></span>}
         </nav>
       </div>
     </div>
+
+    {/* the photo viewer (journal.js); without JavaScript a photo link opens the photo itself */}
+    <dialog class="jr-lb" aria-label={T.zoom} data-lb-dialog lang={lang}>
+      <figure class="jr-lb-fig" data-lb-fig><img alt="" data-lb-img /><figcaption data-lb-cap data-of={T.lbOf}></figcaption></figure>
+      <button type="button" class="jr-lb-btn jr-lb-x" data-lb-close><Icon name="close" /><span class="sr-only">{T.lbClose}</span></button>
+      <button type="button" class="jr-lb-btn jr-lb-prev" data-lb-prev><Icon name="chevron" /><span class="sr-only">{T.lbPrev}</span></button>
+      <button type="button" class="jr-lb-btn jr-lb-next" data-lb-next><Icon name="chevron" /><span class="sr-only">{T.lbNext}</span></button>
+    </dialog>
+    <p class="sr-only" aria-live="polite" data-jr-live></p>
   </article>
 
   {related.length > 0 && (
@@ -147,10 +275,10 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
           <a class="link-arrow" href={lp(lang, '/blog/journals/')}>{T.all} <Icon name="arrow" class="arrow" /></a>
         </div>
         <ul class="jr-rel-grid">
-          {related.map((x) => (
-            <li>
+          {related.map((x, n) => (
+            <li class="reveal" style={`--d:${n * 90}ms`}>
               <a class="jr-rel-card" href={lp(lang, `/blog/journals/${x.slug}/`)}>
-                <img src={url((x.cover.thumb || x.cover).src)} srcset={x.cover.thumb ? `${url(x.cover.thumb.src)} ${x.cover.thumb.w}w, ${url(x.cover.src)} ${x.cover.w}w` : undefined} sizes="(max-width: 560px) 92vw, (max-width: 960px) 46vw, 380px" width={x.cover.w} height={x.cover.h} alt="" loading="lazy" decoding="async" />
+                <span class="jr-rel-img"><img src={url((x.cover.thumb || x.cover).src)} srcset={x.cover.thumb ? `${url(x.cover.thumb.src)} ${x.cover.thumb.w}w, ${url(x.cover.src)} ${x.cover.w}w` : undefined} sizes="(max-width: 560px) 92vw, (max-width: 960px) 46vw, 380px" width={x.cover.w} height={x.cover.h} alt="" loading="lazy" decoding="async" /></span>
                 <span><small>{roundLabel(x.round, lang)}</small><b lang="en" dir="auto">{x.project || x.name}</b><span lang="en" dir="auto">{x.name}</span></span>
               </a>
             </li>
@@ -170,90 +298,192 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
       <a class="btn btn-primary btn-lg" href={lp(lang, '/programs/maker-diploma/')}>{T.ctaB} <Icon name="arrow" class="arrow" /></a>
     </div>
   </section>
-
-  {/* the video plays in place (youtube-nocookie) after a click; without JavaScript the link opens YouTube */}
-  <script is:inline>
-    document.querySelectorAll('a[data-yt]').forEach(function (a) {
-      // with JavaScript the link plays the video here, so it is a button and doesn't announce a new tab
-      a.setAttribute('role', 'button');
-      var nt = a.querySelector('[data-newtab]'); if (nt) nt.remove();
-      a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); a.click(); } });
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        var f = document.createElement('iframe');
-        f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
-        f.title = a.getAttribute('data-yt-title');
-        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-        f.allowFullscreen = true;
-        f.className = 'jr-iframe';
-        a.replaceWith(f);
-        f.focus();
-      });
-    });
-  </script>
+  <script is:inline src={`${url('/js/journal.js')}?v=${jsv('journal.js')}`} defer></script>
 </Base>
 
 <style>
-  .jr-hero { padding-block: clamp(20px, 3vw, 40px) clamp(24px, 3.4vw, 44px); background: #fff; border-bottom: 1px solid var(--line-2); }
-  .jr-hero-in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
-  .jr-hero-in--one { grid-template-columns: minmax(0, 760px); }
-  .jr-title { margin: 8px 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.08; color: var(--ink); text-wrap: balance; overflow-wrap: anywhere; }
-  .jr-by { margin: 0; font-size: 1.02rem; color: var(--ink-2); }
-  .jr-by b { color: var(--ink); }
-  .jr-dot { margin-inline: 8px; color: var(--ink-3); }
-  .jr-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; }
-  .jr-tags li { padding: 4px 12px; border-radius: 999px; background: var(--paper-alt); font-size: .84rem; font-weight: 600; color: var(--ink-2); }
-  .jr-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 22px; }
+  /* ---------- hero: the maker's project on a blueprint grid ---------- */
+  .jr-hero { position: relative; overflow: hidden; color: #fff; padding-block: clamp(20px, 3vw, 40px) 0;
+    background: radial-gradient(1100px 520px at 88% -12%, rgba(207, 32, 39, .30), transparent 62%), radial-gradient(900px 460px at -8% 112%, rgba(165, 0, 52, .32), transparent 60%), var(--night); }
+  .jr-hero::before { content: ""; position: absolute; inset: -40px 0; pointer-events: none; transform: translateY(calc(var(--hy, 0) * 1px));
+    background-image: linear-gradient(rgba(255, 255, 255, .055) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .055) 1px, transparent 1px);
+    background-size: 34px 34px; -webkit-mask-image: radial-gradient(ellipse 80% 70% at 70% 35%, #000 35%, transparent 78%); mask-image: radial-gradient(ellipse 80% 70% at 70% 35%, #000 35%, transparent 78%); }
+  .jr-hero > .container { position: relative; }
+  .jr-hero-in { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(24px, 4.5vw, 64px); align-items: center; }
+  .jr-hero-in--one { grid-template-columns: minmax(0, 780px); }
+  .jr-hero .eyebrow { color: var(--blush); }
+  .jr-title { margin: 10px 0 12px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2.1rem, 4.2vw, 3.5rem); line-height: 1.05; color: #fff; text-wrap: balance; overflow-wrap: anywhere; }
+  .jr-by { margin: 0; font-size: 1.04rem; color: var(--on-dark-2); }
+  .jr-by b { color: #fff; }
+  .jr-dot { margin-inline: 8px; color: var(--on-dark-3); }
+  .jr-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; }
+  .jr-tags li { padding: 5px 13px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .2); background: rgba(255, 255, 255, .07); font-size: .84rem; font-weight: 600; color: var(--on-dark); }
+  .jr-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 24px; }
   .jr-actions :global(.btn svg) { width: 20px; height: 20px; }
-  .jr-cover { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--paper-alt); box-shadow: 0 18px 40px -22px rgba(36,13,24,.45); }
+  .jr-actions .btn-outline { color: #fff; }
+  .jr-actions .btn-outline:hover { background: #fff; color: var(--night); border-color: #fff; }
+  /* the cover leans back like a print on the desk and straightens as the page scrolls (journal.js sets --lean, 1 → 0) */
+  .jr-cover-wrap { perspective: 1400px; }
+  .jr-cover { --lean: 1; margin: 0; border-radius: var(--radius-lg); overflow: hidden; background: var(--plum); border: 1px solid rgba(255, 255, 255, .14);
+    box-shadow: 0 30px 70px -28px rgba(0, 0, 0, .75), 0 0 0 8px rgba(255, 255, 255, .04);
+    transform: rotateY(calc(var(--lean) * -9deg)) rotateX(calc(var(--lean) * 4deg)) translateY(calc((1 - var(--lean)) * -18px)); transform-origin: 60% 50%; will-change: transform; }
+  :global(html[dir="rtl"]) .jr-cover { transform: rotateY(calc(var(--lean) * 9deg)) rotateX(calc(var(--lean) * 4deg)) translateY(calc((1 - var(--lean)) * -18px)); }
   .jr-cover img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; }
-  .jr-layout { display: grid; grid-template-columns: 220px minmax(0, 720px); gap: clamp(24px, 4vw, 64px); justify-content: center; padding-block: clamp(28px, 4vw, 56px); }
-  .jr-layout--one { grid-template-columns: minmax(0, 720px); }
-  .jr-toc { position: sticky; top: calc(var(--header-h, 72px) + 20px); align-self: start; }
-  .jr-toc-h { margin: 0 0 10px; font-family: var(--f-body); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
-  :global(html[lang="ar"]) .jr-toc-h { letter-spacing: 0; font-size: .9rem; }
-  .jr-toc ol { list-style: none; margin: 0; padding: 0; border-inline-start: 2px solid var(--line); }
-  .jr-toc a { display: block; padding: 7px 14px; margin-inline-start: -2px; border-inline-start: 2px solid transparent; font-size: .92rem; color: var(--ink-2); text-decoration: none; }
-  .jr-toc a:hover { color: var(--red); border-inline-start-color: var(--red); }
-  .jr-part + .jr-part { margin-top: clamp(28px, 3.6vw, 44px); padding-top: clamp(24px, 3vw, 36px); border-top: 1px solid var(--line); }
-  .jr-part-h { margin: 0 0 14px; font-family: var(--f-sub); font-weight: 700; font-size: clamp(1.35rem, 2vw, 1.6rem); color: var(--ink); }
-  .jr-text { font-size: 1.04rem; line-height: 1.7; color: var(--ink-2); overflow-wrap: anywhere; }
+  /* the journal in numbers */
+  .jr-stats { list-style: none; margin: clamp(26px, 3.6vw, 44px) 0 0; padding: 0; display: flex; flex-wrap: wrap; border-top: 1px solid rgba(255, 255, 255, .14); }
+  .jr-stats li { flex: 1 1 0; min-width: 120px; display: flex; flex-direction: column; gap: 2px; padding: clamp(14px, 2vw, 22px) clamp(12px, 2vw, 24px); border-inline-start: 1px solid rgba(255, 255, 255, .14); }
+  .jr-stats li:first-child { border-inline-start: 0; padding-inline-start: 0; }
+  .jr-stats b { display: inline-block; font-family: var(--f-display); font-weight: 800; font-size: clamp(1.6rem, 2.8vw, 2.3rem); line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+  .jr-stats span { font-size: .86rem; color: var(--on-dark-2); }
+
+  /* ---------- layout: chapter rail + chapters on a timeline ---------- */
+  .jr-layout { --tl: 64px; display: grid; grid-template-columns: 236px minmax(0, 784px); gap: clamp(24px, 3.4vw, 56px); justify-content: center; padding-block: clamp(32px, 4.4vw, 64px); }
+  .jr-layout--one { grid-template-columns: minmax(0, 784px); }
+  .jr-now { display: none; }
+  .jr-rail { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; max-height: calc(100vh - var(--header-h) - 56px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .jr-rail-h { margin: 0 0 12px; padding-inline: 10px; font-family: var(--f-body); font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
+  .jr-rail ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .jr-rail a { --f: 0; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: baseline; gap: 0 8px; padding: 8px 10px 9px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: .93rem; line-height: 1.3; transition: background-color .25s, color .25s; }
+  .jr-rail a:hover { background: var(--paper-alt); color: var(--ink); }
+  .jr-rail .n { font-family: var(--f-display); font-size: .74rem; font-weight: 800; color: var(--ink-3); font-variant-numeric: tabular-nums; transition: color .25s; }
+  .jr-rail .bar { grid-column: 2; height: 2px; margin-top: 7px; border-radius: 2px; background: var(--line); overflow: hidden; }
+  .jr-rail .bar::after { content: ""; display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--f)); transform-origin: left center; }
+  :global(html[dir="rtl"]) .jr-rail .bar::after { transform-origin: right center; background: linear-gradient(270deg, var(--red), var(--crimson)); }
+  .jr-rail a.is-done .n { color: var(--red); }
+  .jr-rail a.is-active { background: var(--tint-blush); color: var(--ink); font-weight: 700; }
+  .jr-rail a.is-active .n { color: var(--red); }
+  .jr-rail-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; margin: 18px 0 0; padding: 14px 10px 0; border-top: 1px solid var(--line); font-size: .86rem; color: var(--ink-2); }
+  .jr-rail-foot b { color: var(--ink); font-variant-numeric: tabular-nums; }
+  .jr-rail-foot a { margin-inline-start: auto; color: var(--red); font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .jr-rail-foot > span { white-space: nowrap; }
+  .jr-rail-foot a:hover { text-decoration: underline; }
+  .jr-ring { width: 30px; height: 30px; transform: rotate(-90deg); }
+  .jr-ring circle { fill: none; stroke: var(--line); stroke-width: 3.5; }
+  .jr-ring .jr-ring-v { stroke: var(--red); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: calc(100 - var(--p, 0) * 100); }
+  :global(html[dir="rtl"]) .jr-ring { transform: rotate(-90deg) scaleY(-1); }
+
+  /* a chapter: its dot on the timeline, the line down to the next one filling as it is read (--fill, journal.js) */
+  .jr-part { --fill: 0; position: relative; padding-inline-start: var(--tl); padding-bottom: clamp(40px, 5vw, 64px); }
+  .jr-part::before, .jr-part::after { content: ""; position: absolute; inset-inline-start: calc(var(--tl) / 2 - 1px); top: 24px; bottom: -24px; width: 2px; border-radius: 2px; }
+  .jr-part::before { background: #E4D3D9; }
+  .jr-part::after { background: linear-gradient(180deg, var(--red), var(--crimson)); transform: scaleY(var(--fill)); transform-origin: top center; }
+  .jr-part:last-of-type::before, .jr-part:last-of-type::after { bottom: 0; }
+  .jr-part-head { display: grid; grid-template-columns: var(--tl) minmax(0, 1fr); align-items: center; margin-inline-start: calc(-1 * var(--tl)); margin-bottom: 16px; }
+  .jr-part-dot { position: relative; z-index: 1; justify-self: center; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 2px solid var(--line); color: var(--ink-3); transition: background-color .35s, border-color .35s, color .35s, transform .45s var(--ease), box-shadow .45s; }
+  .jr-part-dot :global(svg) { width: 22px; height: 22px; }
+  .jr-part.is-reached .jr-part-dot { background: var(--red); border-color: var(--red); color: #fff; transform: scale(1.06); box-shadow: 0 0 0 6px rgba(207, 32, 39, .14); }
+  .jr-part-k { display: block; margin-bottom: 4px; font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--red); }
+  .jr-part-h { margin: 0; font-family: var(--f-sub); font-weight: 700; font-size: clamp(1.45rem, 2.3vw, 1.85rem); line-height: 1.2; color: var(--ink); }
+
+  /* ---------- the maker's words ---------- */
+  .jr-text { font-size: 1.05rem; line-height: 1.72; color: var(--ink-2); overflow-wrap: anywhere; }
   .jr-text :global(p) { margin: 0 0 12px; }
-  .jr-text :global(h3) { margin: 22px 0 8px; font-family: var(--f-sub); font-size: 1.08rem; font-weight: 700; color: var(--ink); }
+  .jr-text :global(h3) { margin: 26px 0 8px; font-family: var(--f-sub); font-size: 1.1rem; font-weight: 700; color: var(--ink); }
   .jr-text :global(ul) { margin: 0 0 14px; padding-inline: 1.3em; }
   .jr-text :global(li) { margin-bottom: 4px; }
+  .jr-text :global(li::marker) { color: var(--red); }
   .jr-text :global(li.jr-sub) { margin-inline-start: 1.4em; list-style-type: circle; }
   .jr-text :global(a) { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
   .jr-text :global([dir="rtl"]) { font-family: var(--f-body-ar, inherit); text-align: right; }
-  .jr-fig { margin: 18px 0; }
-  .jr-fig img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: var(--paper-alt); }
-  .jr-video { display: inline-flex; align-items: center; gap: 12px; margin: 10px 0 16px; padding: 10px 18px 10px 10px; border-radius: 999px; background: var(--night); color: #fff !important; text-decoration: none !important; font-weight: 700; }
-  .jr-video:hover { background: var(--red); }
-  .jr-video-play { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--red); }
-  .jr-video:hover .jr-video-play { background: #fff; color: var(--red); }
-  .jr-video-play :global(svg) { width: 24px; height: 24px; }
-  :global(.jr-iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; margin: 10px 0 16px; border: 0; border-radius: var(--radius-sm); background: #000; }
-  .jr-note { margin: clamp(28px, 3.6vw, 40px) 0 0; padding: 16px 18px; border-radius: var(--radius-sm); background: var(--paper-alt); font-size: .95rem; line-height: 1.6; color: var(--ink-2); }
+  .jr-text :global(:not(pre) > code) { padding: .12em .42em; border-radius: 5px; background: var(--paper-3); color: var(--wine); font-family: var(--f-mono); font-size: .88em; overflow-wrap: anywhere; }
+
+  /* photos: one on its own, or a gallery; each opens larger (journal.js) */
+  .jr-gal { display: grid; gap: 10px; margin: 20px 0 22px; }
+  .jr-gal--n { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .jr-gal--n .jr-fig { grid-column: span var(--span, 2); }
+  .jr-fig { margin: 0; --d: 0ms; transition-delay: var(--d); }
+  .jr-zoom { position: relative; display: block; overflow: hidden; border-radius: var(--radius); background: var(--paper-alt); }
+  .jr-gal--1 .jr-zoom { display: flex; justify-content: center; }
+  .jr-fig img { display: block; width: 100%; height: auto; transition: transform 1.1s var(--ease), clip-path 1s var(--ease); clip-path: inset(0 0 14% 0); transform: scale(1.05); }
+  .jr-gal--1 .jr-fig img { width: auto; max-width: 100%; max-height: min(72vh, 620px); }
+  .jr-gal--n .jr-fig img { aspect-ratio: 4 / 3; object-fit: cover; }
+  .jr-fig.is-in img { clip-path: inset(0); transform: none; }
+  .jr-zoom:hover img { transform: scale(1.03); }
+  .jr-zoom-i { position: absolute; inset-block-start: 10px; inset-inline-end: 10px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(36, 13, 24, .72); color: #fff; opacity: 0; transform: scale(.85); transition: opacity .25s, transform .25s; }
+  .jr-zoom-i :global(svg) { width: 18px; height: 18px; }
+  .jr-zoom:hover .jr-zoom-i, .jr-zoom:focus-visible .jr-zoom-i { opacity: 1; transform: none; }
+
+  /* the maker's code: a code window with its language, line numbers, Copy, and Show all for long ones */
+  .jr-code { position: relative; margin: 20px 0 22px; border-radius: 12px; background: #1d0f16; color: #f3e9ee; overflow: hidden; box-shadow: 0 22px 44px -26px rgba(36, 13, 24, .7), inset 0 0 0 1px rgba(255, 255, 255, .06); text-align: left; }
+  .jr-code-bar { display: flex; align-items: center; gap: 12px; padding: 10px 112px 10px 14px; background: #2a1520; border-bottom: 1px solid rgba(255, 255, 255, .07); font-size: .82rem; color: #d9c6cb; }
+  .jr-code-dots { display: inline-flex; gap: 6px; direction: ltr; }
+  .jr-code-dots i { width: 10px; height: 10px; border-radius: 50%; background: #ff5f57; }
+  .jr-code-dots i:nth-child(2) { background: #febc2e; }
+  .jr-code-dots i:nth-child(3) { background: #28c840; }
+  .jr-code-lang { font-weight: 700; color: #fff; }
+  .jr-code-n { color: #bfa9af; }
+  .jr-code pre { margin: 0; padding: 14px 0 16px; overflow: auto; font-family: var(--f-mono); font-size: .86rem; line-height: 1.62; tab-size: 2; counter-reset: ln; scrollbar-color: #5a3a48 transparent; }
+  .jr-code pre:focus-visible { outline: 2px solid #ff8fa3; outline-offset: -2px; }
+  .jr-code code { display: block; min-width: max-content; padding-inline-end: 20px; }
+  .jr-code :global(.cl) { counter-increment: ln; }
+  .jr-code :global(.cl)::before { content: counter(ln); display: inline-block; width: 3.4ch; margin-inline-end: 1.6ch; padding-inline-end: .6ch; text-align: right; color: #8c727c; border-inline-end: 1px solid rgba(255, 255, 255, .08); -webkit-user-select: none; user-select: none; }
+  .jr-code--slim { margin: 12px 0 16px; border-radius: 10px; }
+  .jr-code--slim pre { padding: 11px 104px 11px 16px; }
+  .jr-code--slim :global(.cl)::before { display: none; }
+  .jr-code-copy { position: absolute; inset-block-start: 6px; inset-inline-end: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 11px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 7px; background: rgba(255, 255, 255, .06); color: #f3e9ee; font: 600 .8rem/1 var(--f-body); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+  .jr-code-copy :global(svg) { width: 15px; height: 15px; }
+  .jr-code-copy:hover, .jr-code-copy:focus-visible { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .3); }
+  .jr-code-copy.is-done { background: #1f6f3d; border-color: #2c9a55; color: #fff; }
+  .jr-code--slim .jr-code-copy { inset-block-start: 50%; transform: translateY(-50%); }
+  .jr-code.is-folded pre { max-height: calc(1.62em * 18 + 14px); overflow-y: hidden; -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent); mask-image: linear-gradient(180deg, #000 62%, transparent); }
+  .jr-code-more { display: block; width: 100%; padding: 13px 16px; border: 0; border-top: 1px solid rgba(255, 255, 255, .08); background: #24121b; color: #ffb3c0; font: 700 .88rem/1.2 var(--f-body); cursor: pointer; }
+  .jr-code-more:hover, .jr-code-more:focus-visible { background: #2f1823; color: #fff; }
+  .jr-code :global(.c-com) { color: #b49aa6; font-style: italic; }
+  .jr-code :global(.c-str) { color: #a5e6b8; }
+  .jr-code :global(.c-pre) { color: #ffa77a; }
+  .jr-code :global(.c-num) { color: #f5c97a; }
+  .jr-code :global(.c-kw) { color: #ff8fa3; font-weight: 600; }
+  .jr-code :global(.c-ty) { color: #ffc27a; }
+  .jr-code :global(.c-const) { color: #d4b5ff; }
+  .jr-code :global(.c-fn) { color: #8fd3ff; }
+
+  /* videos: YouTube plays here (journal.js); Drive opens in a new tab */
+  .jr-vid { position: relative; display: flex; align-items: center; gap: 16px; margin: 14px 0 18px; padding: 14px 18px 14px 14px; border-radius: 14px; overflow: hidden; text-decoration: none !important; color: #fff !important;
+    background: radial-gradient(420px 140px at 0% 50%, rgba(207, 32, 39, .55), transparent 70%), linear-gradient(120deg, var(--night), var(--plum)); box-shadow: 0 16px 34px -22px rgba(36, 13, 24, .8); transition: transform .35s var(--ease), box-shadow .35s; }
+  :global(html[dir="rtl"]) .jr-vid { padding: 14px 14px 14px 18px; }
+  .jr-vid:hover { transform: translateY(-2px); box-shadow: 0 22px 40px -22px rgba(36, 13, 24, .85); }
+  .jr-vid-play { position: relative; flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--red); transition: transform .35s var(--ease); }
+  .jr-vid-play::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .35); transform: scale(.9); opacity: 0; transition: transform .5s var(--ease), opacity .5s; }
+  .jr-vid:hover .jr-vid-play { transform: scale(1.06); }
+  .jr-vid:hover .jr-vid-play::after { transform: scale(1.12); opacity: 1; }
+  .jr-vid-play :global(svg) { width: 28px; height: 28px; }
+  .jr-vid-t { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .jr-vid-t b { font-family: var(--f-sub); font-size: 1.04rem; }
+  .jr-vid-t small { font-size: .84rem; color: var(--on-dark-2); }
+  .jr-vid :global(.jr-vid-go) { margin-inline-start: auto; width: 22px; height: 22px; opacity: .8; }
+  :global(html[dir="rtl"]) .jr-vid :global(.jr-vid-go) { transform: scaleX(-1); }
+  :global(.jr-iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; margin: 14px 0 18px; border: 0; border-radius: 14px; background: #000; }
+
+  /* ---------- after the journal ---------- */
+  .jr-note { margin: 0; margin-inline-start: var(--tl); padding: 18px 20px; border-radius: var(--radius); background: var(--paper-alt); border-inline-start: 4px solid var(--red); font-size: .96rem; line-height: 1.6; color: var(--ink-2); }
   .jr-note a { color: var(--red); font-weight: 700; }
-  .jr-pages { margin-top: 24px; }
+  .jr-pages { margin-top: 26px; margin-inline-start: var(--tl); }
   .jr-pages-h { margin: 0 0 10px; font-family: var(--f-sub); font-size: 1.1rem; font-weight: 700; }
   .jr-pages ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
-  .jr-pages a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; color: var(--ink-2); text-decoration: none; }
-  .jr-pages a:hover { border-color: var(--red); color: var(--red); }
-  .jr-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(28px, 3.6vw, 40px); }
-  .jr-pn-a { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
-  .jr-pn-a--next { text-align: end; }
+  .jr-pages a { display: inline-block; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; color: var(--ink-2); text-decoration: none; transition: border-color .2s, color .2s, background-color .2s; }
+  .jr-pages a:hover { border-color: var(--red); color: var(--red); background: var(--tint-blush); }
+  .jr-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(28px, 3.6vw, 40px); margin-inline-start: var(--tl); }
+  .jr-pn-a { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 16px; padding-inline-end: 48px; border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; background: #fff; transition: border-color .25s, box-shadow .25s, transform .25s var(--ease); }
+  .jr-pn-a--next { text-align: end; padding-inline: 48px 18px; }
+  .jr-pn-a span { font-size: .8rem; color: var(--ink-3); }
+  .jr-pn-a b { font-family: var(--f-sub); color: var(--ink); }
+  .jr-pn-a :global(.jr-pn-i) { position: absolute; inset-block-start: 50%; inset-inline-end: 16px; width: 22px; height: 22px; color: var(--red); transform: translateY(-50%) scaleX(-1); transition: transform .3s var(--ease); }
+  .jr-pn-a--next :global(.jr-pn-i) { inset-inline: 16px auto; transform: translateY(-50%); }
+  :global(html[dir="rtl"]) .jr-pn-a :global(.jr-pn-i) { transform: translateY(-50%); }
+  :global(html[dir="rtl"]) .jr-pn-a--next :global(.jr-pn-i) { transform: translateY(-50%) scaleX(-1); }
+  .jr-pn-a:hover { border-color: var(--red); box-shadow: var(--shadow); transform: translateY(-2px); }
+  .jr-pn-a:hover b { color: var(--red); }
   /* Arabic pages: English titles line up with their Arabic labels */
   :global(html[dir="rtl"]) .jr-pn-a b, :global(html[dir="rtl"]) .jr-rel-card b, :global(html[dir="rtl"]) .jr-rel-card > span > span { text-align: right; }
   :global(html[dir="rtl"]) .jr-pn-a--next, :global(html[dir="rtl"]) .jr-pn-a--next b { text-align: left; }
-  .jr-pn-a span { font-size: .8rem; color: var(--ink-3); }
-  .jr-pn-a b { font-family: var(--f-sub); color: var(--ink); }
-  .jr-pn-a:hover { border-color: var(--red); }
-  .jr-pn-a:hover b { color: var(--red); }
   .jr-rel-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); }
-  .jr-rel-card { display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: var(--radius-sm); overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36,13,24,.08), 0 8px 24px -12px rgba(36,13,24,.18); }
-  .jr-rel-card img { display: block; width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
-  .jr-rel-card > span { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 18px; }
+  .jr-rel-grid > li { --d: 0ms; transition-delay: var(--d); }
+  .jr-rel-card { display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: var(--radius); overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36, 13, 24, .08), 0 8px 24px -12px rgba(36, 13, 24, .18); transition: box-shadow .3s, transform .3s var(--ease); }
+  .jr-rel-img { display: block; overflow: hidden; }
+  .jr-rel-card img { display: block; width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; transition: transform .8s var(--ease); }
+  .jr-rel-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+  .jr-rel-card:hover img { transform: scale(1.05); }
+  .jr-rel-card > span:last-child { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 18px; }
   .jr-rel-card small { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
   :global(html[lang="ar"]) .jr-rel-card small { letter-spacing: 0; font-size: .84rem; }
   .jr-rel-card b { font-family: var(--f-sub); font-size: 1.04rem; color: var(--ink); }
@@ -262,14 +492,84 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
   .jr-cta-in { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; flex-wrap: wrap; }
   .jr-cta-in h2 { margin: 6px 0 8px; color: #fff; }
   .jr-cta-in p { margin: 0; max-width: 60ch; color: var(--on-dark-2); }
-  @media (max-width: 960px) {
+
+  /* the photo viewer */
+  .jr-lb { width: 100vw; max-width: none; height: 100vh; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(20, 7, 13, .94); color: #fff; }
+  .jr-lb[open] { display: grid; place-items: center; }
+  .jr-lb::backdrop { background: rgba(20, 7, 13, .6); }
+  .jr-lb-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 64px 72px 56px; max-width: 100%; max-height: 100%; }
+  .jr-lb-fig img { display: block; max-width: min(1100px, 100%); max-height: calc(100vh - 150px); width: auto; height: auto; border-radius: 10px; box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+  .jr-lb-fig figcaption { font-size: .9rem; color: var(--on-dark-2); text-align: center; }
+  .jr-lb-btn { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 50%; background: rgba(255, 255, 255, .08); color: #fff; cursor: pointer; transition: background-color .2s; }
+  .jr-lb-btn:hover, .jr-lb-btn:focus-visible { background: rgba(255, 255, 255, .2); }
+  .jr-lb-btn :global(svg) { width: 24px; height: 24px; }
+  .jr-lb-x { top: 14px; inset-inline-end: 14px; }
+  .jr-lb-prev, .jr-lb-next { top: 50%; margin-top: -24px; }
+  .jr-lb-prev { inset-inline-start: 14px; }
+  .jr-lb-next { inset-inline-end: 14px; }
+  .jr-lb-prev :global(svg) { transform: rotate(90deg); }
+  .jr-lb-next :global(svg) { transform: rotate(-90deg); }
+  :global(html[dir="rtl"]) .jr-lb-prev :global(svg) { transform: rotate(-90deg); }
+  :global(html[dir="rtl"]) .jr-lb-next :global(svg) { transform: rotate(90deg); }
+
+  /* ---------- phones and tablets ---------- */
+  @media (max-width: 1023px) {
+    .jr-layout { --tl: 44px; grid-template-columns: minmax(0, 1fr); padding-top: 0; }
+    .jr-rail { display: none; }
+    .jr-now { display: block; position: sticky; top: var(--header-h); z-index: 40; margin-inline: calc(-1 * var(--gutter)); margin-bottom: clamp(22px, 4vw, 32px); background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--line); box-shadow: 0 10px 24px -20px rgba(36, 13, 24, .5); }
+    .jr-now summary { position: relative; display: flex; align-items: center; gap: 10px; padding: 12px var(--gutter) 13px; cursor: pointer; list-style: none; font-size: .95rem; }
+    .jr-now summary::-webkit-details-marker { display: none; }
+    .jr-now-k { flex: none; font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
+    .jr-now-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; color: var(--ink); }
+    .jr-now :global(.jr-now-chev) { flex: none; width: 20px; height: 20px; color: var(--red); transition: transform .25s; }
+    .jr-now[open] :global(.jr-now-chev) { transform: rotate(180deg); }
+    .jr-now-bar { position: absolute; inset-inline: 0; bottom: -1px; height: 3px; background: transparent; }
+    .jr-now-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--p, 0)); transform-origin: left center; }
+    :global(html[dir="rtl"]) .jr-now-bar i { transform-origin: right center; }
+    .jr-now ol { list-style: none; margin: 0; padding: 4px var(--gutter) 14px; display: grid; gap: 2px; max-height: 60vh; overflow-y: auto; }
+    .jr-now ol a { display: flex; gap: 10px; align-items: baseline; padding: 9px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; }
+    .jr-now ol a .n { font-family: var(--f-display); font-size: .74rem; font-weight: 800; color: var(--ink-3); }
+    .jr-now ol a.is-active { background: var(--tint-blush); color: var(--ink); font-weight: 700; }
+    .jr-now ol a.is-active .n { color: var(--red); }
+    .jr-part-dot { width: 36px; height: 36px; }
+    .jr-part-dot :global(svg) { width: 18px; height: 18px; }
+    .jr-part::before, .jr-part::after { top: 19px; bottom: -19px; }
     .jr-hero-in { grid-template-columns: minmax(0, 1fr); }
-    .jr-cover { order: -1; }
-    .jr-layout { grid-template-columns: minmax(0, 1fr); }
-    .jr-toc { position: static; }
-    .jr-toc ol { display: flex; flex-wrap: wrap; gap: 6px; border: 0; }
-    .jr-toc a { margin: 0; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: .86rem; }
+    .jr-cover-wrap { order: -1; }
+    .jr-cover { transform: none; }
+    .jr-cover img { max-height: min(40vh, 400px); }
     .jr-rel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  @media (max-width: 560px) { .jr-rel-grid { grid-template-columns: minmax(0, 1fr); } .jr-pn { grid-template-columns: minmax(0, 1fr); } .jr-pn-a--next { text-align: start; } }
+  @media (max-width: 600px) {
+    .jr-layout { --tl: 0px; }
+    .jr-part::before, .jr-part::after { display: none; }
+    .jr-part-head { grid-template-columns: 44px minmax(0, 1fr); margin-inline-start: 0; }
+    .jr-part-dot { justify-self: start; }
+    .jr-note, .jr-pages, .jr-pn { margin-inline: 0 !important; }
+    .jr-stats li { min-width: 33%; flex: 0 0 auto; padding-inline: 0 16px; border-inline-start: 0; }
+    .jr-gal--n { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .jr-gal--n .jr-fig { grid-column: span 1; }
+    .jr-gal--n .jr-fig--lead { grid-column: 1 / -1; }
+    .jr-code-bar { padding-inline-end: 100px; }
+    .jr-code-n { display: none; }
+    .jr-lb-fig { padding: 64px 10px 60px; }
+    .jr-lb-prev, .jr-lb-next { top: auto; bottom: 10px; margin: 0; }
+    .jr-rel-grid { grid-template-columns: minmax(0, 1fr); }
+    .jr-pn { grid-template-columns: minmax(0, 1fr); }
+    .jr-pn-a--next { text-align: start; padding-inline: 18px 48px; }
+    .jr-pn-a--next :global(.jr-pn-i) { inset-inline: auto 16px; }
+  }
+  /* the reading bar: journal.js puts it at the foot of the site header */
+  :global(.jr-progress) { position: absolute; inset-inline: 0; bottom: -1px; height: 3px; pointer-events: none; }
+  :global(.jr-progress i) { display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--p, 0)); transform-origin: left center; }
+  :global(html[dir="rtl"] .jr-progress i) { transform-origin: right center; background: linear-gradient(270deg, var(--red), var(--crimson)); }
+  @media (max-width: 1023px) {
+    :global(.jr-progress) { display: none; }
+    :global(html:has(.jr-now)) { scroll-padding-top: calc(var(--header-h) + 68px); }
+  }
+  /* reduced motion: no lean, no wipes; the reading bar and the chapter dots still follow the reader */
+  @media (prefers-reduced-motion: reduce) {
+    .jr-cover { transform: none !important; }
+    .jr-fig img { clip-path: none; transform: none; }
+  }
 </style>

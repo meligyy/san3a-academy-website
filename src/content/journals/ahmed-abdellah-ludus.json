@@ -912,19 +912,19 @@
     },
     {
      "t": "li",
-     "html": "#include &lt;Adafruit_NeoPixel.h&gt;: controls NeoPixel RGB LED matrix allowing setting individual LED colors, brightness, and animation."
+     "html": "<code>#include &lt;Adafruit_NeoPixel.h&gt;</code>: controls NeoPixel RGB LED matrix allowing setting individual LED colors, brightness, and animation."
     },
     {
      "t": "li",
-     "html": "#include &lt;Wire.h&gt;: enables data transfer between the Arduino and OLED."
+     "html": "<code>#include &lt;Wire.h&gt;</code>: enables data transfer between the Arduino and OLED."
     },
     {
      "t": "li",
-     "html": "#include &lt;Adafruit_GFX.h&gt;: for text writing on OLED."
+     "html": "<code>#include &lt;Adafruit_GFX.h&gt;</code>: for text writing on OLED."
     },
     {
      "t": "li",
-     "html": "#include &lt;Adafruit_SSD1306.h&gt;: for allowing functions like display.print() in our code."
+     "html": "<code>#include &lt;Adafruit_SSD1306.h&gt;</code>: for allowing functions like display.print() in our code."
     },
     {
      "t": "h",
@@ -980,91 +980,142 @@
     },
     {
      "t": "li",
-     "html": "int grid[3][3]: A 3x3 array storing the game board (0 = empty, 1 = Player 1, 2 = Player 2)."
+     "html": "<code>int grid[3][3]</code>: A 3x3 array storing the game board (0 = empty, 1 = Player 1, 2 = Player 2)."
     },
     {
      "t": "li",
-     "html": "int cursorX = 0, cursorY = 0: The cursor starts at the top-left corner."
+     "html": "<code>int cursorX = 0, cursorY = 0</code>: The cursor starts at the top-left corner."
     },
     {
      "t": "li",
-     "html": "int currentPlayer = 1: Player 1 starts first."
+     "html": "<code>int currentPlayer = 1</code>: Player 1 starts first."
     },
     {
      "t": "li",
-     "html": "unsigned long turnStartTime: Tracks when a player’s turn starts."
+     "html": "<code>unsigned long turnStartTime</code>: Tracks when a player’s turn starts."
     },
     {
      "t": "li",
-     "html": "unsigned long lastMoveTime = 0: Helps with joystick debounce."
+     "html": "<code>unsigned long lastMoveTime = 0</code>: Helps with joystick debounce."
     },
     {
      "t": "li",
-     "html": "const int cursorMoveDelay = 300: Limits cursor movement speed (one move per 300ms)."
+     "html": "<code>const int cursorMoveDelay = 300</code>: Limits cursor movement speed (one move per 300ms)."
     },
     {
      "t": "h",
      "text": "4. Setup function"
     },
     {
-     "t": "li",
-     "html": "Serial.begin(9600); Starts the serial monitor for debugging and testing joystick movements."
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);"
     },
     {
      "t": "li",
-     "html": "pinMode(JOYSTICK1_BTN, INPUT_PULLUP);"
+     "html": "Starts the serial monitor for debugging and testing joystick movements."
     },
     {
-     "t": "p",
-     "html": "pinMode(JOYSTICK2_BTN, INPUT_PULLUP);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(JOYSTICK1_BTN, INPUT_PULLUP);\npinMode(JOYSTICK2_BTN, INPUT_PULLUP);"
     },
     {
      "t": "p",
      "html": "They both set joystick buttons as input with pull-up resistors."
     },
     {
-     "t": "li",
-     "html": "pinMode(BUZZER, OUTPUT); declaring the buzzer as output for sound alerts."
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(BUZZER, OUTPUT);"
     },
     {
      "t": "li",
-     "html": "pixels.begin();Initializes the NeoPixel LED matrix for displaying the game board."
+     "html": "declaring the buzzer as output for sound alerts."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels.begin();"
     },
     {
      "t": "li",
-     "html": "pixels.setBrightness(BRIGHTNESS);Sets the LED brightness for a better user interface and power consumption."
+     "html": "Initializes the NeoPixel LED matrix for displaying the game board."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels.setBrightness(BRIGHTNESS);"
     },
     {
      "t": "li",
-     "html": "drawGrid();Calls a function to draw the initial game grid on the NeoPixel."
+     "html": "Sets the LED brightness for a better user interface and power consumption."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "drawGrid();"
     },
     {
      "t": "li",
-     "html": "updateDisplay();Updates the NeoPixel to show any initial game elements."
+     "html": "Calls a function to draw the initial game grid on the NeoPixel."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "updateDisplay();"
     },
     {
      "t": "li",
-     "html": "display.begin(SSD1306_SWITCHCAPVCC, 0x3C); Initializes the OLED screen with the correct address (0x3C)."
+     "html": "Updates the NeoPixel to show any initial game elements."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.begin(SSD1306_SWITCHCAPVCC, 0x3C);"
     },
     {
      "t": "li",
-     "html": "display.clearDisplay(); Clears any previous content on the screen."
+     "html": "Initializes the OLED screen with the correct address (0x3C)."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.clearDisplay();"
     },
     {
      "t": "li",
-     "html": "turnStartTime = millis(); Records the starting time for tracking player turns."
+     "html": "Clears any previous content on the screen."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "turnStartTime = millis();"
+    },
+    {
+     "t": "li",
+     "html": "Records the starting time for tracking player turns."
     },
     {
      "t": "h",
      "text": "5. Grid Formation"
     },
     {
-     "t": "li",
-     "html": "drawGrid() function creates the Tic-Tac-Toe game grid on an 8×8 NeoPixel matrix."
+     "t": "p",
+     "html": "drawGrid()"
     },
     {
      "t": "li",
-     "html": "pixels.clear(); resets all LEDs."
+     "html": "function creates the Tic-Tac-Toe game grid on an 8×8 NeoPixel matrix."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels.clear();"
+    },
+    {
+     "t": "li",
+     "html": "resets all LEDs."
     },
     {
      "t": "li",
@@ -1075,8 +1126,13 @@
      "html": "The second for loop sets green pixels at y-positions (every 3rd row)."
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels.show();"
+    },
+    {
      "t": "li",
-     "html": "pixels.show(); applies the changes to the LED matrix."
+     "html": "applies the changes to the LED matrix."
     },
     {
      "t": "h",
@@ -1207,96 +1263,108 @@
      "html": "This code effectively announces the winner both visually (on the OLED screen and the Neopixel matrix) and audibly (with a buzzer sound)."
     },
     {
-     "t": "p",
-     "html": "blinkWinner(winnerColor);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "blinkWinner(winnerColor);"
     },
     {
      "t": "li",
      "html": "Calls a function blinkWinner(), passing winnerColor as an argument. This makes the NeoPixel blinks in the color representing the winner."
     },
     {
-     "t": "p",
-     "html": "display.clearDisplay();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.clearDisplay();"
     },
     {
      "t": "li",
      "html": "Clears the OLED display before showing new content."
     },
     {
-     "t": "p",
-     "html": "display.setTextSize(2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.setTextSize(2);"
     },
     {
      "t": "li",
      "html": "Sets the text size to 2 for better readability."
     },
     {
-     "t": "p",
-     "html": "display.setTextColor(SSD1306_WHITE);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.setTextColor(SSD1306_WHITE);"
     },
     {
      "t": "li",
      "html": "Sets the text color to white."
     },
     {
-     "t": "p",
-     "html": "display.setCursor(5, 20);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.setCursor(5, 20);"
     },
     {
      "t": "li",
      "html": "Sets the cursor position at (5,20) pixels on the OLED screen."
     },
     {
-     "t": "p",
-     "html": "display.print(\"Player \");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.print(\"Player \");"
     },
     {
      "t": "li",
      "html": "Prints \"Player \" on the display."
     },
     {
-     "t": "p",
-     "html": "display.print(currentPlayer);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.print(currentPlayer);"
     },
     {
      "t": "li",
      "html": "Prints the value of currentPlayer, indicating which player won."
     },
     {
-     "t": "p",
-     "html": "display.println(\" Wins!\");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.println(\" Wins!\");"
     },
     {
      "t": "li",
      "html": "Prints \" Wins!\" and moves to the next line."
     },
     {
-     "t": "p",
-     "html": "display.display();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "display.display();"
     },
     {
      "t": "li",
      "html": "Updates the OLED screen to show the new text."
     },
     {
-     "t": "p",
-     "html": "tone(BUZZER, 1000, 1000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "tone(BUZZER, 1000, 1000);"
     },
     {
      "t": "li",
      "html": "Generates a 1000 Hz sound on the buzzer for 1 second."
     },
     {
-     "t": "p",
-     "html": "delay(2000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "delay(2000);"
     },
     {
      "t": "li",
      "html": "Pauses execution for 2 seconds to allow the message to be displayed."
     },
     {
-     "t": "p",
-     "html": "noTone(BUZZER);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "noTone(BUZZER);"
     },
     {
      "t": "li",
@@ -1307,40 +1375,45 @@
      "text": "12. Restarting the game"
     },
     {
-     "t": "p",
-     "html": "turnStartTime = millis();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "turnStartTime = millis();"
     },
     {
      "t": "li",
      "html": "Stores the current time (in milliseconds) to track the turn duration."
     },
     {
-     "t": "p",
-     "html": "currentPlayer = 1;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "currentPlayer = 1;"
     },
     {
      "t": "li",
      "html": "Resets the game to start with Player 1."
     },
     {
-     "t": "p",
-     "html": "cursorX = 0; cursorY = 0;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "cursorX = 0; cursorY = 0;"
     },
     {
      "t": "li",
      "html": "Resets the cursor position to the top-left corner."
     },
     {
-     "t": "p",
-     "html": "memset(grid, 0, sizeof(grid));"
+     "t": "code",
+     "lang": "arduino",
+     "text": "memset(grid, 0, sizeof(grid));"
     },
     {
      "t": "li",
      "html": "Clears the game grid by setting all its elements to 0."
     },
     {
-     "t": "p",
-     "html": "updateDisplay();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "updateDisplay();"
     },
     {
      "t": "li",

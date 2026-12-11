@@ -998,13 +998,21 @@
      "html": "LCD Initialization:"
     },
     {
-     "t": "li",
-     "html": "lcd.init() initializes the LCD.",
-     "lvl": 1
+     "t": "p",
+     "html": "lcd.init()"
     },
     {
      "t": "li",
-     "html": "lcd.backlight() turns on the LCD backlight.",
+     "html": "initializes the LCD.",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "lcd.backlight()"
+    },
+    {
+     "t": "li",
+     "html": "turns on the LCD backlight.",
      "lvl": 1
     },
     {
@@ -1012,8 +1020,12 @@
      "html": "Serial Communication:"
     },
     {
+     "t": "p",
+     "html": "Serial.begin(9600)"
+    },
+    {
      "t": "li",
-     "html": "Serial.begin(9600) initializes serial communication for debugging.",
+     "html": "initializes serial communication for debugging.",
      "lvl": 1
     },
     {
@@ -1039,13 +1051,21 @@
      "html": "Opening Message:"
     },
     {
-     "t": "li",
-     "html": "displayOpeningMessage() displays a welcome message on the LCD.",
-     "lvl": 1
+     "t": "p",
+     "html": "displayOpeningMessage()"
     },
     {
      "t": "li",
-     "html": "playStartSound() plays a start sound on the buzzer.",
+     "html": "displays a welcome message on the LCD.",
+     "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "playStartSound()"
+    },
+    {
+     "t": "li",
+     "html": "plays a start sound on the buzzer.",
      "lvl": 1
     },
     {
@@ -1093,12 +1113,12 @@
     },
     {
      "t": "li",
-     "html": "Myservo1.attach(servo1): Attaches Servo 1 to Pin 3.",
+     "html": "<code>Myservo1.attach(servo1)</code>: Attaches Servo 1 to Pin 3.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "Myservo2.attach(servo2): Attaches Servo 2 to Pin 5.",
+     "html": "<code>Myservo2.attach(servo2)</code>: Attaches Servo 2 to Pin 5.",
      "lvl": 1
     },
     {
@@ -1107,12 +1127,12 @@
     },
     {
      "t": "li",
-     "html": "pinMode(swing1, INPUT_PULLUP): Sets Swing Button 1 as input with internal pull-up resistor.",
+     "html": "<code>pinMode(swing1, INPUT_PULLUP)</code>: Sets Swing Button 1 as input with internal pull-up resistor.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "pinMode(swing2, INPUT_PULLUP): Sets Swing Button 2 as input with internal pull-up resistor.",
+     "html": "<code>pinMode(swing2, INPUT_PULLUP)</code>: Sets Swing Button 2 as input with internal pull-up resistor.",
      "lvl": 1
     },
     {
@@ -1121,7 +1141,7 @@
     },
     {
      "t": "li",
-     "html": "stepper.setSpeed(rpm): Sets the stepper motor speed to 120 RPM.",
+     "html": "<code>stepper.setSpeed(rpm)</code>: Sets the stepper motor speed to 120 RPM.",
      "lvl": 1
     },
     {
@@ -1130,12 +1150,12 @@
     },
     {
      "t": "li",
-     "html": "lcd.init(): Initializes the LCD.",
+     "html": "<code>lcd.init()</code>: Initializes the LCD.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "lcd.backlight(): Turns on the LCD backlight.",
+     "html": "<code>lcd.backlight()</code>: Turns on the LCD backlight.",
      "lvl": 1
     },
     {
@@ -1144,17 +1164,17 @@
     },
     {
      "t": "li",
-     "html": "pinMode(ledPlayer1, OUTPUT): Sets Player 1 LED as output.",
+     "html": "<code>pinMode(ledPlayer1, OUTPUT)</code>: Sets Player 1 LED as output.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "pinMode(ledPlayer2, OUTPUT): Sets Player 2 LED as output.",
+     "html": "<code>pinMode(ledPlayer2, OUTPUT)</code>: Sets Player 2 LED as output.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "pinMode(buzzerPin, OUTPUT): Sets buzzer pin as output.",
+     "html": "<code>pinMode(buzzerPin, OUTPUT)</code>: Sets buzzer pin as output.",
      "lvl": 1
     },
     {
@@ -1163,7 +1183,7 @@
     },
     {
      "t": "li",
-     "html": "pinMode(powerSwitchPin, INPUT_PULLUP): Sets the power switch pin as input with internal pull-up resistor.",
+     "html": "<code>pinMode(powerSwitchPin, INPUT_PULLUP)</code>: Sets the power switch pin as input with internal pull-up resistor.",
      "lvl": 1
     },
     {
@@ -1172,7 +1192,7 @@
     },
     {
      "t": "li",
-     "html": "pinMode(statusLedPin, OUTPUT): Sets the status LED pin as output.",
+     "html": "<code>pinMode(statusLedPin, OUTPUT)</code>: Sets the status LED pin as output.",
      "lvl": 1
     },
     {

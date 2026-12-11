@@ -443,152 +443,9 @@
      "text": "testing phase"
     },
     {
-     "t": "p",
-     "html": "#include \"DHT.h\""
-    },
-    {
-     "t": "p",
-     "html": "#define DHTPIN 7 // what pin we're connected to"
-    },
-    {
-     "t": "p",
-     "html": "// Uncomment whatever type you're using!"
-    },
-    {
-     "t": "p",
-     "html": "#define DHTTYPE DHT11 // DHT 11"
-    },
-    {
-     "t": "p",
-     "html": "//#define DHTTYPE DHT22 // DHT 22 (AM2302)"
-    },
-    {
-     "t": "p",
-     "html": "//#define DHTTYPE DHT21 // DHT 21 (AM2301)"
-    },
-    {
-     "t": "p",
-     "html": "// Initialize DHT sensor for normal 16mhz Arduino"
-    },
-    {
-     "t": "p",
-     "html": "DHT dht(DHTPIN, DHTTYPE);"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"DHTxx test!\");"
-    },
-    {
-     "t": "p",
-     "html": "dht.begin();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// Wait a few seconds between measurements."
-    },
-    {
-     "t": "p",
-     "html": "delay(2000);"
-    },
-    {
-     "t": "p",
-     "html": "// Reading temperature or humidity takes about 250 milliseconds!"
-    },
-    {
-     "t": "p",
-     "html": "// Sensor readings may also be up to 2 seconds 'old' (its a very slow sensor)"
-    },
-    {
-     "t": "p",
-     "html": "float h = dht.readHumidity();"
-    },
-    {
-     "t": "p",
-     "html": "// Read temperature as Celsius"
-    },
-    {
-     "t": "p",
-     "html": "float t = dht.readTemperature();"
-    },
-    {
-     "t": "p",
-     "html": "// Read temperature as Fahrenheit"
-    },
-    {
-     "t": "p",
-     "html": "float f = dht.readTemperature(true);"
-    },
-    {
-     "t": "p",
-     "html": "// Check if any reads failed and exit early (to try again)."
-    },
-    {
-     "t": "p",
-     "html": "if (isnan(h) || isnan(t) || isnan(f)) {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Failed to read from DHT sensor!\");"
-    },
-    {
-     "t": "p",
-     "html": "return;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// Compute heat index"
-    },
-    {
-     "t": "p",
-     "html": "// Must send in temp in Fahrenheit!"
-    },
-    {
-     "t": "p",
-     "html": "float hi = dht.computeHeatIndex(f, h);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"Humidity: \");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(h);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\" %\\t\");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(\"Temperature: \");"
-    },
-    {
-     "t": "p",
-     "html": "Serial.print(t);"
-    },
-    {
-     "t": "h",
-     "text": "Serial.print(\" *C \");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include \"DHT.h\"\n#define DHTPIN 7 // what pin we're connected to\n// Uncomment whatever type you're using!\n#define DHTTYPE DHT11 // DHT 11\n//#define DHTTYPE DHT22 // DHT 22 (AM2302)\n//#define DHTTYPE DHT21 // DHT 21 (AM2301)\n// Initialize DHT sensor for normal 16mhz Arduino\nDHT dht(DHTPIN, DHTTYPE);\nvoid setup() {\nSerial.begin(9600);\nSerial.println(\"DHTxx test!\");\ndht.begin();\n}\nvoid loop() {\n// Wait a few seconds between measurements.\ndelay(2000);\n// Reading temperature or humidity takes about 250 milliseconds!\n// Sensor readings may also be up to 2 seconds 'old' (its a very slow sensor)\nfloat h = dht.readHumidity();\n// Read temperature as Celsius\nfloat t = dht.readTemperature();\n// Read temperature as Fahrenheit\nfloat f = dht.readTemperature(true);\n// Check if any reads failed and exit early (to try again).\nif (isnan(h) || isnan(t) || isnan(f)) {\nSerial.println(\"Failed to read from DHT sensor!\");\nreturn;\n}\n// Compute heat index\n// Must send in temp in Fahrenheit!\nfloat hi = dht.computeHeatIndex(f, h);\nSerial.print(\"Humidity: \");\nSerial.print(h);\nSerial.print(\" %\\t\");\nSerial.print(\"Temperature: \");\nSerial.print(t);\nSerial.print(\" *C \");"
     },
     {
      "t": "h",
@@ -619,88 +476,9 @@
      "text": "rain drop sensor testing code"
     },
     {
-     "t": "p",
-     "html": "const int sensorMin = 0; // sensor minimum"
-    },
-    {
-     "t": "p",
-     "html": "const int sensorMax = 1024; // sensor maximum"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// read the sensor on analog A0:"
-    },
-    {
-     "t": "p",
-     "html": "int sensorReading = analogRead(A0);"
-    },
-    {
-     "t": "p",
-     "html": "// map the sensor range (four options):"
-    },
-    {
-     "t": "p",
-     "html": "// ex: 'long int map(long int, long int, long int, long int, long int)'"
-    },
-    {
-     "t": "p",
-     "html": "int range = map(sensorReading, sensorMin, sensorMax, 0, 3);"
-    },
-    {
-     "t": "p",
-     "html": "// range value:"
-    },
-    {
-     "t": "p",
-     "html": "switch (range) {"
-    },
-    {
-     "t": "p",
-     "html": "case 0: // Sensor getting wet"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Rain Warning\");"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "case 1: // Sensor dry"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Not Raining\");"
-    },
-    {
-     "t": "p",
-     "html": "break;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000); // delay between reads"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int sensorMin = 0; // sensor minimum\nconst int sensorMax = 1024; // sensor maximum\nvoid setup() {\n}\nvoid loop() {\n// read the sensor on analog A0:\nint sensorReading = analogRead(A0);\n// map the sensor range (four options):\n// ex: 'long int map(long int, long int, long int, long int, long int)'\nint range = map(sensorReading, sensorMin, sensorMax, 0, 3);\n// range value:\nswitch (range) {\ncase 0: // Sensor getting wet\nSerial.println(\"Rain Warning\");\nbreak;\ncase 1: // Sensor dry\nSerial.println(\"Not Raining\");\nbreak;\n}\ndelay(1000); // delay between reads\n}"
     },
     {
      "t": "p",
@@ -715,104 +493,9 @@
      "text": "LCD and DHT11 SENSOR"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "// Initialize the LCD with I2C address 0x27 and size 16x2"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;DHT.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#define DHTPIN 7 // Define the pin where the DHT sensor is connected"
-    },
-    {
-     "t": "p",
-     "html": "#define DHTTYPE DHT11 // Change to DHT22 if using that sensor"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600); // Start serial communication"
-    },
-    {
-     "t": "p",
-     "html": "dht.begin(); // Initialize the DHT sensor"
-    },
-    {
-     "t": "p",
-     "html": "lcd.init();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "float humidity = dht.readHumidity(); // Read humidity"
-    },
-    {
-     "t": "p",
-     "html": "float temperature = dht.readTemperature(); // Read temperature in Celsius"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Temp: \");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print (temperature);"
-    },
-    {
-     "t": "p",
-     "html": "delay(3000); // Update every second"
-    },
-    {
-     "t": "p",
-     "html": "lcd.clear();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 1);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Humidity: \");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print (humidity);"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n// Initialize the LCD with I2C address 0x27 and size 16x2\nLiquidCrystal_I2C lcd(0x27, 16, 2);\n#include <DHT.h>\n#define DHTPIN 7 // Define the pin where the DHT sensor is connected\n#define DHTTYPE DHT11 // Change to DHT22 if using that sensor\nvoid setup() {\nSerial.begin(9600); // Start serial communication\ndht.begin(); // Initialize the DHT sensor\nlcd.init();\nlcd.backlight();\n}\nvoid loop() {\nfloat humidity = dht.readHumidity(); // Read humidity\nfloat temperature = dht.readTemperature(); // Read temperature in Celsius\nlcd.setCursor(0, 1);\nlcd.print(\"Temp: \");\nlcd.print (temperature);\ndelay(3000); // Update every second\nlcd.clear();\nlcd.setCursor(0, 1);\nlcd.print(\"Humidity: \");\nlcd.print (humidity);\ndelay(2000);"
     },
     {
      "t": "p",
@@ -839,92 +522,9 @@
      "text": "LCD AND AIR PRESSURE SENSOR BMP180"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "// Initialize the LCD with I2C address 0x27 and size 16x2"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_BMP085.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_BMP085 bmp;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "if (!bmp.begin()) {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Could not find a valid BMP180 sensor, check wiring!\");"
-    },
-    {
-     "t": "p",
-     "html": "while (1)"
-    },
-    {
-     "t": "p",
-     "html": ";"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "lcd.init();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Pressure= \");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(9, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(bmp.readPressure());"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000); // Update every second"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n// Initialize the LCD with I2C address 0x27 and size 16x2\nLiquidCrystal_I2C lcd(0x27, 16, 2);\n#include <Adafruit_BMP085.h>\nAdafruit_BMP085 bmp;\nvoid setup() {\nSerial.begin(9600);\nif (!bmp.begin()) {\nSerial.println(\"Could not find a valid BMP180 sensor, check wiring!\");\nwhile (1)\n;\n}\nlcd.init();\nlcd.backlight();\n}\nvoid loop() {\nlcd.print(\"Pressure= \");\nlcd.setCursor(9, 0);\nlcd.print(bmp.readPressure());\ndelay(2000); // Update every second\n}"
     },
     {
      "t": "p",
@@ -951,88 +551,18 @@
      "text": "LCD AND rain drop sensor"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#define RAIN_SENSOR_PIN 2"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n#define RAIN_SENSOR_PIN 2"
     },
     {
      "t": "p",
      "html": "/ Initialize the LCD with I2C address 0x27 and size 16x2"
     },
     {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.init();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "int sensorState = digitalRead(RAIN_SENSOR_PIN); // Read the sensor state"
-    },
-    {
-     "t": "p",
-     "html": "int sensorValue = analogRead(RAIN_SENSOR_PIN);"
-    },
-    {
-     "t": "p",
-     "html": "if (sensorValue &lt; THRESHOLD) {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"It's Raining\");"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(0, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"No Rain\");"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(3000); // Update every second"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "LiquidCrystal_I2C lcd(0x27, 16, 2);\nvoid setup() {\nlcd.init();\nlcd.backlight();\n}\nvoid loop() {\nint sensorState = digitalRead(RAIN_SENSOR_PIN); // Read the sensor state\nint sensorValue = analogRead(RAIN_SENSOR_PIN);\nif (sensorValue < THRESHOLD) {\nlcd.setCursor(0, 0);\nlcd.print(\"It's Raining\");\n} else {\nlcd.setCursor(0, 0);\nlcd.print(\"No Rain\");\n}\ndelay(3000); // Update every second\n}"
     },
     {
      "t": "p",
@@ -1043,8 +573,13 @@
      "html": "https://lastminuteengineers.com/rain-sensor-arduino-tutorial/"
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "I started by including the necessary libraries, Wire.h and LiquidCrystal_I2C.h, to interface with the I2C-based LCD. I then defined RAIN_SENSOR_PIN as pin 2, where my rain sensor is connected. Next, I initialized the LCD with the I2C address 0x27 and specified its size as 16x2. In the setup() function, I initialized the LCD and turned on its backlight. In the loop(), I read the sensor state using digitalRead(RAIN_SENSOR_PIN) and then attempted to read an analog value from the same pin using analogRead(RAIN_SENSOR_PIN). Based on the sensor value, I compared it with a threshold (though I forgot to define THRESHOLD). If the value is below the threshold, the LCD displays \"It's Raining\";"
+    },
+    {
      "t": "p",
-     "html": "I started by including the necessary libraries, Wire.h and LiquidCrystal_I2C.h, to interface with the I2C-based LCD. I then defined RAIN_SENSOR_PIN as pin 2, where my rain sensor is connected. Next, I initialized the LCD with the I2C address 0x27 and specified its size as 16x2. In the setup() function, I initialized the LCD and turned on its backlight. In the loop(), I read the sensor state using digitalRead(RAIN_SENSOR_PIN) and then attempted to read an analog value from the same pin using analogRead(RAIN_SENSOR_PIN). Based on the sensor value, I compared it with a threshold (though I forgot to define THRESHOLD). If the value is below the threshold, the LCD displays \"It's Raining\"; otherwise, it shows \"No Rain.\" Finally, I included a delay(3000) to update the display every three seconds. However, I need to fix a few issues: defining THRESHOLD, ensuring I use the correct pin type (digital or analog), and setting up pinMode() in setup()."
+     "html": "otherwise, it shows \"No Rain.\" Finally, I included a delay(3000) to update the display every three seconds. However, I need to fix a few issues: defining THRESHOLD, ensuring I use the correct pin type (digital or analog), and setting up pinMode() in setup()."
     },
     {
      "t": "p",
@@ -1059,292 +594,13 @@
      "text": "LEDS CODE"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_BMP085.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;DHT.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "// Sensor Setup"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_BMP085 bmp;"
-    },
-    {
-     "t": "p",
-     "html": "#define DHTPIN 7"
-    },
-    {
-     "t": "p",
-     "html": "#define DHTTYPE DHT11"
-    },
-    {
-     "t": "p",
-     "html": "DHT dht(DHTPIN, DHTTYPE);"
-    },
-    {
-     "t": "p",
-     "html": "// LED Pins"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_PRESSURE_RED 8"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_PRESSURE_GREEN 9"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_HUMIDITY_GREEN 10"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_HUMIDITY_RED 11"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_TEMP_GREEN 12"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_TEMP_RED 13"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_RAIN_GREEN 4"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_RAIN_RED 3"
-    },
-    {
-     "t": "p",
-     "html": "// Rain Sensor Pin"
-    },
-    {
-     "t": "p",
-     "html": "#define RAIN_SENSOR A0"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_PRESSURE_RED, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_PRESSURE_GREEN, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_HUMIDITY_GREEN, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_HUMIDITY_RED, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_TEMP_GREEN, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_TEMP_RED, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_RAIN_GREEN, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LED_RAIN_RED, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "dht.begin();"
-    },
-    {
-     "t": "p",
-     "html": "if (!bmp.begin()) {"
-    },
-    {
-     "t": "p",
-     "html": "while (1); // If BMP180 fails, halt the program"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "float pressure = bmp.readPressure() / 100.0; // Convert Pa to hPa"
-    },
-    {
-     "t": "p",
-     "html": "float humidity = dht.readHumidity();"
-    },
-    {
-     "t": "p",
-     "html": "float temperature = dht.readTemperature();"
-    },
-    {
-     "t": "p",
-     "html": "int rainValue = analogRead(RAIN_SENSOR);"
-    },
-    {
-     "t": "p",
-     "html": "// Air Pressure Condition"
-    },
-    {
-     "t": "p",
-     "html": "if (pressure &gt; 1030) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_PRESSURE_RED, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_PRESSURE_GREEN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_PRESSURE_RED, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_PRESSURE_GREEN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// Humidity Condition"
-    },
-    {
-     "t": "p",
-     "html": "if (humidity &lt; 50) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_HUMIDITY_GREEN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_HUMIDITY_RED, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_HUMIDITY_GREEN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_HUMIDITY_RED, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// Temperature Condition"
-    },
-    {
-     "t": "p",
-     "html": "if (temperature &lt; 37) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_TEMP_GREEN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_TEMP_RED, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_TEMP_GREEN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_TEMP_RED, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "// Rain Prediction"
-    },
-    {
-     "t": "p",
-     "html": "if (rainValue &lt;500) { // Adjust threshold based on calibration"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_RAIN_GREEN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_RAIN_RED,HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_RAIN_GREEN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LED_RAIN_RED, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(1000); // Update every second"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <Adafruit_BMP085.h>\n#include <DHT.h>\n// Sensor Setup\nAdafruit_BMP085 bmp;\n#define DHTPIN 7\n#define DHTTYPE DHT11\nDHT dht(DHTPIN, DHTTYPE);\n// LED Pins\n#define LED_PRESSURE_RED 8\n#define LED_PRESSURE_GREEN 9\n#define LED_HUMIDITY_GREEN 10\n#define LED_HUMIDITY_RED 11\n#define LED_TEMP_GREEN 12\n#define LED_TEMP_RED 13\n#define LED_RAIN_GREEN 4\n#define LED_RAIN_RED 3\n// Rain Sensor Pin\n#define RAIN_SENSOR A0\nvoid setup() {\npinMode(LED_PRESSURE_RED, OUTPUT);\npinMode(LED_PRESSURE_GREEN, OUTPUT);\npinMode(LED_HUMIDITY_GREEN, OUTPUT);\npinMode(LED_HUMIDITY_RED, OUTPUT);\npinMode(LED_TEMP_GREEN, OUTPUT);\npinMode(LED_TEMP_RED, OUTPUT);\npinMode(LED_RAIN_GREEN, OUTPUT);\npinMode(LED_RAIN_RED, OUTPUT);\ndht.begin();\nif (!bmp.begin()) {\nwhile (1); // If BMP180 fails, halt the program\n}\nvoid loop() {\nfloat pressure = bmp.readPressure() / 100.0; // Convert Pa to hPa\nfloat humidity = dht.readHumidity();\nfloat temperature = dht.readTemperature();\nint rainValue = analogRead(RAIN_SENSOR);\n// Air Pressure Condition\nif (pressure > 1030) {\ndigitalWrite(LED_PRESSURE_RED, HIGH);\ndigitalWrite(LED_PRESSURE_GREEN, LOW);\n} else {\ndigitalWrite(LED_PRESSURE_RED, LOW);\ndigitalWrite(LED_PRESSURE_GREEN, HIGH);\n}\n// Humidity Condition\nif (humidity < 50) {\ndigitalWrite(LED_HUMIDITY_GREEN, HIGH);\ndigitalWrite(LED_HUMIDITY_RED, LOW);\n} else {\ndigitalWrite(LED_HUMIDITY_GREEN, LOW);\ndigitalWrite(LED_HUMIDITY_RED, HIGH);\n}\n// Temperature Condition\nif (temperature < 37) {\ndigitalWrite(LED_TEMP_GREEN, HIGH);\ndigitalWrite(LED_TEMP_RED, LOW);\n} else {\ndigitalWrite(LED_TEMP_GREEN, LOW);\ndigitalWrite(LED_TEMP_RED, HIGH);\n}\n// Rain Prediction\nif (rainValue <500) { // Adjust threshold based on calibration\ndigitalWrite(LED_RAIN_GREEN, LOW);\ndigitalWrite(LED_RAIN_RED,HIGH);\n} else {\ndigitalWrite(LED_RAIN_GREEN, HIGH);\ndigitalWrite(LED_RAIN_RED, LOW);\n}\ndelay(1000); // Update every second\n}\nFirst, I included the necessary libraries to interface with the BMP180 pressure sensor and the DHT11 temperature and humidity sensor. Then, I defined the sensor pins and assigned digital pins for the LEDs, ensuring each environmental factor (pressure, humidity, temperature, and rain) had both a green (normal) and red (warning) LED. In the setup(), I initialized the sensors and set the LED pins as outputs, making sure the BMP180 was functioning correctly before proceeding. In the loop(), I read pressure, humidity, temperature, and rain sensor values, then applied conditions to determine which LEDs should turn on. If the pressure was too high, the red LED activated; if humidity was below 50%, the green LED stayed on;"
     },
     {
      "t": "p",
-     "html": "First, I included the necessary libraries to interface with the BMP180 pressure sensor and the DHT11 temperature and humidity sensor. Then, I defined the sensor pins and assigned digital pins for the LEDs, ensuring each environmental factor (pressure, humidity, temperature, and rain) had both a green (normal) and red (warning) LED. In the setup(), I initialized the sensors and set the LED pins as outputs, making sure the BMP180 was functioning correctly before proceeding. In the loop(), I read pressure, humidity, temperature, and rain sensor values, then applied conditions to determine which LEDs should turn on. If the pressure was too high, the red LED activated; if humidity was below 50%, the green LED stayed on; if the temperature was below 37°C, it was considered safe, and for rain detection, values below 500 triggered a red LED warning. Finally, I added a delay of one second to refresh the readings continuously, ensuring real-time monitoring of environmental conditions."
+     "html": "if the temperature was below 37°C, it was considered safe, and for rain detection, values below 500 triggered a red LED warning. Finally, I added a delay of one second to refresh the readings continuously, ensuring real-time monitoring of environmental conditions."
     },
     {
      "t": "p",
@@ -1441,92 +697,9 @@
      "html": "I had a challenge the air pressure sensor was not abele to display the value on the LCD screen as both are working on SDL and SDA I though that was the problem and after many trayels with wiring but its still not working by the help of my instructors Hala ❤️ its become abele to display the result on the screen the problem was in my code logic and here is the right code"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "// Initialize the LCD with I2C address 0x27 and size 16x2"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27, 16, 2);"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_BMP085.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_BMP085 bmp;"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "if (!bmp.begin()) {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Could not find a valid BMP180 sensor, check wiring!\");"
-    },
-    {
-     "t": "p",
-     "html": "while (1)"
-    },
-    {
-     "t": "p",
-     "html": ";"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "lcd.init();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Pressure= \");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(9, 0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(bmp.readPressure());"
-    },
-    {
-     "t": "p",
-     "html": "delay(2000); // Update every second"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\n// Initialize the LCD with I2C address 0x27 and size 16x2\nLiquidCrystal_I2C lcd(0x27, 16, 2);\n#include <Adafruit_BMP085.h>\nAdafruit_BMP085 bmp;\nvoid setup() {\nSerial.begin(9600);\nif (!bmp.begin()) {\nSerial.println(\"Could not find a valid BMP180 sensor, check wiring!\");\nwhile (1)\n;\n}\nlcd.init();\nlcd.backlight();\n}\nvoid loop() {\nlcd.print(\"Pressure= \");\nlcd.setCursor(9, 0);\nlcd.print(bmp.readPressure());\ndelay(2000); // Update every second\n}"
     },
     {
      "t": "img",

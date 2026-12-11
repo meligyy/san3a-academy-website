@@ -375,268 +375,98 @@
      "html": "coding"
     },
     {
-     "t": "p",
-     "html": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "const int EN1Pin = 9; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "const int IN1Pin = 5; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "const int IN2Pin = 6; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "int sensorValue = 0; // value read from the pot"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(analogInPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "// initialize serial communications at 9600 bps:"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(EN1Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(IN1Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(IN2Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// read the analog in value:"
-    },
-    {
-     "t": "p",
-     "html": "sensorValue = analogRead(analogInPin);"
-    },
-    {
-     "t": "p",
-     "html": "// map it to the range of the analog out:"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(sensorValue);"
-    },
-    {
-     "t": "p",
-     "html": "if (sensorValue&lt;100) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN1Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN2Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN1Pin, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN2Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "analogWrite(EN1Pin,sensorValue);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(300);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to\nconst int EN1Pin = 9; // Analog input pin that the potentiometer is attached to\nconst int IN1Pin = 5; // Analog input pin that the potentiometer is attached to\nconst int IN2Pin = 6; // Analog input pin that the potentiometer is attached to\nint sensorValue = 0; // value read from the pot\nvoid setup() {\npinMode(analogInPin, INPUT);\n// initialize serial communications at 9600 bps:\npinMode(EN1Pin, OUTPUT);\npinMode(IN1Pin, OUTPUT);\npinMode(IN2Pin, OUTPUT);\nSerial.begin(9600);\n}\nvoid loop() {\n// read the analog in value:\nsensorValue = analogRead(analogInPin);\n// map it to the range of the analog out:\nSerial.println(sensorValue);\nif (sensorValue<100) {\ndigitalWrite(IN1Pin, LOW);\ndigitalWrite(IN2Pin, LOW);\n}\nelse {\ndigitalWrite(IN1Pin, HIGH);\ndigitalWrite(IN2Pin, LOW);\nanalogWrite(EN1Pin,sensorValue);\n}\ndelay(300);\n}"
     },
     {
      "t": "p",
      "html": "Explanation of the code lines."
     },
     {
-     "t": "p",
-     "html": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int analogInPin = A0; // Analog input pin that the potentiometer is attached to"
     },
     {
      "t": "li",
      "html": "This line defines a constant integer analogInPin and assigns it the value A0, which is the analog input pin number to which the potentiometer is connected."
     },
     {
-     "t": "p",
-     "html": "const int EN1Pin = 9; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "const int IN1Pin = 5; // Analog input pin that the potentiometer is attached to"
-    },
-    {
-     "t": "p",
-     "html": "const int IN2Pin = 6; // Analog input pin that the potentiometer is attached to"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int EN1Pin = 9; // Analog input pin that the potentiometer is attached to\nconst int IN1Pin = 5; // Analog input pin that the potentiometer is attached to\nconst int IN2Pin = 6; // Analog input pin that the potentiometer is attached to"
     },
     {
      "t": "li",
      "html": "These lines define constants for three pins: EN1Pin, IN1Pin, and IN2Pin. These pins are used to control the motor. EN1Pin is often used to control the motor speed, while IN1Pin and IN2Pin control the direction of the motor."
     },
     {
-     "t": "p",
-     "html": "int sensorValue = 0; // value read from the pot"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int sensorValue = 0; // value read from the pot"
     },
     {
      "t": "li",
      "html": "This line declares an integer variable sensorValue and initializes it to 0. This variable will be used to store the value read from the potentiometer."
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(analogInPin, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "// initialize serial communications at 9600 bps:"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(EN1Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(IN1Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(IN2Pin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\npinMode(analogInPin, INPUT);\n// initialize serial communications at 9600 bps:\npinMode(EN1Pin, OUTPUT);\npinMode(IN1Pin, OUTPUT);\npinMode(IN2Pin, OUTPUT);\nSerial.begin(9600);"
     },
     {
      "t": "li",
      "html": "The setup() function is a standard Arduino function that is executed once when the program starts."
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(analogInPin, INPUT);"
+    },
+    {
      "t": "li",
-     "html": "pinMode(analogInPin, INPUT); sets analogInPin as an input pin, indicating that it will be used to read analog values (potentiometer values)."
+     "html": "sets analogInPin as an input pin, indicating that it will be used to read analog values (potentiometer values)."
     },
     {
      "t": "li",
      "html": "The following lines set EN1Pin, IN1Pin, and IN2Pin as output pins, indicating that they will be used to send control signals to the motor driver."
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);"
+    },
+    {
      "t": "li",
-     "html": "Serial.begin(9600); initializes serial communication with a baud rate of 9600, which is often used for debugging and sending data to a computer."
+     "html": "initializes serial communication with a baud rate of 9600, which is often used for debugging and sending data to a computer."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "// read the analog in value:"
-    },
-    {
-     "t": "p",
-     "html": "sensorValue = analogRead(analogInPin);"
-    },
-    {
-     "t": "p",
-     "html": "// map it to the range of the analog out:"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(sensorValue);"
-    },
-    {
-     "t": "p",
-     "html": "if (sensorValue &lt; 100) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN1Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN2Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN1Pin, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(IN2Pin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "analogWrite(EN1Pin, sensorValue);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(300);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n// read the analog in value:\nsensorValue = analogRead(analogInPin);\n// map it to the range of the analog out:\nSerial.println(sensorValue);\nif (sensorValue < 100) {\ndigitalWrite(IN1Pin, LOW);\ndigitalWrite(IN2Pin, LOW);\n} else {\ndigitalWrite(IN1Pin, HIGH);\ndigitalWrite(IN2Pin, LOW);\nanalogWrite(EN1Pin, sensorValue);\n}\ndelay(300);"
     },
     {
      "t": "li",
      "html": "The loop() function is another standard Arduino function that runs repeatedly after the setup() function."
     },
     {
-     "t": "li",
-     "html": "sensorValue = analogRead(analogInPin); reads the analog value from the potentiometer connected to analogInPin and stores it in the sensorValue variable."
+     "t": "code",
+     "lang": "arduino",
+     "text": "sensorValue = analogRead(analogInPin);"
     },
     {
      "t": "li",
-     "html": "Serial.println(sensorValue); sends the sensor value to the serial monitor for debugging purposes. It will display the analog value on your computer screen."
+     "html": "reads the analog value from the potentiometer connected to analogInPin and stores it in the sensorValue variable."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.println(sensorValue);"
+    },
+    {
+     "t": "li",
+     "html": "sends the sensor value to the serial monitor for debugging purposes. It will display the analog value on your computer screen."
     },
     {
      "t": "li",
@@ -647,8 +477,13 @@
      "html": "If sensorValue is 100 or greater, it sets IN1Pin to HIGH (usually for forward motion) and IN2Pin to LOW (usually for backward motion). It also uses analogWrite(EN1Pin, sensorValue); to control the motor speed based on the potentiometer reading."
     },
     {
+     "t": "code",
+     "lang": "arduino",
+     "text": "delay(300);"
+    },
+    {
      "t": "li",
-     "html": "delay(300); introduces a delay of 300 milliseconds (0.3 seconds) before the loop repeats. This slows down the loop to make it easier to observe changes in the motor's behavior."
+     "html": "introduces a delay of 300 milliseconds (0.3 seconds) before the loop repeats. This slows down the loop to make it easier to observe changes in the motor's behavior."
     }
    ]
   },

@@ -881,17 +881,17 @@
     },
     {
      "t": "li",
-     "html": "showColor(r, g, b) → Displays a solid color on both strips.",
+     "html": "<code>showColor(r, g, b)</code> → Displays a solid color on both strips.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "rainbowStep() → Generates a smooth rainbow animation.",
+     "html": "<code>rainbowStep()</code> → Generates a smooth rainbow animation.",
      "lvl": 1
     },
     {
      "t": "li",
-     "html": "runLightening() → Cycles through multiple solid colors and rainbow animations until the Home button is pressed.",
+     "html": "<code>runLightening()</code> → Cycles through multiple solid colors and rainbow animations until the Home button is pressed.",
      "lvl": 1
     },
     {
@@ -967,36 +967,9 @@
      "text": "2. What the ASCII filter does"
     },
     {
-     "t": "p",
-     "html": "String filterToASCII(const char *s) {"
-    },
-    {
-     "t": "p",
-     "html": "String out = \"\";"
-    },
-    {
-     "t": "p",
-     "html": "while (*s) {"
-    },
-    {
-     "t": "p",
-     "html": "uint8_t b = (uint8_t)*s++;"
-    },
-    {
-     "t": "p",
-     "html": "if (b &gt;= 32 &amp;&amp; b &lt; 127) out += (char)b;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "return out;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "String filterToASCII(const char *s) {\nString out = \"\";\nwhile (*s) {\nuint8_t b = (uint8_t)*s++;\nif (b >= 32 && b < 127) out += (char)b;\n}\nreturn out;\n}"
     },
     {
      "t": "li",
@@ -1027,24 +1000,9 @@
      "html": "What I Learned About Arduino Memory and Quotes Storage"
     },
     {
-     "t": "p",
-     "html": "String quotes[] = {"
-    },
-    {
-     "t": "p",
-     "html": "\"Keep moving!\","
-    },
-    {
-     "t": "p",
-     "html": "\"Believe in yourself\","
-    },
-    {
-     "t": "p",
-     "html": "..."
-    },
-    {
-     "t": "p",
-     "html": "};"
+     "t": "code",
+     "lang": "arduino",
+     "text": "String quotes[] = {\n\"Keep moving!\",\n\"Believe in yourself\",\n...\n};"
     },
     {
      "t": "li",
@@ -1073,8 +1031,9 @@
      "html": "2. Using const char[] in PROGMEM"
     },
     {
-     "t": "p",
-     "html": "const char quote_0[] PROGMEM = \"Keep moving!\";"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const char quote_0[] PROGMEM = \"Keep moving!\";"
     },
     {
      "t": "li",
@@ -1114,7 +1073,7 @@
     },
     {
      "t": "li",
-     "html": "const char[] PROGMEM → very memory efficient, avoids crashes, trickier to use (need strcpy_P() to read from Flash)."
+     "html": "<code>const char[] PROGMEM</code> → very memory efficient, avoids crashes, trickier to use (need strcpy_P() to read from Flash)."
     },
     {
      "t": "h",
@@ -1153,40 +1112,9 @@
      "text": "What I learned:"
     },
     {
-     "t": "p",
-     "html": "void rainbowStep(long firstPixelHue) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; strip1.numPixels(); i++) {"
-    },
-    {
-     "t": "p",
-     "html": "int pixelHue = firstPixelHue + (i * 65536L / strip1.numPixels());"
-    },
-    {
-     "t": "p",
-     "html": "strip1.setPixelColor(i, strip1.gamma32(strip1.ColorHSV(pixelHue)));"
-    },
-    {
-     "t": "p",
-     "html": "strip2.setPixelColor(i, strip2.gamma32(strip2.ColorHSV(pixelHue)));"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "strip1.show();"
-    },
-    {
-     "t": "p",
-     "html": "strip2.show();"
-    },
-    {
-     "t": "h",
-     "text": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void rainbowStep(long firstPixelHue) {\nfor (int i = 0; i < strip1.numPixels(); i++) {\nint pixelHue = firstPixelHue + (i * 65536L / strip1.numPixels());\nstrip1.setPixelColor(i, strip1.gamma32(strip1.ColorHSV(pixelHue)));\nstrip2.setPixelColor(i, strip2.gamma32(strip2.ColorHSV(pixelHue)));\n}\nstrip1.show();\nstrip2.show();\n}"
     },
     {
      "t": "p",
@@ -1240,12 +1168,9 @@
      "text": "3. The for-loop"
     },
     {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; strip1.numPixels(); i++) {"
-    },
-    {
-     "t": "p",
-     "html": "int pixelHue = firstPixelHue + (i * 65536L / strip1.numPixels());"
+     "t": "code",
+     "lang": "arduino",
+     "text": "for (int i = 0; i < strip1.numPixels(); i++) {\nint pixelHue = firstPixelHue + (i * 65536L / strip1.numPixels());"
     },
     {
      "t": "li",
@@ -1269,16 +1194,17 @@
      "text": "4. Color Conversion"
     },
     {
-     "t": "p",
-     "html": "strip1.setPixelColor(i, strip1.gamma32(strip1.ColorHSV(pixelHue)));"
+     "t": "code",
+     "lang": "arduino",
+     "text": "strip1.setPixelColor(i, strip1.gamma32(strip1.ColorHSV(pixelHue)));"
     },
     {
      "t": "li",
-     "html": "ColorHSV(pixelHue) → converts hue (plus fixed saturation &amp; brightness = 100%) into an RGB color."
+     "html": "<code>ColorHSV(pixelHue)</code> → converts hue (plus fixed saturation &amp; brightness = 100%) into an RGB color."
     },
     {
      "t": "li",
-     "html": "gamma32() → adjusts brightness to match human eye perception (gamma correction)."
+     "html": "<code>gamma32()</code> → adjusts brightness to match human eye perception (gamma correction)."
     },
     {
      "t": "li",
@@ -1294,12 +1220,9 @@
      "text": "5. Show the Pixels"
     },
     {
-     "t": "p",
-     "html": "strip1.show();"
-    },
-    {
-     "t": "p",
-     "html": "strip2.show();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "strip1.show();\nstrip2.show();"
     },
     {
      "t": "li",
@@ -1726,200 +1649,9 @@
      "text": "Solution:"
     },
     {
-     "t": "p",
-     "html": "#pragma once"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Arduino.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "// Store quotes in PROGMEM (Flash memory)"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_0[] PROGMEM = \"Keep moving!\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_1[] PROGMEM = \"Believe in yourself\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_2[] PROGMEM = \"Dream big.\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_3[] PROGMEM = \"Stay positive!\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_4[] PROGMEM = \"Never give up.\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_5[] PROGMEM = \"Enjoy your day\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_6[] PROGMEM = \"Be kind to yourself\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_7[] PROGMEM = \"Smile at a stranger\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_8[] PROGMEM = \"Focus on progress\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_9[] PROGMEM = \"You are What You Think About\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_10[] PROGMEM = \"U won't find the same person twice, not even in the same person\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_11[] PROGMEM = \"Believe in Your Gut Feeling\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_12[] PROGMEM = \"If it doesn't make me Happy, make me Money, make me Better: Sorry\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_13[] PROGMEM = \"Chasing people is pointless. Focus on yourself, and the right ones will stay\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_14[] PROGMEM = \"Overthinking solves nothing. Take action, adjust, and move forward\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_15[] PROGMEM = \"Your habits shape your future more than your goals do\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_16[] PROGMEM = \"Nothing changes if nothing changes\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_17[] PROGMEM = \"Rest is productive. Burnout slows you down more than breaks\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_18[] PROGMEM = \"Don't fight your being, you'll lose\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_19[] PROGMEM = \"The ones you say they don't do the most are the ones who surprise you the most\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_20[] PROGMEM = \"You can't get out of pain until you go through it\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_21[] PROGMEM = \"If you fall, I will lift you up again. If I can't, I will lie down beside you\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_22[] PROGMEM = \"What burns a person is not fire, but his negligence\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_23[] PROGMEM = \"I'm crazily thinking about how much we died to live\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_24[] PROGMEM = \"Confidence comes from competence; get good at something\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_25[] PROGMEM = \"The better you become, the less you doubt yourself\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_26[] PROGMEM = \"I was the friend I always wanted for myself\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_27[] PROGMEM = \"Pursue yourself. Pursue becoming the healthiest, happiest, most healed, most present, most confident version of yourself\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_28[] PROGMEM = \"Life owes you nothing\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_29[] PROGMEM = \"Overthinking is fear in disguise\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_30[] PROGMEM = \"Nobody cares about your excuses\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_31[] PROGMEM = \"You can't fake self-belief.\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_32[] PROGMEM = \"Most friendships are temporary\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_33[] PROGMEM = \"Nobody is too busy, they just have different priorities\";"
-    },
-    {
-     "t": "p",
-     "html": "const char quote_34[] PROGMEM = \"While you think you have found all the answers, the questions change.\";"
-    },
-    {
-     "t": "p",
-     "html": "// Array of pointers to quotes in PROGMEM"
-    },
-    {
-     "t": "p",
-     "html": "const char* const quotes[] PROGMEM = {"
-    },
-    {
-     "t": "p",
-     "html": "quote_0, quote_1, quote_2, quote_3, quote_4,"
-    },
-    {
-     "t": "p",
-     "html": "quote_5, quote_6, quote_7, quote_8, quote_9,"
-    },
-    {
-     "t": "p",
-     "html": "quote_10, quote_11, quote_12, quote_13, quote_14,"
-    },
-    {
-     "t": "p",
-     "html": "quote_15, quote_16, quote_17, quote_18, quote_19,"
-    },
-    {
-     "t": "p",
-     "html": "quote_20, quote_21, quote_22, quote_23, quote_24,"
-    },
-    {
-     "t": "p",
-     "html": "quote_25, quote_26, quote_27, quote_28, quote_29,"
-    },
-    {
-     "t": "p",
-     "html": "quote_30, quote_31, quote_32, quote_33, quote_34"
-    },
-    {
-     "t": "p",
-     "html": "};"
-    },
-    {
-     "t": "p",
-     "html": "const int numQuotes = sizeof(quotes) / sizeof(quotes[0]);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#pragma once\n#include <Arduino.h>\n// Store quotes in PROGMEM (Flash memory)\nconst char quote_0[] PROGMEM = \"Keep moving!\";\nconst char quote_1[] PROGMEM = \"Believe in yourself\";\nconst char quote_2[] PROGMEM = \"Dream big.\";\nconst char quote_3[] PROGMEM = \"Stay positive!\";\nconst char quote_4[] PROGMEM = \"Never give up.\";\nconst char quote_5[] PROGMEM = \"Enjoy your day\";\nconst char quote_6[] PROGMEM = \"Be kind to yourself\";\nconst char quote_7[] PROGMEM = \"Smile at a stranger\";\nconst char quote_8[] PROGMEM = \"Focus on progress\";\nconst char quote_9[] PROGMEM = \"You are What You Think About\";\nconst char quote_10[] PROGMEM = \"U won't find the same person twice, not even in the same person\";\nconst char quote_11[] PROGMEM = \"Believe in Your Gut Feeling\";\nconst char quote_12[] PROGMEM = \"If it doesn't make me Happy, make me Money, make me Better: Sorry\";\nconst char quote_13[] PROGMEM = \"Chasing people is pointless. Focus on yourself, and the right ones will stay\";\nconst char quote_14[] PROGMEM = \"Overthinking solves nothing. Take action, adjust, and move forward\";\nconst char quote_15[] PROGMEM = \"Your habits shape your future more than your goals do\";\nconst char quote_16[] PROGMEM = \"Nothing changes if nothing changes\";\nconst char quote_17[] PROGMEM = \"Rest is productive. Burnout slows you down more than breaks\";\nconst char quote_18[] PROGMEM = \"Don't fight your being, you'll lose\";\nconst char quote_19[] PROGMEM = \"The ones you say they don't do the most are the ones who surprise you the most\";\nconst char quote_20[] PROGMEM = \"You can't get out of pain until you go through it\";\nconst char quote_21[] PROGMEM = \"If you fall, I will lift you up again. If I can't, I will lie down beside you\";\nconst char quote_22[] PROGMEM = \"What burns a person is not fire, but his negligence\";\nconst char quote_23[] PROGMEM = \"I'm crazily thinking about how much we died to live\";\nconst char quote_24[] PROGMEM = \"Confidence comes from competence; get good at something\";\nconst char quote_25[] PROGMEM = \"The better you become, the less you doubt yourself\";\nconst char quote_26[] PROGMEM = \"I was the friend I always wanted for myself\";\nconst char quote_27[] PROGMEM = \"Pursue yourself. Pursue becoming the healthiest, happiest, most healed, most present, most confident version of yourself\";\nconst char quote_28[] PROGMEM = \"Life owes you nothing\";\nconst char quote_29[] PROGMEM = \"Overthinking is fear in disguise\";\nconst char quote_30[] PROGMEM = \"Nobody cares about your excuses\";\nconst char quote_31[] PROGMEM = \"You can't fake self-belief.\";\nconst char quote_32[] PROGMEM = \"Most friendships are temporary\";\nconst char quote_33[] PROGMEM = \"Nobody is too busy, they just have different priorities\";\nconst char quote_34[] PROGMEM = \"While you think you have found all the answers, the questions change.\";\n// Array of pointers to quotes in PROGMEM\nconst char* const quotes[] PROGMEM = {\nquote_0, quote_1, quote_2, quote_3, quote_4,\nquote_5, quote_6, quote_7, quote_8, quote_9,\nquote_10, quote_11, quote_12, quote_13, quote_14,\nquote_15, quote_16, quote_17, quote_18, quote_19,\nquote_20, quote_21, quote_22, quote_23, quote_24,\nquote_25, quote_26, quote_27, quote_28, quote_29,\nquote_30, quote_31, quote_32, quote_33, quote_34\n};\nconst int numQuotes = sizeof(quotes) / sizeof(quotes[0]);"
     }
    ]
   },

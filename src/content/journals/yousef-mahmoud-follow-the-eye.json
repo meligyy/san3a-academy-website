@@ -461,60 +461,104 @@
      "html": "2. Servo Control Functions (Eye Movement)"
     },
     {
-     "t": "li",
-     "html": "safeAngle() and angleToPulse() keep servo angles within limits and map them to PCA9685 pulse widths."
+     "t": "p",
+     "html": "safeAngle()"
     },
     {
      "t": "li",
-     "html": "setServo() sends the pulse to the correct channel."
+     "html": "and angleToPulse() keep servo angles within limits and map them to PCA9685 pulse widths."
+    },
+    {
+     "t": "p",
+     "html": "setServo()"
+    },
+    {
+     "t": "li",
+     "html": "sends the pulse to the correct channel."
     },
     {
      "t": "li",
      "html": "shuteye(), openeye(), and blinkEye() simulate natural eyelid movement."
     },
     {
-     "t": "li",
-     "html": "randomEyeMovement() moves the eye randomly for 1.5 seconds before starting a round."
+     "t": "p",
+     "html": "randomEyeMovement()"
     },
     {
      "t": "li",
-     "html": "lookDirection(int dir) makes the eye look in one of four fixed directions (North, East, South, West)."
+     "html": "moves the eye randomly for 1.5 seconds before starting a round."
+    },
+    {
+     "t": "p",
+     "html": "lookDirection(int dir)"
+    },
+    {
+     "t": "li",
+     "html": "makes the eye look in one of four fixed directions (North, East, South, West)."
     },
     {
      "t": "p",
      "html": "3. LED and NeoPixel Functions (Game Feedback)"
     },
     {
-     "t": "li",
-     "html": "showTargetLED(int dir) turns on one of the four direction LEDs to match the eye’s gaze."
+     "t": "p",
+     "html": "showTargetLED(int dir)"
     },
     {
      "t": "li",
-     "html": "clearTargetLEDs() resets all LEDs."
+     "html": "turns on one of the four direction LEDs to match the eye’s gaze."
+    },
+    {
+     "t": "p",
+     "html": "clearTargetLEDs()"
     },
     {
      "t": "li",
-     "html": "showPixels(color) fills the NeoPixel sticks with a chosen color."
+     "html": "resets all LEDs."
+    },
+    {
+     "t": "p",
+     "html": "showPixels(color)"
     },
     {
      "t": "li",
-     "html": "pixelFlash(color, times) flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
+     "html": "fills the NeoPixel sticks with a chosen color."
+    },
+    {
+     "t": "p",
+     "html": "pixelFlash(color, times)"
+    },
+    {
+     "t": "li",
+     "html": "flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
     },
     {
      "t": "h",
      "text": "4. Game Logic"
     },
     {
-     "t": "li",
-     "html": "startRound() begins a new round: the eye moves randomly, then settles in one of the four directions, the corresponding LED lights up, and a timer starts."
+     "t": "p",
+     "html": "startRound()"
     },
     {
      "t": "li",
-     "html": "checkJoystickDir(int dir) checks if the joystick is pushed toward the correct direction."
+     "html": "begins a new round: the eye moves randomly, then settles in one of the four directions, the corresponding LED lights up, and a timer starts."
+    },
+    {
+     "t": "p",
+     "html": "checkJoystickDir(int dir)"
     },
     {
      "t": "li",
-     "html": "playGameMode(int mode) manages the reaction time and scoring based on the selected difficulty. If the player reacts correctly and quickly, their score increases. If they are wrong or too slow, the score resets and a “Game Over” or “Wrong” message is shown."
+     "html": "checks if the joystick is pushed toward the correct direction."
+    },
+    {
+     "t": "p",
+     "html": "playGameMode(int mode)"
+    },
+    {
+     "t": "li",
+     "html": "manages the reaction time and scoring based on the selected difficulty. If the player reacts correctly and quickly, their score increases. If they are wrong or too slow, the score resets and a “Game Over” or “Wrong” message is shown."
     },
     {
      "t": "p",

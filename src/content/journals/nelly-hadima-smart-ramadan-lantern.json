@@ -421,20 +421,9 @@
      "html": "Also the library was for one LED strip ,I added 3 other codes for the 3 other LEDs by the pens for each LED ,and gave the \"pixels\" numbers"
     },
     {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels1(NUMPIXELS1, PIN1, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels2(NUMPIXELS2, PIN2, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels3(NUMPIXELS3, PIN3, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels4(NUMPIXELS4, PIN4, NEO_GRB + NEO_KHZ800);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Adafruit_NeoPixel pixels1(NUMPIXELS1, PIN1, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels2(NUMPIXELS2, PIN2, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels3(NUMPIXELS3, PIN3, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels4(NUMPIXELS4, PIN4, NEO_GRB + NEO_KHZ800);"
     },
     {
      "t": "li",
@@ -445,20 +434,9 @@
      "html": "I defined the 4 LEDs in pins 3,4,5and 6 with pin1 , pin2 , pin3 and pin4."
     },
     {
-     "t": "p",
-     "html": "#define PIN1 6"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN2 5"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN3 4"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN4 3"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define PIN1 6\n#define PIN2 5\n#define PIN3 4\n#define PIN4 3"
     },
     {
      "t": "li",
@@ -466,499 +444,52 @@
     },
     {
      "t": "p",
-     "html": "#define ldr 7"
+     "html": "<code>#define ldr 7</code>"
     },
     {
      "t": "li",
      "html": "I defined the number of pixels in each LED which is 8."
     },
     {
-     "t": "p",
-     "html": "#define NUMPIXELS4 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS1 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS2 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS3 8"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define NUMPIXELS4 8\n#define NUMPIXELS1 8\n#define NUMPIXELS2 8\n#define NUMPIXELS3 8"
     },
     {
      "t": "li",
      "html": "Then wrote the code :if the LDR = low light pixels1, pixels2, pixels3,and pixels 4 begins."
     },
     {
-     "t": "p",
-     "html": "#if defined(__AVR_ATtiny85__) &amp;&amp; (F_CPU == 16000000)"
-    },
-    {
-     "t": "p",
-     "html": "clock_prescale_set(clock_div_1);"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(ldr, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.begin();"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#if defined(__AVR_ATtiny85__) && (F_CPU == 16000000)\nclock_prescale_set(clock_div_1);\n#endif\npinMode(ldr, INPUT);\npixels1.begin();\npixels2.begin();\npixels3.begin();\npixels4.begin();\nSerial.begin(9600);"
     },
     {
      "t": "li",
      "html": "I set the pixels color to (150,150,150) for the wight color."
     },
     {
-     "t": "p",
-     "html": "pixels1.setPixelColor(i, pixels1.Color(150, 150, 150));"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels1.setPixelColor(i, pixels1.Color(150, 150, 150));"
     },
     {
      "t": "li",
      "html": "If LDR = high light the pixels will turn off ."
     },
     {
-     "t": "p",
-     "html": "else"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.setPixelColor(i, pixels4.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.setPixelColor(i, pixels3.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.setPixelColor(i, pixels2.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.setPixelColor(i, pixels1.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.show();"
-    },
-    {
-     "t": "p",
-     "html": "// NeoPixel Ring simple sketch (c) 2013 Shae Erisson"
-    },
-    {
-     "t": "p",
-     "html": "// Released under the GPLv3 license to match the rest of the"
-    },
-    {
-     "t": "p",
-     "html": "// Adafruit NeoPixel library"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#ifdef __AVR__"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;avr/power.h&gt; // Required for 16 MHz Adafruit Trinket"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
-    },
-    {
-     "t": "p",
-     "html": "int ldr_value;"
-    },
-    {
-     "t": "p",
-     "html": "// Which pin on the Arduino is connected to the NeoPixels?"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN1 6"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN2 5"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN3 4"
-    },
-    {
-     "t": "p",
-     "html": "#define PIN4 3"
-    },
-    {
-     "t": "p",
-     "html": "#define ldr 7"
-    },
-    {
-     "t": "p",
-     "html": "// On Trinket or Gemma, suggest changing this to 1"
-    },
-    {
-     "t": "p",
-     "html": "// How many NeoPixels are attached to the Arduino?"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS4 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS1 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS2 8"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS3 8 // Popular NeoPixel ring size"
-    },
-    {
-     "t": "p",
-     "html": "// When setting up the NeoPixel library, we tell it how many pixels,"
-    },
-    {
-     "t": "p",
-     "html": "// and which pin to use to send signals. Note that for older NeoPixel"
-    },
-    {
-     "t": "p",
-     "html": "// strips you might need to change the third parameter -- see the"
-    },
-    {
-     "t": "p",
-     "html": "// strandtest example for more information on possible values."
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels1(NUMPIXELS1, PIN1, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels2(NUMPIXELS2, PIN2, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels3(NUMPIXELS3, PIN3, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels4(NUMPIXELS4, PIN4, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "#define DELAYVAL 500 // Time (in milliseconds) to pause between pixels"
-    },
-    {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "// These lines are specifically to support the Adafruit Trinket 5V 16 MHz."
-    },
-    {
-     "t": "p",
-     "html": "// Any other board, you can remove this part (but no harm leaving it):"
-    },
-    {
-     "t": "p",
-     "html": "#if defined(__AVR_ATtiny85__) &amp;&amp; (F_CPU == 16000000)"
-    },
-    {
-     "t": "p",
-     "html": "clock_prescale_set(clock_div_1);"
-    },
-    {
-     "t": "p",
-     "html": "#endif"
+     "t": "code",
+     "lang": "arduino",
+     "text": "else\n{\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels4.setPixelColor(i, pixels4.Color(0, 0, 0));\npixels4.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels3.setPixelColor(i, pixels3.Color(0, 0, 0));\npixels3.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels2.setPixelColor(i, pixels2.Color(0, 0, 0));\npixels2.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels1.setPixelColor(i, pixels1.Color(0, 0, 0));\npixels1.show();\n// NeoPixel Ring simple sketch (c) 2013 Shae Erisson\n// Released under the GPLv3 license to match the rest of the\n// Adafruit NeoPixel library\n#include <Adafruit_NeoPixel.h>\n#ifdef __AVR__\n#include <avr/power.h> // Required for 16 MHz Adafruit Trinket\n#endif\nint ldr_value;\n// Which pin on the Arduino is connected to the NeoPixels?\n#define PIN1 6\n#define PIN2 5\n#define PIN3 4\n#define PIN4 3\n#define ldr 7\n// On Trinket or Gemma, suggest changing this to 1\n// How many NeoPixels are attached to the Arduino?\n#define NUMPIXELS4 8\n#define NUMPIXELS1 8\n#define NUMPIXELS2 8\n#define NUMPIXELS3 8 // Popular NeoPixel ring size\n// When setting up the NeoPixel library, we tell it how many pixels,\n// and which pin to use to send signals. Note that for older NeoPixel\n// strips you might need to change the third parameter -- see the\n// strandtest example for more information on possible values.\nAdafruit_NeoPixel pixels1(NUMPIXELS1, PIN1, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels2(NUMPIXELS2, PIN2, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels3(NUMPIXELS3, PIN3, NEO_GRB + NEO_KHZ800);\nAdafruit_NeoPixel pixels4(NUMPIXELS4, PIN4, NEO_GRB + NEO_KHZ800);\n#define DELAYVAL 500 // Time (in milliseconds)"
     },
     {
      "t": "p",
-     "html": "// END of Trinket-specific code."
+     "html": "to pause between pixels"
     },
     {
-     "t": "p",
-     "html": "pinMode(ldr, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.begin();"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.begin(); // INITIALIZE NeoPixel strip object (REQUIRED)"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(digitalRead(ldr));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.clear(); // Set all pixel colors to 'off'"
-    },
-    {
-     "t": "p",
-     "html": "// The first NeoPixel in a strand is #0, second is 1, all the way up"
-    },
-    {
-     "t": "p",
-     "html": "// to the count of pixels minus one."
-    },
-    {
-     "t": "p",
-     "html": "ldr_value=digitalRead(ldr); // Read the data from digital pin 12 and store in LDR_value"
-    },
-    {
-     "t": "p",
-     "html": "if (ldr_value==HIGH) //if LDR_value value is low that means its dark outside so LED should be turn on"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS1; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.setPixelColor(i, pixels1.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS2; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.setPixelColor(i, pixels2.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS3; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.setPixelColor(i, pixels3.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.setPixelColor(i, pixels4.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.setPixelColor(i, pixels4.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.setPixelColor(i, pixels3.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.setPixelColor(i, pixels2.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.setPixelColor(i, pixels1.Color(0, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\n// These lines are specifically to support the Adafruit Trinket 5V 16 MHz.\n// Any other board, you can remove this part (but no harm leaving it):\n#if defined(__AVR_ATtiny85__) && (F_CPU == 16000000)\nclock_prescale_set(clock_div_1);\n#endif\n// END of Trinket-specific code.\npinMode(ldr, INPUT);\npixels1.begin();\npixels2.begin();\npixels3.begin();\npixels4.begin(); // INITIALIZE NeoPixel strip object (REQUIRED)\nSerial.begin(9600);\n}\nvoid loop() {\nSerial.println(digitalRead(ldr));\npixels1.clear();\npixels2.clear();\npixels3.clear();\npixels4.clear(); // Set all pixel colors to 'off'\n// The first NeoPixel in a strand is #0, second is 1, all the way up\n// to the count of pixels minus one.\nldr_value=digitalRead(ldr); // Read the data from digital pin 12 and store in LDR_value\nif (ldr_value==HIGH) //if LDR_value value is low that means its dark outside so LED should be turn on\n{\nfor(int i=0; i<NUMPIXELS1; i++) {\npixels1.setPixelColor(i, pixels1.Color(150, 150, 150));\npixels1.show();\n}\nfor(int i=0; i<NUMPIXELS2; i++) {\npixels2.setPixelColor(i, pixels2.Color(150, 150, 150));\npixels2.show();\n}\nfor(int i=0; i<NUMPIXELS3; i++) {\npixels3.setPixelColor(i, pixels3.Color(150, 150, 150));\npixels3.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels4.setPixelColor(i, pixels4.Color(150, 150, 150));\npixels4.show();\n}\nelse\n{\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels4.setPixelColor(i, pixels4.Color(0, 0, 0));\npixels4.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels3.setPixelColor(i, pixels3.Color(0, 0, 0));\npixels3.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels2.setPixelColor(i, pixels2.Color(0, 0, 0));\npixels2.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels1.setPixelColor(i, pixels1.Color(0, 0, 0));\npixels1.show();\n}"
     }
    ]
   },
@@ -1064,92 +595,9 @@
      "html": "I asked Ibrahim and told me that I have to number each pixel separately, and it worked finally."
     },
     {
-     "t": "p",
-     "html": "Serial.println(digitalRead(ldr));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.clear();"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.clear();"
-    },
-    {
-     "t": "p",
-     "html": "ldr_value=digitalRead(ldr);"
-    },
-    {
-     "t": "p",
-     "html": "if (ldr_value==HIGH)"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS1; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.setPixelColor(i, pixels1.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels1.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS2; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.setPixelColor(i, pixels2.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels2.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS3; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.setPixelColor(i, pixels3.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels3.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "for(int i=0; i&lt;NUMPIXELS4; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.setPixelColor(i, pixels4.Color(150, 150, 150));"
-    },
-    {
-     "t": "p",
-     "html": "pixels4.show();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.println(digitalRead(ldr));\npixels1.clear();\npixels2.clear();\npixels3.clear();\npixels4.clear();\nldr_value=digitalRead(ldr);\nif (ldr_value==HIGH)\nfor(int i=0; i<NUMPIXELS1; i++) {\npixels1.setPixelColor(i, pixels1.Color(150, 150, 150));\npixels1.show();\n}\nfor(int i=0; i<NUMPIXELS2; i++) {\npixels2.setPixelColor(i, pixels2.Color(150, 150, 150));\npixels2.show();\n}\nfor(int i=0; i<NUMPIXELS3; i++) {\npixels3.setPixelColor(i, pixels3.Color(150, 150, 150));\npixels3.show();\n}\nfor(int i=0; i<NUMPIXELS4; i++) {\npixels4.setPixelColor(i, pixels4.Color(150, 150, 150));\npixels4.show();"
     }
    ]
   },

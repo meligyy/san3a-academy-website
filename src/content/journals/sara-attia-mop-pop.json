@@ -772,80 +772,18 @@
      "html": "The first step was defining the pins for each component, including the motor driver, ultrasonic sensor, mop motor, and switch."
     },
     {
-     "t": "p",
-     "html": "#define SWITCH_PIN 2 // Main power switch"
-    },
-    {
-     "t": "p",
-     "html": "#define TRIG_PIN 9 // Ultrasonic sensor trigger"
-    },
-    {
-     "t": "p",
-     "html": "#define ECHO_PIN 10 // Ultrasonic sensor echo"
-    },
-    {
-     "t": "p",
-     "html": "#define LEFT_MOTOR_FORWARD 5"
-    },
-    {
-     "t": "p",
-     "html": "#define LEFT_MOTOR_BACKWARD 6"
-    },
-    {
-     "t": "p",
-     "html": "#define RIGHT_MOTOR_FORWARD 3"
-    },
-    {
-     "t": "p",
-     "html": "#define RIGHT_MOTOR_BACKWARD 4"
-    },
-    {
-     "t": "p",
-     "html": "#define MOP_MOTOR 7 // DC motor for mop"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define SWITCH_PIN 2 // Main power switch\n#define TRIG_PIN 9 // Ultrasonic sensor trigger\n#define ECHO_PIN 10 // Ultrasonic sensor echo\n#define LEFT_MOTOR_FORWARD 5\n#define LEFT_MOTOR_BACKWARD 6\n#define RIGHT_MOTOR_FORWARD 3\n#define RIGHT_MOTOR_BACKWARD 4\n#define MOP_MOTOR 7 // DC motor for mop"
     },
     {
      "t": "p",
      "html": "In the setup function, I initialized all the components as inputs or outputs:"
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(SWITCH_PIN, INPUT_PULLUP); // Switch input"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(TRIG_PIN, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(ECHO_PIN, INPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LEFT_MOTOR_FORWARD, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(LEFT_MOTOR_BACKWARD, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(RIGHT_MOTOR_FORWARD, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(RIGHT_MOTOR_BACKWARD, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(MOP_MOTOR, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\npinMode(SWITCH_PIN, INPUT_PULLUP); // Switch input\npinMode(TRIG_PIN, OUTPUT);\npinMode(ECHO_PIN, INPUT);\npinMode(LEFT_MOTOR_FORWARD, OUTPUT);\npinMode(LEFT_MOTOR_BACKWARD, OUTPUT);\npinMode(RIGHT_MOTOR_FORWARD, OUTPUT);\npinMode(RIGHT_MOTOR_BACKWARD, OUTPUT);\npinMode(MOP_MOTOR, OUTPUT);\n}"
     },
     {
      "t": "p",
@@ -856,44 +794,9 @@
      "html": "To avoid collisions, the ultrasonic sensor measures distance and helps the robot change direction when needed."
     },
     {
-     "t": "p",
-     "html": "long getDistance() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(TRIG_PIN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(2);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(TRIG_PIN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(10);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(TRIG_PIN, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "long duration = pulseIn(ECHO_PIN, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "long distance = duration * 0.034 / 2; // Convert time to cm"
-    },
-    {
-     "t": "p",
-     "html": "return distance;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "long getDistance() {\ndigitalWrite(TRIG_PIN, LOW);\ndelayMicroseconds(2);\ndigitalWrite(TRIG_PIN, HIGH);\ndelayMicroseconds(10);\ndigitalWrite(TRIG_PIN, LOW);\nlong duration = pulseIn(ECHO_PIN, HIGH);\nlong distance = duration * 0.034 / 2; // Convert time to cm\nreturn distance;\n}"
     },
     {
      "t": "p",
@@ -904,76 +807,9 @@
      "html": "To control movement, I created separate functions for moving forward, backward, and stopping."
     },
     {
-     "t": "p",
-     "html": "void moveForward() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_FORWARD, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void moveBackward() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_FORWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void stopMovement() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_FORWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_FORWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(LEFT_MOTOR_BACKWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(RIGHT_MOTOR_BACKWARD, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void moveForward() {\ndigitalWrite(LEFT_MOTOR_FORWARD, HIGH);\ndigitalWrite(RIGHT_MOTOR_FORWARD, HIGH);\ndigitalWrite(LEFT_MOTOR_BACKWARD, LOW);\ndigitalWrite(RIGHT_MOTOR_BACKWARD, LOW);\n}\nvoid moveBackward() {\ndigitalWrite(LEFT_MOTOR_FORWARD, LOW);\ndigitalWrite(RIGHT_MOTOR_FORWARD, LOW);\ndigitalWrite(LEFT_MOTOR_BACKWARD, HIGH);\ndigitalWrite(RIGHT_MOTOR_BACKWARD, HIGH);\n}\nvoid stopMovement() {\ndigitalWrite(LEFT_MOTOR_FORWARD, LOW);\ndigitalWrite(RIGHT_MOTOR_FORWARD, LOW);\ndigitalWrite(LEFT_MOTOR_BACKWARD, LOW);\ndigitalWrite(RIGHT_MOTOR_BACKWARD, LOW);\n}"
     },
     {
      "t": "p",
@@ -984,28 +820,9 @@
      "html": "The mop motor is activated when the robot is moving and stopped when the robot stops."
     },
     {
-     "t": "p",
-     "html": "void activateMop() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(MOP_MOTOR, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void stopMop() {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(MOP_MOTOR, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void activateMop() {\ndigitalWrite(MOP_MOTOR, HIGH);\n}\nvoid stopMop() {\ndigitalWrite(MOP_MOTOR, LOW);\n}"
     },
     {
      "t": "p",
@@ -1016,68 +833,9 @@
      "html": "The loop function checks if the switch is ON and moves the robot while avoiding obstacles."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "if (digitalRead(SWITCH_PIN) == HIGH) { // If switch is ON"
-    },
-    {
-     "t": "p",
-     "html": "long distance = getDistance();"
-    },
-    {
-     "t": "p",
-     "html": "if (distance &gt; 20) { // No obstacle detected"
-    },
-    {
-     "t": "p",
-     "html": "moveForward();"
-    },
-    {
-     "t": "p",
-     "html": "activateMop();"
-    },
-    {
-     "t": "p",
-     "html": "} else { // Obstacle detected"
-    },
-    {
-     "t": "p",
-     "html": "stopMovement();"
-    },
-    {
-     "t": "p",
-     "html": "stopMop();"
-    },
-    {
-     "t": "p",
-     "html": "moveBackward();"
-    },
-    {
-     "t": "p",
-     "html": "delay(500);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "} else { // If switch is OFF, stop everything"
-    },
-    {
-     "t": "p",
-     "html": "stopMovement();"
-    },
-    {
-     "t": "p",
-     "html": "stopMop();"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nif (digitalRead(SWITCH_PIN) == HIGH) { // If switch is ON\nlong distance = getDistance();\nif (distance > 20) { // No obstacle detected\nmoveForward();\nactivateMop();\n} else { // Obstacle detected\nstopMovement();\nstopMop();\nmoveBackward();\ndelay(500);\n}\n} else { // If switch is OFF, stop everything\nstopMovement();\nstopMop();\n}"
     },
     {
      "t": "h",

@@ -367,355 +367,39 @@
     },
     {
      "t": "p",
-     "html": "#include &lt;Servo.h&gt; to call the library for the servos"
+     "html": "<code>#include &lt;Servo.h&gt;</code> to call the library for the servos"
     },
     {
-     "t": "p",
-     "html": "#define TOLERANCE 10"
-    },
-    {
-     "t": "p",
-     "html": "#define STEP_DELAY 7"
-    },
-    {
-     "t": "p",
-     "html": "Servo servohori;"
-    },
-    {
-     "t": "p",
-     "html": "int servoh = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int servohLimitHigh = 160;"
-    },
-    {
-     "t": "p",
-     "html": "int servohLimitLow = 20;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define TOLERANCE 10\n#define STEP_DELAY 7\nServo servohori;\nint servoh = 0;\nint servohLimitHigh = 160;\nint servohLimitLow = 20;"
     },
     {
      "t": "p",
      "html": "defining the variables"
     },
     {
-     "t": "p",
-     "html": "Servo servoverti;"
-    },
-    {
-     "t": "p",
-     "html": "int servov = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int servovLimitHigh = 160;"
-    },
-    {
-     "t": "p",
-     "html": "int servovLimitLow = 20;"
-    },
-    {
-     "t": "p",
-     "html": "//Assigning LDRs"
-    },
-    {
-     "t": "p",
-     "html": "int ldrtopl = A0;"
-    },
-    {
-     "t": "p",
-     "html": "int ldrtopr = A3;"
-    },
-    {
-     "t": "p",
-     "html": "int ldrbotl = A1;"
-    },
-    {
-     "t": "p",
-     "html": "int ldrbotr = A2;"
-    },
-    {
-     "t": "p",
-     "html": "void setup ()"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servohori.attach(8);"
-    },
-    {
-     "t": "p",
-     "html": "servohori.write(45);"
-    },
-    {
-     "t": "p",
-     "html": "servoverti.attach(7);"
-    },
-    {
-     "t": "p",
-     "html": "servoverti.write(45);"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "delay(500);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop()"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoh = servohori.read();"
-    },
-    {
-     "t": "p",
-     "html": "servov = servoverti.read();"
-    },
-    {
-     "t": "p",
-     "html": "//capturing analog values of each LDR"
-    },
-    {
-     "t": "p",
-     "html": "int topl = analogRead(ldrtopl);"
-    },
-    {
-     "t": "p",
-     "html": "int topr = analogRead(ldrtopr);"
-    },
-    {
-     "t": "p",
-     "html": "int botl = analogRead(ldrbotl);"
-    },
-    {
-     "t": "p",
-     "html": "int botr = analogRead(ldrbotr);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Servo servoverti;\nint servov = 0;\nint servovLimitHigh = 160;\nint servovLimitLow = 20;\n//Assigning LDRs\nint ldrtopl = A0;\nint ldrtopr = A3;\nint ldrbotl = A1;\nint ldrbotr = A2;\nvoid setup ()\n{\nservohori.attach(8);\nservohori.write(45);\nservoverti.attach(7);\nservoverti.write(45);\nSerial.begin(9600);\ndelay(500);\n}\nvoid loop()\n{\nservoh = servohori.read();\nservov = servoverti.read();\n//capturing analog values of each LDR\nint topl = analogRead(ldrtopl);\nint topr = analogRead(ldrtopr);\nint botl = analogRead(ldrbotl);\nint botr = analogRead(ldrbotr);"
     },
     {
      "t": "p",
      "html": "calculating average"
     },
     {
-     "t": "p",
-     "html": "int avgtop = (topl + topr) / 2; //average of top LDRs"
-    },
-    {
-     "t": "p",
-     "html": "int avgbot = (botl + botr) / 2; //average of bottom LDRs"
-    },
-    {
-     "t": "p",
-     "html": "int avgleft = (topl + botl) / 2; //average of left LDRs"
-    },
-    {
-     "t": "p",
-     "html": "int avgright = (topr + botr) / 2; //average of right LDRs"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(avgtop);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "int avgtop = (topl + topr) / 2; //average of top LDRs\nint avgbot = (botl + botr) / 2; //average of bottom LDRs\nint avgleft = (topl + botl) / 2; //average of left LDRs\nint avgright = (topr + botr) / 2; //average of right LDRs\nSerial.println(avgtop);"
     },
     {
      "t": "p",
      "html": "comparing the tolernace of the servo by the average between top and botton"
     },
     {
-     "t": "p",
-     "html": "if (TOLERANCE &lt; avgbot - avgtop)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoverti.write(servov + 1);"
-    },
-    {
-     "t": "p",
-     "html": "if (servov &gt; servovLimitHigh)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servov = servovLimitHigh;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(STEP_DELAY);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (TOLERANCE &lt; avgtop - avgbot)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoverti.write(servov - 1);"
-    },
-    {
-     "t": "p",
-     "html": "if (servov &lt; servovLimitLow)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servov = servovLimitLow;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(STEP_DELAY);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoverti.write(servov);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if (avgleft - avgright &gt; TOLERANCE)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servohori.write(servoh + 1);"
-    },
-    {
-     "t": "p",
-     "html": "if (servoh &gt; servohLimitHigh)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoh = servohLimitHigh;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(STEP_DELAY);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if (avgright - avgleft &gt; TOLERANCE)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servohori.write(servoh - 1);"
-    },
-    {
-     "t": "p",
-     "html": "if (servoh &lt; servohLimitLow)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servoh = servohLimitLow;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(STEP_DELAY);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "servohori.write(servoh);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(STEP_DELAY);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (TOLERANCE < avgbot - avgtop)\n{\nservoverti.write(servov + 1);\nif (servov > servovLimitHigh)\n{\nservov = servovLimitHigh;\n}\ndelay(STEP_DELAY);\n}\nelse if (TOLERANCE < avgtop - avgbot)\n{\nservoverti.write(servov - 1);\nif (servov < servovLimitLow)\n{\nservov = servovLimitLow;\n}\ndelay(STEP_DELAY);\n}\nelse\n{\nservoverti.write(servov);\n}\nif (avgleft - avgright > TOLERANCE)\n{\nservohori.write(servoh + 1);\nif (servoh > servohLimitHigh)\n{\nservoh = servohLimitHigh;\n}\ndelay(STEP_DELAY);\n}\nelse if (avgright - avgleft > TOLERANCE)\n{\nservohori.write(servoh - 1);\nif (servoh < servohLimitLow)\n{\nservoh = servohLimitLow;\n}\ndelay(STEP_DELAY);\n}\nelse\n{\nservohori.write(servoh);\n}\ndelay(STEP_DELAY);\n}"
     }
    ]
   },

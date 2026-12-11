@@ -655,12 +655,9 @@
      "html": "If no switch is pressed, it tells you that the motor is off."
     },
     {
-     "t": "p",
-     "html": "#define SWITCH_LEFT 4"
-    },
-    {
-     "t": "p",
-     "html": "#define SWITCH_RIGHT 5"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define SWITCH_LEFT 4\n#define SWITCH_RIGHT 5"
     },
     {
      "t": "li",
@@ -671,8 +668,9 @@
      "html": "SWITCH_LEFT is connected to pin 4 and SWITCH_RIGHT to pin 5."
     },
     {
-     "t": "p",
-     "html": "const int dirPin = 2;\nconst int stepPin = 3;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int dirPin = 2;\nconst int stepPin = 3;"
     },
     {
      "t": "li",
@@ -684,15 +682,29 @@
     },
     {
      "t": "li",
-     "html": "stepPin: sends pulse signals to make the motor step (move).\nVoid setup\nInside setup:\nSerial.begin(9600);"
+     "html": "stepPin: sends pulse signals to make the motor step (move)."
     },
     {
      "t": "li",
-     "html": "Starts serial communication so you can print debug messages to the Serial Monitor.\npinMode(SWITCH_LEFT, INPUT_PULLUP);"
+     "html": "Void setup"
     },
     {
-     "t": "p",
-     "html": "pinMode(SWITCH_RIGHT, INPUT_PULLUP);"
+     "t": "li",
+     "html": "Inside setup:"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);"
+    },
+    {
+     "t": "li",
+     "html": "Starts serial communication so you can print debug messages to the Serial Monitor."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(SWITCH_LEFT, INPUT_PULLUP);\npinMode(SWITCH_RIGHT, INPUT_PULLUP);"
     },
     {
      "t": "li",
@@ -708,31 +720,38 @@
     },
     {
      "t": "li",
-     "html": "When the switch is pressed (connected to GND), it reads as LOW.\nSerial.println(\"Toggle Switch Test Initialized...\");"
+     "html": "When the switch is pressed (connected to GND), it reads as LOW."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.println(\"Toggle Switch Test Initialized...\");"
     },
     {
      "t": "li",
      "html": "Prints a message to the Serial Monitor when the program starts."
     },
     {
-     "t": "p",
-     "html": "pinMode(stepPin, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(dirPin, OUTPUT);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pinMode(stepPin, OUTPUT);\npinMode(dirPin, OUTPUT);"
     },
     {
      "t": "li",
-     "html": "Sets the motor control pins as outputs.\nvoid loop()\nThis runs forever, checking the state of the switches and controlling the motor."
+     "html": "Sets the motor control pins as outputs."
     },
     {
      "t": "p",
-     "html": "int leftState = digitalRead(SWITCH_LEFT);"
+     "html": "<code>void loop()</code>"
     },
     {
-     "t": "h",
-     "text": "int rightState = digitalRead(SWITCH_RIGHT);"
+     "t": "li",
+     "html": "This runs forever, checking the state of the switches and controlling the motor."
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "int leftState = digitalRead(SWITCH_LEFT);\nint rightState = digitalRead(SWITCH_RIGHT);"
     },
     {
      "t": "p",
@@ -743,84 +762,39 @@
      "html": "If LEFT switch is pressed:"
     },
     {
-     "t": "h",
-     "text": "if (leftState == LOW) {"
-    },
-    {
-     "t": "h",
-     "text": "Serial.println(\"Switch State: LEFT (ON)\");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (leftState == LOW) {\nSerial.println(\"Switch State: LEFT (ON)\");\ndigitalWrite(dirPin, HIGH); // Set direction to one side (say clockwise)\nfor (int x = 0; x < 20; x++) {\ndigitalWrite(stepPin, HIGH); // Send a pulse\ndelayMicroseconds(3000); // Wait 3 ms\ndigitalWrite(stepPin, LOW); // End the pulse\ndelayMicroseconds(3000); // Wait again\n}"
     },
     {
      "t": "p",
-     "html": "digitalWrite(dirPin, HIGH); // Set direction to one side (say clockwise)"
-    },
-    {
-     "t": "h",
-     "text": "for (int x = 0; x < 20; x++) {"
-    },
-    {
-     "t": "h",
-     "text": "digitalWrite(stepPin, HIGH); // Send a pulse"
-    },
-    {
-     "t": "h",
-     "text": "delayMicroseconds(3000); // Wait 3 ms"
-    },
-    {
-     "t": "h",
-     "text": "digitalWrite(stepPin, LOW); // End the pulse"
-    },
-    {
-     "t": "h",
-     "text": "delayMicroseconds(3000); // Wait again"
-    },
-    {
-     "t": "h",
-     "text": "}"
+     "html": "The motor moves 20 steps in one direction."
     },
     {
      "t": "p",
-     "html": "The motor moves 20 steps in one direction.\nElse if RIGHT switch is pressed:\nelse if (rightState == LOW) {"
+     "html": "Else if RIGHT switch is pressed:"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "else if (rightState == LOW) {\nSerial.println(\"Switch State: RIGHT (ON)\");\ndigitalWrite(dirPin, LOW); // Set direction to the other side (counterclockwise)\nfor (int x = 0; x < 20; x++) {\ndigitalWrite(stepPin, HIGH);\ndelayMicroseconds(1000); // Faster than the left switch!\ndigitalWrite(stepPin, LOW);\ndelayMicroseconds(1000);\n}"
     },
     {
      "t": "p",
-     "html": "Serial.println(\"Switch State: RIGHT (ON)\");"
+     "html": "The motor moves 20 steps in the opposite direction"
     },
     {
      "t": "p",
-     "html": "digitalWrite(dirPin, LOW); // Set direction to the other side (counterclockwise)"
+     "html": "If no switch is pressed:"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "else {\nSerial.println(\"Switch State: MIDDLE (OFF)\");"
     },
     {
      "t": "p",
-     "html": "for (int x = 0; x &lt; 20; x++) {"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(stepPin, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(1000); // Faster than the left switch!"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(stepPin, LOW);"
-    },
-    {
-     "t": "p",
-     "html": "delayMicroseconds(1000);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "The motor moves 20 steps in the opposite direction\nIf no switch is pressed:\nelse {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(\"Switch State: MIDDLE (OFF)\");\nThe motor stays still"
+     "html": "The motor stays still"
     }
    ]
   },

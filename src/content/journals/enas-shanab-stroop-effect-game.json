@@ -262,11 +262,11 @@
     },
     {
      "t": "li",
-     "html": "pinMode(..., INPUT_PULLUP) → to set the buttons as inputs."
+     "html": "<code>pinMode(..., INPUT_PULLUP)</code> → to set the buttons as inputs."
     },
     {
      "t": "li",
-     "html": "digitalRead(...) → to read which button was pressed."
+     "html": "<code>digitalRead(...)</code> → to read which button was pressed."
     },
     {
      "t": "p",
@@ -361,7 +361,12 @@
     },
     {
      "t": "li",
-     "html": "I created the display object:\nAdafruit_ST7789 tft = Adafruit_ST7789(TFT_CS, TFT_DC, TFT_RST);"
+     "html": "I created the display object:"
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "Adafruit_ST7789 tft = Adafruit_ST7789(TFT_CS, TFT_DC, TFT_RST);"
     },
     {
      "t": "li",
@@ -421,12 +426,12 @@
     },
     {
      "t": "li",
-     "html": "pinMode(..., INPUT_PULLUP) → configured all buttons as inputs with pull-up resistors.",
+     "html": "<code>pinMode(..., INPUT_PULLUP)</code> → configured all buttons as inputs with pull-up resistors.",
      "lvl": 2
     },
     {
      "t": "li",
-     "html": "randomSeed(analogRead(A0)) → initialized the random number generator.",
+     "html": "<code>randomSeed(analogRead(A0))</code> → initialized the random number generator.",
      "lvl": 2
     },
     {
@@ -436,22 +441,22 @@
     },
     {
      "t": "li",
-     "html": "tft.init(135, 240) → initialized the display with 135x240 resolution.",
+     "html": "<code>tft.init(135, 240)</code> → initialized the display with 135x240 resolution.",
      "lvl": 2
     },
     {
      "t": "li",
-     "html": "tft.setRotation(3) → set display orientation.",
+     "html": "<code>tft.setRotation(3)</code> → set display orientation.",
      "lvl": 2
     },
     {
      "t": "li",
-     "html": "tft.fillScreen(ST77XX_BLACK) → cleared the screen with black color.",
+     "html": "<code>tft.fillScreen(ST77XX_BLACK)</code> → cleared the screen with black color.",
      "lvl": 2
     },
     {
      "t": "li",
-     "html": "tft.setTextWrap(false) → disabled text wrapping.",
+     "html": "<code>tft.setTextWrap(false)</code> → disabled text wrapping.",
      "lvl": 2
     },
     {
@@ -461,8 +466,13 @@
     },
     {
      "t": "li",
-     "html": "Game score variable:\nint correctAnswers = 0;",
+     "html": "Game score variable:",
      "lvl": 1
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "int correctAnswers = 0;"
     },
     {
      "t": "li",
@@ -471,8 +481,13 @@
     },
     {
      "t": "li",
-     "html": "Game rounds:\nfor (int i = 0; i &lt; 10; i++) { ... }",
+     "html": "Game rounds:",
      "lvl": 1
+    },
+    {
+     "t": "code",
+     "lang": "arduino",
+     "text": "for (int i = 0; i < 10; i++) { ... }"
     },
     {
      "t": "li",
@@ -481,13 +496,13 @@
     },
     {
      "t": "li",
-     "html": "Random word &amp; color:\nint wordIndex = random(4);",
+     "html": "Random word &amp; color:",
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "int inkColorIndex = random(4);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "int wordIndex = random(4);\nint inkColorIndex = random(4);"
     },
     {
      "t": "li",
@@ -506,13 +521,13 @@
     },
     {
      "t": "li",
-     "html": "Display the word:\ntft.fillScreen(ST77XX_BLACK);",
+     "html": "Display the word:",
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "showCenteredText(colors[wordIndex], colorValues[inkColorIndex], 3);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.fillScreen(ST77XX_BLACK);\nshowCenteredText(colors[wordIndex], colorValues[inkColorIndex], 3);"
     },
     {
      "t": "li",
@@ -521,33 +536,13 @@
     },
     {
      "t": "li",
-     "html": "Wait for player input:\nint userAnswer = -1;",
+     "html": "Wait for player input:",
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "while (userAnswer == -1) {",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "for (int j = 0; j &lt; 4; j++) {",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "if (digitalRead(buttons[j]) == LOW) {",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "userAnswer = j;",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "}",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "int userAnswer = -1;\nwhile (userAnswer == -1) {\nfor (int j = 0; j < 4; j++) {\nif (digitalRead(buttons[j]) == LOW) {\nuserAnswer = j;\n}"
     },
     {
      "t": "li",
@@ -555,44 +550,23 @@
      "lvl": 2
     },
     {
+     "t": "p",
+     "html": "digitalRead()"
+    },
+    {
      "t": "li",
-     "html": "digitalRead() comes from the Arduino core library.",
+     "html": "comes from the Arduino core library.",
      "lvl": 2
     },
     {
      "t": "li",
-     "html": "Check correctness:\nif (userAnswer == inkColorIndex) {",
+     "html": "Check correctness:",
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "showCenteredText(\"Correct!\", ST77XX_GREEN, 2);",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "correctAnswers++;",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "} else {",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "showCenteredText(\"Wrong\", ST77XX_RED, 2);",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "}",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "delay(1000);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (userAnswer == inkColorIndex) {\nshowCenteredText(\"Correct!\", ST77XX_GREEN, 2);\ncorrectAnswers++;\n} else {\nshowCenteredText(\"Wrong\", ST77XX_RED, 2);\n}\ndelay(1000);"
     },
     {
      "t": "li",
@@ -626,16 +600,9 @@
      "text": "End of game (inside loop())"
     },
     {
-     "t": "li",
-     "html": "tft.fillScreen(ST77XX_BLACK);"
-    },
-    {
-     "t": "li",
-     "html": "showCenteredText(\"GAME OVER\", ST77XX_WHITE, 2);"
-    },
-    {
-     "t": "li",
-     "html": "delay(1500);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.fillScreen(ST77XX_BLACK);\nshowCenteredText(\"GAME OVER\", ST77XX_WHITE, 2);\ndelay(1500);"
     },
     {
      "t": "li",
@@ -650,20 +617,9 @@
      "html": "Waits 1.5 seconds."
     },
     {
-     "t": "li",
-     "html": "char scoreBuffer[40];"
-    },
-    {
-     "t": "li",
-     "html": "sprintf(scoreBuffer, \"Score: %d / 100\", correctAnswers * 10);"
-    },
-    {
-     "t": "li",
-     "html": "showCenteredText(scoreBuffer, ST77XX_YELLOW, 2);"
-    },
-    {
-     "t": "li",
-     "html": "delay(3000);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "char scoreBuffer[40];\nsprintf(scoreBuffer, \"Score: %d / 100\", correctAnswers * 10);\nshowCenteredText(scoreBuffer, ST77XX_YELLOW, 2);\ndelay(3000);"
     },
     {
      "t": "li",
@@ -678,8 +634,9 @@
      "html": "Displays the score in yellow for 3 seconds."
     },
     {
-     "t": "li",
-     "html": "showStartScreen();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "showStartScreen();"
     },
     {
      "t": "li",
@@ -690,44 +647,27 @@
      "text": "Start screen function"
     },
     {
-     "t": "li",
-     "html": "tft.fillScreen(ST77XX_BLACK);"
-    },
-    {
-     "t": "li",
-     "html": "showCenteredText(\"PRESS TO START\", ST77XX_WHITE, 2);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.fillScreen(ST77XX_BLACK);\nshowCenteredText(\"PRESS TO START\", ST77XX_WHITE, 2);"
     },
     {
      "t": "li",
      "html": "Clears the screen and shows \"PRESS TO START\" in the center."
     },
     {
-     "t": "li",
-     "html": "while (digitalRead(BTN_START) == HIGH) {"
-    },
-    {
-     "t": "li",
-     "html": "delay(10);"
-    },
-    {
-     "t": "li",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "while (digitalRead(BTN_START) == HIGH) {\ndelay(10);\n}"
     },
     {
      "t": "li",
      "html": "Waits until the Start button is pressed (button pin goes LOW)."
     },
     {
-     "t": "li",
-     "html": "tft.fillScreen(ST77XX_BLACK);"
-    },
-    {
-     "t": "li",
-     "html": "showCenteredText(\"Stroop Test\", ST77XX_WHITE, 3);"
-    },
-    {
-     "t": "li",
-     "html": "delay(1500);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.fillScreen(ST77XX_BLACK);\nshowCenteredText(\"Stroop Test\", ST77XX_WHITE, 3);\ndelay(1500);"
     },
     {
      "t": "li",
@@ -758,9 +698,9 @@
      "text": "showCenteredText() function"
     },
     {
-     "t": "li",
-     "html": "void showCenteredText(const char* text, uint16_t color, uint8_t size) {",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "void showCenteredText(const char* text, uint16_t color, uint8_t size) {"
     },
     {
      "t": "li",
@@ -782,14 +722,9 @@
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "tft.setTextSize(size);",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "tft.setTextColor(color, ST77XX_BLACK);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.setTextSize(size);\ntft.setTextColor(color, ST77XX_BLACK);"
     },
     {
      "t": "li",
@@ -800,19 +735,9 @@
      "html": "Sets text color with black background."
     },
     {
-     "t": "li",
-     "html": "int16_t x1, y1;",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "uint16_t w, h;",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "tft.getTextBounds((char*)text, 0, 0, &amp;x1, &amp;y1, &amp;w, &amp;h);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "int16_t x1, y1;\nuint16_t w, h;\ntft.getTextBounds((char*)text, 0, 0, &x1, &y1, &w, &h);"
     },
     {
      "t": "li",
@@ -829,14 +754,9 @@
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "int16_t x = (tft.width() - w) / 2;",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "int16_t y = (tft.height() - h) / 2;",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "int16_t x = (tft.width() - w) / 2;\nint16_t y = (tft.height() - h) / 2;"
     },
     {
      "t": "li",
@@ -853,14 +773,9 @@
      "lvl": 1
     },
     {
-     "t": "li",
-     "html": "tft.setCursor(x, y);",
-     "lvl": 1
-    },
-    {
-     "t": "li",
-     "html": "tft.print(text);",
-     "lvl": 1
+     "t": "code",
+     "lang": "arduino",
+     "text": "tft.setCursor(x, y);\ntft.print(text);"
     },
     {
      "t": "li",

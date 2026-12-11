@@ -304,404 +304,81 @@
      "html": "1- Define analog inputs, floats, integers, and libraries:"
     },
     {
-     "t": "p",
-     "html": "#define ANALOG_IN_PIN A0"
-    },
-    {
-     "t": "p",
-     "html": "//A0 voltage sensor"
-    },
-    {
-     "t": "p",
-     "html": "//A1 current sensor"
-    },
-    {
-     "t": "p",
-     "html": "// Floats for ADC voltage &amp; Input voltage"
-    },
-    {
-     "t": "p",
-     "html": "float adc_voltage = 0.0;"
-    },
-    {
-     "t": "p",
-     "html": "float in_voltage = 0.0;"
-    },
-    {
-     "t": "p",
-     "html": "// Floats for resistor values in divider (in ohms)"
-    },
-    {
-     "t": "p",
-     "html": "float R1 = 30000.0;"
-    },
-    {
-     "t": "p",
-     "html": "float R2 = 7500.0;"
-    },
-    {
-     "t": "p",
-     "html": "// Float for Reference Voltage"
-    },
-    {
-     "t": "p",
-     "html": "float ref_voltage = 5.0;"
-    },
-    {
-     "t": "p",
-     "html": "// Integer for ADC value"
-    },
-    {
-     "t": "p",
-     "html": "int adc_value = 0;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;LiquidCrystal_I2C.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "LiquidCrystal_I2C lcd(0x27,16,2); // set the LCD address to 0x27 for a 16 chars and 2 line display"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Servo.h&gt; // Servo library"
-    },
-    {
-     "t": "p",
-     "html": "//Servos"
-    },
-    {
-     "t": "p",
-     "html": "Servo trackerLR; // Create servo object for left/right movement servo"
-    },
-    {
-     "t": "p",
-     "html": "Servo trackerTB; // Create servo object for top/bottom movement servo"
-    },
-    {
-     "t": "p",
-     "html": "//Photoresistor Pins"
-    },
-    {
-     "t": "p",
-     "html": "int rightLDRpin = A2; //LDR right"
-    },
-    {
-     "t": "p",
-     "html": "//Analog pins for photoresistors"
-    },
-    {
-     "t": "p",
-     "html": "int leftLDRpin = A3; //LDR left"
-    },
-    {
-     "t": "p",
-     "html": "//Photoresistors"
-    },
-    {
-     "t": "p",
-     "html": "int rightLDR = 0; //Variables for the sensor values"
-    },
-    {
-     "t": "p",
-     "html": "int leftLDR = 0;"
-    },
-    {
-     "t": "p",
-     "html": "//Not a real sensor. This will be the average of right and left photoresistors."
-    },
-    {
-     "t": "p",
-     "html": "//Differences between right/left and top/bottom photoresistors"
-    },
-    {
-     "t": "p",
-     "html": "int horizontalError = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int verticalError = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int trackerLRPos = 90; //Create a variable to store the servo position"
-    },
-    {
-     "t": "p",
-     "html": "void setup(){"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define ANALOG_IN_PIN A0\n//A0 voltage sensor\n//A1 current sensor\n// Floats for ADC voltage & Input voltage\nfloat adc_voltage = 0.0;\nfloat in_voltage = 0.0;\n// Floats for resistor values in divider (in ohms)\nfloat R1 = 30000.0;\nfloat R2 = 7500.0;\n// Float for Reference Voltage\nfloat ref_voltage = 5.0;\n// Integer for ADC value\nint adc_value = 0;\n#include <Wire.h>\n#include <LiquidCrystal_I2C.h>\nLiquidCrystal_I2C lcd(0x27,16,2); // set the LCD address to 0x27 for a 16 chars and 2 line display\n#include <Servo.h> // Servo library\n//Servos\nServo trackerLR; // Create servo object for left/right movement servo\nServo trackerTB; // Create servo object for top/bottom movement servo\n//Photoresistor Pins\nint rightLDRpin = A2; //LDR right\n//Analog pins for photoresistors\nint leftLDRpin = A3; //LDR left\n//Photoresistors\nint rightLDR = 0; //Variables for the sensor values\nint leftLDR = 0;\n//Not a real sensor. This will be the average of right and left photoresistors.\n//Differences between right/left and top/bottom photoresistors\nint horizontalError = 0;\nint verticalError = 0;\nint trackerLRPos = 90; //Create a variable to store the servo position\nvoid setup(){"
     },
     {
      "t": "p",
      "html": "2- Setup Serial Monitor:"
     },
     {
-     "t": "p",
-     "html": "Serial.begin(9600);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.begin(9600);"
     },
     {
      "t": "p",
      "html": "3-Initialize the LCD:"
     },
     {
-     "t": "p",
-     "html": "lcd.init(); // initialize the lcd"
-    },
-    {
-     "t": "p",
-     "html": "lcd.init();"
-    },
-    {
-     "t": "p",
-     "html": "lcd.backlight();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "lcd.init(); // initialize the lcd\nlcd.init();\nlcd.backlight();"
     },
     {
      "t": "p",
      "html": "4- Attach the servo pin:"
     },
     {
-     "t": "p",
-     "html": "//Servo pins"
-    },
-    {
-     "t": "p",
-     "html": "trackerLR.attach(2);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "void loop(){"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//Servo pins\ntrackerLR.attach(2);\n}\nvoid loop(){"
     },
     {
      "t": "p",
      "html": "5- Read the current sensor and the voltage sensor:"
     },
     {
-     "t": "p",
-     "html": "// Read the Analog Input"
-    },
-    {
-     "t": "p",
-     "html": "adc_value = analogRead(ANALOG_IN_PIN);"
-    },
-    {
-     "t": "p",
-     "html": "// Determine voltage at ADC input"
-    },
-    {
-     "t": "p",
-     "html": "adc_voltage = (adc_value * ref_voltage) / 1024.0;"
-    },
-    {
-     "t": "p",
-     "html": "// Calculate voltage at divider input"
-    },
-    {
-     "t": "p",
-     "html": "in_voltage = adc_voltage*(R1+R2)/R2;"
-    },
-    {
-     "t": "p",
-     "html": "// Print results to Serial Monitor to 2 decimal places"
-    },
-    {
-     "t": "p",
-     "html": "//Serial.print(\"Input Voltage = \");"
-    },
-    {
-     "t": "p",
-     "html": "//Serial.println(in_voltage, 2);"
-    },
-    {
-     "t": "p",
-     "html": "// Short delaydelay(500);"
-    },
-    {
-     "t": "p",
-     "html": "unsigned int x=0;"
-    },
-    {
-     "t": "p",
-     "html": "float AcsValue=0.0,Samples=0.0,AvgAcs=0.0,AcsValueF=0.0,Power=0.0 ;"
-    },
-    {
-     "t": "p",
-     "html": "for (int x = 0; x &lt; 150; x++){ //Get 150 samples"
-    },
-    {
-     "t": "p",
-     "html": "AcsValue = analogRead(A1); //Read current sensor values"
-    },
-    {
-     "t": "p",
-     "html": "Samples = Samples + AcsValue; //Add samples together"
-    },
-    {
-     "t": "p",
-     "html": "delay (3); // let ADC settle before next sample 3ms"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "AvgAcs=Samples/150.0;//Taking Average of Samples"
-    },
-    {
-     "t": "p",
-     "html": "//((AvgAcs * (5.0 / 1024.0)) is converitng the read voltage in 0-5 volts"
-    },
-    {
-     "t": "p",
-     "html": "//2.5 is offset(I assumed that arduino is working on 5v so the viout at no current comes"
-    },
-    {
-     "t": "p",
-     "html": "//out to be 2.5 which is out offset. If your arduino is working on different voltage than"
-    },
-    {
-     "t": "p",
-     "html": "//you must change the offset according to the input voltage)"
-    },
-    {
-     "t": "p",
-     "html": "//0.185v(185mV) is rise in output voltage when 1A current flows at input"
-    },
-    {
-     "t": "p",
-     "html": "AcsValueF = (2.5 - (AvgAcs * (5.0 / 1024.0)) )/0.185;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "// Read the Analog Input\nadc_value = analogRead(ANALOG_IN_PIN);\n// Determine voltage at ADC input\nadc_voltage = (adc_value * ref_voltage) / 1024.0;\n// Calculate voltage at divider input\nin_voltage = adc_voltage*(R1+R2)/R2;\n// Print results to Serial Monitor to 2 decimal places\n//Serial.print(\"Input Voltage = \");\n//Serial.println(in_voltage, 2);\n// Short delaydelay(500);\nunsigned int x=0;\nfloat AcsValue=0.0,Samples=0.0,AvgAcs=0.0,AcsValueF=0.0,Power=0.0 ;\nfor (int x = 0; x < 150; x++){ //Get 150 samples\nAcsValue = analogRead(A1); //Read current sensor values\nSamples = Samples + AcsValue; //Add samples together\ndelay (3); // let ADC settle before next sample 3ms\n}\nAvgAcs=Samples/150.0;//Taking Average of Samples\n//((AvgAcs * (5.0 / 1024.0)) is converitng the read voltage in 0-5 volts\n//2.5 is offset(I assumed that arduino is working on 5v so the viout at no current comes\n//out to be 2.5 which is out offset. If your arduino is working on different voltage than\n//you must change the offset according to the input voltage)\n//0.185v(185mV) is rise in output voltage when 1A current flows at input\nAcsValueF = (2.5 - (AvgAcs * (5.0 / 1024.0)) )/0.185;"
     },
     {
      "t": "p",
      "html": "6- Define power equation (Power= voltage * current):"
     },
     {
-     "t": "p",
-     "html": "Power = in_voltage * AcsValueF;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Power = in_voltage * AcsValueF;"
     },
     {
      "t": "p",
      "html": "7- Display power in LCD:"
     },
     {
-     "t": "p",
-     "html": "Serial.print(Power);//Print the read current on Serial monitor"
-    },
-    {
-     "t": "p",
-     "html": "delay(50);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(2,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"Power =\");"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(10,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(Power);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.setCursor(14,0);"
-    },
-    {
-     "t": "p",
-     "html": "lcd.print(\"W\");"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Serial.print(Power);//Print the read current on Serial monitor\ndelay(50);\nlcd.setCursor(2,0);\nlcd.print(\"Power =\");\nlcd.setCursor(10,0);\nlcd.print(Power);\nlcd.setCursor(14,0);\nlcd.print(\"W\");"
     },
     {
      "t": "p",
      "html": "8- Read values of right and left sensors of LDRs:"
     },
     {
-     "t": "p",
-     "html": "//Values of the right and left sensors"
-    },
-    {
-     "t": "p",
-     "html": "rightLDR = analogRead(rightLDRpin);"
-    },
-    {
-     "t": "p",
-     "html": "leftLDR = analogRead(leftLDRpin);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "//Values of the right and left sensors\nrightLDR = analogRead(rightLDRpin);\nleftLDR = analogRead(leftLDRpin);"
     },
     {
      "t": "p",
      "html": "9- If conditions for working of servo motor after sensing of right and left LDRs sensors:"
     },
     {
-     "t": "p",
-     "html": "horizontalError = rightLDR - leftLDR; //Difference between the two sensors."
-    },
-    {
-     "t": "p",
-     "html": "if(horizontalError&gt;20) //If the error is greater than 20 then move the tracker to the right"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "trackerLRPos--;"
-    },
-    {
-     "t": "p",
-     "html": "trackerLRPos = constrain (trackerLRPos, 0,179);"
-    },
-    {
-     "t": "p",
-     "html": "trackerLR.write(trackerLRPos);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "else if(horizontalError&lt;-20) //If the error is less than -20 then move the tracker to the left"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "trackerLRPos++;"
-    },
-    {
-     "t": "p",
-     "html": "trackerLRPos = constrain (trackerLRPos, 0,179 );"
-    },
-    {
-     "t": "p",
-     "html": "trackerLR.write(trackerLRPos);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "delay(25);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "horizontalError = rightLDR - leftLDR; //Difference between the two sensors.\nif(horizontalError>20) //If the error is greater than 20 then move the tracker to the right\n{\ntrackerLRPos--;\ntrackerLRPos = constrain (trackerLRPos, 0,179);\ntrackerLR.write(trackerLRPos);\n}\nelse if(horizontalError<-20) //If the error is less than -20 then move the tracker to the left\n{\ntrackerLRPos++;\ntrackerLRPos = constrain (trackerLRPos, 0,179 );\ntrackerLR.write(trackerLRPos);\n}\ndelay(25);\n}"
     },
     {
      "t": "p",

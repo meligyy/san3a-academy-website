@@ -1096,19 +1096,19 @@
     },
     {
      "t": "p",
-     "html": "pause(): Pauses the currently active timer."
+     "html": "<code>pause()</code>: Pauses the currently active timer."
     },
     {
      "t": "p",
-     "html": "resume(): Resumes the currently active timer."
+     "html": "<code>resume()</code>: Resumes the currently active timer."
     },
     {
      "t": "p",
-     "html": "stop(): Stops both timers completely."
+     "html": "<code>stop()</code>: Stops both timers completely."
     },
     {
      "t": "p",
-     "html": "reset(): Resets timers and turn to the initial state."
+     "html": "<code>reset()</code>: Resets timers and turn to the initial state."
     },
     {
      "t": "p",
@@ -1953,8 +1953,9 @@
      "html": "In the third image, the function should flash the active setting section, but instead it hides it. The issue comes from writing:"
     },
     {
-     "t": "p",
-     "html": "needsUpdate != needsUpdate;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "needsUpdate != needsUpdate;"
     },
     {
      "t": "p",
@@ -1965,8 +1966,9 @@
      "html": "What I should have written is:"
     },
     {
-     "t": "p",
-     "html": "needsUpdate = !needsUpdate;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "needsUpdate = !needsUpdate;"
     },
     {
      "t": "p",

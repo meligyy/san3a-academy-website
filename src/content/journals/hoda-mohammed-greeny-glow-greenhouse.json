@@ -374,20 +374,9 @@
      "html": "Double checking with my instructor helped me to finalize the code, as I switched the IR reading into my condition and it didn't work properly first, but when I used the correct reading for each condition;"
     },
     {
-     "t": "p",
-     "html": "if (sensorValue == LOW)"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(Buzzer, HIGH);"
-    },
-    {
-     "t": "p",
-     "html": "else if (sensorValue == HIGH)"
-    },
-    {
-     "t": "p",
-     "html": "digitalWrite(Buzzer, LOW);"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (sensorValue == LOW)\ndigitalWrite(Buzzer, HIGH);\nelse if (sensorValue == HIGH)\ndigitalWrite(Buzzer, LOW);"
     },
     {
      "t": "p",

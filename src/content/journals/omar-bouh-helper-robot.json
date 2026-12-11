@@ -539,32 +539,37 @@
      "html": "This function includes the Bluetooth control code."
     },
     {
-     "t": "li",
-     "html": "void Bluetoothcontrol() { gets the serial communication values and puts them into the char variable."
+     "t": "code",
+     "lang": "arduino",
+     "text": "void Bluetoothcontrol() {"
     },
     {
      "t": "li",
-     "html": "if (Serial.available() &gt; 0) { value = Serial.read(); Serial.println(value); } : Next, these values are checked using the IF condition. Then, if the char value is 'F', the car moves forward. if (value == 'F') forward(),"
+     "html": "gets the serial communication values and puts them into the char variable."
     },
     {
      "t": "li",
-     "html": "else if (value == 'B') { backward() : If the char value is B, the car moves backward."
+     "html": "<code>if (Serial.available() &gt; 0) { value = Serial.read(); Serial.println(value); }</code>: Next, these values are checked using the IF condition. Then, if the char value is 'F', the car moves forward. if (value == 'F') forward(),"
     },
     {
      "t": "li",
-     "html": "else if (value == 'L') { left() : If the char value is L, the car moves left."
+     "html": "<code>else if (value == 'B') { backward()</code>: If the char value is B, the car moves backward."
     },
     {
      "t": "li",
-     "html": "else if (value == 'R') { right(): If the char value is R, the car moves right."
+     "html": "<code>else if (value == 'L') { left()</code>: If the char value is L, the car moves left."
     },
     {
      "t": "li",
-     "html": "else if (value == 'S') { Stop() : If the char value is S, the car is stopped."
+     "html": "<code>else if (value == 'R') { right()</code>: If the char value is R, the car moves right."
     },
     {
      "t": "li",
-     "html": "void Obstacle() { distance = ultrasonic(); : gets the ultrasonic sensor reading and puts it into the variable."
+     "html": "<code>else if (value == 'S') { Stop()</code>: If the char value is S, the car is stopped."
+    },
+    {
+     "t": "li",
+     "html": "<code>void Obstacle() { distance = ultrasonic();</code>: gets the ultrasonic sensor reading and puts it into the variable."
     },
     {
      "t": "li",
@@ -576,15 +581,15 @@
     },
     {
      "t": "li",
-     "html": "if (L &lt; R) { right(); delay(500); Stop(); delay(200); : After, if the left side distance less than the right side distance. The robot turns right."
+     "html": "<code>if (L &lt; R) { right(); delay(500); Stop(); delay(200);</code>: After, if the left side distance less than the right side distance. The robot turns right."
     },
     {
      "t": "li",
-     "html": "else if (L &gt; R) { left(); delay(500); Stop(); delay(200); } : After, if the left side distance more than the right side distance. The robot turns left."
+     "html": "<code>else if (L &gt; R) { left(); delay(500); Stop(); delay(200); }</code>: After, if the left side distance more than the right side distance. The robot turns left."
     },
     {
      "t": "li",
-     "html": "else { forward(); } } : Otherwise, the robot moves forward."
+     "html": "<code>else { forward(); } }</code>: Otherwise, the robot moves forward."
     },
     {
      "t": "p",

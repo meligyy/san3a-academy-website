@@ -578,24 +578,9 @@
      "html": "First"
     },
     {
-     "t": "p",
-     "html": "pixels.setPixelColor(0, pixels.Color(0, 0, 150)); //0 IS the neo number in the serial connection so if I want to control them I'll call them as its position on the serial connection"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "delay(700);"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(6, pixels.Color(0, 0, 0)); // if I want the neo to get off I have to make its color (0,0,0) and then show them"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "pixels.setPixelColor(0, pixels.Color(0, 0, 150)); //0 IS the neo number in the serial connection so if I want to control them I'll call them as its position on the serial connection\npixels.show();\ndelay(700);\npixels.setPixelColor(6, pixels.Color(0, 0, 0)); // if I want the neo to get off I have to make its color (0,0,0) and then show them\npixels.show();"
     },
     {
      "t": "img",

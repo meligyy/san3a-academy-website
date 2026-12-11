@@ -507,24 +507,9 @@
      "html": "I used the Arduino IDE to write the main code of the project"
     },
     {
-     "t": "p",
-     "html": "#include &lt;Arduino.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include \"DFRobotDFPlayerMini.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;IRremote.hpp&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;SoftwareSerial.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include <Arduino.h>\n#include \"DFRobotDFPlayerMini.h\"\n#include <IRremote.hpp>\n#include <SoftwareSerial.h>\n#include <Adafruit_NeoPixel.h>"
     },
     {
      "t": "p",
@@ -551,16 +536,9 @@
      "html": "Adafruit_NeoPixel.h is used to control the LED Strip."
     },
     {
-     "t": "p",
-     "html": "char input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int state = 0;"
-    },
-    {
-     "t": "p",
-     "html": "int vol = 0;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "char input = 0;\nint state = 0;\nint vol = 0;"
     },
     {
      "t": "p",
@@ -579,40 +557,18 @@
      "html": "vol is an integer variable to store the value of volume of the speaker."
     },
     {
-     "t": "p",
-     "html": "#define FPSerial softSerial"
-    },
-    {
-     "t": "p",
-     "html": "#define LED_PIN 9"
-    },
-    {
-     "t": "p",
-     "html": "#define IR_RECEIVE_PIN 2"
-    },
-    {
-     "t": "p",
-     "html": "#define NUMPIXELS 8"
-    },
-    {
-     "t": "p",
-     "html": "#define DELAYVAL 500"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#define FPSerial softSerial\n#define LED_PIN 9\n#define IR_RECEIVE_PIN 2\n#define NUMPIXELS 8\n#define DELAYVAL 500"
     },
     {
      "t": "p",
      "html": "Macros are used to replace identifiers with text strings at compile time. This can be useful for defining constants or for creating abbreviations for commonly used code."
     },
     {
-     "t": "p",
-     "html": "Adafruit_NeoPixel pixels(NUMPIXELS, LED_PIN, NEO_GRB + NEO_KHZ800);"
-    },
-    {
-     "t": "p",
-     "html": "SoftwareSerial softSerial(/*rx =*/4, /*tx =*/5);"
-    },
-    {
-     "t": "p",
-     "html": "DFRobotDFPlayerMini myDFPlayer;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Adafruit_NeoPixel pixels(NUMPIXELS, LED_PIN, NEO_GRB + NEO_KHZ800);\nSoftwareSerial softSerial(/*rx =*/4, /*tx =*/5);\nDFRobotDFPlayerMini myDFPlayer;"
     },
     {
      "t": "li",
@@ -627,148 +583,9 @@
      "html": "Create an object for controlling a DFPlayer Mini MP3 module."
     },
     {
-     "t": "p",
-     "html": "void check_volume(int vol) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.clear();"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 0)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(0, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 4)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(1, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 8)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(2, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 12)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(3, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 16)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(4, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 20)) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(5, pixels.Color(0, 150, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 24)) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; 7; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(i, pixels.Color(150, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((vol &gt;= 28)) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int i = 0; i &lt; 8; i++) {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.setPixelColor(i, pixels.Color(150, 0, 0));"
-    },
-    {
-     "t": "p",
-     "html": "pixels.show();"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void check_volume(int vol) {\npixels.clear();\nif ((vol >= 0)) {\npixels.setPixelColor(0, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 4)) {\npixels.setPixelColor(1, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 8)) {\npixels.setPixelColor(2, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 12)) {\npixels.setPixelColor(3, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 16)) {\npixels.setPixelColor(4, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 20)) {\npixels.setPixelColor(5, pixels.Color(0, 150, 0));\npixels.show();\n}\nif ((vol >= 24)) {\nfor (int i = 0; i < 7; i++) {\npixels.setPixelColor(i, pixels.Color(150, 0, 0));\npixels.show();\n}\nif ((vol >= 28)) {\nfor (int i = 0; i < 8; i++) {\npixels.setPixelColor(i, pixels.Color(150, 0, 0));\npixels.show();\n}"
     },
     {
      "t": "p",
@@ -791,56 +608,9 @@
      "html": "And if the volume reaches a certain value = 24 which is arguably dangerous we switch the color to RED using a for loop looping over the 8 LEDs"
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "pixels.begin();"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "softSerial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "IrReceiver.begin(IR_RECEIVE_PIN, ENABLE_LED_FEEDBACK);"
-    },
-    {
-     "t": "p",
-     "html": "if (!myDFPlayer.begin(FPSerial, true, true)) {"
-    },
-    {
-     "t": "p",
-     "html": "while (true)"
-    },
-    {
-     "t": "p",
-     "html": ";"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volume(10);"
-    },
-    {
-     "t": "p",
-     "html": "vol = myDFPlayer.readVolume();"
-    },
-    {
-     "t": "p",
-     "html": "check_volume(vol);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\npixels.begin();\nSerial.begin(9600);\nsoftSerial.begin(9600);\nIrReceiver.begin(IR_RECEIVE_PIN, ENABLE_LED_FEEDBACK);\nif (!myDFPlayer.begin(FPSerial, true, true)) {\nwhile (true)\n;\n}\nmyDFPlayer.volume(10);\nvol = myDFPlayer.readVolume();\ncheck_volume(vol);\n}"
     },
     {
      "t": "p",
@@ -871,104 +641,9 @@
      "html": "Then we read the value of the volume and pass it to the check_volume function."
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "//IR Code"
-    },
-    {
-     "t": "p",
-     "html": "if (Serial.available() == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "if (IrReceiver.decode()) {"
-    },
-    {
-     "t": "p",
-     "html": "IrReceiver.resume();"
-    },
-    {
-     "t": "p",
-     "html": "if (IrReceiver.decodedIRData.command == 0x18) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volumeUp();"
-    },
-    {
-     "t": "p",
-     "html": "vol = myDFPlayer.readVolume();"
-    },
-    {
-     "t": "p",
-     "html": "check_volume(vol);"
-    },
-    {
-     "t": "p",
-     "html": "} else if (IrReceiver.decodedIRData.command == 0x52) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volumeDown();"
-    },
-    {
-     "t": "p",
-     "html": "vol = myDFPlayer.readVolume();"
-    },
-    {
-     "t": "p",
-     "html": "check_volume(vol);"
-    },
-    {
-     "t": "p",
-     "html": "} else if (IrReceiver.decodedIRData.command == 0x5A) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.next();"
-    },
-    {
-     "t": "p",
-     "html": "} else if (IrReceiver.decodedIRData.command == 0x8) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.previous();"
-    },
-    {
-     "t": "p",
-     "html": "} else if (IrReceiver.decodedIRData.command == 0x1C) {"
-    },
-    {
-     "t": "p",
-     "html": "if (state == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.pause();"
-    },
-    {
-     "t": "p",
-     "html": "state = 1;"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.start();"
-    },
-    {
-     "t": "p",
-     "html": "state = 0;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\n//IR Code\nif (Serial.available() == 0) {\nif (IrReceiver.decode()) {\nIrReceiver.resume();\nif (IrReceiver.decodedIRData.command == 0x18) {\nmyDFPlayer.volumeUp();\nvol = myDFPlayer.readVolume();\ncheck_volume(vol);\n} else if (IrReceiver.decodedIRData.command == 0x52) {\nmyDFPlayer.volumeDown();\nvol = myDFPlayer.readVolume();\ncheck_volume(vol);\n} else if (IrReceiver.decodedIRData.command == 0x5A) {\nmyDFPlayer.next();\n} else if (IrReceiver.decodedIRData.command == 0x8) {\nmyDFPlayer.previous();\n} else if (IrReceiver.decodedIRData.command == 0x1C) {\nif (state == 0) {\nmyDFPlayer.pause();\nstate = 1;\n} else {\nmyDFPlayer.start();\nstate = 0;\n}"
     },
     {
      "t": "p",
@@ -1007,116 +682,9 @@
      "html": "The code also keeps track of the current state of the MP3 player (playing or paused). If the play/pause command is received, the code will toggle the state and call the appropriate function on the DFPlayer Mini module."
     },
     {
-     "t": "p",
-     "html": "if (Serial.available() &gt; 0)"
-    },
-    {
-     "t": "p",
-     "html": "input = Serial.read();"
-    },
-    {
-     "t": "p",
-     "html": "if (input == 'u') {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volumeUp();"
-    },
-    {
-     "t": "p",
-     "html": "vol = myDFPlayer.readVolume();"
-    },
-    {
-     "t": "p",
-     "html": "check_volume(vol);"
-    },
-    {
-     "t": "p",
-     "html": "input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (input == 'd') {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volumeDown();"
-    },
-    {
-     "t": "p",
-     "html": "vol = myDFPlayer.readVolume();"
-    },
-    {
-     "t": "p",
-     "html": "check_volume(vol);"
-    },
-    {
-     "t": "p",
-     "html": "input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (input == 'n') {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.next();"
-    },
-    {
-     "t": "p",
-     "html": "input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (input == 'l') {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.previous();"
-    },
-    {
-     "t": "p",
-     "html": "input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "} else if (input == 'p') {"
-    },
-    {
-     "t": "p",
-     "html": "if (state == 0) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.pause();"
-    },
-    {
-     "t": "p",
-     "html": "state = 1;"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.start();"
-    },
-    {
-     "t": "p",
-     "html": "state = 0;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "input = 0;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "if (Serial.available() > 0)\ninput = Serial.read();\nif (input == 'u') {\nmyDFPlayer.volumeUp();\nvol = myDFPlayer.readVolume();\ncheck_volume(vol);\ninput = 0;\n} else if (input == 'd') {\nmyDFPlayer.volumeDown();\nvol = myDFPlayer.readVolume();\ncheck_volume(vol);\ninput = 0;\n} else if (input == 'n') {\nmyDFPlayer.next();\ninput = 0;\n} else if (input == 'l') {\nmyDFPlayer.previous();\ninput = 0;\n} else if (input == 'p') {\nif (state == 0) {\nmyDFPlayer.pause();\nstate = 1;\n} else {\nmyDFPlayer.start();\nstate = 0;\n}\ninput = 0;\n}"
     },
     {
      "t": "p",

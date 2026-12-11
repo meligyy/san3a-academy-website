@@ -369,7 +369,8 @@
     },
     {
      "t": "h",
-     "text": "void setup ()"
+     "text": "void setup ()",
+     "html": "<code>void setup ()</code>"
     },
     {
      "t": "p",
@@ -389,7 +390,8 @@
     },
     {
      "t": "h",
-     "text": "void updateMenu ()"
+     "text": "void updateMenu ()",
+     "html": "<code>void updateMenu ()</code>"
     },
     {
      "t": "p",
@@ -413,11 +415,12 @@
     },
     {
      "t": "p",
-     "html": "case 5: stay at case 4"
+     "html": "<code>case 5</code>: stay at case 4"
     },
     {
      "t": "h",
-     "text": "void loop ()"
+     "text": "void loop ()",
+     "html": "<code>void loop ()</code>"
     },
     {
      "t": "p",
@@ -437,7 +440,8 @@
     },
     {
      "t": "h",
-     "text": "void executeAction ()"
+     "text": "void executeAction ()",
+     "html": "<code>void executeAction ()</code>"
     },
     {
      "t": "p",
@@ -461,7 +465,8 @@
     },
     {
      "t": "h",
-     "text": "void dot ()"
+     "text": "void dot ()",
+     "html": "<code>void dot ()</code>"
     },
     {
      "t": "p",
@@ -469,27 +474,17 @@
     },
     {
      "t": "h",
-     "text": "void dash ()"
+     "text": "void dash ()",
+     "html": "<code>void dash ()</code>"
     },
     {
      "t": "p",
      "html": "this will be executed when we are in screenNo 2 or 3 or 4\nwhen we push the left button it will add \"-\" to input and the led and buzzer will be on for 400 milliseconds which will be mentioned later in the actions voids"
     },
     {
-     "t": "p",
-     "html": "void action1 () --&gt; learn letters"
-    },
-    {
-     "t": "p",
-     "html": "void action2 () --&gt; practice letters"
-    },
-    {
-     "t": "p",
-     "html": "void action3 () --&gt; practice words"
-    },
-    {
-     "t": "p",
-     "html": "void action4 () --&gt; write sentences"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void action1 () --> learn letters\nvoid action2 () --> practice letters\nvoid action3 () --> practice words\nvoid action4 () --> write sentences"
     }
    ]
   },

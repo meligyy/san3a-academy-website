@@ -372,24 +372,9 @@
      "html": "1- i added all the libraries that i need"
     },
     {
-     "t": "p",
-     "html": "#include \"Arduino.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include \"SoftwareSerial.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include \"DFRobotDFPlayerMini.h\""
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Stepper.h&gt;"
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Servo.h&gt;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "#include \"Arduino.h\"\n#include \"SoftwareSerial.h\"\n#include \"DFRobotDFPlayerMini.h\"\n#include <Stepper.h>\n#include <Servo.h>"
     },
     {
      "t": "p",
@@ -412,52 +397,9 @@
      "html": "5- after that i made (unsigned long ) variables to replace the delay with millis so i can give orders while the music is played ."
     },
     {
-     "t": "p",
-     "html": "Servo openservo;"
-    },
-    {
-     "t": "p",
-     "html": "int opencount = 1;"
-    },
-    {
-     "t": "p",
-     "html": "SoftwareSerial mySoftwareSerial(5, 6); // RX, TX"
-    },
-    {
-     "t": "p",
-     "html": "DFRobotDFPlayerMini myDFPlayer;"
-    },
-    {
-     "t": "p",
-     "html": "void printDetail(uint8_t type, int value);"
-    },
-    {
-     "t": "p",
-     "html": "char data = '0';"
-    },
-    {
-     "t": "p",
-     "html": "int count = 1;"
-    },
-    {
-     "t": "p",
-     "html": "unsigned long currentmillis = 0;"
-    },
-    {
-     "t": "p",
-     "html": "unsigned long musicpreviousmillis = 0;"
-    },
-    {
-     "t": "p",
-     "html": "unsigned long stopplayingmillis = 0;"
-    },
-    {
-     "t": "p",
-     "html": "const unsigned long musicperiod = 500;"
-    },
-    {
-     "t": "p",
-     "html": "const unsigned long stopperiod = 10000;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "Servo openservo;\nint opencount = 1;\nSoftwareSerial mySoftwareSerial(5, 6); // RX, TX\nDFRobotDFPlayerMini myDFPlayer;\nvoid printDetail(uint8_t type, int value);\nchar data = '0';\nint count = 1;\nunsigned long currentmillis = 0;\nunsigned long musicpreviousmillis = 0;\nunsigned long stopplayingmillis = 0;\nconst unsigned long musicperiod = 500;\nconst unsigned long stopperiod = 10000;"
     },
     {
      "t": "p",
@@ -472,20 +414,9 @@
      "html": "8- making variables for the led and its button"
     },
     {
-     "t": "p",
-     "html": "const int stepsPerRevolution = 2038;"
-    },
-    {
-     "t": "p",
-     "html": "Stepper myStepper = Stepper(stepsPerRevolution, 8, 10, 9, 11);"
-    },
-    {
-     "t": "p",
-     "html": "int led = 3;"
-    },
-    {
-     "t": "p",
-     "html": "int ledcount = 1;"
+     "t": "code",
+     "lang": "arduino",
+     "text": "const int stepsPerRevolution = 2038;\nStepper myStepper = Stepper(stepsPerRevolution, 8, 10, 9, 11);\nint led = 3;\nint ledcount = 1;"
     },
     {
      "t": "p",
@@ -520,40 +451,9 @@
      "html": "7- setting up the default angle for the servo motor is 125 degree"
     },
     {
-     "t": "p",
-     "html": "void setup() {"
-    },
-    {
-     "t": "p",
-     "html": "Serial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "mySoftwareSerial.begin(9600);"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.begin(mySoftwareSerial);"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.volume(18);"
-    },
-    {
-     "t": "p",
-     "html": "pinMode(led, OUTPUT);"
-    },
-    {
-     "t": "p",
-     "html": "openservo.attach(12);"
-    },
-    {
-     "t": "p",
-     "html": "openservo.write(125);"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void setup() {\nSerial.begin(9600);\nmySoftwareSerial.begin(9600);\nmyDFPlayer.begin(mySoftwareSerial);\nmyDFPlayer.volume(18);\npinMode(led, OUTPUT);\nopenservo.attach(12);\nopenservo.write(125);\n}"
     },
     {
      "t": "p",
@@ -572,28 +472,9 @@
      "html": "3- making the variable currentmillis = millis so we can use millis in our code"
     },
     {
-     "t": "p",
-     "html": "void loop() {"
-    },
-    {
-     "t": "p",
-     "html": "while (Serial.available() == 0)"
-    },
-    {
-     "t": "p",
-     "html": ";"
-    },
-    {
-     "t": "p",
-     "html": "data = Serial.read();"
-    },
-    {
-     "t": "p",
-     "html": "Serial.println(data);"
-    },
-    {
-     "t": "p",
-     "html": "currentmillis = millis();"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void loop() {\nwhile (Serial.available() == 0)\n;\ndata = Serial.read();\nSerial.println(data);\ncurrentmillis = millis();"
     },
     {
      "t": "p",
@@ -616,36 +497,9 @@
      "html": "If i used only (play) function it will work only once"
     },
     {
-     "t": "p",
-     "html": "void playingMusic() {"
-    },
-    {
-     "t": "p",
-     "html": "if (currentmillis - musicpreviousmillis &gt;= musicperiod) {"
-    },
-    {
-     "t": "p",
-     "html": "musicpreviousmillis = currentmillis;"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '6') &amp;&amp; (count == 1)) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.start();"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.play(1);"
-    },
-    {
-     "t": "p",
-     "html": "count++;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void playingMusic() {\nif (currentmillis - musicpreviousmillis >= musicperiod) {\nmusicpreviousmillis = currentmillis;\nif ((data == '6') && (count == 1)) {\nmyDFPlayer.start();\nmyDFPlayer.play(1);\ncount++;\n}"
     },
     {
      "t": "p",
@@ -656,32 +510,9 @@
      "html": "but this time if (data) = 6 and (count)= 2 stop the music then make the (count) = 1 again ,So i can start the code over again ."
     },
     {
-     "t": "p",
-     "html": "void stopmusic(){"
-    },
-    {
-     "t": "p",
-     "html": "if (currentmillis-stopplayingmillis &gt;= stopperiod){"
-    },
-    {
-     "t": "p",
-     "html": "stopplayingmillis = currentmillis;"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '6') &amp;&amp; (count == 2)) {"
-    },
-    {
-     "t": "p",
-     "html": "myDFPlayer.pause();"
-    },
-    {
-     "t": "p",
-     "html": "count = 1;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void stopmusic(){\nif (currentmillis-stopplayingmillis >= stopperiod){\nstopplayingmillis = currentmillis;\nif ((data == '6') && (count == 2)) {\nmyDFPlayer.pause();\ncount = 1;\n}"
     },
     {
      "t": "p",
@@ -700,72 +531,9 @@
      "html": "I used analog with the led to lower the voltage because the led takes more than 3.5 v and less than 5 v so i decided to use that for making it work properly"
     },
     {
-     "t": "p",
-     "html": "void liftupmechanism(){"
-    },
-    {
-     "t": "p",
-     "html": "if (data == '4') {"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.setSpeed(15);"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.step(-700);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if (data == '3') {"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.setSpeed(15);"
-    },
-    {
-     "t": "p",
-     "html": "myStepper.step(700);"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '5') &amp;&amp; (ledcount == 1)) {"
-    },
-    {
-     "t": "p",
-     "html": "analogWrite(led, 225);"
-    },
-    {
-     "t": "p",
-     "html": "ledcount++;"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '5') &amp;&amp; (ledcount == 2)) {"
-    },
-    {
-     "t": "p",
-     "html": "analogWrite(led, 0);"
-    },
-    {
-     "t": "p",
-     "html": "ledcount = 1;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void liftupmechanism(){\nif (data == '4') {\nmyStepper.setSpeed(15);\nmyStepper.step(-700);\n}\nif (data == '3') {\nmyStepper.setSpeed(15);\nmyStepper.step(700);\n}\nif ((data == '5') && (ledcount == 1)) {\nanalogWrite(led, 225);\nledcount++;\n} else {\nif ((data == '5') && (ledcount == 2)) {\nanalogWrite(led, 0);\nledcount = 1;\n}"
     },
     {
      "t": "p",
@@ -776,72 +544,18 @@
      "html": "i used sweep code with delay 50 millisecond between every angle to give smooth sweep"
     },
     {
-     "t": "p",
-     "html": "void openmechanism(){"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '1') &amp;&amp; (opencount == 1)) {"
+     "t": "code",
+     "lang": "arduino",
+     "text": "void openmechanism(){\nif ((data == '1') && (opencount == 1)) {"
     },
     {
      "t": "p",
      "html": "a"
     },
     {
-     "t": "p",
-     "html": "for (int pos = 125; pos &gt;= 0; pos = pos - 1)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "openservo.write(pos);"
-    },
-    {
-     "t": "p",
-     "html": "delay(50);"
-    },
-    {
-     "t": "p",
-     "html": "opencount=2;"
-    },
-    {
-     "t": "p",
-     "html": "}"
-    },
-    {
-     "t": "p",
-     "html": "} else {"
-    },
-    {
-     "t": "p",
-     "html": "if ((data == '1') &amp;&amp; (opencount == 2)) {"
-    },
-    {
-     "t": "p",
-     "html": "for (int pos = 0; pos &lt;= 125; pos = pos + 1)"
-    },
-    {
-     "t": "p",
-     "html": "{"
-    },
-    {
-     "t": "p",
-     "html": "openservo.write(pos);"
-    },
-    {
-     "t": "p",
-     "html": "delay(50);"
-    },
-    {
-     "t": "p",
-     "html": "opencount = 1;"
-    },
-    {
-     "t": "p",
-     "html": "}"
+     "t": "code",
+     "lang": "arduino",
+     "text": "for (int pos = 125; pos >= 0; pos = pos - 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount=2;\n}\n} else {\nif ((data == '1') && (opencount == 2)) {\nfor (int pos = 0; pos <= 125; pos = pos + 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount = 1;\n}"
     }
    ]
   },
