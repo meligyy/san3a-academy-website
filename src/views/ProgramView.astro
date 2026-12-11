@@ -376,8 +376,8 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
         {/* every graduate's Maker Journal, in the blog (owner, 2026-12) */}
         {p.slug === 'maker-diploma' && journals.length > 0 && (
           <div class="proj-journals">
-            <p>{lang === 'ar' ? `كل خريج بيوثّق مشروعه خطوة بخطوة في «Maker Journal». اقرا ${num(journals.length, lang, true)} يومية بكلام أصحابها.` : `Every graduate documents the build step by step in a Maker Journal. Read ${num(journals.length, lang, true)} of them, in the makers’ own words.`}</p>
-            <a class="btn btn-primary" href={lp(lang, '/blog/journals/')}><Icon name="journal" />{lang === 'ar' ? 'اقرا يوميات الميكرز' : 'Read the Maker Journals'}</a>
+            <p>{lang === 'ar' ? `كل خريج بيوثّق مشروعه خطوة بخطوة في «جورنال الميكر» بتاعه. اقرأ يوميات ${num(journals.length, lang, true)} مشروع تخرج بكلام أصحابها.` : `Every graduate documents the build step by step in a Maker Journal. Read ${num(journals.length, lang, true)} of them, in the makers’ own words.`}</p>
+            <a class="btn btn-primary" href={lp(lang, '/blog/journals/')}><Icon name="journal" />{lang === 'ar' ? 'اقرأ يوميات الميكرز' : 'Read the Maker Journals'}</a>
           </div>
         )}
       </div>

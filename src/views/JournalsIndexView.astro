@@ -7,7 +7,7 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import { url, lp, num } from '../lib/url.js';
 import { s } from '../i18n/ui.js';
 import { seo } from '../lib/seo.js';
-import { journals, ROUNDS, ROUND_COUNT, THEMES, roundLabel, label } from '../lib/journals.js';
+import { journals, ROUNDS, ROUND_COUNT, THEMES, roundLabel, label, arCount, AR_PROJECTS } from '../lib/journals.js';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
@@ -18,10 +18,10 @@ const T = ar
   ? {
       title: 'يوميات الميكرز', seo: 'يوميات الميكرز: مشاريع تخرج دبلومة الميكر', eyebrow: 'دبلومة الميكر',
       desc: `${n(journals.length)} مشروع تخرج من دبلومة الميكر موثّقين بإيد أصحابها: الفكرة والتصميم والإلكترونيات والكود والاختبار لكل مشروع.`,
-      lead: `كل متعلم في دبلومة الميكر بيوثّق مشروعه في «Maker Journal» مفتوح: الفكرة، والتصميم والتصنيع، والإلكترونيات، والكود، والاختبار. هنا ${n(journals.length)} مشروع تخرج من ${n(ROUND_COUNT)} دفعة، بكلام أصحابها.`,
-      projects: 'مشروع تخرج', rounds: 'دفعة', themes: 'مجال', search: 'دوّر باسم الميكر أو المشروع', round: 'الدفعة', allRounds: 'كل الدفعات', theme: 'المجال', allThemes: 'كل المجالات',
-      all: 'كل اليوميات', count: (x) => `${n(x)} ${x >= 3 && x <= 10 ? 'يوميات' : 'يومية'}`, none: 'مفيش يوميات مطابقة. جرّب اسم أو مجال تاني.', more: 'اعرض أكتر', video: 'فيديو',
-      ctaK: 'دبلومة الميكر', ctaT: 'ابني مشروعك وابدأ الـMaker Journal بتاعك', ctaP: 'دبلومة الميكر بتاخدك من الفكرة لنموذج شغّال في ١١ أسبوع، بالتصميم والتصنيع الرقمي والإلكترونيات والبرمجة.', ctaB: 'اعرف عن دبلومة الميكر',
+      lead: `كل متعلم في دبلومة الميكر بيوثّق مشروعه في «جورنال الميكر» بتاعه: الفكرة، والتصميم والتصنيع، والإلكترونيات، والكود، والاختبار. هنا ${n(journals.length)} مشروع تخرج من ${arCount(ROUND_COUNT, ['', 'دفعة واحدة', 'دفعتين', 'دفعات', 'دفعة'])}، بكلام أصحابها.`,
+      projects: 'مشروع تخرج', rounds: ROUND_COUNT >= 3 && ROUND_COUNT <= 10 ? 'دفعات' : 'دفعة', themes: THEMES.length >= 3 && THEMES.length <= 10 ? 'مجالات' : 'مجال', search: 'دوّر باسم الميكر أو المشروع', round: 'الدفعة', allRounds: 'كل الدفعات', theme: 'المجال', allThemes: 'كل المجالات',
+      all: 'كل اليوميات', count: (x) => arCount(x, AR_PROJECTS), none: 'مفيش مشاريع مطابقة. جرّب اسم أو مجال تاني.', more: 'اعرض أكتر', video: 'فيديو',
+      ctaK: 'دبلومة الميكر', ctaT: 'ابني مشروعك وابدأ «جورنال الميكر» بتاعك', ctaP: 'دبلومة الميكر بتاخدك من الفكرة لنموذج شغّال في ١١ أسبوع، بالتصميم والتصنيع الرقمي والإلكترونيات والبرمجة.', ctaB: 'اعرف أكتر عن دبلومة الميكر',
       untitled: 'مشروع التخرج',
     }
   : {
@@ -55,9 +55,9 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
           <p class="lead">{T.lead}</p>
         </div>
         <ul class="jx-stats">
-          <li><b class="ltr">{n(journals.length)}</b><span>{T.projects}</span></li>
-          <li><b class="ltr">{n(ROUND_COUNT)}</b><span>{T.rounds}</span></li>
-          <li><b class="ltr">{n(THEMES.length)}</b><span>{T.themes}</span></li>
+          <li><b class="ltr">{num(journals.length, lang)}</b><span>{T.projects}</span></li>
+          <li><b class="ltr">{num(ROUND_COUNT, lang)}</b><span>{T.rounds}</span></li>
+          <li><b class="ltr">{num(THEMES.length, lang)}</b><span>{T.themes}</span></li>
         </ul>
       </div>
       <div class="jx-tools" data-jx-tools>
@@ -88,7 +88,7 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
     <div class="container">
       <div class="jx-bar">
         <h2 class="jx-label" id="jx-all">{T.all}</h2>
-        <p class="jx-count" data-jx-count aria-live="polite" data-one={ar ? 'يومية' : 'journal'}>{T.count(journals.length)}</p>
+        <p class="jx-count" data-jx-count aria-live="polite" >{T.count(journals.length)}</p>
       </div>
       <ul class="jx-grid" data-jx-grid>
         {journals.map((j) => (
@@ -133,7 +133,11 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
       var more = d.querySelector('[data-jx-more]'), none = d.querySelector('[data-jx-none]'), count = d.querySelector('[data-jx-count]');
       var STEP = 24, shown = STEP, ar = d.documentElement.lang === 'ar';
       var num = function (x) { return ar ? String(x).replace(/\d/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[c]; }) : String(x); };
-      var label = function (x) { return ar ? num(x) + ' ' + (x >= 3 && x <= 10 ? 'يوميات' : 'يومية') : num(x) + ' ' + (x === 1 ? 'journal' : 'journals'); };
+      var label = function (x) {
+        if (!ar) return num(x) + ' ' + (x === 1 ? 'journal' : 'journals');
+        if (x === 0) return 'مفيش مشاريع'; if (x === 1) return 'مشروع واحد'; if (x === 2) return 'مشروعين';
+        var m = x % 100; return num(x) + ' ' + (m >= 3 && m <= 10 ? 'مشاريع' : 'مشروع');
+      };
       var norm = function (s) { return (s || '').toLowerCase().trim(); };
       var p = new URLSearchParams(location.search);
       if (p.get('q')) qIn.value = p.get('q');

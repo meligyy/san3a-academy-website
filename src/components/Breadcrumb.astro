@@ -13,7 +13,7 @@ const last = items.length - 1;
   {items.map((it, i) => (
     <>
       {i > 0 && <span class="bc-sep" aria-hidden="true">/</span>}
-      {it.href && i < last ? <a href={lp(lang, it.href)}>{it.label}</a> : <span aria-current={i === last ? 'page' : undefined}>{it.label}</span>}
+      {it.href && i < last ? <a href={lp(lang, it.href)}><bdi>{it.label}</bdi></a> : <span aria-current={i === last ? 'page' : undefined}><bdi>{it.label}</bdi></span>}
     </>
   ))}
 </nav>

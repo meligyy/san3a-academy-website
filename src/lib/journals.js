@@ -15,7 +15,28 @@ export const journals = Object.values(modules)
 
 export const getJournal = (slug) => journals.find((j) => j.slug === slug);
 
+// a journal can repeat a template section (e.g. two "Project Shots" blocks): one section per key, in order
+for (const j of journals) {
+  const merged = [];
+  for (const p of j.parts || []) {
+    const same = merged.find((m) => m.key === p.key);
+    if (same) same.blocks = same.blocks.concat(p.blocks); else merged.push({ key: p.key, blocks: [...p.blocks] });
+  }
+  j.parts = merged;
+}
+
 const AR_DIGITS = (s) => String(s).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]);
+
+/** Arabic counted nouns, as programCount does: none / one / two / 3–10 plural / 11+ singular.
+ *  forms: [none, one, two, plural, singular] */
+export function arCount(n, forms) {
+  if (n === 0) return forms[0];
+  if (n === 1) return forms[1];
+  if (n === 2) return forms[2];
+  const m = n % 100;
+  return `${AR_DIGITS(n)} ${m >= 3 && m <= 10 ? forms[3] : forms[4]}`;
+}
+export const AR_PROJECTS = ['مفيش مشاريع', 'مشروع واحد', 'مشروعين', 'مشاريع', 'مشروع'];
 
 /** "Summer 2024" -> "Summer 2024" / "صيف ٢٠٢٤"; the index's extra showcases have no round. */
 export function roundLabel(round, lang) {
@@ -71,7 +92,7 @@ const AR = {
   'Maker Tool & Machine': 'أداة وماكينة ميكر',
   'Medication Aid': 'مساعد لمواعيد الدوا',
   'Organizer & Storage': 'منظّم وتخزين',
-  'Outdoor Structure': 'هيكل خارجي',
+  'Outdoor Structure': 'مظلة ومساحة خارجية',
   'Pet Care Device': 'جهاز لرعاية الحيوانات',
   'Rehab & Therapy Device': 'جهاز علاج وتأهيل',
   'Robot Arm': 'ذراع روبوت',

@@ -17,11 +17,11 @@ const ar = lang === 'ar';
 const T = ar
   ? {
       kicker: 'Maker Journal', journals: 'يوميات الميكرز', by: 'بقلم', fp: 'مشروع تخرج في دبلومة الميكر', untitled: 'مشروع التخرج',
-      demo: 'شوف فيديو المشروع', full: 'الـMaker Journal كامل على Google Sites', toc: 'في اليومية دي', video: 'شغّل الفيديو',
-      videoDrive: 'شوف الفيديو على Google Drive', note: (n) => `دي مختارات من يومية ${n} بكلام صاحب المشروع نفسه. اليومية كاملة، بكل الصور واليوميات الأسبوعية، موجودة على Google Sites.`,
-      more: 'باقي صفحات اليومية', related: 'يوميات تانية من نفس المجال', all: 'كل يوميات الميكرز', prev: 'اليومية اللي قبلها', next: 'اليومية اللي بعدها',
-      ctaK: 'دبلومة الميكر', ctaT: 'عايز تبني مشروعك؟', ctaP: 'المشروع ده اتبنى في دبلومة الميكر: من الفكرة لنموذج شغّال في ١١ أسبوع.', ctaB: 'اعرف عن دبلومة الميكر',
-      photo: (p) => `صورة من يومية ${j.name}: ${p}`,
+      demo: 'شوف فيديو المشروع', full: 'اليوميات كاملة على Google Sites', toc: 'في الصفحة دي', video: 'شغّل الفيديو',
+      videoDrive: 'شوف الفيديو على Google Drive', note: (n) => `دي مختارات من يوميات ${n}، منقولة زي ما اتكتبت. اليوميات كاملة، بكل الصور وصفحات كل أسبوع، موجودة على Google Sites.`,
+      more: 'باقي صفحات اليوميات', related: 'يوميات تانية من نفس المجال', all: 'كل يوميات الميكرز', prev: 'المشروع اللي قبله', next: 'المشروع اللي بعده',
+      ctaK: 'دبلومة الميكر', ctaT: 'عايز تبني مشروعك؟', ctaP: 'المشروع ده اتبنى في دبلومة الميكر: من الفكرة لنموذج شغّال في ١١ أسبوع.', ctaB: 'اعرف أكتر عن دبلومة الميكر',
+      photo: (p) => `صورة من يوميات ${j.name}: ${p}`,
     }
   : {
       kicker: 'Maker Journal', journals: 'Maker Journals', by: 'By', fp: 'Maker Diploma final project', untitled: 'Final project',
@@ -44,7 +44,7 @@ const groups = (blocks) => {
   return out;
 };
 // a paragraph written in Arabic reads right to left inside the English journal
-const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
+const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); if (/[;{}]|\/\/|\w\(/.test(t)) return false; return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
 const yt = j.videos.find((v) => v.yt);
 const firstVideoHref = yt ? `https://www.youtube.com/watch?v=${yt.yt}` : j.videos[0]?.drive ? `https://drive.google.com/file/d/${j.videos[0].drive}/view` : null;
 // neighbours in the list (newest round first) and journals on the same theme
@@ -53,7 +53,7 @@ const prev = i > 0 ? journals[i - 1] : null;
 const next = i < journals.length - 1 ? journals[i + 1] : null;
 const related = journals.filter((x) => x.slug !== j.slug && x.theme && x.theme === j.theme && x.cover).sort((a, b) => (b.round === j.round) - (a.round === j.round) || b.roundKey - a.roundKey).slice(0, 3);
 const desc = ar
-  ? `${title} لـ${j.name}: مشروع تخرج في دبلومة الميكر (${round})، من الفكرة لنموذج متجرّب، بكلام صاحب المشروع.`
+  ? `${title} لـ${j.name}: مشروع تخرج في دبلومة الميكر (${round})، من الفكرة لنموذج متجرّب، زي ما اتكتب في اليوميات.`
   : `${title} by ${j.name}: a Maker Diploma final project (${round}), from idea to tested prototype, in the maker’s own words.`;
 const S = seo(Astro.site);
 const pageUrl = S.page(lang, `/blog/journals/${j.slug}/`);
