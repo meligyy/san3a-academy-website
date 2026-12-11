@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-esraadarsha",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/home"
-  },
-  {
    "title": "Week 0",
    "url": "https://sites.google.com/san3atech.com/md23s-esraadarsha/week-0"
   },
@@ -59,10 +55,10 @@
  "cover": {
   "src": "/journals/esraa-darsha-smart-desk-lamp/cover.jpg",
   "w": 1000,
-  "h": 1393
+  "h": 648
  },
  "videos": [],
- "words": 2147,
+ "words": 2121,
  "thin": false,
  "excerpt": "My project idea revolves around creating a smart desk lamp unit that can sense the ambient light and adjust its brightness accordingly.",
  "parts": [
@@ -87,12 +83,6 @@
      "html": "Design"
     },
     {
-     "t": "img",
-     "src": "/journals/esraa-darsha-smart-desk-lamp/01.webp",
-     "w": 800,
-     "h": 518
-    },
-    {
      "t": "p",
      "html": "I used Fusion 360 to design a lighting unit consisting of two parts: an upper butterfly-shaped section for the lighting and a closed lower section containing all the components and electronics used in this device."
     },
@@ -110,10 +100,6 @@
     },
     {
      "t": "p",
-     "html": "1."
-    },
-    {
-     "t": "p",
      "html": "I began working on the upper part by creating a sketch consisting of butterfly-shaped arcs using the Arc and Line tools. I utilized the Fillet feature to make the shape smoother and more symmetrical."
     },
     {
@@ -122,15 +108,7 @@
     },
     {
      "t": "p",
-     "html": "2."
-    },
-    {
-     "t": "p",
      "html": "I extruded it by 2 cm because I calculated the dimensions of the LED strip, which has a width of 1 cm."
-    },
-    {
-     "t": "p",
-     "html": "3."
     },
     {
      "t": "p",
@@ -138,15 +116,7 @@
     },
     {
      "t": "p",
-     "html": "4."
-    },
-    {
-     "t": "p",
      "html": "I drew a circle sketch in the middle of the shape from the top, and then I extruded it to create the entry point for the thread that connects to the magnet."
-    },
-    {
-     "t": "p",
-     "html": "5."
     },
     {
      "t": "p",
@@ -155,10 +125,6 @@
     {
      "t": "p",
      "html": "The steps for designing the box."
-    },
-    {
-     "t": "p",
-     "html": "1."
     },
     {
      "t": "p",
@@ -174,15 +140,7 @@
     },
     {
      "t": "p",
-     "html": ".4"
-    },
-    {
-     "t": "p",
      "html": "Then I extruded the inner shape by the full length of the shape."
-    },
-    {
-     "t": "p",
-     "html": ".3"
     },
     {
      "t": "p",
@@ -190,15 +148,7 @@
     },
     {
      "t": "p",
-     "html": ".5"
-    },
-    {
-     "t": "p",
      "html": "I created a new component for the base of the shape, drew a sketch, added holes, and created T-slots on all sides."
-    },
-    {
-     "t": "p",
-     "html": "6."
     },
     {
      "t": "p",
@@ -206,15 +156,7 @@
     },
     {
      "t": "p",
-     "html": ".8"
-    },
-    {
-     "t": "p",
      "html": "I created an Arduino project on the base so that I could transfer the circuits that I will attach to the Arduino on the base using screws."
-    },
-    {
-     "t": "p",
-     "html": "7."
     },
     {
      "t": "p",
@@ -222,15 +164,7 @@
     },
     {
      "t": "p",
-     "html": ".9"
-    },
-    {
-     "t": "p",
      "html": "I designed an Arduino project on the side to create openings for the Arduino to ensure it can connect to the Arduino."
-    },
-    {
-     "t": "p",
-     "html": "10."
     },
     {
      "t": "p",
@@ -238,23 +172,11 @@
     },
     {
      "t": "p",
-     "html": "12."
-    },
-    {
-     "t": "p",
      "html": "Next, I inserted the limit switch."
     },
     {
      "t": "p",
-     "html": "14."
-    },
-    {
-     "t": "p",
      "html": "Then, I sketched the part where the limit switch is securely fastened with screws."
-    },
-    {
-     "t": "p",
-     "html": "11."
     },
     {
      "t": "p",
@@ -266,15 +188,7 @@
     },
     {
      "t": "p",
-     "html": ".13"
-    },
-    {
-     "t": "p",
      "html": "I created a sketch for the part where the limit switch will be mounted."
-    },
-    {
-     "t": "p",
-     "html": "15."
     },
     {
      "t": "p",
@@ -282,15 +196,7 @@
     },
     {
      "t": "p",
-     "html": "17."
-    },
-    {
-     "t": "p",
      "html": "I inserted the motor driver and placed it on the inside of the box."
-    },
-    {
-     "t": "p",
-     "html": "19."
     },
     {
      "t": "p",
@@ -298,23 +204,11 @@
     },
     {
      "t": "p",
-     "html": "16."
-    },
-    {
-     "t": "p",
      "html": "I created a new component and sketched the roof of the box."
     },
     {
      "t": "p",
-     "html": ".18"
-    },
-    {
-     "t": "p",
      "html": "I created a project for the motor driver to create openings for its placement on this side."
-    },
-    {
-     "t": "p",
-     "html": "Softwares"
     },
     {
      "t": "p",
@@ -341,12 +235,8 @@
      "html": "I divided the body so that I could 3D print it using a 3D printer, and I did this by creating a split in Fusion 360"
     },
     {
-     "t": "p",
-     "html": "Printer settings"
-    },
-    {
      "t": "img",
-     "src": "/journals/esraa-darsha-smart-desk-lamp/02.webp",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/01.webp",
      "w": 800,
      "h": 901
     }
@@ -366,12 +256,6 @@
     {
      "t": "p",
      "html": "Tools"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-darsha-smart-desk-lamp/03.webp",
-     "w": 715,
-     "h": 390
     },
     {
      "t": "p",
@@ -440,6 +324,12 @@
     {
      "t": "p",
      "html": "In order to make the power source solely reliant on the adapter and not draw power from the Arduino connection, I connected the 9V to the VIN pin on the Arduino."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/02.webp",
+     "w": 800,
+     "h": 987
     }
    ]
   },
@@ -749,9 +639,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/esraa-darsha-smart-desk-lamp/04.webp",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/03.webp",
      "w": 800,
-     "h": 1055
+     "h": 1054
     },
     {
      "t": "p",
@@ -771,9 +661,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/esraa-darsha-smart-desk-lamp/05.webp",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/04.webp",
      "w": 800,
-     "h": 1055
+     "h": 1054
     },
     {
      "t": "p",
@@ -836,6 +726,12 @@
     {
      "t": "p",
      "html": "We pressed the button next to the file, and then the previously unsaved files appeared."
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-darsha-smart-desk-lamp/05.webp",
+     "w": 800,
+     "h": 518
     }
    ]
   },
@@ -845,34 +741,35 @@
     {
      "t": "p",
      "html": "If I had more time, I would have designed the top surface of the box to function as a wireless charger for mobile phones."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1QgpbCYALjqtixp2xCGu_2SIt7g98woDw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ino file</a>"
     },
     {
      "t": "p",
-     "html": "Ino file"
+     "html": "<a href=\"https://drive.google.com/file/d/1OQVhw8uB5nO7JkMXQmwiHSARCmVvHnEe/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL file</a>"
     },
     {
      "t": "p",
-     "html": "STL file"
+     "html": "<a href=\"https://drive.google.com/file/d/1tj2jkNfVWPMYyQFPZgbLEEF2vJ1-PyLV/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL file 2</a>"
     },
     {
      "t": "p",
-     "html": "STL file 2"
+     "html": "<a href=\"https://drive.google.com/file/d/1fN9Z6pDNT97TXJ25uJ13LRVQ3YL22oo_/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF file</a>"
     },
     {
      "t": "p",
-     "html": "DXF file"
+     "html": "<a href=\"https://drive.google.com/file/d/1J4PNt1nYfPrj7ONQXQc-vd_8mDJVCkBX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Butterfly part F3d</a>"
     },
     {
      "t": "p",
-     "html": "Butterfly part F3d"
-    },
-    {
-     "t": "p",
-     "html": "Box F3z"
+     "html": "<a href=\"https://drive.google.com/file/d/1T-i3BaikWqpfG4j5PhpjS-zVDnzp1bRH/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box F3z</a>"
     }
    ]
   }

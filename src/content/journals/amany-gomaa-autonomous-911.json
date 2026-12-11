@@ -62,7 +62,7 @@
    "yt": "vzKjqQZ65-Y"
   }
  ],
- "words": 1580,
+ "words": 1508,
  "thin": false,
  "excerpt": "There are many reported death cases because of fire accidents. There are different reasons that increase the severity of the fire accidents:",
  "parts": [
@@ -139,36 +139,6 @@
      "html": "Add top cover and is fixed by four captive nut"
     },
     {
-     "t": "img",
-     "src": "/journals/amany-gomaa-autonomous-911/01.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
-     "t": "p",
-     "html": "Front Side"
-    },
-    {
-     "t": "p",
-     "html": "Top Cover"
-    },
-    {
-     "t": "p",
-     "html": "Base Bottom"
-    },
-    {
-     "t": "p",
-     "html": "Back Side"
-    },
-    {
-     "t": "p",
-     "html": "Left Side"
-    },
-    {
-     "t": "p",
-     "html": "Right Side"
-    },
-    {
      "t": "p",
      "html": "Assembly steps"
     },
@@ -185,6 +155,12 @@
      "html": "I used Prusa I3 MK2 printer to read the .gcode file &amp; print the 3D physical object"
     },
     {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/01.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
      "t": "h",
      "text": "Cura snapshot"
     },
@@ -192,7 +168,7 @@
      "t": "img",
      "src": "/journals/amany-gomaa-autonomous-911/02.webp",
      "w": 800,
-     "h": 545
+     "h": 546
     },
     {
      "t": "p",
@@ -203,12 +179,6 @@
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/amany-gomaa-autonomous-911/03.webp",
-     "w": 800,
-     "h": 748
-    },
     {
      "t": "p",
      "html": "The project circuit:"
@@ -501,73 +471,7 @@
     },
     {
      "t": "p",
-     "html": "TinkerCad"
-    },
-    {
-     "t": "p",
-     "html": "Arduino"
-    },
-    {
-     "t": "p",
-     "html": "Fusion360"
-    },
-    {
-     "t": "p",
-     "html": "laser works"
-    },
-    {
-     "t": "p",
      "html": "Ultimaker Cura 5.2.1"
-    },
-    {
-     "t": "p",
-     "html": "BreadBoard"
-    },
-    {
-     "t": "p",
-     "html": "PLA"
-    },
-    {
-     "t": "p",
-     "html": "Wires"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "Relay"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "img",
-     "src": "/journals/amany-gomaa-autonomous-911/04.webp",
-     "w": 767,
-     "h": 834
-    },
-    {
-     "t": "p",
-     "html": "MDF"
-    },
-    {
-     "t": "p",
-     "html": "Screws and nuts"
-    },
-    {
-     "t": "p",
-     "html": "Bulb"
-    },
-    {
-     "t": "p",
-     "html": "Fire Sensor"
-    },
-    {
-     "t": "p",
-     "html": "On-Off switch"
     },
     {
      "t": "h",
@@ -666,6 +570,12 @@
      "html": "Negative terminal to bread board GND"
     },
     {
+     "t": "img",
+     "src": "/journals/amany-gomaa-autonomous-911/03.webp",
+     "w": 800,
+     "h": 1185
+    },
+    {
      "t": "p",
      "html": "Step2: Fix the four captive nuts in the 4 sides"
     },
@@ -695,7 +605,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/amany-gomaa-autonomous-911/05.webp",
+     "src": "/journals/amany-gomaa-autonomous-911/04.webp",
      "w": 800,
      "h": 889
     },
@@ -743,15 +653,17 @@
     },
     {
      "t": "li",
-     "html": "Power from Arduino pin was not enough to power the bulbWhen I connected Bulb directly to the Arduino and activate the pin, the bulb did not operateI tried to connect the Arduino to the 9v adaptor instead of USB, howvere it did not work as well"
+     "html": "Power from Arduino pin was not enough to power the bulb"
     },
     {
      "t": "li",
-     "html": "When I connected Bulb directly to the Arduino and activate the pin, the bulb did not operate"
+     "html": "When I connected Bulb directly to the Arduino and activate the pin, the bulb did not operate",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I tried to connect the Arduino to the 9v adaptor instead of USB, howvere it did not work as well"
+     "html": "I tried to connect the Arduino to the 9v adaptor instead of USB, howvere it did not work as well",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -817,22 +729,19 @@
     {
      "t": "li",
      "html": "Suction fan to operate with the buzzer and bulb to reduce the impacts of the smoke"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1_wqpnghDy4QiNJRQmZY8BMedbb0F5-Yk?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">*dxf files</a>"
     },
     {
      "t": "p",
-     "html": "project code *ino"
-    },
-    {
-     "t": "p",
-     "html": "*dxf files"
-    },
-    {
-     "t": "p",
-     "html": "fusion files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1eK7W5Vc-Me_LdA63Ig5deZGLmfCAl2Sj?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion files</a>"
     }
    ]
   }

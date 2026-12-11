@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/view/mariam-maamon",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/view/mariam-maamon/home"
-  },
-  {
    "title": "Final Project Showcasing",
    "url": "https://sites.google.com/view/mariam-maamon/final-project-showcasing"
   },
@@ -54,15 +50,15 @@
  ],
  "cover": {
   "src": "/journals/mariam-maamon-pocket-robotic-arm/cover.jpg",
-  "w": 755,
-  "h": 489
+  "w": 1000,
+  "h": 544
  },
  "videos": [
   {
    "yt": "gH8kPhX0Hhw"
   }
  ],
- "words": 789,
+ "words": 765,
  "thin": false,
  "excerpt": "A pocket size robotic arm to grip objects, controlled by potentiometers, inspired by MeArm design.",
  "parts": [
@@ -155,12 +151,6 @@
      "html": "n- Finally save DXF files for each component using DXF4Laser ADD IN."
     },
     {
-     "t": "img",
-     "src": "/journals/mariam-maamon-pocket-robotic-arm/01.webp",
-     "w": 799,
-     "h": 554
-    },
-    {
      "t": "p",
      "html": "1- Import DXF files to Laserwork"
     },
@@ -178,9 +168,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/mariam-maamon-pocket-robotic-arm/02.webp",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/01.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     }
    ]
   },
@@ -245,7 +235,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mariam-maamon-pocket-robotic-arm/03.webp",
+     "src": "/journals/mariam-maamon-pocket-robotic-arm/02.webp",
      "w": 800,
      "h": 751
     },
@@ -350,12 +340,6 @@
     {
      "t": "p",
      "html": "12- Finally the arm !"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mariam-maamon-pocket-robotic-arm/04.webp",
-     "w": 639,
-     "h": 147
     }
    ]
   },
@@ -415,38 +399,6 @@
     {
      "t": "li",
      "html": "Add a sensor, ultrasonic for example attached to the gripper to detect how the gripper is close to the object, this change needs some edits in the gripper construction parts."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "meArm.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Arm base.dxf"
-    },
-    {
-     "t": "p",
-     "html": "enclosure top.dxf"
-    },
-    {
-     "t": "p",
-     "html": "enclosure left side.dxf"
-    },
-    {
-     "t": "p",
-     "html": "enclosure right side.dxf"
-    },
-    {
-     "t": "p",
-     "html": "enclosure back side.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Robotic arm code.ino"
     }
    ]
   }

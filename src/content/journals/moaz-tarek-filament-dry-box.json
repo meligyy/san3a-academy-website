@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-moaztarek",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/home"
-  },
-  {
    "title": "Week # – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-moaztarek/week-journal"
   },
@@ -62,7 +58,7 @@
   "h": 651
  },
  "videos": [],
- "words": 2353,
+ "words": 2351,
  "thin": false,
  "excerpt": "the idea of this project is to make a device that can protect the filament from the moisture absorbed from the air by controlling the temperature and humidity needed for the used filament. This…",
  "parts": [
@@ -125,12 +121,6 @@
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/moaz-tarek-filament-dry-box/01.webp",
-     "w": 467,
-     "h": 512
     },
     {
      "t": "p",
@@ -321,6 +311,12 @@
      "html": "use laser cutting machine to fabricate the laser cutting design"
     },
     {
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/01.webp",
+     "w": 800,
+     "h": 534
+    },
+    {
      "t": "p",
      "html": "use driller machine to cutting the external terminals from the acrylic."
     },
@@ -337,12 +333,14 @@
      "html": "Materials"
     },
     {
-     "t": "p",
-     "html": "MDF 3mm"
+     "t": "img",
+     "src": "/journals/moaz-tarek-filament-dry-box/02.webp",
+     "w": 800,
+     "h": 518
     },
     {
      "t": "p",
-     "html": "Acrylic"
+     "html": "MDF 3mm"
     },
     {
      "t": "p",
@@ -351,20 +349,6 @@
     {
      "t": "p",
      "html": "screw :to connect all parts of the box"
-    },
-    {
-     "t": "p",
-     "html": "screwdriver"
-    },
-    {
-     "t": "img",
-     "src": "/journals/moaz-tarek-filament-dry-box/02.webp",
-     "w": 500,
-     "h": 500
-    },
-    {
-     "t": "p",
-     "html": "sanding"
     },
     {
      "t": "p",
@@ -460,12 +444,6 @@
      "html": "My input components are Four :"
     },
     {
-     "t": "img",
-     "src": "/journals/moaz-tarek-filament-dry-box/03.webp",
-     "w": 225,
-     "h": 225
-    },
-    {
      "t": "h",
      "text": "1- ON/OFF switch"
     },
@@ -483,15 +461,7 @@
     },
     {
      "t": "p",
-     "html": "3-Thermistor"
-    },
-    {
-     "t": "p",
      "html": "To measure the heater temperature to prevent exceeding a specific value."
-    },
-    {
-     "t": "p",
-     "html": "4-DHT11 Sensor"
     },
     {
      "t": "p",
@@ -531,15 +501,7 @@
     },
     {
      "t": "p",
-     "html": "Beadboard"
-    },
-    {
-     "t": "p",
      "html": "To get more pins and connect the whole circuit together."
-    },
-    {
-     "t": "p",
-     "html": "Jumpers"
     },
     {
      "t": "p",
@@ -547,23 +509,11 @@
     },
     {
      "t": "p",
-     "html": "Arduino UNO"
-    },
-    {
-     "t": "p",
      "html": "the used microcontroller and we programming it using C Arduino language."
     },
     {
      "t": "p",
-     "html": "Power Supply"
-    },
-    {
-     "t": "p",
      "html": "To receive all circuit power from."
-    },
-    {
-     "t": "p",
-     "html": "Relay"
     },
     {
      "t": "p",
@@ -575,15 +525,7 @@
     },
     {
      "t": "p",
-     "html": "Avometer"
-    },
-    {
-     "t": "p",
      "html": "To test the wires and read the used resistance values"
-    },
-    {
-     "t": "p",
-     "html": "Electricity Jac"
     },
     {
      "t": "p",
@@ -628,10 +570,6 @@
     {
      "t": "p",
      "html": "Through my connection process I followed some phases:"
-    },
-    {
-     "t": "p",
-     "html": "1- Connect The LCD"
     },
     {
      "t": "p",
@@ -803,17 +741,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/moaz-tarek-filament-dry-box/04.webp",
+     "src": "/journals/moaz-tarek-filament-dry-box/03.webp",
      "w": 800,
      "h": 449
-    },
-    {
-     "t": "h",
-     "text": "Before"
-    },
-    {
-     "t": "h",
-     "text": "After"
     },
     {
      "t": "p",
@@ -829,100 +759,81 @@
      "html": "If I have more time ,I will try to control my filament dryer wirelessly through the Bluetooth module from my smart phone."
     },
     {
-     "t": "h",
-     "text": "Also I will increase the performance of my filament dryer by adding two heating ped and two dc fans then test the results and compare this performance with the current one"
-    },
+     "t": "p",
+     "html": "Also I will increase the performance of my filament dryer by adding two heating ped and two dc fans then test the results and compare this performance with the current one"
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1Vtek3sImvwIlqRT1tOFuF8SQMY9eJz1m/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
     },
     {
      "t": "p",
-     "html": "Arduino code"
+     "html": "<a href=\"https://drive.google.com/file/d/1e-YwPjNKe95j5x3ff-9ih7fDrEbDweoA/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Heater holder 2</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/16WKsN_hPiTF4oGQYEyqgxBJmKVet_ADe/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom side</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Code"
+     "html": "<a href=\"https://drive.google.com/file/d/1Z5Ws7Axj6GZ6R5P2ow2unMNxOw4aWxdO/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">front side</a>"
     },
     {
      "t": "p",
-     "html": "Back side"
+     "html": "<a href=\"https://drive.google.com/file/d/13tjsa5831OAlYU9tu8wAqEVNwk61FXNi/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final acrylic</a>"
     },
     {
      "t": "p",
-     "html": "Heater holder 2"
+     "html": "<a href=\"https://drive.google.com/file/d/1iTIMOQxvQqyCW183IfSy1ZQV-8Kqy3ds/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Acrylic</a>"
     },
     {
      "t": "p",
-     "html": "RLD files"
+     "html": "<a href=\"https://drive.google.com/file/d/1bpV9C2lBc47uhMrjMtLqV5etm6aMxNwJ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">TOP side</a>"
     },
     {
      "t": "p",
-     "html": "Bottom side"
+     "html": "<a href=\"https://drive.google.com/file/d/1rphhaTV-Ykyypam102W9xcvZDoE5ia4K/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">first parts of box</a>"
     },
     {
      "t": "p",
-     "html": "front side"
+     "html": "<a href=\"https://drive.google.com/file/d/1OJUk_ghk7pqMneU3glyG3t6f29yix0M_/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Curve</a>"
     },
     {
      "t": "p",
-     "html": "final acrylic"
+     "html": "<a href=\"https://drive.google.com/file/d/17xaz2Fx-QVsSWCz3X7h2Qk078X46b4KB/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">right side</a>"
     },
     {
      "t": "p",
-     "html": "Acrylic"
+     "html": "<a href=\"https://drive.google.com/file/d/1yVDyYrfpC2kKZQW_w56PtGfX_YnvA9QQ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">heater holder</a>"
     },
     {
      "t": "p",
-     "html": "TOP side"
+     "html": "<a href=\"https://drive.google.com/file/d/1eoDpbNd9X743GcUpmt375e-2lMz2aENy/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Heater holder 1</a>"
     },
     {
      "t": "p",
-     "html": "first parts of box"
+     "html": "<a href=\"https://drive.google.com/file/d/18EUXtCxSKa1gluGR9SQbeAwozVh0Df_C/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">left side</a>"
     },
     {
      "t": "p",
-     "html": "Curve"
+     "html": "<a href=\"https://drive.google.com/file/d/1D27vPZFp_i5hXMiMnRlwTxAaUFooeRTs/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">second parts of the box</a>"
     },
     {
      "t": "p",
-     "html": "right side"
+     "html": "<a href=\"https://drive.google.com/file/d/1JdG83P3xP55MjfwDroh8j0BxKCSeAGDD/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">side of the acrylic</a>"
     },
     {
      "t": "p",
-     "html": "heater holder"
+     "html": "<a href=\"https://drive.google.com/file/d/130MGBam_rB4jayo2fiYypX0WvYnJIBDt/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">the sides and curve of the acrylic</a>"
     },
     {
      "t": "p",
-     "html": "Heater holder 1"
-    },
-    {
-     "t": "p",
-     "html": "left side"
-    },
-    {
-     "t": "p",
-     "html": "second parts of the box"
-    },
-    {
-     "t": "p",
-     "html": "side of the acrylic"
-    },
-    {
-     "t": "p",
-     "html": "the sides and curve of the acrylic"
-    },
-    {
-     "t": "p",
-     "html": "Autodesk Fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "final project.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1OYe06SoHT6qotwAjRAen1GTOnPJUZKz8/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project.f3d</a>"
     }
    ]
   }

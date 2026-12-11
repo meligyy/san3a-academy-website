@@ -71,7 +71,7 @@
    "yt": "jzDTYbmkG6o"
   }
  ],
- "words": 916,
+ "words": 915,
  "thin": false,
  "excerpt": "The main idea of the project is to make an enclosed multifunctional open space ( seat , shading and kids area ) that can be used as : outdoor pergola or as a open area in parks.",
  "parts": [
@@ -148,12 +148,6 @@
      "html": "We Use LaserCAD to set the parameters to cut and engrave the design and send it to laser cut."
     },
     {
-     "t": "img",
-     "src": "/journals/samir-walaa-enclosed-outdoor-space/01.webp",
-     "w": 195,
-     "h": 195
-    },
-    {
      "t": "h",
      "text": "plywood 3mm material."
     },
@@ -175,7 +169,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/samir-walaa-enclosed-outdoor-space/02.webp",
+     "src": "/journals/samir-walaa-enclosed-outdoor-space/01.webp",
      "w": 495,
      "h": 438
     },
@@ -227,12 +221,6 @@
     {
      "t": "h",
      "text": "Input components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/samir-walaa-enclosed-outdoor-space/03.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "h",
@@ -513,6 +501,10 @@
     },
     {
      "t": "p",
+     "html": "Describe the code:"
+    },
+    {
+     "t": "p",
      "html": "when the switch on terminal 1 the project is on manual mode to control the pavilion using potentiometer, on terminal 2 the project go to seating mode to sense the movement using Ir sensor."
     }
    ]
@@ -529,12 +521,18 @@
      "html": "Start to mount the Arduino and breadboard on the base."
     },
     {
+     "t": "img",
+     "src": "/journals/samir-walaa-enclosed-outdoor-space/02.webp",
+     "w": 800,
+     "h": 519
+    },
+    {
      "t": "p",
      "html": "2. Assemble the side parts on the base."
     },
     {
      "t": "img",
-     "src": "/journals/samir-walaa-enclosed-outdoor-space/04.webp",
+     "src": "/journals/samir-walaa-enclosed-outdoor-space/03.webp",
      "w": 800,
      "h": 519
     },
@@ -549,16 +547,6 @@
     {
      "t": "p",
      "html": "5. Assemble the rest of components to project."
-    },
-    {
-     "t": "img",
-     "src": "/journals/samir-walaa-enclosed-outdoor-space/05.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
-     "t": "p",
-     "html": "6. The final result."
     },
     {
      "t": "p",
@@ -690,22 +678,23 @@
     {
      "t": "p",
      "html": "Add light and music to interact with user to look cooler and funniest for user."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1hgvgZ4FQ1OqLoXcqWPgmjtY7C3wVHmAN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 file</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360 file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1fVSvMP-3YBYVZWX2JWXUWHDIRAwDERgQ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1fS1vJ-7T5quP43HcZIV8q9SiRGaX7p4S?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
     }
    ]
   }

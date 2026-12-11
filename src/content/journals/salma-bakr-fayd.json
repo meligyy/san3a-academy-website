@@ -58,7 +58,7 @@
   "h": 620
  },
  "videos": [],
- "words": 2377,
+ "words": 2265,
  "thin": false,
  "excerpt": "My project is called Fayd فيض. which in Arabic means a flow of emotions and feelings that embraces you. It is a mental health robot and mobile application that helps people build new habits and…",
  "parts": [
@@ -81,16 +81,6 @@
     {
      "t": "h",
      "text": "SOFTWARE"
-    },
-    {
-     "t": "img",
-     "src": "/journals/salma-bakr-fayd/01.webp",
-     "w": 800,
-     "h": 518
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360"
     },
     {
      "t": "p",
@@ -198,21 +188,15 @@
     },
     {
      "t": "img",
-     "src": "/journals/salma-bakr-fayd/02.webp",
+     "src": "/journals/salma-bakr-fayd/01.webp",
      "w": 800,
-     "h": 528
+     "h": 529
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/salma-bakr-fayd/03.webp",
-     "w": 260,
-     "h": 169
-    },
     {
      "t": "h",
      "text": "Arduino IDE"
@@ -234,10 +218,6 @@
      "text": "5*PushButtons"
     },
     {
-     "t": "p",
-     "html": "Joystick"
-    },
-    {
      "t": "h",
      "text": "breadboard"
     },
@@ -250,16 +230,8 @@
      "text": "Servo Motor SG-90"
     },
     {
-     "t": "p",
-     "html": "LED"
-    },
-    {
      "t": "h",
      "text": "LCD 20*4"
-    },
-    {
-     "t": "p",
-     "html": "5v Power Adaptor"
     },
     {
      "t": "h",
@@ -295,23 +267,27 @@
     },
     {
      "t": "li",
-     "html": "Wiring:VCC → Arduino 5V.GND → Arduino GND.SDA → A4SCL → A5."
+     "html": "Wiring:"
     },
     {
      "t": "li",
-     "html": "VCC → Arduino 5V."
+     "html": "VCC → Arduino 5V.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND → Arduino GND."
+     "html": "GND → Arduino GND.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "SDA → A4"
+     "html": "SDA → A4",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "SCL → A5."
+     "html": "SCL → A5.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -323,19 +299,22 @@
     },
     {
      "t": "li",
-     "html": "Wiring:VCC (Red) → Arduino 5V.GND (Brown/Black) → Arduino GND.Signal (Yellow/Orange) → D10."
+     "html": "Wiring:"
     },
     {
      "t": "li",
-     "html": "VCC (Red) → Arduino 5V."
+     "html": "VCC (Red) → Arduino 5V.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND (Brown/Black) → Arduino GND."
+     "html": "GND (Brown/Black) → Arduino GND.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Signal (Yellow/Orange) → D10."
+     "html": "Signal (Yellow/Orange) → D10.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -395,19 +374,22 @@
     },
     {
      "t": "li",
-     "html": "Wiring:LEDs connected to Arduino pins (D13, D12, D11, A4, A3).Anode (positive leg) → connected to the pin.Cathode (negative leg) → connected to GND through a resistor (220Ω)."
+     "html": "Wiring:"
     },
     {
      "t": "li",
-     "html": "LEDs connected to Arduino pins (D13, D12, D11, A4, A3)."
+     "html": "LEDs connected to Arduino pins (D13, D12, D11, A4, A3).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Anode (positive leg) → connected to the pin."
+     "html": "Anode (positive leg) → connected to the pin.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Cathode (negative leg) → connected to GND through a resistor (220Ω)."
+     "html": "Cathode (negative leg) → connected to GND through a resistor (220Ω).",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -476,15 +458,17 @@
     },
     {
      "t": "li",
-     "html": "This part calls the libraries:Wire and LiquidCrystal_I2C → to make the LCD screen work.Servo → to control the servo motor."
+     "html": "This part calls the libraries:"
     },
     {
      "t": "li",
-     "html": "Wire and LiquidCrystal_I2C → to make the LCD screen work."
+     "html": "Wire and LiquidCrystal_I2C → to make the LCD screen work.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Servo → to control the servo motor."
+     "html": "Servo → to control the servo motor.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -492,15 +476,17 @@
     },
     {
      "t": "li",
-     "html": "Here we tell Arduino:We have an LCD with address 0x27 size 20x4.We have a servo named rewardServo."
+     "html": "Here we tell Arduino:"
     },
     {
      "t": "li",
-     "html": "We have an LCD with address 0x27 size 20x4."
+     "html": "We have an LCD with address 0x27 size 20x4.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "We have a servo named rewardServo."
+     "html": "We have a servo named rewardServo.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -612,15 +598,17 @@
     },
     {
      "t": "li",
-     "html": "When Arduino starts:LCD is turned on.Servo is connected and moved to 0° (locked position)."
+     "html": "When Arduino starts:"
     },
     {
      "t": "li",
-     "html": "LCD is turned on."
+     "html": "LCD is turned on.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Servo is connected and moved to 0° (locked position)."
+     "html": "Servo is connected and moved to 0° (locked position).",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -932,19 +920,7 @@
     },
     {
      "t": "p",
-     "html": "For QR Code Design"
-    },
-    {
-     "t": "p",
      "html": "Using ChatGPT for Image Design and Gemini"
-    },
-    {
-     "t": "p",
-     "html": "Figma"
-    },
-    {
-     "t": "p",
-     "html": "Flutter Programming"
     },
     {
      "t": "p",
@@ -993,7 +969,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/salma-bakr-fayd/04.webp",
+     "src": "/journals/salma-bakr-fayd/02.webp",
      "w": 720,
      "h": 452
     }
@@ -1017,30 +993,23 @@
     {
      "t": "p",
      "html": "I also plan to add a sensor to detect the environment, which will influence the user's mood, making it a complete companion for the user"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/10orNah2iq5vBIEjRN7OuPjSTL5t2UAJP?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">2D files rld</a>"
     },
     {
      "t": "p",
-     "html": "fayd Circui.fzz"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1CUL-eLlg-krn-_d2nAou62eMoqwfvZg1?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D part STL</a>"
     },
     {
      "t": "p",
-     "html": "2D files rld"
-    },
-    {
-     "t": "p",
-     "html": "fayd code"
-    },
-    {
-     "t": "p",
-     "html": "3D part STL"
-    },
-    {
-     "t": "p",
-     "html": "figma design"
+     "html": "<a href=\"https://www.figma.com/design/kNs46P0smtqU89ILcJAigF/fayd?node-id=7-1175&amp;t=Dmug6mdqTFK4e5Hd-0\" rel=\"nofollow ugc noopener\" target=\"_blank\">figma design</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-ahmedfikry",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/home"
-  },
-  {
    "title": "Journal '1'",
    "url": "https://sites.google.com/san3atech.com/md22s-ahmedfikry/journal-1"
   },
@@ -66,17 +62,13 @@
   "h": 357
  },
  "videos": [],
- "words": 1749,
+ "words": 1730,
  "thin": false,
  "excerpt": "Obviously, the box could work in the Industry field and a good example of that is the FABLAB.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Khdr Karawita Box"
-    },
     {
      "t": "p",
      "html": "Inspiration"
@@ -100,10 +92,6 @@
     {
      "t": "p",
      "html": "The main function of the project is to detect harmful gases such as CO2 by using the MQ-135 sensor. Then with code, i set 3 levels and use RGB LED for indicating the percentage of CO2 currently and start to alert the surrounding people by sounds coming from the buzzer built in the box that contains all the components inside. This box could work in factories or even in the FabLab itself."
-    },
-    {
-     "t": "p",
-     "html": "Laser Cutter / FabLab"
     }
    ]
   },
@@ -113,12 +101,6 @@
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-fikry-khdr-karawita-box/01.webp",
-     "w": 512,
-     "h": 509
     },
     {
      "t": "h",
@@ -265,10 +247,6 @@
      "html": "Laser Cutter"
     },
     {
-     "t": "p",
-     "html": "Plywood"
-    },
-    {
      "t": "h",
      "text": "RDworks"
     },
@@ -282,10 +260,6 @@
     },
     {
      "t": "p",
-     "html": "FRONT"
-    },
-    {
-     "t": "p",
      "html": "1st SIDE with Living Hinge"
     },
     {
@@ -293,42 +267,22 @@
      "html": "-------------------------------------------------------------&gt;&gt;"
     },
     {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/01.webp",
+     "w": 800,
+     "h": 341
+    },
+    {
      "t": "p",
      "html": "BACK"
     },
     {
      "t": "p",
-     "html": "ASSEMBLY"
-    },
-    {
-     "t": "p",
      "html": "-------------------------------------------------------------&gt;&gt;"
     },
     {
      "t": "p",
-     "html": "CIRCUIT connections"
-    },
-    {
-     "t": "p",
-     "html": "CIRCUIT connections ||"
-    },
-    {
-     "t": "p",
-     "html": "MOUNTING"
-    },
-    {
-     "t": "p",
      "html": "-------------------------------------------------------------&gt;&gt;"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-fikry-khdr-karawita-box/02.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "Khdr Karawita Box"
     },
     {
      "t": "p",
@@ -346,12 +300,6 @@
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-fikry-khdr-karawita-box/03.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "h",
@@ -418,6 +366,12 @@
      "text": "Circuit Diagram"
     },
     {
+     "t": "img",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/02.webp",
+     "w": 800,
+     "h": 559
+    },
+    {
      "t": "h",
      "text": "Circuit connection"
     },
@@ -469,10 +423,6 @@
     {
      "t": "li",
      "html": "\"ppm\" is the correct way to express the percentage of CO2 calculated by a certain function."
-    },
-    {
-     "t": "p",
-     "html": "Coding steps ||"
     },
     {
      "t": "p",
@@ -579,7 +529,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/ahmed-fikry-khdr-karawita-box/04.webp",
+     "src": "/journals/ahmed-fikry-khdr-karawita-box/03.webp",
      "w": 800,
      "h": 524
     }
@@ -595,62 +545,63 @@
     {
      "t": "p",
      "html": "Also, i will add other MQ sensors to detect most of the harmful gases not only the CO2."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1keomHLU1sUyWdk_GbPw_bzviCbBQAa-j/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [*ino.file]</a>"
     },
     {
      "t": "p",
-     "html": "Code [*ino.file]"
+     "html": "<a href=\"https://drive.google.com/file/d/1B9HrDC0JwE-nJs2lrT9lG_jeaJDl_oqF/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box file on RDworks [rld]</a>"
     },
     {
      "t": "p",
-     "html": "Box file on RDworks [rld]"
+     "html": "<a href=\"https://3axis.co/download/eo4qw997/\" rel=\"nofollow ugc noopener\" target=\"_blank\">3axis - product</a>"
     },
     {
      "t": "p",
-     "html": "3axis - product"
+     "html": "<a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-mq135-gas-sensor-with-arduino-to-measure-co2-levels-in-ppm\" rel=\"nofollow ugc noopener\" target=\"_blank\">Library of MQ-135 sensor</a>"
     },
     {
      "t": "p",
-     "html": "Library of MQ-135 sensor"
+     "html": "<a href=\"https://drive.google.com/file/d/1JLC2ZCKeahAiyPL8mVa0ty67IbgoiaXU/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "Front [f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1pQynzx6XupiO749AkESSFiPtRL-yxVXO/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">side [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "side [f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1JLC2ZCKeahAiyPL8mVa0ty67IbgoiaXU/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "Back [f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/11CcH2kcUAWEyttMQXMA4i6taNtsNrdyZ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">sides [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "sides [f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1pOx6aWMJT9sYUWIupiAZZG3ZTtfyxU2o/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">assembly [f3z]</a>"
     },
     {
      "t": "p",
-     "html": "assembly [f3z]"
+     "html": "<a href=\"https://drive.google.com/file/d/10Qn74M946LF3uRXe3YN1tJWUDVkj7vdk/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front part [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Front part [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1JdLb_QDqV3cIYTqPbXX5mGTMPvrDQ9JJ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">First side [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "First side [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1N3lpp3SmrpfLNniw0h8V0LGnIXc2NJpa/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Second side [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Second side [DXF]"
-    },
-    {
-     "t": "p",
-     "html": "Back part [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1zmq6nysR9T4XucvrurSxgHSSCiOttP4M/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back part [DXF]</a>"
     }
    ]
   }

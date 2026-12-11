@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-rania-fares",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-rania-fares/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-rania-fares/week-1-journal"
   },
@@ -89,7 +85,7 @@
    "yt": "S6PfnW0cx8s"
   }
  ],
- "words": 5041,
+ "words": 4154,
  "thin": false,
  "excerpt": "My project is a journaling companion lampshade that combines calming ambient light, motivational prompts, and interactive features to create a peaceful writing routine. The device generates a daily…",
  "parts": [
@@ -158,7 +154,7 @@
     },
     {
      "t": "li",
-     "html": "Affirmation devices &amp; mental health gadgets &amp;<a href=\"https://21-days-kati-lima.ar.aptoide.com/app\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mental Health Apps</a> – simple electronic devices that display a positive quote or thought of the day."
+     "html": "Affirmation devices &amp; mental health gadgets &amp; <a href=\"https://21-days-kati-lima.ar.aptoide.com/app\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mental Health Apps</a> – simple electronic devices that display a positive quote or thought of the day."
     },
     {
      "t": "li",
@@ -212,12 +208,6 @@
     {
      "t": "p",
      "html": "I used GrabCAD to download the electronics parts and upload them to my design."
-    },
-    {
-     "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/01.webp",
-     "w": 800,
-     "h": 740
     },
     {
      "t": "h",
@@ -329,7 +319,7 @@
     },
     {
      "t": "p",
-     "html": "Full Fusion File"
+     "html": "<a href=\"https://drive.google.com/file/d/1CXQ9yMH6UFEe5uy_TBidnUFge14wxIjj/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Fusion File</a>"
     },
     {
      "t": "p",
@@ -337,23 +327,23 @@
     },
     {
      "t": "li",
-     "html": "Software: LaserCADMachine: Malky ML64 CO₂ Laser CutterMaterial: Plywood\nI used Plywood because it’s affordable, easy to cut, and ideal for creating detailed designs like logos or small prototypes.Material: Acrylic"
+     "html": "Software: LaserCAD",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Software: LaserCAD"
+     "html": "Machine: Malky ML64 CO₂ Laser Cutter",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Machine: Malky ML64 CO₂ Laser Cutter"
+     "html": "Material: Plywood\nI used Plywood because it’s affordable, easy to cut, and ideal for creating detailed designs like logos or small prototypes.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Material: Plywood\nI used Plywood because it’s affordable, easy to cut, and ideal for creating detailed designs like logos or small prototypes."
-    },
-    {
-     "t": "li",
-     "html": "Material: Acrylic"
+     "html": "Material: Acrylic",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -373,19 +363,18 @@
     },
     {
      "t": "li",
-     "html": "Software: Ultimaker CuraMachine: Creality Ender 3 3D PrinterMaterial: PLA\nPLA was chosen because it’s beginner-friendly, environmentally friendly, and works well with the Ender 3 for producing smooth and accurate prints."
+     "html": "Software: Ultimaker Cura",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Software: Ultimaker Cura"
+     "html": "Machine: Creality Ender 3 3D Printer",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Machine: Creality Ender 3 3D Printer"
-    },
-    {
-     "t": "li",
-     "html": "Material: PLA\nPLA was chosen because it’s beginner-friendly, environmentally friendly, and works well with the Ender 3 for producing smooth and accurate prints."
+     "html": "Material: PLA\nPLA was chosen because it’s beginner-friendly, environmentally friendly, and works well with the Ender 3 for producing smooth and accurate prints.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -481,7 +470,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/02.webp",
+     "src": "/journals/rania-fares-journaling-companion-lampshade/01.webp",
      "w": 714,
      "h": 750
     }
@@ -504,15 +493,17 @@
     },
     {
      "t": "li",
-     "html": "Push Buttons (Menu, Timer, Gift, Lightening, Home, etc.)Function: Provide user control over different features of the system (e.g., start timer, open gift, activate lighting).Integration: Connected as digital inputs to the Arduino. Each button press is detected in the main code and triggers a corresponding function."
+     "html": "Push Buttons (Menu, Timer, Gift, Lightening, Home, etc.)"
     },
     {
      "t": "li",
-     "html": "Function: Provide user control over different features of the system (e.g., start timer, open gift, activate lighting)."
+     "html": "Function: Provide user control over different features of the system (e.g., start timer, open gift, activate lighting).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Integration: Connected as digital inputs to the Arduino. Each button press is detected in the main code and triggers a corresponding function."
+     "html": "Integration: Connected as digital inputs to the Arduino. Each button press is detected in the main code and triggers a corresponding function.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -520,27 +511,31 @@
     },
     {
      "t": "li",
-     "html": "LCD Display (20x4 I²C) (Minimum and Complete Feature)Function: Provides visual feedback to the user, such as menu options, active modes, and system status.Integration: Communicates with the Arduino over the I²C protocol, reducing wiring complexity."
+     "html": "LCD Display (20x4 I²C) (Minimum and Complete Feature)"
     },
     {
      "t": "li",
-     "html": "Function: Provides visual feedback to the user, such as menu options, active modes, and system status."
+     "html": "Function: Provides visual feedback to the user, such as menu options, active modes, and system status.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Integration: Communicates with the Arduino over the I²C protocol, reducing wiring complexity."
+     "html": "Integration: Communicates with the Arduino over the I²C protocol, reducing wiring complexity.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "NeoPixel RGB LEDs (WS2812, 10 LEDs) (Complete Feature) Function: Produces colorful lighting effects (red, green, blue, rainbow) for visual enhancement. Runs continuously until the Home button is pressed.Integration: Driven through a single Arduino digital pin using the Adafruit NeoPixel library."
+     "html": "NeoPixel RGB LEDs (WS2812, 10 LEDs) (Complete Feature)"
     },
     {
      "t": "li",
-     "html": "Function: Produces colorful lighting effects (red, green, blue, rainbow) for visual enhancement. Runs continuously until the Home button is pressed."
+     "html": "Function: Produces colorful lighting effects (red, green, blue, rainbow) for visual enhancement. Runs continuously until the Home button is pressed.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Integration: Driven through a single Arduino digital pin using the Adafruit NeoPixel library."
+     "html": "Integration: Driven through a single Arduino digital pin using the Adafruit NeoPixel library.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -548,15 +543,17 @@
     },
     {
      "t": "li",
-     "html": "Arduino Uno (or compatible microcontroller)Function: Central control unit that reads inputs (button states), processes user commands, and drives outputs (LCD, NeoPixels).Integration: Runs the main program logic, using modular header files for each subsystem (lighting, quotes/timer)."
+     "html": "Arduino Uno (or compatible microcontroller)"
     },
     {
      "t": "li",
-     "html": "Function: Central control unit that reads inputs (button states), processes user commands, and drives outputs (LCD, NeoPixels)."
+     "html": "Function: Central control unit that reads inputs (button states), processes user commands, and drives outputs (LCD, NeoPixels).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Integration: Runs the main program logic, using modular header files for each subsystem (lighting, quotes/timer)."
+     "html": "Integration: Runs the main program logic, using modular header files for each subsystem (lighting, quotes/timer).",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -568,15 +565,17 @@
     },
     {
      "t": "li",
-     "html": "Libraries Used:LiquidCrystal_I2C (LCD communication)Adafruit_NeoPixel (NeoPixel LED control)"
+     "html": "Libraries Used:"
     },
     {
      "t": "li",
-     "html": "LiquidCrystal_I2C (LCD communication)"
+     "html": "LiquidCrystal_I2C (LCD communication)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Adafruit_NeoPixel (NeoPixel LED control)"
+     "html": "Adafruit_NeoPixel (NeoPixel LED control)",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -613,12 +612,6 @@
     {
      "t": "h",
      "text": "Inputs"
-    },
-    {
-     "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/03.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "h",
@@ -694,51 +687,60 @@
     },
     {
      "t": "li",
-     "html": "Why a 9V Adapter?It provides enough voltage headroom for the step-down converter to regulate down to 5V reliably.It is widely available, safe to use, and provides continuous power (better than a 9V battery, which drains quickly)."
+     "html": "Why a 9V Adapter?"
     },
     {
      "t": "li",
-     "html": "It provides enough voltage headroom for the step-down converter to regulate down to 5V reliably."
+     "html": "It provides enough voltage headroom for the step-down converter to regulate down to 5V reliably.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "It is widely available, safe to use, and provides continuous power (better than a 9V battery, which drains quickly)."
+     "html": "It is widely available, safe to use, and provides continuous power (better than a 9V battery, which drains quickly).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Selection Considerations:Current Requirement:Each NeoPixel LED can draw up to 60 mA at full brightness → for 12 LEDs, that is up to 720 mA.The Arduino Uno and LCD typically draw ~100–150 mA.Total estimated current = ~2A maximum.The 9V adapter was chosen with a 2A+ rating to handle these loads."
+     "html": "Selection Considerations:"
     },
     {
      "t": "li",
-     "html": "Current Requirement:Each NeoPixel LED can draw up to 60 mA at full brightness → for 12 LEDs, that is up to 720 mA.The Arduino Uno and LCD typically draw ~100–150 mA.Total estimated current = ~2A maximum."
+     "html": "Current Requirement:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Each NeoPixel LED can draw up to 60 mA at full brightness → for 12 LEDs, that is up to 720 mA."
+     "html": "Each NeoPixel LED can draw up to 60 mA at full brightness → for 12 LEDs, that is up to 720 mA.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "The Arduino Uno and LCD typically draw ~100–150 mA."
+     "html": "The Arduino Uno and LCD typically draw ~100–150 mA.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Total estimated current = ~2A maximum."
+     "html": "Total estimated current = ~2A maximum.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "The 9V adapter was chosen with a 2A+ rating to handle these loads."
+     "html": "The 9V adapter was chosen with a 2A+ rating to handle these loads.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Software/Tools Used for Power Planning:Arduino IDE (to test components and measure power behavior during code execution).Datasheets of NeoPixel (WS2812), and LCD to check current/voltage requirements."
+     "html": "Software/Tools Used for Power Planning:"
     },
     {
      "t": "li",
-     "html": "Arduino IDE (to test components and measure power behavior during code execution)."
+     "html": "Arduino IDE (to test components and measure power behavior during code execution).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Datasheets of NeoPixel (WS2812), and LCD to check current/voltage requirements."
+     "html": "Datasheets of NeoPixel (WS2812), and LCD to check current/voltage requirements.",
+     "lvl": 1
     }
    ]
   },
@@ -787,23 +789,27 @@
     },
     {
      "t": "li",
-     "html": "Buttons connected to the Arduino allow the user to navigate through options:Quote Button → Displays a random motivational quote.Timer Button → Starts a 10-minute countdown timer.Lightening Button → Activates NeoPixel light effects.Home Button → Returns to the main menu and stops any running function."
+     "html": "Buttons connected to the Arduino allow the user to navigate through options:"
     },
     {
      "t": "li",
-     "html": "Quote Button → Displays a random motivational quote."
+     "html": "Quote Button → Displays a random motivational quote.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Timer Button → Starts a 10-minute countdown timer."
+     "html": "Timer Button → Starts a 10-minute countdown timer.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Lightening Button → Activates NeoPixel light effects."
+     "html": "Lightening Button → Activates NeoPixel light effects.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Home Button → Returns to the main menu and stops any running function."
+     "html": "Home Button → Returns to the main menu and stops any running function.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -847,27 +853,26 @@
     },
     {
      "t": "li",
-     "html": "Functions implemented:showColor(r, g, b) → Displays a solid color on both strips.rainbowStep() → Generates a smooth rainbow animation.runLightening() → Cycles through multiple solid colors and rainbow animations until the Home button is pressed."
+     "html": "Functions implemented:"
     },
     {
      "t": "li",
-     "html": "showColor(r, g, b) → Displays a solid color on both strips."
+     "html": "showColor(r, g, b) → Displays a solid color on both strips.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "rainbowStep() → Generates a smooth rainbow animation."
+     "html": "rainbowStep() → Generates a smooth rainbow animation.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "runLightening() → Cycles through multiple solid colors and rainbow animations until the Home button is pressed."
+     "html": "runLightening() → Cycles through multiple solid colors and rainbow animations until the Home button is pressed.",
+     "lvl": 1
     },
     {
      "t": "li",
      "html": "While running, the LCD shows “Lightening ON – Press HOME to exit.”"
-    },
-    {
-     "t": "h",
-     "text": "4. Integration in the Main Code"
     },
     {
      "t": "li",
@@ -924,10 +929,6 @@
     {
      "t": "li",
      "html": "To fix this, I added the filterToASCII() function so only supported characters are sent to the screen."
-    },
-    {
-     "t": "h",
-     "text": "2. What the ASCII filter does"
     },
     {
      "t": "p",
@@ -1015,15 +1016,17 @@
     },
     {
      "t": "li",
-     "html": "On small boards like the Arduino Uno (2 KB SRAM), this can:Fragment memory.Causes random resets or crashes."
+     "html": "On small boards like the Arduino Uno (2 KB SRAM), this can:"
     },
     {
      "t": "li",
-     "html": "Fragment memory."
+     "html": "Fragment memory.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Causes random resets or crashes."
+     "html": "Causes random resets or crashes.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -1163,19 +1166,22 @@
     },
     {
      "t": "li",
-     "html": "In Adafruit’s ColorHSV(), hue is not 0–360°, but instead 0–65535.0 and 65535 = pure red.~21845 = green.~43690 = blue."
+     "html": "In Adafruit’s ColorHSV(), hue is not 0–360°, but instead 0–65535."
     },
     {
      "t": "li",
-     "html": "0 and 65535 = pure red."
+     "html": "0 and 65535 = pure red.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "~21845 = green."
+     "html": "~21845 = green.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "~43690 = blue."
+     "html": "~43690 = blue.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1211,11 +1217,12 @@
     },
     {
      "t": "li",
-     "html": "(i * 65536L / strip1.numPixels()) spaces the hues evenly across the strip.Example: if you have 10 LEDs, LED 0 is red, LED 3 is green, LED 6 is blue, LED 9 is almost back to red."
+     "html": "(i * 65536L / strip1.numPixels()) spaces the hues evenly across the strip."
     },
     {
      "t": "li",
-     "html": "Example: if you have 10 LEDs, LED 0 is red, LED 3 is green, LED 6 is blue, LED 9 is almost back to red."
+     "html": "Example: if you have 10 LEDs, LED 0 is red, LED 3 is green, LED 6 is blue, LED 9 is almost back to red.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -1235,11 +1242,12 @@
     },
     {
      "t": "li",
-     "html": "gamma32() → adjusts brightness to match human eye perception (gamma correction).Without this, colors look “washed out” or uneven."
+     "html": "gamma32() → adjusts brightness to match human eye perception (gamma correction)."
     },
     {
      "t": "li",
-     "html": "Without this, colors look “washed out” or uneven."
+     "html": "Without this, colors look “washed out” or uneven.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1308,83 +1316,97 @@
     },
     {
      "t": "li",
-     "html": "Door MechanismFixed the door holder to the door part.Ensured smooth hinge movement for reliable opening/closing."
+     "html": "Door Mechanism"
     },
     {
      "t": "li",
-     "html": "Fixed the door holder to the door part."
+     "html": "Fixed the door holder to the door part.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Ensured smooth hinge movement for reliable opening/closing."
+     "html": "Ensured smooth hinge movement for reliable opening/closing.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Base AssemblyMounted the Arduino to the base using studs and nuts.Attached the gift box firmly to the base."
+     "html": "Base Assembly"
     },
     {
      "t": "li",
-     "html": "Mounted the Arduino to the base using studs and nuts."
+     "html": "Mounted the Arduino to the base using studs and nuts.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Attached the gift box firmly to the base."
+     "html": "Attached the gift box firmly to the base.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Top ModuleConnected NeoPixel strips to the acrylic holder and secured the acrylic face.This allowed light diffusion and enhanced the visual effect."
+     "html": "Top Module"
     },
     {
      "t": "li",
-     "html": "Connected NeoPixel strips to the acrylic holder and secured the acrylic face."
+     "html": "Connected NeoPixel strips to the acrylic holder and secured the acrylic face.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "This allowed light diffusion and enhanced the visual effect."
+     "html": "This allowed light diffusion and enhanced the visual effect.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Front PanelInserted the LCD (20x4 I2C) into its slot.Placed the push buttons (QUOTE, TIMER, HOME) in their designated cutouts."
+     "html": "Front Panel"
     },
     {
      "t": "li",
-     "html": "Inserted the LCD (20x4 I2C) into its slot."
+     "html": "Inserted the LCD (20x4 I2C) into its slot.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Placed the push buttons (QUOTE, TIMER, HOME) in their designated cutouts."
+     "html": "Placed the push buttons (QUOTE, TIMER, HOME) in their designated cutouts.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Final AssemblyConnected all faces together.Used brackets to hold the top cover.Fastened the base with T-slot brackets and studs/nuts."
+     "html": "Final Assembly"
     },
     {
      "t": "li",
-     "html": "Connected all faces together."
+     "html": "Connected all faces together.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Used brackets to hold the top cover."
+     "html": "Used brackets to hold the top cover.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Fastened the base with T-slot brackets and studs/nuts."
+     "html": "Fastened the base with T-slot brackets and studs/nuts.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Electronics &amp; CodeFollowed the full circuit connection guide.Uploaded the Arduino code before wiring finalization to avoid conflicts.Tested each module individually (LCD, buttons, NeoPixels) before full integration."
+     "html": "Electronics &amp; Code"
     },
     {
      "t": "li",
-     "html": "Followed the full circuit connection guide."
+     "html": "Followed the full circuit connection guide.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Uploaded the Arduino code before wiring finalization to avoid conflicts."
+     "html": "Uploaded the Arduino code before wiring finalization to avoid conflicts.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Tested each module individually (LCD, buttons, NeoPixels) before full integration."
+     "html": "Tested each module individually (LCD, buttons, NeoPixels) before full integration.",
+     "lvl": 1
     },
     {
      "t": "video",
@@ -1404,23 +1426,19 @@
     },
     {
      "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/04.webp",
+     "src": "/journals/rania-fares-journaling-companion-lampshade/02.webp",
      "w": 800,
-     "h": 600
+     "h": 1067
     },
     {
      "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/05.webp",
+     "src": "/journals/rania-fares-journaling-companion-lampshade/03.webp",
      "w": 800,
      "h": 600
     },
     {
      "t": "h",
      "text": "Project Testing"
-    },
-    {
-     "t": "h",
-     "text": "1. Minimum Feature Test – Random Quote Generation"
     },
     {
      "t": "li",
@@ -1440,19 +1458,22 @@
     },
     {
      "t": "li",
-     "html": "Confirmed that:Solid color changes (red, green, blue, etc.) displayed correctly.Rainbow effect cycled smoothly across all 10 LEDs per strip.No flickering occurred when powered with an external 5V supply."
+     "html": "Confirmed that:"
     },
     {
      "t": "li",
-     "html": "Solid color changes (red, green, blue, etc.) displayed correctly."
+     "html": "Solid color changes (red, green, blue, etc.) displayed correctly.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Rainbow effect cycled smoothly across all 10 LEDs per strip."
+     "html": "Rainbow effect cycled smoothly across all 10 LEDs per strip.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "No flickering occurred when powered with an external 5V supply."
+     "html": "No flickering occurred when powered with an external 5V supply.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -1460,39 +1481,41 @@
     },
     {
      "t": "li",
-     "html": "Feature 1 – Lightening ModeTested by pressing the corresponding button.NeoPixels correctly cycled through solid colors and rainbow animations.LCD displayed “Lightening ON” and “Press HOME to exit”, confirming interactive feedback."
+     "html": "Feature 1 – Lightening Mode"
     },
     {
      "t": "li",
-     "html": "Tested by pressing the corresponding button."
+     "html": "Tested by pressing the corresponding button.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "NeoPixels correctly cycled through solid colors and rainbow animations."
+     "html": "NeoPixels correctly cycled through solid colors and rainbow animations.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD displayed “Lightening ON” and “Press HOME to exit”, confirming interactive feedback."
+     "html": "LCD displayed “Lightening ON” and “Press HOME to exit”, confirming interactive feedback.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Feature 2 – 10-Minute TimerTimer started correctly upon button press.LCD displayed the countdown in minutes/seconds format.At completion, the buzzer/indicator activated (if included), and the system returned to the home screen."
+     "html": "Feature 2 – 10-Minute Timer"
     },
     {
      "t": "li",
-     "html": "Timer started correctly upon button press."
+     "html": "Timer started correctly upon button press.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD displayed the countdown in minutes/seconds format."
+     "html": "LCD displayed the countdown in minutes/seconds format.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "At completion, the buzzer/indicator activated (if included), and the system returned to the home screen."
-    },
-    {
-     "t": "h",
-     "text": "4. System Integration Test (Final Assembly)"
+     "html": "At completion, the buzzer/indicator activated (if included), and the system returned to the home screen.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -1532,7 +1555,7 @@
     },
     {
      "t": "p",
-     "html": "Video Shows the Functionaility of the Project"
+     "html": "<a href=\"http://youtube.com/shorts/gQARgLSLrTk?si=hhDAJtL79nO27SQz\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video Shows the Functionaility of the Project</a>"
     }
    ]
   },
@@ -1549,39 +1572,45 @@
     },
     {
      "t": "li",
-     "html": "Puzzle Connection Strength\nInitially, I fabricated the front face for holding the LCD and push buttons. However, the puzzle joints for connecting the faces were weak because the width was only 3 mm.My instructor suggested increasing the width from 3 mm to 6 mm, since the project was relatively large and required stronger connections.I applied this modification not only to the front face but also to all other faces before fabrication. This significantly improved the structural stability of the project."
+     "html": "Puzzle Connection Strength\nInitially, I fabricated the front face for holding the LCD and push buttons. However, the puzzle joints for connecting the faces were weak because the width was only 3 mm."
     },
     {
      "t": "li",
-     "html": "My instructor suggested increasing the width from 3 mm to 6 mm, since the project was relatively large and required stronger connections."
+     "html": "My instructor suggested increasing the width from 3 mm to 6 mm, since the project was relatively large and required stronger connections.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I applied this modification not only to the front face but also to all other faces before fabrication. This significantly improved the structural stability of the project."
+     "html": "I applied this modification not only to the front face but also to all other faces before fabrication. This significantly improved the structural stability of the project.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD Fit Issue\nAnother issue was that the holes for the LCD did not align properly with the actual component after laser cutting.My instructor advised me to carefully measure the deflection and tolerances.One of my peers suggested searching for a ready-made LCD design model on GrabCAD that closely matched the real LCD.I followed both suggestions: checked everything again in Fusion 360 and confirmed that the new design matched perfectly."
+     "html": "LCD Fit Issue\nAnother issue was that the holes for the LCD did not align properly with the actual component after laser cutting."
     },
     {
      "t": "li",
-     "html": "My instructor advised me to carefully measure the deflection and tolerances."
+     "html": "My instructor advised me to carefully measure the deflection and tolerances.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "One of my peers suggested searching for a ready-made LCD design model on GrabCAD that closely matched the real LCD."
+     "html": "One of my peers suggested searching for a ready-made LCD design model on GrabCAD that closely matched the real LCD.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I followed both suggestions: checked everything again in Fusion 360 and confirmed that the new design matched perfectly."
+     "html": "I followed both suggestions: checked everything again in Fusion 360 and confirmed that the new design matched perfectly.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Prototype Testing\nTo avoid wasting material, my instructor recommended making a small prototype of the LCD holder on scrap acrylic before fabricating the entire front panel.I applied this advice, tested the fit, and once it worked successfully, I fabricated the full face with confidence."
+     "html": "Prototype Testing\nTo avoid wasting material, my instructor recommended making a small prototype of the LCD holder on scrap acrylic before fabricating the entire front panel."
     },
     {
      "t": "li",
-     "html": "I applied this advice, tested the fit, and once it worked successfully, I fabricated the full face with confidence."
+     "html": "I applied this advice, tested the fit, and once it worked successfully, I fabricated the full face with confidence.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -1601,8 +1630,8 @@
    "key": "challenges",
    "blocks": [
     {
-     "t": "h",
-     "text": "Challenge 1: While building the Quote Generator project, the main challenge I faced was running out of memory on the Arduino UNO. At first, everything compiled fine, but once I added a larger list of motivational quotes, the code stopped uploading and gave me an error: “data section exceeds available space”."
+     "t": "p",
+     "html": "Challenge 1: While building the Quote Generator project, the main challenge I faced was running out of memory on the Arduino UNO. At first, everything compiled fine, but once I added a larger list of motivational quotes, the code stopped uploading and gave me an error: “data section exceeds available space”."
     },
     {
      "t": "p",
@@ -1635,12 +1664,6 @@
     {
      "t": "li",
      "html": "Test with a small set of data first before adding a large set."
-    },
-    {
-     "t": "img",
-     "src": "/journals/rania-fares-journaling-companion-lampshade/06.webp",
-     "w": 800,
-     "h": 495
     },
     {
      "t": "h",
@@ -1853,91 +1876,100 @@
     },
     {
      "t": "li",
-     "html": "Add an RTC (Real Time Clock) ModuleIntegrate a hardware RTC (such as DS3231) to display the actual time and date on the LCD.This would make the device more functional, as it could serve as both a motivational quote display and a real-time clock."
+     "html": "Add an RTC (Real Time Clock) Module"
     },
     {
      "t": "li",
-     "html": "Integrate a hardware RTC (such as DS3231) to display the actual time and date on the LCD."
+     "html": "Integrate a hardware RTC (such as DS3231) to display the actual time and date on the LCD.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "This would make the device more functional, as it could serve as both a motivational quote display and a real-time clock."
+     "html": "This would make the device more functional, as it could serve as both a motivational quote display and a real-time clock.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Expand Timer OptionsCurrently, the timer is fixed. In the future, I would add multiple timer settings (e.g., 10 minutes, 30 minutes, 1 hour).The user could select the timing directly from the LCD menu, making the system more interactive and customizable."
+     "html": "Expand Timer Options"
     },
     {
      "t": "li",
-     "html": "Currently, the timer is fixed. In the future, I would add multiple timer settings (e.g., 10 minutes, 30 minutes, 1 hour)."
+     "html": "Currently, the timer is fixed. In the future, I would add multiple timer settings (e.g., 10 minutes, 30 minutes, 1 hour).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The user could select the timing directly from the LCD menu, making the system more interactive and customizable."
+     "html": "The user could select the timing directly from the LCD menu, making the system more interactive and customizable.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Improve Physical Design with 3D Printing or CNCThe hardware components could be housed in a custom 3D printed or CNC-machined enclosure, giving the project a professional and polished look.This would also improve durability and make it easier to handle as a finished product."
+     "html": "Improve Physical Design with 3D Printing or CNC"
     },
     {
      "t": "li",
-     "html": "The hardware components could be housed in a custom 3D printed or CNC-machined enclosure, giving the project a professional and polished look."
+     "html": "The hardware components could be housed in a custom 3D printed or CNC-machined enclosure, giving the project a professional and polished look.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "This would also improve durability and make it easier to handle as a finished product."
+     "html": "This would also improve durability and make it easier to handle as a finished product.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Add Wireless Connectivity (Bluetooth / Wi-Fi)By integrating a module like HC-05 (Bluetooth) or ESP8266/ESP32 (Wi-Fi), the project could be controlled via a mobile app.This would allow remote control of the servo, lighting effects, and timer, making the project smarter and more user-friendly."
+     "html": "Add Wireless Connectivity (Bluetooth / Wi-Fi)"
     },
     {
      "t": "li",
-     "html": "By integrating a module like HC-05 (Bluetooth) or ESP8266/ESP32 (Wi-Fi), the project could be controlled via a mobile app."
+     "html": "By integrating a module like HC-05 (Bluetooth) or ESP8266/ESP32 (Wi-Fi), the project could be controlled via a mobile app.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "This would allow remote control of the servo, lighting effects, and timer, making the project smarter and more user-friendly."
-    },
+     "html": "This would allow remote control of the servo, lighting effects, and timer, making the project smarter and more user-friendly.",
+     "lvl": 1
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Esdn-KoFh2bEFsxHqqVgr_MLfDMv0mEJ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Code Folder (.ino)</a>"
     },
     {
      "t": "p",
-     "html": "Full Code Folder (.ino)"
+     "html": "<a href=\"https://www.tinkercad.com/things/4qPV1jeS9nq/editel?returnTo=%2Fdashboard&amp;sharecode=4d5kyZFEje22YXzAXwOI9giUOZu-lIdXAZJMBDpFCKQ\" rel=\"nofollow ugc noopener\" target=\"_blank\">TinkerCAD Connection</a>"
     },
     {
      "t": "p",
-     "html": "TinkerCAD Connection"
+     "html": "<a href=\"https://drive.google.com/file/d/1UAVZo73q0LfQtXBwn3UUVtzwnMyK-rE3/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit Schematic</a>"
     },
     {
      "t": "p",
-     "html": "Circuit Schematic"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1rA2CTIVVilfgXJOHbA6broG7xTIjlzTA?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Fusion Files</a>"
     },
     {
      "t": "p",
-     "html": "Full Fusion Files"
+     "html": "<a href=\"https://drive.google.com/file/d/1wXL5tI5t1lMkRbU6ak_U2aSGuy1X6DMK/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final LaserCAD (.pwj5)</a>"
     },
     {
      "t": "p",
-     "html": "Final LaserCAD (.pwj5)"
+     "html": "<a href=\"https://drive.google.com/file/d/1l2nBO0MqocinzZzw5ALgKWeCR6VGyxIK/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Cura Files 3D Printer (.3mf)</a>"
     },
     {
      "t": "p",
-     "html": "Cura Files 3D Printer (.3mf)"
+     "html": "<a href=\"https://drive.google.com/file/d/1lLzOQfVZUb2JHZSrs1DlkzbsdCsJbBEN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All 3D printer files (.Gcode)</a>"
     },
     {
      "t": "p",
-     "html": "All 3D printer files (.Gcode)"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1lXKRY0ka6PKf1eAmB0JFJLbkXs1vf89H?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All 3D printer (.stl)</a>"
     },
     {
      "t": "p",
-     "html": "All 3D printer (.stl)"
-    },
-    {
-     "t": "p",
-     "html": "All DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/1LcP1iDBmta1tg5uuujw3EWhqpGgaxSpO/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All DXF files</a>"
     }
    ]
   }

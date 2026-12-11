@@ -65,55 +65,23 @@
   "w": 1000,
   "h": 750
  },
- "videos": [
-  {
-   "yt": "UmBDpTqYOVQ"
-  },
-  {
-   "yt": "WiXL5dhJ_FQ"
-  },
-  {
-   "yt": "2q9hFVfiBsE"
-  },
-  {
-   "yt": "icQmzMeWOLY"
-  },
-  {
-   "yt": "K3LVwWFn1Z8"
-  },
-  {
-   "yt": "pdA83X5J5qo"
-  },
-  {
-   "yt": "I-SKkO3qRR0"
-  },
-  {
-   "yt": "eJeA3wZE6qg"
-  }
- ],
- "words": 2587,
+ "videos": [],
+ "words": 2575,
  "thin": false,
  "excerpt": "My project specializes in education, combining a game that any child can own and also aims to simplify a scientific concept, which is the circulation of blood in the body. As I am a science…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": ".......Heart following"
-    },
-    {
-     "t": "h",
-     "text": "Project Ideation..."
-    },
     {
      "t": "p",
      "html": "My project specializes in education, combining a game that any child can own and also aims to simplify a scientific concept, which is the circulation of blood in the body. As I am a science communicator, my work depends on simplifying concepts through experiments, sufficiency, and more interactive things. For a long time, I have wanted to simplify the circulatory system because when I was a child, I found it hard to imagine so I would like to convey a unique educational experience to others through my project."
-    },
-    {
-     "t": "h",
-     "text": "Project Construction..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "Things don't make themselves, You need some tools and smart software to be able to create your CAD design:"
@@ -137,10 +105,6 @@
     {
      "t": "li",
      "html": "Materials"
-    },
-    {
-     "t": "p",
-     "html": "PLYwood for laser cutting"
     },
     {
      "t": "p",
@@ -296,19 +260,11 @@
     },
     {
      "t": "p",
-     "html": "the heart after extruding"
-    },
-    {
-     "t": "p",
      "html": "to increase the scale, from modify, choose scale, and change it as you like, I preferd to scale it 10 times"
     },
     {
      "t": "p",
      "html": "copy this part and past new in 6 different components, and make any changes:"
-    },
-    {
-     "t": "p",
-     "html": "the back is solid"
     },
     {
      "t": "p",
@@ -383,8 +339,10 @@
      "html": "the following video and photos demonstrate the cutting process in a laser machine and the mounting of each component in its part"
     },
     {
-     "t": "video",
-     "yt": "UmBDpTqYOVQ"
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/01.webp",
+     "w": 800,
+     "h": 482
     },
     {
      "t": "p",
@@ -407,8 +365,10 @@
      "html": "the following video and photos demonstrate the cutting process for the heart in a laser machine and the mounting of the touch sensor in holes"
     },
     {
-     "t": "video",
-     "yt": "WiXL5dhJ_FQ"
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/02.webp",
+     "w": 800,
+     "h": 539
     },
     {
      "t": "p",
@@ -427,10 +387,6 @@
      "html": "the following photos demonstrate the cutting process for the heart in a laser machine and the mounting of the touch sensor in holes"
     },
     {
-     "t": "video",
-     "yt": "2q9hFVfiBsE"
-    },
-    {
      "t": "p",
      "html": "my project is based on brackets so, I prepared 17 brackets in Cura by multiple selection"
     },
@@ -445,15 +401,12 @@
     {
      "t": "p",
      "html": "the full record from scratch to fully assemble the design"
-    },
-    {
-     "t": "video",
-     "yt": "icQmzMeWOLY"
-    },
-    {
-     "t": "h",
-     "text": "Project Electronics & Power Management..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "li",
      "html": "Software"
@@ -628,7 +581,13 @@
     },
     {
      "t": "p",
-     "html": "1st feature wiring"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1xBjD2bwUBX5SoBN5oBj2IMnWY8IzF8mQ?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">1st feature wiring</a>"
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/03.webp",
+     "w": 800,
+     "h": 500
     },
     {
      "t": "p",
@@ -637,14 +596,15 @@
     {
      "t": "p",
      "html": "I will use an LED strip that works at 12 V so it will have the other power management........to be contained"
-    },
-    {
-     "t": "h",
-     "text": "Project Programming..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
-     "html": "1st feature code"
+     "html": "<a href=\"https://drive.google.com/file/d/13WR8g1RGhaD2UeDMZwM0wkjpC9DkQRVe/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">1st feature code</a>"
     },
     {
      "t": "p",
@@ -897,11 +857,12 @@
     {
      "t": "p",
      "html": "and so on in all touched parts"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "1- that's how I collected the parts of the box together with brackets"
@@ -913,10 +874,6 @@
     {
      "t": "p",
      "html": "4- with the hole in the top of the box, the heart was connected to the box, then I stuck the button of the heart with the top of box"
-    },
-    {
-     "t": "video",
-     "yt": "K3LVwWFn1Z8"
     },
     {
      "t": "p",
@@ -935,29 +892,30 @@
      "html": "3- before this step, I used glue to stick the part has holes with the part in front then the front and back connected with the side of the heart by a screw I made with a driller"
     },
     {
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/04.webp",
+     "w": 800,
+     "h": 615
+    },
+    {
      "t": "p",
      "html": "input is: 4 touch sensors output: LCD, speaker"
     },
     {
-     "t": "video",
-     "yt": "pdA83X5J5qo"
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/05.webp",
+     "w": 800,
+     "h": 1068
     },
     {
      "t": "p",
      "html": "✨ ✨finallllllllllly, it works wonderfully✨✨"
-    },
-    {
-     "t": "video",
-     "yt": "I-SKkO3qRR0"
-    },
-    {
-     "t": "video",
-     "yt": "eJeA3wZE6qg"
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I would like to thank the people who made this project finish well"
@@ -969,11 +927,12 @@
     {
      "t": "p",
      "html": "yahya: one of the very helpful peers I met, he caught my attention on an important point in the fabrication as well as he suggested the idea of how to attach parts of the heart in a smart way, and finally he added some touch in the code of speaker to work. I am so grateful to you, thank you Mr. Yahia 😅"
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges..."
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "I have had more challenges, count with me 😂"
@@ -1035,9 +994,16 @@
      "html": "firstly the speaker didn't work but after many trials, Abdulrahman with Esraa solved it by changing the numbers of Pin"
     },
     {
-     "t": "h",
-     "text": "Future Work..."
-    },
+     "t": "img",
+     "src": "/journals/alaa-yasien-heart-following/06.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "I am going to do the remaining features of the complete and nice-to-have feature to be more cool and functional"
@@ -1057,22 +1023,23 @@
     {
      "t": "p",
      "html": "but in the future, I hope to turn it into a game with a large scale that children can own and add more features like playing with a ball an IR sensor could sense it in addition to adding some details like the lung."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1cDD0N7GyQ-nG9nYSiO0l1MyOUSUXT4Pp?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser cutting</a>"
     },
     {
      "t": "p",
-     "html": "Laser cutting"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1EDnE_BhZCkvW5e20ANMk0XcdrTwYd9tT?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3d files</a>"
     },
     {
      "t": "p",
-     "html": "F3d files"
-    },
-    {
-     "t": "p",
-     "html": "3D design"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1y8LnMFOgRidlw2Mtg3Q0llg7jXv_c08m?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D design</a>"
     }
    ]
   }

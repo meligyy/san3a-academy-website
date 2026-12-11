@@ -58,7 +58,7 @@
   "h": 619
  },
  "videos": [],
- "words": 1226,
+ "words": 1139,
  "thin": false,
  "excerpt": "You know that feeling when you sit down to work, blink, and suddenly it’s been five hours, your back hurts, and you haven’t had a sip of water? Yeah… me too. That’s why I’m making the Smart Health…",
  "parts": [
@@ -131,12 +131,6 @@
      "text": "Software"
     },
     {
-     "t": "img",
-     "src": "/journals/shehab-seif-smart-health-reminder-desk/01.webp",
-     "w": 783,
-     "h": 298
-    },
-    {
      "t": "p",
      "html": "Fusion 360 is a powerful CAD tool used for 3D modeling, assembly, rendering, and animation. It’s widely used in manufacturing, machining, and industrial design—perfect for bringing ideas to life."
     },
@@ -201,10 +195,6 @@
      "text": "Almost Done"
     },
     {
-     "t": "p",
-     "html": "Fully Assenbeled"
-    },
-    {
      "t": "h",
      "text": "Exported Files in DXF Format"
     },
@@ -226,27 +216,11 @@
     },
     {
      "t": "p",
-     "html": "1) Laser Cutter"
-    },
-    {
-     "t": "p",
      "html": "Model (El Malky ML149 CO2 Laser Cutter)"
     },
     {
      "t": "p",
-     "html": "2) 3d Printer"
-    },
-    {
-     "t": "p",
      "html": "Model (PRUSA i3 MK2 3D Printer)"
-    },
-    {
-     "t": "p",
-     "html": "1) PLA Filment (3d)"
-    },
-    {
-     "t": "p",
-     "html": "1) Plywood (Laser Cutting)"
     },
     {
      "t": "h",
@@ -277,16 +251,18 @@
      "html": "Started the machine to initiate the cutting process."
     },
     {
+     "t": "img",
+     "src": "/journals/shehab-seif-smart-health-reminder-desk/01.webp",
+     "w": 800,
+     "h": 539
+    },
+    {
      "t": "h",
      "text": "Getting Ready to Fabricate"
     },
     {
      "t": "h",
      "text": "RD Works Preparing"
-    },
-    {
-     "t": "p",
-     "html": "Laser Cutting Video"
     },
     {
      "t": "h",
@@ -329,10 +305,6 @@
      "html": "Time: 52 Mins"
     },
     {
-     "t": "p",
-     "html": "Cura Screenshot"
-    },
-    {
      "t": "h",
      "text": "Fabrication Output"
     },
@@ -354,12 +326,6 @@
     {
      "t": "h",
      "text": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/shehab-seif-smart-health-reminder-desk/03.webp",
-     "w": 675,
-     "h": 223
     },
     {
      "t": "li",
@@ -423,19 +389,22 @@
     },
     {
      "t": "li",
-     "html": "LED Indicators:Power LED (always on) ensures the system is active.Hydration LED (blinks when active) reminds the user to drink water.Break LED (blinks when active) signals a break reminder."
+     "html": "LED Indicators:"
     },
     {
      "t": "li",
-     "html": "Power LED (always on) ensures the system is active."
+     "html": "Power LED (always on) ensures the system is active.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Hydration LED (blinks when active) reminds the user to drink water."
+     "html": "Hydration LED (blinks when active) reminds the user to drink water.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Break LED (blinks when active) signals a break reminder."
+     "html": "Break LED (blinks when active) signals a break reminder.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -544,7 +513,7 @@
     },
     {
      "t": "li",
-     "html": "Source Link:<a href=\"https://www.hackster.io/s0urceduty/screen-time-break-for-arduino-uno-cfb4fa?utm\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hackster Project</a>"
+     "html": "Source Link: <a href=\"https://www.hackster.io/s0urceduty/screen-time-break-for-arduino-uno-cfb4fa?utm\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hackster Project</a>"
     },
     {
      "t": "li",
@@ -556,15 +525,17 @@
     },
     {
      "t": "li",
-     "html": "Configured pin modes:LEDs (OUTPUT mode) for Power, Hydration, and Break indicators.Buttons (INPUT_PULLUP mode) to detect user actions."
+     "html": "Configured pin modes:"
     },
     {
      "t": "li",
-     "html": "LEDs (OUTPUT mode) for Power, Hydration, and Break indicators."
+     "html": "LEDs (OUTPUT mode) for Power, Hydration, and Break indicators.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Buttons (INPUT_PULLUP mode) to detect user actions."
+     "html": "Buttons (INPUT_PULLUP mode) to detect user actions.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -588,19 +559,22 @@
     },
     {
      "t": "li",
-     "html": "Calls corresponding functions based on user input:Reset Button → Clears the screen and resets LEDs.Hydration Button → Triggers the hydration reminder.Break Button → Triggers the break reminder."
+     "html": "Calls corresponding functions based on user input:"
     },
     {
      "t": "li",
-     "html": "Reset Button → Clears the screen and resets LEDs."
+     "html": "Reset Button → Clears the screen and resets LEDs.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Hydration Button → Triggers the hydration reminder."
+     "html": "Hydration Button → Triggers the hydration reminder.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Break Button → Triggers the break reminder."
+     "html": "Break Button → Triggers the break reminder.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -737,7 +711,7 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/shehab-seif-smart-health-reminder-desk/04.webp",
+     "src": "/journals/shehab-seif-smart-health-reminder-desk/03.webp",
      "w": 651,
      "h": 556
     },
@@ -747,7 +721,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/shehab-seif-smart-health-reminder-desk/05.webp",
+     "src": "/journals/shehab-seif-smart-health-reminder-desk/04.webp",
      "w": 800,
      "h": 450
     }
@@ -831,12 +805,6 @@
     {
      "t": "p",
      "html": "Result: Everything workedcorrectly."
-    },
-    {
-     "t": "img",
-     "src": "/journals/shehab-seif-smart-health-reminder-desk/06.webp",
-     "w": 800,
-     "h": 111
     }
    ]
   },
@@ -846,14 +814,15 @@
     {
      "t": "p",
      "html": "I would do more decoration, customization, and cosmatics. It really really matters with the user."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
-     "html": "Design &amp; Programming Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1lVpzh-rINCHl7Gll7AnI-0fcnGD5a_pi?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design &amp; Programming Files</a>"
     }
    ]
   }

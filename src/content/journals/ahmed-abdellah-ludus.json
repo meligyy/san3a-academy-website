@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-ahmedabdellah/week-1-journal"
   },
@@ -93,7 +89,7 @@
    "yt": "0aBS6jLyvxI"
   }
  ],
- "words": 5453,
+ "words": 4020,
  "thin": false,
  "excerpt": "My project, named Ludus, is an innovative twist on the classic game of Tic-Tac-Toe. It uses joystick modules and an 8×8 NeoPixel RGB LED matrix to create an interactive experience where the game is…",
  "parts": [
@@ -132,12 +128,8 @@
     {
      "t": "img",
      "src": "/journals/ahmed-abdellah-ludus/01.webp",
-     "w": 400,
-     "h": 400
-    },
-    {
-     "t": "p",
-     "html": "LaserCAD"
+     "w": 316,
+     "h": 316
     },
     {
      "t": "p",
@@ -169,147 +161,178 @@
     },
     {
      "t": "li",
-     "html": "I started a new design by applying rule number #1 by saving my file and creating a new component for the arcade sides.Using the Rectangle tool, I drew one of dimensions (200*60) mmI used the Line tool to drew a line of (160 mm) on which the Neopixel and OLED will be mounted. Using the Line I extended the right side of the rectangle to close the shape of the arcade side.Using the Rectangle Tool (R) to draw tabs of dimensions (20*3) mm to fit in the base and the back sides. Using the Rectangle tool, I drew to rectangles of shown dimensions to form the T-slot. I've sketched two T-slots for both base and back sides.Using the Circle and Offset tools to form the shown hinge to have an easy access to the electronic kit inside the prototype. Using the Mirror tool to duplicate that face to form the other side but deleting one of the tabs of the base and forming the Arduino openings for mounting purposes as shown.Extruding the sketch with Extrude tool with 3mm thickness then aligning themCreating a new component for the Neopixel/OLED face, building a new sketch on the tabs of the side parts after manually aligning them and using Project tool to fit the shapes together.Using the Rectangle tool to sketch different opening on the Neopixel/OLED face for Neopixel (69*69) mm, OLED (27*19) mm and two openings of dimensions (10*10) mm for Neopixel pins. Finally extruding the shape 3 mm as well.Assembling those 3 parts together with the tool Joint to make sure that the projections are suitable. Creating a new component for Joystick modules, building a new sketch on the tabs of the side parts and using Project tool to fit the shapes together.Using the Rectangle, circle tools to sketch different opening for the Joysticks of shown dimensions and creating for circles for the Joystick module screws for mounting. I then extruded the body 3 mm.Assembling the Joystick body with the sides with the tool Joint to make sure that the projections are fitting. Creating a new component for Switch face.Using the Rectangle tool to sketch a the switch face of shown dimensions and Circle tool for the switch opening. I then extruded the body 3 mm. A T-slot was sketched to attach the face to the base and duplicated with Mirror tool.Assembling the Switch body with the sides with the tool Joint to make sure that the projections are fitting. Creating a new component for the Arcade ceiling.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I then extruded the body 3 mm.Assembling the Ceiling body with the sides &amp; Neopixel/OLED parts with the tool Joint to make sure that the projections are fitting. Creating a new component for the back rigid part and called it Back1.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I also used the Circle tool to project the T-slot openings of the side parts and then extruded the body 3 mm.Assembling the Rigid Back body with the sides &amp; Ceiling bodies with the tool Joint to make sure that the projections are fitting. Creating a new component for the back hinge.Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. Projecting on the tab but making the slot 10 mm larger to make sure it fits.Building the hinge as follows; Using number of rectangles with Rectangle tool of shown dimensions and only extruding the ones which will shape the hinge of 3 mm.Assembling the Back hinge body with the sides bodies with the tool Joint to make sure that the projections are fitting. Using the Orbit tool and flipping the whole assembled Arcade body to build the base upon the Tabs and T-slots using the Project tool.Using the Circle tool to build openings for T-slots &amp; Arduino screws of shown dimensions.Assembling the Base body with the sides &amp; Switch bodies with the tool Joint to make sure that the projections are fitting. Using GrabCAD to download all the electronic components.Importing components by using Show Data Panel &gt;&gt; New Project &gt;&gt; New Folder; and I name the folder under mounting components as shown.Using the Joint tool to assemble all the electronic components, screws and nuts to make sure that my measurments were suitable.I have built a new component for the Neopixel/OLED body to cover their shape by crating a sketch on the Tabs and decorate this body. Designing Ludus logo on Canva, importing the picture as JPEG and using Convertio to convert it into a DXF file. This DXF file was imported on RDWorks."
+     "html": "I started a new design by applying rule number #1 by saving my file and creating a new component for the arcade sides.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I started a new design by applying rule number #1 by saving my file and creating a new component for the arcade sides."
+     "html": "Using the Rectangle tool, I drew one of dimensions (200*60) mm",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool, I drew one of dimensions (200*60) mm"
+     "html": "I used the Line tool to drew a line of (160 mm) on which the Neopixel and OLED will be mounted. Using the Line I extended the right side of the rectangle to close the shape of the arcade side.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I used the Line tool to drew a line of (160 mm) on which the Neopixel and OLED will be mounted. Using the Line I extended the right side of the rectangle to close the shape of the arcade side."
+     "html": "Using the Rectangle Tool (R) to draw tabs of dimensions (20*3) mm to fit in the base and the back sides.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle Tool (R) to draw tabs of dimensions (20*3) mm to fit in the base and the back sides."
+     "html": "Using the Rectangle tool, I drew to rectangles of shown dimensions to form the T-slot. I've sketched two T-slots for both base and back sides.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool, I drew to rectangles of shown dimensions to form the T-slot. I've sketched two T-slots for both base and back sides."
+     "html": "Using the Circle and Offset tools to form the shown hinge to have an easy access to the electronic kit inside the prototype.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Circle and Offset tools to form the shown hinge to have an easy access to the electronic kit inside the prototype."
+     "html": "Using the Mirror tool to duplicate that face to form the other side but deleting one of the tabs of the base and forming the Arduino openings for mounting purposes as shown.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Mirror tool to duplicate that face to form the other side but deleting one of the tabs of the base and forming the Arduino openings for mounting purposes as shown."
+     "html": "Extruding the sketch with Extrude tool with 3mm thickness then aligning them",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Extruding the sketch with Extrude tool with 3mm thickness then aligning them"
+     "html": "Creating a new component for the Neopixel/OLED face, building a new sketch on the tabs of the side parts after manually aligning them and using Project tool to fit the shapes together.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for the Neopixel/OLED face, building a new sketch on the tabs of the side parts after manually aligning them and using Project tool to fit the shapes together."
+     "html": "Using the Rectangle tool to sketch different opening on the Neopixel/OLED face for Neopixel (69*69) mm, OLED (27*19) mm and two openings of dimensions (10*10) mm for Neopixel pins. Finally extruding the shape 3 mm as well.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool to sketch different opening on the Neopixel/OLED face for Neopixel (69*69) mm, OLED (27*19) mm and two openings of dimensions (10*10) mm for Neopixel pins. Finally extruding the shape 3 mm as well."
+     "html": "Assembling those 3 parts together with the tool Joint to make sure that the projections are suitable.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling those 3 parts together with the tool Joint to make sure that the projections are suitable."
+     "html": "Creating a new component for Joystick modules, building a new sketch on the tabs of the side parts and using Project tool to fit the shapes together.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for Joystick modules, building a new sketch on the tabs of the side parts and using Project tool to fit the shapes together."
+     "html": "Using the Rectangle, circle tools to sketch different opening for the Joysticks of shown dimensions and creating for circles for the Joystick module screws for mounting. I then extruded the body 3 mm.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle, circle tools to sketch different opening for the Joysticks of shown dimensions and creating for circles for the Joystick module screws for mounting. I then extruded the body 3 mm."
+     "html": "Assembling the Joystick body with the sides with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Joystick body with the sides with the tool Joint to make sure that the projections are fitting."
+     "html": "Creating a new component for Switch face.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for Switch face."
+     "html": "Using the Rectangle tool to sketch a the switch face of shown dimensions and Circle tool for the switch opening. I then extruded the body 3 mm. A T-slot was sketched to attach the face to the base and duplicated with Mirror tool.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool to sketch a the switch face of shown dimensions and Circle tool for the switch opening. I then extruded the body 3 mm. A T-slot was sketched to attach the face to the base and duplicated with Mirror tool."
+     "html": "Assembling the Switch body with the sides with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Switch body with the sides with the tool Joint to make sure that the projections are fitting."
+     "html": "Creating a new component for the Arcade ceiling.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for the Arcade ceiling."
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I then extruded the body 3 mm.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I then extruded the body 3 mm."
+     "html": "Assembling the Ceiling body with the sides &amp; Neopixel/OLED parts with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Ceiling body with the sides &amp; Neopixel/OLED parts with the tool Joint to make sure that the projections are fitting."
+     "html": "Creating a new component for the back rigid part and called it Back1.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for the back rigid part and called it Back1."
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I also used the Circle tool to project the T-slot openings of the side parts and then extruded the body 3 mm.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. I also used the Circle tool to project the T-slot openings of the side parts and then extruded the body 3 mm."
+     "html": "Assembling the Rigid Back body with the sides &amp; Ceiling bodies with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Rigid Back body with the sides &amp; Ceiling bodies with the tool Joint to make sure that the projections are fitting."
+     "html": "Creating a new component for the back hinge.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Creating a new component for the back hinge."
+     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. Projecting on the tab but making the slot 10 mm larger to make sure it fits.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Rectangle tool to sketch the part and Project tool to build all the slots to fit in the side parts tabs. Projecting on the tab but making the slot 10 mm larger to make sure it fits."
+     "html": "Building the hinge as follows; Using number of rectangles with Rectangle tool of shown dimensions and only extruding the ones which will shape the hinge of 3 mm.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Building the hinge as follows; Using number of rectangles with Rectangle tool of shown dimensions and only extruding the ones which will shape the hinge of 3 mm."
+     "html": "Assembling the Back hinge body with the sides bodies with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Back hinge body with the sides bodies with the tool Joint to make sure that the projections are fitting."
+     "html": "Using the Orbit tool and flipping the whole assembled Arcade body to build the base upon the Tabs and T-slots using the Project tool.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Orbit tool and flipping the whole assembled Arcade body to build the base upon the Tabs and T-slots using the Project tool."
+     "html": "Using the Circle tool to build openings for T-slots &amp; Arduino screws of shown dimensions.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Circle tool to build openings for T-slots &amp; Arduino screws of shown dimensions."
+     "html": "Assembling the Base body with the sides &amp; Switch bodies with the tool Joint to make sure that the projections are fitting.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Assembling the Base body with the sides &amp; Switch bodies with the tool Joint to make sure that the projections are fitting."
+     "html": "Using GrabCAD to download all the electronic components.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using GrabCAD to download all the electronic components."
+     "html": "Importing components by using Show Data Panel &gt;&gt; New Project &gt;&gt; New Folder; and I name the folder under mounting components as shown.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Importing components by using Show Data Panel &gt;&gt; New Project &gt;&gt; New Folder; and I name the folder under mounting components as shown."
+     "html": "Using the Joint tool to assemble all the electronic components, screws and nuts to make sure that my measurments were suitable.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Using the Joint tool to assemble all the electronic components, screws and nuts to make sure that my measurments were suitable."
+     "html": "I have built a new component for the Neopixel/OLED body to cover their shape by crating a sketch on the Tabs and decorate this body.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I have built a new component for the Neopixel/OLED body to cover their shape by crating a sketch on the Tabs and decorate this body."
-    },
-    {
-     "t": "li",
-     "html": "Designing Ludus logo on Canva, importing the picture as JPEG and using Convertio to convert it into a DXF file. This DXF file was imported on RDWorks."
+     "html": "Designing Ludus logo on Canva, importing the picture as JPEG and using Convertio to convert it into a DXF file. This DXF file was imported on RDWorks.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -361,21 +384,7 @@
     },
     {
      "t": "p",
-     "html": "Importing components"
-    },
-    {
-     "t": "p",
      "html": "Mounting components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-abdellah-ludus/02.webp",
-     "w": 529,
-     "h": 523
-    },
-    {
-     "t": "p",
-     "html": "Hello, Ludus!"
     },
     {
      "t": "p",
@@ -415,11 +424,12 @@
     },
     {
      "t": "li",
-     "html": "Machines:Laser Cutter:"
+     "html": "Machines:"
     },
     {
      "t": "li",
-     "html": "Laser Cutter:"
+     "html": "Laser Cutter:",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -427,51 +437,59 @@
     },
     {
      "t": "li",
-     "html": "Materials:All the sides of Ludus were cut on a Plywood sheet.Ludus is assembled using Tabs, screws and nuts (M3), utilising the T-slot technique."
+     "html": "Materials:"
     },
     {
      "t": "li",
-     "html": "All the sides of Ludus were cut on a Plywood sheet."
+     "html": "All the sides of Ludus were cut on a Plywood sheet.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Ludus is assembled using Tabs, screws and nuts (M3), utilising the T-slot technique."
+     "html": "Ludus is assembled using Tabs, screws and nuts (M3), utilising the T-slot technique.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Software:LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo.RDWorks."
+     "html": "Software:"
     },
     {
      "t": "li",
-     "html": "LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo."
+     "html": "LaserCAD: used to enable precise cutting and speed cutting , which is essential for creating detailed and accurate designs the game logo.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "RDWorks."
+     "html": "RDWorks.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Importing to Laser Cutter Software:The design was imported into the ElMalky CO2 Laser Cutter’s software by using LaserCAD &amp; RDWorks and downloading the design into the machine files.Placement: The design was positioned on the virtual material sheet within the software to optimise the material usage and ensure correct alignment."
+     "html": "Importing to Laser Cutter Software:"
     },
     {
      "t": "li",
-     "html": "The design was imported into the ElMalky CO2 Laser Cutter’s software by using LaserCAD &amp; RDWorks and downloading the design into the machine files."
+     "html": "The design was imported into the ElMalky CO2 Laser Cutter’s software by using LaserCAD &amp; RDWorks and downloading the design into the machine files.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Placement: The design was positioned on the virtual material sheet within the software to optimise the material usage and ensure correct alignment."
+     "html": "Placement: The design was positioned on the virtual material sheet within the software to optimise the material usage and ensure correct alignment.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Setting Parameters:The material chosen was 3 mm plywood.Laser parameters like power, speed, and modes as shown above"
+     "html": "Setting Parameters:"
     },
     {
      "t": "li",
-     "html": "The material chosen was 3 mm plywood."
+     "html": "The material chosen was 3 mm plywood.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Laser parameters like power, speed, and modes as shown above"
+     "html": "Laser parameters like power, speed, and modes as shown above",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -479,27 +497,31 @@
     },
     {
      "t": "li",
-     "html": "Material Preparation:The plywood sheet was placed on the laser cutter's bed, and the machine was checked to ensure proper focus and alignment.The sheet was leveled, and the origin was set to match the starting point of the design using Box &amp; Origin buttons on the machine."
+     "html": "Material Preparation:"
     },
     {
      "t": "li",
-     "html": "The plywood sheet was placed on the laser cutter's bed, and the machine was checked to ensure proper focus and alignment."
+     "html": "The plywood sheet was placed on the laser cutter's bed, and the machine was checked to ensure proper focus and alignment.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The sheet was leveled, and the origin was set to match the starting point of the design using Box &amp; Origin buttons on the machine."
+     "html": "The sheet was leveled, and the origin was set to match the starting point of the design using Box &amp; Origin buttons on the machine.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Cutting Execution:The laser cutter was started, following the paths defined in the design file.The cutting process was monitored to ensure precision and to avoid any interruptions such as material shifting or incomplete cuts."
+     "html": "Cutting Execution:"
     },
     {
      "t": "li",
-     "html": "The laser cutter was started, following the paths defined in the design file."
+     "html": "The laser cutter was started, following the paths defined in the design file.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The cutting process was monitored to ensure precision and to avoid any interruptions such as material shifting or incomplete cuts."
+     "html": "The cutting process was monitored to ensure precision and to avoid any interruptions such as material shifting or incomplete cuts.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -523,16 +545,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/ahmed-abdellah-ludus/03.webp",
-     "w": 800,
-     "h": 373
-    },
-    {
-     "t": "p",
-     "html": "Circuit simulation on TinkerCAD"
-    },
-    {
      "t": "h",
      "text": "Description of the Electronic Circuit for Ludus"
     },
@@ -546,91 +558,110 @@
     },
     {
      "t": "li",
-     "html": "Input Components:Two Joystick Modules (XY + Push Button)Used for player movement across the grid.Each player has a dedicated joystick to control their cursor.The X-axis moves the cursor left/right, and the Y-axis moves it up/down.The button press places an \"X\" or \"O\" on the board."
+     "html": "Input Components:"
     },
     {
      "t": "li",
-     "html": "Two Joystick Modules (XY + Push Button)Used for player movement across the grid.Each player has a dedicated joystick to control their cursor.The X-axis moves the cursor left/right, and the Y-axis moves it up/down.The button press places an \"X\" or \"O\" on the board."
+     "html": "Two Joystick Modules (XY + Push Button)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Used for player movement across the grid."
+     "html": "Used for player movement across the grid.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Each player has a dedicated joystick to control their cursor."
+     "html": "Each player has a dedicated joystick to control their cursor.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "The X-axis moves the cursor left/right, and the Y-axis moves it up/down."
+     "html": "The X-axis moves the cursor left/right, and the Y-axis moves it up/down.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "The button press places an \"X\" or \"O\" on the board."
+     "html": "The button press places an \"X\" or \"O\" on the board.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Processing Unit:Arduino UnoReads input from the joysticks.Updates the display and Neopixel matrix accordingly.Checks for winning conditions and triggers animations when a player wins."
+     "html": "Processing Unit:"
     },
     {
      "t": "li",
-     "html": "Arduino UnoReads input from the joysticks.Updates the display and Neopixel matrix accordingly.Checks for winning conditions and triggers animations when a player wins."
+     "html": "Arduino Uno",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Reads input from the joysticks."
+     "html": "Reads input from the joysticks.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Updates the display and Neopixel matrix accordingly."
+     "html": "Updates the display and Neopixel matrix accordingly.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Checks for winning conditions and triggers animations when a player wins."
+     "html": "Checks for winning conditions and triggers animations when a player wins.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Action Components:8×8 Neopixel LED MatrixDisplays the 3×3 Tic-Tac-Toe grid in green.Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\").Flashes the winning pattern when a player wins.OLED Display (SSD1306 128×64)Shows messages like \"Winner: Player X\".BuzzerSounds when a player wins to celebrate.Small breadboardUsed to assemble the electronic components."
+     "html": "Action Components:"
     },
     {
      "t": "li",
-     "html": "8×8 Neopixel LED MatrixDisplays the 3×3 Tic-Tac-Toe grid in green.Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\").Flashes the winning pattern when a player wins."
+     "html": "8×8 Neopixel LED Matrix",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Displays the 3×3 Tic-Tac-Toe grid in green."
+     "html": "Displays the 3×3 Tic-Tac-Toe grid in green.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\")."
+     "html": "Highlights selected positions for Player 1 (Blue - \"X\") and Player 2 (Red - \"O\").",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Flashes the winning pattern when a player wins."
+     "html": "Flashes the winning pattern when a player wins.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "OLED Display (SSD1306 128×64)Shows messages like \"Winner: Player X\"."
+     "html": "OLED Display (SSD1306 128×64)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Shows messages like \"Winner: Player X\"."
+     "html": "Shows messages like \"Winner: Player X\".",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "BuzzerSounds when a player wins to celebrate."
+     "html": "Buzzer",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sounds when a player wins to celebrate."
+     "html": "Sounds when a player wins to celebrate.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Small breadboardUsed to assemble the electronic components."
+     "html": "Small breadboard",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Used to assemble the electronic components."
+     "html": "Used to assemble the electronic components.",
+     "lvl": 2
     },
     {
      "t": "h",
@@ -693,32 +724,14 @@
      "html": "OLED ( LCD I2C)"
     },
     {
-     "t": "p",
-     "html": "Arduino UNO"
-    },
-    {
-     "t": "p",
-     "html": "Small Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "OLED 0.96 inch"
-    },
-    {
-     "t": "p",
-     "html": "Joystick module"
+     "t": "img",
+     "src": "/journals/ahmed-abdellah-ludus/02.webp",
+     "w": 800,
+     "h": 600
     },
     {
      "t": "p",
      "html": "Neopixel 8*8"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
     },
     {
      "t": "p",
@@ -798,19 +811,22 @@
     },
     {
      "t": "li",
-     "html": "5V Output Distribution:Powers the Arduino Uno.Provides 5V to the OLED Display.Supplies stable 5V to the NeoPixel LED Matrix and Joystick Modules."
+     "html": "5V Output Distribution:"
     },
     {
      "t": "li",
-     "html": "Powers the Arduino Uno."
+     "html": "Powers the Arduino Uno.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Provides 5V to the OLED Display."
+     "html": "Provides 5V to the OLED Display.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Supplies stable 5V to the NeoPixel LED Matrix and Joystick Modules."
+     "html": "Supplies stable 5V to the NeoPixel LED Matrix and Joystick Modules.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -819,10 +835,6 @@
     {
      "t": "p",
      "html": "DC-DC Step-down module"
-    },
-    {
-     "t": "p",
-     "html": "On/Off switch"
     }
    ]
   },
@@ -1323,15 +1335,17 @@
     },
     {
      "t": "li",
-     "html": "Return Values:Returns the winning player's number if a match is found.Returns 0 if there's no winner yet."
+     "html": "Return Values:"
     },
     {
      "t": "li",
-     "html": "Returns the winning player's number if a match is found."
+     "html": "Returns the winning player's number if a match is found.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Returns 0 if there's no winner yet."
+     "html": "Returns 0 if there's no winner yet.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -1347,55 +1361,65 @@
     },
     {
      "t": "li",
-     "html": "Turn Timeout Check:If the current turn exceeds TIME_LIMIT, the turn is forfeited, and the opponent wins (declareWinner() is called)."
+     "html": "Turn Timeout Check:"
     },
     {
      "t": "li",
-     "html": "If the current turn exceeds TIME_LIMIT, the turn is forfeited, and the opponent wins (declareWinner() is called)."
+     "html": "If the current turn exceeds TIME_LIMIT, the turn is forfeited, and the opponent wins (declareWinner() is called).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Joystick Input Handling:Determines which joystick to use based on currentPlayer.Calls getJoystickMove() to get movement values (moveX, moveY).Updates the cursor position within the 3x3 grid using constrain().Refreshes the display (updateDisplay())."
+     "html": "Joystick Input Handling:"
     },
     {
      "t": "li",
-     "html": "Determines which joystick to use based on currentPlayer."
+     "html": "Determines which joystick to use based on currentPlayer.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Calls getJoystickMove() to get movement values (moveX, moveY)."
+     "html": "Calls getJoystickMove() to get movement values (moveX, moveY).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Updates the cursor position within the 3x3 grid using constrain()."
+     "html": "Updates the cursor position within the 3x3 grid using constrain().",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Refreshes the display (updateDisplay())."
+     "html": "Refreshes the display (updateDisplay()).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Player Move Handling:Checks if the correct joystick button is pressed.Ensures the selected grid cell is empty before placing a move.Calls checkWinner() to determine if the move resulted in a win.Switches to the next player (currentPlayer = 3 - currentPlayer).Resets turnStartTime for the new turn."
+     "html": "Player Move Handling:"
     },
     {
      "t": "li",
-     "html": "Checks if the correct joystick button is pressed."
+     "html": "Checks if the correct joystick button is pressed.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Ensures the selected grid cell is empty before placing a move."
+     "html": "Ensures the selected grid cell is empty before placing a move.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Calls checkWinner() to determine if the move resulted in a win."
+     "html": "Calls checkWinner() to determine if the move resulted in a win.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Switches to the next player (currentPlayer = 3 - currentPlayer)."
+     "html": "Switches to the next player (currentPlayer = 3 - currentPlayer).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Resets turnStartTime for the new turn."
+     "html": "Resets turnStartTime for the new turn.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -1506,10 +1530,6 @@
     {
      "t": "li",
      "html": "A huge thank you to Abdelrahman Oraby and Mahmoud Walid for their constant support. I asked Abdelrahman to help me figure out the idea of the DC-DC Stepdown module and he guided me through what to with it, Yasen helped me with its connection. Abdelrahman helped with the Neopixel pins as my design required to have the pins in a specific angle."
-    },
-    {
-     "t": "p",
-     "html": "Fixing the NeoPixel pins"
     }
    ]
   },
@@ -1537,12 +1557,6 @@
      "html": "I asked Ahmed Sami what could be the problem, he told me to check the Joystick movement directions code. Although I tried multiple times of changing the XY values, it didn't work out. While discussing this issue with my friend Menna Bissar she suggested that the problem could be within the NeoPixel code. After some research, I found that the problem was the incorrect definition of the NeoPixel grid for the Tic-Tac-Toe game. The game logic relied on a 3x3 grid, but I had to display it on an 8x8 NeoPixel matrix. Initially, I miscalculated the mapping between the game grid and the NeoPixel indices, which led to incorrectly lit LEDs, misplaced cursor movements, and a distorted game board."
     },
     {
-     "t": "img",
-     "src": "/journals/ahmed-abdellah-ludus/04.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
      "t": "p",
      "html": "Easy access through the hinge"
     },
@@ -1553,10 +1567,6 @@
     {
      "t": "p",
      "html": "Cursor moving diagonally only"
-    },
-    {
-     "t": "p",
-     "html": "Debugging the joystick"
     },
     {
      "t": "p",
@@ -1606,26 +1616,27 @@
     {
      "t": "p",
      "html": "Implementing different AI strategies (Easy = random moves, Hard = Minimax)."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1u_jgPXXn7_mLb82HwPIfBBs4Kfi3SrwV/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">XO Arcade design on Fusion360</a>"
     },
     {
      "t": "p",
-     "html": "XO Arcade design on Fusion360"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1_1ib43mmD5sYY0krmWOeLJoFo5FXHmIO?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files for arcade parts.</a>"
     },
     {
      "t": "p",
-     "html": "DXF files for arcade parts."
+     "html": "<a href=\"https://drive.google.com/drive/folders/1IC5LLfhDmPQYrweQMZ1YJh6P3RqdWRNF?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ludus code</a>"
     },
     {
      "t": "p",
-     "html": "Ludus code"
-    },
-    {
-     "t": "p",
-     "html": "Ludus code libraries"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1gpYB0N1rhl3MLRlR6IK8BoD_O8kDMF0v?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ludus code libraries</a>"
     }
    ]
   }

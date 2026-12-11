@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md23s-mahmoudabdelshakour/week-1"
   },
@@ -65,7 +61,7 @@
    "yt": "vu-wYl1FCXw"
   }
  ],
- "words": 1077,
+ "words": 1048,
  "thin": false,
  "excerpt": "I love playing card games, but one thing that can get repetitive and dull is shuffling the cards over and over again. It's a necessary part of the game but can take away from the excitement. That's…",
  "parts": [
@@ -88,12 +84,6 @@
     {
      "t": "p",
      "html": "The Software used for design is Fusion360"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/01.webp",
-     "w": 320,
-     "h": 63
     },
     {
      "t": "p",
@@ -130,18 +120,6 @@
     {
      "t": "p",
      "html": "and Made two rectangles for the wheels Finally I mounted all the components in the case"
-    },
-    {
-     "t": "p",
-     "html": "The Whole Deisgn"
-    },
-    {
-     "t": "p",
-     "html": "Mounting IR Sensor"
-    },
-    {
-     "t": "p",
-     "html": "X-Slots for joining"
     },
     {
      "t": "p",
@@ -205,18 +183,6 @@
     },
     {
      "t": "p",
-     "html": "Software"
-    },
-    {
-     "t": "p",
-     "html": "Laser Machine"
-    },
-    {
-     "t": "p",
-     "html": "3mm Polywood"
-    },
-    {
-     "t": "p",
      "html": "Preparing Files"
     },
     {
@@ -249,7 +215,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/02.webp",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/01.webp",
      "w": 738,
      "h": 1156
     }
@@ -263,12 +229,6 @@
      "text": "Brain"
     },
     {
-     "t": "img",
-     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/03.webp",
-     "w": 225,
-     "h": 126
-    },
-    {
      "t": "p",
      "html": "Arduino Uno the brain of the circuit to control the whole circuit by taking inputs from the sensors ( IR/ Switch) and giving orders to the action components ( DC Motor / LCD )"
     },
@@ -278,15 +238,7 @@
     },
     {
      "t": "p",
-     "html": "IR Sensor"
-    },
-    {
-     "t": "p",
      "html": "To Sense when the cards are put in their place"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF Switch"
     },
     {
      "t": "p",
@@ -298,15 +250,7 @@
     },
     {
      "t": "p",
-     "html": "DC Motor"
-    },
-    {
-     "t": "p",
      "html": "To make the wheels rotates and make the cards goes down"
-    },
-    {
-     "t": "p",
-     "html": "LCD Screen"
     },
     {
      "t": "p",
@@ -315,10 +259,6 @@
     {
      "t": "h",
      "text": "Wiring"
-    },
-    {
-     "t": "p",
-     "html": "H-Bridge Wiring"
     },
     {
      "t": "p",
@@ -335,10 +275,6 @@
     {
      "t": "p",
      "html": "each motor connected with Arduino through 3 pins ( 2 for the directions and the third one for the speed)"
-    },
-    {
-     "t": "p",
-     "html": "LCD Wiring"
     },
     {
      "t": "p",
@@ -415,14 +351,14 @@
      "html": "Mounting the LCD Screen in the Base"
     },
     {
-     "t": "p",
-     "html": "Mounting Arduino/Hbridge/Breadboard using screws and nuts"
+     "t": "img",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/02.webp",
+     "w": 800,
+     "h": 450
     },
     {
-     "t": "img",
-     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/04.webp",
-     "w": 800,
-     "h": 283
+     "t": "p",
+     "html": "Mounting Arduino/Hbridge/Breadboard using screws and nuts"
     },
     {
      "t": "p",
@@ -430,7 +366,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/05.webp",
+     "src": "/journals/mahmoud-abdelshakour-automatic-card-shuffler/03.webp",
      "w": 800,
      "h": 600
     },
@@ -488,22 +424,23 @@
     {
      "t": "video",
      "yt": "vu-wYl1FCXw"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KK4rFrN5ozqdiIhsnsG8hJ-v4A7d2iSh/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Project -Fusion</a>"
     },
     {
      "t": "p",
-     "html": "Final Project -Fusion"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1-nMl1WYpNCdKbI5uj8itBLTMvQ4WfhFs?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Project Dxf</a>"
     },
     {
      "t": "p",
-     "html": "Final Project Dxf"
-    },
-    {
-     "t": "p",
-     "html": "Final.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1LtDWINZe5gWKvrUfzLXEru65Fk1zA-aX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final.ino</a>"
     }
    ]
   }

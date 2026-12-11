@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-radwa-ashraf",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-radwa-ashraf/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25s-radwa-ashraf/week-1"
   },
@@ -54,15 +50,15 @@
  ],
  "cover": {
   "src": "/journals/radwa-ashraf-lab-home/cover.jpg",
-  "w": 842,
-  "h": 633
+  "w": 780,
+  "h": 438
  },
  "videos": [
   {
    "yt": "9IiYOTzJ2uw"
   }
  ],
- "words": 3310,
+ "words": 3280,
  "thin": false,
  "excerpt": "I have grown up with the Hello Crazies of science asylum and the What If of Vsauce. Time moves forward and around the age of 15, I have a few papers telling what I then thought was a scientific…",
  "parts": [
@@ -76,10 +72,6 @@
     {
      "t": "p",
      "html": "The real engineer"
-    },
-    {
-     "t": "p",
-     "html": "LEGO Spike Essentials kit"
     },
     {
      "t": "p",
@@ -110,12 +102,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/radwa-ashraf-lab-home/01.webp",
-     "w": 800,
-     "h": 501
-    },
     {
      "t": "h",
      "text": "Simulating the enclosure using Fusion360"
@@ -170,25 +156,15 @@
     },
     {
      "t": "p",
-     "html": "Side with reset button"
-    },
-    {
-     "t": "p",
      "html": "Side with opennings of Arduino"
     },
     {
      "t": "p",
-     "html": "Full Project [.f3z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1svBCeFKLMkRuJjSU6xinqRD0U9qiRl8w/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Project [.f3z]</a>"
     },
     {
      "t": "p",
      "html": "Cutting parameters on the laser cutter on a 3 mm plywood sheet"
-    },
-    {
-     "t": "img",
-     "src": "/journals/radwa-ashraf-lab-home/02.webp",
-     "w": 800,
-     "h": 701
     },
     {
      "t": "p",
@@ -196,19 +172,13 @@
     },
     {
      "t": "p",
-     "html": "Enclosure Printing Files [.dxf]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/17AcPooNHGPlmR6wJ8KQEqFxpMc7A4QK1?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Enclosure Printing Files [.dxf]</a>"
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/radwa-ashraf-lab-home/03.webp",
-     "w": 800,
-     "h": 545
-    },
     {
      "t": "p",
      "html": "Full circuit simulated on Wokwi - View the simulation <a href=\"https://wokwi.com/projects/442902776644572161\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>"
@@ -416,18 +386,6 @@
     },
     {
      "t": "p",
-     "html": "Volt sensor variables setup"
-    },
-    {
-     "t": "p",
-     "html": "Setting Arduino pins connections"
-    },
-    {
-     "t": "p",
-     "html": "Preparing content blocks"
-    },
-    {
-     "t": "p",
      "html": "Function handling the touch sensor"
     },
     {
@@ -440,15 +398,7 @@
     },
     {
      "t": "p",
-     "html": "Displaying the main menu"
-    },
-    {
-     "t": "p",
      "html": "Update the LCD reading based on the position of the joystick"
-    },
-    {
-     "t": "p",
-     "html": "Updating the 7segment"
     },
     {
      "t": "p",
@@ -464,7 +414,7 @@
     },
     {
      "t": "p",
-     "html": "Full code [.ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1888JHHRAt_GR1cm3pjaj10Lnvs1q-xG1/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full code [.ino]</a>"
     },
     {
      "t": "h",
@@ -3064,14 +3014,20 @@
      "html": "Tested each component separately with its test code"
     },
     {
+     "t": "img",
+     "src": "/journals/radwa-ashraf-lab-home/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
      "t": "p",
      "html": "Gently fixed components on the front face"
     },
     {
      "t": "img",
-     "src": "/journals/radwa-ashraf-lab-home/04.webp",
+     "src": "/journals/radwa-ashraf-lab-home/02.webp",
      "w": 800,
-     "h": 449
+     "h": 450
     },
     {
      "t": "p",
@@ -3084,16 +3040,6 @@
     {
      "t": "p",
      "html": "Had to do some aerobics to fix tricky components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/radwa-ashraf-lab-home/05.webp",
-     "w": 780,
-     "h": 438
-    },
-    {
-     "t": "p",
-     "html": "Closing the yummy sandwich"
     }
    ]
   },
@@ -3128,26 +3074,27 @@
     {
      "t": "li",
      "html": "Expand the lab with a lego-like kit to enable building and messing around with mechanics"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1svBCeFKLMkRuJjSU6xinqRD0U9qiRl8w/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Project [.f3z]</a>"
     },
     {
      "t": "p",
-     "html": "Full Project [.f3z]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/17AcPooNHGPlmR6wJ8KQEqFxpMc7A4QK1?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Enclosure Printing Files [.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "Enclosure Printing Files [.dxf]"
+     "html": "<a href=\"https://wokwi.com/projects/442902776644572161\" rel=\"nofollow ugc noopener\" target=\"_blank\">WokWi simulation</a>"
     },
     {
      "t": "p",
-     "html": "WokWi simulation"
-    },
-    {
-     "t": "p",
-     "html": "Full code [.ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1888JHHRAt_GR1cm3pjaj10Lnvs1q-xG1/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full code [.ino]</a>"
     }
    ]
   }

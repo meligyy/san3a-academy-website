@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md24s-nourhanahmed",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24s-nourhanahmed/home"
-  },
-  {
    "title": "Weeks",
    "url": "https://sites.google.com/san3atech.com/md24s-nourhanahmed/weeks"
   },
@@ -78,7 +74,7 @@
    "yt": "cc_rqoYW5nY"
   }
  ],
- "words": 2174,
+ "words": 2125,
  "thin": false,
  "excerpt": "In the past, Islamic architecture used the Mashrabiya to allow natural light while keeping spaces cool. It reduced heat and provided privacy, blending beauty with function.",
  "parts": [
@@ -139,22 +135,8 @@
      "text": "Tools and materials"
     },
     {
-     "t": "img",
-     "src": "/journals/nourhan-ahmed-kinetic-mashrabiya-facade/01.webp",
-     "w": 553,
-     "h": 480
-    },
-    {
-     "t": "p",
-     "html": "Fusion360"
-    },
-    {
      "t": "p",
      "html": "Cardboard to visualizing the dimensions and mechanism"
-    },
-    {
-     "t": "p",
-     "html": "GrabCAD Library"
     },
     {
      "t": "h",
@@ -181,24 +163,12 @@
      "html": "For the Circle, I sketched on the gear plane and projected the gear shape for screws"
     },
     {
-     "t": "p",
-     "html": "Extrude"
-    },
-    {
      "t": "h",
      "text": "Servo Holder"
     },
     {
      "t": "p",
      "html": "To mount the servo I designed that holder, starting with a sketch taking the dimensions by Project tool from STEP servo file"
-    },
-    {
-     "t": "p",
-     "html": "Extrude"
-    },
-    {
-     "t": "p",
-     "html": "Ready for mounting!"
     },
     {
      "t": "h",
@@ -230,23 +200,11 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura software"
-    },
-    {
-     "t": "p",
      "html": "Used for slicing 3D models into layers to prepare them for printing."
     },
     {
      "t": "p",
-     "html": "PRUSA i3 (3d printer)"
-    },
-    {
-     "t": "p",
      "html": "A model of 3D printer"
-    },
-    {
-     "t": "p",
-     "html": "PLA filament"
     },
     {
      "t": "p",
@@ -258,29 +216,11 @@
     },
     {
      "t": "p",
-     "html": "Laser cutter software (RDworks)"
-    },
-    {
-     "t": "p",
      "html": "It is software used for controlling laser engraving and cutting."
     },
     {
      "t": "p",
-     "html": "PRUSA i3 (3d printer)"
-    },
-    {
-     "t": "p",
      "html": "A model of laser cutting printer"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nourhan-ahmed-kinetic-mashrabiya-facade/02.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "3mm plywood"
     },
     {
      "t": "p",
@@ -464,16 +404,6 @@
      "html": "- Middle pin to Analog Pin A3 on Arduino."
     },
     {
-     "t": "img",
-     "src": "/journals/nourhan-ahmed-kinetic-mashrabiya-facade/03.webp",
-     "w": 800,
-     "h": 421
-    },
-    {
-     "t": "p",
-     "html": "Components"
-    },
-    {
      "t": "video",
      "yt": "aw3ukAq7Pj0"
     },
@@ -522,6 +452,12 @@
      "html": "I selected a (5V, 5A) power source for my project because the Arduino’s 5V output couldn’t provide enough current for all the components. The higher current rating of the external power source ensured that all components received sufficient power for reliable operation."
     },
     {
+     "t": "img",
+     "src": "/journals/nourhan-ahmed-kinetic-mashrabiya-facade/01.webp",
+     "w": 800,
+     "h": 505
+    },
+    {
      "t": "p",
      "html": "Powering"
     }
@@ -565,10 +501,6 @@
     {
      "t": "p",
      "html": "- If there’s no power, the LCD displays \"NO POWER\" and the system does nothing."
-    },
-    {
-     "t": "p",
-     "html": "Flowchart"
     },
     {
      "t": "p",
@@ -1241,34 +1173,6 @@
     {
      "t": "li",
      "html": "I would also like to add remote monitoring so you could control the panels with your phone."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Manual mode Code [.ino]"
-    },
-    {
-     "t": "p",
-     "html": "Auto mode code [.ino]"
-    },
-    {
-     "t": "p",
-     "html": "Final code [.ino]"
-    },
-    {
-     "t": "p",
-     "html": "DXF files [.DXF]"
-    },
-    {
-     "t": "p",
-     "html": "3D Printing files [.STL]"
-    },
-    {
-     "t": "p",
-     "html": "Project [.f3d]"
     }
    ]
   }

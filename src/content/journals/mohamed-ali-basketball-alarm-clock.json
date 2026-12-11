@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-mohamedali",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/home"
-  },
-  {
    "title": "Weeks – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-mohamedali/weeks-journal"
   },
@@ -66,17 +62,13 @@
   "h": 619
  },
  "videos": [],
- "words": 4458,
+ "words": 4450,
  "thin": false,
  "excerpt": "Usually, I have a hard time waking up in the morning, So I thought of a solution to help me with this problem. Imagine an alarm clock shaped like a basketball hoop, And the alarm doesn't stop until…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "p",
      "html": "Usually, I have a hard time waking up in the morning, So I thought of a solution to help me with this problem.\nImagine an alarm clock shaped like a basketball hoop, And the alarm doesn't stop until you shoot some shots to ensure you're awake.\nSo that's how the idea came to be, And I got inspired by <a href=\"https://www.youtube.com/shorts/pASgH7VHOTc\" rel=\"nofollow ugc noopener\" target=\"_blank\">this</a>."
@@ -84,11 +76,12 @@
     {
      "t": "p",
      "html": "Finally, I've decided to name the project DunkTime"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "h",
      "text": "Design"
@@ -202,6 +195,12 @@
      "html": "At the lab, I downloaded the files into the machine and started cutting on the plywood and the Aclyric sheet"
     },
     {
+     "t": "img",
+     "src": "/journals/mohamed-ali-basketball-alarm-clock/01.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
      "t": "h",
      "text": "3D Printing Process"
     },
@@ -224,11 +223,12 @@
     {
      "t": "p",
      "html": "At the lab, I uploaded the G-code to SD-Card and then chose the files, And started printing."
-    },
-    {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "h",
      "text": "Software"
@@ -284,11 +284,12 @@
     {
      "t": "p",
      "html": "I used a 5V adapter since all of my components require no more than 5V."
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "So you've made it this far, You must be serious about building this project\nFor the next step, You will need to build a mobile application that follows this flow chart"
@@ -495,10 +496,6 @@
     },
     {
      "t": "p",
-     "html": "byte right[] = {"
-    },
-    {
-     "t": "p",
      "html": "B00000,"
     },
     {
@@ -531,10 +528,6 @@
     },
     {
      "t": "p",
-     "html": "byte left[] = {"
-    },
-    {
-     "t": "p",
      "html": "B00000,"
     },
     {
@@ -564,10 +557,6 @@
     {
      "t": "p",
      "html": "};"
-    },
-    {
-     "t": "p",
-     "html": "byte buzz[] = {"
     },
     {
      "t": "p",
@@ -596,10 +585,6 @@
     {
      "t": "p",
      "html": "};"
-    },
-    {
-     "t": "p",
-     "html": "byte bluetooth[] = {"
     },
     {
      "t": "p",
@@ -3158,7 +3143,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-ali-basketball-alarm-clock/01.webp",
+     "src": "/journals/mohamed-ali-basketball-alarm-clock/02.webp",
      "w": 564,
      "h": 584
     }
@@ -3174,66 +3159,67 @@
     {
      "t": "p",
      "html": "Also, I would add the ability to set multiple alarms at once."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://wokwi.com/projects/375964899204156417\" rel=\"nofollow ugc noopener\" target=\"_blank\">Simulation</a>"
     },
     {
      "t": "p",
-     "html": "Simulation"
+     "html": "<a href=\"https://drive.google.com/file/d/10F9neUhPTrU2YqXN5rowTRU64GREAqOn/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Application [APK]</a>"
     },
     {
      "t": "p",
-     "html": "Application [APK]"
+     "html": "<a href=\"https://drive.google.com/file/d/1B0DBhMvUlS7oGqYJpqpU2lOvwr-t_q5q/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Top [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1IV9u2FnymguZF1iQXaJ6b-Ljf9rMVdVP/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side Speaker[DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Side Speaker[DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/19g_56FJvwXjxe74GZKPTJWSmeawstFgc/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top Bottom And Sides [PLT]</a>"
     },
     {
      "t": "p",
-     "html": "Top Bottom And Sides [PLT]"
+     "html": "<a href=\"https://drive.google.com/file/d/1D6CNoV_Q7HEjdUbtsq7B0IQn_FBa3lrO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side joystick [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Side joystick [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/16tfXDm38w52GGHwWDUfCdoxDKo62ntBz/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hoop [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Hoop [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1rBVsVYwqG6dy_QQnlDmlo_J-pPX5WKxW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Front [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/15qZmo2icWfdqAjFi2FeTvGHjMwZgu2Id/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">BB Bracket [STL]</a>"
     },
     {
      "t": "p",
-     "html": "BB Bracket [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1G5yKWAuZw6XNyrtA5xen8UFWdhsrSAl-/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Bottom [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1cymmD5sGXcLF7l_uRkC0J6WpQFGcgV-4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [INO]</a>"
     },
     {
      "t": "p",
-     "html": "Code [INO]"
+     "html": "<a href=\"https://drive.google.com/file/d/10IUmPu7ITvUitffw_CoYYD2zdFGDvsdM/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Design [F3Z]</a>"
     },
     {
      "t": "p",
-     "html": "Full Design [F3Z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1OuQFoF078wyTOgUomJyXAFhcujtpps1x/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Back [DXF]"
-    },
-    {
-     "t": "p",
-     "html": "Angle Bracket [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1EP6_glYnkWHN5ARwTKcLmzOPT-amvFhI/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Angle Bracket [STL]</a>"
     }
    ]
   }

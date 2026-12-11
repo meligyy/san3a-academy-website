@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-raniaessam",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-raniaessam/home"
-  },
-  {
    "title": "Learning Journey",
    "url": "https://sites.google.com/san3atech.com/md23w-raniaessam/learning-journey"
   },
@@ -60,11 +56,7 @@
    "url": "https://sites.google.com/san3atech.com/md23w-raniaessam/final-project/final-project-showcase"
   }
  ],
- "cover": {
-  "src": "/journals/rania-essam-camera-slider/cover.jpg",
-  "w": 1000,
-  "h": 601
- },
+ "cover": null,
  "videos": [
   {
    "yt": "hfwDVnaE7GM"
@@ -82,17 +74,13 @@
    "yt": "keKJ8yYn_Vw"
   }
  ],
- "words": 3118,
+ "words": 3091,
  "thin": false,
  "excerpt": "The idea behind my camera slider project was to create a fun and versatile device that could enable me to capture smooth and dynamic camera movements for creative video and photography projects. As a…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "p",
      "html": "The idea behind my camera slider project was to create a fun and versatile device that could enable me to capture smooth and dynamic camera movements for creative video and photography projects. As a hobbyist filmmaker and photographer, I have often found that professional camera sliders can be prohibitively expensive and limited in their capabilities, and I wanted to create a device that would allow me to experiment with different camera movements and angles without breaking the bank."
@@ -104,11 +92,12 @@
     {
      "t": "p",
      "html": "Through the development of my camera slider, I was able to learn more about electronics, programming, and mechanical design, and gain a deeper appreciation for the technical aspects of camera movements and cinematography. I also enjoyed the creative process of designing and building a custom device that met my specific needs and allowed me to experiment with different camera movements and angles."
-    },
-    {
-     "t": "h",
-     "text": "PROJECT CONSTRUCTION"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "h",
      "text": "Software Used:"
@@ -160,14 +149,6 @@
     {
      "t": "h",
      "text": "I-Sketches"
-    },
-    {
-     "t": "p",
-     "html": "Sketch-I"
-    },
-    {
-     "t": "p",
-     "html": "Sketch-II"
     },
     {
      "t": "h",
@@ -370,10 +351,6 @@
      "html": "M3 &amp; M5 bolts with different length &amp; nuts."
     },
     {
-     "t": "p",
-     "html": "Software, machines &amp; materials used"
-    },
-    {
      "t": "h",
      "text": "Fabrication Process"
     },
@@ -468,11 +445,12 @@
     {
      "t": "p",
      "html": "Step (2): I joined holder parts together using rubber band."
-    },
-    {
-     "t": "h",
-     "text": "PROJECT ELECTRONICS & POWER MANAGEMENT"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "h",
      "text": "I-Components"
@@ -632,11 +610,12 @@
     {
      "t": "p",
      "html": "All electronic components in the circuit uses 5V to work optimally, beside that the voltage regulator can easily regulate 9V of the power supply to 5V that would drive the components safely."
-    },
-    {
-     "t": "h",
-     "text": "PROJECT PROGRAMMING"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "Step (1): I started by including the LiquidCrystal_I2C library to control the LCD using the I2C connection protocol."
@@ -676,11 +655,12 @@
     {
      "t": "p",
      "html": "Step (10): That's the function which is called move I customized it to controls the stepper motor with its two directions by taking integer value stored at t which is taken from Potentiometer &amp; moves the motor depends on that."
-    },
-    {
-     "t": "h",
-     "text": "PROJECT INTEGRATION & TESTING"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "Step (1): I started by connecting both rails together with spacers, I used rubber mallet hammer to do so."
@@ -764,11 +744,12 @@
     {
      "t": "p",
      "html": "Demo-V-Footage by the slider :\"D"
-    },
-    {
-     "t": "h",
-     "text": "SHARING & COLLABORATION"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I received a lot of help from the instructors in the wiring, getting the stepper motor to work &amp; to create the gear mechanism work perfectly although how tough thing it's to be done."
@@ -809,11 +790,12 @@
     {
      "t": "p",
      "html": "Another problem I had was that I couldn't accurately define the place of the Idler pully on the carriage to made gear move smoothly on the geared rail &amp; the solution was to use slots instead of holes to be able to accurately place the carriage manually &amp; provide smooth motion to gears."
-    },
-    {
-     "t": "h",
-     "text": "FUTURE WORK"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "Creating Module for the rail to be able to create longer &amp; parts that could be connected &amp; disconnected to build adjustable length of the rail."
@@ -825,35 +807,6 @@
     {
      "t": "p",
      "html": "Translating it to be from a simple camera/Mobile slider to be a Photogrammetry."
-    }
-   ]
-  },
-  {
-   "key": "files",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "Motor-supporter.stl"
-    },
-    {
-     "t": "p",
-     "html": "Holder-lower-part.stl"
-    },
-    {
-     "t": "p",
-     "html": "Holder-upper-part.stl"
-    },
-    {
-     "t": "p",
-     "html": "Laser-cutting-boards.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Arduino-file"
-    },
-    {
-     "t": "p",
-     "html": "Fusion-file"
     }
    ]
   }

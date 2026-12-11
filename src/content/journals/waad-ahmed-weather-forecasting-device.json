@@ -58,7 +58,7 @@
   "h": 620
  },
  "videos": [],
- "words": 2163,
+ "words": 2325,
  "thin": false,
  "excerpt": "I'm teaching my student about weather tools .That's how I got inspired to create a smart weather forecasting tool.",
  "parts": [
@@ -68,10 +68,6 @@
     {
      "t": "h",
      "text": "weather forecasting smart device"
-    },
-    {
-     "t": "p",
-     "html": "To measuring weather condition"
     },
     {
      "t": "p",
@@ -89,12 +85,6 @@
     {
      "t": "h",
      "text": "software used"
-    },
-    {
-     "t": "img",
-     "src": "/journals/waad-ahmed-weather-forecasting-device/01.webp",
-     "w": 512,
-     "h": 512
     },
     {
      "t": "h",
@@ -129,8 +119,8 @@
      "text": "design steps"
     },
     {
-     "t": "h",
-     "text": "I decided to make the design as simple as possible to be sustainable, so I reduced the measurements I was planning to do in the ideation phase, I made a place for each component that needs to be exposed to air and for sensor that could be placed inside the encluser i made air champers to allow air to pass through the enclosure so the sensor can measure accurately."
+     "t": "p",
+     "html": "I decided to make the design as simple as possible to be sustainable, so I reduced the measurements I was planning to do in the ideation phase, I made a place for each component that needs to be exposed to air and for sensor that could be placed inside the encluser i made air champers to allow air to pass through the enclosure so the sensor can measure accurately."
     },
     {
      "t": "h",
@@ -245,12 +235,12 @@
      "html": "the design took around 5min to be fabricated"
     },
     {
-     "t": "h",
-     "text": "I put in my mind to reduce spaces between sides as much as possible to be more sustainable so I could do the whole design with only to sheets of plywood"
+     "t": "p",
+     "html": "I put in my mind to reduce spaces between sides as much as possible to be more sustainable so I could do the whole design with only to sheets of plywood"
     },
     {
      "t": "img",
-     "src": "/journals/waad-ahmed-weather-forecasting-device/02.webp",
+     "src": "/journals/waad-ahmed-weather-forecasting-device/01.webp",
      "w": 800,
      "h": 800
     }
@@ -270,12 +260,6 @@
     {
      "t": "p",
      "html": "the microcontroller i used is Arduino"
-    },
-    {
-     "t": "img",
-     "src": "/journals/waad-ahmed-weather-forecasting-device/03.webp",
-     "w": 392,
-     "h": 461
     },
     {
      "t": "h",
@@ -400,6 +384,20 @@
     {
      "t": "p",
      "html": "the Anode connected to pins 8,9,10 ,11,12,3 and4"
+    },
+    {
+     "t": "p",
+     "html": "At first I connected the tow parts of bread board to enable me to put wires in the whole space"
+    },
+    {
+     "t": "p",
+     "html": "i made common cathod and anode on bradboard to supplay all components with vcc and graund"
+    },
+    {
+     "t": "img",
+     "src": "/journals/waad-ahmed-weather-forecasting-device/02.webp",
+     "w": 800,
+     "h": 600
     }
    ]
   },
@@ -1364,6 +1362,12 @@
      "text": "air pressure sensor with LCD"
     },
     {
+     "t": "img",
+     "src": "/journals/waad-ahmed-weather-forecasting-device/03.webp",
+     "w": 800,
+     "h": 544
+    },
+    {
      "t": "h",
      "text": "LEDStesting and integration with sensors"
     },
@@ -1378,10 +1382,8 @@
      "h": 600
     },
     {
-     "t": "img",
-     "src": "/journals/waad-ahmed-weather-forecasting-device/05.webp",
-     "w": 800,
-     "h": 600
+     "t": "p",
+     "html": "here is the final result mounting i placed the LCD and DHT sensors on the front side and the rain drop sensor on its holser and the air pressure sensor inside the encluser"
     }
    ]
   },
@@ -1482,9 +1484,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/waad-ahmed-weather-forecasting-device/06.webp",
+     "src": "/journals/waad-ahmed-weather-forecasting-device/05.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     }
    ]
   },
@@ -1494,46 +1496,43 @@
     {
      "t": "p",
      "html": "if I had more time I would add a Bluetooth module to display the weather conditions on mobile screen and l would improve the design to have nicer appearance and I would also add more features like measuring wind speed"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1VtqsTKKYCxOdWM-tvoMoKW_OnKQ7RdJM/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">the code</a>"
     },
     {
      "t": "p",
-     "html": "the code"
+     "html": "<a href=\"https://drive.google.com/file/d/1peElhqXbHRn5d9roZvLxg7KMIbRZ5-Bx/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf file top side</a>"
     },
     {
      "t": "p",
-     "html": "dxf file top side"
+     "html": "<a href=\"https://drive.google.com/file/d/1AnSYKO5J3leeJUcRVoYieOifttp9YzM3/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf base side</a>"
     },
     {
      "t": "p",
-     "html": "dxf base side"
+     "html": "<a href=\"https://drive.google.com/file/d/1xEElEY6DKt2Mus8BxmoyMkCywzMeBMlB/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf front side</a>"
     },
     {
      "t": "p",
-     "html": "dxf front side"
+     "html": "<a href=\"https://drive.google.com/file/d/1XkRAKjSfY3KkJAh7b_5_WeAxVeOfvs3o/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf back side</a>"
     },
     {
      "t": "p",
-     "html": "dxf back side"
+     "html": "<a href=\"https://drive.google.com/file/d/1v-VJegATswmNT8m9gnjHV0Emj-48oCh2/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf left side</a>"
     },
     {
      "t": "p",
-     "html": "dxf left side"
+     "html": "<a href=\"https://drive.google.com/file/d/1RPkAHEKj-3R8jtlj8X-atJH7cgVp5Jgl/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">rain sensor holder</a>"
     },
     {
      "t": "p",
-     "html": "dxf right side"
-    },
-    {
-     "t": "p",
-     "html": "rain sensor holder"
-    },
-    {
-     "t": "p",
-     "html": "F3D design"
+     "html": "<a href=\"https://drive.google.com/file/d/1ArQmfr9qEGi__aXXIvps8Y9dw_M9Lz3h/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3D design</a>"
     }
    ]
   }

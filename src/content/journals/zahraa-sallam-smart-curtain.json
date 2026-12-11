@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-zahraasallam",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/home"
-  },
-  {
    "title": "Week 0 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-zahraasallam/week-0-journal"
   },
@@ -62,7 +58,7 @@
   "h": 651
  },
  "videos": [],
- "words": 1014,
+ "words": 1229,
  "thin": false,
  "excerpt": "The idea of my project is to make a smart curtain with a light sensor for the sun,It also shows the daily temperature and humidity on the LCD, the user can be controll it by phone to open and close…",
  "parts": [
@@ -99,12 +95,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/zahraa-sallam-smart-curtain/01.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
      "t": "h",
      "text": "RDWorks (software for laser machine)"
     },
@@ -133,8 +123,8 @@
      "text": "design stage ( I used Program Fusion 360 to make a 2.5D design)"
     },
     {
-     "t": "h",
-     "text": "here I started drawing the base for the project, which represents the floor of the room"
+     "t": "p",
+     "html": "here I started drawing the base for the project, which represents the floor of the room"
     },
     {
      "t": "h",
@@ -161,24 +151,24 @@
      "text": "These are the sides of the component box"
     },
     {
-     "t": "h",
-     "text": "Here I made an extrusion of the constituent parts of the room and linked them together And I selected a wood material for them"
+     "t": "p",
+     "html": "Here I made an extrusion of the constituent parts of the room and linked them together And I selected a wood material for them"
     },
     {
-     "t": "h",
-     "text": "And here I made an extrusion of the component box, assembled it and installed it on its wall"
+     "t": "p",
+     "html": "And here I made an extrusion of the component box, assembled it and installed it on its wall"
     },
     {
      "t": "h",
      "text": "Then locate the LCD and install it"
     },
     {
-     "t": "h",
-     "text": "Then determine the locations of the brokers and nuts and install them in the places designated for them"
+     "t": "p",
+     "html": "Then determine the locations of the brokers and nuts and install them in the places designated for them"
     },
     {
-     "t": "h",
-     "text": "Finally, I made sure that all the slots and the studs are set and assembled correctly"
+     "t": "p",
+     "html": "Finally, I made sure that all the slots and the studs are set and assembled correctly"
     },
     {
      "t": "h",
@@ -201,8 +191,8 @@
      "html": "for scan power:30, speed 150"
     },
     {
-     "t": "h",
-     "text": "After making sure that the file was saved in rd format, I transferred it to the flash memory and saved it on the laser cutting machine, then the machine started cutting the desired shape"
+     "t": "p",
+     "html": "After making sure that the file was saved in rd format, I transferred it to the flash memory and saved it on the laser cutting machine, then the machine started cutting the desired shape"
     },
     {
      "t": "p",
@@ -226,7 +216,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/zahraa-sallam-smart-curtain/02.webp",
+     "src": "/journals/zahraa-sallam-smart-curtain/01.webp",
      "w": 800,
      "h": 582
     }
@@ -235,12 +225,6 @@
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/zahraa-sallam-smart-curtain/03.webp",
-     "w": 225,
-     "h": 225
-    },
     {
      "t": "h",
      "text": "DC MOTORS To control the movement of the curtain"
@@ -294,8 +278,8 @@
      "text": "electrical wiring stage"
     },
     {
-     "t": "h",
-     "text": "At first, I connected 2 motors to the driver and connected the control wires to the Arduino .. I also connected the place of connection of the 9 volt adapter"
+     "t": "p",
+     "html": "At first, I connected 2 motors to the driver and connected the control wires to the Arduino .. I also connected the place of connection of the 9 volt adapter"
     },
     {
      "t": "h",
@@ -318,20 +302,20 @@
      "text": "I also connected the LCD to show the daily temperature and humidity on it"
     },
     {
-     "t": "h",
-     "text": "Finally, I connected the RTC module to control the time of opening and closing the curtain"
+     "t": "p",
+     "html": "Finally, I connected the RTC module to control the time of opening and closing the curtain"
     },
     {
-     "t": "h",
-     "text": "Then I made an extension with wires for the motor and LDR sensor so that I could not put them in their specific places in the project"
+     "t": "p",
+     "html": "Then I made an extension with wires for the motor and LDR sensor so that I could not put them in their specific places in the project"
     },
     {
      "t": "p",
      "html": "And this is the shape of the electrical circuit at the end.. Now we can write the code and assemble the components of the project together"
     },
     {
-     "t": "h",
-     "text": "I used TinkerCAD to simulate the circuit before actually building it .. I made the connections as follows:"
+     "t": "p",
+     "html": "I used TinkerCAD to simulate the circuit before actually building it .. I made the connections as follows:"
     },
     {
      "t": "p",
@@ -432,6 +416,12 @@
      "html": "Then I installed the motors in their specified places"
     },
     {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/02.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
      "t": "p",
      "html": "and here I made the curtain movement path"
     },
@@ -444,18 +434,18 @@
      "html": "Then I made the curtain and before installing it, I made sure that the motors were working correctly"
     },
     {
+     "t": "img",
+     "src": "/journals/zahraa-sallam-smart-curtain/03.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
      "t": "p",
      "html": "And here I put the LDR sensor in a place outside the window"
     },
     {
      "t": "p",
      "html": "I installed the Arduino and the power outlet to connect the adapter"
-    },
-    {
-     "t": "img",
-     "src": "/journals/zahraa-sallam-smart-curtain/04.webp",
-     "w": 800,
-     "h": 449
     },
     {
      "t": "p",
@@ -510,12 +500,6 @@
      "html": "<a href=\"https://drive.google.com/file/d/1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR/view?usp=sharing</a>"
     },
     {
-     "t": "img",
-     "src": "/journals/zahraa-sallam-smart-curtain/05.webp",
-     "w": 640,
-     "h": 629
-    },
-    {
      "t": "p",
      "html": "This is the bluetooth module window on the phone"
     }
@@ -565,30 +549,31 @@
     {
      "t": "p",
      "html": "I think it's fun to control things around us with sound.. so I was going to control the curtain by some specific words through the code"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1dz-B6T4M1BiPeJH-qSqtXJrZ9_aENndy?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">ٌRLD files</a>"
     },
     {
      "t": "p",
-     "html": "ٌRLD files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Jp9oNv1U9ZqIa725PFJfN98Opd4ahvmK?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coding files.ino</a>"
     },
     {
      "t": "p",
-     "html": "Coding files.ino"
+     "html": "<a href=\"https://drive.google.com/drive/folders/13nuDwLhRNjlp4TjjYn0IIDeityEzLq4N?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CAD.f3z</a>"
     },
     {
      "t": "p",
-     "html": "CAD.f3z"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1g5U9ggb1iQTX502Psld9bwmrRLGd5zlB?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
-    },
-    {
-     "t": "p",
-     "html": "Tinkercad"
+     "html": "<a href=\"https://www.tinkercad.com/things/632xnCRhm1Z-magnificent-maimu-turing/editel?sharecode=XOtViquxvAVbBhoTQe1igxaOX1lBhKk-UFEZkqpiD9A\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad</a>"
     }
    ]
   }

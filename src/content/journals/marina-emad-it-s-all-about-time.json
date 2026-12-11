@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md24w-marinaemad",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24w-marinaemad/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md24w-marinaemad/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 1074
  },
  "videos": [],
- "words": 1793,
+ "words": 1801,
  "thin": false,
  "excerpt": "So it's so important for me to do a clock as i always wanted to make my own one with the features i've always wanted in it and i decided to start by the simple features of time and date with numbers…",
  "parts": [
@@ -93,12 +89,6 @@
     {
      "t": "p",
      "html": "I used fusion360 to design and assymble my 3d and 2d parts of the clock i made"
-    },
-    {
-     "t": "img",
-     "src": "/journals/marina-emad-it-s-all-about-time/01.webp",
-     "w": 283,
-     "h": 299
     },
     {
      "t": "p",
@@ -170,23 +160,13 @@
     },
     {
      "t": "p",
-     "html": "Laser wok software"
-    },
-    {
-     "t": "p",
-     "html": "cura software"
-    },
-    {
-     "t": "p",
-     "html": "Polywood"
-    },
-    {
-     "t": "p",
-     "html": "PLA filament"
-    },
-    {
-     "t": "p",
      "html": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "img",
+     "src": "/journals/marina-emad-it-s-all-about-time/01.webp",
+     "w": 800,
+     "h": 518
     },
     {
      "t": "h",
@@ -220,7 +200,7 @@
      "t": "img",
      "src": "/journals/marina-emad-it-s-all-about-time/02.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     }
    ]
   },
@@ -228,14 +208,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/marina-emad-it-s-all-about-time/03.webp",
-     "w": 800,
-     "h": 247
-    },
-    {
-     "t": "h",
-     "text": "We are always going to use FRITZING software to design our circuits and simulate them to make sure everything is working well and also to avoid making short circuits and burning our electronics."
+     "t": "p",
+     "html": "We are always going to use FRITZING software to design our circuits and simulate them to make sure everything is working well and also to avoid making short circuits and burning our electronics."
     },
     {
      "t": "p",
@@ -331,19 +305,7 @@
     },
     {
      "t": "p",
-     "html": "Half breadboard"
-    },
-    {
-     "t": "p",
      "html": "Adaptor 9V was the power source because the arduino can only power the RTC module wih 5V .. so i needed from 7V to 9V external power source to put it on the Vin pin in arduino to power the LED matrix .. but by adding a regulator so that the Matrix can take the current it needs."
-    },
-    {
-     "t": "p",
-     "html": "pushbuttons (input components)"
-    },
-    {
-     "t": "p",
-     "html": "RTC module (input component)"
     },
     {
      "t": "p",
@@ -356,10 +318,6 @@
     {
      "t": "p",
      "html": "Power jack/connector plug female"
-    },
-    {
-     "t": "p",
-     "html": "Regulator"
     }
    ]
   },
@@ -452,6 +410,12 @@
      "html": "Here i started by mounting the LED matrix by sticking it to the x-ray paper (i mentioned how i used it in the overcoming challenges below), then i sticked it to the hole of the matrix in the clock from the inside."
     },
     {
+     "t": "img",
+     "src": "/journals/marina-emad-it-s-all-about-time/03.webp",
+     "w": 800,
+     "h": 1208
+    },
+    {
      "t": "li",
      "html": "I mounted the RTC module in the ceiling of the clock by a screw and nut ."
     },
@@ -464,14 +428,14 @@
      "html": "then i connected all the wires of the pushbuttons, the RTC and the LED matrix to the arduino and the breadboard."
     },
     {
-     "t": "li",
-     "html": "Here i was testing the components functionality before mounting them."
-    },
-    {
      "t": "img",
      "src": "/journals/marina-emad-it-s-all-about-time/04.webp",
      "w": 800,
-     "h": 519
+     "h": 1208
+    },
+    {
+     "t": "li",
+     "html": "Here i was testing the components functionality before mounting them."
     },
     {
      "t": "li",
@@ -488,12 +452,6 @@
     {
      "t": "li",
      "html": "Here i fixed the power jack and the ON/OFF switch in their places in the wood back of the clock and then i fixed it to the body by screws and nuts."
-    },
-    {
-     "t": "img",
-     "src": "/journals/marina-emad-it-s-all-about-time/05.webp",
-     "w": 800,
-     "h": 519
     },
     {
      "t": "p",
@@ -531,7 +489,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/marina-emad-it-s-all-about-time/06.webp",
+     "src": "/journals/marina-emad-it-s-all-about-time/05.webp",
      "w": 800,
      "h": 407
     },
@@ -558,19 +516,19 @@
     },
     {
      "t": "p",
-     "html": "STL files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1w1cvyL4zbuzuTxqfWIx6ClizqTTd7o7Q?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL files</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/1a2btocnWwDAc4AlZhkJD3_SEM05vLJCW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files</a>"
     },
     {
      "t": "p",
-     "html": "Smart clock code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1VAivBVL_JaAv7lb_cz-7jZGoqUM-uYV3?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart clock code</a>"
     },
     {
      "t": "p",
-     "html": "F3D format"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1k7is07IaKn3ilNAgqoHqs_OIjC1QEgi3?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3D format</a>"
     }
    ]
   }

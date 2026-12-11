@@ -58,7 +58,7 @@
   "h": 1390
  },
  "videos": [],
- "words": 1616,
+ "words": 1557,
  "thin": false,
  "excerpt": "what inspired me to make it is my desire to save my money in a cool safe",
  "parts": [
@@ -90,12 +90,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/01.webp",
-     "w": 800,
-     "h": 677
-    },
     {
      "t": "p",
      "html": "I inspired the shape from this cash drawer"
@@ -166,10 +160,6 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
      "html": "to prepare the Stl files into Gcode for the printer"
     },
     {
@@ -202,33 +192,17 @@
     },
     {
      "t": "p",
-     "html": "the laser cutting process"
-    },
-    {
-     "t": "p",
      "html": "For 3d printed parts Firstly I exported them as an Stl from fusion 360"
     },
     {
      "t": "p",
      "html": "After that I sliced them in Ultiamaker cura"
-    },
-    {
-     "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/02.webp",
-     "w": 800,
-     "h": 715
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/03.webp",
-     "w": 800,
-     "h": 800
-    },
     {
      "t": "p",
      "html": "arduino uno r3\nthe main controller"
@@ -239,19 +213,7 @@
     },
     {
      "t": "p",
-     "html": "crocodile wires\npower management"
-    },
-    {
-     "t": "p",
      "html": "Leds\noutput\nred led to alarm with wrong password\ngreen led for the right password"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires\npower management"
-    },
-    {
-     "t": "p",
-     "html": "breadboard\npower management"
     },
     {
      "t": "p",
@@ -271,19 +233,17 @@
     },
     {
      "t": "p",
-     "html": "12v adapter\npower source"
-    },
-    {
-     "t": "p",
-     "html": "220 resistors\npower management"
-    },
-    {
-     "t": "p",
      "html": "Relay\noutput\nto control the 12 v needed for the solenoid"
     },
     {
      "t": "p",
      "html": "as the arduino is the heart and the brain for the project\nI started by putting it and connecting it with\nthe keypad (input)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/01.webp",
+     "w": 800,
+     "h": 1244
     },
     {
      "t": "p",
@@ -452,20 +412,10 @@
      "html": "all components of the project"
     },
     {
-     "t": "p",
-     "html": "m3 screws and nuts"
-    },
-    {
-     "t": "p",
-     "html": "3d printed brackets"
-    },
-    {
-     "t": "p",
-     "html": "wood panels"
-    },
-    {
-     "t": "p",
-     "html": "safe handle"
+     "t": "img",
+     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/02.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
@@ -485,7 +435,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/04.webp",
+     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/03.webp",
      "w": 800,
      "h": 800
     },
@@ -500,14 +450,6 @@
     {
      "t": "p",
      "html": "the brackets for the top part"
-    },
-    {
-     "t": "p",
-     "html": "putting the arduino"
-    },
-    {
-     "t": "p",
-     "html": "placing the relay"
     },
     {
      "t": "p",
@@ -550,20 +492,6 @@
      "html": "connecting the LEDs and the keypad to the arduino"
     },
     {
-     "t": "p",
-     "html": "connecting the LCD"
-    },
-    {
-     "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/05.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "sealing the top part"
-    },
-    {
      "t": "h",
      "text": "Video showing the safe at work"
     },
@@ -593,18 +521,18 @@
      "html": "the first challenge I faced was how to program the kety pad and after searching , I found that there is a library for the keypad so I included it\nand start using its functions what made it so easy\nI found all things about the keypad <a href=\"https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">HERE</a>"
     },
     {
-     "t": "img",
-     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/06.webp",
-     "w": 800,
-     "h": 703
-    },
-    {
      "t": "p",
      "html": "the example which I copied most of the keypad programming from"
     },
     {
      "t": "p",
      "html": "the second challenge was about how to place my solenoid lock\nas for safety I didn't want its screw heads to be shown\nthen my instructor Manar suggested if we make a handle to hide these screw heads"
+    },
+    {
+     "t": "img",
+     "src": "/journals/zaineldeen-faheem-smart-piggy-bank/04.webp",
+     "w": 800,
+     "h": 1066
     }
    ]
   },
@@ -625,87 +553,72 @@
     },
     {
      "t": "p",
-     "html": "click on the picture"
-    },
-    {
-     "t": "p",
      "html": "another feature is to link the safe with the phone using bluetooth module"
     },
     {
      "t": "p",
      "html": "to insert password or get alarmed when attempted to interact with the safe"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/15poOE8SLdChpnYqzmDTPE8pzs3MI84lN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino program</a>"
     },
     {
      "t": "p",
-     "html": "the program"
+     "html": "<a href=\"https://grabcad.com/library/5mm-rgb-diode-led-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">grabcad leds</a>"
     },
     {
      "t": "p",
-     "html": "Arduino program"
+     "html": "<a href=\"https://grabcad.com/library/lcd-i2c-1602-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD</a>"
     },
     {
      "t": "p",
-     "html": "Grabcad components"
+     "html": "<a href=\"https://grabcad.com/library/arduino-uno-r3-clone-full-detail-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">arduino</a>"
     },
     {
      "t": "p",
-     "html": "grabcad leds"
+     "html": "<a href=\"https://grabcad.com/library/breadboard-for-test-circuit-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">breadboard</a>"
     },
     {
      "t": "p",
-     "html": "LCD"
+     "html": "<a href=\"https://grabcad.com/library/dc-12v-solenoid-electromagnetic-cabinet-door-lock-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">solenoid lock</a>"
     },
     {
      "t": "p",
-     "html": "arduino"
+     "html": "<a href=\"https://grabcad.com/library/keypad-4x3-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">keypad</a>"
     },
     {
      "t": "p",
-     "html": "breadboard"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1ExIY7TZwYsxGM8agjqTArEvn4R8ZJPqU?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">design panels[DXF]</a>"
     },
     {
      "t": "p",
-     "html": "solenoid lock"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1KWpm-YCnPF3QzJyak_G2h8ACysfdjA-J?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">panels[rld]</a>"
     },
     {
      "t": "p",
-     "html": "keypad"
+     "html": "<a href=\"https://drive.google.com/file/d/1L8m4mHFWb94Kb4jxeVZxnOmmvkfIGqtc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">safe handle [Stl]</a>"
     },
     {
      "t": "p",
-     "html": "Design files"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZcsjSqpXqx8YpEtEcWm2e8mFwEwNfs3T/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">brackets [Stl]</a>"
     },
     {
      "t": "p",
-     "html": "design panels[DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1sm3QuY8ERq3H4WhCxuBfaRYb6V03DQLT/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">handls[Gcode]</a>"
     },
     {
      "t": "p",
-     "html": "panels[rld]"
+     "html": "<a href=\"https://drive.google.com/file/d/1AOl3XqJYHtY5-075jeHBxK2zRp_xF2IN/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">brackets [G code]</a>"
     },
     {
      "t": "p",
-     "html": "safe handle [Stl]"
-    },
-    {
-     "t": "p",
-     "html": "brackets [Stl]"
-    },
-    {
-     "t": "p",
-     "html": "handls[Gcode]"
-    },
-    {
-     "t": "p",
-     "html": "brackets [G code]"
-    },
-    {
-     "t": "p",
-     "html": "the whole project"
+     "html": "<a href=\"https://drive.google.com/file/d/1mSS8GA1d_JWmE_Qb1NJPrfluuHyBmn5M/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">the whole project</a>"
     }
    ]
   }

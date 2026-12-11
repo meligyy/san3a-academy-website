@@ -16,10 +16,6 @@
    "url": "https://sites.google.com/san3atech.com/md22s-rehabmahmoud/page_1"
   },
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-rehabmahmoud/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-rehabmahmoud/week-1-journal"
   },
@@ -76,7 +72,7 @@
    "yt": "7XQCexetBEk"
   }
  ],
- "words": 1185,
+ "words": 1243,
  "thin": false,
  "excerpt": "Delivery for the needs/emergencies/ the mode of (Doing nothing). it is a part of our daily life. But in Class B,C levels where no elevators in old buildings,",
  "parts": [
@@ -86,11 +82,12 @@
     {
      "t": "p",
      "html": "Mongiz\"Nazillak Aho\""
-    },
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
+    }
+   ]
+  },
+  {
+   "key": "ideation",
+   "blocks": [
     {
      "t": "p",
      "html": "A. the Common current solution"
@@ -165,10 +162,6 @@
     },
     {
      "t": "p",
-     "html": "Full Scenario Flow Design!"
-    },
-    {
-     "t": "p",
      "html": "The Concept: Controlling via Remote &amp;Giving the money Auto once Receiving the Order."
     },
     {
@@ -178,15 +171,12 @@
     {
      "t": "p",
      "html": "so, I designed the Scenario as the following:"
-    },
-    {
-     "t": "p",
-     "html": "Executive Scenario Flow Design!"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "The Big Idea:"
@@ -245,10 +235,6 @@
     },
     {
      "t": "p",
-     "html": "6. Joining all Components."
-    },
-    {
-     "t": "p",
      "html": "every component to its sheet part and study fixing requirements."
     },
     {
@@ -257,7 +243,7 @@
     },
     {
      "t": "p",
-     "html": "for projection steps steps press<a href=\"https://drive.google.com/file/d/1AeesgN9GfIWjdLXq9A1Pbe8Nj3IkgKUC/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">here.</a>"
+     "html": "for projection steps steps press <a href=\"https://drive.google.com/file/d/1AeesgN9GfIWjdLXq9A1Pbe8Nj3IkgKUC/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">here.</a>"
     },
     {
      "t": "p",
@@ -381,23 +367,27 @@
     },
     {
      "t": "li",
-     "html": "Collecting the 5 parts (Components Holders) in one Altimaker Cura file, adjusting every part rotation then setting the parameters as the following:profile= 0.3mminfill=20Temprature= 215 cspeed= 60"
+     "html": "Collecting the 5 parts (Components Holders) in one Altimaker Cura file, adjusting every part rotation then setting the parameters as the following:"
     },
     {
      "t": "li",
-     "html": "profile= 0.3mm"
+     "html": "profile= 0.3mm",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "infill=20"
+     "html": "infill=20",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Temprature= 215 c"
+     "html": "Temprature= 215 c",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "speed= 60"
+     "html": "speed= 60",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -422,11 +412,12 @@
     {
      "t": "p",
      "html": "2. Runing proceeds."
-    },
-    {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "circuit Components:"
@@ -478,19 +469,21 @@
     {
      "t": "li",
      "html": "Bush Button."
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
-     "html": "Code [IDE]"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+     "html": "<a href=\"https://drive.google.com/file/d/1FehNYakNl2xuVf825ZiVBnIEigO5enqG/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [IDE]</a>"
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "Assembly is proceeding"
@@ -504,14 +497,41 @@
      "html": "Fixing the Senor by Holder"
     },
     {
+     "t": "img",
+     "src": "/journals/rehab-mahmoud-mongiz-nazillak-aho/01.webp",
+     "w": 800,
+     "h": 938
+    },
+    {
      "t": "p",
      "html": "LCD Housing"
-    }
-   ]
-  },
-  {
-   "key": "integration",
-   "blocks": [
+    },
+    {
+     "t": "img",
+     "src": "/journals/rehab-mahmoud-mongiz-nazillak-aho/02.webp",
+     "w": 800,
+     "h": 538
+    },
+    {
+     "t": "p",
+     "html": "Finally Mongiz Comes!"
+    },
+    {
+     "t": "p",
+     "html": "to see it as a whole product, it took long journey in backstage, any product has its own iceberg. try and errors, integrations, implementations, brainstorming, re-amendments to get user's satisfaction."
+    },
+    {
+     "t": "p",
+     "html": "Ready to open with any Input!"
+    },
+    {
+     "t": "p",
+     "html": "All Wiring in one Side!"
+    },
+    {
+     "t": "p",
+     "html": "to see it as a whole product, it took long journey in backstage, any product has its own iceberg. try and errors, integrations, implementations, brainstorming, re-amendments to get user's satisfaction."
+    },
     {
      "t": "p",
      "html": "Mongiz Promo"
@@ -519,11 +539,12 @@
     {
      "t": "video",
      "yt": "7XQCexetBEk"
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "li",
      "html": "I shared the demo video's with others, they liked the final result, and suggested to use mp3 module instead of LCD as interactive output, telling the instruction to the delivery man it will be more remarkable and suitable for the product nature, talking to the user in his slag language."
@@ -535,19 +556,12 @@
     {
      "t": "li",
      "html": "Huessin \"the specialist\" helped me re-cut the same LCD wood sheet for adding the Push Button after replacing IR sensor2 with the Push Button."
-    },
-    {
-     "t": "p",
-     "html": "Before"
-    },
-    {
-     "t": "p",
-     "html": "After"
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "Re-Runing Laser Cutting machine. , amending the power to 80 and removing the overlaps to scan the full logo."
@@ -555,12 +569,6 @@
     {
      "t": "p",
      "html": "one of the parts did not complete because of its light weight, so I had to add support"
-    },
-    {
-     "t": "img",
-     "src": "/journals/rehab-mahmoud-mongiz-nazillak-aho/01.webp",
-     "w": 800,
-     "h": 418
     },
     {
      "t": "p",
@@ -571,19 +579,20 @@
      "html": "The Biggest Challenge!"
     },
     {
+     "t": "img",
+     "src": "/journals/rehab-mahmoud-mongiz-nazillak-aho/03.webp",
+     "w": 800,
+     "h": 756
+    },
+    {
      "t": "p",
      "html": "Unfortunately, IR2 does not work, after try and error I found out that the IR2 sensor has to start in \"High\" condition, so, I decided to replace IR2 sensor with Push Button, so I made some amendments on the code and the product by cutting a new slot for the Button."
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
-    {
-     "t": "img",
-     "src": "/journals/rehab-mahmoud-mongiz-nazillak-aho/02.webp",
-     "w": 800,
-     "h": 471
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "li",
      "html": "making the full scenario and adding wifi remote control and applying crane + DC motors for sending Mongiz down."
@@ -591,50 +600,51 @@
     {
      "t": "li",
      "html": "also I will change box assembly design."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1h2LrAjblW-XcY3E65Ls2Kj5hpdaGiJao/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Product Design fusion 360 [f3z]</a>"
     },
     {
      "t": "p",
-     "html": "Product Design fusion 360 [f3z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1TV2Y_0ZN1JMYEA4bdIkvUjMrQYP7gmH_/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Logo-Slogan [jpg]</a>"
     },
     {
      "t": "p",
-     "html": "Logo-Slogan [jpg]"
+     "html": "<a href=\"https://drive.google.com/file/d/1zndLI_Zcji_crQIzwsjjpJp7TZA-i-lL/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Logo-Slogan [Ai]</a>"
     },
     {
      "t": "p",
-     "html": "Logo-Slogan [Ai]"
+     "html": "<a href=\"https://drive.google.com/file/d/1xJ4rFhfx0YLXgJjIRESvew7A14pDBHDE/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">D Laser Cutting Part [RLD]</a>"
     },
     {
      "t": "p",
-     "html": "D Laser Cutting Part [RLD]"
+     "html": "<a href=\"https://drive.google.com/file/d/1YOtHXpM30Jbj9wVDH0ogFH5lyH1hC5I9/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">C Laser Cutting Parts [RLD]</a>"
     },
     {
      "t": "p",
-     "html": "C Laser Cutting Parts [RLD]"
+     "html": "<a href=\"https://drive.google.com/file/d/1rbkXjbU9o4pqNuHakZ_uC1zh3S4Jx0Zb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printing parts [STL]</a>"
     },
     {
      "t": "p",
-     "html": "3d printing parts [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1FehNYakNl2xuVf825ZiVBnIEigO5enqG/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [IDE]</a>"
     },
     {
      "t": "p",
-     "html": "Code [IDE]"
+     "html": "<a href=\"https://drive.google.com/file/d/15L_95ubYOz-6MkIK0vgIOEVvOti9QKQH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printing [Gcode]</a>"
     },
     {
      "t": "p",
-     "html": "3d printing [Gcode]"
+     "html": "<a href=\"https://drive.google.com/file/d/1CzT5ICPWEXJYfJ5-ewV-Rboi58b8CbBA/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">A Laser Cutting Parts [RLD]</a>"
     },
     {
      "t": "p",
-     "html": "A Laser Cutting Parts [RLD]"
-    },
-    {
-     "t": "p",
-     "html": "B Laser Cutting Parts [RLD]"
+     "html": "<a href=\"https://drive.google.com/file/d/1jG0qKuXdn2xk0SZV2XCFE88Ylj_3vyOb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">B Laser Cutting Parts [RLD]</a>"
     }
    ]
   }

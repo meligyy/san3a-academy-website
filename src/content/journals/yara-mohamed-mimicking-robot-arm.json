@@ -58,7 +58,7 @@
   "h": 443
  },
  "videos": [],
- "words": 1268,
+ "words": 1293,
  "thin": false,
  "excerpt": "This marks my last project for the maker diploma so I was really excited and eager to come up with one final project which will sum up the past 3 months of hard work",
  "parts": [
@@ -105,12 +105,6 @@
     {
      "t": "p",
      "html": "1) I went to grabCad and installed the electronics"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yara-mohamed-mimicking-robot-arm/01.webp",
-     "w": 800,
-     "h": 252
     },
     {
      "t": "p",
@@ -221,16 +215,6 @@
      "html": "Bed temperature: 60"
     },
     {
-     "t": "img",
-     "src": "/journals/yara-mohamed-mimicking-robot-arm/02.webp",
-     "w": 800,
-     "h": 388
-    },
-    {
-     "t": "p",
-     "html": "cut speed: 25"
-    },
-    {
      "t": "p",
      "html": "cut power: 60"
     },
@@ -304,12 +288,6 @@
      "html": "2) 6x Servo motors: to move the robot arm"
     },
     {
-     "t": "img",
-     "src": "/journals/yara-mohamed-mimicking-robot-arm/03.webp",
-     "w": 800,
-     "h": 445
-    },
-    {
      "t": "p",
      "html": "Here you can see my wiring diagram and I used a battery to repliacte my 5v adapter as there was no 5v adapter on the simulator"
     },
@@ -323,8 +301,8 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "h",
-     "text": "I will highlight some of the parts that may be confusing and for any further questions I will attach my commented code at the end of the document"
+     "t": "p",
+     "html": "I will highlight some of the parts that may be confusing and for any further questions I will attach my commented code at the end of the document"
     },
     {
      "t": "p",
@@ -380,18 +358,24 @@
      "html": "Here you can see even the servo driver holes fit perfectly"
     },
     {
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/01.webp",
+     "w": 800,
+     "h": 1096
+    },
+    {
      "t": "p",
      "html": "Here you can see our base after mounting everything and connecting the wires"
     },
     {
-     "t": "p",
-     "html": "Here you can see our base after fastening it with bolts"
+     "t": "img",
+     "src": "/journals/yara-mohamed-mimicking-robot-arm/02.webp",
+     "w": 800,
+     "h": 548
     },
     {
-     "t": "img",
-     "src": "/journals/yara-mohamed-mimicking-robot-arm/04.webp",
-     "w": 800,
-     "h": 697
+     "t": "p",
+     "html": "Here you can see our base after fastening it with bolts"
     },
     {
      "t": "p",
@@ -408,12 +392,6 @@
     {
      "t": "p",
      "html": "here you can see me testing the servo orientation before placing the other part above it and I repeated the same steps for each servo"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yara-mohamed-mimicking-robot-arm/05.webp",
-     "w": 800,
-     "h": 926
     },
     {
      "t": "p",
@@ -469,30 +447,31 @@
     {
      "t": "p",
      "html": "Also, I will go buy a glove to fix the mpu6050 on it to make it more awestrucking ."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/16Sfjx1jqJ_YEMLPEN6adY84qvNdevqi-/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base_lasercutter[.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "Base_lasercutter[.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1a0nfuMa3uQxmPGML5Yq9Nu6JnyYuHFSX/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robotarm_part1_3Dprinted [.stl]</a>"
     },
     {
      "t": "p",
-     "html": "Robotarm_part1_3Dprinted [.stl]"
+     "html": "<a href=\"https://drive.google.com/file/d/18wqPGJp1MtGHVL3uhfnSPyH4K_awD_8D/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robotarm_part2_3Dprinted [.stl]</a>"
     },
     {
      "t": "p",
-     "html": "Robotarm_part2_3Dprinted [.stl]"
+     "html": "<a href=\"https://drive.google.com/file/d/1puzSyFkOQy4QVnpnsESSojLLwEdcrDck/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robotarm code [.ino]</a>"
     },
     {
      "t": "p",
-     "html": "Robotarm code [.ino]"
-    },
-    {
-     "t": "p",
-     "html": "Robotarm design[.F3z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1neRqW5T7603WbVLxJjIZ8wuFttL9j5V0/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robotarm design[.F3z]</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-nourhanwael",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/home"
-  },
-  {
    "title": "Week 1 # – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-nourhanwael/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 620
  },
  "videos": [],
- "words": 3168,
+ "words": 3160,
  "thin": false,
  "excerpt": "I made a clock on wheels that when I set up an alarm, it runs away from me so I can get up to turn it off as walking, trying to catch the clock that wakes the body.",
  "parts": [
@@ -91,18 +87,12 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/nourhan-wael-runaway-alarm/01.webp",
-     "w": 283,
-     "h": 300
-    },
-    {
      "t": "p",
      "html": "I used Fusion 360 Software to design the sketches of the car"
     },
     {
      "t": "p",
-     "html": "I used<a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grab Cad</a> Website to insert components like LCD, arduino, motor driver and ultrasonic sensor to project it."
+     "html": "I used <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grab Cad</a> Website to insert components like LCD, arduino, motor driver and ultrasonic sensor to project it."
     },
     {
      "t": "p",
@@ -151,20 +141,6 @@
     {
      "t": "li",
      "html": "the component of the LCD dimensions 10*10 cm"
-    },
-    {
-     "t": "p",
-     "html": "Laser cutter machine"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nourhan-wael-runaway-alarm/02.webp",
-     "w": 217,
-     "h": 215
-    },
-    {
-     "t": "p",
-     "html": "ply wood 3mm"
     }
    ]
   },
@@ -1404,11 +1380,12 @@
     {
      "t": "p",
      "html": "Ghareeb helped me duplicate the component with the sketch, while Mohamed Ali assisted with the coding. Instructor Ahmed Atef guided me in projecting the components in the design, and Instructor Ahmed Khaled helped me complete the design on Fusion and integrate the project modules. Their collaboration and support greatly contributed to the success of my project."
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "At first, I didn't know how to connect the motor driver to the motors. I searched for a solution and tried connecting them, and it worked. Then, I had another issue with the motor driver and the battery. The motor driver required external power, but I wanted to power the Arduino and all the components with the same battery. So, I asked my instructor, Ahmed Atef, for help. He explained that I could connect the battery to the Vin pin on the Arduino and the motor driver, and connect the other components to the 5V pin on the Arduino."
@@ -1421,26 +1398,23 @@
     {
      "t": "p",
      "html": "I wanted to make the design bigger so that I could easily fit the components in the car. I also decided to add a Bluetooth module so that it could be easily controlled using a mobile app."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1YWehsO43BQbPTjbhWl450H_q9SuF1GD0/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">code file</a>"
     },
     {
      "t": "p",
-     "html": "code file"
+     "html": "<a href=\"https://drive.google.com/file/d/1ExUmIyQL9meuKbNxye_9nCikqhVr8s_x/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">design fusion</a>"
     },
     {
      "t": "p",
-     "html": "design fusion"
-    },
-    {
-     "t": "p",
-     "html": "laser cut"
-    },
-    {
-     "t": "p",
-     "html": "File Name [FORMAT]"
+     "html": "<a href=\"https://drive.google.com/file/d/1V9CWd0eKmLyizr_zTCjYFolr__HFa71a/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">laser cut</a>"
     }
    ]
   }

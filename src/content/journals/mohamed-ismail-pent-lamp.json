@@ -62,7 +62,7 @@
   "h": 1280
  },
  "videos": [],
- "words": 767,
+ "words": 725,
  "thin": false,
  "excerpt": "The idea of the project is to make a lamp that the user can physically interact with in order to control its features.",
  "parts": [
@@ -95,12 +95,6 @@
      "html": "So, I started by scaling down the design and doing quick 3D models as drafts in order to simulate the printing on Ultimaker Cura until I reach the desired time and weight, then I started to 3D model the printable version with the correct measurments."
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-ismail-pent-lamp/01.webp",
-     "w": 800,
-     "h": 449
-    },
-    {
      "t": "p",
      "html": "After saving the file and creating new component I started a sketch to draw the whole shape using polygon tool."
     },
@@ -126,10 +120,6 @@
     },
     {
      "t": "p",
-     "html": "Split body tool"
-    },
-    {
-     "t": "p",
      "html": "I used Shell tool to cut the enclosure and create opening for light to emit."
     },
     {
@@ -142,19 +132,11 @@
     },
     {
      "t": "p",
-     "html": "Extrude"
-    },
-    {
-     "t": "p",
      "html": "New sketch for the lid."
     },
     {
      "t": "p",
      "html": "project tool, to use these points as guides to draw the lid and its slots."
-    },
-    {
-     "t": "p",
-     "html": "Extrude."
     },
     {
      "t": "p",
@@ -171,10 +153,6 @@
     {
      "t": "p",
      "html": "then added appearance with the desired material."
-    },
-    {
-     "t": "p",
-     "html": "rendered view."
     },
     {
      "t": "p",
@@ -209,12 +187,10 @@
      "html": "After pre-heating and loading the desired color"
     },
     {
-     "t": "p",
-     "html": "Skirt"
-    },
-    {
-     "t": "p",
-     "html": "First layer"
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/01.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
@@ -227,14 +203,6 @@
     {
      "t": "p",
      "html": "Will be easier to remove."
-    },
-    {
-     "t": "p",
-     "html": "First layer"
-    },
-    {
-     "t": "p",
-     "html": "After 1 hour"
     },
     {
      "t": "img",
@@ -250,40 +218,6 @@
     {
      "t": "p",
      "html": "Components used:"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ismail-pent-lamp/03.webp",
-     "w": 800,
-     "h": 728
-    },
-    {
-     "t": "p",
-     "html": "Arduino Nano"
-    },
-    {
-     "t": "p",
-     "html": "NeoPixel Strip"
-    },
-    {
-     "t": "p",
-     "html": "Mercury tilt switch"
-    },
-    {
-     "t": "p",
-     "html": "5V Power Supply"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Mini breadboard"
-    },
-    {
-     "t": "p",
-     "html": "DC power Jack Socket"
     },
     {
      "t": "p",
@@ -327,10 +261,6 @@
     },
     {
      "t": "p",
-     "html": "5V Power Supply"
-    },
-    {
-     "t": "p",
      "html": "It has the needed operating voltage for the components which is 5V."
     },
     {
@@ -342,10 +272,6 @@
   {
    "key": "programming",
    "blocks": [
-    {
-     "t": "p",
-     "html": "// include the output library"
-    },
     {
      "t": "p",
      "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
@@ -488,6 +414,12 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "img",
+     "src": "/journals/mohamed-ismail-pent-lamp/03.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/1ZeO84syZK3VcrbznatV-fUXD0sAiamDn/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">TEST</a>"
     },
@@ -500,12 +432,6 @@
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/1WF0X-yuF9ilFytr_0vo96U49XrdlDzm5/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">VIDEO</a>"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ismail-pent-lamp/05.webp",
-     "w": 800,
-     "h": 1266
     }
    ]
   },
@@ -513,26 +439,12 @@
    "key": "challenges",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mohamed-ismail-pent-lamp/06.webp",
-     "w": 800,
-     "h": 517
-    },
-    {
-     "t": "p",
-     "html": "Sweep"
-    },
-    {
      "t": "p",
      "html": "To extrude a surface to a specific direction it's better to use Sweep tool."
     },
     {
      "t": "p",
      "html": "By drawing a line in the desired direction of then choosing it as a path for the extruded shape."
-    },
-    {
-     "t": "p",
-     "html": "Extrude."
     }
    ]
   },
@@ -546,38 +458,39 @@
     {
      "t": "p",
      "html": "And will increase the printing infill or add a layer of opaque material as an interior finish."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/13GCBtcUcCIsOYMgGJjYAEqCXE3fQPKFR/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D Model (Fusion360)</a>"
     },
     {
      "t": "p",
-     "html": "3D Model (Fusion360)"
+     "html": "<a href=\"https://drive.google.com/file/d/14CN3n883Ij1EjIVjOKMQVFu2_xOK6uy2/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Lid (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Lid (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1FIa634pKKF7qLT3reqiqS1xa78XdoPte/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Body+Enclosure (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Body+Enclosure (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1DiRCZrbKYy0V5aSOC9YRM4pxpaGiCk4T/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ultimaker Cura (3MF)</a>"
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura (3MF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1FEmHQZ-mRIAgnIx0LanP8fMak5y5yx5A/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Gcode (lid)</a>"
     },
     {
      "t": "p",
-     "html": "Gcode (lid)"
+     "html": "<a href=\"https://drive.google.com/file/d/1pw3Ty4kv8Mcy0Xq9iiiEyX05SRy9yz1k/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Gcode (Body)</a>"
     },
     {
      "t": "p",
-     "html": "Gcode (Body)"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE - Code"
+     "html": "<a href=\"https://drive.google.com/file/d/1gUnC6-mPdkRudRhfBZRVY-Lv4yKE2jCp/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino IDE - Code</a>"
     }
    ]
   }

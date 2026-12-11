@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/home"
-  },
-  {
    "title": "Week #8 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-ahmedghoneim/week-8-journal"
   },
@@ -69,7 +65,7 @@
    "yt": "Xe_bCsclBfo"
   }
  ],
- "words": 1174,
+ "words": 1128,
  "thin": false,
  "excerpt": "My final project us an automatic toilet paper dispenser. I was inspired by paper towel dispensers found in public and restaurants' toilets. Its an efficient way to use toilet paper, reduces waste and…",
  "parts": [
@@ -94,42 +90,12 @@
      "html": "Fusion 360 helped me design, assemble and check if my design had the potential to work when i fabricate it. I also used the Arduino IDE software to write the proper code for this machine."
     },
     {
-     "t": "img",
-     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/01.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/1NVq3-fLuD1sLt6hh-0MZ9XX_rTmiuYGA/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dispenser housing in Fusion 360</a>"
+     "html": "Dispenser housing in Fusion 360"
     },
     {
      "t": "p",
      "html": "The housing consists of 6 parts which are connected to each other via nuts and screws:"
-    },
-    {
-     "t": "p",
-     "html": "top"
-    },
-    {
-     "t": "p",
-     "html": "side 1"
-    },
-    {
-     "t": "p",
-     "html": "side 2"
-    },
-    {
-     "t": "p",
-     "html": "side 3"
-    },
-    {
-     "t": "p",
-     "html": "front"
-    },
-    {
-     "t": "p",
-     "html": "back"
     },
     {
      "t": "p",
@@ -141,11 +107,11 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/1jBxbei0k10rTsrD9pK_bUK4ygZ5ujqqN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Stepper motor coupler in Fusion 360.</a>"
+     "html": "Stepper motor coupler in Fusion 360."
     },
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/1lJjBRhikoRJcczdVjsRMXCcxC5QlKxwR/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Feed roller rings in Fusion 360.</a>"
+     "html": "Feed roller rings in Fusion 360."
     },
     {
      "t": "p",
@@ -153,7 +119,7 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/12voLbcgD-qaAj831wZypHZV-YiyugiKb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Machine housing and feed roller rings on laser work software.</a>"
+     "html": "Machine housing and feed roller rings on laser work software."
     },
     {
      "t": "p",
@@ -177,7 +143,7 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/12voLbcgD-qaAj831wZypHZV-YiyugiKb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser cutting</a> the housing and the feed roller rings."
+     "html": "Laser cutting the housing and the feed roller rings."
     },
     {
      "t": "p",
@@ -192,22 +158,20 @@
      "html": "Front view of the dispenser without the front panel."
     },
     {
+     "t": "img",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/01.webp",
+     "w": 800,
+     "h": 1066
+    },
+    {
      "t": "p",
      "html": "The end result."
-    },
-    {
-     "t": "p",
-     "html": "Side view"
-    },
-    {
-     "t": "p",
-     "html": "Back view"
     },
     {
      "t": "img",
      "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/02.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -228,13 +192,7 @@
     },
     {
      "t": "p",
-     "html": "The dc motor, the stepper motor and the push button are all connected to the Arduino board. Using the <a href=\"https://drive.google.com/file/d/1zY4CdW8UVx4CAS3dbYh-nSxuXKSJqwl1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">proper code</a> below, i can control the speed and timing of each motor after pushing the button."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/03.webp",
-     "w": 800,
-     "h": 450
+     "html": "The dc motor, the stepper motor and the push button are all connected to the Arduino board. Using the proper code below, i can control the speed and timing of each motor after pushing the button."
     },
     {
      "t": "p",
@@ -323,7 +281,7 @@
    "blocks": [
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/1zY4CdW8UVx4CAS3dbYh-nSxuXKSJqwl1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The code</a> is very basic. First i identified my inputs and components in the void setup. Then in the void loop i started an If condition when the push button is pushed, first the stepper motor will rotate in a certain direction with a certain speed for a certain amount of time them it stops and then the dc motors also rotates with a certain speed for a certain amount of time and that's it."
+     "html": "The code is very basic. First i identified my inputs and components in the void setup. Then in the void loop i started an If condition when the push button is pushed, first the stepper motor will rotate in a certain direction with a certain speed for a certain amount of time them it stops and then the dc motors also rotates with a certain speed for a certain amount of time and that's it."
     }
    ]
   },
@@ -332,7 +290,7 @@
    "blocks": [
     {
      "t": "p",
-     "html": "The stepper motor and dc motor are connected through their drivers to the Arduino board. <a href=\"https://drive.google.com/file/d/1L5JXFG0X8LRTr2ln1oi7V5_ITfUq8QqM/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">This video</a> shows the first test. <a href=\"https://youtube.com/shorts/_not1k_MgT0?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">Also on Youtube.</a>"
+     "html": "The stepper motor and dc motor are connected through their drivers to the Arduino board. This video shows the first test. <a href=\"https://youtube.com/shorts/_not1k_MgT0?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">Also on Youtube.</a>"
     },
     {
      "t": "video",
@@ -352,15 +310,15 @@
     },
     {
      "t": "img",
-     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/04.webp",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/03.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "img",
-     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/05.webp",
+     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/04.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     }
    ]
   },
@@ -383,12 +341,6 @@
     {
      "t": "p",
      "html": "My lesson from this experience is to learn when to quit on a failing project, and to initially choose a simpler idea:)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-ghoneim-automatic-toilet-paper-dispenser/06.webp",
-     "w": 500,
-     "h": 500
     }
    ]
   },
@@ -398,66 +350,19 @@
     {
      "t": "p",
      "html": "I would love to change the aesthetic aspect a bit and also remove the push button and replace it with an motion sensor so that the machine becomes touch-less."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://youtube.com/shorts/_not1k_MgT0?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">1st test on youtube</a>"
     },
     {
      "t": "p",
-     "html": "stepper motor coupler"
-    },
-    {
-     "t": "p",
-     "html": "tp feed roller"
-    },
-    {
-     "t": "p",
-     "html": "dispenser housing"
-    },
-    {
-     "t": "p",
-     "html": "ino code"
-    },
-    {
-     "t": "p",
-     "html": "1st test on youtube"
-    },
-    {
-     "t": "p",
-     "html": "Final product on youtube"
-    },
-    {
-     "t": "p",
-     "html": "housing and feed roll rld file"
-    },
-    {
-     "t": "p",
-     "html": "side 1 .dxf"
-    },
-    {
-     "t": "p",
-     "html": "side 2 .dxf"
-    },
-    {
-     "t": "p",
-     "html": "back .dxf"
-    },
-    {
-     "t": "p",
-     "html": "front .dxf"
-    },
-    {
-     "t": "p",
-     "html": "side 3"
-    },
-    {
-     "t": "p",
-     "html": "top .dxf"
-    },
-    {
-     "t": "p",
-     "html": "File Name [FORMAT]"
+     "html": "<a href=\"https://youtube.com/shorts/Xe_bCsclBfo?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final product on youtube</a>"
     }
    ]
   }

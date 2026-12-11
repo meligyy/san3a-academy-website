@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-rababsalah",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-rababsalah/home"
-  },
-  {
    "title": "Week # 0 gaming kit",
    "url": "https://sites.google.com/san3atech.com/md25w-rababsalah/week-0-gaming-kit"
   },
@@ -66,7 +62,7 @@
    "yt": "IIHOV5A7dFk"
   }
  ],
- "words": 2291,
+ "words": 2235,
  "thin": false,
  "excerpt": "That Idea came from my interesting in listening to Radio, so I decided to make one include my special stations, beside small screen that showing the timing.",
  "parts": [
@@ -97,12 +93,6 @@
     {
      "t": "h",
      "text": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/rabab-salah-custom-radio/01.webp",
-     "w": 479,
-     "h": 105
     },
     {
      "t": "p",
@@ -171,6 +161,12 @@
     {
      "t": "li",
      "html": "Cardbox"
+    },
+    {
+     "t": "img",
+     "src": "/journals/rabab-salah-custom-radio/01.webp",
+     "w": 800,
+     "h": 613
     },
     {
      "t": "h",
@@ -346,15 +342,17 @@
     },
     {
      "t": "li",
-     "html": "Use Circle Tool (C) to add:Push buttons (3mm diameter).Volume knob (Potentiometer) (7-10mm diameter)."
+     "html": "Use Circle Tool (C) to add:"
     },
     {
      "t": "li",
-     "html": "Push buttons (3mm diameter)."
+     "html": "Push buttons (3mm diameter).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Volume knob (Potentiometer) (7-10mm diameter)."
+     "html": "Volume knob (Potentiometer) (7-10mm diameter).",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -444,47 +442,13 @@
      "t": "img",
      "src": "/journals/rabab-salah-custom-radio/02.webp",
      "w": 800,
-     "h": 1362
+     "h": 340
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/rabab-salah-custom-radio/03.webp",
-     "w": 225,
-     "h": 142
-    },
-    {
-     "t": "p",
-     "html": "FM module"
-    },
-    {
-     "t": "p",
-     "html": "RTC module"
-    },
-    {
-     "t": "p",
-     "html": "Speaker"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Nano"
-    },
-    {
-     "t": "p",
-     "html": "Audio Amplifier"
-    },
-    {
-     "t": "p",
-     "html": "Push Button"
-    },
-    {
-     "t": "p",
-     "html": "O-led"
-    },
     {
      "t": "h",
      "text": "Electrical Components"
@@ -612,12 +576,35 @@
     {
      "t": "p",
      "html": "The negative terminal goes to Audio Amplifier GND."
-    }
-   ]
-  },
-  {
-   "key": "integration",
-   "blocks": [
+    },
+    {
+     "t": "h",
+     "text": "Integration process"
+    },
+    {
+     "t": "p",
+     "html": "After integrate all the parts together specially the base . interfaces and the sides parts together through the T-slots and the tapes that got cut using the laser cad machine, I started to mount the electrical components"
+    },
+    {
+     "t": "p",
+     "html": "The breadboard was having a double face tape so that made it easy to get stuck on the base side, The RTC directly connected to the breadboard."
+    },
+    {
+     "t": "p",
+     "html": "Arduino nano I used small screws to fix it."
+    },
+    {
+     "t": "p",
+     "html": "O-led got fixed in the o-led part using 2ml screws."
+    },
+    {
+     "t": "p",
+     "html": "The speaker and audio Amplifier in addition to the FM module all were fixed using the double face tape also as there was no holes within them."
+    },
+    {
+     "t": "p",
+     "html": "Finally the Push button was fixed in its hole on the upper part."
+    },
     {
      "t": "p",
      "html": "The power source for this project is a regulated 5V supply provided by a standard USB charger. Because the design is built around an Arduino Nano, which is designed to run on 5V, I chose a USB charger cable (commonly used as a smartphone charger cable) to power the board."
@@ -686,6 +673,10 @@
    "blocks": [
     {
      "t": "p",
+     "html": "This project successfully demonstrates the integration of various modern components—an Arduino Nano, OLED display, RTC module, FM module, audio amplifier, and speaker—into a cohesive, user-friendly FM radio design. By using a single push button to cycle through preset frequencies (and turn the radio off on a specific press), the design achieves an intuitive interface without relying on complex controls."
+    },
+    {
+     "t": "p",
      "html": "The video showing that the Radio has 6 different stations, that you can control them using the push button, as once you push it the station will be changed and a new frequency related to it will be displayed on the screen. After the 6th press \"Off\" will be displayed on the screen and the clock will be working only, but if you push again which will count the 8th the radio will be turned on the first station again."
     },
     {
@@ -698,8 +689,8 @@
    "key": "challenges",
    "blocks": [
     {
-     "t": "h",
-     "text": "1. Power Supply and Noise Issues"
+     "t": "p",
+     "html": "The most of the following challenges got resolved by the help of AI chats (Chat GPT)"
     },
     {
      "t": "li",
@@ -707,15 +698,12 @@
     },
     {
      "t": "li",
-     "html": "Solution:High-Quality Adapter: I used regulated 5V USB charger (such as a smartphone charger) to ensure a steady voltage."
+     "html": "Solution:"
     },
     {
      "t": "li",
-     "html": "High-Quality Adapter: I used regulated 5V USB charger (such as a smartphone charger) to ensure a steady voltage."
-    },
-    {
-     "t": "h",
-     "text": "2. Radio Frequency Not Updating Correctly"
+     "html": "High-Quality Adapter: I used regulated 5V USB charger (such as a smartphone charger) to ensure a steady voltage.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -723,23 +711,22 @@
     },
     {
      "t": "li",
-     "html": "Solution:Reinitialization: Introduced a reinitialization of the FM module (using radio.initialise()) before setting a new frequency to ensure the module was ready to accept the new command.Increased Delay: Increased the delay after setting the frequency (up to 1000-2000 milliseconds) to allow the module time to lock onto the new frequency.Write the frequency without any comma Example: channel 90.90 to be wrote in 9090"
+     "html": "Solution:"
     },
     {
      "t": "li",
-     "html": "Reinitialization: Introduced a reinitialization of the FM module (using radio.initialise()) before setting a new frequency to ensure the module was ready to accept the new command."
+     "html": "Reinitialization: Introduced a reinitialization of the FM module (using radio.initialise()) before setting a new frequency to ensure the module was ready to accept the new command.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Increased Delay: Increased the delay after setting the frequency (up to 1000-2000 milliseconds) to allow the module time to lock onto the new frequency."
+     "html": "Increased Delay: Increased the delay after setting the frequency (up to 1000-2000 milliseconds) to allow the module time to lock onto the new frequency.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Write the frequency without any comma Example: channel 90.90 to be wrote in 9090"
-    },
-    {
-     "t": "h",
-     "text": "3. Push Button Issues for Frequency Control"
+     "html": "Write the frequency without any comma Example: channel 90.90 to be wrote in 9090",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -747,23 +734,22 @@
     },
     {
      "t": "li",
-     "html": "Solution:Internal Pull‑up Resistor: Configured the push button pin as INPUT_PULLUP so that it reliably reads HIGH when not pressed and LOW when pressed. Consistent Counting: Implemented a simple counter (pressCount) that increments with each button press, resetting at the appropriate value (8th press resets the cycle).Clear Documentation: Defined explicit if‑conditions for each frequency based on the count, ensuring predictable behavior."
+     "html": "Solution:"
     },
     {
      "t": "li",
-     "html": "Internal Pull‑up Resistor: Configured the push button pin as INPUT_PULLUP so that it reliably reads HIGH when not pressed and LOW when pressed."
+     "html": "Internal Pull‑up Resistor: Configured the push button pin as INPUT_PULLUP so that it reliably reads HIGH when not pressed and LOW when pressed.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Consistent Counting: Implemented a simple counter (pressCount) that increments with each button press, resetting at the appropriate value (8th press resets the cycle)."
+     "html": "Consistent Counting: Implemented a simple counter (pressCount) that increments with each button press, resetting at the appropriate value (8th press resets the cycle).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Clear Documentation: Defined explicit if‑conditions for each frequency based on the count, ensuring predictable behavior."
-    },
-    {
-     "t": "h",
-     "text": "4. Library Limitations – Missing setMute() Function"
+     "html": "Clear Documentation: Defined explicit if‑conditions for each frequency based on the count, ensuring predictable behavior.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -771,11 +757,12 @@
     },
     {
      "t": "li",
-     "html": "Solution:Simulated Mute with Volume Control: Replaced calls to setMute() by setting the volume to 0 using setVolume(0) to effectively mute the radio."
+     "html": "Solution:"
     },
     {
      "t": "li",
-     "html": "Simulated Mute with Volume Control: Replaced calls to setMute() by setting the volume to 0 using setVolume(0) to effectively mute the radio."
+     "html": "Simulated Mute with Volume Control: Replaced calls to setMute() by setting the volume to 0 using setVolume(0) to effectively mute the radio.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -787,19 +774,22 @@
     },
     {
      "t": "li",
-     "html": "Solution:Common Ground and I²C Bus: Established a common ground across all components and used the I²C bus to connect the OLED and RTC modules reliably.Clear Wiring and Layout: Developed a detailed wiring diagram and circuit documentation, which included the push button for frequency control.The screws for the O-led were not found so I used the Double faced tape"
+     "html": "Solution:"
     },
     {
      "t": "li",
-     "html": "Common Ground and I²C Bus: Established a common ground across all components and used the I²C bus to connect the OLED and RTC modules reliably."
+     "html": "Common Ground and I²C Bus: Established a common ground across all components and used the I²C bus to connect the OLED and RTC modules reliably.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Clear Wiring and Layout: Developed a detailed wiring diagram and circuit documentation, which included the push button for frequency control."
+     "html": "Clear Wiring and Layout: Developed a detailed wiring diagram and circuit documentation, which included the push button for frequency control.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The screws for the O-led were not found so I used the Double faced tape"
+     "html": "The screws for the O-led were not found so I used the Double faced tape",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -816,12 +806,6 @@
     {
      "t": "p",
      "html": "I created A two rectangles 30*2 and 15*2 mm and align them vertical together then created a pattern on that curved part making the spaces between each 2mm using the Laser cad software, that worked finally and made it more flexible"
-    },
-    {
-     "t": "img",
-     "src": "/journals/rabab-salah-custom-radio/04.webp",
-     "w": 800,
-     "h": 183
     }
    ]
   },
@@ -847,15 +831,11 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://drive.google.com/file/d/15SiK7LXVFu7t1nM9djbMNnRG6rpUpjQ1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"
     },
     {
      "t": "p",
-     "html": "DXF file"
-    },
-    {
-     "t": "p",
-     "html": "Flexi file DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/10Xigl4VXrB7alQkOIFHE_j0Ea8owA5dj/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Flexi file DXF</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-omar-bouh",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-omar-bouh/week-1-journal"
   },
@@ -54,11 +50,11 @@
  ],
  "cover": {
   "src": "/journals/omar-bouh-helper-robot/cover.jpg",
-  "w": 1000,
-  "h": 750
+  "w": 768,
+  "h": 799
  },
  "videos": [],
- "words": 2983,
+ "words": 2919,
  "thin": false,
  "excerpt": "I imagined what it would be like to have a small robot by my side something that could move around safely, avoid obstacles, and even help carry things when I needed an extra hand. I care about this…",
  "parts": [
@@ -74,12 +70,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/01.webp",
-     "w": 247,
-     "h": 234
-    },
     {
      "t": "p",
      "html": "<a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components that are mounted into the design."
@@ -99,10 +89,6 @@
     {
      "t": "p",
      "html": "Made a component to each side"
-    },
-    {
-     "t": "p",
-     "html": "The Project's Side"
     },
     {
      "t": "p",
@@ -205,10 +191,6 @@
      "html": "Then assembled with the ohter parts using joint"
     },
     {
-     "t": "p",
-     "html": "Final Look"
-    },
-    {
      "t": "h",
      "text": "Used Software"
     },
@@ -289,12 +271,6 @@
      "text": "Servo Mount for Ultrasonic (Sonar) Sensor"
     },
     {
-     "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/02.webp",
-     "w": 800,
-     "h": 574
-    },
-    {
      "t": "p",
      "html": "I opened cura, placed the two file stl together and set lthe ayer height 0.2 for high quality.Because the piece was small and the contact surface area was large and because of its shape I did not need any Support and made the Infill 20%"
     },
@@ -348,14 +324,8 @@
      "html": "The circuit uses an Arduino with a motor driver L293D to drive four DC motors for SamaBot locomotion in forward, reverse, left, and right directions with speed regulation. An ultrasonic sensor mounted on a servo motor searches for obstacles, and a Bluetooth module (HC-05) receives wireless commands from a smartphone. Status LEDs provide indication, and a switch is used to power the system ON/OFF. There is also a toggle switch to toggle operating modes (between manual Bluetooth control and autonomous obstacle avoidance). The entire circuit is powered from a battery."
     },
     {
-     "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/03.webp",
-     "w": 510,
-     "h": 394
-    },
-    {
      "t": "p",
-     "html": "Tinkercad Simulation"
+     "html": "<a href=\"https://www.tinkercad.com/things/0yt98KKRGHm/editel?returnTo=%2Fdashboard&amp;sharecode=WvdbgPuTn_C1V1bavqj2rxQcHKJ5H2lL26IIURlIWCY\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad Simulation</a>"
     },
     {
      "t": "p",
@@ -407,31 +377,17 @@
     },
     {
      "t": "li",
-     "html": "LED : alerts indicators White led lights up when the car moves forward.Red led lights up when the car moves backward"
+     "html": "LED : alerts indicators"
     },
     {
      "t": "li",
-     "html": "White led lights up when the car moves forward."
+     "html": "White led lights up when the car moves forward.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Red led lights up when the car moves backward"
-    },
-    {
-     "t": "p",
-     "html": "Tinkercad"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE"
-    },
-    {
-     "t": "p",
-     "html": "LED"
-    },
-    {
-     "t": "p",
-     "html": "Resistor 220ohm"
+     "html": "Red led lights up when the car moves backward",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -439,51 +395,7 @@
     },
     {
      "t": "p",
-     "html": "Ultrasonic Sensor (HC-SR04)"
-    },
-    {
-     "t": "p",
      "html": "Motor driver L298N"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Cable for Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "DC power jack"
-    },
-    {
-     "t": "p",
-     "html": "Bluetooth HC-05"
-    },
-    {
-     "t": "p",
-     "html": "dc Yellow gear motor"
-    },
-    {
-     "t": "p",
-     "html": "Wheel 70mm"
-    },
-    {
-     "t": "p",
-     "html": "Adaptor 9V"
-    },
-    {
-     "t": "p",
-     "html": "Motor driver L298N"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
     },
     {
      "t": "h",
@@ -513,10 +425,6 @@
     {
      "t": "p",
      "html": "I googled how to join obstacle avoidance using ultrasonic sensor + servo with Bluetooth control and found some <a href=\"https://srituhobby.com/how-to-make-a-multi-function-arduino-robot/\" rel=\"nofollow ugc noopener\" target=\"_blank\">website</a> that gave me a sample code. Once I understood it, I extracted the parts I needed, modified them, and rewrote the code in my own way."
-    },
-    {
-     "t": "p",
-     "html": "Firstly, library is included."
     },
     {
      "t": "p",
@@ -604,10 +512,6 @@
    "key": "integration",
    "blocks": [
     {
-     "t": "h",
-     "text": "Project Integration"
-    },
-    {
      "t": "p",
      "html": "Using Fusion 360's joint feature, measuring all the components to make sure that they'll be mounted easily, and finally mounting them after fabrication, solving the problems."
     },
@@ -616,24 +520,24 @@
      "html": "First, I mounted the four yellow DC gear motors onto the base using laser-cut brackets."
     },
     {
+     "t": "img",
+     "src": "/journals/omar-bouh-helper-robot/01.webp",
+     "w": 599,
+     "h": 623
+    },
+    {
      "t": "p",
      "html": "Secondly; I placed the L298N motor drivet with arduino in the base and connected to the gear motors."
     },
     {
      "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/04.webp",
+     "src": "/journals/omar-bouh-helper-robot/02.webp",
      "w": 768,
      "h": 799
     },
     {
      "t": "p",
      "html": "After, I assembled the parts and closed it using M3 screws and nuts."
-    },
-    {
-     "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/05.webp",
-     "w": 800,
-     "h": 600
     },
     {
      "t": "h",
@@ -728,12 +632,6 @@
     {
      "t": "p",
      "html": "The curve of the laser machine made the holes of the t-slot smaller than the design, and also I added new components that I wasn't mounting holes for, so I used a drill to adjust the design."
-    },
-    {
-     "t": "img",
-     "src": "/journals/omar-bouh-helper-robot/06.webp",
-     "w": 368,
-     "h": 280
     }
    ]
   },
@@ -747,34 +645,35 @@
     {
      "t": "p",
      "html": "And add a GPS to Samabot opens up new location like location tracking (as Uber) go there to there, controlling as a game."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1xtZ5YbzHIsRg5HQuEaghVuy6cnElMdZc/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code Arduino</a>"
     },
     {
      "t": "p",
-     "html": "Code Arduino"
+     "html": "<a href=\"https://drive.google.com/file/d/16icH7uO4XTecO8YifJ8ZsJT_D4ORyAX7/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front Ultrasonic 'stl'</a>"
     },
     {
      "t": "p",
-     "html": "Front Ultrasonic 'stl'"
+     "html": "<a href=\"https://drive.google.com/file/d/1z_I_iOPBb5-XLxB-3ZC3xtkdXLtdzhOL/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Servo holder 'stl'</a>"
     },
     {
      "t": "p",
-     "html": "Servo holder 'stl'"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1QwgPQfi35upe6PxyUKMWsjp9gzOuUd6d\" rel=\"nofollow ugc noopener\" target=\"_blank\">All files DXF</a>"
     },
     {
      "t": "p",
-     "html": "All files DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1mt5sfLcjbojePZExpmYFdEa43FXxuvQB/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design file format 'F3D'</a>"
     },
     {
      "t": "p",
-     "html": "Design file format 'F3D'"
-    },
-    {
-     "t": "p",
-     "html": "Tinkercad Simulation"
+     "html": "<a href=\"https://www.tinkercad.com/things/0yt98KKRGHm/editel?returnTo=%2Fdashboard&amp;sharecode=WvdbgPuTn_C1V1bavqj2rxQcHKJ5H2lL26IIURlIWCY\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinkercad Simulation</a>"
     }
    ]
   }

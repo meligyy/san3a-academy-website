@@ -58,7 +58,7 @@
   "h": 1334
  },
  "videos": [],
- "words": 1430,
+ "words": 1362,
  "thin": false,
  "excerpt": "Photovoltaic systems need regular washing to avoid efficiency degradation. Dust deposition on the surface limits solar penetration into photovoltaics and consequently the PV output. Efficiency may…",
  "parts": [
@@ -79,46 +79,8 @@
      "html": "Materials &amp; Machines"
     },
     {
-     "t": "img",
-     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/01.webp",
-     "w": 800,
-     "h": 395
-    },
-    {
-     "t": "p",
-     "html": "Fusion360"
-    },
-    {
      "t": "p",
      "html": "El Malky ML149 CO2 Laser Cutter"
-    },
-    {
-     "t": "p",
-     "html": "creality ender 3 pro"
-    },
-    {
-     "t": "p",
-     "html": "Plywood 3mm"
-    },
-    {
-     "t": "p",
-     "html": "Rdwork"
-    },
-    {
-     "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
-     "html": "PLA filament"
-    },
-    {
-     "t": "p",
-     "html": "Spray paint"
-    },
-    {
-     "t": "p",
-     "html": "6mm PVC tube"
     },
     {
      "t": "p",
@@ -169,22 +131,20 @@
      "html": "Uploading the STL files into Cura and adjusting the parameters with layer thickness 0.2 and adding brim for the connectors and nozzle but add support of type tree to the drainage system"
     },
     {
-     "t": "p",
-     "html": "drainage system"
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/01.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
      "html": "spray nozzle"
     },
     {
-     "t": "p",
-     "html": "connectors"
-    },
-    {
      "t": "img",
      "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/02.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -196,12 +156,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/03.webp",
-     "w": 292,
-     "h": 166
-    },
-    {
      "t": "p",
      "html": "arduino software for coding the system"
     },
@@ -211,15 +165,7 @@
     },
     {
      "t": "p",
-     "html": "1 channel relay"
-    },
-    {
-     "t": "p",
      "html": "bluetoth module sensor for auto mode"
-    },
-    {
-     "t": "p",
-     "html": "for circuit drawing"
     },
     {
      "t": "p",
@@ -239,19 +185,7 @@
     },
     {
      "t": "p",
-     "html": "Arduino bluetooth controler app"
-    },
-    {
-     "t": "p",
      "html": "a switch to power on/Off the system"
-    },
-    {
-     "t": "p",
-     "html": "16*2 LCD screen"
-    },
-    {
-     "t": "p",
-     "html": "breadboard"
     },
     {
      "t": "p",
@@ -303,19 +237,22 @@
     },
     {
      "t": "li",
-     "html": "Used as a status indicator:\nBlue : waiting for command.\nRed : Watering in progress.\nGreen :Watering cycle finished."
+     "html": "Used as a status indicator:"
     },
     {
      "t": "li",
-     "html": "Blue : waiting for command."
+     "html": "Blue : waiting for command.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Red : Watering in progress."
+     "html": "Red : Watering in progress.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Green :Watering cycle finished."
+     "html": "Green :Watering cycle finished.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -335,23 +272,23 @@
     },
     {
      "t": "li",
-     "html": "System name on startup.Current watering time.Countdown during watering.“Watering Done” message when finished."
+     "html": "System name on startup.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "System name on startup."
+     "html": "Current watering time.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Current watering time."
+     "html": "Countdown during watering.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Countdown during watering."
-    },
-    {
-     "t": "li",
-     "html": "“Watering Done” message when finished."
+     "html": "“Watering Done” message when finished.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -440,10 +377,6 @@
     },
     {
      "t": "p",
-     "html": "\"START\" → begin watering."
-    },
-    {
-     "t": "p",
      "html": "\"INC\" / \"DEC\" → adjust watering time."
     },
     {
@@ -476,6 +409,12 @@
      "html": "connecting the pvc tubes to the PV system"
     },
     {
+     "t": "img",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/03.webp",
+     "w": 800,
+     "h": 1066
+    },
+    {
      "t": "p",
      "html": "Integrating draining system with PV system"
     },
@@ -483,7 +422,7 @@
      "t": "img",
      "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/04.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -496,16 +435,6 @@
     {
      "t": "p",
      "html": "the system is ready to function"
-    },
-    {
-     "t": "img",
-     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/05.webp",
-     "w": 800,
-     "h": 676
-    },
-    {
-     "t": "p",
-     "html": "moments before launching"
     },
     {
      "t": "p",
@@ -535,9 +464,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/06.webp",
+     "src": "/journals/souhaib-guelleh-smart-pv-panel-cleaning-system/05.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     }
    ]
   },
@@ -547,46 +476,47 @@
     {
      "t": "p",
      "html": "if i had more time, i would have added a temperature sensor that activates the system whenever the PV Panel temperatures reaches a certain level.Second i would have added a stepper motor to the nozzle spray in order clean with 40 degree angles"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1o6Gvjt2I_MGz-bNeJo1vYadX4JLt_Id3/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">enclosure fusion design file</a>"
     },
     {
      "t": "p",
-     "html": "enclosure fusion design file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1t6uVbvYOVWpwTgkXXcyPJN9xZHdqPGU4?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">enclosure DXF files</a>"
     },
     {
      "t": "p",
-     "html": "enclosure DXF files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1V7LWinemPXhMk5KPWgSj2s5pbBFOB_KH?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">PV system DXF files</a>"
     },
     {
      "t": "p",
-     "html": "PV system DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZftJpMkKz3rUCPSiHfsCufPx0e1MhaIW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">PV system fusion design file</a>"
     },
     {
      "t": "p",
-     "html": "PV system fusion design file"
+     "html": "<a href=\"https://drive.google.com/file/d/1LestHlAOIiBxVX6UOFsK--SFxaGk_Ssw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">nozzle stl file</a>"
     },
     {
      "t": "p",
-     "html": "nozzle stl file"
+     "html": "<a href=\"https://drive.google.com/file/d/1BazojHO1Yd9_FBgT_nTw3YaASa57fFPb/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">arduino code</a>"
     },
     {
      "t": "p",
-     "html": "arduino code"
+     "html": "<a href=\"https://drive.google.com/file/d/1Py1_mVVD1l6T58rqhLu6Gpi9tZOHBAn4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">drainage system stl file</a>"
     },
     {
      "t": "p",
-     "html": "drainage system stl file"
+     "html": "<a href=\"https://drive.google.com/file/d/1PcTj6ivHKuYV-IT0YkYU4SRafs_Pqyvw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">connectors stl file</a>"
     },
     {
      "t": "p",
-     "html": "connectors stl file"
-    },
-    {
-     "t": "p",
-     "html": "tinkercad circuit"
+     "html": "<a href=\"https://www.tinkercad.com/things/hbCnOYh8VMy/editel?returnTo=%2Fdashboard&amp;sharecode=wV27ZDhj4SQwigwQMjb0hpT9RgMy8ITs3dq4p37IvJo\" rel=\"nofollow ugc noopener\" target=\"_blank\">tinkercad circuit</a>"
     }
    ]
   }

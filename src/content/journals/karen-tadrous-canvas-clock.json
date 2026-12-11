@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-karen-tadrous",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25s-karen-tadrous/week-1"
   },
@@ -62,17 +58,13 @@
    "yt": "KoSKXEI5jus"
   }
  ],
- "words": 2203,
+ "words": 1989,
  "thin": false,
  "excerpt": "Canvas Clock is an object I designed to sit on a desk. Right now, it has two modes: an ambient light mode that gives off a soft colourful glow, and a clock mode that shows the time on an RGB NeoPixel…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Magna Doodle"
-    },
     {
      "t": "p",
      "html": "Ping Pong LED Clock <a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">(Instructables)</a>"
@@ -96,10 +88,6 @@
     {
      "t": "p",
      "html": "I was inspired by simple, analog drawing toys like the Etch A Sketch and Magna Doodle. I used to spend hours with a Magna Doodle as a kid, so I asked myself: how could I bring that feeling back into something I’d actually use today? This project is my way of reimagining those toys, keeping the tactile, hands-on part I loved, while turning it into something new that still gives that same wow factor."
-    },
-    {
-     "t": "p",
-     "html": "Etch-a-Sketch"
     }
    ]
   },
@@ -125,12 +113,6 @@
     {
      "t": "p",
      "html": "1) I started by measuring all my components and deciding on the dimensions of my design accordingly"
-    },
-    {
-     "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/01.webp",
-     "w": 800,
-     "h": 686
     },
     {
      "t": "p",
@@ -234,11 +216,12 @@
     },
     {
      "t": "li",
-     "html": "Adjusted the cut parameters: power and speed settings based on 3 mm plywood:Power 50% - Speed 30 mm/s"
+     "html": "Adjusted the cut parameters: power and speed settings based on 3 mm plywood:"
     },
     {
      "t": "li",
-     "html": "Power 50% - Speed 30 mm/s"
+     "html": "Power 50% - Speed 30 mm/s",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -251,14 +234,6 @@
     {
      "t": "li",
      "html": "Clicked \"download\" to send file to laser cutter"
-    },
-    {
-     "t": "p",
-     "html": "Placing and fixing sheet"
-    },
-    {
-     "t": "p",
-     "html": "Adjusting focus"
     },
     {
      "t": "h",
@@ -302,9 +277,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/02.webp",
+     "src": "/journals/karen-tadrous-canvas-clock/01.webp",
      "w": 800,
-     "h": 667
+     "h": 666
     },
     {
      "t": "p",
@@ -316,74 +291,23 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/03.webp",
-     "w": 700,
-     "h": 700
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Mini breadboard"
-    },
-    {
-     "t": "p",
-     "html": "5v adaptor"
-    },
-    {
-     "t": "p",
-     "html": "Female DC power adaptor"
-    },
-    {
-     "t": "p",
-     "html": "Crocodile wires"
-    },
-    {
-     "t": "p",
-     "html": "Push button"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF switch"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "SMPS 5Vdc (5A)"
-    },
-    {
-     "t": "p",
-     "html": "8x8 neopixel matrix (WS2812)"
-    },
-    {
-     "t": "p",
-     "html": "RTC module"
-    },
-    {
-     "t": "p",
-     "html": "For the circuit design"
+     "t": "li",
+     "html": "Input Components:"
     },
     {
      "t": "li",
-     "html": "Input Components:ON/OFF switchButton to change between clock mode and ambient lighting modeRTC module to measure time"
+     "html": "ON/OFF switch",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "ON/OFF switch"
+     "html": "Button to change between clock mode and ambient lighting mode",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Button to change between clock mode and ambient lighting mode"
-    },
-    {
-     "t": "li",
-     "html": "RTC module to measure time"
+     "html": "RTC module to measure time",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -391,31 +315,37 @@
     },
     {
      "t": "li",
-     "html": "Circuit explanation: The Arduino's 5v and GND are connected to two rails on a breadboardThe positive rail is connected to the RTC's VCCThe negative rail is connected to the RTC, switch and button's GND pinsThe switch is connected to the Arduino's pin 4 and the button is connected to the Arduino's pin 3The first neopixel is connected to the Arduino's pin 9 and connected to an external power source of 5Vdc (5A) through both GND and VCCDOUT of the first neopixel &gt; DIN of the second neopixel"
+     "html": "Circuit explanation:"
     },
     {
      "t": "li",
-     "html": "The Arduino's 5v and GND are connected to two rails on a breadboard"
+     "html": "The Arduino's 5v and GND are connected to two rails on a breadboard",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The positive rail is connected to the RTC's VCC"
+     "html": "The positive rail is connected to the RTC's VCC",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The negative rail is connected to the RTC, switch and button's GND pins"
+     "html": "The negative rail is connected to the RTC, switch and button's GND pins",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The switch is connected to the Arduino's pin 4 and the button is connected to the Arduino's pin 3"
+     "html": "The switch is connected to the Arduino's pin 4 and the button is connected to the Arduino's pin 3",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The first neopixel is connected to the Arduino's pin 9 and connected to an external power source of 5Vdc (5A) through both GND and VCC"
+     "html": "The first neopixel is connected to the Arduino's pin 9 and connected to an external power source of 5Vdc (5A) through both GND and VCC",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "DOUT of the first neopixel &gt; DIN of the second neopixel"
+     "html": "DOUT of the first neopixel &gt; DIN of the second neopixel",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -524,23 +454,27 @@
     },
     {
      "t": "li",
-     "html": "loop: main program that repeats:Reads the on/off switch (SWITCH_PIN). If off, clears LEDs and stops everything. Handles button press with debounce. Each press toggles between clock mode and rainbow mode.In time mode: reads RTC every 600 ms, draws the current time with the custom font, and shows it.In rainbow mode: updates rainbow colours every RAINBOW_SPEED_MS."
+     "html": "loop: main program that repeats:"
     },
     {
      "t": "li",
-     "html": "Reads the on/off switch (SWITCH_PIN). If off, clears LEDs and stops everything."
+     "html": "Reads the on/off switch (SWITCH_PIN). If off, clears LEDs and stops everything.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Handles button press with debounce. Each press toggles between clock mode and rainbow mode."
+     "html": "Handles button press with debounce. Each press toggles between clock mode and rainbow mode.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In time mode: reads RTC every 600 ms, draws the current time with the custom font, and shows it."
+     "html": "In time mode: reads RTC every 600 ms, draws the current time with the custom font, and shows it.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In rainbow mode: updates rainbow colours every RAINBOW_SPEED_MS."
+     "html": "In rainbow mode: updates rainbow colours every RAINBOW_SPEED_MS.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -552,7 +486,7 @@
     },
     {
      "t": "li",
-     "html": "Clock + RTC reading: from<a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ping Pong Ball LED Clock</a>"
+     "html": "Clock + RTC reading: from <a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ping Pong Ball LED Clock</a>"
     },
     {
      "t": "li",
@@ -600,14 +534,20 @@
      "html": "3) Assembling the enclosure:"
     },
     {
+     "t": "img",
+     "src": "/journals/karen-tadrous-canvas-clock/02.webp",
+     "w": 800,
+     "h": 1066
+    },
+    {
      "t": "p",
      "html": "Secured my components at the front face using screws &amp; nuts"
     },
     {
      "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/04.webp",
+     "src": "/journals/karen-tadrous-canvas-clock/03.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -616,12 +556,6 @@
     {
      "t": "p",
      "html": "Secured the Arduino and sides using screws &amp; nuts"
-    },
-    {
-     "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/05.webp",
-     "w": 800,
-     "h": 1067
     },
     {
      "t": "p",
@@ -666,7 +600,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/karen-tadrous-canvas-clock/06.webp",
+     "src": "/journals/karen-tadrous-canvas-clock/04.webp",
      "w": 800,
      "h": 594
     },
@@ -778,15 +712,11 @@
    "blocks": [
     {
      "t": "p",
-     "html": "DXF Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/10ZjZvTzblT4Un5mA7GAhyBQPR4cdcKlQ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files</a>"
     },
     {
      "t": "p",
-     "html": "Fusion f3z File"
-    },
-    {
-     "t": "p",
-     "html": "Code .ino File"
+     "html": "<a href=\"https://drive.google.com/file/d/1T9v82ZWCkafjmxJ2cWa3MhQRZXl79eep/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion f3z File</a>"
     }
    ]
   }

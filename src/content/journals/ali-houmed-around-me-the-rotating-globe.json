@@ -58,7 +58,7 @@
   "h": 791
  },
  "videos": [],
- "words": 2905,
+ "words": 2925,
  "thin": false,
  "excerpt": "My final project is called “Around Me, The Rotating Globe.” It is a small interactive system where the user has two main options:",
  "parts": [
@@ -91,7 +91,7 @@
     },
     {
      "t": "p",
-     "html": "Video"
+     "html": "<a href=\"https://youtu.be/_aIt1YJjc-g\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video</a>"
     },
     {
      "t": "p",
@@ -99,7 +99,7 @@
     },
     {
      "t": "p",
-     "html": "Website"
+     "html": "<a href=\"https://earth.google.com/web/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Website</a>"
     }
    ]
   },
@@ -113,16 +113,6 @@
     {
      "t": "p",
      "html": "To design my project I moved to Fusion 360, a powerful and user-friendly CAD software. It allowed me to design and build the digital model of my project using its many tools and menus. After finishing the design, I used the GrabCad website to bring back the different electronic components to integrate them into the design."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/01.webp",
-     "w": 298,
-     "h": 157
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360"
     },
     {
      "t": "p",
@@ -274,23 +264,11 @@
     },
     {
      "t": "p",
-     "html": "RDWorks V8"
-    },
-    {
-     "t": "p",
      "html": "The software that allowed me to modify the design and add a circular base"
     },
     {
      "t": "p",
-     "html": "El Malky ML149 CO2"
-    },
-    {
-     "t": "p",
      "html": "The Laser cut machine used at FabLab Egypt"
-    },
-    {
-     "t": "p",
-     "html": "Plywood"
     },
     {
      "t": "p",
@@ -305,12 +283,12 @@
      "text": "Step 2: we try to make all the elements the samcolor (blue) to cut"
     },
     {
-     "t": "h",
-     "text": "Step 3: we organize the different components in an order to minimize the cutting surface on our wood"
+     "t": "p",
+     "html": "Step 3: we organize the different components in an order to minimize the cutting surface on our wood"
     },
     {
-     "t": "h",
-     "text": "Step 5: we then upload the file to the laser cut with the button at the bottom right"
+     "t": "p",
+     "html": "Step 5: we then upload the file to the laser cut with the button at the bottom right"
     },
     {
      "t": "h",
@@ -346,23 +324,11 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
      "html": "the software that allowed me to slice the design, modify the size as well as the quality"
     },
     {
      "t": "p",
-     "html": "Prusa i3 mk3"
-    },
-    {
-     "t": "p",
      "html": "The 3D Printers machine used at FabLab Egypt"
-    },
-    {
-     "t": "p",
-     "html": "PLA filament"
     },
     {
      "t": "p",
@@ -373,12 +339,12 @@
      "text": "Step 1: Download the .stl file from Fusion 360"
     },
     {
-     "t": "h",
-     "text": "Step 2: we open our design stl files on both sides on our slicing software (Ultimaker Cura),"
+     "t": "p",
+     "html": "Step 2: we open our design stl files on both sides on our slicing software (Ultimaker Cura),"
     },
     {
-     "t": "h",
-     "text": "Step 3: Then, inside the software, we try to better localize our design so that it is printed in a clear, solid and separate way."
+     "t": "p",
+     "html": "Step 3: Then, inside the software, we try to better localize our design so that it is printed in a clear, solid and separate way."
     },
     {
      "t": "h",
@@ -435,12 +401,6 @@
     {
      "t": "p",
      "html": "To hold the stepper motor in place, I needed a custom support. I also had to create a connection between the stepper motor and the rotating part of the globe, similar to a bicycle mechanism . For this, I searched on Thingiverse.com and found three useful pieces that I used in my design."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/02.webp",
-     "w": 560,
-     "h": 302
     }
    ]
   },
@@ -461,41 +421,37 @@
     },
     {
      "t": "li",
-     "html": "From the component search bar, I selected the following parts: Arduino Uno,breadboard,5 Pushbuttons,5Leds,stepper motor,and motor driver."
+     "html": "From the component search bar, I selected the following parts:"
     },
     {
      "t": "li",
-     "html": "Arduino Uno,breadboard,5 Pushbuttons,5Leds,stepper motor,and motor driver."
+     "html": "Arduino Uno,",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Arduino Uno,"
+     "html": "breadboard,",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "breadboard,"
+     "html": "5 Pushbuttons,",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "5 Pushbuttons,"
+     "html": "5Leds,",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "5Leds,"
+     "html": "stepper motor,",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "stepper motor,"
-    },
-    {
-     "t": "li",
-     "html": "and motor driver."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/03.webp",
-     "w": 800,
-     "h": 410
+     "html": "and motor driver.",
+     "lvl": 2
     },
     {
      "t": "p",
@@ -512,6 +468,12 @@
     {
      "t": "p",
      "html": "My project uses two separate power sources to ensure stable and reliable operation. I used a 9V adapter to power the Arduino board, which provides sufficient voltage for its proper functioning. For the stepper motor, I used a 12V adapter since the motor is rated for 12V. This ensures that the motor receives stable voltage and enough current to operate correctly, maintaining torque without overheating."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-houmed-around-me-the-rotating-globe/01.webp",
+     "w": 800,
+     "h": 386
     }
    ]
   },
@@ -560,10 +522,6 @@
     },
     {
      "t": "p",
-     "html": "Part 3 : Setup Function"
-    },
-    {
-     "t": "p",
      "html": "In this part, we initialize all components when the Arduino starts:"
     },
     {
@@ -581,10 +539,6 @@
     {
      "t": "li",
      "html": "Configure the stepper motor with the correct steps per revolution."
-    },
-    {
-     "t": "p",
-     "html": "Part 4 : Loop Function"
     },
     {
      "t": "p",
@@ -648,15 +602,17 @@
     },
     {
      "t": "li",
-     "html": "When a country is selected:\nA LED is turned ON.\nThe LCD blinks to confirm the choice."
+     "html": "When a country is selected:"
     },
     {
      "t": "li",
-     "html": "A LED is turned ON."
+     "html": "A LED is turned ON.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The LCD blinks to confirm the choice."
+     "html": "The LCD blinks to confirm the choice.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -748,18 +704,24 @@
      "html": "Next, I installed the stepper motor inside its holder and fixed it with screws, then did the same for the driver. The stepper and driver were connected with a special cable. On the left side of the driver, there were four pins: two for ground, one for 5V, and one for 12V. I connected 5V to the breadboard’s positive rail, ground to the negative rail, and the 12V with its ground to the ON/OFF switch. On the right side, there were two pins: one for step and one for direction. I connected the step pin to Arduino pin 7 and the direction pin to pin 6."
     },
     {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/04.webp",
-     "w": 341,
-     "h": 371
-    },
-    {
      "t": "p",
      "html": "Step 6 : Center connector for wiring (Tried but without success)"
     },
     {
      "t": "p",
      "html": "To allow connections between the rotating top part and the fixed bottom part, I designed and 3D-printed a connector. I attached it with screws and passed six wires through it: five for the LEDs and one for ground. The five LED wires were connected to 300Ω resistors on the breadboard, then to Arduino pins 8, 9, 10, 11, and 12. The ground wire was connected to the breadboard’s negative rail."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-houmed-around-me-the-rotating-globe/02.webp",
+     "w": 310,
+     "h": 313
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-houmed-around-me-the-rotating-globe/03.webp",
+     "w": 466,
+     "h": 470
     },
     {
      "t": "p",
@@ -796,12 +758,6 @@
     {
      "t": "p",
      "html": "Step 3:"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/05.webp",
-     "w": 800,
-     "h": 504
     },
     {
      "t": "p",
@@ -858,18 +814,18 @@
      "html": "1- At first, I had trouble controlling the rotation direction of the stepper motor it kept turning randomly in either direction. With the help of Hala and Abdal-Rahman, we changed the driver, and that solved the problem."
     },
     {
-     "t": "img",
-     "src": "/journals/ali-houmed-around-me-the-rotating-globe/06.webp",
-     "w": 766,
-     "h": 496
-    },
-    {
      "t": "p",
      "html": "2- I had designed a circular pillar in Fusion 360 to support the weight of the globe, and I planned to 3D print it. However, the simulation showed that printing would take about 36 hours. After discussing with Hala, we decided to use either PVC or cardboard instead. In the end, I used a circular cardboard pillar."
     },
     {
      "t": "p",
      "html": "3- The outer slave pulley was slightly smaller compared to the ball bearing size. To fix this, I used sandpaper to adjust the pulley and make it fit correctly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ali-houmed-around-me-the-rotating-globe/04.webp",
+     "w": 750,
+     "h": 756
     }
    ]
   },
@@ -887,30 +843,31 @@
     {
      "t": "p",
      "html": "2- I also wanted the globe to be able to rotate endlessly in both directions. Since I could not find a slip ring on the Egyptian market, I had imagined a custom wiring system to allow infinite rotation. However, it required too much time and too many jumper wires, so I could not implement it within the project deadline."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/18AhfKagY9rcQJn6XiCgIYYKSYV9_Y9-E/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 file</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360 file"
+     "html": "<a href=\"https://drive.google.com/file/d/15b3VlWvbuXpc1P83BdiN2XcWYmPdLHNa/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino File</a>"
     },
     {
      "t": "p",
-     "html": "Arduino File"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1xVncMjL7BqTzmr0YzcjCDEH-K6_qx95r?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fritzing Files</a>"
     },
     {
      "t": "p",
-     "html": "Fritzing Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1xVncMjL7BqTzmr0YzcjCDEH-K6_qx95r?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL Files</a>"
     },
     {
      "t": "p",
-     "html": "STL Files"
-    },
-    {
-     "t": "p",
-     "html": "DXF Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1LOyB1MG8Jxsxct21JJ82gTNisJ0nfAzi?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files</a>"
     }
    ]
   }

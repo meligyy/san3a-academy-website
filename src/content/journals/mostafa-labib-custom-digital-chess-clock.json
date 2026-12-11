@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-mostafa-labib",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25s-mostafa-labib/week-1"
   },
@@ -55,7 +51,7 @@
  "cover": {
   "src": "/journals/mostafa-labib-custom-digital-chess-clock/cover.jpg",
   "w": 1000,
-  "h": 657
+  "h": 1000
  },
  "videos": [
   {
@@ -74,7 +70,7 @@
    "yt": "i2pK4Ykv1jg"
   }
  ],
- "words": 5250,
+ "words": 5175,
  "thin": false,
  "excerpt": "Purpose: make chess clocks affordable and available in Egypt.",
  "parts": [
@@ -125,12 +121,6 @@
     {
      "t": "p",
      "html": "Designing the Arms\nNext, I designed the arms of the glasses in 3D. Once complete, I saved the model as a mesh (STL file), which was then prepared for 3D printing using Cura."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mostafa-labib-custom-digital-chess-clock/01.webp",
-     "w": 800,
-     "h": 573
     },
     {
      "t": "h",
@@ -194,11 +184,7 @@
     },
     {
      "t": "p",
-     "html": "First Step"
-    },
-    {
-     "t": "p",
-     "html": "I searched for projects similar to mine to use as a reference and found this suitable <a href=\"https://www.instructables.com/Arduino-Nano-Chess-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">project</a>."
+     "html": "I searched for projects similar to mine to use as a reference and found this suitable <a href=\"https://www.instructables.com/Arduino-Nano-Chess-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">project</a> ."
     },
     {
      "t": "p",
@@ -302,7 +288,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mostafa-labib-custom-digital-chess-clock/02.webp",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/01.webp",
      "w": 800,
      "h": 450
     },
@@ -343,12 +329,6 @@
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/mostafa-labib-custom-digital-chess-clock/03.webp",
-     "w": 539,
-     "h": 539
-    },
     {
      "t": "h",
      "text": "Arduino IDE"
@@ -579,11 +559,13 @@
     },
     {
      "t": "li",
-     "html": "One for White player"
+     "html": "One for White player",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "One for Black player"
+     "html": "One for Black player",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -591,55 +573,53 @@
     },
     {
      "t": "li",
-     "html": "Increment Button"
+     "html": "Increment Button",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Single click → Increment by 1Long click → Continuous increment"
+     "html": "Single click → Increment by 1",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Single click → Increment by 1"
+     "html": "Long click → Continuous increment",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Long click → Continuous increment"
+     "html": "Action Button",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action Button"
+     "html": "Single click → Pause/Resume timer (Manual Mode)",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Single click → Pause/Resume timer (Manual Mode)Double click → Change modeLong click → Reset/Start timer"
+     "html": "Double click → Change mode",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Single click → Pause/Resume timer (Manual Mode)"
+     "html": "Long click → Reset/Start timer",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Double click → Change mode"
+     "html": "Decrement Button",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Long click → Reset/Start timer"
+     "html": "Single click → Decrement by 1",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Decrement Button"
-    },
-    {
-     "t": "li",
-     "html": "Single click → Decrement by 1Long click → Continuous decrement"
-    },
-    {
-     "t": "li",
-     "html": "Single click → Decrement by 1"
-    },
-    {
-     "t": "li",
-     "html": "Long click → Continuous decrement"
+     "html": "Long click → Continuous decrement",
+     "lvl": 2
     },
     {
      "t": "li",
@@ -647,7 +627,8 @@
     },
     {
      "t": "li",
-     "html": "Receives commands to: set timer, increment, decrement, apply bonus, apply delay until bonus, pause, reset, etc."
+     "html": "Receives commands to: set timer, increment, decrement, apply bonus, apply delay until bonus, pause, reset, etc.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -756,16 +737,18 @@
     {
      "t": "p",
      "html": "The Arduino is powered through the VIN pin or the power jack using a rechargeable Lithium-ion battery. We can rely on the Arduino’s onboard voltage regulator since none of the connected components require higher voltage or current."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/02.webp",
+     "w": 555,
+     "h": 360
     }
    ]
   },
   {
    "key": "programming",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Timer Class Pseudocode"
-    },
     {
      "t": "p",
      "html": "CLASS Timer"
@@ -1004,10 +987,6 @@
     },
     {
      "t": "p",
-     "html": "CLASS ChessClock"
-    },
-    {
-     "t": "p",
      "html": "PRIVATE MEMBERS:"
     },
     {
@@ -1164,23 +1143,26 @@
     },
     {
      "t": "li",
-     "html": "Player Buttons:Attach Click event for White Player Button to WhitePlayerButtonClick.Attach Click event for Black Player Button to BlackPlayerButtonClick."
+     "html": "Player Buttons:"
     },
     {
      "t": "li",
-     "html": "Attach Click event for White Player Button to WhitePlayerButtonClick."
+     "html": "Attach Click event for White Player Button to WhitePlayerButtonClick.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Attach Click event for Black Player Button to BlackPlayerButtonClick."
+     "html": "Attach Click event for Black Player Button to BlackPlayerButtonClick.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Setting Buttons:Attach Click and Long Press events for Increment, Action, and Decrement buttons to their respective handler functions. END PROCEDURE"
+     "html": "Setting Buttons:"
     },
     {
      "t": "li",
-     "html": "Attach Click and Long Press events for Increment, Action, and Decrement buttons to their respective handler functions. END PROCEDURE"
+     "html": "Attach Click and Long Press events for Increment, Action, and Decrement buttons to their respective handler functions. END PROCEDURE",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1893,13 +1875,13 @@
     },
     {
      "t": "img",
-     "src": "/journals/mostafa-labib-custom-digital-chess-clock/04.webp",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/03.webp",
      "w": 800,
      "h": 800
     },
     {
      "t": "img",
-     "src": "/journals/mostafa-labib-custom-digital-chess-clock/05.webp",
+     "src": "/journals/mostafa-labib-custom-digital-chess-clock/04.webp",
      "w": 800,
      "h": 800
     },
@@ -2033,26 +2015,27 @@
     {
      "t": "p",
      "html": "if i have more time later, i will work on detecting movements on every single square to be more precise and turn the physical board into a digital board so you can watch live matches from away city or country."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1yvhzKi65WsGW2pNwxbeWR96gxWrwxNjB/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Chess clock V2.f3z</a>"
     },
     {
      "t": "p",
-     "html": "Chess clock V2.f3z"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1VeTMCdRGWMlBQwdBeRkzfKxkVv3nnAwT?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D parts files</a>"
     },
     {
      "t": "p",
-     "html": "3D parts files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1p6BqRTsmqN3OOanXQAtZ9sFLv7gsVNdh?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">2D parts files</a>"
     },
     {
      "t": "p",
-     "html": "2D parts files"
-    },
-    {
-     "t": "p",
-     "html": "code files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1l-pwKBLPoxum-GJ6bEe6Wehaq2f_YC5j?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">code files</a>"
     }
    ]
   }

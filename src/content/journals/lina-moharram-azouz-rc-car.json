@@ -16,10 +16,6 @@
    "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/final-project/final-project-showcase"
   },
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/home"
-  },
-  {
    "title": "Weeks – Journal",
    "url": "https://sites.google.com/san3atech.com/md24w-linamoharram/weeks-journal"
   },
@@ -63,10 +59,10 @@
  "cover": {
   "src": "/journals/lina-moharram-azouz-rc-car/cover.jpg",
   "w": 1000,
-  "h": 659
+  "h": 1402
  },
  "videos": [],
- "words": 2614,
+ "words": 2547,
  "thin": false,
  "excerpt": "Aalam Azouz is a hide and seek family game, based on Azouz -a smart device- along with a mobile application called Aalam Azouz.",
  "parts": [
@@ -109,12 +105,6 @@
     {
      "t": "p",
      "html": "Below is a video of the rough modelling I did on Rhino."
-    },
-    {
-     "t": "img",
-     "src": "/journals/lina-moharram-azouz-rc-car/01.webp",
-     "w": 313,
-     "h": 241
     },
     {
      "t": "p",
@@ -210,18 +200,6 @@
     },
     {
      "t": "p",
-     "html": "3mm plywood"
-    },
-    {
-     "t": "p",
-     "html": "LaserWorks interface"
-    },
-    {
-     "t": "p",
-     "html": "Malky Laser Cutter"
-    },
-    {
-     "t": "p",
      "html": "3D PRINTING:"
     },
     {
@@ -234,15 +212,11 @@
     },
     {
      "t": "p",
-     "html": "PLA plus filament"
-    },
-    {
-     "t": "p",
      "html": "Prusa MK2 and MK3 FDM 3D printing machines"
     },
     {
      "t": "img",
-     "src": "/journals/lina-moharram-azouz-rc-car/02.webp",
+     "src": "/journals/lina-moharram-azouz-rc-car/01.webp",
      "w": 800,
      "h": 1122
     },
@@ -260,30 +234,8 @@
      "html": "The electronic circuit I used is a smart one, controlled by Arduino UNO. Below is the breakdown of the components and their functions in the circuit."
     },
     {
-     "t": "img",
-     "src": "/journals/lina-moharram-azouz-rc-car/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
      "t": "p",
      "html": "Arduino UNO, the brain of the smart circuit"
-    },
-    {
-     "t": "p",
-     "html": "IR sesnor (input)"
-    },
-    {
-     "t": "p",
-     "html": "Ultrasonic sensor (input)"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer (action)"
-    },
-    {
-     "t": "p",
-     "html": "Rechargeable battery"
     },
     {
      "t": "p",
@@ -292,26 +244,6 @@
     {
      "t": "p",
      "html": "Motor driver to provide the DC motor with sufficient voltage"
-    },
-    {
-     "t": "p",
-     "html": "DC motor"
-    },
-    {
-     "t": "p",
-     "html": "Screwdriver"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Terminal"
-    },
-    {
-     "t": "p",
-     "html": "9V power supply"
     },
     {
      "t": "p",
@@ -595,9 +527,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/lina-moharram-azouz-rc-car/04.webp",
+     "src": "/journals/lina-moharram-azouz-rc-car/02.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     },
     {
      "t": "p",
@@ -670,35 +602,41 @@
     },
     {
      "t": "li",
-     "html": "Azouz in his RC car runs when caught by userAction: DC motorSensing: Passive Infrared sensorUser Input: gets closer to Azouz"
+     "html": "Azouz in his RC car runs when caught by user"
     },
     {
      "t": "li",
-     "html": "Action: DC motor"
+     "html": "Action: DC motor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensing: Passive Infrared sensor"
+     "html": "Sensing: Passive Infrared sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "User Input: gets closer to Azouz"
+     "html": "User Input: gets closer to Azouz",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "RC car obstacles avoidanceAction: DC motor changes directionSensing: Ultrasonic sensorUser Input: None"
+     "html": "RC car obstacles avoidance"
     },
     {
      "t": "li",
-     "html": "Action: DC motor changes direction"
+     "html": "Action: DC motor changes direction",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensing: Ultrasonic sensor"
+     "html": "Sensing: Ultrasonic sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "User Input: None"
+     "html": "User Input: None",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -706,19 +644,22 @@
     },
     {
      "t": "li",
-     "html": "RC car emits sounds when caughtAction: buzzerSensing: touch sensorUser Input: holds RC car"
+     "html": "RC car emits sounds when caught"
     },
     {
      "t": "li",
-     "html": "Action: buzzer"
+     "html": "Action: buzzer",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensing: touch sensor"
+     "html": "Sensing: touch sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "User Input: holds RC car"
+     "html": "User Input: holds RC car",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -726,19 +667,22 @@
     },
     {
      "t": "li",
-     "html": "RC car vibrates when heldAction: NFP motorSensing: Touch sensorUser Input: Holds Azouz RC car"
+     "html": "RC car vibrates when held"
     },
     {
      "t": "li",
-     "html": "Action: NFP motor"
+     "html": "Action: NFP motor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensing: Touch sensor"
+     "html": "Sensing: Touch sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "User Input: Holds Azouz RC car"
+     "html": "User Input: Holds Azouz RC car",
+     "lvl": 1
     }
    ]
   },
@@ -747,35 +691,35 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Azouz RC car [F3Z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1KjCXAmH5twyecfN7xFn67dbKZ9V9JZQn/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car [F3Z]</a>"
     },
     {
      "t": "p",
-     "html": "Azouz RC car | sides [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1mZ1uoqVK51HR31b0VoSWvXtqKRx8-LSp/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car | sides [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Azouz RC car | sides [GCODE]"
+     "html": "<a href=\"https://drive.google.com/file/d/1Q5pzPNNYugfL4UiN5hstm4U-_Gp8y7vL/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car | sides [GCODE]</a>"
     },
     {
      "t": "p",
-     "html": "Azouz RC car | base [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1Br_03eI5410gt2bx0jCEhrFF9Bw2S1iq/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car | base [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Azouz RC car | top [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1E7_nQPjyCay0tEg02kSgQxGknNMIktQw/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car | top [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Azouz RC car | Arduino code [INO]"
+     "html": "<a href=\"https://drive.google.com/file/d/1JYV30UU3rhI03ST4f2KxtGAFfi6Ybh9d/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Azouz RC car | Arduino code [INO]</a>"
     },
     {
      "t": "p",
-     "html": "Bracket [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1tFaz9XgiVoPlBmCqMgiBOP3cCKXfMG4f/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Bracket [GCODE]"
+     "html": "<a href=\"https://drive.google.com/file/d/1EmvU_fb4OCLXfXYkGiD9j92vChGPSjM6/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket [GCODE]</a>"
     }
    ]
   }

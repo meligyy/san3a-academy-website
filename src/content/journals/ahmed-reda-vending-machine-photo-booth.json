@@ -75,17 +75,13 @@
    "yt": "84mEdhGx5U0"
   }
  ],
- "words": 1232,
+ "words": 1202,
  "thin": false,
  "excerpt": "The project is \"Vending machine + Photo Booth\" that is used in the events. The guests can take a gift and picture during the registration. it will make the event more professional and fantastic.",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "p",
      "html": "The project is \"Vending machine + Photo Booth\" that is used in the events. The guests can take a gift and picture during the registration. it will make the event more professional and fantastic."
@@ -101,11 +97,12 @@
     {
      "t": "p",
      "html": "I will call this project \"Umut Kalir\"."
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "Software"
@@ -215,10 +212,6 @@
      "html": "I wrote the name of the vending machine \"Umut Kalir\" using the laser cad in the front side and another sentence \"Take Your Gift\" in the acrylic part, I made the speed = 300, and the power =18."
     },
     {
-     "t": "p",
-     "html": "Laser Cad"
-    },
-    {
      "t": "video",
      "yt": "58ptGBNZ8mA"
     },
@@ -227,9 +220,16 @@
      "yt": "JEUlVtcDSmo"
     },
     {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+     "t": "img",
+     "src": "/journals/ahmed-reda-vending-machine-photo-booth/01.webp",
+     "w": 800,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Software"
@@ -324,71 +324,16 @@
     },
     {
      "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "Ultrasonic Sensor"
-    },
-    {
-     "t": "p",
-     "html": "LCD screen"
-    },
-    {
-     "t": "p",
-     "html": "DC motor"
-    },
-    {
-     "t": "p",
-     "html": "Bluetooth module"
-    },
-    {
-     "t": "p",
-     "html": "H-bridge (motor driver)"
-    },
-    {
-     "t": "p",
-     "html": "RGB LED"
-    },
-    {
-     "t": "p",
-     "html": "Push button"
-    },
-    {
-     "t": "p",
-     "html": "Wires"
-    },
-    {
-     "t": "p",
-     "html": "USB cablr"
-    },
-    {
-     "t": "p",
      "html": "I used 2 adapter, One of them with 5V for all the components, and the other one with 9V for H-bridge (Motor Driver)."
-    },
-    {
-     "t": "p",
-     "html": "Adapter 12V"
-    },
-    {
-     "t": "p",
-     "html": "Adapter 9V"
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE"
     },
     {
      "t": "p",
@@ -489,11 +434,12 @@
     {
      "t": "li",
      "html": "When you click on button no.6, the eyes colored will disappear."
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "Firstly, I connected the LCD screen with Ultrasonic sensor to show msg in the screen when you near to the sensor"
@@ -501,6 +447,12 @@
     {
      "t": "p",
      "html": "Then, connected the 4 motors together with push button. When you click on the button. it will move one of 4 motors randomly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-reda-vending-machine-photo-booth/02.webp",
+     "w": 800,
+     "h": 626
     },
     {
      "t": "p",
@@ -527,9 +479,16 @@
      "yt": "84mEdhGx5U0"
     },
     {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+     "t": "img",
+     "src": "/journals/ahmed-reda-vending-machine-photo-booth/03.webp",
+     "w": 800,
+     "h": 790
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I didn't found springs, so Eng. Saeed told me to use tv wire \"سلك دش\" and make it a spring."
@@ -541,11 +500,12 @@
     {
      "t": "p",
      "html": "I helped my team mate Khodary to make the back side in her design."
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "As usual, I asked Eng. Menna a lot :D, and I want to thank her because she helped me alot in this journey and she really smart instructor and experienced in the electronics particularly."
@@ -553,11 +513,12 @@
     {
      "t": "p",
      "html": "She sent <a href=\"https://www.arduino.cc/reference/en/language/functions/random-numbers/random/\" rel=\"nofollow ugc noopener\" target=\"_blank\">an article</a> to help me make the randomise part because I tried a lot but there was a line that I missed it, It was using randomSeed that it was the first time I know it randomSeed(analogRead(0));"
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "li",
      "html": "I will add the photo booth part to be more attractive for guests as I said before."
@@ -565,26 +526,27 @@
     {
      "t": "li",
      "html": "I will add QR code for registration."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1he9ylgCttF9AFNU4DTsyCG5zwJfg7Z-S/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Vending Machine Code [.ino]</a>"
     },
     {
      "t": "p",
-     "html": "Vending Machine Code [.ino]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1JL4AbaikGwSCdjiE6PlzGaJwRAmS826a?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files [.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "DXF files [.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1xLcKGU_iyjmmsSBOUUiqRgMIOM43z9h7/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion Files[.f3z]</a>"
     },
     {
      "t": "p",
-     "html": "Fusion Files[.f3z]"
-    },
-    {
-     "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://a360.co/3SDA7oq\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"
     }
    ]
   }

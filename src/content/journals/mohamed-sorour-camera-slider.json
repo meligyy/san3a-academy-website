@@ -85,16 +85,16 @@
    "yt": "PDF41rJpgsM"
   }
  ],
- "words": 165,
+ "words": 561,
  "thin": false,
- "excerpt": "",
+ "excerpt": "my project is a camera slider that moves on a single axis (X) axis, consists of 4 main parts",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
     {
-     "t": "h",
-     "text": "my project is a camera slider that moves on a single axis (X) axis, consists of 4 main parts"
+     "t": "p",
+     "html": "my project is a camera slider that moves on a single axis (X) axis, consists of 4 main parts"
     },
     {
      "t": "li",
@@ -134,26 +134,68 @@
      "text": "the material I have been used"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/01.webp",
-     "w": 300,
-     "h": 293
+     "t": "h",
+     "text": "1- plywood"
     },
     {
      "t": "h",
-     "text": "1 at first I use fusion 360 software and exported our model as DXF files and Stl files for a 3d printer"
+     "text": "2- pla plastick filamaent"
+    },
+    {
+     "t": "h",
+     "text": "3- Aluminum extrude 2060"
+    },
+    {
+     "t": "h",
+     "text": "4- Arduino UNO"
+    },
+    {
+     "t": "h",
+     "text": "5-limit switch"
+    },
+    {
+     "t": "h",
+     "text": "6- joystick module"
+    },
+    {
+     "t": "h",
+     "text": "7- stepper motor NEMA17"
+    },
+    {
+     "t": "h",
+     "text": "8- A4988 stepper motor driver"
+    },
+    {
+     "t": "h",
+     "text": "9- power adaptor 12v2a"
+    },
+    {
+     "t": "h",
+     "text": "10- pushbuttons"
+    },
+    {
+     "t": "h",
+     "text": "11- LCD16x2"
+    },
+    {
+     "t": "h",
+     "text": "12- USBC breakout board"
+    },
+    {
+     "t": "p",
+     "html": "1 at first I use fusion 360 software and exported our model as DXF files and Stl files for a 3d printer"
     },
     {
      "t": "h",
      "text": "2 then I used RDworks to control co2 laser machine parameters"
     },
     {
-     "t": "h",
-     "text": "3 after this I turned our co2 laser machine on and I feed it by material (plywood), RD file"
+     "t": "p",
+     "html": "3 after this I turned our co2 laser machine on and I feed it by material (plywood), RD file"
     },
     {
-     "t": "h",
-     "text": "4 now we move to a 3D printer by using CURA software to slice a 3d (STL file) model"
+     "t": "p",
+     "html": "4 now we move to a 3D printer by using CURA software to slice a 3d (STL file) model"
     },
     {
      "t": "h",
@@ -193,13 +235,17 @@
     },
     {
      "t": "h",
+     "text": "3- adjust focal lenth"
+    },
+    {
+     "t": "h",
      "text": "my files has been cut by co2 laser"
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/02.webp",
+     "src": "/journals/mohamed-sorour-camera-slider/01.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     },
     {
      "t": "h",
@@ -208,12 +254,11 @@
     {
      "t": "video",
      "yt": "TOCDo6_r0aI"
-    }
-   ]
-  },
-  {
-   "key": "electronics",
-   "blocks": [
+    },
+    {
+     "t": "h",
+     "text": "Project Electronics , Power Management"
+    },
     {
      "t": "h",
      "text": "My major pice in this project is (Arduino UNO)"
@@ -223,10 +268,87 @@
      "text": "the brain of the project"
     },
     {
+     "t": "h",
+     "text": "A4988 stepper motor driver"
+    },
+    {
+     "t": "p",
+     "html": "takes the order from Arduino and sends it to the stepper motor to move based on Arduino orders because the power of Arduino is not enough to power a motor"
+    },
+    {
+     "t": "h",
+     "text": "joystick module"
+    },
+    {
+     "t": "h",
+     "text": "the movement controller user tactile input"
+    },
+    {
      "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/03.webp",
-     "w": 800,
-     "h": 800
+     "src": "/journals/mohamed-sorour-camera-slider/02.webp",
+     "w": 450,
+     "h": 376
+    },
+    {
+     "t": "h",
+     "text": "stepper motor NEMA 17"
+    },
+    {
+     "t": "h",
+     "text": "the muscle which moves our carriage"
+    },
+    {
+     "t": "p",
+     "html": "I decided to make this project works on 12v DC because its communally used for different projects and we can get it easily from a battery source or wall plug adaptor,"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "my code works on minimum features which consist of two functions"
+    },
+    {
+     "t": "h",
+     "text": "1* start position"
+    },
+    {
+     "t": "h",
+     "text": "2*move function"
+    },
+    {
+     "t": "h",
+     "text": "after define my pins"
+    },
+    {
+     "t": "h",
+     "text": "1* start position"
+    },
+    {
+     "t": "p",
+     "html": "after powering up the camera slider (start function runs one time) for moving the stepper right in the direction of the home position limit switch"
+    },
+    {
+     "t": "h",
+     "text": "2*move function"
+    },
+    {
+     "t": "p",
+     "html": "if a user used a joystick and moves it to right Arduino will read this change based on his code and if the joystick moves left it will"
+    },
+    {
+     "t": "h",
+     "text": "Important note"
+    },
+    {
+     "t": "p",
+     "html": "the value of 712, 312 comes from reading the analog signal comes from the Joystick module (any joystick sends variable signals from (0: 1023) so when the joystick leaver rests in the middle the value of output equals half of 1023 with a range of tolerance sure, it will be about 520"
+    },
+    {
+     "t": "p",
+     "html": "so when we move the lever to the right based on how much we moved the leaver we receive output from the joystick within range (550: 0), at the left side range will be (550:1023) of courese we have a tolerance range I will not mention it because am not sure 100% how much it."
     }
    ]
   },
@@ -248,11 +370,20 @@
    ]
   },
   {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "during assembling my circuit I was facing wiring issues so I decided to make a BCB board"
+    }
+   ]
+  },
+  {
    "key": "challenges",
    "blocks": [
     {
-     "t": "h",
-     "text": "1*when I was programming my code I faced a problem with my code when I needed to command Arduino to set a soft limit to my motor movement on the left side to avoid crashing the end"
+     "t": "p",
+     "html": "1*when I was programming my code I faced a problem with my code when I needed to command Arduino to set a soft limit to my motor movement on the left side to avoid crashing the end"
     },
     {
      "t": "p",
@@ -267,14 +398,8 @@
      "html": "and this command will give us the total number of steps"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/04.webp",
-     "w": 800,
-     "h": 348
-    },
-    {
-     "t": "h",
-     "text": "2*when I was adding a USB type C port to my Arduino I faced a problem connecting"
+     "t": "p",
+     "html": "2*when I was adding a USB type C port to my Arduino I faced a problem connecting"
     },
     {
      "t": "h",
@@ -287,6 +412,12 @@
     {
      "t": "video",
      "yt": "sOnSNd0hL2Q"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-sorour-camera-slider/03.webp",
+     "w": 800,
+     "h": 608
     }
    ]
   },
@@ -294,8 +425,8 @@
    "key": "future",
    "blocks": [
     {
-     "t": "h",
-     "text": "If I had more time, I would like to add a second axis for my camera slider to swivel a camera mount"
+     "t": "p",
+     "html": "If I had more time, I would like to add a second axis for my camera slider to swivel a camera mount"
     },
     {
      "t": "video",
@@ -308,35 +439,35 @@
    "blocks": [
     {
      "t": "p",
-     "html": "My breakout board [jpg]"
+     "html": "<a href=\"https://drive.google.com/file/d/15Us2Ul9zoyZjmef_61W1oSr3-Z-ZxxIl/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">My breakout board [jpg]</a>"
     },
     {
      "t": "p",
-     "html": "Control box (f3z)"
+     "html": "<a href=\"https://drive.google.com/file/d/11ywq6j-icJ_KtheUzIXObEocUnCzZEuA/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Control box (f3z)</a>"
     },
     {
      "t": "p",
-     "html": "motor case (f3z)"
+     "html": "<a href=\"https://drive.google.com/file/d/1Kl5gLQPuwlkan2h1MZDhcojyqsa32uqN/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">motor case (f3z)</a>"
     },
     {
      "t": "p",
-     "html": "my wiring"
+     "html": "<a href=\"https://wokwi.com/projects/347241593119441490\" rel=\"nofollow ugc noopener\" target=\"_blank\">my wiring</a>"
     },
     {
      "t": "p",
-     "html": "Control box [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/16f7jqs94g8LsAHPg1eDwyzY5wMfPXezU/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Control box [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Motor case [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/16ijDH5ZxvNgaDwkEX_VhuBr0bS6bRL__/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Motor case [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "My code [ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1hHSxOYk4TljAUb9jj0BIPEHqGSgIQvdd/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">My code [ino]</a>"
     },
     {
      "t": "p",
-     "html": "All"
+     "html": "<a href=\"https://drive.google.com/file/d/1KDsqYwyDdp7zgp_ppfpregYbhLP1o3Ax/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">All</a>"
     }
    ]
   }

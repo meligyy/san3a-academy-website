@@ -7,22 +7,39 @@ const REPO = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..',
 const require = createRequire(path.join(REPO, 'package.json'));
 const sharp = require('sharp');
 const SP = path.resolve(process.env.JOURNALS_WORK || path.join(REPO, '.journals-work'));
-let n = 0;
+const HERE = path.dirname(new URL(import.meta.url).pathname);
+const EXCLUDE = JSON.parse(fs.readFileSync(`${HERE}/exclude.json`, 'utf8'));
+// the same test as convert.mjs: a real photo, not a logo, icon or flat graphic
+async function photoScore(file) {
+  try {
+    const st = await sharp(file).stats();
+    const { data } = await sharp(file).resize(64, 64, { fit: 'fill' }).greyscale().raw().toBuffer({ resolveWithObject: true });
+    const hist = new Map();
+    for (const v of data) hist.set(v >> 3, (hist.get(v >> 3) || 0) + 1);
+    const top = Math.max(...hist.values()) / data.length;
+    const m = await sharp(file).metadata();
+    const ratio = m.width / m.height;
+    if (m.width < 400 || ratio > 2.6 || ratio < 0.35) return 0;
+    return st.entropy - 10 * top;
+  } catch { return 0; }
+}
+let n = 0, skipped = 0;
 for (const f of fs.readdirSync(`${SP}/showcase`)) {
   const slug = f.replace(/\.jpg$/, '');
   const cf = `${REPO}/src/content/journals/${slug}.json`;
   if (!fs.existsSync(cf)) continue;
+  if ((EXCLUDE[slug] || {}).cover === 'build' || (await photoScore(`${SP}/showcase/${f}`)) < 4.5) { skipped++; continue; }
   const j = JSON.parse(fs.readFileSync(cf, 'utf8'));
   let buf;
   try { buf = await sharp(`${SP}/showcase/${f}`).rotate().resize({ width: 1000, withoutEnlargement: true }).jpeg({ quality: 72, progressive: true, mozjpeg: true }).toBuffer(); } catch { continue; }
   const m = await sharp(buf).metadata();
-  if (m.width < 400) continue; // too small to be a cover
   fs.mkdirSync(`${REPO}/public/journals/${slug}`, { recursive: true });
   fs.writeFileSync(`${REPO}/public/journals/${slug}/cover.jpg`, buf);
   j.cover = { src: `/journals/${slug}/cover.jpg`, w: m.width, h: m.height };
   fs.writeFileSync(cf, JSON.stringify(j, null, 1) + '\n');
   n++;
 }
+console.log('showcase covers kept out (not a photo of the build):', skipped);
 console.log('covers replaced', n);
 // contact sheet of all covers (for a visual check)
 const files = fs.readdirSync(`${REPO}/src/content/journals`).map((f) => JSON.parse(fs.readFileSync(`${REPO}/src/content/journals/${f}`, 'utf8'))).filter((j) => j.cover);

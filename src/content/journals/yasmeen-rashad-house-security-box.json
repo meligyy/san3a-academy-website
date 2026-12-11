@@ -58,7 +58,7 @@
   "h": 656
  },
  "videos": [],
- "words": 4023,
+ "words": 3994,
  "thin": false,
  "excerpt": "",
  "parts": [
@@ -99,22 +99,8 @@
      "html": "Fusion 360: to design the 3D model of the box in the shape of a house, including the internal compartments for electronic parts."
     },
     {
-     "t": "img",
-     "src": "/journals/yasmeen-rashad-house-security-box/01.webp",
-     "w": 480,
-     "h": 480
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360"
-    },
-    {
      "t": "p",
      "html": "LaserWork: to prepare the DXF files for cutting with the laser cutting machine"
-    },
-    {
-     "t": "p",
-     "html": "LaserWork"
     },
     {
      "t": "p",
@@ -122,15 +108,7 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
      "html": "Design the Enclosure with Fusion 360"
-    },
-    {
-     "t": "h",
-     "text": "1- Creating the Base - Sides - Door's Front"
     },
     {
      "t": "p",
@@ -182,7 +160,7 @@
     },
     {
      "t": "p",
-     "html": "2- Using my browser, I searched on the <a href=\"https://grabcad.com/library?page=1&amp;time=all_time&amp;sort=recent&amp;softwares=fusion-360,step-slash-iges&amp;query=push%20button\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCAD</a>website, I signed up on the website with my email and started searching for the Components."
+     "html": "2- Using my browser, I searched on the <a href=\"https://grabcad.com/library?page=1&amp;time=all_time&amp;sort=recent&amp;softwares=fusion-360,step-slash-iges&amp;query=push%20button\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCAD</a> website, I signed up on the website with my email and started searching for the Components."
     },
     {
      "t": "p",
@@ -245,10 +223,6 @@
      "html": "17- Once all the components were placed and adjusted, I saved my project."
     },
     {
-     "t": "h",
-     "text": "3- Electric Components Sketches & Assembly"
-    },
-    {
      "t": "p",
      "html": "1- I began with the LCD by importing it into my design and projecting its outline to mark the hole positions."
     },
@@ -287,10 +261,6 @@
     {
      "t": "p",
      "html": "10- Finally, I positioned the solenoid to complete the electronic assembly layout."
-    },
-    {
-     "t": "h",
-     "text": "4- Draw - Assemble All Sides"
     },
     {
      "t": "p",
@@ -441,12 +411,6 @@
      "html": "2- Then saving each one as a mesh file by: right-clicking on the component and choosing Save as Mesh."
     },
     {
-     "t": "img",
-     "src": "/journals/yasmeen-rashad-house-security-box/02.webp",
-     "w": 800,
-     "h": 485
-    },
-    {
      "t": "p",
      "html": "3- In Cura, I dragged the mesh files into the workspace"
     },
@@ -500,34 +464,8 @@
      "html": "Tools:"
     },
     {
-     "t": "img",
-     "src": "/journals/yasmeen-rashad-house-security-box/03.webp",
-     "w": 800,
-     "h": 536
-    },
-    {
-     "t": "p",
-     "html": "Screwdriver"
-    },
-    {
-     "t": "p",
-     "html": "Multimeter Tester"
-    },
-    {
-     "t": "p",
-     "html": "Screws &amp; Nuts"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
      "t": "p",
      "html": "Male-Male &amp; Male-Femal Jumper Wires"
-    },
-    {
-     "t": "p",
-     "html": "Crocodile Wires"
     },
     {
      "t": "p",
@@ -808,10 +746,6 @@
     },
     {
      "t": "p",
-     "html": "6. Tones (audible feedback)"
-    },
-    {
-     "t": "p",
      "html": "1- successTone()"
     },
     {
@@ -849,10 +783,6 @@
     {
      "t": "p",
      "html": "5- delay() to play simple melodies."
-    },
-    {
-     "t": "p",
-     "html": "7. 1- loadPasswordFromEEPROM()"
     },
     {
      "t": "p",
@@ -896,10 +826,6 @@
     },
     {
      "t": "p",
-     "html": "10. void setup()"
-    },
-    {
-     "t": "p",
      "html": "Sets pin modes for all used pins."
     },
     {
@@ -917,10 +843,6 @@
     {
      "t": "p",
      "html": "Clears input buffer and loads password from EEPROM."
-    },
-    {
-     "t": "p",
-     "html": "11. void loop()"
     },
     {
      "t": "p",
@@ -1025,10 +947,6 @@
     {
      "t": "p",
      "html": "7- If starPressed times out (more than 1.5 s), it is cleared."
-    },
-    {
-     "t": "p",
-     "html": "16. Normal password entry"
     },
     {
      "t": "p",
@@ -1295,7 +1213,7 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/yasmeen-rashad-house-security-box/04.webp",
+     "src": "/journals/yasmeen-rashad-house-security-box/01.webp",
      "w": 800,
      "h": 490
     },
@@ -1375,102 +1293,103 @@
     {
      "t": "p",
      "html": "These changes would not only improve the usability of the system but also give it a more professional and user-friendly design."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1-kJyPwohivzRmsTFVmo7HTrw5vnsRRXT/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hand STL</a>"
     },
     {
      "t": "p",
-     "html": "Hand STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1WQ9RKYZGcl9haHgZ5mOwGckFdfJywvwM/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Curve STL - 2 Parts</a>"
     },
     {
      "t": "p",
-     "html": "Curve STL - 2 Parts"
+     "html": "<a href=\"https://drive.google.com/file/d/1KxV6XUC6Rol86n9oPVneiCImOm4UXZxa/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Code"
+     "html": "<a href=\"https://drive.google.com/file/d/10BfR9cw5ylP3iHsGNPrm2ovEvvitRL6o/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fence 1 DXF</a>"
     },
     {
      "t": "p",
-     "html": "Fence 1 DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1BybPxeg5LVGQttj--2xaBn5vOumVqOpS/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fence 2 DXF</a>"
     },
     {
      "t": "p",
-     "html": "Fence 2 DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1zKZ0MoiWh1a9cd7G2YNU_SVlbD5FtTc4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fence 3 DXF</a>"
     },
     {
      "t": "p",
-     "html": "Fence 3 DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1a5ZiCbBuMIejWrcx10p9WK09okEMPg43/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Small Left Upper P DXF</a>"
     },
     {
      "t": "p",
-     "html": "Small Left Upper P DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1oaPbLtMV17IQKBCrgvexhtBaO31iJ0yg/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Small Right Upper P DXF</a>"
     },
     {
      "t": "p",
-     "html": "Small Right Upper P DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1V0tJLhiCSg4au2QqrQsZAt_OBGaczq81/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Small Right P DXF</a>"
     },
     {
      "t": "p",
-     "html": "Small Right P DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1NdZgyTnO6O8cuTyNXS8gOm-NUIT7QLu0/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Bracket STL</a>"
     },
     {
      "t": "p",
-     "html": "Box Bracket STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1djVNUTC9pDCayIVd_uB74ObFH9QX_p5a/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Brackets STL</a>"
     },
     {
      "t": "p",
-     "html": "Brackets STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1QEtck0ed65De3qRvDv2jmydomvzlUoaK/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Door DXF</a>"
     },
     {
      "t": "p",
-     "html": "Door DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1dc2awAw8sovW9XGxwJuOMQHYTBvLh1N3/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left Side DXF</a>"
     },
     {
      "t": "p",
-     "html": "Left Side DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1QmCT9QSm50Ymu8vc8KtGFMKRRqZW2px_/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Lower Small P DXF</a>"
     },
     {
      "t": "p",
-     "html": "Lower Small P DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1PIjBUDqus8VZY8dS1y8l_ks6P2vSQh2z/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Small Left P DXF</a>"
     },
     {
      "t": "p",
-     "html": "Small Left P DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1DCs0-MneeOnPJX2yomVOtMO9bqyDBWxn/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Upper Left DXF</a>"
     },
     {
      "t": "p",
-     "html": "Upper Left DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1pygGhcw2sSHt5PfdVmBeHgBA3_yCR2Ky/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Upper Right DXF</a>"
     },
     {
      "t": "p",
-     "html": "Upper Right DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1XsSC0JQOlXLGF0tc7mvzHz8wIn9BUPAr/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Door's Back DXF</a>"
     },
     {
      "t": "p",
-     "html": "Door's Back DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1gpQPnGCt1gIs0usrfEx_t2sWnt6121Tw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Key Cover DXF</a>"
     },
     {
      "t": "p",
-     "html": "Key Cover DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1k5t8EpMBXpNu0ZMsC3Qrg39P8k_0bGwo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Door DXF</a>"
     },
     {
      "t": "p",
-     "html": "Door DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1-jKWlhrGThsRW5oq-o2YS0b-K4V_HNUp/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right Side DXF</a>"
     },
     {
      "t": "p",
-     "html": "Right Side DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1Iw5tvjC0zdsx0ADqlaT-leHfEmz7Mrl2/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back Side DXF</a>"
     },
     {
      "t": "p",
-     "html": "Back Side DXF"
-    },
-    {
-     "t": "p",
-     "html": "Front Side DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1djVNUTC9pDCayIVd_uB74ObFH9QX_p5a/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front Side DXF</a>"
     }
    ]
   }

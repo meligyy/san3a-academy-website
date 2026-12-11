@@ -78,7 +78,7 @@
    "yt": "A3EryrWkpQQ"
   }
  ],
- "words": 3159,
+ "words": 3113,
  "thin": false,
  "excerpt": "The idea of my project started about two years ago when I came across a YouTube video by the amazing Tomas Burns, where he showcased his little robot friend Alexatron. I was blown away by how alive…",
  "parts": [
@@ -91,19 +91,11 @@
     },
     {
      "t": "p",
-     "html": "Thomas Burns"
-    },
-    {
-     "t": "p",
      "html": "When I joined the Maker Diploma, I immediately thought back to Alexatron. I couldn’t build the full robot, but I decided to focus on the animatronic eye. The challenge was figuring out how to implement it — I didn’t just want to build eyes and stop there, I wanted to integrate them into something meaningful."
     },
     {
      "t": "p",
      "html": "That’s when I stumbled upon another inspiring creator, Esser50k, and his amazing Halloween project. His idea of using just one animatronic eye on a pumpkin sparked a new direction for me. Instead of making a pair of eyes for a humanoid robot, I decided to use a single animatronic eye as the centerpiece of a game. That was the turning point, and from there my project “Follow the Eye” was born."
-    },
-    {
-     "t": "p",
-     "html": "Esser50K"
     },
     {
      "t": "p",
@@ -117,12 +109,6 @@
     {
      "t": "p",
      "html": "The design process of my project began with shaping the game concept itself. The initial idea was to place the animatronic eye at the center, surrounded by eight LEDs representing eight different directions that the eye could look at. Between the eye and the LEDs, I wanted to add an LED matrix to give the whole project a retro arcade game feeling."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-mahmoud-follow-the-eye/01.webp",
-     "w": 800,
-     "h": 450
     },
     {
      "t": "p",
@@ -162,43 +148,7 @@
     },
     {
      "t": "p",
-     "html": "Fusion 360"
-    },
-    {
-     "t": "p",
      "html": "This process was repeated for all eight parts of the eye assembly"
-    },
-    {
-     "t": "p",
-     "html": "Y Axis arm"
-    },
-    {
-     "t": "p",
-     "html": "Servo Horn"
-    },
-    {
-     "t": "p",
-     "html": "X Axis arm"
-    },
-    {
-     "t": "p",
-     "html": "Eyelid arm"
-    },
-    {
-     "t": "p",
-     "html": "Bottom eyelid"
-    },
-    {
-     "t": "p",
-     "html": "Eyelid frame"
-    },
-    {
-     "t": "p",
-     "html": "Top eyelid"
-    },
-    {
-     "t": "p",
-     "html": "Servos holder"
     },
     {
      "t": "p",
@@ -270,22 +220,6 @@
     },
     {
      "t": "p",
-     "html": "DXF for Laser extension"
-    },
-    {
-     "t": "p",
-     "html": "3mm Plywood"
-    },
-    {
-     "t": "p",
-     "html": "Malky ML64"
-    },
-    {
-     "t": "p",
-     "html": "LaserCad software"
-    },
-    {
-     "t": "p",
      "html": "When the parts came out, I performed a quick fit test—and everything matched perfectly. With the structure ready, I moved on to coloring. The raw wooden look wasn’t convincing enough, so I applied a black and gold theme I had settled on earlier in Fusion. The first layer of paint didn’t meet my expectations, so I added a second coat, which looked amazing. To highlight the details, I used a metallic gold marker on the exposed edges and the tongues of the T-slots. This gave the enclosure a polished, arcade-inspired aesthetic."
     },
     {
@@ -294,19 +228,13 @@
     },
     {
      "t": "p",
-     "html": "PLA Filament"
-    },
-    {
-     "t": "p",
-     "html": "Creality Ender 3 pro"
-    },
-    {
-     "t": "p",
-     "html": "Cura Software"
-    },
-    {
-     "t": "p",
      "html": "Once the first batch was printed, I noticed the servo slots and ball socket joints were too tight. With the help of my peer Mustafa, I used a file and sandpaper for post-processing until the pieces fit smoothly. The assembly worked perfectly after this adjustment."
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/01.webp",
+     "w": 800,
+     "h": 1067
     },
     {
      "t": "p",
@@ -398,16 +326,6 @@
     {
      "t": "li",
      "html": "The lighting and display components provide real-time game feedback and create an arcade-themed experience."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-mahmoud-follow-the-eye/03.webp",
-     "w": 501,
-     "h": 508
-    },
-    {
-     "t": "p",
-     "html": "Circuit diagram/Steps"
     },
     {
      "t": "p",
@@ -548,14 +466,20 @@
      "html": "To integrate the modules of the project, I began with the mechanical part by assembling the eye mechanism and mounting it securely onto an L-shaped plywood piece fixed to the base of the enclosure."
     },
     {
-     "t": "p",
-     "html": "Once the structure was stable, I connected the servos to the PCA9685 servo driver and uploaded a simple test code. This allowed me to verify that each servo responded correctly, and the results were positive — the eye mechanism moved smoothly and precisely."
+     "t": "img",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/03.webp",
+     "w": 800,
+     "h": 1067
     },
     {
      "t": "img",
      "src": "/journals/yousef-mahmoud-follow-the-eye/04.webp",
      "w": 800,
-     "h": 600
+     "h": 1067
+    },
+    {
+     "t": "p",
+     "html": "Once the structure was stable, I connected the servos to the PCA9685 servo driver and uploaded a simple test code. This allowed me to verify that each servo responded correctly, and the results were positive — the eye mechanism moved smoothly and precisely."
     },
     {
      "t": "video",
@@ -568,12 +492,6 @@
     {
      "t": "video",
      "yt": "bJUB1Xdlb7o"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-mahmoud-follow-the-eye/05.webp",
-     "w": 800,
-     "h": 1067
     },
     {
      "t": "p",
@@ -623,7 +541,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/yousef-mahmoud-follow-the-eye/06.webp",
+     "src": "/journals/yousef-mahmoud-follow-the-eye/05.webp",
      "w": 800,
      "h": 1067
     },
@@ -655,30 +573,27 @@
     {
      "t": "video",
      "yt": "A3EryrWkpQQ"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1bCvDpq-jyPGbThN0A-gKj0YojrxcTac5/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino code</a>"
     },
     {
      "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://app.cirkitdesigner.com/project/52479314-4d97-4b7e-ab7b-df7daf83f14b\" rel=\"nofollow ugc noopener\" target=\"_blank\">Cirkit Designer-Circuit Diagram</a>"
     },
     {
      "t": "p",
-     "html": "Arduino code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1fE-VlabXGh2CKadw_hEgHw-XU8sl8ARx?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dxf files</a>"
     },
     {
      "t": "p",
-     "html": "Cirkit Designer-Circuit Diagram"
-    },
-    {
-     "t": "p",
-     "html": "Dxf files"
-    },
-    {
-     "t": "p",
-     "html": "Stl files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1rke_Fedad4h-vRSohZR1A3EnowPCRV7F?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Stl files</a>"
     }
    ]
   }

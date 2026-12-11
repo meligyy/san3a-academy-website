@@ -67,7 +67,7 @@
  "cover": {
   "src": "/journals/mohamed-ali-airplane-wing-simulation/cover.jpg",
   "w": 1000,
-  "h": 1338
+  "h": 1339
  },
  "videos": [
   {
@@ -86,7 +86,7 @@
    "yt": "sV8HCwSh0i0"
   }
  ],
- "words": 704,
+ "words": 669,
  "thin": false,
  "excerpt": "I will create a simulation of an airplane wing, how it works, how the air controls it, and how the wing moves up and down.",
  "parts": [
@@ -104,37 +104,14 @@
     {
      "t": "p",
      "html": "link : <a href=\"https://www.youtube.com/watch?v=ufeky6EIXQ4\" rel=\"nofollow ugc noopener\" target=\"_blank\">How Does A Plane Wing Work?</a>"
-    }
-   ]
-  },
-  {
-   "key": "construction",
-   "blocks": [
+    },
+    {
+     "t": "h",
+     "text": "Project Construction \"CAD\""
+    },
     {
      "t": "p",
      "html": "Fusion 360"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/01.webp",
-     "w": 800,
-     "h": 1015
-    },
-    {
-     "t": "p",
-     "html": "Upper part"
-    },
-    {
-     "t": "p",
-     "html": "Top inside details"
-    },
-    {
-     "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Base inside details"
     },
     {
      "t": "p",
@@ -146,14 +123,6 @@
     },
     {
      "t": "p",
-     "html": "Aluminum bar fixing piece"
-    },
-    {
-     "t": "p",
-     "html": "Limit switch mounting piece"
-    },
-    {
-     "t": "p",
      "html": "A hole was made to pass the excess lead screw."
     },
     {
@@ -161,16 +130,9 @@
      "html": "Holes are made in the base and top to attach the wing."
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/02.webp",
-     "w": 772,
-     "h": 1148
-    }
-   ]
-  },
-  {
-   "key": "construction",
-   "blocks": [
+     "t": "h",
+     "text": "Project Construction\"Fabrication\""
+    },
     {
      "t": "p",
      "html": "( 3D printing )"
@@ -178,12 +140,6 @@
     {
      "t": "p",
      "html": "[1] I used Cura to determine the appropriate parameters for printing."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/03.webp",
-     "w": 800,
-     "h": 629
     },
     {
      "t": "p",
@@ -246,16 +202,6 @@
      "html": "The magic begins after that."
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/04.webp",
-     "w": 800,
-     "h": 629
-    },
-    {
-     "t": "p",
-     "html": "How I used it?"
-    },
-    {
      "t": "p",
      "html": "1) Make sure that the file you're printing is yours. 2) Put your plywood sheet."
     },
@@ -295,12 +241,6 @@
     {
      "t": "li",
      "html": "signal pin --&gt; Arduino pin 2"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/05.webp",
-     "w": 800,
-     "h": 507
     },
     {
      "t": "p",
@@ -377,12 +317,18 @@
      "html": "i connected the turbo fans and test it."
     },
     {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/01.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
      "t": "p",
      "html": "Then I connected the all electrical circuit."
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/06.webp",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/02.webp",
      "w": 800,
      "h": 1071
     },
@@ -401,16 +347,6 @@
     {
      "t": "p",
      "html": "i used flaxible coupling to protect the turbo fan wire"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/07.webp",
-     "w": 800,
-     "h": 1071
-    },
-    {
-     "t": "p",
-     "html": "final result"
     },
     {
      "t": "video",
@@ -455,12 +391,6 @@
      "html": "challenge"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/08.webp",
-     "w": 800,
-     "h": 1161
-    },
-    {
      "t": "p",
      "html": "It was a challenge for me to install the aluminum extrusion."
     },
@@ -488,51 +418,6 @@
     {
      "t": "p",
      "html": "I'll add a limit switch at the bottom, with code that makes the fans go back to the middle when that switches is touched."
-    }
-   ]
-  },
-  {
-   "key": "files",
-   "blocks": [
-    {
-     "t": "p",
-     "html": "F3d"
-    },
-    {
-     "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Upper part"
-    },
-    {
-     "t": "p",
-     "html": "Brakets"
-    },
-    {
-     "t": "p",
-     "html": "Plates"
-    },
-    {
-     "t": "p",
-     "html": "STL"
-    },
-    {
-     "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Upper part"
-    },
-    {
-     "t": "p",
-     "html": "Brakets"
-    },
-    {
-     "t": "p",
-     "html": "Plates"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-john-ashraf",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25s-john-ashraf/week-1"
   },
@@ -62,7 +58,7 @@
    "yt": "zuO79Y35Lms"
   }
  ],
- "words": 3287,
+ "words": 3217,
  "thin": false,
  "excerpt": "At first, my idea was to make a 1 vs 1 game where two players could compete. But since I did not have enough parts, I changed it into a 1 player pinball-style game.",
  "parts": [
@@ -99,30 +95,8 @@
      "html": "The process included sketching the rack-and-pinion layout, modeling the gear to fit the stepper motor speed, generating and adjusting the rack, and creating the bearing holder inspired by Silkplast tape rolls. After printing and testing, the mechanism was refined and then combined with the electronics: the solenoid to shoot the ball, IR sensors to detect goals and losses, and an LCD to show the score and game status."
     },
     {
-     "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/01.webp",
-     "w": 369,
-     "h": 94
-    },
-    {
-     "t": "p",
-     "html": "Autodesk Fusion"
-    },
-    {
      "t": "p",
      "html": "We had a quota of plywood sheets 3mm which I designed the chassis and components of in Autodesk fusion. We also had PLA filament which the complex objects were made of."
-    },
-    {
-     "t": "p",
-     "html": "Orange PLA Filament"
-    },
-    {
-     "t": "p",
-     "html": "Plywood sheets"
-    },
-    {
-     "t": "p",
-     "html": "M3 screw &amp; nut"
     },
     {
      "t": "p",
@@ -199,10 +173,6 @@
     {
      "t": "p",
      "html": "To keep the rack in place, I designed and printed bearing holders. These holders guide the rack and stop it from slipping or lifting during play, making the movement stable and reliable."
-    },
-    {
-     "t": "p",
-     "html": "Gear and Rack Design"
     },
     {
      "t": "p",
@@ -286,7 +256,7 @@
     },
     {
      "t": "p",
-     "html": ".f3d files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/18lxu0P5OrFJLQ1WnMdOdc40mRpfs7cHQ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">.f3d files</a>"
     },
     {
      "t": "p",
@@ -438,10 +408,6 @@
     },
     {
      "t": "p",
-     "html": "old vs new"
-    },
-    {
-     "t": "p",
      "html": "<a href=\"http://deepnest.io\" rel=\"nofollow ugc noopener\" target=\"_blank\">Deepnest.io</a> was used to order .dxf files to use least amount of wood"
     },
     {
@@ -454,13 +420,13 @@
     },
     {
      "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/02.webp",
+     "src": "/journals/john-ashraf-arcade-game/01.webp",
      "w": 800,
      "h": 360
     },
     {
      "t": "p",
-     "html": "All of the project files organized in one link"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1YvnFim2szchzVUDUDJERiaFHHA_qMD42?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All of the project files organized in one link</a>"
     }
    ]
   },
@@ -472,78 +438,8 @@
      "html": "Software used:\nArduino IDE to test components\nFritzing to make diagrams"
     },
     {
-     "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "JF-0826B"
-    },
-    {
-     "t": "p",
-     "html": "IR-Module"
-    },
-    {
-     "t": "p",
-     "html": "Relay-Module"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer 5v"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "HW-504"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "12v DC adapter"
-    },
-    {
-     "t": "p",
-     "html": "Female Power Connector"
-    },
-    {
-     "t": "p",
-     "html": "LCD Screen (I2C 16x2)"
-    },
-    {
-     "t": "p",
-     "html": "LED"
-    },
-    {
-     "t": "p",
-     "html": "1N-4007 Diode"
-    },
-    {
-     "t": "p",
-     "html": "L7805CV (Step Down)"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF Power Switch"
-    },
-    {
      "t": "p",
      "html": "M/M F/M Wires"
-    },
-    {
-     "t": "p",
-     "html": "Push Button"
-    },
-    {
-     "t": "p",
-     "html": "28BYJ-48 + ULN2003 Driver"
     },
     {
      "t": "p",
@@ -848,6 +744,18 @@
      "html": "following these steps we finish puting in the stepper and screwing it into the base\nAfter that grab the front plate and insert these components into it\nand we almost done\nnow we need to put these 2 parts together and that's it"
     },
     {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/02.webp",
+     "w": 800,
+     "h": 360
+    },
+    {
+     "t": "img",
+     "src": "/journals/john-ashraf-arcade-game/03.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
      "t": "p",
      "html": "Now put the rack we made before into this new part\nand for testing try to move it around and see if it feels smooth"
     },
@@ -858,12 +766,6 @@
     {
      "t": "p",
      "html": "Its a simple box with t-slots at the top and finger tabs at the bottom\nthe important part is the tunnel that returns the ball\nits held to the top using t-slots and it goes in at an angle"
-    },
-    {
-     "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/04.webp",
-     "w": 800,
-     "h": 360
     },
     {
      "t": "p",
@@ -882,18 +784,8 @@
      "html": "double check everything before closing the box as debugging is really difficulty in this tight space"
     },
     {
-     "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/05.webp",
-     "w": 800,
-     "h": 360
-    },
-    {
      "t": "p",
-     "html": "aaaaand its done"
-    },
-    {
-     "t": "p",
-     "html": "All of the project files organized in one link"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1YvnFim2szchzVUDUDJERiaFHHA_qMD42?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All of the project files organized in one link</a>"
     }
    ]
   },
@@ -932,24 +824,6 @@
     {
      "t": "p",
      "html": "In the end, we settled on a rack-and-pinion system because it was simple, reliable, and easier to fabricate with the parts available."
-    },
-    {
-     "t": "img",
-     "src": "/journals/john-ashraf-arcade-game/06.webp",
-     "w": 403,
-     "h": 415
-    },
-    {
-     "t": "p",
-     "html": "Rack and pinion"
-    },
-    {
-     "t": "p",
-     "html": "Screw-and-nut system"
-    },
-    {
-     "t": "p",
-     "html": "Scotch yoke mechanism"
     },
     {
      "t": "p",
@@ -1007,14 +881,15 @@
     {
      "t": "p",
      "html": "To be honest and also put it in the nicest way possible, I would probably start fresh and do a proper project instead of this version. A lot of last-minute changes made the idea feel a bit weak compared to what I wanted. If I could go back, I’d stick with my original plan of making it a 1v1 game, which I think would have been much more fun and engaging."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
-     "html": "All of the project files organized in one link"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1YvnFim2szchzVUDUDJERiaFHHA_qMD42?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All of the project files organized in one link</a>"
     }
    ]
   }

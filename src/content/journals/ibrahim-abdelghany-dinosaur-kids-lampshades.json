@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-ibrahimabdelghany",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-ibrahimabdelghany/home"
-  },
-  {
    "title": "Week # – Journal",
    "url": "https://sites.google.com/san3atech.com/md23w-ibrahimabdelghany/week-journal"
   },
@@ -59,10 +55,10 @@
  "cover": {
   "src": "/journals/ibrahim-abdelghany-dinosaur-kids-lampshades/cover.jpg",
   "w": 1000,
-  "h": 751
+  "h": 741
  },
  "videos": [],
- "words": 992,
+ "words": 947,
  "thin": false,
  "excerpt": "The main idea is to have lampshades for kids to light automatically when the light in the room is off and the lampshades shaped like two dinosaurs breathe the fire from their mouths reciprocally.",
  "parts": [
@@ -86,7 +82,7 @@
      "t": "img",
      "src": "/journals/ibrahim-abdelghany-dinosaur-kids-lampshades/01.webp",
      "w": 800,
-     "h": 1065
+     "h": 1066
     },
     {
      "t": "p",
@@ -110,23 +106,7 @@
     },
     {
      "t": "p",
-     "html": "5- extrude the design"
-    },
-    {
-     "t": "p",
-     "html": "6- duplicate the side"
-    },
-    {
-     "t": "p",
      "html": "7- drawing the mouth side"
-    },
-    {
-     "t": "p",
-     "html": "8- extrude the design"
-    },
-    {
-     "t": "p",
-     "html": "9- duplicate the side"
     },
     {
      "t": "p",
@@ -162,31 +142,11 @@
     },
     {
      "t": "p",
-     "html": "17-All parts assemble"
-    },
-    {
-     "t": "p",
      "html": "18- Exporting all parts as DXF files"
     },
     {
      "t": "p",
      "html": "Tools"
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "Grabcad website"
-    },
-    {
-     "t": "p",
-     "html": "Cutter"
-    },
-    {
-     "t": "p",
-     "html": "Cardboard"
     },
     {
      "t": "p",
@@ -199,28 +159,12 @@
     {
      "t": "p",
      "html": "After that I set the origin point of cutting &amp; tracked the design space frame, then I started the cutting process which took about 5 min to finish the design."
-    },
-    {
-     "t": "p",
-     "html": "Tools"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ibrahim-abdelghany-dinosaur-kids-lampshades/02.webp",
-     "w": 500,
-     "h": 500
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/ibrahim-abdelghany-dinosaur-kids-lampshades/03.webp",
-     "w": 800,
-     "h": 471
-    },
     {
      "t": "p",
      "html": "as shown in this circuit, I am controlling two lamps in manual mode with on/off switch controls and in automatic mode with an LDR sensor."
@@ -232,38 +176,6 @@
     {
      "t": "p",
      "html": "When the Two lamps light reciprocally with fade."
-    },
-    {
-     "t": "p",
-     "html": "H Bridge - l298-module"
-    },
-    {
-     "t": "p",
-     "html": "9v Adaptor"
-    },
-    {
-     "t": "p",
-     "html": "LDR sensor"
-    },
-    {
-     "t": "p",
-     "html": "Crocodile Clips"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "12v lamps"
-    },
-    {
-     "t": "p",
-     "html": "on/OFF Switch"
-    },
-    {
-     "t": "p",
-     "html": "jumper wires"
     },
     {
      "t": "p",
@@ -347,13 +259,7 @@
     },
     {
      "t": "p",
-     "html": "there is a big mistake to depend on the accuracy of grapcad component's dimensions so take the real dimensions by yourself, I downloaded two components from grapcad the <a href=\"https://grabcad.com/library/l298-module-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">H bridge</a>and the <a href=\"https://grabcad.com/library/arduino-uno-r3-13\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino UNO</a> , and both of them are not accurate."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ibrahim-abdelghany-dinosaur-kids-lampshades/04.webp",
-     "w": 800,
-     "h": 707
+     "html": "there is a big mistake to depend on the accuracy of grapcad component's dimensions so take the real dimensions by yourself, I downloaded two components from grapcad the <a href=\"https://grabcad.com/library/l298-module-1\" rel=\"nofollow ugc noopener\" target=\"_blank\">H bridge</a> and the <a href=\"https://grabcad.com/library/arduino-uno-r3-13\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino UNO</a> , and both of them are not accurate."
     }
    ]
   },
@@ -375,26 +281,27 @@
     {
      "t": "p",
      "html": "also, I will add 4 wheels to the body to give it the ability to move easily"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1Av8PHQaKIg_sT6vKsPMH9e0sbTXQFDf9/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circiut design</a>"
     },
     {
      "t": "p",
-     "html": "Circiut design"
+     "html": "<a href=\"https://drive.google.com/file/d/1MH_mapfmvoxCELkapL1RulCF0ewNx6Tq/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code</a>"
     },
     {
      "t": "p",
-     "html": "Code"
+     "html": "<a href=\"https://drive.google.com/file/d/1jJik5Zh9B5lal5dwUnh9yeqaBB_Dq5FD/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion design</a>"
     },
     {
      "t": "p",
-     "html": "Fusion design"
-    },
-    {
-     "t": "p",
-     "html": "DFX FILES"
+     "html": "<a href=\"https://drive.google.com/drive/folders/10pEHd84G8XERhKyC0dTMIcl5HNo5FJks?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DFX FILES</a>"
     }
    ]
   }

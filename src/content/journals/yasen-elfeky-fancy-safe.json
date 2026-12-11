@@ -58,7 +58,7 @@
   "h": 537
  },
  "videos": [],
- "words": 1122,
+ "words": 1235,
  "thin": false,
  "excerpt": "the final project is a safe !! but with some fancy features and cool effects.",
  "parts": [
@@ -99,28 +99,6 @@
      "html": "firstly let me introduce to you the softwares I've used in the design process"
     },
     {
-     "t": "img",
-     "src": "/journals/yasen-elfeky-fancy-safe/01.webp",
-     "w": 256,
-     "h": 209
-    },
-    {
-     "t": "p",
-     "html": "inkscape"
-    },
-    {
-     "t": "p",
-     "html": "Grabcad"
-    },
-    {
-     "t": "p",
-     "html": "fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "illustrator"
-    },
-    {
      "t": "h",
      "text": "the design process"
     },
@@ -133,8 +111,8 @@
      "html": "then started cad design based on sketch dimensions shown above (version 1) using fusion 360 software"
     },
     {
-     "t": "h",
-     "text": "in this version 1, there were some problems with the design some of them were the efficiency it was too large and weight more than my quota can cover and probably would be fragile if printed in this shape so I redesigned it but with the same concept (hexagonal box ) and added some features to it"
+     "t": "p",
+     "html": "in this version 1, there were some problems with the design some of them were the efficiency it was too large and weight more than my quota can cover and probably would be fragile if printed in this shape so I redesigned it but with the same concept (hexagonal box ) and added some features to it"
     },
     {
      "t": "p",
@@ -202,31 +180,11 @@
     },
     {
      "t": "p",
-     "html": "prusa mk3 printer"
-    },
-    {
-     "t": "p",
-     "html": "cura slicer"
-    },
-    {
-     "t": "p",
-     "html": "laser cutting machine"
-    },
-    {
-     "t": "p",
-     "html": "soldering station"
-    },
-    {
-     "t": "p",
      "html": "fabricating phase"
     },
     {
      "t": "p",
      "html": "first I cut a prototype to test the functionality of my mechanism and design.....and as I hoped it worked properly"
-    },
-    {
-     "t": "p",
-     "html": "testing phase"
     },
     {
      "t": "p",
@@ -246,7 +204,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/yasen-elfeky-fancy-safe/02.webp",
+     "src": "/journals/yasen-elfeky-fancy-safe/01.webp",
      "w": 800,
      "h": 786
     }
@@ -266,12 +224,6 @@
     {
      "t": "li",
      "html": "2 LDR modules"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yasen-elfeky-fancy-safe/03.webp",
-     "w": 800,
-     "h": 419
     },
     {
      "t": "p",
@@ -311,7 +263,7 @@
     },
     {
      "t": "p",
-     "html": "used <a href=\"https://www.tinkercad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tinkercad</a>to tinker my circuit and spot if there any issues in it"
+     "html": "used <a href=\"https://www.tinkercad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">tinkercad</a> to tinker my circuit and spot if there any issues in it"
     },
     {
      "t": "p",
@@ -323,7 +275,13 @@
     },
     {
      "t": "p",
-     "html": "I used 9v or higher to power my project, adding <a href=\"https://www.alldatasheet.com/view.jsp?Searchword=Lm7805%20datasheet&amp;gclid=CjwKCAjwvsqZBhAlEiwAqAHElRPARm1fP9l-lkFM9O-pXpDLii4hpxXLWAO6lowPenhoOWtsNX9fvBoCiGgQAvD_BwE\" rel=\"nofollow ugc noopener\" target=\"_blank\">lm7805</a>voltage regulator to limit the voltage\nall connections were parallel"
+     "html": "I used 9v or higher to power my project, adding <a href=\"https://www.alldatasheet.com/view.jsp?Searchword=Lm7805%20datasheet&amp;gclid=CjwKCAjwvsqZBhAlEiwAqAHElRPARm1fP9l-lkFM9O-pXpDLii4hpxXLWAO6lowPenhoOWtsNX9fvBoCiGgQAvD_BwE\" rel=\"nofollow ugc noopener\" target=\"_blank\">lm7805</a> voltage regulator to limit the voltage\nall connections were parallel"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yasen-elfeky-fancy-safe/02.webp",
+     "w": 800,
+     "h": 1067
     }
    ]
   },
@@ -365,6 +323,46 @@
     {
      "t": "p",
      "html": "if the frequency of the signal lower than 1000 then (print it on serial monitor and go to another if in it to see if the signal in the range of the passkey right or no if right open the safe and unlock rotation lock also light up the led, if not close the safe, turn off the lights and lock the rotation"
+    },
+    {
+     "t": "h",
+     "text": "Project Integration & Testing (fun time)"
+    },
+    {
+     "t": "p",
+     "html": "then inserted the pins that lock the lid"
+    },
+    {
+     "t": "p",
+     "html": "fixing the wood to the sides in the threaded inserts"
+    },
+    {
+     "t": "p",
+     "html": "testing the colors that I want and patterns"
+    },
+    {
+     "t": "p",
+     "html": "first good fitting that showed me how genius I am hahaha"
+    },
+    {
+     "t": "p",
+     "html": "adding the threaded inserts to upper ring"
+    },
+    {
+     "t": "p",
+     "html": "working with the best in this workspace.....say hi to Mohanad in the background"
+    },
+    {
+     "t": "p",
+     "html": "programming/testing electronics before mounting into the body"
+    },
+    {
+     "t": "p",
+     "html": "threaded inserts insertion"
+    },
+    {
+     "t": "p",
+     "html": "testing lid functionality"
     }
    ]
   },
@@ -444,26 +442,27 @@
     {
      "t": "p",
      "html": "I would add more patterns to the neopixel to be more pleasant to the eyes"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1fhOpJfc7EItFx6sp9ChxulhsaAsEh3Oj/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project CAD</a>"
     },
     {
      "t": "p",
-     "html": "final project CAD"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1J0sO01EPQ2Wa4WxWE8FDB0XSqEkET0Hx?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project code</a>"
     },
     {
      "t": "p",
-     "html": "final project code"
+     "html": "<a href=\"https://gmail1414891.autodesk360.com/g/shares/SH35dfcQT936092f0e431c5df3e0fc06af89\" rel=\"nofollow ugc noopener\" target=\"_blank\">CAD online fusion link</a>"
     },
     {
      "t": "p",
-     "html": "CAD online fusion link"
-    },
-    {
-     "t": "p",
-     "html": "STLs &amp; DXFs"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1pJmcOc6Lwpi0R0wNKIb2dDHaGWIIn6PC?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STLs &amp; DXFs</a>"
     }
    ]
   }

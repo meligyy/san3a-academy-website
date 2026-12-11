@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-mariomaged",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md23s-mariomaged/week-1"
   },
@@ -58,7 +54,7 @@
   "h": 619
  },
  "videos": [],
- "words": 1978,
+ "words": 1763,
  "thin": false,
  "excerpt": "The purpose of the Mechano Smart Floor Cleaning Robot using Arduino project is to create an autonomous and efficient cleaning robot that can navigate through a floor space, detect and avoid…",
  "parts": [
@@ -67,15 +63,11 @@
    "blocks": [
     {
      "t": "p",
-     "html": "meccano robot cleaner cardboard"
+     "html": "<a href=\"http://www.youtube.com/watch?v=8q8kU-6-4DM&amp;t=911s\" rel=\"nofollow ugc noopener\" target=\"_blank\">Example -1- Link</a>"
     },
     {
      "t": "p",
-     "html": "Example -1- Link"
-    },
-    {
-     "t": "p",
-     "html": "Example -2-Link"
+     "html": "<a href=\"http://www.instructables.com/Build-Your-Own-Vacuum-Robot/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Example -2-Link</a>"
     },
     {
      "t": "p",
@@ -143,18 +135,12 @@
      "html": "I used an open-source designed I found in the Prusa community"
     },
     {
-     "t": "img",
-     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/01.webp",
-     "w": 524,
-     "h": 315
+     "t": "p",
+     "html": "<a href=\"https://a360.co/3PwIXUT\" rel=\"nofollow ugc noopener\" target=\"_blank\">project designe</a>"
     },
     {
      "t": "p",
-     "html": "project designe"
-    },
-    {
-     "t": "p",
-     "html": "dc motor holder"
+     "html": "<a href=\"https://www.printables.com/en/model/551136-tt-motor-mount\" rel=\"nofollow ugc noopener\" target=\"_blank\">dc motor holder</a>"
     },
     {
      "t": "p",
@@ -274,25 +260,17 @@
     },
     {
      "t": "p",
-     "html": "STL FILES"
+     "html": "<a href=\"https://drive.google.com/file/d/1fWq3k9bPhlCWSSxpfEmKN85AUMnMdcbO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL FILES</a>"
     },
     {
      "t": "p",
-     "html": "ai FILES"
-    },
-    {
-     "t": "p",
-     "html": "RD WORKS"
+     "html": "<a href=\"https://drive.google.com/file/d/1P2LHhLJkAzOIAbH-Y5ZjNpaZ-Kb_yQ18/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">ai FILES</a>"
     },
     {
      "t": "img",
-     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/02.webp",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/01.webp",
      "w": 800,
-     "h": 370
-    },
-    {
-     "t": "p",
-     "html": "CURA"
+     "h": 1066
     }
    ]
   },
@@ -305,31 +283,35 @@
     },
     {
      "t": "li",
-     "html": "Ultrasonic Sensor: This sensor measures distance by sending out sound waves and listening for echoes. It's connected as follows:Trigger Pin (Trig): Connected to Arduino Pin 7Echo Pin: Connected to Arduino Pin 8"
+     "html": "Ultrasonic Sensor: This sensor measures distance by sending out sound waves and listening for echoes. It's connected as follows:"
     },
     {
      "t": "li",
-     "html": "Trigger Pin (Trig): Connected to Arduino Pin 7"
+     "html": "Trigger Pin (Trig): Connected to Arduino Pin 7",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Echo Pin: Connected to Arduino Pin 8"
+     "html": "Echo Pin: Connected to Arduino Pin 8",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Infrared Sensor: This sensor detects the presence of objects by emitting and detecting infrared light. Its connection is:Signal Pin: Connected to Arduino Pin 2"
+     "html": "Infrared Sensor: This sensor detects the presence of objects by emitting and detecting infrared light. Its connection is:"
     },
     {
      "t": "li",
-     "html": "Signal Pin: Connected to Arduino Pin 2"
+     "html": "Signal Pin: Connected to Arduino Pin 2",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Bluetooth Module: This module enables wireless communication for remote control:Connected to the Arduino for serial communication (RX and TX pins). Make sure to cross-connect RX and TX between the Arduino and the module."
+     "html": "Bluetooth Module: This module enables wireless communication for remote control:"
     },
     {
      "t": "li",
-     "html": "Connected to the Arduino for serial communication (RX and TX pins). Make sure to cross-connect RX and TX between the Arduino and the module."
+     "html": "Connected to the Arduino for serial communication (RX and TX pins). Make sure to cross-connect RX and TX between the Arduino and the module.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -337,109 +319,128 @@
     },
     {
      "t": "li",
-     "html": "DC Motors: These motors control the robot's movement. The connections typically involve an H-bridge motor driver to control the motor direction and speed. Here are example connections for one motor (you'll need two for a robot with differential drive):Motor Power: Connected to a 12V power source (battery)Motor Ground: Connected to the ground of the batteryMotor Control (PWM): Connected to an H-bridge motor driver (e.g., L298N)H-Bridge Inputs (IN1 and IN2): Connected to Arduino Pins 10 and 11 (for motor control)"
+     "html": "DC Motors: These motors control the robot's movement. The connections typically involve an H-bridge motor driver to control the motor direction and speed. Here are example connections for one motor (you'll need two for a robot with differential drive):"
     },
     {
      "t": "li",
-     "html": "Motor Power: Connected to a 12V power source (battery)"
+     "html": "Motor Power: Connected to a 12V power source (battery)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Motor Ground: Connected to the ground of the battery"
+     "html": "Motor Ground: Connected to the ground of the battery",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Motor Control (PWM): Connected to an H-bridge motor driver (e.g., L298N)"
+     "html": "Motor Control (PWM): Connected to an H-bridge motor driver (e.g., L298N)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "H-Bridge Inputs (IN1 and IN2): Connected to Arduino Pins 10 and 11 (for motor control)"
+     "html": "H-Bridge Inputs (IN1 and IN2): Connected to Arduino Pins 10 and 11 (for motor control)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino: The Arduino receives data from the sensors, processes it, and controls the robot's movement. Additionally, it communicates with the Bluetooth module. Here are the key connections:Power: Connected to a 5V power source (e.g., from the Arduino)Ground: Connected to the ground of the batteryArduino Pin 7: Connects to the Ultrasonic Sensor's Trigger Pin (Trig)Arduino Pin 8: Connects to the Ultrasonic Sensor's Echo PinArduino Pin 2: Connects to the Infrared Sensor's Signal PinArduino Pins 10 and 11: Connect to the H-Bridge Inputs (IN1 and IN2) for motor controlSerial Pins (RX and TX): Connected to the Bluetooth module for wireless communication"
+     "html": "Arduino: The Arduino receives data from the sensors, processes it, and controls the robot's movement. Additionally, it communicates with the Bluetooth module. Here are the key connections:"
     },
     {
      "t": "li",
-     "html": "Power: Connected to a 5V power source (e.g., from the Arduino)"
+     "html": "Power: Connected to a 5V power source (e.g., from the Arduino)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Ground: Connected to the ground of the battery"
+     "html": "Ground: Connected to the ground of the battery",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Pin 7: Connects to the Ultrasonic Sensor's Trigger Pin (Trig)"
+     "html": "Arduino Pin 7: Connects to the Ultrasonic Sensor's Trigger Pin (Trig)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Pin 8: Connects to the Ultrasonic Sensor's Echo Pin"
+     "html": "Arduino Pin 8: Connects to the Ultrasonic Sensor's Echo Pin",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Pin 2: Connects to the Infrared Sensor's Signal Pin"
+     "html": "Arduino Pin 2: Connects to the Infrared Sensor's Signal Pin",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Pins 10 and 11: Connect to the H-Bridge Inputs (IN1 and IN2) for motor control"
+     "html": "Arduino Pins 10 and 11: Connect to the H-Bridge Inputs (IN1 and IN2) for motor control",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Serial Pins (RX and TX): Connected to the Bluetooth module for wireless communication"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/03.webp",
-     "w": 800,
-     "h": 518
+     "html": "Serial Pins (RX and TX): Connected to the Bluetooth module for wireless communication",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Software:Arduino ide"
+     "html": "Software:"
     },
     {
      "t": "li",
-     "html": "Arduino ide"
+     "html": "Arduino ide",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Tools:3D modeling software: Fusion 360Electronics design software: tinkerCad"
+     "html": "Tools:"
     },
     {
      "t": "li",
-     "html": "3D modeling software: Fusion 360"
+     "html": "3D modeling software: Fusion 360",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Electronics design software: tinkerCad"
+     "html": "Electronics design software: tinkerCad",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Components:Microcontrollers: ArduinoSensors: Ultrasonic sensors, infrared sensorsMotors: DC motorsPower supplies: Lithium-ion batteries, power adapters for charging the batteryCommunication modules: Bluetooth modules"
+     "html": "Components:"
     },
     {
      "t": "li",
-     "html": "Microcontrollers: Arduino"
+     "html": "Microcontrollers: Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensors: Ultrasonic sensors, infrared sensors"
+     "html": "Sensors: Ultrasonic sensors, infrared sensors",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Motors: DC motors"
+     "html": "Motors: DC motors",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Power supplies: Lithium-ion batteries, power adapters for charging the battery"
+     "html": "Power supplies: Lithium-ion batteries, power adapters for charging the battery",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Communication modules: Bluetooth modules"
+     "html": "Communication modules: Bluetooth modules",
+     "lvl": 1
     },
     {
      "t": "p",
      "html": "I first started searching for used sensors and motors and found that 12 volts is the best choice to power the circuit, and I used the 5 volt output from the Arduino to power the sensors and the Bluetooth module"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/02.webp",
+     "w": 249,
+     "h": 161
     }
    ]
   },
@@ -599,17 +600,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/04.webp",
+     "src": "/journals/mario-maged-mechano-floor-cleaning-robot/03.webp",
      "w": 800,
-     "h": 1097
-    },
-    {
-     "t": "p",
-     "html": "the first fabrication"
-    },
-    {
-     "t": "p",
-     "html": "after implementation"
+     "h": 1096
     }
    ]
   },
@@ -619,30 +612,31 @@
     {
      "t": "p",
      "html": "Adding a water tank to add the option of cleaning with water and adding a movable drawer part to remove the dust resulting from the cleaning process"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://a360.co/3PwIXUT\" rel=\"nofollow ugc noopener\" target=\"_blank\">project designe</a>"
     },
     {
      "t": "p",
-     "html": "project designe"
+     "html": "<a href=\"https://www.printables.com/en/model/551136-tt-motor-mount\" rel=\"nofollow ugc noopener\" target=\"_blank\">dc motor holder</a>"
     },
     {
      "t": "p",
-     "html": "dc motor holder"
+     "html": "<a href=\"https://drive.google.com/file/d/15byLz-LdCXkPf_WpcIC4oXcpKYYiHGSs/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CODE</a>"
     },
     {
      "t": "p",
-     "html": "CODE"
+     "html": "<a href=\"https://drive.google.com/file/d/1fWq3k9bPhlCWSSxpfEmKN85AUMnMdcbO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL FILES</a>"
     },
     {
      "t": "p",
-     "html": "STL FILES"
-    },
-    {
-     "t": "p",
-     "html": "ai FILES"
+     "html": "<a href=\"https://drive.google.com/file/d/1P2LHhLJkAzOIAbH-Y5ZjNpaZ-Kb_yQ18/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">ai FILES</a>"
     }
    ]
   }

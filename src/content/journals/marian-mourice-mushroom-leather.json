@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-marianmourice",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/home"
-  },
-  {
    "title": "Copy of Week 1- Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/copy-of-week-1-journal"
   },
@@ -52,23 +48,15 @@
    "url": "https://sites.google.com/san3atech.com/md25w-marianmourice/final-project-showcase"
   }
  ],
- "cover": {
-  "src": "/journals/marian-mourice-mushroom-leather/cover.jpg",
-  "w": 503,
-  "h": 330
- },
+ "cover": null,
  "videos": [],
- "words": 1805,
+ "words": 1322,
  "thin": false,
  "excerpt": "The purpose of my project is to address the problem of animal cruelty, specifically the killing of animals for their skins. My solution involves using mushrooms to create a sustainable, plant-based…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "leather from mashrooms"
-    },
     {
      "t": "p",
      "html": "The purpose of my project is to address the problem of animal cruelty, specifically the killing of animals for their skins. My solution involves using mushrooms to create a sustainable, plant-based leather alternative, which does not involve the use of animals. The mushroom leather is not only eco-friendly, but it is also biodegradable and can be grown at home, making it both accessible and environmentally responsible."
@@ -432,23 +420,23 @@
     },
     {
      "t": "li",
-     "html": "const int: This keyword signifies that these integer variables are constants, meaning their values won't change during program execution.Each line assigns a specific digital or analog pin number to a descriptive variable name. This makes the code more readable and maintainable.For instance, pumpPin = 2 means the pump is connected to digital pin 2 of the Arduino.A0 and A1 are analog pins."
+     "html": "const int: This keyword signifies that these integer variables are constants, meaning their values won't change during program execution.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "const int: This keyword signifies that these integer variables are constants, meaning their values won't change during program execution."
+     "html": "Each line assigns a specific digital or analog pin number to a descriptive variable name. This makes the code more readable and maintainable.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Each line assigns a specific digital or analog pin number to a descriptive variable name. This makes the code more readable and maintainable."
+     "html": "For instance, pumpPin = 2 means the pump is connected to digital pin 2 of the Arduino.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "For instance, pumpPin = 2 means the pump is connected to digital pin 2 of the Arduino."
-    },
-    {
-     "t": "li",
-     "html": "A0 and A1 are analog pins."
+     "html": "A0 and A1 are analog pins.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -472,27 +460,28 @@
     },
     {
      "t": "li",
-     "html": "These constants define the trigger points for the control logic.humidityThreshold is the minimum percentage of humidity before the pump activates.temperatureHighThreshold is the maximum temperature in degrees Celsius before the fan turns on.temperatureLowThreshold is the minimum temperature in degrees Celsius before the LED turns on.These values are adjustable to fine-tune the system's response."
+     "html": "These constants define the trigger points for the control logic.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "These constants define the trigger points for the control logic."
+     "html": "humidityThreshold is the minimum percentage of humidity before the pump activates.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "humidityThreshold is the minimum percentage of humidity before the pump activates."
+     "html": "temperatureHighThreshold is the maximum temperature in degrees Celsius before the fan turns on.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "temperatureHighThreshold is the maximum temperature in degrees Celsius before the fan turns on."
+     "html": "temperatureLowThreshold is the minimum temperature in degrees Celsius before the LED turns on.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "temperatureLowThreshold is the minimum temperature in degrees Celsius before the LED turns on."
-    },
-    {
-     "t": "li",
-     "html": "These values are adjustable to fine-tune the system's response."
+     "html": "These values are adjustable to fine-tune the system's response.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -540,27 +529,28 @@
     },
     {
      "t": "li",
-     "html": "void setup(): This function runs once when the Arduino starts or resets.Serial.begin(9600): Initializes serial communication at 9600 baud for debugging. This allows the Arduino to send data to a computer via USB.pinMode(..., OUTPUT): Sets the pump, fan, and LED pins as outputs. This means the Arduino will send signals to these pins to control the connected devices.pinMode(..., INPUT): Sets the humidity and temperature sensor pins as inputs. The Arduino will read analog values from these pins.pinMode(switchPin, INPUT_PULLUP): Sets the switch pin as an input with an internal pull-up resistor. This simplifies the wiring by eliminating the need for an external resistor. When the switch is open, the pin will read HIGH. When closed, it will read LOW."
+     "html": "void setup(): This function runs once when the Arduino starts or resets.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "void setup(): This function runs once when the Arduino starts or resets."
+     "html": "Serial.begin(9600): Initializes serial communication at 9600 baud for debugging. This allows the Arduino to send data to a computer via USB.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Serial.begin(9600): Initializes serial communication at 9600 baud for debugging. This allows the Arduino to send data to a computer via USB."
+     "html": "pinMode(..., OUTPUT): Sets the pump, fan, and LED pins as outputs. This means the Arduino will send signals to these pins to control the connected devices.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "pinMode(..., OUTPUT): Sets the pump, fan, and LED pins as outputs. This means the Arduino will send signals to these pins to control the connected devices."
+     "html": "pinMode(..., INPUT): Sets the humidity and temperature sensor pins as inputs. The Arduino will read analog values from these pins.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "pinMode(..., INPUT): Sets the humidity and temperature sensor pins as inputs. The Arduino will read analog values from these pins."
-    },
-    {
-     "t": "li",
-     "html": "pinMode(switchPin, INPUT_PULLUP): Sets the switch pin as an input with an internal pull-up resistor. This simplifies the wiring by eliminating the need for an external resistor. When the switch is open, the pin will read HIGH. When closed, it will read LOW."
+     "html": "pinMode(switchPin, INPUT_PULLUP): Sets the switch pin as an input with an internal pull-up resistor. This simplifies the wiring by eliminating the need for an external resistor. When the switch is open, the pin will read HIGH. When closed, it will read LOW.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -608,27 +598,28 @@
     },
     {
      "t": "li",
-     "html": "void loop(): This function runs repeatedly after the setup() function.int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW.if (switchState == HIGH): This condition checks if the switch is closed. If it is, the code within the if block executes.else: If the switch is open, the code within the else block executes, turning off all devices.delay(1000): Pauses the program for 1 second (1000 milliseconds) before the next loop iteration. This prevents the Arduino from constantly checking the sensors and switch, reducing unnecessary processing."
+     "html": "void loop(): This function runs repeatedly after the setup() function.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "void loop(): This function runs repeatedly after the setup() function."
+     "html": "int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW."
+     "html": "if (switchState == HIGH): This condition checks if the switch is closed. If it is, the code within the if block executes.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "if (switchState == HIGH): This condition checks if the switch is closed. If it is, the code within the if block executes."
+     "html": "else: If the switch is open, the code within the else block executes, turning off all devices.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "else: If the switch is open, the code within the else block executes, turning off all devices."
-    },
-    {
-     "t": "li",
-     "html": "delay(1000): Pauses the program for 1 second (1000 milliseconds) before the next loop iteration. This prevents the Arduino from constantly checking the sensors and switch, reducing unnecessary processing."
+     "html": "delay(1000): Pauses the program for 1 second (1000 milliseconds) before the next loop iteration. This prevents the Arduino from constantly checking the sensors and switch, reducing unnecessary processing.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -656,19 +647,18 @@
     },
     {
      "t": "li",
-     "html": "analogRead(humidityPin) and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.map(humidityValue, 0, 1023, 0, 100): Converts the analog humidity reading to a percentage (0-100).map(temperatureValue, 0, 1023, -50, 100): Converts the analog temperature reading to degrees Celsius. Important: The -50 and 100 values should be adjusted based on the sensor's specifications."
+     "html": "analogRead(humidityPin) and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "analogRead(humidityPin) and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023."
+     "html": "map(humidityValue, 0, 1023, 0, 100): Converts the analog humidity reading to a percentage (0-100).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "map(humidityValue, 0, 1023, 0, 100): Converts the analog humidity reading to a percentage (0-100)."
-    },
-    {
-     "t": "li",
-     "html": "map(temperatureValue, 0, 1023, -50, 100): Converts the analog temperature reading to degrees Celsius. Important: The -50 and 100 values should be adjusted based on the sensor's specifications."
+     "html": "map(temperatureValue, 0, 1023, -50, 100): Converts the analog temperature reading to degrees Celsius. Important: The -50 and 100 values should be adjusted based on the sensor's specifications.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -712,23 +702,23 @@
     },
     {
      "t": "li",
-     "html": "These if-else statements implement the control logic.If the humidity is below the humidityThreshold, the pump turns on (digitalWrite(pumpPin, HIGH)). Otherwise, it turns off (digitalWrite(pumpPin, LOW)).Similar logic is used to control the fan based on temperatureHighThreshold and the LED based on temperatureLowThreshold.Serial.println(...): Sends messages to the serial monitor indicating the status of each device."
+     "html": "These if-else statements implement the control logic.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "These if-else statements implement the control logic."
+     "html": "If the humidity is below the humidityThreshold, the pump turns on (digitalWrite(pumpPin, HIGH)). Otherwise, it turns off (digitalWrite(pumpPin, LOW)).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If the humidity is below the humidityThreshold, the pump turns on (digitalWrite(pumpPin, HIGH)). Otherwise, it turns off (digitalWrite(pumpPin, LOW))."
+     "html": "Similar logic is used to control the fan based on temperatureHighThreshold and the LED based on temperatureLowThreshold.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Similar logic is used to control the fan based on temperatureHighThreshold and the LED based on temperatureLowThreshold."
-    },
-    {
-     "t": "li",
-     "html": "Serial.println(...): Sends messages to the serial monitor indicating the status of each device."
+     "html": "Serial.println(...): Sends messages to the serial monitor indicating the status of each device.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -764,7 +754,8 @@
     },
     {
      "t": "li",
-     "html": "If the switch is open (switchState == LOW), this code turns off all devices and prints a message to the serial monitor."
+     "html": "If the switch is open (switchState == LOW), this code turns off all devices and prints a message to the serial monitor.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -773,19 +764,6 @@
     {
      "t": "p",
      "html": "The code continuously monitors the switch and, when it's closed, reads sensor data, converts it to meaningful units, and uses threshold values to control the pump, fan, and LED. When the switch is opened, all devices are turned off. This creates an automated environmental control system."
-    }
-   ]
-  },
-  {
-   "key": "future",
-   "blocks": [
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "File Name [FORMAT]"
     }
    ]
   }

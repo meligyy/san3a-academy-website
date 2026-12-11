@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md24w-mostafakamal",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/home"
-  },
-  {
    "title": "week 1",
    "url": "https://sites.google.com/san3atech.com/md24w-mostafakamal/week-1"
   },
@@ -58,17 +54,13 @@
   "h": 619
  },
  "videos": [],
- "words": 1364,
+ "words": 1333,
  "thin": false,
  "excerpt": "is used to limit the total time of every chess game, so that there is no need to end up spending days finishing chess games. With a chess clock, players have a set amount of time for all their moves…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "p",
      "html": "Smart chess clock"
@@ -83,25 +75,25 @@
     },
     {
      "t": "p",
-     "html": "Chess clock SteveOst"
+     "html": "<a href=\"https://www.thingiverse.com/thing:5878889\" rel=\"nofollow ugc noopener\" target=\"_blank\">Chess clock SteveOst</a>"
     },
     {
      "t": "p",
-     "html": "Simple-Arduino-Chess-Clock"
+     "html": "<a href=\"https://www.instructables.com/Simple-Arduino-Chess-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Simple-Arduino-Chess-Clock</a>"
     },
     {
      "t": "p",
-     "html": "Arduino-Nano-Chess-Clock"
+     "html": "<a href=\"https://www.instructables.com/Arduino-Nano-Chess-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino-Nano-Chess-Clock</a>"
+    },
+    {
+     "t": "p",
+     "html": "I appreciate all of them for sharing their projects and efforts as I've learned much from their experience and perspective."
     }
    ]
   },
   {
-   "key": "sharing",
+   "key": "construction",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
     {
      "t": "p",
      "html": "software i used"
@@ -264,19 +256,21 @@
     },
     {
      "t": "p",
-     "html": "chess pieces"
-    },
-    {
-     "t": "p",
      "html": "i got chess pieces from this site ⬇️\nthey have simple and awesome shapes, I've chosen the one with 30 mm squares."
     },
     {
      "t": "p",
-     "html": "chess pieces"
+     "html": "<a href=\"https://www.printables.com/model/473281-minimalist-contemporary-chess-set-v2\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess pieces</a>"
     },
     {
      "t": "li",
      "html": "3d printing chess pieces with setting as shown in ultimaker Cura program, it printed on Prusa i3Mk3"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-kamal-smart-chess-clock/01.webp",
+     "w": 800,
+     "h": 598
     },
     {
      "t": "li",
@@ -285,10 +279,6 @@
     {
      "t": "li",
      "html": "for laser cutting i've used Laserwork program to adjust cutting setting, i've exported every component as dxf files from Fusion with dxf extension."
-    },
-    {
-     "t": "p",
-     "html": "cutting setting"
     },
     {
      "t": "p",
@@ -304,7 +294,7 @@
     },
     {
      "t": "p",
-     "html": "chess board"
+     "html": "<a href=\"https://www.pngwing.com/en/free-png-ygcmg\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess board</a>"
     },
     {
      "t": "p",
@@ -312,7 +302,7 @@
     },
     {
      "t": "p",
-     "html": "chess knight"
+     "html": "<a href=\"https://www.pngwing.com/en/free-png-pbiiv\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess knight</a>"
     },
     {
      "t": "p",
@@ -323,36 +313,19 @@
      "html": "Note that it is important to rotate the PNG file by an angle of 90 cause the chess board's right corner square must be a white square for two players."
     },
     {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+     "t": "img",
+     "src": "/journals/mostafa-kamal-smart-chess-clock/02.webp",
+     "w": 800,
+     "h": 598
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Electric components"
-    },
-    {
-     "t": "p",
-     "html": "LCD i2c"
-    },
-    {
-     "t": "p",
-     "html": "bread board"
-    },
-    {
-     "t": "p",
-     "html": "5 small push buttons"
-    },
-    {
-     "t": "p",
-     "html": "vibration sensor module (801s)"
-    },
-    {
-     "t": "p",
-     "html": "two big push buttons"
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
     },
     {
      "t": "p",
@@ -381,18 +354,19 @@
     {
      "t": "p",
      "html": "I've used 9V power adapter to plug in Arduino."
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "code is based on #Ronald Rezende code, i start to build my code on his one, he had made great one but I've edited and added a lot of lines on it to serve my own feature."
     },
     {
      "t": "p",
-     "html": "Ronald_Rezende_code_github"
+     "html": "<a href=\"https://github.com/naldin/ArduinoChessClock/blob/master/Chess_Clock/Chess_Clock.ino\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ronald_Rezende_code_github</a>"
     },
     {
      "t": "li",
@@ -400,15 +374,7 @@
     },
     {
      "t": "p",
-     "html": "⬇️ ⬇️"
-    },
-    {
-     "t": "p",
      "html": "define variables for five push button"
-    },
-    {
-     "t": "p",
-     "html": "➡️"
     },
     {
      "t": "li",
@@ -432,10 +398,6 @@
     },
     {
      "t": "p",
-     "html": "how LCD buttons work"
-    },
-    {
-     "t": "p",
      "html": "so to solve this problem i've separeted every push button with only one pin"
     },
     {
@@ -445,14 +407,21 @@
     {
      "t": "p",
      "html": "opposite it for another player"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "assemble board parts was easily and quickly."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-kamal-smart-chess-clock/03.webp",
+     "w": 800,
+     "h": 598
     },
     {
      "t": "p",
@@ -463,12 +432,14 @@
      "html": "wiring and fix the sensor uder the board"
     },
     {
-     "t": "p",
-     "html": "assemble clock main part with electronic parts"
+     "t": "img",
+     "src": "/journals/mostafa-kamal-smart-chess-clock/04.webp",
+     "w": 800,
+     "h": 600
     },
     {
      "t": "p",
-     "html": "test sensor reading"
+     "html": "assemble clock main part with electronic parts"
     },
     {
      "t": "p",
@@ -480,12 +451,13 @@
     },
     {
      "t": "p",
-     "html": "Showcase"
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+     "html": "<a href=\"https://sites.google.com/san3atech.com/md24w-mostafakamal/final-project-showcase\" rel=\"nofollow ugc noopener\" target=\"_blank\">Showcase</a>"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I've asked my instructors <a href=\"https://sites.google.com/san3atech.com/menna-allah-galal/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Menna allah Galal</a> and <a href=\"https://sites.google.com/san3atech.com/ahmed-sami-/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Sami</a> also my peer <a href=\"http://sites.google.com/san3atech.com/md24w-rowanmabrouk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rowan Mabrouk</a> many times in coding. So thanks for all of you."
@@ -497,14 +469,21 @@
     {
      "t": "p",
      "html": "<a href=\"https://sites.google.com/san3atech.com/ahmed-sami-/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Sami</a> advised me that i have to read and understand all of Ronald's code if i decided to use his code and he helped me to exchange the combined keypad to separate push buttons with pull_up input."
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "after I've assembled main clock parts i figure out that there are some parts not fit well as it required to mount by two bolts and nuts and actually one bolt is not good enough."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-kamal-smart-chess-clock/05.webp",
+     "w": 800,
+     "h": 600
     },
     {
      "t": "p",
@@ -525,70 +504,60 @@
     {
      "t": "p",
      "html": "so I came back with Fusion to edit these mistakes step by step and the final main clock became stronger."
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "if i have more time later, i will work on detecting movements on every single square to be more precise and turn the physical board into a digital board so you can watch live matches from away city or country."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1HCpWYh8IlIvGgFIqVDnIuFIZHGvF1uS1/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">clock main part Fusion</a>"
     },
     {
      "t": "p",
-     "html": "clock main part Fusion"
+     "html": "<a href=\"https://drive.google.com/file/d/1Jx1wiWCv7DbYvBFsPOUjTVs0o3VVYVGX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">smart chess clock Arduino code</a>"
     },
     {
      "t": "p",
-     "html": "smart chess clock Arduino code"
+     "html": "<a href=\"https://drive.google.com/file/d/1-Zv7XPpnzT9wZT5ZaB3SspDYMjAU4Cq-/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess pieces STL</a>"
     },
     {
      "t": "p",
-     "html": "chess pieces STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1RRLj22cO5L7rrlNTozwX5hfOIQAsUb_t/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD holder part DXF</a>"
     },
     {
      "t": "p",
-     "html": "LCD holder part DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1_UVhikqNMI5QDxlhfBlciMRhjhONey0Y/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">side part for clock DXF</a>"
     },
     {
      "t": "p",
-     "html": "side part for clock DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/1HrbQdrfx5e_zvEEZtgcnodIbe0xAvv2-/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">board DXF</a>"
     },
     {
      "t": "p",
-     "html": "board DXF"
+     "html": "<a href=\"https://drive.google.com/file/d/12EdP98ZrTHnbrD_jOrCY3dpDOWltXzQm/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">board Fusion</a>"
     },
     {
      "t": "p",
-     "html": "board Fusion"
+     "html": "<a href=\"https://drive.google.com/file/d/15grXxAwtCdXQVXdW6rdJwRavlOW3pKJW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess pieces gcode</a>"
     },
     {
      "t": "p",
-     "html": "chess pieces gcode"
+     "html": "<a href=\"https://sites.google.com/san3atech.com/md24w-mostafakamal/final-project-showcase\" rel=\"nofollow ugc noopener\" target=\"_blank\">Showcase</a>"
     },
     {
      "t": "p",
-     "html": "interesting for more pictures, videos and see how it works visit showcase ⬇️"
-    },
-    {
-     "t": "p",
-     "html": "Showcase"
-    },
-    {
-     "t": "p",
-     "html": "I appreciate your feedback 🤍"
-    },
-    {
-     "t": "p",
-     "html": "it'll take less than 1 minute ⬇️"
-    },
-    {
-     "t": "p",
-     "html": "feedback"
+     "html": "<a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfkCjbc7bPYnjPWOQTcOXRhyIM9lshQt7OBQN9g8HBctXT9sQ/viewform?usp=sf_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">feedback</a>"
     }
    ]
   }

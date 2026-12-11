@@ -58,17 +58,13 @@
   "h": 558
  },
  "videos": [],
- "words": 2888,
+ "words": 2802,
  "thin": false,
  "excerpt": "During my bachelor studies as a product designer, I gradually developed an interest in the concept of upcycling waste. Over time, my enthusiasm for business grew, along with the desire to turn ideas…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Background Story"
-    },
     {
      "t": "p",
      "html": "During my bachelor studies as a product designer, I gradually developed an interest in the concept of upcycling waste. Over time, my enthusiasm for business grew, along with the desire to turn ideas into profitable projects. When these two interests overlapped, I began to see the growing potential of transforming household waste into useful products for a specific target audience. From a market perspective, I view this as an untapped opportunity. On the design side, I believe there has been minimal effort in the area of organic waste upcycling. That’s why I see great potential in exploring this field further, transforming household organic waste into something genuinely valuable for a target group and creating products that are both useful and viable in the market from a strategic standpoint."
@@ -226,10 +222,6 @@
     },
     {
      "t": "p",
-     "html": "In progress.. all defined"
-    },
-    {
-     "t": "p",
      "html": "extruded the side to 3mm"
     },
     {
@@ -254,10 +246,6 @@
     },
     {
      "t": "p",
-     "html": "T-slots dims"
-    },
-    {
-     "t": "p",
      "html": "Extruded the side to 3mm"
     },
     {
@@ -274,23 +262,7 @@
     },
     {
      "t": "p",
-     "html": "When extruded"
-    },
-    {
-     "t": "p",
      "html": "Assembling process"
-    },
-    {
-     "t": "p",
-     "html": "Assembling the sides"
-    },
-    {
-     "t": "p",
-     "html": "Side view"
-    },
-    {
-     "t": "p",
-     "html": "Finally assembled"
     },
     {
      "t": "h",
@@ -307,10 +279,6 @@
     {
      "t": "p",
      "html": "So, I tried to minimize the scale as much as possible without compromising the functional features since I am using actual motors and designing a to-scale prototype. It was a trial and error process where I minimized and sliced until the 2 rollers reached a total of almost 90 grams / 10 hours. I had to leave it overtime to finish. The next day I started removing the supports and sanded the surfaces for a better look and feel."
-    },
-    {
-     "t": "p",
-     "html": "Slicing software: cura"
     },
     {
      "t": "p",
@@ -331,22 +299,6 @@
     {
      "t": "p",
      "html": "Slicing: 10 hrs of printing"
-    },
-    {
-     "t": "p",
-     "html": "Infill adjustments"
-    },
-    {
-     "t": "p",
-     "html": "Prepective view"
-    },
-    {
-     "t": "p",
-     "html": "Top view"
-    },
-    {
-     "t": "p",
-     "html": "Side view"
     },
     {
      "t": "li",
@@ -378,10 +330,6 @@
     },
     {
      "t": "p",
-     "html": "After finishing"
-    },
-    {
-     "t": "p",
      "html": "Files: (at the end of the documentation)"
     },
     {
@@ -399,14 +347,6 @@
     {
      "t": "p",
      "html": "Process: At the beginning of the diploma, I tried to download the dxf extension but failed. I assembled them in Illustrator and then in the lab using the nesting software (RDworks) for the laser cutting.\nI had only cut parts, so I adjusted the Speed to 40 and the Power to 45.\nAfter the first trial, I realized that I forgot to add a slot for the toggle switch, so I did in the second and final trial."
-    },
-    {
-     "t": "p",
-     "html": "RD works software"
-    },
-    {
-     "t": "p",
-     "html": "Plywood, 3mm"
     },
     {
      "t": "p",
@@ -431,20 +371,6 @@
     {
      "t": "li",
      "html": "Then started cutttinf right away.."
-    },
-    {
-     "t": "p",
-     "html": "While laser cutting"
-    },
-    {
-     "t": "p",
-     "html": "Trial 2"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nada-harag-upcycled-product-design/02.webp",
-     "w": 800,
-     "h": 602
     }
    ]
   },
@@ -484,62 +410,12 @@
      "html": "Arduino UNO\nFunction: It acts as the brain of the system, managing the interaction between input and output components."
     },
     {
-     "t": "img",
-     "src": "/journals/nada-harag-upcycled-product-design/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "Stepper Motor NEMA 17"
-    },
-    {
-     "t": "p",
-     "html": "Stepper Motor Driver (A4988)"
-    },
-    {
-     "t": "p",
-     "html": "Flexible Coupling"
-    },
-    {
-     "t": "p",
-     "html": "metal liner rods (x2)"
-    },
-    {
-     "t": "p",
-     "html": "Flange bearing (x4)"
-    },
-    {
      "t": "p",
      "html": "Toggle switch 3 states (stick)"
     },
     {
-     "t": "p",
-     "html": "Male / Male jumpers"
-    },
-    {
-     "t": "p",
-     "html": "Male / Female jumpers"
-    },
-    {
-     "t": "p",
-     "html": "crocodile jumpers"
-    },
-    {
-     "t": "p",
-     "html": "Arduino uno"
-    },
-    {
-     "t": "p",
-     "html": "Wall Adapter 12Vdx (2A)"
-    },
-    {
      "t": "h",
      "text": "Reference for the wiring"
-    },
-    {
-     "t": "p",
-     "html": "Toggle switch modes"
     },
     {
      "t": "h",
@@ -840,12 +716,10 @@
      "html": "Started by assembling the electronic components."
     },
     {
-     "t": "p",
-     "html": "mounting the motor"
-    },
-    {
-     "t": "p",
-     "html": "mounting the gears"
+     "t": "img",
+     "src": "/journals/nada-harag-upcycled-product-design/02.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
@@ -860,8 +734,10 @@
      "html": "So i flipped the gears inwards and the screws outwords"
     },
     {
-     "t": "p",
-     "html": "control unit part"
+     "t": "img",
+     "src": "/journals/nada-harag-upcycled-product-design/03.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "p",
@@ -872,18 +748,8 @@
      "html": "Control unit and toggle switch placement"
     },
     {
-     "t": "img",
-     "src": "/journals/nada-harag-upcycled-product-design/04.webp",
-     "w": 800,
-     "h": 449
-    },
-    {
      "t": "p",
      "html": "Control unit from the inside"
-    },
-    {
-     "t": "p",
-     "html": "Gears closeup"
     },
     {
      "t": "p",
@@ -920,12 +786,6 @@
     {
      "t": "p",
      "html": "Started assembling the fabricated plywood and 3d printed pieces and the electronic components all together."
-    },
-    {
-     "t": "img",
-     "src": "/journals/nada-harag-upcycled-product-design/05.webp",
-     "w": 800,
-     "h": 449
     }
    ]
   },
@@ -969,26 +829,27 @@
     {
      "t": "p",
      "html": "I would have invested more time in designing an aesthetically pleasing product, rather than just creating a machine-like project that simply performs a function and nothing more.\nMaybe by adding fillets to the edges of the faces\nAlso, if I had more time, I would have created the tray part which will act as a place to receive the material."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1toNnwXPLKPqafrj3x2X0B1B-6scA0VSo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D printing</a>"
     },
     {
      "t": "p",
-     "html": "3D printing"
+     "html": "<a href=\"https://drive.google.com/file/d/1Zvhx-KX0lmf0o-HQXEojwrI5smB6XEM4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser cutting</a>"
     },
     {
      "t": "p",
-     "html": "Laser cutting"
+     "html": "<a href=\"https://docs.google.com/document/d/1FUMhPMX3xbXDDJPxlgqIQLZbhXnkOj6L/edit?usp=drive_link&amp;ouid=113810501483439540651&amp;rtpof=true&amp;sd=true\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code</a>"
     },
     {
      "t": "p",
-     "html": "Code"
-    },
-    {
-     "t": "p",
-     "html": "Fusion"
+     "html": "<a href=\"https://drive.google.com/file/d/1nMdjxFuEsADhGb79BYTkY22ciHHwwzCg/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion</a>"
     }
    ]
   }

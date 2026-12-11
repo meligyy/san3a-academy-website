@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/view/fatmasamir",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/view/fatmasamir/home"
-  },
-  {
    "title": "Week 1- Journal",
    "url": "https://sites.google.com/view/fatmasamir/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 1333
  },
  "videos": [],
- "words": 982,
+ "words": 1159,
  "thin": false,
  "excerpt": "I love plants and green areas. they make me more comfortable and relaxed. but I have a problem that I forgive to water on time. so, I think to solve this problem and apply what I've learnt at the…",
  "parts": [
@@ -91,12 +87,6 @@
      "html": "I drew them in 2D sketch, then I extruded them to 2.5D then I exported them by using fusion extension that called \" DXF 4 laser\"."
     },
     {
-     "t": "img",
-     "src": "/journals/fatma-samir-automatic-plant-watering/01.webp",
-     "w": 800,
-     "h": 518
-    },
-    {
      "t": "p",
      "html": "First, I used laser works to transform DXF files to G code so the laser cutting machine could read it. I used 3mm PLY wood in manufacturing ."
     },
@@ -110,9 +100,15 @@
     },
     {
      "t": "img",
+     "src": "/journals/fatma-samir-automatic-plant-watering/01.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
+     "t": "img",
      "src": "/journals/fatma-samir-automatic-plant-watering/02.webp",
      "w": 800,
-     "h": 1067
+     "h": 600
     }
    ]
   },
@@ -176,14 +172,14 @@
      "html": "13- 2K resistor I used for the MP3 module"
     },
     {
+     "t": "p",
+     "html": "I used 6V adaptor to power it instead of batteries as there is no movement.\nI also used Relay module which is an electrical switch to give current to the pump.\nan I connected it as in the following diagram."
+    },
+    {
      "t": "img",
      "src": "/journals/fatma-samir-automatic-plant-watering/03.webp",
      "w": 800,
-     "h": 1067
-    },
-    {
-     "t": "p",
-     "html": "I used 6V adaptor to power it instead of batteries as there is no movement.\nI also used Relay module which is an electrical switch to give current to the pump.\nan I connected it as in the following diagram."
+     "h": 518
     }
    ]
   },
@@ -558,6 +554,31 @@
    ]
   },
   {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "Actually, I owe to my peers and instructors in helping me in every step in this project."
+    },
+    {
+     "t": "p",
+     "html": "I'd thank Menna for the idea discussion and her encourage. Ahmed Adam for his helping in the design, programming and giving feedbacks, Ahmed Saeed for his help in files exporting and to adjust the MP3 module. Haneen for her help in MP3 code and her tips. also Ali provided me with watering system code libraries. Noha helped me a lot in cutting process patiently.\nI helped Mariam and Esraa in exporting their files, chose LEDs colors with Esraa and help her to use avometer. I also helped Haneen to write the text on her design.\nN.P: I wanted to add some photos at the Hackathon day as I love this day so much...."
+    },
+    {
+     "t": "p",
+     "html": "I was reading the serial monitor of the ultrasonic sensor.\nI expected it will be a wrong reading but, it was not so, they were laughing at me :\"D"
+    },
+    {
+     "t": "p",
+     "html": "Together we're winners ( it's me, Mariam and Haneen)"
+    },
+    {
+     "t": "p",
+     "html": "The group photo\nthanks Saeed for this photo you made my day\n_ it seems like they were laughing at me too but it's okay I laugh too :\"DD"
+    }
+   ]
+  },
+  {
    "key": "challenges",
    "blocks": [
     {
@@ -567,12 +588,6 @@
     {
      "t": "li",
      "html": "I also got stuck when it comes to code the MP3 module. I've searched and asked for help."
-    },
-    {
-     "t": "img",
-     "src": "/journals/fatma-samir-automatic-plant-watering/04.webp",
-     "w": 800,
-     "h": 1067
     },
     {
      "t": "p",
@@ -586,42 +601,23 @@
     {
      "t": "p",
      "html": "I'll make it move and detect the plants by camera."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1z2g93aOXsNiAb_qNYp7A_2oCJk2taZd2\" rel=\"nofollow ugc noopener\" target=\"_blank\">part 1</a>"
     },
     {
      "t": "p",
-     "html": "part 1"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1z2g93aOXsNiAb_qNYp7A_2oCJk2taZd2\" rel=\"nofollow ugc noopener\" target=\"_blank\">part 2,3</a>"
     },
     {
      "t": "p",
-     "html": "part 2,3"
-    },
-    {
-     "t": "p",
-     "html": "part 3,4"
-    },
-    {
-     "t": "p",
-     "html": "part 5, 6"
-    },
-    {
-     "t": "p",
-     "html": "The integration step"
-    },
-    {
-     "t": "p",
-     "html": "while working"
-    },
-    {
-     "t": "p",
-     "html": "the final shape"
-    },
-    {
-     "t": "p",
-     "html": "Sokara ( my lovely cactus), aquatic plants and sunflower with my beehive project"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1z2g93aOXsNiAb_qNYp7A_2oCJk2taZd2\" rel=\"nofollow ugc noopener\" target=\"_blank\">part 3,4</a>"
     }
    ]
   }

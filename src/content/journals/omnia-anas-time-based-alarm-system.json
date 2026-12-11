@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md24s-omniaanas",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/home"
-  },
-  {
    "title": "Week # 1- Journal",
    "url": "https://sites.google.com/san3atech.com/md24s-omniaanas/week-1-journal"
   },
@@ -69,12 +65,9 @@
   },
   {
    "yt": "_uoHvuT731Y"
-  },
-  {
-   "yt": "CTmGpoHs054"
   }
  ],
- "words": 1363,
+ "words": 1237,
  "thin": false,
  "excerpt": "https://www.instructables.com/Arduino-MP3-Alarm-Clock/ https://sunrisealarm.sourceforge.net/",
  "parts": [
@@ -109,16 +102,6 @@
     {
      "t": "h",
      "text": "Software used :"
-    },
-    {
-     "t": "img",
-     "src": "/journals/omnia-anas-time-based-alarm-system/01.webp",
-     "w": 283,
-     "h": 283
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360 - for designing."
     },
     {
      "t": "p",
@@ -225,12 +208,14 @@
      "text": "Materials and machines :"
     },
     {
-     "t": "p",
-     "html": "fab-lab machine - PRUSA i3- mk2"
+     "t": "img",
+     "src": "/journals/omnia-anas-time-based-alarm-system/01.webp",
+     "w": 800,
+     "h": 891
     },
     {
      "t": "p",
-     "html": "PLA plastic filament"
+     "html": "fab-lab machine - PRUSA i3- mk2"
     },
     {
      "t": "img",
@@ -304,18 +289,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/omnia-anas-time-based-alarm-system/03.webp",
-     "w": 252,
-     "h": 183
-    },
-    {
      "t": "p",
      "html": "wokwi - to simulate the circuit on it"
-    },
-    {
-     "t": "p",
-     "html": "Arduini IDE software"
     },
     {
      "t": "p",
@@ -400,55 +375,64 @@
     },
     {
      "t": "li",
-     "html": "Check for joystick input:If joystick pressed, enter setting mode."
+     "html": "Check for joystick input:"
     },
     {
      "t": "li",
-     "html": "If joystick pressed, enter setting mode."
+     "html": "If joystick pressed, enter setting mode.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In setting mode:Allow user to input desired hour, minute, and second using the Joystick :\nas when moving up the time increase , move down time decrease , move left and right to move from hours to minutes .Confirm settings when OK button is pressed."
+     "html": "In setting mode:"
     },
     {
      "t": "li",
-     "html": "Allow user to input desired hour, minute, and second using the Joystick :\nas when moving up the time increase , move down time decrease , move left and right to move from hours to minutes ."
+     "html": "Allow user to input desired hour, minute, and second using the Joystick :\nas when moving up the time increase , move down time decrease , move left and right to move from hours to minutes .",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Confirm settings when OK button is pressed."
+     "html": "Confirm settings when OK button is pressed.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Check for push button presses:If push button pressed - case 1 , turn NeoPixel white.If push button pressed - case 2, turn NeoPixel off.If push button pressed - case 3, turn NeoPixel blue.If push button pressed - case 4, turn NeoPixel off.then iterate again"
+     "html": "Check for push button presses:"
     },
     {
      "t": "li",
-     "html": "If push button pressed - case 1 , turn NeoPixel white."
+     "html": "If push button pressed - case 1 , turn NeoPixel white.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If push button pressed - case 2, turn NeoPixel off."
+     "html": "If push button pressed - case 2, turn NeoPixel off.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If push button pressed - case 3, turn NeoPixel blue."
+     "html": "If push button pressed - case 3, turn NeoPixel blue.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If push button pressed - case 4, turn NeoPixel off."
+     "html": "If push button pressed - case 4, turn NeoPixel off.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "then iterate again"
+     "html": "then iterate again",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Compare current time with set time:If current time equals set time, fire buzzer."
+     "html": "Compare current time with set time:"
     },
     {
      "t": "li",
-     "html": "If current time equals set time, fire buzzer."
+     "html": "If current time equals set time, fire buzzer.",
+     "lvl": 1
     }
    ]
   },
@@ -544,10 +528,6 @@
     {
      "t": "p",
      "html": "Despite i made the diameter of the enclosure 180mm which is ig the components almost fit in and there is no place for another bracket that made the base not fully fixed to the enclosure."
-    },
-    {
-     "t": "video",
-     "yt": "CTmGpoHs054"
     }
    ]
   },
@@ -577,46 +557,6 @@
     {
      "t": "li",
      "html": "make it have memory to store different times ."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Design file- fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "bracket file - fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "fabrication- stl file"
-    },
-    {
-     "t": "p",
-     "html": "fabrication - gcode"
-    },
-    {
-     "t": "p",
-     "html": "Top-dxf"
-    },
-    {
-     "t": "p",
-     "html": "Base - dxf"
-    },
-    {
-     "t": "p",
-     "html": "fabrication - rld file"
-    },
-    {
-     "t": "p",
-     "html": "Frame- dxf"
-    },
-    {
-     "t": "p",
-     "html": "acrylic"
     }
    ]
   }

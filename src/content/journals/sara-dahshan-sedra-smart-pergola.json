@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-saradahshan",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-saradahshan/home"
-  },
-  {
    "title": "Week 1 # – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-saradahshan/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 927
  },
  "videos": [],
- "words": 959,
+ "words": 848,
  "thin": false,
  "excerpt": "\"Sedra\" : a smart pergola inspired by the Sidr tree that provides shade.",
  "parts": [
@@ -83,10 +79,6 @@
     },
     {
      "t": "p",
-     "html": "Kufic Arabic calligraphy"
-    },
-    {
-     "t": "p",
      "html": "Reducing the Urban Heat Island Effect"
     },
     {
@@ -105,16 +97,8 @@
     {
      "t": "img",
      "src": "/journals/sara-dahshan-sedra-smart-pergola/01.webp",
-     "w": 600,
-     "h": 701
-    },
-    {
-     "t": "p",
-     "html": "plywood 3mm"
-    },
-    {
-     "t": "p",
-     "html": "PLA plastic filament"
+     "w": 527,
+     "h": 951
     },
     {
      "t": "p",
@@ -127,22 +111,6 @@
     {
      "t": "p",
      "html": "software"
-    },
-    {
-     "t": "p",
-     "html": "fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
-     "html": "laser cad v8.21"
-    },
-    {
-     "t": "p",
-     "html": "Autocad"
     },
     {
      "t": "p",
@@ -190,7 +158,7 @@
     },
     {
      "t": "p",
-     "html": "Fusion design file"
+     "html": "<a href=\"https://drive.google.com/file/d/1EM5ov5Hg9aDGELZfCcN_6MLvxkVGlhFE/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion design file</a>"
     },
     {
      "t": "p",
@@ -260,7 +228,7 @@
     },
     {
      "t": "p",
-     "html": "STL &amp; DXF Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1SmO3Y8Z65o0j9A4nk9-Fbcgju45EU1nT?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL &amp; DXF Files</a>"
     }
    ]
   },
@@ -269,75 +237,35 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Fritzing"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE"
-    },
-    {
-     "t": "p",
-     "html": "5V Adaptor"
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
-    },
-    {
-     "t": "p",
-     "html": "Jampers"
-    },
-    {
-     "t": "p",
-     "html": "Red Led"
-    },
-    {
-     "t": "p",
-     "html": "Resistor"
-    },
-    {
-     "t": "p",
-     "html": "DHT11 Sensor"
-    },
-    {
-     "t": "p",
-     "html": "LDR Sensor"
-    },
-    {
-     "t": "p",
-     "html": "Stepper motor &amp; Driver"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
      "html": "Input Components:"
     },
     {
      "t": "li",
-     "html": "DHT11 Temperature and Humidity SensorMeasures temperature and humidity levels.Provides input data to decide when to open or close the pergola."
+     "html": "DHT11 Temperature and Humidity Sensor"
     },
     {
      "t": "li",
-     "html": "Measures temperature and humidity levels."
+     "html": "Measures temperature and humidity levels.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Provides input data to decide when to open or close the pergola."
+     "html": "Provides input data to decide when to open or close the pergola.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "light-dependent resistors Detects the lights.If light is detected, the pergola closes automatically to protect the space below."
+     "html": "light-dependent resistors"
     },
     {
      "t": "li",
-     "html": "Detects the lights."
+     "html": "Detects the lights.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If light is detected, the pergola closes automatically to protect the space below."
+     "html": "If light is detected, the pergola closes automatically to protect the space below.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -345,7 +273,8 @@
     },
     {
      "t": "li",
-     "html": "Provides power to the components via the breadboard."
+     "html": "Provides power to the components via the breadboard.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -353,27 +282,31 @@
     },
     {
      "t": "li",
-     "html": "Stepper Motor with Driver ModuleControls the movement of the pergola panels.Based on sensor readings, it either opens or closes the pergola."
+     "html": "Stepper Motor with Driver Module"
     },
     {
      "t": "li",
-     "html": "Controls the movement of the pergola panels."
+     "html": "Controls the movement of the pergola panels.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Based on sensor readings, it either opens or closes the pergola."
+     "html": "Based on sensor readings, it either opens or closes the pergola.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LED IndicatorActs as a status indicator.used to show when the pergola is operating."
+     "html": "LED Indicator"
     },
     {
      "t": "li",
-     "html": "Acts as a status indicator."
+     "html": "Acts as a status indicator.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "used to show when the pergola is operating."
+     "html": "used to show when the pergola is operating.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -430,12 +363,6 @@
     {
      "t": "li",
      "html": "5V DC Adapter (for the stepper motor)."
-    },
-    {
-     "t": "img",
-     "src": "/journals/sara-dahshan-sedra-smart-pergola/03.webp",
-     "w": 216,
-     "h": 225
     }
    ]
   },
@@ -472,7 +399,7 @@
     },
     {
      "t": "p",
-     "html": "Code file INO"
+     "html": "<a href=\"https://drive.google.com/file/d/1XE9BiLzddOmirsomq0zrjN-9lkdMn6Tp/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code file INO</a>"
     },
     {
      "t": "li",
@@ -524,15 +451,17 @@
     },
     {
      "t": "li",
-     "html": "If it is bright (LDR &lt; 700) OR hot (temperature &gt; 30°C):Rotates stepper motor clockwise to open the pergola.Turns LED ON (to indicate movement)."
+     "html": "If it is bright (LDR &lt; 700) OR hot (temperature &gt; 30°C):"
     },
     {
      "t": "li",
-     "html": "Rotates stepper motor clockwise to open the pergola."
+     "html": "Rotates stepper motor clockwise to open the pergola.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Turns LED ON (to indicate movement)."
+     "html": "Turns LED ON (to indicate movement).",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -619,7 +548,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/sara-dahshan-sedra-smart-pergola/04.webp",
+     "src": "/journals/sara-dahshan-sedra-smart-pergola/03.webp",
      "w": 720,
      "h": 949
     }
@@ -631,26 +560,27 @@
     {
      "t": "p",
      "html": "I think I would have spent more time thinking about a mechanism that was easy to use and install."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1SmO3Y8Z65o0j9A4nk9-Fbcgju45EU1nT?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL &amp; DXF Files</a>"
     },
     {
      "t": "p",
-     "html": "STL &amp; DXF Files"
+     "html": "<a href=\"https://drive.google.com/file/d/1EM5ov5Hg9aDGELZfCcN_6MLvxkVGlhFE/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion design file</a>"
     },
     {
      "t": "p",
-     "html": "Fusion design file"
+     "html": "<a href=\"https://drive.google.com/file/d/1XE9BiLzddOmirsomq0zrjN-9lkdMn6Tp/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code file INO</a>"
     },
     {
      "t": "p",
-     "html": "Code file INO"
-    },
-    {
-     "t": "p",
-     "html": "Fritzing file"
+     "html": "<a href=\"https://drive.google.com/file/d/1v3iHH2EwotyShz-AwlwLm50S62qE4Xwl/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fritzing file</a>"
     }
    ]
   }

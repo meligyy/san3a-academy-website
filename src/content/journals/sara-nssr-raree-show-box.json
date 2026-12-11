@@ -54,17 +54,17 @@
  ],
  "cover": {
   "src": "/journals/sara-nssr-raree-show-box/cover.jpg",
-  "w": 963,
-  "h": 597
+  "w": 1000,
+  "h": 1329
  },
  "videos": [
   {
    "yt": "tHQeIyPEsio"
   }
  ],
- "words": 2075,
+ "words": 2061,
  "thin": false,
- "excerpt": "it shows a photos from diffirent countrais with a story being telled by a the man who carring the box",
+ "excerpt": "My project is inspired by the raree show it is an heritage show simulating the Tv in our life nowaday.",
  "parts": [
   {
    "key": "intro",
@@ -79,8 +79,8 @@
    "key": "ideation",
    "blocks": [
     {
-     "t": "h",
-     "text": "My project is inspired by the raree show it is an heritage show simulating the Tv in our life nowaday."
+     "t": "p",
+     "html": "My project is inspired by the raree show it is an heritage show simulating the Tv in our life nowaday."
     },
     {
      "t": "p",
@@ -95,12 +95,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/01.webp",
-     "w": 480,
-     "h": 480
-    },
     {
      "t": "h",
      "text": "Fusion 360"
@@ -231,10 +225,6 @@
     },
     {
      "t": "p",
-     "html": "Etrude it for 20mm"
-    },
-    {
-     "t": "p",
      "html": "Draw two circles two be a holes foe the screw thier diameter 3.5mm."
     },
     {
@@ -247,15 +237,7 @@
     },
     {
      "t": "p",
-     "html": "Draw the base 280x280mm"
-    },
-    {
-     "t": "p",
      "html": "make an opens for t-slot."
-    },
-    {
-     "t": "p",
-     "html": "Extrude it for 3mm"
     },
     {
      "t": "p",
@@ -272,10 +254,6 @@
     {
      "t": "p",
      "html": "Start a new component and on the coupler surface start a new sketch draw a circle from the coupler center its diameter 260mm. in side the circle draw anthoer one its diameter 70mm and make circular pattern for it so it will be 5 circles."
-    },
-    {
-     "t": "p",
-     "html": "Extrude it for 3mm."
     },
     {
      "t": "h",
@@ -296,10 +274,6 @@
     {
      "t": "p",
      "html": "Copy the last side 3 times but in 2 of them edit the x-slot to be fro the down."
-    },
-    {
-     "t": "p",
-     "html": "Extrude it for 3mm."
     },
     {
      "t": "h",
@@ -323,19 +297,11 @@
     },
     {
      "t": "p",
-     "html": "Extrude cut it"
-    },
-    {
-     "t": "p",
      "html": "on the side panel and in a place next to arduino and breadboard add the dc powe connector and project its inner outline to make a hole so it can lay on it."
     },
     {
      "t": "p",
      "html": "Exxtrude cut to make ahole"
-    },
-    {
-     "t": "p",
-     "html": "Add the breadboard holders."
     },
     {
      "t": "p",
@@ -356,10 +322,6 @@
     {
      "t": "p",
      "html": "Put the cap on the enclosuer to hide all the photos excpet a one photo."
-    },
-    {
-     "t": "p",
-     "html": "Breadboard holder fabrication process"
     },
     {
      "t": "p",
@@ -392,10 +354,6 @@
     {
      "t": "p",
      "html": "infill 10%"
-    },
-    {
-     "t": "p",
-     "html": "Enclouser fabrication using"
     },
     {
      "t": "p",
@@ -459,7 +417,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/02.webp",
+     "src": "/journals/sara-nssr-raree-show-box/01.webp",
      "w": 800,
      "h": 1063
     }
@@ -498,7 +456,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/03.webp",
+     "src": "/journals/sara-nssr-raree-show-box/02.webp",
      "w": 670,
      "h": 671
     },
@@ -1049,8 +1007,20 @@
      "text": "Put the stepper on the holder and joint it to the base"
     },
     {
+     "t": "img",
+     "src": "/journals/sara-nssr-raree-show-box/03.webp",
+     "w": 800,
+     "h": 1063
+    },
+    {
      "t": "h",
      "text": "Mount the pushbutton."
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-nssr-raree-show-box/04.webp",
+     "w": 800,
+     "h": 1063
     },
     {
      "t": "h",
@@ -1059,12 +1029,6 @@
     {
      "t": "h",
      "text": "joint the arduino to the base panel"
-    },
-    {
-     "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/04.webp",
-     "w": 800,
-     "h": 1063
     },
     {
      "t": "h",
@@ -1137,12 +1101,6 @@
     {
      "t": "p",
      "html": "connect the on-off switch to pin 7 on aduino and-of the rosetta."
-    },
-    {
-     "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/05.webp",
-     "w": 800,
-     "h": 1063
     }
    ]
   },
@@ -1160,23 +1118,6 @@
    ]
   },
   {
-   "key": "integration",
-   "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/06.webp",
-     "w": 800,
-     "h": 1063
-    },
-    {
-     "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/07.webp",
-     "w": 800,
-     "h": 1063
-    }
-   ]
-  },
-  {
    "key": "challenges",
    "blocks": [
     {
@@ -1185,9 +1126,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/sara-nssr-raree-show-box/08.webp",
+     "src": "/journals/sara-nssr-raree-show-box/05.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     },
     {
      "t": "p",
@@ -1213,26 +1154,27 @@
     {
      "t": "p",
      "html": "I will add a speaker told the story."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1BO4WwaKZDcmOQU02uQ62ZPkDOw14nZU7\" rel=\"nofollow ugc noopener\" target=\"_blank\">arduino final code</a>"
     },
     {
      "t": "p",
-     "html": "arduino final code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1CZWXiYJtya_dJeWj88LP0IxnSjpoKoBE\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF</a>"
     },
     {
      "t": "p",
-     "html": "DXF"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1SnWkX5mZqUbGD57iePojX7hmuLP0imNI\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL</a>"
     },
     {
      "t": "p",
-     "html": "STL"
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360"
+     "html": "<a href=\"https://drive.google.com/drive/folders/17zxnauSjy9OBJ-P_qrEbw6po9Pe7D3Gt\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360</a>"
     }
    ]
   }

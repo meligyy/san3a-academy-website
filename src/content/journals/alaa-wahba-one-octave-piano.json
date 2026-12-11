@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-alaawahba",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-alaawahba/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 750
  },
  "videos": [],
- "words": 2303,
+ "words": 2298,
  "thin": false,
  "excerpt": "I wanted to make a project that I'd love and enjoy, this is why I choose music since I've been playing guitar from a young age.",
  "parts": [
@@ -81,12 +77,6 @@
     {
      "t": "h",
      "text": "Fusion 360"
-    },
-    {
-     "t": "img",
-     "src": "/journals/alaa-wahba-one-octave-piano/01.webp",
-     "w": 512,
-     "h": 512
     },
     {
      "t": "p",
@@ -177,18 +167,18 @@
      "html": "Then at the lab, I downloaded the files to the machine and started cutting on MDF sheets and here's how the process went."
     },
     {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/01.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
      "t": "h",
      "text": "3D Printing"
     },
     {
      "t": "p",
      "html": "For the black keys, the files I found had some hole but I didn't want that so instead I tried to sketch the same key on fusion 360 and extruded it before printing it."
-    },
-    {
-     "t": "img",
-     "src": "/journals/alaa-wahba-one-octave-piano/02.webp",
-     "w": 800,
-     "h": 569
     },
     {
      "t": "p",
@@ -224,12 +214,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/alaa-wahba-one-octave-piano/03.webp",
-     "w": 768,
-     "h": 768
-    },
-    {
      "t": "p",
      "html": "Fritzing for drawing the circuit diagram."
     },
@@ -246,12 +230,14 @@
      "html": "2 Breadboards for wiring all the components."
     },
     {
-     "t": "p",
-     "html": "Speaker."
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/02.webp",
+     "w": 330,
+     "h": 330
     },
     {
      "t": "p",
-     "html": "RGB leds."
+     "html": "Speaker."
     },
     {
      "t": "p",
@@ -260,10 +246,6 @@
     {
      "t": "p",
      "html": "12 Limit switches representing the piano keys."
-    },
-    {
-     "t": "p",
-     "html": "Processing for UI"
     },
     {
      "t": "p",
@@ -299,7 +281,7 @@
     },
     {
      "t": "p",
-     "html": "I also read this <a href=\"https://www.open-electronics.org/the-power-of-arduino-this-unknown/\" rel=\"nofollow ugc noopener\" target=\"_blank\">article</a>to help me understand more."
+     "html": "I also read this <a href=\"https://www.open-electronics.org/the-power-of-arduino-this-unknown/\" rel=\"nofollow ugc noopener\" target=\"_blank\">article</a> to help me understand more."
     }
    ]
   },
@@ -522,12 +504,6 @@
      "html": "Mego helped me to write this function that calls each note function according to the argument it takes."
     },
     {
-     "t": "img",
-     "src": "/journals/alaa-wahba-one-octave-piano/04.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
      "t": "p",
      "html": "I came to this solution, It's to find to conditions that occur together only once, the conditions represent when the player releases their hand off the key."
     },
@@ -545,7 +521,7 @@
     },
     {
      "t": "p",
-     "html": "From the <a href=\"http://www.google.com/url?q=http%3A%2F%2Fedge.rit.edu%2Fedge%2FP14215%2Fpublic%2FSoftware%2FP14215_Nick%2FCode%2FProcessing%2520Library%2520Folder%2FcontrolP5%2Freference%2FcontrolP5%2FListBox.html&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw2pgPV3rffSxWrSHSgorfdu\" rel=\"nofollow ugc noopener\" target=\"_blank\">documentation</a>I found a function called toUpperCase() that takes an argument false to lower case the text."
+     "html": "From the <a href=\"http://edge.rit.edu/edge/P14215/public/Software/P14215_Nick/Code/Processing%20Library%20Folder/controlP5/reference/controlP5/ListBox.html\" rel=\"nofollow ugc noopener\" target=\"_blank\">documentation</a> I found a function called toUpperCase() that takes an argument false to lower case the text."
     },
     {
      "t": "p",
@@ -562,14 +538,6 @@
     {
      "t": "p",
      "html": "I think it's called wire stripper"
-    },
-    {
-     "t": "p",
-     "html": "Before"
-    },
-    {
-     "t": "p",
-     "html": "After"
     },
     {
      "t": "p",
@@ -594,6 +562,12 @@
     {
      "t": "p",
      "html": "Mego helped me fixed this part by removing the tab &amp; it fits as shown."
+    },
+    {
+     "t": "img",
+     "src": "/journals/alaa-wahba-one-octave-piano/03.webp",
+     "w": 800,
+     "h": 514
     }
    ]
   },
@@ -615,78 +589,79 @@
     {
      "t": "p",
      "html": "Finally, adding SD card and its module to play each song before The player try to learn them."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1FMO2O48PJ6FbWK6_xYovYjwG3uI4hPgu/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">piano[.ino]</a>"
     },
     {
      "t": "p",
-     "html": "piano[.ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1VXgsQFQkp2HjVuXihIF6PUYnJfN9Gt5y/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">GUI [.pde]</a>"
     },
     {
      "t": "p",
-     "html": "GUI [.pde]"
+     "html": "<a href=\"https://github.com/Roshan-Baig/Piano-Arduino-Library\" rel=\"nofollow ugc noopener\" target=\"_blank\">Piano Library [GitHub]</a>"
     },
     {
      "t": "p",
-     "html": "Piano Library [GitHub]"
+     "html": "<a href=\"https://drive.google.com/file/d/1uJGENSDKztdRv4ruD5qoxAQ88K4jYwD-/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">base[.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "base[.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/17tmS96cogkIoQW_frCyzdwHpeb5SXbjG/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">front [.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "front [.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1ij2gf06obtMylYJFt6hjbXUtehsILnie/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">back[.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "back[.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1nJtwqgjuhyiB7ABECGyWoWzIpT9CKLOQ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">top[.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "top[.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1a3e3UL-OTYkV5vmximTh7MpQTb_pI92H/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">top [.plt]</a>"
     },
     {
      "t": "p",
-     "html": "top [.plt]"
+     "html": "<a href=\"https://drive.google.com/file/d/1su3vk59U6kDS0FmGDLfCsEqdL_Ic9b2b/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">support [.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "support [.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1WCPIBZbFgXE1pHp5G_vEGaKZzWEst5LP/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side [.dxf]</a>"
     },
     {
      "t": "p",
-     "html": "Side [.dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1VXgsQFQkp2HjVuXihIF6PUYnJfN9Gt5y/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side with speaker [.plt]</a>"
     },
     {
      "t": "p",
-     "html": "Side with speaker [.plt]"
+     "html": "<a href=\"https://github.com/Roshan-Baig/Piano-Arduino-Library\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side with arduino[.plt]</a>"
     },
     {
      "t": "p",
-     "html": "Side with arduino[.plt]"
+     "html": "<a href=\"https://drive.google.com/file/d/1-IjXsWmzVGdUmw_MwBDN9qlrJ9pJxE6z/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Do[.STL]</a>"
     },
     {
      "t": "p",
-     "html": "Do[.STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/14Eex6u-oDNTTezxz_QG2jaEfDqHHD_j0/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">re [.STL]</a>"
     },
     {
      "t": "p",
-     "html": "re [.STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1MNHM5-Arwu88SeZO4GQaIOy0515r-QGU/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">SupportKeys [.STL]</a>"
     },
     {
      "t": "p",
-     "html": "SupportKeys [.STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1J1PSDBeSWXA-m_ctSzF8vPEnrtdRuFsI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Black key with hole [.STL]</a>"
     },
     {
      "t": "p",
-     "html": "Black key with hole [.STL]"
-    },
-    {
-     "t": "p",
-     "html": "Black key without hole [.STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/10Cb9YW6mEGQJJES3Xzz5Ejjc9efNt25r/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Black key without hole [.STL]</a>"
     }
    ]
   }

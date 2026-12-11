@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-mahmoudezzat",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-mahmoudezzat/home"
-  },
-  {
    "title": "WEEK 1",
    "url": "https://sites.google.com/san3atech.com/md22s-mahmoudezzat/week-1"
   },
@@ -55,7 +51,7 @@
  "cover": {
   "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/cover.jpg",
   "w": 1000,
-  "h": 620
+  "h": 750
  },
  "videos": [
   {
@@ -68,16 +64,13 @@
    "yt": "c_NZRsub8y8"
   },
   {
-   "yt": "nbl4wjqow48"
-  },
-  {
    "yt": "glQcczZIA-A"
   },
   {
    "yt": "f5ogRVLXSLA"
   }
  ],
- "words": 476,
+ "words": 474,
  "thin": false,
  "excerpt": "I was a member of the Pixels team on the Projects and Competitions committee and it was my role to search for ideas for simulation-related projects that were not popular, and this idea was the best,…",
  "parts": [
@@ -118,18 +111,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "video",
-     "yt": "nbl4wjqow48"
-    },
-    {
      "t": "h",
      "text": "My design inspiration video link"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/01.webp",
-     "w": 786,
-     "h": 752
     },
     {
      "t": "h",
@@ -158,12 +141,6 @@
     {
      "t": "h",
      "text": "I used this design mechanism to make my pedals"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/02.webp",
-     "w": 800,
-     "h": 441
     },
     {
      "t": "h",
@@ -200,7 +177,7 @@
     },
     {
      "t": "h",
-     "text": "potentiometer (for steering angle)potentiometer (for throttle angle)limit switch (for brake state)"
+     "text": "potentiometer (for steering angle) potentiometer (for throttle angle) limit switch (for brake state)"
     },
     {
      "t": "h",
@@ -212,9 +189,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/03.webp",
-     "w": 800,
-     "h": 600
+     "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/01.webp",
+     "w": 498,
+     "h": 346
     },
     {
      "t": "h",
@@ -248,10 +225,6 @@
     {
      "t": "p",
      "html": "in the second photo\nmake a joystick button state decision depend on read the state of every input pin that was set up before\nread the analog value of A0 and A1 as an input sticks"
-    },
-    {
-     "t": "p",
-     "html": "the wiring"
     }
    ]
   },
@@ -304,26 +277,27 @@
     {
      "t": "p",
      "html": "1. I would replace the wheel potentiometer with a rotary encoder to use its internal switch as a horn as a real wheel have\n2. and add a dynamic simulation chair to make you feel the moves of the car\n3. and a fan to make you feel the air caused by walking and speed\n4. and a big stand connects the pedal and the steering wheel instead of just wires"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Yy9l4ajkoSxKFKEqA9VA9Lvg0yjC4iA2?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">code.ino</a>"
     },
     {
      "t": "p",
-     "html": "code.ino"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1haiZ7TW1LDljzd2aCFLHD4dZlWEg2b1A?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">stl files</a>"
     },
     {
      "t": "p",
-     "html": "stl files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1OZXI-TR6AsS10bvRwM3jTUW37NWk4JG0?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf files</a>"
     },
     {
      "t": "p",
-     "html": "dxf files"
-    },
-    {
-     "t": "p",
-     "html": "f3d files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1ZtSf8tU90Bo8f70wk73zCRzO3r7gKB9A?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">f3d files</a>"
     }
    ]
   }

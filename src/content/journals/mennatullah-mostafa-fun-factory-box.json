@@ -54,11 +54,11 @@
  ],
  "cover": {
   "src": "/journals/mennatullah-mostafa-fun-factory-box/cover.jpg",
-  "w": 1000,
-  "h": 770
+  "w": 720,
+  "h": 1280
  },
  "videos": [],
- "words": 3387,
+ "words": 3310,
  "thin": false,
  "excerpt": "The idea of my project is to create a Montessori busy box designed to engage and educate young children from 3 to 6 years. This project addresses the issue of young children being curious and often…",
  "parts": [
@@ -124,11 +124,11 @@
     },
     {
      "t": "p",
-     "html": "Top.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1Poad5mnS_xsJ_q0YQXYcmkgBZwjs0aSZ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top.dxf</a>"
     },
     {
      "t": "p",
-     "html": "X-O.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1xeysOGwKUPEtYc6kON91q3nH9DMg2oNC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">X-O.dxf</a>"
     },
     {
      "t": "h",
@@ -148,29 +148,23 @@
     },
     {
      "t": "p",
-     "html": "frontside.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1_RWW-umj6hZF2gVkS5ikALWNr8rb1b2B/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">frontside.dxf</a>"
     },
     {
      "t": "p",
-     "html": "Right side.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1lC1Lkx_994d5V2WZbTnS7xbMWmu3hwFH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right side.dxf</a>"
     },
     {
      "t": "p",
-     "html": "Left side .dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1-XQiwCv3TQbvGFk2B-MHQDIKvA_0Ye4v/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left side .dxf</a>"
     },
     {
      "t": "h",
      "text": "Final Design"
     },
     {
-     "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/01.webp",
-     "w": 800,
-     "h": 463
-    },
-    {
      "t": "p",
-     "html": "Box.F3Z"
+     "html": "<a href=\"https://drive.google.com/file/d/1txRirKepRfn0c3R-NWNOgqgrVRvKMrBe/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box.F3Z</a>"
     },
     {
      "t": "h",
@@ -269,14 +263,8 @@
      "html": "Close the door, and press start."
     },
     {
-     "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/02.webp",
-     "w": 529,
-     "h": 458
-    },
-    {
      "t": "p",
-     "html": "Propeller.rld"
+     "html": "<a href=\"https://drive.google.com/file/d/1HDmQG7gLDAzMDbxeo0pTdIE2Gqqhv472/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Propeller.rld</a>"
     }
    ]
   },
@@ -290,12 +278,6 @@
     {
      "t": "p",
      "html": "Using Fritzing app to build my own circuit virtually, as my circuit has a huge number of wires, so that helps me to make the circuit identified and clear for me."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/03.webp",
-     "w": 800,
-     "h": 184
     },
     {
      "t": "h",
@@ -328,6 +310,12 @@
     {
      "t": "li",
      "html": "Steering wheel: I used servo motor and potentiometer."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/01.webp",
+     "w": 800,
+     "h": 1041
     },
     {
      "t": "h",
@@ -1944,23 +1932,21 @@
     },
     {
      "t": "p",
-     "html": "Flow Chart"
-    },
-    {
-     "t": "p",
      "html": "1. Start Game"
     },
     {
      "t": "li",
-     "html": "Start Button Pressed?Yes → Start the Game No → Wait for Start Button"
+     "html": "Start Button Pressed?"
     },
     {
      "t": "li",
-     "html": "Yes → Start the Game"
+     "html": "Yes → Start the Game",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "No → Wait for Start Button"
+     "html": "No → Wait for Start Button",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1984,31 +1970,36 @@
     },
     {
      "t": "li",
-     "html": "Player Button Pressed?Correct Button?Yes → Increment Score and Turn Off LED, Randomly Light Another LEDNo → Continue Waiting for Correct Button and keep the score without increment"
+     "html": "Player Button Pressed?"
     },
     {
      "t": "li",
-     "html": "Correct Button?Yes → Increment Score and Turn Off LED, Randomly Light Another LEDNo → Continue Waiting for Correct Button and keep the score without increment"
+     "html": "Correct Button?",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Yes → Increment Score and Turn Off LED, Randomly Light Another LED"
+     "html": "Yes → Increment Score and Turn Off LED, Randomly Light Another LED",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "No → Continue Waiting for Correct Button and keep the score without increment"
+     "html": "No → Continue Waiting for Correct Button and keep the score without increment",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Time Over?Yes → Show Final ScoreNo → Continue Game Loop"
+     "html": "Time Over?"
     },
     {
      "t": "li",
-     "html": "Yes → Show Final Score"
+     "html": "Yes → Show Final Score",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "No → Continue Game Loop"
+     "html": "No → Continue Game Loop",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -2016,11 +2007,12 @@
     },
     {
      "t": "li",
-     "html": "Switch Pressed?Yes → Turn Relay ON or OFF (Halogen Lamp)"
+     "html": "Switch Pressed?"
     },
     {
      "t": "li",
-     "html": "Yes → Turn Relay ON or OFF (Halogen Lamp)"
+     "html": "Yes → Turn Relay ON or OFF (Halogen Lamp)",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -2052,7 +2044,7 @@
     },
     {
      "t": "p",
-     "html": "Final Code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1wDsW_sef2fN86vyqcRirf6stLM9hLepH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Code.ino</a>"
     }
    ]
   },
@@ -2074,26 +2066,6 @@
     {
      "t": "p",
      "html": "Assembling and Mounting the components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/04.webp",
-     "w": 800,
-     "h": 608
-    },
-    {
-     "t": "p",
-     "html": "Final Result"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/05.webp",
-     "w": 800,
-     "h": 575
-    },
-    {
-     "t": "p",
-     "html": "Final Project Simulation"
     }
    ]
   },
@@ -2131,7 +2103,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mennatullah-mostafa-fun-factory-box/06.webp",
+     "src": "/journals/mennatullah-mostafa-fun-factory-box/02.webp",
      "w": 720,
      "h": 1280
     }
@@ -2143,42 +2115,43 @@
     {
      "t": "p",
      "html": "I would like to learn how to design a printed circuit board (PCB) as the wires problem will not exist and also this will make it an idea for real project and business to start."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1txRirKepRfn0c3R-NWNOgqgrVRvKMrBe/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box.F3Z</a>"
     },
     {
      "t": "p",
-     "html": "Box.F3Z"
+     "html": "<a href=\"https://drive.google.com/file/d/1xeysOGwKUPEtYc6kON91q3nH9DMg2oNC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">X-O.dxf</a>"
     },
     {
      "t": "p",
-     "html": "X-O.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1lC1Lkx_994d5V2WZbTnS7xbMWmu3hwFH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right side</a>"
     },
     {
      "t": "p",
-     "html": "Right side"
+     "html": "<a href=\"https://drive.google.com/file/d/1Poad5mnS_xsJ_q0YQXYcmkgBZwjs0aSZ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top.dxf</a>"
     },
     {
      "t": "p",
-     "html": "Top.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1HDmQG7gLDAzMDbxeo0pTdIE2Gqqhv472/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Propeller.rld</a>"
     },
     {
      "t": "p",
-     "html": "Propeller.rld"
+     "html": "<a href=\"https://drive.google.com/file/d/1_RWW-umj6hZF2gVkS5ikALWNr8rb1b2B/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">frontside.dxf</a>"
     },
     {
      "t": "p",
-     "html": "frontside.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1wDsW_sef2fN86vyqcRirf6stLM9hLepH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Final Code.ino"
-    },
-    {
-     "t": "p",
-     "html": "Left side .dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1-XQiwCv3TQbvGFk2B-MHQDIKvA_0Ye4v/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left side .dxf</a>"
     }
    ]
   }

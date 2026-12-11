@@ -66,7 +66,7 @@
  ],
  "cover": {
   "src": "/journals/lobna-ibrahim-rfid-audio-player/cover.jpg",
-  "w": 788,
+  "w": 1000,
   "h": 1000
  },
  "videos": [
@@ -74,17 +74,13 @@
    "yt": "5Y1Psf6igHE"
   }
  ],
- "words": 2458,
+ "words": 2459,
  "thin": false,
  "excerpt": "I chose it because it can be used for many purposes such as entertainment or education.",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "video",
      "yt": "5Y1Psf6igHE"
@@ -112,11 +108,12 @@
     {
      "t": "p",
      "html": "<a href=\"https://www.instructables.com/Interactive-Arduino-Amiibo-Stand/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.instructables.com/Interactive-Arduino-Amiibo-Stand/</a>"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "h",
      "text": "Tool Chain"
@@ -354,9 +351,16 @@
      "html": "for more details, click <a href=\"https://docs.google.com/document/d/1Nl8ChpG7lo_7wjOKeReSWcG1JG3CaZiR7SuXWyCnZZQ/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>!"
     },
     {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+     "t": "img",
+     "src": "/journals/lobna-ibrahim-rfid-audio-player/01.webp",
+     "w": 800,
+     "h": 890
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Software:"
@@ -446,6 +450,12 @@
      "html": "Also, it controls the sound volume with the potentiometer, or plays and pauses the sound with the push button"
     },
     {
+     "t": "img",
+     "src": "/journals/lobna-ibrahim-rfid-audio-player/02.webp",
+     "w": 800,
+     "h": 875
+    },
+    {
      "t": "p",
      "html": "I chose an external power supply (9V adapter) with a DC power connector and an on/off switch to disconnect or connect the electricity to the Arduino board"
     },
@@ -455,12 +465,13 @@
     },
     {
      "t": "p",
-     "html": "This <a href=\"https://docs.arduino.cc/learn/electronics/power-pins\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>discusses the powering options of Arduino"
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+     "html": "This <a href=\"https://docs.arduino.cc/learn/electronics/power-pins\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a> discusses the powering options of Arduino"
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "li",
      "html": "Including the required libraries"
@@ -500,11 +511,12 @@
     {
      "t": "p",
      "html": "RFID: <a href=\"https://github.com/miguelbalboa/rfid\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://github.com/miguelbalboa/rfid</a>"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "h",
      "text": "Testing the mp3 module"
@@ -536,6 +548,12 @@
     {
      "t": "p",
      "html": "Then, I used this <a href=\"https://drive.google.com/file/d/1fEG36gQ1SkEeEpBDH81X_Osr9RPduLPO/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Testing_RFID.ino</a> file to get the UID of each RFID card and add an ID label on each card (I got the test file from the previous tutorial)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/lobna-ibrahim-rfid-audio-player/03.webp",
+     "w": 800,
+     "h": 1182
     },
     {
      "t": "p",
@@ -666,6 +684,12 @@
      "html": "Note: Avometer was used to determine the +ve &amp; -ve pin of the power connector"
     },
     {
+     "t": "img",
+     "src": "/journals/lobna-ibrahim-rfid-audio-player/04.webp",
+     "w": 800,
+     "h": 1212
+    },
+    {
      "t": "p",
      "html": "Note: I used this <a href=\"https://soundoftext.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">website</a> to create the welcome audio message &amp; the audio of the numbers"
     },
@@ -688,11 +712,12 @@
     {
      "t": "p",
      "html": "finally, the cardholder is added to the top side"
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I would like to thank the sweetest Areej, she helped me a lot in exporting .dxf files from fusion sketches and she suggested me to convert the online design on the front side from .cdr to .dxf format, so that I can use it in LaserWork software"
@@ -700,11 +725,12 @@
     {
      "t": "p",
      "html": "And of course, our amazing instructors Esraa, Nada and Abdelrahman helped me a lot (Thank you 🙏)"
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "It was a challenging project!"
@@ -768,11 +794,12 @@
     {
      "t": "p",
      "html": "Also, I faced many challenges in wiring, and I solved them by visual tracking and using the Avometer"
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "li",
      "html": "Creating a simple GUI to write a number on the new RFID cards instead of using the serial monitor"
@@ -800,11 +827,12 @@
     {
      "t": "li",
      "html": "Adding extra part to hold the mp3 module"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
      "html": "Click <a href=\"https://drive.google.com/drive/folders/1HvwvRAQJ7cBwwIAtbDsGau-aO5r-9vs3?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a> to find all files"

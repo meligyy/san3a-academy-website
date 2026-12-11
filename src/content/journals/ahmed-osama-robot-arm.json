@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-ahmedosama",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/weeks-journal/week-1-journal"
   },
@@ -52,17 +48,13 @@
    "url": "https://sites.google.com/san3atech.com/md22s-ahmedosama/final-project/final-project-showcase"
   }
  ],
- "cover": {
-  "src": "/journals/ahmed-osama-robot-arm/cover.jpg",
-  "w": 500,
-  "h": 324
- },
+ "cover": null,
  "videos": [
   {
    "yt": "_B3gWd3A_SI"
   }
  ],
- "words": 1599,
+ "words": 1592,
  "thin": false,
  "excerpt": "The purpose is to help people and automate some processes. I was inspired by a Kuka robot arm I saw in the college lab.",
  "parts": [
@@ -90,12 +82,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/ahmed-osama-robot-arm/01.webp",
-     "w": 512,
-     "h": 469
-    },
     {
      "t": "li",
      "html": "I used Fusion 360 for creating and assembling the design."
@@ -154,14 +140,6 @@
     },
     {
      "t": "p",
-     "html": "Laser Cutting Process"
-    },
-    {
-     "t": "p",
-     "html": "Laser Cutting Process Video"
-    },
-    {
-     "t": "p",
      "html": "For laser cutting, I added all the dxf files I exported from fusion to be cut using the parameters as follows:"
     },
     {
@@ -175,12 +153,6 @@
     {
      "t": "p",
      "html": "3D Printing Process"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-osama-robot-arm/02.webp",
-     "w": 800,
-     "h": 622
     },
     {
      "t": "p",
@@ -230,12 +202,6 @@
     {
      "t": "p",
      "html": "- Power Supply: Acting as an External Power Source for the motors.\n- Servo Motors: output components in the circuit.\n- Arduino: Used as a Control Unit"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-osama-robot-arm/03.webp",
-     "w": 771,
-     "h": 500
     },
     {
      "t": "p",
@@ -349,30 +315,31 @@
     {
      "t": "p",
      "html": "I would make it to be controlled through a Bluetooth module and a smartphone app, and I would add the gripper to it to make it more perfect."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/u/1/folders/1g6J1QNPZIwjcBLjuenu9qk6dv_T0DkFJ\" rel=\"nofollow ugc noopener\" target=\"_blank\">Motor base STL file</a>"
     },
     {
      "t": "p",
-     "html": "Motor base STL file"
+     "html": "<a href=\"https://drive.google.com/drive/u/1/folders/1g6J1QNPZIwjcBLjuenu9qk6dv_T0DkFJ\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dxf Files of rotating part, links, and sides</a>"
     },
     {
      "t": "p",
-     "html": "Dxf Files of rotating part, links, and sides"
+     "html": "<a href=\"https://drive.google.com/drive/u/1/folders/1g6J1QNPZIwjcBLjuenu9qk6dv_T0DkFJ\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion \"F3D\" files of the project parts</a>"
     },
     {
      "t": "p",
-     "html": "Fusion \"F3D\" files of the project parts"
+     "html": "<a href=\"https://www.tinkercad.com/things/kKYpn3JDdcE\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinker-Cad Simulation</a>"
     },
     {
      "t": "p",
-     "html": "Tinker-Cad Simulation"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno Code."
+     "html": "<a href=\"https://drive.google.com/drive/u/1/folders/1g6J1QNPZIwjcBLjuenu9qk6dv_T0DkFJ\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Uno Code.</a>"
     }
    ]
   }

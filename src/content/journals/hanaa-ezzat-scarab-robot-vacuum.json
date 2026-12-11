@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-hanaaezzat",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/home"
-  },
-  {
    "title": "Week 1 Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-hanaaezzat/week-1-journal"
   },
@@ -59,16 +55,19 @@
  },
  "videos": [
   {
-   "yt": "tn3T1F4U9q4"
-  },
-  {
    "yt": "0jNwF3EyFvc"
   },
   {
    "yt": "Fjy3K5oFV5s"
+  },
+  {
+   "yt": "nt-44j15xeI"
+  },
+  {
+   "yt": "nUas-A0THDo"
   }
  ],
- "words": 1379,
+ "words": 1382,
  "thin": false,
  "excerpt": "My project is a robot vacuum cleaner that moves around the place and cleans the ground by suction of the existing waste the shape was inspired by the scarab so I called it the scarab🐞.",
  "parts": [
@@ -89,16 +88,13 @@
     },
     {
      "t": "video",
-     "yt": "tn3T1F4U9q4"
-    },
-    {
-     "t": "video",
      "yt": "0jNwF3EyFvc"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "Software"
@@ -118,22 +114,6 @@
     {
      "t": "p",
      "html": "I drew a circle with a diameter of 27 cm and cut it with a line from above and below and then I divided it from the middle (because the sheet of wood used is less long than the members of the circle) and then I made a flange from the sheet metal list measuring 12 cm (height of the sides) and then I made individuals for the curve using the unfold command from the sheet metal list and then I made a new sketch on the individuals resulting from the previous operation and then I made a project to take the outer lines of the individuals and then I drew lines Living Hinge and I used the video below where after finishing the sketch I made an extrude the living Hinge from the Surface menu for Living Hinge lines and then I made a thicken for the previous extrude from the Surface menu as well and then I made a combined command from the Solid list Then I copied the side I drew earlier to make engagements to hold the sides together Then I saved the file in dxf format."
-    },
-    {
-     "t": "p",
-     "html": "step 1"
-    },
-    {
-     "t": "p",
-     "html": "step 3"
-    },
-    {
-     "t": "p",
-     "html": "step 2"
-    },
-    {
-     "t": "p",
-     "html": "step4"
     },
     {
      "t": "p",
@@ -173,15 +153,7 @@
     },
     {
      "t": "p",
-     "html": "Cura,"
-    },
-    {
-     "t": "p",
      "html": "It is an open-source slicing software for 3D printers. It opens (.stl) files of the object to-be-printed design and it produces the code which the 3D printer follows to print the model correctly."
-    },
-    {
-     "t": "p",
-     "html": "Laser work"
     },
     {
      "t": "p",
@@ -194,10 +166,6 @@
     {
      "t": "p",
      "html": "3D Printer ( Prusa i3 mk2 )"
-    },
-    {
-     "t": "p",
-     "html": "Materials"
     },
     {
      "t": "h",
@@ -226,6 +194,12 @@
     {
      "t": "p",
      "html": "All parts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/01.webp",
+     "w": 800,
+     "h": 597
     }
    ]
   },
@@ -241,62 +215,8 @@
      "html": "Software"
     },
     {
-     "t": "img",
-     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/01.webp",
-     "w": 393,
-     "h": 126
-    },
-    {
-     "t": "p",
-     "html": "arduino uno"
-    },
-    {
-     "t": "p",
-     "html": "DC Motor"
-    },
-    {
-     "t": "p",
-     "html": "Fan"
-    },
-    {
-     "t": "p",
-     "html": "USB"
-    },
-    {
-     "t": "p",
-     "html": "Ultrasonic Sensor"
-    },
-    {
-     "t": "p",
-     "html": "on/ off switch"
-    },
-    {
-     "t": "p",
-     "html": "Wires"
-    },
-    {
-     "t": "p",
-     "html": "breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Battery"
-    },
-    {
-     "t": "p",
-     "html": "Wheel"
-    },
-    {
      "t": "p",
      "html": "Metal Caster Wheel 20 mm"
-    },
-    {
-     "t": "p",
-     "html": "Motor Driver"
-    },
-    {
-     "t": "p",
-     "html": "Screws"
     },
     {
      "t": "p",
@@ -305,6 +225,12 @@
     {
      "t": "p",
      "html": "I wired the circuit according to the following scheme:"
+    },
+    {
+     "t": "img",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/02.webp",
+     "w": 275,
+     "h": 110
     },
     {
      "t": "p",
@@ -358,19 +284,40 @@
     },
     {
      "t": "img",
-     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/02.webp",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/03.webp",
      "w": 800,
-     "h": 647
+     "h": 519
     },
     {
      "t": "img",
-     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/03.webp",
+     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/04.webp",
      "w": 800,
-     "h": 601
+     "h": 519
     },
     {
      "t": "video",
      "yt": "Fjy3K5oFV5s"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "had no idea how living hinge works so I searched 🔎on Google and found this great video."
+    },
+    {
+     "t": "video",
+     "yt": "nt-44j15xeI"
+    },
+    {
+     "t": "p",
+     "html": "Also during the programming of the code I did not understand the comparison part so I searched 🔎 in Google and found this code with an explanation of it in this video."
+    },
+    {
+     "t": "video",
+     "yt": "nUas-A0THDo"
     }
    ]
   },
@@ -382,22 +329,8 @@
      "html": "During the design process I needed to make holes in the base and top in order to install the sides in it but when I drew this protrusion on the living hinge and I made extrude for it and then dropped it on the base I found that there was a deviation in extrude because it was drawn in 3D and not 2D so I asked for help from Mohannad and suggested to me that I make the holes at the center lines"
     },
     {
-     "t": "img",
-     "src": "/journals/hanaa-ezzat-scarab-robot-vacuum/04.webp",
-     "w": 441,
-     "h": 658
-    },
-    {
      "t": "p",
      "html": "During the laser cutting process I needed to scan the parts shown in the picture below and I found that when I select the lines to do the scanning the area is not specified so I asked for help from menna and she explained to me that each space must be closed and separate from the other and I did that already and succeeded with this method."
-    },
-    {
-     "t": "p",
-     "html": "Before modification"
-    },
-    {
-     "t": "p",
-     "html": "After modification"
     },
     {
      "t": "p",
@@ -405,28 +338,13 @@
     },
     {
      "t": "p",
-     "html": "Before modification"
-    },
-    {
-     "t": "p",
-     "html": "After modification"
-    },
-    {
-     "t": "p",
      "html": "While printing the shape shown in the picture below I did not do ...... So while printing it moved from a position and the process of printing it failed 😓 🥴the first time so I modified the settings again and it succeeded 😊 the next time."
-    },
-    {
-     "t": "p",
-     "html": "Before modification"
-    },
-    {
-     "t": "p",
-     "html": "After modification"
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "If I had more time ⏳🕜 I would have added a servo motor so that the vacuum cleaner could overcome obstacles for ease and I would have added Bluetooth Medual so that the vacuum cleaner would be controlled remotely."
@@ -442,43 +360,35 @@
    "blocks": [
     {
      "t": "p",
-     "html": "fusion 360[ f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1FsBYiUAMgNihV0H_kZ7qZeaV1WziqXaP/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion 360[ f3d]</a>"
     },
     {
      "t": "p",
-     "html": "Scarab [ DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/13BfDDCVCO8un_oubnMm1YSB4C2HVZ0WC/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Scarab [ DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Scarab [rld]"
+     "html": "<a href=\"https://drive.google.com/file/d/17bEEqlWR0YojwOQ8ibxWqHqZ8GdTiKHs/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Scarab [rld]</a>"
     },
     {
      "t": "p",
-     "html": "Ultrasonic stand [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1A4oPRiY9Z42kNE-RnhEQ-rESof4gMi7r/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ultrasonic stand [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Brush [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/18h395eL7Lnv7RzGeUaIVQygbL2rRK-Tz/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Brush [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Pipe [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1zL_Rpint23WA4Kjpn3jd1FM3z9EejuUi/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Pipe [STL]</a>"
     },
     {
      "t": "p",
-     "html": "code"
+     "html": "<a href=\"https://drive.google.com/file/d/1B5R8KCUnZjw9Lgr2bIt7MWkVM2WCcF0q/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">code</a>"
     },
     {
      "t": "p",
-     "html": "Video 1"
-    },
-    {
-     "t": "p",
-     "html": "Video 2"
-    },
-    {
-     "t": "p",
-     "html": "Video 3"
+     "html": "<a href=\"https://drive.google.com/file/d/12Z3MoLMF4rHgsm7LheNMMz8QLbGR1Bnj/view?usp=drivesdk\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video 2</a>"
     }
    ]
   }

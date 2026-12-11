@@ -58,7 +58,7 @@
   "h": 620
  },
  "videos": [],
- "words": 4628,
+ "words": 4289,
  "thin": false,
  "excerpt": "My relationship with focus is... complicated to say the least, I've got approximately 70 browser tabs open at any given point in time, half of which I do not remember what are for, But I'd argue that…",
  "parts": [
@@ -134,12 +134,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/01.webp",
-     "w": 640,
-     "h": 201
-    },
     {
      "t": "h",
      "text": "𓊈 fusioncad 𓊉"
@@ -462,15 +456,13 @@
     },
     {
      "t": "li",
-     "html": "Cut: Speed: 10, Power: 65Engrave: Speed: 250, Power: 60, Direction: X Uni-Direction"
+     "html": "Cut: Speed: 10, Power: 65",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Cut: Speed: 10, Power: 65"
-    },
-    {
-     "t": "li",
-     "html": "Engrave: Speed: 250, Power: 60, Direction: X Uni-Direction"
+     "html": "Engrave: Speed: 250, Power: 60, Direction: X Uni-Direction",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -498,31 +490,33 @@
     },
     {
      "t": "li",
-     "html": "Layer Height: 0.2 mmInfill: 10%Supports: Not needed as print is stable.Brim: Not needed as contact surface is large.Orientation: Default orientation was flat and printablePrinting Temperature: 215°C"
+     "html": "Layer Height: 0.2 mm",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Layer Height: 0.2 mm"
+     "html": "Infill: 10%",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Infill: 10%"
+     "html": "Supports: Not needed as print is stable.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Supports: Not needed as print is stable."
+     "html": "Brim: Not needed as contact surface is large.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Brim: Not needed as contact surface is large."
+     "html": "Orientation: Default orientation was flat and printable",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Orientation: Default orientation was flat and printable"
-    },
-    {
-     "t": "li",
-     "html": "Printing Temperature: 215°C"
+     "html": "Printing Temperature: 215°C",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -537,12 +531,8 @@
      "html": "Now, I am by no means an artist, But I tried my best at coloring the project, Take a look!"
     },
     {
-     "t": "p",
-     "html": "Fully assembled"
-    },
-    {
      "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/02.webp",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/01.webp",
      "w": 800,
      "h": 661
     }
@@ -554,12 +544,6 @@
     {
      "t": "h",
      "text": "tools ⬣ software ⬣ components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/03.webp",
-     "w": 433,
-     "h": 474
     },
     {
      "t": "h",
@@ -615,23 +599,27 @@
     },
     {
      "t": "li",
-     "html": "RGB LED - Provides visual feedback about the current mode using color coding:White: Work mode (25 min)Green: Short break (5 min)Blue: Long break (15 min)Yellow: Pause mode"
+     "html": "RGB LED - Provides visual feedback about the current mode using color coding:"
     },
     {
      "t": "li",
-     "html": "White: Work mode (25 min)"
+     "html": "White: Work mode (25 min)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Green: Short break (5 min)"
+     "html": "Green: Short break (5 min)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Blue: Long break (15 min)"
+     "html": "Blue: Long break (15 min)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Yellow: Pause mode"
+     "html": "Yellow: Pause mode",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -808,19 +796,22 @@
     },
     {
      "t": "li",
-     "html": "beep(note, duration) plays a single tone:tone() starts the buzzer at the given frequency.delay(duration * 1.3) keeps it on slightly longer.noTone() stops the sound."
+     "html": "beep(note, duration) plays a single tone:"
     },
     {
      "t": "li",
-     "html": "tone() starts the buzzer at the given frequency."
+     "html": "tone() starts the buzzer at the given frequency.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "delay(duration * 1.3) keeps it on slightly longer."
+     "html": "delay(duration * 1.3) keeps it on slightly longer.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "noTone() stops the sound."
+     "html": "noTone() stops the sound.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -852,23 +843,27 @@
     },
     {
      "t": "li",
-     "html": "drawCentered:Takes any string (text), position (y), size (textSize), and screen rotation (rotation).Uses getTextBounds to measure the width/height of the textCalculates the horizontal offset so the text is perfectly centered based on whether the screen is rotated (128px wide vs 64px wide).Moves the cursor and prints the text."
+     "html": "drawCentered:"
     },
     {
      "t": "li",
-     "html": "Takes any string (text), position (y), size (textSize), and screen rotation (rotation)."
+     "html": "Takes any string (text), position (y), size (textSize), and screen rotation (rotation).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Uses getTextBounds to measure the width/height of the text"
+     "html": "Uses getTextBounds to measure the width/height of the text",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Calculates the horizontal offset so the text is perfectly centered based on whether the screen is rotated (128px wide vs 64px wide)."
+     "html": "Calculates the horizontal offset so the text is perfectly centered based on whether the screen is rotated (128px wide vs 64px wide).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Moves the cursor and prints the text."
+     "html": "Moves the cursor and prints the text.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -908,43 +903,51 @@
     },
     {
      "t": "li",
-     "html": "For WORK, BREAK5, and BREAK15:The session length is set (25, 5, or 15 minutes).If we didn’t come from PAUSE, the timer resets to a full session.The timer starts running (timerRunning = true) and lastUpdate is refreshed with millis().A sound cue is played to confirm the change.The RGB LED is set to a unique color for that mode."
+     "html": "For WORK, BREAK5, and BREAK15:"
     },
     {
      "t": "li",
-     "html": "The session length is set (25, 5, or 15 minutes)."
+     "html": "The session length is set (25, 5, or 15 minutes).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If we didn’t come from PAUSE, the timer resets to a full session."
+     "html": "If we didn’t come from PAUSE, the timer resets to a full session.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The timer starts running (timerRunning = true) and lastUpdate is refreshed with millis()."
+     "html": "The timer starts running (timerRunning = true) and lastUpdate is refreshed with millis().",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "A sound cue is played to confirm the change."
+     "html": "A sound cue is played to confirm the change.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The RGB LED is set to a unique color for that mode."
+     "html": "The RGB LED is set to a unique color for that mode.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "For PAUSE:The timer is stopped (timerRunning = false).A different pause sound is played.The LED is set to a distinct pause color."
+     "html": "For PAUSE:"
     },
     {
      "t": "li",
-     "html": "The timer is stopped (timerRunning = false)."
+     "html": "The timer is stopped (timerRunning = false).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "A different pause sound is played."
+     "html": "A different pause sound is played.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The LED is set to a distinct pause color."
+     "html": "The LED is set to a distinct pause color.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -956,55 +959,64 @@
     },
     {
      "t": "li",
-     "html": "Serial &amp; I²C setup:Serial.begin(9600) opens a serial connection for debugging.Wire.begin() starts I²C communication for the OLED and MPU6050."
+     "html": "Serial &amp; I²C setup:"
     },
     {
      "t": "li",
-     "html": "Serial.begin(9600) opens a serial connection for debugging."
+     "html": "Serial.begin(9600) opens a serial connection for debugging.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Wire.begin() starts I²C communication for the OLED and MPU6050."
+     "html": "Wire.begin() starts I²C communication for the OLED and MPU6050.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "OLED setup:display.begin(...) initializes the screen at address 0x3C.If initialization fails, the program stops with an error message.The display is cleared and text color set to white for later drawing."
+     "html": "OLED setup:"
     },
     {
      "t": "li",
-     "html": "display.begin(...) initializes the screen at address 0x3C."
+     "html": "display.begin(...) initializes the screen at address 0x3C.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If initialization fails, the program stops with an error message."
+     "html": "If initialization fails, the program stops with an error message.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The display is cleared and text color set to white for later drawing."
+     "html": "The display is cleared and text color set to white for later drawing.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "MPU6050 setup:mpu.initialize() configures the gyrosensor.mpu.testConnection() checks communication, if it fails, it also stops with an error message."
+     "html": "MPU6050 setup:"
     },
     {
      "t": "li",
-     "html": "mpu.initialize() configures the gyrosensor."
+     "html": "mpu.initialize() configures the gyrosensor.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "mpu.testConnection() checks communication, if it fails, it also stops with an error message."
+     "html": "mpu.testConnection() checks communication, if it fails, it also stops with an error message.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Pins setup:The RGB pins are set as outputs, the button as input.setColor(false, false, false) ensures the LED starts off."
+     "html": "Pins setup:"
     },
     {
      "t": "li",
-     "html": "The RGB pins are set as outputs, the button as input."
+     "html": "The RGB pins are set as outputs, the button as input.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "setColor(false, false, false) ensures the LED starts off."
+     "html": "setColor(false, false, false) ensures the LED starts off.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1048,23 +1060,27 @@
     },
     {
      "t": "li",
-     "html": "Checks orientation to assign a Mode:Upright = WORKTilt one way = BREAK5Tilt opposite = BREAK15Upside down = PAUSE"
+     "html": "Checks orientation to assign a Mode:"
     },
     {
      "t": "li",
-     "html": "Upright = WORK"
+     "html": "Upright = WORK",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Tilt one way = BREAK5"
+     "html": "Tilt one way = BREAK5",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Tilt opposite = BREAK15"
+     "html": "Tilt opposite = BREAK15",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Upside down = PAUSE"
+     "html": "Upside down = PAUSE",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1145,34 +1161,6 @@
     },
     {
      "t": "p",
-     "html": "Connecting the push button."
-    },
-    {
-     "t": "p",
-     "html": "Connecting the jack barrel."
-    },
-    {
-     "t": "p",
-     "html": "Connecting the RGB LED."
-    },
-    {
-     "t": "p",
-     "html": "Connecting the MPU6050."
-    },
-    {
-     "t": "p",
-     "html": "Connecting the Buzzer."
-    },
-    {
-     "t": "p",
-     "html": "Connecting the OLED Display."
-    },
-    {
-     "t": "p",
-     "html": "Full Circuit"
-    },
-    {
-     "t": "p",
      "html": "Everything seems to be working well, Let's move on."
     },
     {
@@ -1181,19 +1169,19 @@
     },
     {
      "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/04.webp",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/02.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/03.webp",
      "w": 800,
      "h": 800
     },
     {
      "t": "p",
      "html": "All connected and secured, now let's put the cube together with M3 screws"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/05.webp",
-     "w": 800,
-     "h": 656
     },
     {
      "t": "p",
@@ -1260,12 +1248,6 @@
     {
      "t": "p",
      "html": "All of those mistakes stemmed from the fact I was convinced it was easy and wasn't going to take much time.\nThe truth is, it was easy, but my approach made it unnecessarily difficult.\nWhat was my approach?\nI wanted to record the ranges in which each orientation had, then use these ranges to dictate transitional conditions.\nBasically, Imagine that when X is lower than 0.40 and higher than 0.10, the orientation is upright, and so on and so forth for all other cases.\nThis could probably work, but it needed a lot of calibration and edge case testing.\nHow did I rectify my mistakes?\nI began to actually think about what I need to do, the sensor checks acceleration data on all X, Y, and Z axes, We need to check for one plane's rotation, the same plane as the front face, which happened to be the X-Z plane.\nNow, there are four possible orientations, Let's see what each orientation outputs in terms of acceleration data, after testing I got:\nUpright: X = -1, Z = 0\nLeft: X = 0, Z = 1\nRight: X = 0, Z = -1\nUpside down: X = 1, Z = 0\nThis data makes perfect sense, and Y was of course always 0 so its data was irrelevant.\nBut it did have a lot of noise, which means I'll need to do complex checking for ranges (ex: 0.9 &lt; X &lt; 1.1 &amp;&amp; -0.1 &lt; Z &lt; 0.1)\nBut what If I rounded the noisy data FIRST, then simply checked for complete integers? That'd be a much simpler approach.\nAnd it worked flawlessly."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-nasr-momo-smart-pomodoro-timer/06.webp",
-     "w": 526,
-     "h": 397
     }
    ]
   },
@@ -1279,34 +1261,35 @@
     {
      "t": "p",
      "html": "I’d also enhance the GUI further by adding animations, borders, and visual effects, since the OLED display is more than capable of handling fast and complex visuals."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1vxoCL1WDmrmgsi8znOaUcHqHUewRZ7Yu/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">YousefNasr_Momo.f3d</a>"
     },
     {
      "t": "p",
-     "html": "YousefNasr_Momo.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/18xm0JN9VXI6smxuKkspcp95RfV1gimHT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket With Captive Nut.f3d</a>"
     },
     {
      "t": "p",
-     "html": "Bracket With Captive Nut.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1mVRKOwWhlXv7tn76R-MwOq6rxNUAAYdS/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket With Captive Nut.stl</a>"
     },
     {
      "t": "p",
-     "html": "Bracket With Captive Nut.stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1AqngZAYmMy2Cy9TnSBzKYil7SiwiY835/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">YousefNasr_Momo.dxf</a>"
     },
     {
      "t": "p",
-     "html": "YousefNasr_Momo.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1bciMiDACC57wch8_htp8haOoHfvjEGRc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">YousefNasr_Code.ino</a>"
     },
     {
      "t": "p",
-     "html": "YousefNasr_Code.ino"
-    },
-    {
-     "t": "p",
-     "html": "YousefNasr_Circuit.fzz"
+     "html": "<a href=\"https://drive.google.com/file/d/1kxPvZV58t2OVel_zvhGNb-Ir7gWz26SI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">YousefNasr_Circuit.fzz</a>"
     }
    ]
   }

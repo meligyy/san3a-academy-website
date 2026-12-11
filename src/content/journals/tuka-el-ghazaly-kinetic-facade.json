@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-tukaelghazaly",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-tukaelghazaly/home"
-  },
-  {
    "title": "Week I – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-tukaelghazaly/week-i-journal"
   },
@@ -58,7 +54,7 @@
   "h": 856
  },
  "videos": [],
- "words": 607,
+ "words": 594,
  "thin": false,
  "excerpt": "The project is about designing a kinetic façade — a building envelope that moves or adapts dynamically depending on external conditions (sunlight, heat, wind, user needs). Instead of a static façade,…",
  "parts": [
@@ -86,10 +82,6 @@
      "html": "It can create aesthetic dynamism — the building feels alive."
     },
     {
-     "t": "h",
-     "text": "2. Why I Care About This"
-    },
-    {
      "t": "p",
      "html": "I care about this project because:"
     },
@@ -110,12 +102,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/tuka-el-ghazaly-kinetic-facade/01.webp",
-     "w": 800,
-     "h": 327
-    },
     {
      "t": "h",
      "text": "Rack and pinion"
@@ -149,8 +135,8 @@
      "text": "Create a blocker to ensure the mechanism does not fall out"
     },
     {
-     "t": "h",
-     "text": "Align the servo motor with the gear and add holes to add 3mm nails and nuts"
+     "t": "p",
+     "html": "Align the servo motor with the gear and add holes to add 3mm nails and nuts"
     },
     {
      "t": "h",
@@ -165,8 +151,8 @@
      "text": "Build all sides"
     },
     {
-     "t": "h",
-     "text": "For the top enclosure, don't for get an opening for the wires and the sensors."
+     "t": "p",
+     "html": "For the top enclosure, don't for get an opening for the wires and the sensors."
     },
     {
      "t": "h",
@@ -237,48 +223,14 @@
      "html": "Lazer Cut"
     },
     {
-     "t": "p",
-     "html": "Laser Parameter"
+     "t": "img",
+     "src": "/journals/tuka-el-ghazaly-kinetic-facade/01.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
      "html": "Set the Plywood 3mm"
-    },
-    {
-     "t": "p",
-     "html": "Stablize it"
-    },
-    {
-     "t": "p",
-     "html": "Dont forget to focus"
-    },
-    {
-     "t": "p",
-     "html": "Download the File"
-    },
-    {
-     "t": "p",
-     "html": "3D Print"
-    },
-    {
-     "t": "p",
-     "html": "Upload the pieces"
-    },
-    {
-     "t": "p",
-     "html": "Fix the parameters"
-    },
-    {
-     "t": "p",
-     "html": "Clean the sheet"
-    },
-    {
-     "t": "p",
-     "html": "Load the Filament"
-    },
-    {
-     "t": "p",
-     "html": "Watch the first layer"
     },
     {
      "t": "img",
@@ -330,32 +282,6 @@
     {
      "t": "p",
      "html": "Figuring out how to power the project wasn’t as easy as I thought. At first, I wanted to use just one power source for everything, but that didn’t really work. The Arduino needs around 9V to run properly, while the servo motor can only take 5V. If I gave the servo 9V, it would probably burn out. If I gave the Arduino only 5V, it wouldn’t be as stable. So the best solution was to give each one what it needs: the Arduino runs on a 9V battery, and the servo has its own 5V battery. This way both parts get the right amount of power, and the system runs smoothly without problems. To make it clear, I marked the inputs as “Arduino: 9V” and “Servo: 5V” so there’s no confusion when plugging them in."
-    },
-    {
-     "t": "img",
-     "src": "/journals/tuka-el-ghazaly-kinetic-facade/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "Servo Motor"
-    },
-    {
-     "t": "p",
-     "html": "Arduino"
-    },
-    {
-     "t": "p",
-     "html": "9V Adapter"
-    },
-    {
-     "t": "p",
-     "html": "5V Adapter"
-    },
-    {
-     "t": "p",
-     "html": "LDR Sensor"
     }
    ]
   },
@@ -376,6 +302,12 @@
      "html": "Connect components with tslots and bracket"
     },
     {
+     "t": "img",
+     "src": "/journals/tuka-el-ghazaly-kinetic-facade/03.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
      "t": "p",
      "html": "Set the pinion component in the gear"
     },
@@ -388,12 +320,6 @@
     {
      "t": "p",
      "html": "Attach it to the bakc frame"
-    },
-    {
-     "t": "img",
-     "src": "/journals/tuka-el-ghazaly-kinetic-facade/05.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "p",
@@ -431,7 +357,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/tuka-el-ghazaly-kinetic-facade/06.webp",
+     "src": "/journals/tuka-el-ghazaly-kinetic-facade/05.webp",
      "w": 800,
      "h": 800
     },
@@ -471,42 +397,31 @@
     {
      "t": "p",
      "html": "Make the project on a bigger scale, I want to make a wall full of the the kinetic module. Perhaps I will make an architectural project with this prototype. In addition, I am curious if i added an LED hexagonal frame to create and nice aesthetics."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1SOTrZwQYvyGowtErrzStoxoOZ11uSJ0M/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code</a>"
     },
     {
      "t": "p",
-     "html": "Closed Facade"
+     "html": "<a href=\"https://drive.google.com/file/d/1-mr-aQ_2vo-Bh6feJB5flNeDwFzhRNPP/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Acrylic DXF</a>"
     },
     {
      "t": "p",
-     "html": "Half open half close"
+     "html": "<a href=\"https://drive.google.com/file/d/1mpNUXhVVEP6QY2fEhuV26r64VVNX8xhy/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion File</a>"
     },
     {
      "t": "p",
-     "html": "Building"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "html": "<a href=\"https://drive.google.com/file/d/1Ni57KLIMZ8eXigiYiZeqli7__2k1ip03/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Wood DXF</a>"
     },
     {
      "t": "p",
-     "html": "Code"
-    },
-    {
-     "t": "p",
-     "html": "Acrylic DXF"
-    },
-    {
-     "t": "p",
-     "html": "Fusion File"
-    },
-    {
-     "t": "p",
-     "html": "Wood DXF"
-    },
-    {
-     "t": "p",
-     "html": "3D Print STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1h0o2QiJJoeqYJZabtJ5FQWjbJZCpRGa5/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D Print STL</a>"
     }
    ]
   }

@@ -58,17 +58,13 @@
   "h": 564
  },
  "videos": [],
- "words": 2006,
+ "words": 1958,
  "thin": false,
  "excerpt": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Similar device to Rolly."
-    },
     {
      "t": "p",
      "html": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and announcing the measurement through audio feedback. It provides precise, real-time readings in centimeters, helping blind students perform laboratory and classroom measurements independently."
@@ -78,12 +74,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/alaa-soliman-rolly/01.webp",
-     "w": 800,
-     "h": 395
-    },
     {
      "t": "p",
      "html": "I used Autodesk Fusion 360 to create the model and to import the electronics components."
@@ -110,15 +100,7 @@
     },
     {
      "t": "p",
-     "html": "Sides"
-    },
-    {
-     "t": "p",
      "html": "I created full-defined sketched with all features I need to include. Then, using the extrude command, I created bodies from those sketches. Further, I used the joint command to assemble the sides."
-    },
-    {
-     "t": "p",
-     "html": "Importing the Electronics"
     },
     {
      "t": "p",
@@ -143,10 +125,6 @@
     {
      "t": "p",
      "html": "Doing the section analysis to view the available spaces for jumper wires."
-    },
-    {
-     "t": "p",
-     "html": "Importing the logo"
     },
     {
      "t": "p",
@@ -214,10 +192,6 @@
     },
     {
      "t": "p",
-     "html": "3D printing"
-    },
-    {
-     "t": "p",
      "html": "The slicing parameters as shown in the screen"
     },
     {
@@ -246,7 +220,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/alaa-soliman-rolly/02.webp",
+     "src": "/journals/alaa-soliman-rolly/01.webp",
      "w": 800,
      "h": 459
     }
@@ -304,12 +278,6 @@
      "html": "Function: Displays live distance readings for quick visual confirmation."
     },
     {
-     "t": "img",
-     "src": "/journals/alaa-soliman-rolly/03.webp",
-     "w": 800,
-     "h": 465
-    },
-    {
      "t": "p",
      "html": "The Rolly device is powered by a 9 V adapter."
     },
@@ -353,10 +321,6 @@
     {
      "t": "li",
      "html": "DFRobotDFPlayerMini – Simplifies sending play/volume commands to the MP3 module."
-    },
-    {
-     "t": "p",
-     "html": "Part of the code"
     },
     {
      "t": "p",
@@ -429,10 +393,6 @@
     {
      "t": "li",
      "html": "If the whole number is zero, it simply plays the audio file “zero.” Otherwise it breaks the number into digits from left to right. It finds the largest divisor of 10 (div) to isolate each digit. For example, if whole is 123, it plays “1,” then “2,” then “3.” After each digit it waits about 800 ms to give the DFPlayer time to start the next file. It plays the “point” file, then the two decimal digits individually—again with short delays. Finally it plays the file for “centimeters,” waits a second, and ends. The audio files must be pre-loaded on the DFPlayer’s SD card in folder 1 with specific file numbers: 001.mp3 through 010.mp3 for digits 0–9, 011.mp3 for “point,” 012.mp3 for “centimeters,” and so on. So if the measured distance is 12.34 cm, the playback sequence is: One Two point Three Four centimeters."
-    },
-    {
-     "t": "p",
-     "html": "Part of the code"
     }
    ]
   },
@@ -502,12 +462,6 @@
     {
      "t": "li",
      "html": "Load the Arduino sketch through the Arduino IDE, ensuring the DFPlayer SD card contains the pre-recorded distance audio files (I created the Audio files using AI TTS tool in the references section below)."
-    },
-    {
-     "t": "img",
-     "src": "/journals/alaa-soliman-rolly/04.webp",
-     "w": 800,
-     "h": 454
     }
    ]
   },
@@ -533,9 +487,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/alaa-soliman-rolly/05.webp",
+     "src": "/journals/alaa-soliman-rolly/02.webp",
      "w": 800,
-     "h": 447
+     "h": 446
     },
     {
      "t": "p",
@@ -581,70 +535,59 @@
     {
      "t": "p",
      "html": "working on improving the design and make it more smaller and user friendly. Also, I have more ideas to take the mechanism to the next level, and I will work on it very soon."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1FeBI_21FjVtxJjhnm18jepxt8tpeSq5j/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Back [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZxSGC2jxMXmC5XsTvIsfR4sw5FsMXirI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Base [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1oqQINclealey8Unl0LsFhqpqEuVAnf9O/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Front [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1LvMv0fyNwyiAY4xIN8KLRKVi_zf320vM/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Side [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1WEvSKrEobRAezztttYvbqPM37mxw830m/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side 2 [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Side 2 [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZxSGC2jxMXmC5XsTvIsfR4sw5FsMXirI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Base [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1Ru5YmSfmZuB8GRo7obOvQXHOp34CQYb7/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"
     },
     {
      "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://drive.google.com/file/d/1E9oBcR94ejzmgujmEcroUaPgM60Nf6jO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D printing [gcode]</a>"
     },
     {
      "t": "p",
-     "html": "3D printing [gcode]"
+     "html": "<a href=\"https://drive.google.com/file/d/1loUIIS6L_nIXSeuegP2v-wdWa2eXhFam/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Sensor mount [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Sensor mount [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1xjgOvpFeWx_6ijrOKN4sOAT65264NeHf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Wheel mount [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Wheel mount [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1yMRt7ZhwWIXPJp3wgGaSL8MZ_KxJ5xIC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Bracket [STL]"
-    },
-    {
-     "t": "p",
-     "html": "Code"
-    },
-    {
-     "t": "p",
-     "html": "Code [INO]"
-    },
-    {
-     "t": "p",
-     "html": "Resources"
-    },
-    {
-     "t": "p",
-     "html": "Optical Encoders"
+     "html": "<a href=\"https://drive.google.com/file/d/17GKD-Qbp9DBdhk3ksqFT_PjYN7ASl3Tp/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [INO]</a>"
     },
     {
      "t": "p",
@@ -652,15 +595,7 @@
     },
     {
      "t": "p",
-     "html": "What is the Difference between Absolute and Incremental Encoders?"
-    },
-    {
-     "t": "p",
      "html": "<a href=\"https://www.youtube.com/watch?v=-Qk--Sjgq78\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=-Qk--Sjgq78</a>"
-    },
-    {
-     "t": "p",
-     "html": "Encoders types"
     },
     {
      "t": "p",
@@ -668,15 +603,7 @@
     },
     {
      "t": "p",
-     "html": "How do Scroll Wheels Work?"
-    },
-    {
-     "t": "p",
      "html": "<a href=\"https://www.youtube.com/watch?v=-HVKm5fIUA8\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=-HVKm5fIUA8</a>"
-    },
-    {
-     "t": "p",
-     "html": "Audio Trimmer"
     },
     {
      "t": "p",
@@ -684,15 +611,7 @@
     },
     {
      "t": "p",
-     "html": "AI TTS tool"
-    },
-    {
-     "t": "p",
      "html": "<a href=\"https://elevenlabs.io/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://elevenlabs.io/</a>"
-    },
-    {
-     "t": "p",
-     "html": "Audio converter"
     },
     {
      "t": "p",

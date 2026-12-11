@@ -55,14 +55,14 @@
  "cover": {
   "src": "/journals/mohamed-sameh-reconnect-box/cover.jpg",
   "w": 1000,
-  "h": 619
+  "h": 562
  },
  "videos": [
   {
    "yt": "8NBgzttpDw0"
   }
  ],
- "words": 1528,
+ "words": 1485,
  "thin": false,
  "excerpt": "I am bothered by the way I use my smartphone and my inability in many cases to give it up, as well as the constant distraction of my attention, and its intrusion into my life and my thinking, even in…",
  "parts": [
@@ -115,12 +115,6 @@
      "html": "The main tools and software utilities during this stage:"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/01.webp",
-     "w": 512,
-     "h": 512
-    },
-    {
      "t": "p",
      "html": "The main project body is a box with 6 sides, The top side is composed from two parts. one part as the door and the other for receiving the servo horn that will act as the locker mechanism. So the whole box is composed from 7 parts."
     },
@@ -142,10 +136,6 @@
     },
     {
      "t": "p",
-     "html": "Joining Process shot."
-    },
-    {
-     "t": "p",
      "html": "This one of four sides with t-slot to carry a \"screw and nut\" to get well fixed sides."
     },
     {
@@ -162,14 +152,6 @@
     },
     {
      "t": "p",
-     "html": "Joining Process shot."
-    },
-    {
-     "t": "p",
-     "html": "The extruded main base."
-    },
-    {
-     "t": "p",
      "html": "The second part of the door and this is the fixed part."
     },
     {
@@ -179,10 +161,6 @@
     {
      "t": "p",
      "html": "How I utilize Mirror option to make design process more easier."
-    },
-    {
-     "t": "p",
-     "html": "Joining Process shot."
     },
     {
      "t": "p",
@@ -218,23 +196,11 @@
     },
     {
      "t": "p",
-     "html": "Laser cut machine."
-    },
-    {
-     "t": "p",
-     "html": "The box parts."
-    },
-    {
-     "t": "p",
      "html": "The second printed batch ( second sheet)."
     },
     {
-     "t": "p",
-     "html": "Downloading file on machine."
-    },
-    {
      "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/02.webp",
+     "src": "/journals/mohamed-sameh-reconnect-box/01.webp",
      "w": 442,
      "h": 785
     },
@@ -248,22 +214,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/03.webp",
-     "w": 550,
-     "h": 400
-    },
-    {
      "t": "p",
      "html": "A servo motor to lock/unlock door through horn action."
-    },
-    {
-     "t": "p",
-     "html": "Wiring."
-    },
-    {
-     "t": "p",
-     "html": "Resistors for LED."
     },
     {
      "t": "p",
@@ -272,10 +224,6 @@
     {
      "t": "p",
      "html": "LED light green when locked and red when unlocked."
-    },
-    {
-     "t": "p",
-     "html": "Breadboard."
     },
     {
      "t": "p",
@@ -360,20 +308,16 @@
    "key": "integration",
    "blocks": [
     {
-     "t": "p",
-     "html": "From inside."
-    },
-    {
      "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/04.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/05.webp",
+     "src": "/journals/mohamed-sameh-reconnect-box/02.webp",
      "w": 800,
      "h": 448
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-sameh-reconnect-box/03.webp",
+     "w": 800,
+     "h": 450
     }
    ]
   },
@@ -422,12 +366,6 @@
      "html": "Amany then guided me to implement assembly for all sides to ensure well design"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sameh-reconnect-box/06.webp",
-     "w": 660,
-     "h": 428
-    },
-    {
      "t": "p",
      "html": "I using this side to build other sides through different extrude operations."
     }
@@ -439,23 +377,12 @@
     {
      "t": "li",
      "html": "I could add RFID reader module to read some cards that could modify the unlock period as a bonus as each card linked with an activity like ( Physical exercise, Reading story, cooking ....)."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "File Name [FORMAT]"
-    },
-    {
-     "t": "li",
-     "html": "<a href=\"https://drive.google.com/drive/folders/1nemRfjLODGdd7SnS2vp-XqMcGmE2UNk8?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The box (7 parts) DXF Files.</a>"
-    },
-    {
-     "t": "li",
-     "html": "<a href=\"https://drive.google.com/file/d/1LxkSnun4wV3a-4azrpwvFwFfWecefHy5/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion-360 F3D File</a>"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "li",
      "html": "<a href=\"https://drive.google.com/file/d/1fS3dePFec-01vvb9o9Z5ezKPnI_fNpAT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code.</a>"

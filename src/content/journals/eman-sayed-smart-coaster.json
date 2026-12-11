@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-emansayed",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-emansayed/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-emansayed/week-1-journal"
   },
@@ -96,12 +92,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/eman-sayed-smart-coaster/01.webp",
-     "w": 768,
-     "h": 768
-    },
-    {
      "t": "p",
      "html": "For designing the machine, I used Fusion 360."
     },
@@ -150,14 +140,20 @@
      "html": "6- Then assembly the fabricated parts together ."
     },
     {
-     "t": "p",
-     "html": "The Coaster after assembly the fabricated parts together."
+     "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/01.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "img",
      "src": "/journals/eman-sayed-smart-coaster/02.webp",
      "w": 800,
-     "h": 1067
+     "h": 800
+    },
+    {
+     "t": "p",
+     "html": "The Coaster after assembly the fabricated parts together."
     }
    ]
   },
@@ -243,12 +239,6 @@
     {
      "t": "p",
      "html": "when I finish I found that the mini breadboard will be close to the bottom of coaster not the top , so Amani suggest to increase the tall of the jumpers by add jumper male , female between the led , LM35 and the bread board so we can put the LM35 sensor and the led on the wooden coaster top"
-    },
-    {
-     "t": "img",
-     "src": "/journals/eman-sayed-smart-coaster/03.webp",
-     "w": 553,
-     "h": 473
     },
     {
      "t": "p",
@@ -486,6 +476,12 @@
    "blocks": [
     {
      "t": "img",
+     "src": "/journals/eman-sayed-smart-coaster/03.webp",
+     "w": 800,
+     "h": 1066
+    },
+    {
+     "t": "img",
      "src": "/journals/eman-sayed-smart-coaster/04.webp",
      "w": 800,
      "h": 800
@@ -553,16 +549,6 @@
     {
      "t": "video",
      "yt": "ol5EdPQFbSE"
-    },
-    {
-     "t": "h",
-     "text": "Final video with final coaster and final circuit"
-    },
-    {
-     "t": "img",
-     "src": "/journals/eman-sayed-smart-coaster/05.webp",
-     "w": 800,
-     "h": 680
     }
    ]
   },
@@ -636,9 +622,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/eman-sayed-smart-coaster/06.webp",
+     "src": "/journals/eman-sayed-smart-coaster/05.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     }
    ]
   },
@@ -660,26 +646,27 @@
     {
      "t": "p",
      "html": "<a href=\"https://www.youtube.com/watch?v=d95qtKFhCnE\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=d95qtKFhCnE</a>"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/15hQNQzmBibnJbDA2rhOx2jpqB78nbk09/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart Coaster.f3d</a>"
     },
     {
      "t": "p",
-     "html": "Smart Coaster.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1G_vv5NNf14qmXSPloYo8bG1V_SNhollq/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart Coaster.rld</a>"
     },
     {
      "t": "p",
-     "html": "Smart Coaster.rld"
+     "html": "<a href=\"https://drive.google.com/drive/folders/11KW21qDg2QrQ95PmKdT5nbLAyjuBiGBk?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart Coaster.dxf</a>"
     },
     {
      "t": "p",
-     "html": "Smart Coaster.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Final Project.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1A-OiNQfbKsH55lR_Dc_IEcCr-AodXIsi/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Project.ino</a>"
     }
    ]
   }

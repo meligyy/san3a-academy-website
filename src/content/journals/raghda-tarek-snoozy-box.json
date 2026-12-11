@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-raghdatarek",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-raghdatarek/home"
-  },
-  {
    "title": "Week # – Journal",
    "url": "https://sites.google.com/san3atech.com/md23w-raghdatarek/week-journal"
   },
@@ -62,7 +58,7 @@
   "h": 666
  },
  "videos": [],
- "words": 1111,
+ "words": 1069,
  "thin": false,
  "excerpt": "Bad habits is a beast feeding on our time, health and concentration.",
  "parts": [
@@ -87,42 +83,12 @@
      "html": "For cad design first i draw this sketch, i set the dimensions with consideration off the components dimensions at my project, also the size of things i want to lock."
     },
     {
-     "t": "img",
-     "src": "/journals/raghda-tarek-snoozy-box/01.webp",
-     "w": 800,
-     "h": 583
-    },
-    {
      "t": "p",
      "html": "fusion main sketches:"
     },
     {
      "t": "p",
      "html": "Box Base sketch"
-    },
-    {
-     "t": "p",
-     "html": "front side sketch"
-    },
-    {
-     "t": "p",
-     "html": "Box Side sketch"
-    },
-    {
-     "t": "p",
-     "html": "Back Side Sketch"
-    },
-    {
-     "t": "p",
-     "html": "partition sketck"
-    },
-    {
-     "t": "p",
-     "html": "Box Lid sketch"
-    },
-    {
-     "t": "p",
-     "html": "Box Top sketch"
     },
     {
      "t": "p",
@@ -209,6 +175,12 @@
      "html": "for laser cutting i use plywood material, first i put the sheet, set origin, upload the RDworks file, track the frame, close the door and finally start the machine."
     },
     {
+     "t": "img",
+     "src": "/journals/raghda-tarek-snoozy-box/01.webp",
+     "w": 800,
+     "h": 483
+    },
+    {
      "t": "p",
      "html": "RD works"
     },
@@ -243,18 +215,6 @@
     {
      "t": "p",
      "html": "after fabrication i used bolts to get all parts together."
-    },
-    {
-     "t": "p",
-     "html": "ultimated cura"
-    },
-    {
-     "t": "p",
-     "html": "brusa 3d printer"
-    },
-    {
-     "t": "p",
-     "html": "supports"
     },
     {
      "t": "p",
@@ -326,12 +286,6 @@
     {
      "t": "p",
      "html": "solenoid is connected with relay not connected directly with Arduino as shown."
-    },
-    {
-     "t": "img",
-     "src": "/journals/raghda-tarek-snoozy-box/03.webp",
-     "w": 800,
-     "h": 424
     },
     {
      "t": "p",
@@ -424,10 +378,6 @@
     {
      "t": "p",
      "html": "-Arduino is powered from 9v power supply, i give Arduino 9v through Vin pin."
-    },
-    {
-     "t": "p",
-     "html": "9v adaptor"
     }
    ]
   },
@@ -464,10 +414,6 @@
     },
     {
      "t": "p",
-     "html": "mode 1 pseudo code"
-    },
-    {
-     "t": "p",
      "html": "then i started at mode 2 with mode 1,"
     },
     {
@@ -489,10 +435,6 @@
     {
      "t": "p",
      "html": "3-at void setup i added the pins state ."
-    },
-    {
-     "t": "p",
-     "html": "4. mode 1 coding."
     },
     {
      "t": "p",
@@ -528,26 +470,24 @@
      "html": "components with enclosure"
     },
     {
-     "t": "p",
-     "html": "limit switch"
+     "t": "img",
+     "src": "/journals/raghda-tarek-snoozy-box/03.webp",
+     "w": 800,
+     "h": 336
     },
     {
      "t": "p",
      "html": "solenoid"
     },
     {
-     "t": "p",
-     "html": "circuit"
-    },
-    {
      "t": "img",
      "src": "/journals/raghda-tarek-snoozy-box/04.webp",
      "w": 800,
-     "h": 600
+     "h": 692
     },
     {
      "t": "p",
-     "html": "Arduino inlets"
+     "html": "circuit"
     },
     {
      "t": "p",
@@ -555,21 +495,7 @@
     },
     {
      "t": "p",
-     "html": "Door hangs"
-    },
-    {
-     "t": "p",
      "html": "open switch and toggle switch also power source connection."
-    },
-    {
-     "t": "img",
-     "src": "/journals/raghda-tarek-snoozy-box/05.webp",
-     "w": 800,
-     "h": 714
-    },
-    {
-     "t": "p",
-     "html": "on /off switch"
     }
    ]
   },
@@ -599,7 +525,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/raghda-tarek-snoozy-box/06.webp",
+     "src": "/journals/raghda-tarek-snoozy-box/05.webp",
      "w": 800,
      "h": 621
     }
@@ -611,34 +537,35 @@
     {
      "t": "p",
      "html": "if i have more time i would re-fabricate the box with bigger circuit space, also i will add a logo."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Rz2Cqa9N0UW52Fxpifmhif7XAfTkqBxB?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">final project files ( Snoozy Box)</a>"
     },
     {
      "t": "p",
-     "html": "final project files ( Snoozy Box)"
+     "html": "<a href=\"https://drive.google.com/file/d/1G4TSZaVdTLEVVueU98FuUS3Sw-0MyLtP/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">arduino code</a>"
     },
     {
      "t": "p",
-     "html": "arduino code"
+     "html": "<a href=\"https://drive.google.com/file/d/19QHVJxaVDG1mN6UBqV3Ak-ffFCVloDeY/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion design</a>"
     },
     {
      "t": "p",
-     "html": "fusion design"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1cSyrW8_10pHyO5YaTB62hopzsQB7DeP1?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">dxf files</a>"
     },
     {
      "t": "p",
-     "html": "dxf files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Drgpt4lqJH1TZhth2SM3Sft2o4e0Uq_g?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">stl files</a>"
     },
     {
      "t": "p",
-     "html": "stl files"
-    },
-    {
-     "t": "p",
-     "html": "demo video"
+     "html": "<a href=\"https://drive.google.com/file/d/16BgiEk3SKWwQjTPUtAVtgoSgqwuda1RW/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">demo video</a>"
     }
    ]
   }

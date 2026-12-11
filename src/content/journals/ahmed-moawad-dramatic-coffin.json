@@ -55,10 +55,10 @@
  "cover": {
   "src": "/journals/ahmed-moawad-dramatic-coffin/cover.jpg",
   "w": 1000,
-  "h": 1313
+  "h": 1149
  },
  "videos": [],
- "words": 6098,
+ "words": 5866,
  "thin": false,
  "excerpt": "The first idea was artistic coffin that looks very attractive with the artistic touch in and it's shape",
  "parts": [
@@ -99,10 +99,6 @@
     },
     {
      "t": "p",
-     "html": "And of course"
-    },
-    {
-     "t": "p",
      "html": "And of course Some Artistic Rose"
     },
     {
@@ -117,12 +113,6 @@
     {
      "t": "h",
      "text": "First with softwares"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/01.webp",
-     "w": 308,
-     "h": 308
     },
     {
      "t": "h",
@@ -837,12 +827,6 @@
      "html": "🔷 This IS its SHAPE 🔷\n🔷"
     },
     {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/02.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
      "t": "p",
      "html": "And this is How Is It Looks Like When it's only about components when they are in its places\nand positions\n🧧"
     },
@@ -856,12 +840,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/03.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
      "t": "p",
      "html": "AS we see in the circuit wiring there are input components and action component"
     },
@@ -871,15 +849,13 @@
     },
     {
      "t": "li",
-     "html": "These parts send signals to the Arduino.\nPush Buttons &amp; Switch: You use these to give commands (set time, start, change mode)."
+     "html": "These parts send signals to the Arduino.",
+     "lvl": 3
     },
     {
      "t": "li",
-     "html": "These parts send signals to the Arduino."
-    },
-    {
-     "t": "li",
-     "html": "Push Buttons &amp; Switch: You use these to give commands (set time, start, change mode)."
+     "html": "Push Buttons &amp; Switch: You use these to give commands (set time, start, change mode).",
+     "lvl": 3
     },
     {
      "t": "p",
@@ -887,27 +863,28 @@
     },
     {
      "t": "li",
-     "html": "These parts receive commands from the Arduino.\nServos: The muscles. They lock and unlock the box.\nLCD Screen: The display. It shows the time and status messages.\nLEDs (RGB &amp; Yellow): The indicators. They show the current mode and timer status with light.\nBuzzer: The speaker. It makes sounds for alerts and button feedback."
+     "html": "These parts receive commands from the Arduino.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "These parts receive commands from the Arduino."
+     "html": "Servos: The muscles. They lock and unlock the box.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Servos: The muscles. They lock and unlock the box."
+     "html": "LCD Screen: The display. It shows the time and status messages.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD Screen: The display. It shows the time and status messages."
+     "html": "LEDs (RGB &amp; Yellow): The indicators. They show the current mode and timer status with light.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LEDs (RGB &amp; Yellow): The indicators. They show the current mode and timer status with light."
-    },
-    {
-     "t": "li",
-     "html": "Buzzer: The speaker. It makes sounds for alerts and button feedback."
+     "html": "Buzzer: The speaker. It makes sounds for alerts and button feedback.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -1100,12 +1077,24 @@
      "html": "First joining the box base with the project outer base"
     },
     {
+     "t": "img",
+     "src": "/journals/ahmed-moawad-dramatic-coffin/01.webp",
+     "w": 800,
+     "h": 1097
+    },
+    {
      "t": "p",
      "html": "Joining other parts after that"
     },
     {
      "t": "p",
      "html": "IMPORTANT NOTE\n((TAPE IN IMAGE IS NOT FOR ASSEMBLING BUT IT'S FOR TEMPORARY HANDLING UNTILL I PLACE OTHER PARTS THEN I REMOVE IT BECAUSE I WORK INDEVIDUALY AND AN'T HOLD THE PIECE AND ALSO JOINING OTHER PIECES I ONLY HAVE 2 HANDS SO I GET THE HELP OF THE TAPE BY MAKING IT HOLD IT TEMPORARY))!!"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-moawad-dramatic-coffin/02.webp",
+     "w": 800,
+     "h": 1097
     },
     {
      "t": "p",
@@ -1118,12 +1107,6 @@
     {
      "t": "p",
      "html": "I also add lids at earliear stage but remove it for easier working the adding it again"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/04.webp",
-     "w": 800,
-     "h": 1067
     },
     {
      "t": "p",
@@ -1148,12 +1131,6 @@
     {
      "t": "p",
      "html": "Then the project in it's pre final phase"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/05.webp",
-     "w": 800,
-     "h": 1097
     },
     {
      "t": "p",
@@ -1194,12 +1171,6 @@
      "html": "my friend mohammed helped me find the solution which was to make falg in the code (Last mode != Current mode)\nwhich means that screen won't refresh till the mode differs from known mode so the flickering was gone"
     },
     {
-     "t": "img",
-     "src": "/journals/ahmed-moawad-dramatic-coffin/06.webp",
-     "w": 800,
-     "h": 630
-    },
-    {
      "t": "p",
      "html": "Problem: I forgot to edit holes in design files right before the manufacturing phase."
     },
@@ -1227,94 +1198,95 @@
     {
      "t": "p",
      "html": "Second: I'd add ultra sonic that detects if any movement is happening inside box while timer is running so box closes if its open"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "h",
      "text": "DXF Files"
     },
     {
      "t": "p",
-     "html": "Screen Face Coffin Frame (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1GUO9wF3Wj-CpbFGbLJMcVuBUNCjgtuGe/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Screen Face Coffin Frame (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Box North Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1kB4pKkoCpQJxSe4Zs9kRzp6IyHH-7Rul/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box North Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Box South Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/14uUOD95SOSDG75A5meQCY0uR5v3-ocIU/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box South Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Box Left Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1hOAJMb25G8n0V1fERxb6JYwpM7sGgVAg/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Left Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Box Right Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1nYwOTjsB0eMc1mKKGb-5cLSAYhBUrUJo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Right Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Left Coffin Frame"
+     "html": "<a href=\"https://drive.google.com/file/d/1X1cWH_bQwTeHF6vyWQg5_gSwLQX2GzHM/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left Coffin Frame</a>"
     },
     {
      "t": "p",
-     "html": "Box Base"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZTB2NMdITwWkR3oBIyUfJ6JVu0rnZ3xU/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Base</a>"
     },
     {
      "t": "p",
-     "html": "Right Coffin Frame"
+     "html": "<a href=\"https://drive.google.com/file/d/1HCgIt2sTw4_yggszdQfBuhqIS1Sxfiuh/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right Coffin Frame</a>"
     },
     {
      "t": "p",
-     "html": "Left Lid For Box"
+     "html": "<a href=\"https://drive.google.com/file/d/1wcTyupmwPEkNnKdeGDQB9M0ZEMaN-hnM/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left Lid For Box</a>"
     },
     {
      "t": "p",
-     "html": "Opposite Screen Coffin Frame Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/13M7yToaiDffHOPx5M21BwWLA45qMSY2C/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Opposite Screen Coffin Frame Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Southeast Coffin Frame Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1ytUh_bNI7PN6PBndc4FAfgtWO7ZXC_dB/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Southeast Coffin Frame Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Right Box Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1nYwOTjsB0eMc1mKKGb-5cLSAYhBUrUJo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right Box Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Right Led of Box (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/15xx3vXep6CLJNejris6zxdL3e6yaUZ1i/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right Led of Box (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Northeast Coffin Frame Face (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1nYwOTjsB0eMc1mKKGb-5cLSAYhBUrUJo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Northeast Coffin Frame Face (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Base Down (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1bTxEQaG7D9XnYz-Xzds1yyDO3K8ANNT7/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Base Down (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Upper Surface (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1x8Ky1h6JgGHRBDlRfSq_Rqp1Olx5nWso/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Upper Surface (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Wire With Screw Holder 1 (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1IalGR0bwMCkR5zyQNb1pm7fMJ9qmD7vt/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Wire With Screw Holder 1 (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Wire With Screw Holder 2 (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1IalGR0bwMCkR5zyQNb1pm7fMJ9qmD7vt/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Wire With Screw Holder 2 (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Wire With Screw Holder 3 (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1IalGR0bwMCkR5zyQNb1pm7fMJ9qmD7vt/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Wire With Screw Holder 3 (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "Coffin Wire With Screw Holder 4 (DXF)"
+     "html": "<a href=\"https://drive.google.com/file/d/1IalGR0bwMCkR5zyQNb1pm7fMJ9qmD7vt/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Coffin Wire With Screw Holder 4 (DXF)</a>"
     },
     {
      "t": "h",
@@ -1322,83 +1294,83 @@
     },
     {
      "t": "p",
-     "html": "Number.6 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1LTrj76-oGr5R2FbEW35b1YMLqwApVLXO/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.6 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Number.5 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1AiUYyjscY8UNPBUchkaoBEJtWHPYSwIb/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.5 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Number.4 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1aO_6mt2P_-AMcODfu4XWzhNt7_oWe8XW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.4 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Number.3 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1LHQijuKxOrOdCTLA9kheTYSi4UbmpINo/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.3 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Number.2 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1hRPS5pjSOxwS2dQuR6lojieZPSyvbDSr/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.2 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Number.1 Coffin 3D Bracket (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1z9nABRrxJMc-pTrWNbKXGD9ME8e5GNCX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Number.1 Coffin 3D Bracket (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Box Base Bracket 1 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1LgevhzzUy5AqAxPGcYIjsWAJn2Wi-3D9/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Base Bracket 1 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Box Base Bracket 2 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/14dTbr48yscu817LhIg0O6ZOIrBbPP73x/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Base Bracket 2 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Box Base Bracket 3 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1NF3w95hhn8SRCRVm_7shnP6SYM9PjUbr/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Base Bracket 3 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Box Base Bracket 4 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/12LOTwCC449Yj_oUuSfvkA-MIGTnxvYdz/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box Base Bracket 4 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Hinge 1 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1T2-p9bEbPg-9AXOljV7ooWMm0rM-I2Ey/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hinge 1 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Hinge 2 (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1xeKx1qKZsuvyJogOjJp2M-uPrJlHgFER/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hinge 2 (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Left Servo Arm (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/19rw9z6CdPSbhMRqQBHUI_yun4vm08_qb/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left Servo Arm (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Right Servo Arm (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1zJ6uvXF07_9iiIq9oh8kbaeapxYsh2l5/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right Servo Arm (STL)</a>"
     },
     {
      "t": "p",
-     "html": "End Joint Right (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1l76F5SRh9ef45Py6foMW-rhBvzd2dRCw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">End Joint Right (STL)</a>"
     },
     {
      "t": "p",
-     "html": "End Joint Left (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1jHKM4_30ykbPpEhx6hDDEbYD1MZjopay/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">End Joint Left (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Half Skull Decorative (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1vuSbiKDaxxCwqPWD3u1A_Kdpt9gHIwQR/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Half Skull Decorative (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Octopus Skull Decorative (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/11A-DU5pPVZvLrn__FeyNRFmSzIY9spiF/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Octopus Skull Decorative (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Detailed Rose (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1bKz5C62d4IzvQDHBhJuHbNCTI-mns_ZS/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Detailed Rose (STL)</a>"
     },
     {
      "t": "p",
-     "html": "All Files Collapsed (STL)"
+     "html": "<a href=\"https://drive.google.com/file/d/1lZd1Qpz9W5idbf3KVCx7b-Uine_mG2gz/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">All Files Collapsed (STL)</a>"
     },
     {
      "t": "h",
@@ -1406,11 +1378,11 @@
     },
     {
      "t": "p",
-     "html": "Fusion 360 Project (F3D)"
+     "html": "<a href=\"https://drive.google.com/file/d/1YewuedfxOl27xUD5LxY6htKq7grR4GTC/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 Project (F3D)</a>"
     },
     {
      "t": "p",
-     "html": "UltiMaker Cura Settings File (3FM)"
+     "html": "<a href=\"https://drive.google.com/file/d/1gEcK0lPyNN8VAU8SjvpPdic9NuPzVOnF/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">UltiMaker Cura Settings File (3FM)</a>"
     },
     {
      "t": "h",
@@ -1418,11 +1390,11 @@
     },
     {
      "t": "p",
-     "html": "Arduino IDE Code - Final (INO)"
+     "html": "<a href=\"https://drive.google.com/file/d/1jIQ59D8JjxU25SEBmwj-yDS8Est0q2QQ/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino IDE Code - Final (INO)</a>"
     },
     {
      "t": "p",
-     "html": "Tinker CAD Typical Circuit"
+     "html": "<a href=\"https://www.tinkercad.com/things/5XpL0clKnZ1-smooth-blorr/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&amp;sharecode=nUADxYDT644fkiqCpP0RYcuQzL78NgH5xw7ZAP2H3-o\" rel=\"nofollow ugc noopener\" target=\"_blank\">Tinker CAD Typical Circuit</a>"
     },
     {
      "t": "h",
@@ -1430,55 +1402,27 @@
     },
     {
      "t": "p",
-     "html": "First Cut (RLD)"
+     "html": "<a href=\"https://drive.google.com/file/d/1xv-Ggj3gPn5Pc_izMumcDnjz_328lb5L/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">First Cut (RLD)</a>"
     },
     {
      "t": "p",
-     "html": "Second Cut"
+     "html": "<a href=\"https://drive.google.com/file/d/1haWVv0Jb6XYnvs_pPaKgpbNxeF2Eqqc3/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Second Cut</a>"
     },
     {
      "t": "p",
-     "html": "Third Cut (RLD)"
+     "html": "<a href=\"https://drive.google.com/file/d/1qObFNFuMGqP06X0hldB1Xt2UAWzNnmLi/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Third Cut (RLD)</a>"
     },
     {
      "t": "p",
-     "html": "Fourth Cut (RLD)"
+     "html": "<a href=\"https://drive.google.com/file/d/1Rv88Uju0qZ4sD-dHAF-FH5qsy6W7JHsb/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fourth Cut (RLD)</a>"
     },
     {
      "t": "p",
-     "html": "Last Cut (RLD)"
+     "html": "<a href=\"https://drive.google.com/file/d/1Q84-VD5K7li6BUGHrS7LFmQViIzsccjY/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Last Cut (RLD)</a>"
     },
     {
      "t": "p",
-     "html": "One Piece (RLD)"
-    },
-    {
-     "t": "h",
-     "text": "Things I'm Proud Of"
-    },
-    {
-     "t": "p",
-     "html": "The main sketch of the forming of the outer enclosure"
-    },
-    {
-     "t": "p",
-     "html": "For making it easier for my self I created an empty part that has only a sketch !!!\nThat I would show this special sketch to create the different 6 frame parts and edges &amp; it realllly helped it took me no time with great ease ❤️"
-    },
-    {
-     "t": "p",
-     "html": "The sketch was all about many areas calculated together to form separated parts with the same intersection areas to form the final cut parts of sheets with exact true angles and dimensions that was in the end very successful however it took hours but it was worth."
-    },
-    {
-     "t": "p",
-     "html": "The 3D Brackets ideas that I came up with ⚡⚡"
-    },
-    {
-     "t": "p",
-     "html": "After we made our five 3D different brackets we save them all in the folder brackets they start from the Narrow angle brackets to the cube packet and 90 degrees bracket and wide angle bracket of course"
-    },
-    {
-     "t": "p",
-     "html": "We extrude to make the third aixs extrusion"
+     "html": "<a href=\"https://drive.google.com/file/d/19b57EGxi_x4eB3YrRDDBuctQRPhV3pO6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">One Piece (RLD)</a>"
     }
    ]
   }

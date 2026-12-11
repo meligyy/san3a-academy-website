@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-shoroukradwan",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/home"
-  },
-  {
    "title": "Week #0 – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-shoroukradwan/week-0-journal"
   },
@@ -66,7 +62,7 @@
    "yt": "71-nQTSJ17Q"
   }
  ],
- "words": 1045,
+ "words": 1035,
  "thin": false,
  "excerpt": "Because of my great interest in the field of agriculture and my love for plants, I had a passion for self-watering plant pots and smart hydroponics, so that was my choice for the project.",
  "parts": [
@@ -113,17 +109,14 @@
     {
      "t": "p",
      "html": "The Design"
-    }
-   ]
-  },
-  {
-   "key": "electronics",
-   "blocks": [
+    },
     {
-     "t": "img",
-     "src": "/journals/shorouk-radwan-smart-hydroponics/01.webp",
-     "w": 716,
-     "h": 403
+     "t": "p",
+     "html": "I drew a small box to isolate the water tank on it away from electronics."
+    },
+    {
+     "t": "p",
+     "html": "The water tank box is joined with an X Slot , T Slot."
     },
     {
      "t": "p",
@@ -147,10 +140,6 @@
     },
     {
      "t": "p",
-     "html": "Final result"
-    },
-    {
-     "t": "p",
      "html": "I drew the side of a big box and fully definded it ."
     },
     {
@@ -159,19 +148,7 @@
     },
     {
      "t": "p",
-     "html": "Created Extrude 0.3mm."
-    },
-    {
-     "t": "p",
      "html": "Created a mirror to make the opposite side ."
-    },
-    {
-     "t": "p",
-     "html": "Drew the other side"
-    },
-    {
-     "t": "p",
-     "html": "Extrude it."
     },
     {
      "t": "p",
@@ -179,23 +156,11 @@
     },
     {
      "t": "p",
-     "html": "LCD"
-    },
-    {
-     "t": "p",
      "html": "Doing the same thing with LCD"
     },
     {
      "t": "p",
-     "html": "Making joint"
-    },
-    {
-     "t": "p",
      "html": "Creating holes in the base for the arduino."
-    },
-    {
-     "t": "p",
-     "html": "Creating holes for Tslot"
     },
     {
      "t": "p",
@@ -207,23 +172,7 @@
     },
     {
      "t": "p",
-     "html": "Extrude it"
-    },
-    {
-     "t": "p",
      "html": "Designing the second part which jointed with, making the project. and defined it"
-    },
-    {
-     "t": "p",
-     "html": "Extrude"
-    },
-    {
-     "t": "p",
-     "html": "And jointing"
-    },
-    {
-     "t": "p",
-     "html": "Final design !!"
     },
     {
      "t": "p",
@@ -250,6 +199,12 @@
      "html": "Jointing the x slot in the 2 boxes"
     },
     {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/01.webp",
+     "w": 612,
+     "h": 816
+    },
+    {
      "t": "p",
      "html": "Adding the screws and nuts in T Slot ."
     },
@@ -266,8 +221,10 @@
      "html": "Adding the water tank to the water tank box"
     },
     {
-     "t": "p",
-     "html": "Adding soil and sensors"
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/02.webp",
+     "w": 800,
+     "h": 1066
     }
    ]
   },
@@ -281,12 +238,6 @@
     {
      "t": "p",
      "html": "INPUT COMPONENT"
-    },
-    {
-     "t": "img",
-     "src": "/journals/shorouk-radwan-smart-hydroponics/02.webp",
-     "w": 800,
-     "h": 505
     },
     {
      "t": "p",
@@ -679,6 +630,12 @@
      "html": "Connected the 3terminals with resistors to pins 6,7,8 in Arduino"
     },
     {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/03.webp",
+     "w": 800,
+     "h": 674
+    },
+    {
      "t": "p",
      "html": "Adding the ground and the VCC from the adaptor to the breadboard."
     },
@@ -707,12 +664,6 @@
      "html": "SCL"
     },
     {
-     "t": "img",
-     "src": "/journals/shorouk-radwan-smart-hydroponics/03.webp",
-     "w": 800,
-     "h": 1067
-    },
-    {
      "t": "p",
      "html": "Connecting the Water Level Sensor with an Arduino UNO connected :"
     },
@@ -727,6 +678,12 @@
     {
      "t": "li",
      "html": "Signal (pin A0)"
+    },
+    {
+     "t": "img",
+     "src": "/journals/shorouk-radwan-smart-hydroponics/04.webp",
+     "w": 800,
+     "h": 1066
     },
     {
      "t": "p",
@@ -774,20 +731,6 @@
     },
     {
      "t": "p",
-     "html": "Final results !!"
-    },
-    {
-     "t": "img",
-     "src": "/journals/shorouk-radwan-smart-hydroponics/04.webp",
-     "w": 800,
-     "h": 1028
-    },
-    {
-     "t": "p",
-     "html": "Testing the results!"
-    },
-    {
-     "t": "p",
      "html": "Adding the circuit to the design"
     }
    ]
@@ -826,30 +769,27 @@
     {
      "t": "p",
      "html": "Using UV light which simulates the sunlight instead of using normal RGB gives the plant the quantity of light they need to make them easily grow."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KyUeKFW_AqD_q_eyz3LWQolJQwWiQCLf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino IDE</a>"
     },
     {
      "t": "p",
-     "html": "Arduino IDE"
+     "html": "<a href=\"https://drive.google.com/file/d/1bILQkvOPSVr0PnDV8DaCipFtmSVwRHDS/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360"
+     "html": "<a href=\"https://drive.google.com/file/d/1PsvxE8hPJshGbBwDWjgKXTWI9vZ3tRNv/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Cura (STL)</a>"
     },
     {
      "t": "p",
-     "html": "Cura (STL)"
-    },
-    {
-     "t": "p",
-     "html": "DXF files"
-    },
-    {
-     "t": "p",
-     "html": "Thinkercad"
+     "html": "<a href=\"https://www.tinkercad.com/things/7RCErNlw9BM-mighty-blad-migelo/editel?sharecode=gGKaNaDuArY0lu1TpciU4QXU_4H8JpzZpC4Mq8e_Ys8\" rel=\"nofollow ugc noopener\" target=\"_blank\">Thinkercad</a>"
     }
    ]
   }

@@ -8,13 +8,19 @@ SP = P.SP
 # keys.json: one entry per published row of the index (made by index.py from index.json)
 keys = json.load(open(SP + '/keys.json'))
 os.makedirs(SP + '/img', exist_ok=True); os.makedirs(SP + '/out', exist_ok=True)
-CAPS = {'construction': 3, 'electronics': 2, 'programming': 1, 'integration': 3, 'challenges': 1}
-CAPS_SHOWCASE = {'integration': 6, 'ideation': 1}
+# candidates to download per part; convert.mjs keeps the best real photos among them (logos and flat graphics out)
+CAPS = {'construction': 6, 'electronics': 3, 'integration': 6, 'challenges': 2}
+CAPS_SHOWCASE = {'integration': 8}
 
-def pick(idxs, n):
-    if len(idxs) <= n: return idxs
-    if n == 1: return [idxs[0]]
-    return [idxs[round(i * (len(idxs) - 1) / (n - 1))] for i in range(n)]
+def pick(idxs, n, cues=()):
+    """Images the text points to ("as shown below") first, then evenly spaced ones."""
+    first = [i for i in idxs if i in cues][:n]
+    rest = [i for i in idxs if i not in first]
+    m = n - len(first)
+    if m <= 0: return first
+    if len(rest) <= m: return sorted(first + rest)
+    spread = [rest[0]] if m == 1 else [rest[round(i * (len(rest) - 1) / (m - 1))] for i in range(m)]
+    return sorted(set(first + spread))
 
 def run(key):
     meta = keys[key]
@@ -28,7 +34,8 @@ def run(key):
     keep = {}
     for p in d['parts']:
         idx = [i for i, b in enumerate(p['blocks']) if b['t'] == 'img']
-        for i in pick(idx, caps.get(p['key'], 0)): keep[(id(p), i)] = True
+        cues = {i for i in idx if p['blocks'][i].get('cue')}
+        for i in pick(idx, caps.get(p['key'], 0), cues): keep[(id(p), i)] = True
     # cover: first image of integration, else last kept construction image, else first image anywhere
     cover = None
     for p in d['parts']:
@@ -46,7 +53,7 @@ def run(key):
     def fetch(src, name):
         out = f'{SP}/img/{key}--{name}.jpg'
         if os.path.exists(out) and os.path.getsize(out) > 2000: return name
-        rr = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-o', out, '-w', '%{http_code}', src + '=w1200'], capture_output=True, text=True)
+        rr = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-o', out, '-w', '%{http_code}', src + '=w1000'], capture_output=True, text=True)
         return name if rr.stdout == '200' and os.path.getsize(out) > 2000 else None
     if cover:
         dl[cover] = fetch(cover, 'cover')
@@ -54,10 +61,12 @@ def run(key):
         nb = []
         for i, b in enumerate(p['blocks']):
             if b['t'] != 'img': nb.append(b); continue
-            if (id(p), i) not in keep or b['src'] == cover: continue
+            if (id(p), i) not in keep or b['src'] == cover:
+                nb.append({'t': 'gap'}); continue  # a photo left out: its caption goes too (convert.mjs)
             n += 1
             name = dl.get(b['src']) if b['src'] in dl and b['src'] != cover else fetch(b['src'], f'{n:02d}')
-            if name: nb.append({'t': 'img', 'file': name})
+            if name: nb.append({'t': 'img', 'file': name, **({'cue': True} if b.get('cue') else {})})
+            else: nb.append({'t': 'gap'})
         p['blocks'] = nb
     d['cover'] = 'cover' if cover and dl.get(cover) else None
     d['meta'] = meta

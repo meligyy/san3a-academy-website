@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/home"
-  },
-  {
    "title": "Week #1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-mohamedel-sayyaf/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 1071
  },
  "videos": [],
- "words": 2498,
+ "words": 2305,
  "thin": false,
  "excerpt": "Al-Mashrabiya is an architectural element which is characteristic of traditional architecture in the Islamic world and beyond] It is a type of projecting oriel window enclosed with carved wood…",
  "parts": [
@@ -163,12 +159,6 @@
      "html": "BLE (NICE TO HAVE )"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/01.webp",
-     "w": 504,
-     "h": 283
-    },
-    {
      "t": "h",
      "text": "Thinkercad"
     },
@@ -177,64 +167,8 @@
      "text": "Arduino IDE"
     },
     {
-     "t": "p",
-     "html": "bluetooth terminal"
-    },
-    {
      "t": "h",
      "text": "Arduino Bluetooth Control"
-    },
-    {
-     "t": "p",
-     "html": "Materials : polywood 3mm"
-    },
-    {
-     "t": "p",
-     "html": "arduino"
-    },
-    {
-     "t": "p",
-     "html": "jumpers"
-    },
-    {
-     "t": "p",
-     "html": "9v adaptor"
-    },
-    {
-     "t": "p",
-     "html": "resistor"
-    },
-    {
-     "t": "p",
-     "html": "DHT SENSOR"
-    },
-    {
-     "t": "p",
-     "html": "LED"
-    },
-    {
-     "t": "p",
-     "html": "BREADBOARD"
-    },
-    {
-     "t": "p",
-     "html": "BLUETOOTH"
-    },
-    {
-     "t": "p",
-     "html": "LDR SENSOR"
-    },
-    {
-     "t": "p",
-     "html": "Potentiometer"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF SWITCH"
-    },
-    {
-     "t": "p",
-     "html": "SWITCH"
     },
     {
      "t": "p",
@@ -302,15 +236,15 @@
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (DXF)"
+     "html": "<a href=\"https://drive.google.com/drive/folders/18S2vjIfD2ZQ0qBbuXtJ6ywlW1WVAxDcY?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (plt)"
+     "html": "<a href=\"https://drive.google.com/file/d/1wg0iPmeM3FeVRbkT8aA2TQDtWlWnypp6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (plt)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (F3D)"
+     "html": "<a href=\"https://drive.google.com/file/d/1-3_HRqGT6bA6eJ_ZUzVU8DhzNCZbSs4A/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (F3D)</a>"
     },
     {
      "t": "p",
@@ -382,21 +316,21 @@
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/02.webp",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/01.webp",
      "w": 800,
      "h": 945
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (DXF)"
+     "html": "<a href=\"https://drive.google.com/drive/folders/18S2vjIfD2ZQ0qBbuXtJ6ywlW1WVAxDcY?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (DXF)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (plt)"
+     "html": "<a href=\"https://drive.google.com/file/d/1wg0iPmeM3FeVRbkT8aA2TQDtWlWnypp6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (plt)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (F3D)"
+     "html": "<a href=\"https://drive.google.com/file/d/1-3_HRqGT6bA6eJ_ZUzVU8DhzNCZbSs4A/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (F3D)</a>"
     }
    ]
   },
@@ -518,12 +452,6 @@
     {
      "t": "li",
      "html": "the upper side of the breadboard was connected to 9 volt then from it to PIN VIN to power the arduino , then form pin v5 to the lower part power the sensors and screen."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/03.webp",
-     "w": 800,
-     "h": 519
     },
     {
      "t": "p",
@@ -1004,47 +932,52 @@
     },
     {
      "t": "li",
-     "html": "It reads data from the light sensor (photo_sensor), the DHT11 sensor (humidity and temperature), It checks the state of the slide switch (mode), which determines whether to operate in manual or automatic mode.Manual Mode (Slide switch is HIGH): the code checks for incoming serial data (incomingData) bluetooth module to control the servos ,Depending on the received data, it sets the servo positions accordingly and displays messages on the LCD screen.If no specific command is received, it uses the potentiometer reading to control the servos and displays the temperature on the LCD.Automatic Mode (Slide switch is LOW): it checks the temperature, humidity, and light sensor values.If conditions indicate (high temperature, high humidity, low light), it adjusts the servo positions and displays a message on the LCD screen.Otherwise, it displays the current temperature on the LCD screen.Serial Output: The code sends temperature, humidity, and light sensor data to the serial monitor.Delay: There's a delay at the end of the loop to improve simulation performance."
+     "html": "It reads data from the light sensor (photo_sensor), the DHT11 sensor (humidity and temperature),",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "It reads data from the light sensor (photo_sensor), the DHT11 sensor (humidity and temperature),"
+     "html": "It checks the state of the slide switch (mode), which determines whether to operate in manual or automatic mode.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "It checks the state of the slide switch (mode), which determines whether to operate in manual or automatic mode."
+     "html": "Manual Mode (Slide switch is HIGH): the code checks for incoming serial data (incomingData) bluetooth module to control the servos ,Depending on the received data, it sets the servo positions accordingly and displays messages on the LCD screen.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Manual Mode (Slide switch is HIGH): the code checks for incoming serial data (incomingData) bluetooth module to control the servos ,Depending on the received data, it sets the servo positions accordingly and displays messages on the LCD screen."
+     "html": "If no specific command is received, it uses the potentiometer reading to control the servos and displays the temperature on the LCD.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If no specific command is received, it uses the potentiometer reading to control the servos and displays the temperature on the LCD."
+     "html": "Automatic Mode (Slide switch is LOW): it checks the temperature, humidity, and light sensor values.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Automatic Mode (Slide switch is LOW): it checks the temperature, humidity, and light sensor values."
+     "html": "If conditions indicate (high temperature, high humidity, low light), it adjusts the servo positions and displays a message on the LCD screen.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If conditions indicate (high temperature, high humidity, low light), it adjusts the servo positions and displays a message on the LCD screen."
+     "html": "Otherwise, it displays the current temperature on the LCD screen.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Otherwise, it displays the current temperature on the LCD screen."
+     "html": "Serial Output: The code sends temperature, humidity, and light sensor data to the serial monitor.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Serial Output: The code sends temperature, humidity, and light sensor data to the serial monitor."
-    },
-    {
-     "t": "li",
-     "html": "Delay: There's a delay at the end of the loop to improve simulation performance."
+     "html": "Delay: There's a delay at the end of the loop to improve simulation performance.",
+     "lvl": 1
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (ino)"
+     "html": "<a href=\"https://drive.google.com/file/d/1QWCcpUs93pfDA4LZrFmzznWqnqelmtu7/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (ino)</a>"
     }
    ]
   },
@@ -1073,7 +1006,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/04.webp",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/02.webp",
      "w": 800,
      "h": 744
     }
@@ -1129,7 +1062,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/05.webp",
+     "src": "/journals/mohamed-el-sayyaf-smart-mashrabia/03.webp",
      "w": 800,
      "h": 600
     },
@@ -1149,26 +1082,27 @@
     {
      "t": "li",
      "html": "i hope to design more prototypes of kinetic architeture applications to develop my design skills and fabrication knowledge"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1QWCcpUs93pfDA4LZrFmzznWqnqelmtu7/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (ino)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (ino)"
+     "html": "<a href=\"https://drive.google.com/file/d/1-3_HRqGT6bA6eJ_ZUzVU8DhzNCZbSs4A/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (F3D)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (F3D)"
+     "html": "<a href=\"https://drive.google.com/file/d/1wg0iPmeM3FeVRbkT8aA2TQDtWlWnypp6/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (plt)</a>"
     },
     {
      "t": "p",
-     "html": "SMART MASHRABIA (plt)"
-    },
-    {
-     "t": "p",
-     "html": "SMART MASHRABIA (DXF)"
+     "html": "<a href=\"https://drive.google.com/drive/folders/18S2vjIfD2ZQ0qBbuXtJ6ywlW1WVAxDcY?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">SMART MASHRABIA (DXF)</a>"
     }
    ]
   }

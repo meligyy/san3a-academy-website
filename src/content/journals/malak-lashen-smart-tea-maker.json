@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-malak-lashen",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-malak-lashen/week-1-journal"
   },
@@ -69,7 +65,7 @@
    "yt": "jKDll0un5yk"
   }
  ],
- "words": 2134,
+ "words": 1852,
  "thin": false,
  "excerpt": "The idea of the smart tea maker circuit came from my interest in combining everyday habits with smart automation. Tea preparation is a daily routine, and I wanted to make it easier and customizable…",
  "parts": [
@@ -85,12 +81,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/malak-lashen-smart-tea-maker/01.webp",
-     "w": 364,
-     "h": 337
-    },
     {
      "t": "p",
      "html": "For the CAD part of the project, I focused on designing the physical structure that holds the tea and sugar containers, and the mounting positions for the servo motors. The CAD design was important to ensure that the dispensing mechanism works smoothly and that all electronic components can be fixed inside a compact prototype."
@@ -233,6 +223,12 @@
     },
     {
      "t": "img",
+     "src": "/journals/malak-lashen-smart-tea-maker/01.webp",
+     "w": 307,
+     "h": 135
+    },
+    {
+     "t": "img",
      "src": "/journals/malak-lashen-smart-tea-maker/02.webp",
      "w": 800,
      "h": 603
@@ -256,19 +252,22 @@
     },
     {
      "t": "li",
-     "html": "Push Buttons (4 pcs):\nThree buttons are used to select tea strength (light, medium, strong).\nOne button is used to dispense sugar (each press = 1 spoon).\nEach button is connected to a digital input pin with a pull-down resistor to ensure stable readings."
+     "html": "Push Buttons (4 pcs):"
     },
     {
      "t": "li",
-     "html": "Three buttons are used to select tea strength (light, medium, strong)."
+     "html": "Three buttons are used to select tea strength (light, medium, strong).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "One button is used to dispense sugar (each press = 1 spoon)."
+     "html": "One button is used to dispense sugar (each press = 1 spoon).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Each button is connected to a digital input pin with a pull-down resistor to ensure stable readings."
+     "html": "Each button is connected to a digital input pin with a pull-down resistor to ensure stable readings.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -329,12 +328,6 @@
     {
      "t": "li",
      "html": "Breadboard + jumper wires: For prototyping and testing the circuit connections before final integration"
-    },
-    {
-     "t": "img",
-     "src": "/journals/malak-lashen-smart-tea-maker/03.webp",
-     "w": 176,
-     "h": 92
     },
     {
      "t": "video",
@@ -419,23 +412,27 @@
     },
     {
      "t": "li",
-     "html": "When a button is pressed, the LCD shows the current operation, for example:\n“Tea 1 sec...” for light tea.\n“Tea 2 sec...” for medium tea.\n“Tea 3 sec...” for strong tea.\n“Sugar 1 sec...” for adding sugar."
+     "html": "When a button is pressed, the LCD shows the current operation, for example:"
     },
     {
      "t": "li",
-     "html": "“Tea 1 sec...” for light tea."
+     "html": "“Tea 1 sec...” for light tea.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "“Tea 2 sec...” for medium tea."
+     "html": "“Tea 2 sec...” for medium tea.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "“Tea 3 sec...” for strong tea."
+     "html": "“Tea 3 sec...” for strong tea.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "“Sugar 1 sec...” for adding sugar."
+     "html": "“Sugar 1 sec...” for adding sugar.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -456,83 +453,96 @@
    "blocks": [
     {
      "t": "li",
-     "html": "Mechanical Assembly (Body Construction)\nThe main body of the machine was designed with laser-cut wooden pieces.\nThe wooden parts were joined together using slots and screws to form a stable box structure.\nThis provided a strong frame to hold the electronic components and the dispensing mechanisms."
+     "html": "Mechanical Assembly (Body Construction)"
     },
     {
      "t": "li",
-     "html": "The main body of the machine was designed with laser-cut wooden pieces."
+     "html": "The main body of the machine was designed with laser-cut wooden pieces.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The wooden parts were joined together using slots and screws to form a stable box structure."
+     "html": "The wooden parts were joined together using slots and screws to form a stable box structure.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "This provided a strong frame to hold the electronic components and the dispensing mechanisms."
+     "html": "This provided a strong frame to hold the electronic components and the dispensing mechanisms.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Mounting the Electronics\nAfter the body was assembled, the LCD display and buttons were mounted on the front wooden panel to make them accessible to the user.\nThe servo motors were fixed inside the structure near the tea and sugar compartments so they could control the dispensing.\nAll electronic components were firmly secured to the wooden frame to prevent movement during operation."
+     "html": "Mounting the Electronics"
     },
     {
      "t": "li",
-     "html": "After the body was assembled, the LCD display and buttons were mounted on the front wooden panel to make them accessible to the user."
+     "html": "After the body was assembled, the LCD display and buttons were mounted on the front wooden panel to make them accessible to the user.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The servo motors were fixed inside the structure near the tea and sugar compartments so they could control the dispensing."
+     "html": "The servo motors were fixed inside the structure near the tea and sugar compartments so they could control the dispensing.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "All electronic components were firmly secured to the wooden frame to prevent movement during operation."
+     "html": "All electronic components were firmly secured to the wooden frame to prevent movement during operation.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Electrical Connections\nThe push buttons, LCD, and servo motors were connected to the Arduino Uno using jumper wires.\nA breadboard was used to organize the wiring and connect the buttons with pull-up resistors (via the INPUT_PULLUP configuration).\nThe LCD was connected through the I2C interface (SDA and SCL pins), reducing wiring complexity.\nPower and ground connections were distributed to all components through the breadboard, ensuring a clean and reliable circuit."
+     "html": "Electrical Connections"
     },
     {
      "t": "li",
-     "html": "The push buttons, LCD, and servo motors were connected to the Arduino Uno using jumper wires."
+     "html": "The push buttons, LCD, and servo motors were connected to the Arduino Uno using jumper wires.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "A breadboard was used to organize the wiring and connect the buttons with pull-up resistors (via the INPUT_PULLUP configuration)."
+     "html": "A breadboard was used to organize the wiring and connect the buttons with pull-up resistors (via the INPUT_PULLUP configuration).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The LCD was connected through the I2C interface (SDA and SCL pins), reducing wiring complexity."
+     "html": "The LCD was connected through the I2C interface (SDA and SCL pins), reducing wiring complexity.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Power and ground connections were distributed to all components through the breadboard, ensuring a clean and reliable circuit."
+     "html": "Power and ground connections were distributed to all components through the breadboard, ensuring a clean and reliable circuit.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Final Integration\nOnce all components were wired, the Arduino was uploaded with the control code.\nThe system was then tested step by step: first the LCD, then the buttons, then the servos.\nAfter confirming functionality, the full system was run to demonstrate tea strength and sugar dispensing."
+     "html": "Final Integration"
     },
     {
      "t": "li",
-     "html": "Once all components were wired, the Arduino was uploaded with the control code."
+     "html": "Once all components were wired, the Arduino was uploaded with the control code.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The system was then tested step by step: first the LCD, then the buttons, then the servos."
+     "html": "The system was then tested step by step: first the LCD, then the buttons, then the servos.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "After confirming functionality, the full system was run to demonstrate tea strength and sugar dispensing."
+     "html": "After confirming functionality, the full system was run to demonstrate tea strength and sugar dispensing.",
+     "lvl": 1
     },
     {
      "t": "img",
-     "src": "/journals/malak-lashen-smart-tea-maker/04.webp",
+     "src": "/journals/malak-lashen-smart-tea-maker/03.webp",
      "w": 800,
      "h": 1063
     },
     {
      "t": "img",
-     "src": "/journals/malak-lashen-smart-tea-maker/05.webp",
+     "src": "/journals/malak-lashen-smart-tea-maker/04.webp",
      "w": 800,
-     "h": 1105
+     "h": 602
     },
     {
      "t": "video",
@@ -598,9 +608,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/malak-lashen-smart-tea-maker/06.webp",
+     "src": "/journals/malak-lashen-smart-tea-maker/05.webp",
      "w": 800,
-     "h": 519
+     "h": 518
     }
    ]
   },
@@ -610,26 +620,23 @@
     {
      "t": "p",
      "html": "If I had more time, I would expand the machine’s functionality by adding hot water, milk, and mint options. This would make the machine more versatile and better suited to Egyptian tea-drinking culture, creating a truly “Egyptian-style” tea machine."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Lx7UkWw3_e8YDD2AhUBdDaw1FpmBJabS?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3D FILES</a>"
     },
     {
      "t": "p",
-     "html": "F3D FILES"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1mpaHKBazYMf3GEN2uprUM4xI_h1QZV-Q?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF/STL FILES</a>"
     },
     {
      "t": "p",
-     "html": "DXF/STL FILES"
-    },
-    {
-     "t": "p",
-     "html": "CODE"
-    },
-    {
-     "t": "p",
-     "html": "LinkedIn"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1qaWLWsAsILoVO6fJ9ewfPuDfcCCa5A3x?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CODE</a>"
     }
    ]
   }

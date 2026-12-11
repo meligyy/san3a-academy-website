@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-esraaayman",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md23s-esraaayman/week-1"
   },
@@ -60,9 +56,12 @@
  "videos": [
   {
    "yt": "y_-fgnPKbgY"
+  },
+  {
+   "yt": "AWpRGvP-9Lo"
   }
  ],
- "words": 1686,
+ "words": 1754,
  "thin": false,
  "excerpt": "The idea of my project is simply to guide blind people when they are walking in the streets via a smartwatch that can detect the objects and tell the person what is in front of him/her.",
  "parts": [
@@ -97,12 +96,6 @@
     {
      "t": "p",
      "html": "Below you will find the designing process"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/01.webp",
-     "w": 512,
-     "h": 512
     },
     {
      "t": "p",
@@ -151,22 +144,6 @@
     {
      "t": "p",
      "html": "Faces of the control box"
-    },
-    {
-     "t": "p",
-     "html": "Left side"
-    },
-    {
-     "t": "p",
-     "html": "Front side"
-    },
-    {
-     "t": "p",
-     "html": "Right side"
-    },
-    {
-     "t": "p",
-     "html": "Back side"
     },
     {
      "t": "p",
@@ -310,19 +287,7 @@
     },
     {
      "t": "p",
-     "html": "Quality: 0.2"
-    },
-    {
-     "t": "p",
-     "html": "infill: 20"
-    },
-    {
-     "t": "p",
      "html": "Printing temperature: 215"
-    },
-    {
-     "t": "p",
-     "html": "Adhesion : Skirt"
     },
     {
      "t": "p",
@@ -333,17 +298,24 @@
      "html": "choose the name of the file and the location and upload the file to the SD card and download it to the machine"
     },
     {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/01.webp",
+     "w": 800,
+     "h": 495
+    },
+    {
      "t": "p",
      "html": "Printing of the objects"
     },
     {
      "t": "p",
      "html": "This video show the machine while printing the objects"
-    },
-    {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Soft wares I used t build and operate the circuit"
@@ -370,14 +342,6 @@
     },
     {
      "t": "p",
-     "html": "Arduino Nano"
-    },
-    {
-     "t": "p",
-     "html": "Mini bread board"
-    },
-    {
-     "t": "p",
      "html": "Df player mini for holding the SD card and display the sound via the speaker"
     },
     {
@@ -387,14 +351,6 @@
     {
      "t": "p",
      "html": "IR sensor for sensing the objects"
-    },
-    {
-     "t": "p",
-     "html": "1K ohm resistor"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
     },
     {
      "t": "p",
@@ -455,10 +411,6 @@
     {
      "t": "p",
      "html": "When the IR sensor senses some object(input ) the buzzer will make a sound otherwise the buzzer is off."
-    },
-    {
-     "t": "p",
-     "html": "Complete Feature"
     },
     {
      "t": "h",
@@ -547,12 +499,6 @@
     {
      "t": "p",
      "html": "I used a 7.4V-12V battery to power the circuit and this battery can be recharged. I selected this power source to make the device more mobile and can be used many times."
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/02.webp",
-     "w": 800,
-     "h": 518
     }
    ]
   },
@@ -806,11 +752,12 @@
     {
      "t": "p",
      "html": "}"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "Minimum feature circuit"
@@ -832,8 +779,20 @@
      "text": "Captive nut"
     },
     {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/02.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
      "t": "h",
      "text": "Battery cover"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/03.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "h",
@@ -866,7 +825,17 @@
    "blocks": [
     {
      "t": "p",
+     "html": "This video show the function of the project"
+    },
+    {
+     "t": "p",
      "html": "Complete Feature circuit"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/04.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "h",
@@ -881,14 +850,14 @@
      "text": "Cover"
     },
     {
-     "t": "img",
-     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/03.webp",
-     "w": 800,
-     "h": 449
-    },
-    {
      "t": "h",
      "text": "Battery cover"
+    },
+    {
+     "t": "img",
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/05.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "h",
@@ -905,12 +874,6 @@
     {
      "t": "p",
      "html": "The box after mounting the components inside it"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/04.webp",
-     "w": 800,
-     "h": 714
     }
    ]
   },
@@ -918,10 +881,30 @@
    "key": "challenges",
    "blocks": [
     {
+     "t": "h",
+     "text": "Challenges"
+    },
+    {
+     "t": "p",
+     "html": "Circuit connection"
+    },
+    {
+     "t": "p",
+     "html": "The main challenge I face is connecting the DF player mini correctly. But, this video really helped me with the wiring and the code."
+    },
+    {
+     "t": "p",
+     "html": "I had a problem with the connection of the DF player with the Arduino Nano and the speaker because I was connecting one of the speaker terminals to the Arduino and the other terminal to the DF player which is wrong however the right thing is to connect the both terminals of the speaker to the DF player SPK1 &amp;SPK2 terminals as shown in the below pictures"
+    },
+    {
+     "t": "video",
+     "yt": "AWpRGvP-9Lo"
+    },
+    {
      "t": "img",
-     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/05.webp",
-     "w": 480,
-     "h": 199
+     "src": "/journals/esraa-ayman-smartwatch-for-the-blind/06.webp",
+     "w": 800,
+     "h": 738
     }
    ]
   },
@@ -931,42 +914,35 @@
     {
      "t": "p",
      "html": "I will replace the Speaker with a hand free to display the sounds"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1QT6eF7SNtttkyWbi5Kd2pfsAhrkUKBaC/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Cover[STL]</a>"
     },
     {
      "t": "p",
-     "html": "Control box[STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1q769qvH8gawzlilqFs_QPpU5M0Hpd5Cf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Battery [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Cover[STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/12rdU_kUsgMfKtfN6Lw0NAE12vd7hEbJg/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Captive nut [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Battery [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1byHNc_UaiXIHlsi6q09FOb3UGB0AqQ9T/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">code Complete[INO]</a>"
     },
     {
      "t": "p",
-     "html": "Captive nut [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1BWQQLLwfXAgT0t1i9YAbikiiYr3Fp9cE/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">code[INO] min</a>"
     },
     {
      "t": "p",
-     "html": "code Complete[INO]"
-    },
-    {
-     "t": "p",
-     "html": "code[INO] min"
-    },
-    {
-     "t": "p",
-     "html": "Control box &amp;cover[ Fusion]"
-    },
-    {
-     "t": "p",
-     "html": "Battery Cover[Fusion]"
+     "html": "<a href=\"https://drive.google.com/file/d/1q769qvH8gawzlilqFs_QPpU5M0Hpd5Cf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Battery Cover[Fusion]</a>"
     }
    ]
   }

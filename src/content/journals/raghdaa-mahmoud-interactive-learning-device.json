@@ -70,7 +70,7 @@
    "yt": "qAw9PHKU7eM"
   }
  ],
- "words": 2245,
+ "words": 2329,
  "thin": false,
  "excerpt": "Knowledge is attained not just by receiving information, but also by engaging the learner in problem-solving activities to actively build mental models.",
  "parts": [
@@ -412,10 +412,6 @@
     },
     {
      "t": "p",
-     "html": "UltiMaker Cura"
-    },
-    {
-     "t": "p",
      "html": "To slice the design for 3d printing"
     },
     {
@@ -439,12 +435,6 @@
      "html": "Maze 3d printing :"
     },
     {
-     "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/01.webp",
-     "w": 597,
-     "h": 462
-    },
-    {
      "t": "p",
      "html": "The maze part 1 parameters :"
     },
@@ -458,10 +448,6 @@
     },
     {
      "t": "p",
-     "html": "Maze part 1"
-    },
-    {
-     "t": "p",
      "html": "The maze part 2 parameters :"
     },
     {
@@ -471,10 +457,6 @@
     {
      "t": "li",
      "html": "Time = 53 min."
-    },
-    {
-     "t": "p",
-     "html": "Maze part 2"
     },
     {
      "t": "p",
@@ -583,12 +565,6 @@
     {
      "t": "li",
      "html": "Don't touch the Nossel and keep the door closed during the implementation process."
-    },
-    {
-     "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/02.webp",
-     "w": 800,
-     "h": 616
     }
    ]
   },
@@ -596,78 +572,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/03.webp",
-     "w": 600,
-     "h": 600
-    },
-    {
-     "t": "p",
-     "html": "adapter5 volt"
-    },
-    {
-     "t": "p",
-     "html": "adapter 9 volt"
-    },
-    {
-     "t": "p",
-     "html": "Jumpers"
-    },
-    {
      "t": "p",
      "html": "DC Jack to terminal block converter"
-    },
-    {
-     "t": "p",
-     "html": "( AVO ) Multi-meter"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "p",
-     "html": "Resistor"
-    },
-    {
-     "t": "p",
-     "html": "LED"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF switch"
-    },
-    {
-     "t": "p",
-     "html": "Screw and nuts"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "Servo motor"
-    },
-    {
-     "t": "p",
-     "html": "LCD"
-    },
-    {
-     "t": "p",
-     "html": "Joy stick module"
-    },
-    {
-     "t": "p",
-     "html": "Touch sensor"
-    },
-    {
-     "t": "h",
-     "text": "1-Prepare the components & search for each component data sheet."
     },
     {
      "t": "p",
@@ -699,7 +605,7 @@
     },
     {
      "t": "li",
-     "html": "Because: Fritzing is an<a href=\"https://en.wikipedia.org/wiki/Open-source_hardware\" rel=\"nofollow ugc noopener\" target=\"_blank\">open-source hardware initiative</a> that makes electronics accessible as a creative material for anyone. it allows users to document their prototypes, share them with others, teach electronics in a classroom, and layout and manufacture professional PCBs."
+     "html": "Because: Fritzing is an <a href=\"https://en.wikipedia.org/wiki/Open-source_hardware\" rel=\"nofollow ugc noopener\" target=\"_blank\">open-source hardware initiative</a> that makes electronics accessible as a creative material for anyone. it allows users to document their prototypes, share them with others, teach electronics in a classroom, and layout and manufacture professional PCBs."
     },
     {
      "t": "p",
@@ -770,8 +676,8 @@
      "html": "LCD."
     },
     {
-     "t": "h",
-     "text": "My project is a bout a maze game and the player has to move the marble out of the maze to go to the blood stream ( Heart >>Lung>>Heart>>body), the maze is attached to two servo motors and by using the joystick module the 2 servo motors will move in both X axis and Y axis, Once the marble enters the heart and, touch the sensor(sensor1), the blue Led will be ON(as indication of de oxygenated blood) and the buzzer will make sound and when the marble get out of the heart and ,touch the sensor(sensor 2), the red led will be On (as indication of oxygenated blood) and once the marble finishes the path the LCD will demonstrate messages (Congratulations)to the player."
+     "t": "p",
+     "html": "My project is a bout a maze game and the player has to move the marble out of the maze to go to the blood stream ( Heart >>Lung>>Heart>>body), the maze is attached to two servo motors and by using the joystick module the 2 servo motors will move in both X axis and Y axis, Once the marble enters the heart and, touch the sensor(sensor1), the blue Led will be ON(as indication of de oxygenated blood) and the buzzer will make sound and when the marble get out of the heart and ,touch the sensor(sensor 2), the red led will be On (as indication of oxygenated blood) and once the marble finishes the path the LCD will demonstrate messages (Congratulations)to the player."
     },
     {
      "t": "p",
@@ -797,22 +703,6 @@
     {
      "t": "p",
      "html": "The open-source Arduino Software (IDE) is an open-source software, which makes it easy to write code and upload it to any Arduino board."
-    },
-    {
-     "t": "p",
-     "html": "1"
-    },
-    {
-     "t": "p",
-     "html": "2"
-    },
-    {
-     "t": "p",
-     "html": "3"
-    },
-    {
-     "t": "p",
-     "html": "4"
     },
     {
      "t": "h",
@@ -916,7 +806,7 @@
     },
     {
      "t": "p",
-     "html": "The code *.ino file"
+     "html": "<a href=\"https://drive.google.com/file/d/1U32GcvEC-tOvV5e7Dbowu4wYfrRrrHsQ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The code *.ino file</a>"
     }
    ]
   },
@@ -949,9 +839,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/04.webp",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/01.webp",
      "w": 800,
-     "h": 1363
+     "h": 1362
     },
     {
      "t": "li",
@@ -967,7 +857,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/05.webp",
+     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/02.webp",
      "w": 800,
      "h": 934
     }
@@ -1008,12 +898,6 @@
     {
      "t": "p",
      "html": "The 3D design of the maze was very long and didn't fit in the Cura work plane and was not able to be sliced."
-    },
-    {
-     "t": "img",
-     "src": "/journals/raghdaa-mahmoud-interactive-learning-device/06.webp",
-     "w": 800,
-     "h": 519
     },
     {
      "t": "p",
@@ -1063,86 +947,79 @@
     {
      "t": "li",
      "html": "Draw the maze outlines like the human body outline using geometric patterns (geometric patterns will make the design fully defined much easier)pic.3."
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KAqyFxYWFhFYbo16K_ZDXe6i5LQt7-ns/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket 70 degree .stl File</a>"
     },
     {
      "t": "p",
-     "html": "Pic.1"
+     "html": "<a href=\"https://drive.google.com/file/d/1gmiiOhikcyAKN3mAMHEvx7B1e9IQm5aH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze part1.stl File</a>"
     },
     {
      "t": "p",
-     "html": "Pic.2"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "html": "<a href=\"https://drive.google.com/file/d/1xIrlu7z4vLHiWv5MyLF4JBypq8O3LXBc/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze part2 .stl File</a>"
     },
     {
      "t": "p",
-     "html": "Bracket 70 degree .stl File"
+     "html": "<a href=\"https://drive.google.com/file/d/1z6wN4jYg6_ESDkD37Wzfs3qWbrgp-87U/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Width.dxf file</a>"
     },
     {
      "t": "p",
-     "html": "Maze part1.stl File"
+     "html": "<a href=\"https://drive.google.com/file/d/1ZJ7MaAywF09oyNg5mPxkrwVXANz4mzr8/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze project .f3z File</a>"
     },
     {
      "t": "p",
-     "html": "Maze part2 .stl File"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1tS-94cgZcp7IMBtSOjKDJ15vqlUsOvxd?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">*.f3d files</a>"
     },
     {
      "t": "p",
-     "html": "Width.dxf file"
+     "html": "<a href=\"https://drive.google.com/file/d/1RbhkEGrpEiFeHvBPbpYi_yjMy-Xad1t9/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base1 .dxf File</a>"
     },
     {
      "t": "p",
-     "html": "Maze project .f3z File"
+     "html": "<a href=\"https://drive.google.com/file/d/1QNgSvn3WTcMtDhtzuXSCx54J0FceKLFq/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box back.dxf File</a>"
     },
     {
      "t": "p",
-     "html": "*.f3d files"
+     "html": "<a href=\"https://drive.google.com/file/d/1BAc7MoyHwtEMx6HeKbRuvLraLWE6MbRy/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box cover .dxf File</a>"
     },
     {
      "t": "p",
-     "html": "Base1 .dxf File"
+     "html": "<a href=\"https://drive.google.com/file/d/1wGHyDD88W3fhV9h7Q9atrfhYnGNEakXP/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Box face.dxf file</a>"
     },
     {
      "t": "p",
-     "html": "Box back.dxf File"
+     "html": "<a href=\"https://drive.google.com/file/d/1HYu8X6WA0CSoQ4WnAtXWT-y6teIJ-Xhd/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze frame 1.dxf file</a>"
     },
     {
      "t": "p",
-     "html": "Box cover .dxf File"
+     "html": "<a href=\"https://drive.google.com/file/d/1U32GcvEC-tOvV5e7Dbowu4wYfrRrrHsQ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The code *.ino file</a>"
     },
     {
      "t": "p",
-     "html": "Box face.dxf file"
+     "html": "<a href=\"https://drive.google.com/file/d/19aqSVlaLwbKgaYNE_Bi6apnp6yyR1nXX/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Left side .dxf File</a>"
     },
     {
      "t": "p",
-     "html": "Maze frame 1.dxf file"
+     "html": "<a href=\"https://drive.google.com/file/d/1bN4dYqt7WtTi2Ip-l3l3NHHIWsB2P_3-/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right side.dxf File</a>"
     },
     {
      "t": "p",
-     "html": "The code *.ino file"
+     "html": "<a href=\"https://drive.google.com/file/d/1XHcqa8QJ3fLhOPLKcw2pL3AVjfxEnoBf/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze 2.dxf File</a>"
     },
     {
      "t": "p",
-     "html": "Left side .dxf File"
+     "html": "<a href=\"https://drive.google.com/file/d/1Ds1dqEGcnmV8e0s7v6asl52C3B-B_EUh/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze 2 side1.dxf file</a>"
     },
     {
      "t": "p",
-     "html": "Right side.dxf File"
-    },
-    {
-     "t": "p",
-     "html": "Maze 2.dxf File"
-    },
-    {
-     "t": "p",
-     "html": "Maze 2 side1.dxf file"
-    },
-    {
-     "t": "p",
-     "html": "Maze 2 side2.dxf file"
+     "html": "<a href=\"https://drive.google.com/file/d/1RV-RGi5VPXpEKHeaIh9DttyHPI3KJ6RG/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Maze 2 side2.dxf file</a>"
     }
    ]
   }

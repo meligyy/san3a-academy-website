@@ -74,17 +74,13 @@
    "yt": "4HF1qZeHR1o"
   }
  ],
- "words": 902,
+ "words": 766,
  "thin": false,
  "excerpt": "Design a prefabricated shelters that can deploy from a compact state to an expanded one to provide formal flexibility and ease of transport and storage.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Kinetic Origami Shelters"
-    },
     {
      "t": "p",
      "html": "Design a prefabricated shelters that can deploy from a compact state to an expanded one to provide formal flexibility and ease of transport and storage."
@@ -98,12 +94,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/nirvane-talha-kinetic-origami-shelters/01.webp",
-     "w": 703,
-     "h": 297
-    },
     {
      "t": "li",
      "html": "Sketching: Sketching the electronic components box and the Origami patter on fusion 360. Each sketch was fully defined and used the t-slot joinery method. Used an open source DXF file for the rack and pinion"
@@ -134,63 +124,7 @@
     },
     {
      "t": "p",
-     "html": "Front&amp;back side"
-    },
-    {
-     "t": "p",
-     "html": "t slots"
-    },
-    {
-     "t": "p",
-     "html": "Tent door"
-    },
-    {
-     "t": "p",
-     "html": "Rack lane"
-    },
-    {
-     "t": "p",
-     "html": "Left side"
-    },
-    {
-     "t": "p",
-     "html": "Right side"
-    },
-    {
-     "t": "p",
-     "html": "Top side"
-    },
-    {
-     "t": "p",
-     "html": "Bottom side"
-    },
-    {
-     "t": "p",
-     "html": "Origami pattern"
-    },
-    {
-     "t": "p",
      "html": "Extrusion"
-    },
-    {
-     "t": "p",
-     "html": "Front&amp;back side"
-    },
-    {
-     "t": "p",
-     "html": "Left side"
-    },
-    {
-     "t": "p",
-     "html": "Right side"
-    },
-    {
-     "t": "p",
-     "html": "Bottom side"
-    },
-    {
-     "t": "p",
-     "html": "Rack lane"
     },
     {
      "t": "p",
@@ -198,35 +132,7 @@
     },
     {
      "t": "p",
-     "html": "Tent door"
-    },
-    {
-     "t": "p",
      "html": "Electric components projection"
-    },
-    {
-     "t": "p",
-     "html": "Assembly"
-    },
-    {
-     "t": "p",
-     "html": "Assembly (1)"
-    },
-    {
-     "t": "p",
-     "html": "Assembly (2)"
-    },
-    {
-     "t": "p",
-     "html": "Full box assembly"
-    },
-    {
-     "t": "p",
-     "html": "Tope view"
-    },
-    {
-     "t": "p",
-     "html": "Side view"
     },
     {
      "t": "p",
@@ -257,32 +163,10 @@
      "html": "Material: 3mm plywood"
     },
     {
-     "t": "p",
-     "html": "RDworks"
-    },
-    {
-     "t": "p",
-     "html": "3mm Plywood"
-    },
-    {
-     "t": "p",
-     "html": "Laser cutting in progress"
-    },
-    {
-     "t": "p",
-     "html": "RDworks screenshot"
-    },
-    {
-     "t": "p",
-     "html": "Laser cutting in progress"
-    },
-    {
-     "t": "p",
-     "html": "laser cutting in progress"
-    },
-    {
-     "t": "p",
-     "html": "RDworks screenshot"
+     "t": "img",
+     "src": "/journals/nirvane-talha-kinetic-origami-shelters/01.webp",
+     "w": 800,
+     "h": 584
     },
     {
      "t": "p",
@@ -309,14 +193,6 @@
      "html": "Material: PLA Filament"
     },
     {
-     "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
-     "html": "PLA Filament"
-    },
-    {
      "t": "img",
      "src": "/journals/nirvane-talha-kinetic-origami-shelters/02.webp",
      "w": 800,
@@ -327,36 +203,6 @@
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/nirvane-talha-kinetic-origami-shelters/03.webp",
-     "w": 800,
-     "h": 753
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Crocodile wires"
-    },
-    {
-     "t": "p",
-     "html": "9V Adapter"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno board"
-    },
-    {
-     "t": "p",
-     "html": "Push button"
-    },
-    {
-     "t": "p",
-     "html": "H-Bridge"
-    },
     {
      "t": "p",
      "html": "Components list:"
@@ -383,10 +229,6 @@
     },
     {
      "t": "p",
-     "html": "Wiring Diagram"
-    },
-    {
-     "t": "p",
      "html": "DC motor connectd to H-Bridge"
     },
     {
@@ -399,10 +241,6 @@
     },
     {
      "t": "p",
-     "html": "Jumpers on breadboard"
-    },
-    {
-     "t": "p",
      "html": "I used 9V adapter as a power source for my circuit. DC motor is connected to an H-Bridge motor driver to perform the fwd and bkwd movement"
     },
     {
@@ -412,6 +250,12 @@
     {
      "t": "p",
      "html": "The 9V is connected directly to the H-Bridge"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nirvane-talha-kinetic-origami-shelters/03.webp",
+     "w": 800,
+     "h": 621
     }
    ]
   },
@@ -473,63 +317,27 @@
     },
     {
      "t": "p",
-     "html": "Inside the electronics box"
+     "html": "Top side with push button"
     },
     {
-     "t": "p",
-     "html": "Top side with push button"
+     "t": "img",
+     "src": "/journals/nirvane-talha-kinetic-origami-shelters/04.webp",
+     "w": 800,
+     "h": 803
     },
     {
      "t": "p",
      "html": "USB cable and adapter"
     },
     {
-     "t": "p",
-     "html": "H-bridge mounting"
+     "t": "img",
+     "src": "/journals/nirvane-talha-kinetic-origami-shelters/05.webp",
+     "w": 800,
+     "h": 803
     },
     {
      "t": "p",
      "html": "Arduino board mounting"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nirvane-talha-kinetic-origami-shelters/04.webp",
-     "w": 800,
-     "h": 461
-    },
-    {
-     "t": "p",
-     "html": "Rack and tent"
-    },
-    {
-     "t": "p",
-     "html": "Tent door"
-    },
-    {
-     "t": "p",
-     "html": "Full assembly"
-    },
-    {
-     "t": "p",
-     "html": "Side view (1)"
-    },
-    {
-     "t": "p",
-     "html": "Side view (2)"
-    },
-    {
-     "t": "p",
-     "html": "Side view (3)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nirvane-talha-kinetic-origami-shelters/05.webp",
-     "w": 800,
-     "h": 601
-    },
-    {
-     "t": "p",
-     "html": "Top view"
     },
     {
      "t": "video",
@@ -586,12 +394,6 @@
      "html": "So the code ran smoothly and the motor operated in both direction as expected."
     },
     {
-     "t": "img",
-     "src": "/journals/nirvane-talha-kinetic-origami-shelters/06.webp",
-     "w": 355,
-     "h": 341
-    },
-    {
      "t": "li",
      "html": "It was challenging to choose which motor to use for this project. The DC motor or micro stepper motor."
     },
@@ -615,50 +417,6 @@
     {
      "t": "li",
      "html": "Add two more tents, to have a set of three. Same as the cardboard prototype"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Programming Code"
-    },
-    {
-     "t": "p",
-     "html": "DC motor support"
-    },
-    {
-     "t": "p",
-     "html": "Fusion file"
-    },
-    {
-     "t": "h",
-     "text": "DXF Files"
-    },
-    {
-     "t": "p",
-     "html": "Top Panel"
-    },
-    {
-     "t": "p",
-     "html": "Rack lane"
-    },
-    {
-     "t": "p",
-     "html": "Left and Right sides"
-    },
-    {
-     "t": "p",
-     "html": "Front and Back sides"
-    },
-    {
-     "t": "p",
-     "html": "Front Door"
-    },
-    {
-     "t": "p",
-     "html": "Bottom Panel"
     }
    ]
   }

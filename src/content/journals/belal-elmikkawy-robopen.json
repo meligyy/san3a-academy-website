@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-belalelmikkawy",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-belalelmikkawy/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-belalelmikkawy/week-1-journal"
   },
@@ -68,7 +64,7 @@
    "yt": "y4DcBc5a0RA"
   }
  ],
- "words": 1243,
+ "words": 1239,
  "thin": false,
  "excerpt": "My idea is robot arm first it will be stationary robot, then if I have time its base will be like rc car with wheels and robot arm on it to catch things.",
  "parts": [
@@ -101,12 +97,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/belal-elmikkawy-robopen/01.webp",
-     "w": 474,
-     "h": 466
-    },
-    {
      "t": "p",
      "html": "I used Fusion 360 for the design, because it is open source software and has a lot of features like designing parts then assemble them together to see how the final product will be like. first I designed the base with 50 mm width and 75 mm length, based on dimensions of my mobile phone. Then, I designed the side with 45 mm width and 85 mm length I used CNC laser cutter, and used laser cad after fusion to edit the parameters of the machine as speed and power."
     },
@@ -121,6 +111,12 @@
     {
      "t": "p",
      "html": "Cura as software because it is good and easy in slicing and you can change your parameters easily and see if it is suitable or not."
+    },
+    {
+     "t": "img",
+     "src": "/journals/belal-elmikkawy-robopen/01.webp",
+     "w": 800,
+     "h": 1069
     },
     {
      "t": "p",
@@ -171,12 +167,6 @@
      "html": "Fabrication of the box using laser cutter machine"
     },
     {
-     "t": "img",
-     "src": "/journals/belal-elmikkawy-robopen/02.webp",
-     "w": 800,
-     "h": 1067
-    },
-    {
      "t": "p",
      "html": "Then I fabricated every part or robot using 3D printer and then I assembled them together and the robot work as I want."
     }
@@ -192,12 +182,6 @@
     {
      "t": "p",
      "html": "When connecting bluetooth module with the mobile and use the control application, then each servo will take an action action according to button you press in your mobile."
-    },
-    {
-     "t": "img",
-     "src": "/journals/belal-elmikkawy-robopen/03.webp",
-     "w": 800,
-     "h": 519
     },
     {
      "t": "p",
@@ -313,10 +297,6 @@
     {
      "t": "p",
      "html": "That I was about to do and was struggling in it."
-    },
-    {
-     "t": "p",
-     "html": "This what I did."
     }
    ]
   },
@@ -347,30 +327,31 @@
     {
      "t": "video",
      "yt": "y4DcBc5a0RA"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1hyoM6QGuyLH0A0mhZu3zG9UcHuC8pdlv/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CAD Design [f3z]</a>"
     },
     {
      "t": "p",
-     "html": "CAD Design [f3z]"
+     "html": "<a href=\"https://drive.google.com/file/d/1rN176rqs0BChlmjHXYtym7qk76um4Cc1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [ino]</a>"
     },
     {
      "t": "p",
-     "html": "Code [ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1tzfGa0PwWMQd5CJFbYzYB-rkUxT9ZQ0R/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit [fritzing]</a>"
     },
     {
      "t": "p",
-     "html": "Circuit [fritzing]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1OCkgy0WaZS_ZtkwH06JfQcHtje6157Sc?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files [drive link]</a>"
     },
     {
      "t": "p",
-     "html": "DXF Files [drive link]"
-    },
-    {
-     "t": "p",
-     "html": "STL Files [Drive link]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1TtuBenMP2wHmPepHSgZw_DVyMBl15jLY?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL Files [Drive link]</a>"
     }
    ]
   }

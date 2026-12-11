@@ -58,7 +58,7 @@
   "h": 1334
  },
  "videos": [],
- "words": 1840,
+ "words": 1856,
  "thin": false,
  "excerpt": "Personally, the 'otto Robot' concept was new to me, and it was the first time I had ever built something like it. But I felt really excited when it was proposed, and I loved the idea of adding a…",
  "parts": [
@@ -82,12 +82,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/01.webp",
-     "w": 225,
-     "h": 225
-    },
     {
      "t": "p",
      "html": "I used Fusion 360 to design the robot's body and utilized the grabcad to place the electronic components so I could create cutouts for them."
@@ -130,22 +124,6 @@
     },
     {
      "t": "p",
-     "html": "PLA"
-    },
-    {
-     "t": "p",
-     "html": "Plywood"
-    },
-    {
-     "t": "p",
-     "html": "RDworks software"
-    },
-    {
-     "t": "p",
-     "html": "Cura software"
-    },
-    {
-     "t": "p",
      "html": "I used RDWorks to create files for the robot's body so I could prepare them for laser cutting. I used Cura to prepare the robot's lower part for 3D printing, so I could run them on the 3D printer."
     },
     {
@@ -153,16 +131,14 @@
      "text": "Laser cutting:-"
     },
     {
-     "t": "h",
-     "text": "After I designed the robot's body with a DXF extension to use it in RDWorks and aligned all the parts, I exported it with an .ai extension to load it onto the computer connected to the laser machine. Then, I set the speed to 30 and the power to 50, specified the parts to be cut, and started the machine."
+     "t": "p",
+     "html": "After I designed the robot's body with a DXF extension to use it in RDWorks and aligned all the parts, I exported it with an .ai extension to load it onto the computer connected to the laser machine. Then, I set the speed to 30 and the power to 50, specified the parts to be cut, and started the machine."
     },
     {
-     "t": "p",
-     "html": "All Parts of body"
-    },
-    {
-     "t": "p",
-     "html": "speed and power"
+     "t": "img",
+     "src": "/journals/inas-ali-storyteller-otto/01.webp",
+     "w": 723,
+     "h": 963
     },
     {
      "t": "h",
@@ -171,12 +147,6 @@
     {
      "t": "p",
      "html": "As for the 3D printing, I created the design in .stl extension to import it into Cura for slicing. I checked which print orientation would be the fastest in terms of time. I adjusted the temperature to 120°C, the layer height to 0.2mm, and the infill to 20%. Finally, I exported the file in .gcode format to load it onto the 3D printer."
-    },
-    {
-     "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/02.webp",
-     "w": 800,
-     "h": 444
     }
    ]
   },
@@ -210,12 +180,6 @@
     {
      "t": "p",
      "html": "I connected the step-down converter to the Arduino: its V-in to the Arduino's Vin pin, and its G-out to the Arduino's GND. I will supply 9V to the Arduino, and I've adjusted this converter to output 5V. I distributed these power lines (5V and GND) commonly on the breadboard."
-    },
-    {
-     "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/03.webp",
-     "w": 213,
-     "h": 237
     },
     {
      "t": "p",
@@ -284,15 +248,17 @@
     },
     {
      "t": "li",
-     "html": "bitRead(sprite[row], 15 - col) → Reads the required bit value from the uint16_t value for the current row:Because bit 15 is the MSB, using 15 - col makes column 0 correspond to bit 15 (left side).The result of bitRead is 0 or 1 → converted to a bool variable pix."
+     "html": "bitRead(sprite[row], 15 - col) → Reads the required bit value from the uint16_t value for the current row:"
     },
     {
      "t": "li",
-     "html": "Because bit 15 is the MSB, using 15 - col makes column 0 correspond to bit 15 (left side)."
+     "html": "Because bit 15 is the MSB, using 15 - col makes column 0 correspond to bit 15 (left side).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The result of bitRead is 0 or 1 → converted to a bool variable pix."
+     "html": "The result of bitRead is 0 or 1 → converted to a bool variable pix.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -485,15 +451,15 @@
     },
     {
      "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/04.webp",
+     "src": "/journals/inas-ali-storyteller-otto/02.webp",
      "w": 800,
-     "h": 601
+     "h": 602
     },
     {
      "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/05.webp",
+     "src": "/journals/inas-ali-storyteller-otto/03.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     }
    ]
   },
@@ -536,12 +502,6 @@
     {
      "t": "p",
      "html": "My instructor menna then suggested that I increase the surface area of the upper part of the leg, as shown in the second picture, and create hole for 4 screws to ensure it is firmly attached"
-    },
-    {
-     "t": "img",
-     "src": "/journals/inas-ali-storyteller-otto/06.webp",
-     "w": 800,
-     "h": 537
     }
    ]
   },
@@ -551,38 +511,39 @@
     {
      "t": "p",
      "html": "If I had more time, I would have added Bluetooth functionality, and I would have added more stories to the LED matrix. Lastly, I would have added 2 more servo motors so it wouldn't just move in a linear direction but could also dance"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Oj9wDoJKemQ1kM_Aw4K1Btsy0FSsD8TQ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion360files.f3d</a>"
     },
     {
      "t": "p",
-     "html": "fusion360files.f3d"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1KLbtRKgu2MTR3pMXlfSp5d3y3Bk99CG8?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">desginfile.dxf</a>"
     },
     {
      "t": "p",
-     "html": "desginfile.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1RbWt8cgU-3Y6k0Vju8yz6UFPdsJDsi1P/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">lowerbody.stl</a>"
     },
     {
      "t": "p",
-     "html": "lowerbody.stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1OtPM1He3EDZzN6l3-aaHJrdvj_p_QlFX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/17xLxfCbps6GiQh0xTlJk1undVp99w0Nq/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">upper body.rld</a>"
     },
     {
      "t": "p",
-     "html": "upper body.rld"
+     "html": "<a href=\"https://drive.google.com/file/d/1LTuL7q4CQHgL_1k2VPoC2Nlu9XhqWWna/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">laser cutting file.ai</a>"
     },
     {
      "t": "p",
-     "html": "laser cutting file.ai"
-    },
-    {
-     "t": "p",
-     "html": "lowerbody.gcode"
+     "html": "<a href=\"https://drive.google.com/file/d/10j-MpqqHnF40EMHPSPIsoUFzSehcwcuC/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">lowerbody.gcode</a>"
     }
    ]
   }

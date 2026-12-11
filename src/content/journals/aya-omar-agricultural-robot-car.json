@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-ayaomar",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-ayaomar/week-1-journal"
   },
@@ -89,11 +85,7 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Agricultural robot"
-    },
-    {
-     "t": "p",
-     "html": "source"
+     "html": "<a href=\"https://www.idtechex.com/it/research-article/idtechex-outlines-the-future-of-the-agricultural-robotics-industry/25744\" rel=\"nofollow ugc noopener\" target=\"_blank\">source</a>"
     },
     {
      "t": "p",
@@ -115,16 +107,6 @@
     {
      "t": "li",
      "html": "Software: Fusion360"
-    },
-    {
-     "t": "img",
-     "src": "/journals/aya-omar-agricultural-robot-car/01.webp",
-     "w": 512,
-     "h": 512
-    },
-    {
-     "t": "p",
-     "html": "Fusion360"
     },
     {
      "t": "h",
@@ -216,14 +198,6 @@
     },
     {
      "t": "p",
-     "html": "laserworks"
-    },
-    {
-     "t": "p",
-     "html": "from file &gt;&gt; Import file"
-    },
-    {
-     "t": "p",
      "html": "choose the needed Dxf file to import"
     },
     {
@@ -239,26 +213,14 @@
      "html": "see the simulation and the estimated time for cutting"
     },
     {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/01.webp",
+     "w": 490,
+     "h": 617
+    },
+    {
      "t": "p",
      "html": "Laser cut bottom"
-    },
-    {
-     "t": "p",
-     "html": "Laser cut Top"
-    },
-    {
-     "t": "p",
-     "html": "Laser servo housing"
-    },
-    {
-     "t": "img",
-     "src": "/journals/aya-omar-agricultural-robot-car/02.webp",
-     "w": 180,
-     "h": 588
-    },
-    {
-     "t": "p",
-     "html": "Laser cut Link"
     }
    ]
   },
@@ -270,22 +232,12 @@
      "text": "Output Components"
     },
     {
-     "t": "img",
-     "src": "/journals/aya-omar-agricultural-robot-car/03.webp",
-     "w": 617,
-     "h": 524
-    },
-    {
      "t": "h",
      "text": "Input Components"
     },
     {
      "t": "h",
      "text": "Electrical components"
-    },
-    {
-     "t": "p",
-     "html": "OUTPUT"
     },
     {
      "t": "li",
@@ -437,15 +389,11 @@
     },
     {
      "t": "p",
-     "html": "TinkerCAD simulation"
-    },
-    {
-     "t": "p",
      "html": "All Components placed in its place"
     },
     {
-     "t": "h",
-     "text": "Power bank 1000mAhto provide the power to the components. Direct with Arduino and motor Drive 7 Volt.indirect using LM7805 as a voltage regulator to provide the 5 volt to (Relay - Bluetooth -soil moisture -servo)"
+     "t": "p",
+     "html": "Power bank 1000mAh to provide the power to the components. Direct with Arduino and motor Drive 7 Volt. indirect using LM7805 as a voltage regulator to provide the 5 volt to (Relay - Bluetooth -soil moisture -servo)"
     },
     {
      "t": "h",
@@ -454,6 +402,12 @@
     {
      "t": "h",
      "text": "TESTING"
+    },
+    {
+     "t": "img",
+     "src": "/journals/aya-omar-agricultural-robot-car/02.webp",
+     "w": 666,
+     "h": 709
     },
     {
      "t": "p",
@@ -502,14 +456,6 @@
     },
     {
      "t": "p",
-     "html": "Text Code"
-    },
-    {
-     "t": "p",
-     "html": "Void setup"
-    },
-    {
-     "t": "p",
      "html": "It has the dentification of the pin modes between input and output."
     },
     {
@@ -519,10 +465,6 @@
     {
      "t": "p",
      "html": "I used the enable pin mode(pin 6-11) because the 2 DC motors that I have were not have the same speed. so i used a 2 different values of PWM form the 2 motors to be synchronous."
-    },
-    {
-     "t": "p",
-     "html": "Text Code"
     },
     {
      "t": "p",
@@ -546,10 +488,6 @@
     },
     {
      "t": "p",
-     "html": "Text Code"
-    },
-    {
-     "t": "p",
      "html": "Void LOOP"
     },
     {
@@ -559,10 +497,6 @@
     {
      "t": "p",
      "html": "4- forth option : if you press 4 in the GUI &gt;&gt; the action will be &gt;&gt;the Servo make the link move UP (After finishing the watering process."
-    },
-    {
-     "t": "p",
-     "html": "Text Code"
     },
     {
      "t": "p",
@@ -578,11 +512,7 @@
     },
     {
      "t": "p",
-     "html": "GUI"
-    },
-    {
-     "t": "p",
-     "html": "Source"
+     "html": "<a href=\"https://play.google.com/store/apps/details?id=com.broxcode.arduinobluetoothfree\" rel=\"nofollow ugc noopener\" target=\"_blank\">Source</a>"
     },
     {
      "t": "p",
@@ -626,14 +556,10 @@
      "html": "Final project"
     },
     {
-     "t": "p",
-     "html": "Side View"
-    },
-    {
      "t": "img",
-     "src": "/journals/aya-omar-agricultural-robot-car/04.webp",
+     "src": "/journals/aya-omar-agricultural-robot-car/03.webp",
      "w": 800,
-     "h": 533
+     "h": 534
     },
     {
      "t": "p",
@@ -727,7 +653,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/aya-omar-agricultural-robot-car/05.webp",
+     "src": "/journals/aya-omar-agricultural-robot-car/04.webp",
      "w": 800,
      "h": 518
     }
@@ -746,31 +672,28 @@
     },
     {
      "t": "p",
-     "html": "Source"
-    },
+     "html": "<a href=\"https://www.sciencebuddies.org/science-fair-projects/project-ideas/Robotics_p033/robotics/edge-detecting-arduino-robot\" rel=\"nofollow ugc noopener\" target=\"_blank\">Source</a>"
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/gQnntOqCuu2-final-project/editel?sharecode=a9MNpTCbeVN_slZibAnbzVdLExcRAKRjrN-JnPukrqg\" rel=\"nofollow ugc noopener\" target=\"_blank\">TinkerCad</a>"
     },
     {
      "t": "p",
-     "html": "TinkerCad"
+     "html": "<a href=\"https://drive.google.com/file/d/1g5oT35ZFQYzOoUhifqw48a62_CSak9j1/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Code"
+     "html": "<a href=\"https://drive.google.com/file/d/1uX4_0ZGfGtqEZmqPwjd4TWAZK7XdC6q_/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">RLD file</a>"
     },
     {
      "t": "p",
-     "html": "fusion 360 File"
-    },
-    {
-     "t": "p",
-     "html": "RLD file"
-    },
-    {
-     "t": "p",
-     "html": "Dxf file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/11Au3AgpGZHgwunW1W4Pp9K9XXSW9gsYl?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Dxf file</a>"
     }
    ]
   }

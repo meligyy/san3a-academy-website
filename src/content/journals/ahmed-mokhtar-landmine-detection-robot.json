@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md23w-ahmedmokhtar/week-1"
   },
@@ -58,17 +54,13 @@
   "h": 960
  },
  "videos": [],
- "words": 3590,
+ "words": 3508,
  "thin": false,
- "excerpt": "I am thrilled to share my final project with you, and I hope you find it informative and engaging, and I am excited to showcase the skills and knowledge I have acquired throughout this process.",
+ "excerpt": "My final project is to build a landmine detection robot. I am excited to work on this project as it combines my interests in robotics and humanitarian issues, and I believe it has the potential to…",
  "parts": [
   {
    "key": "intro",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Final Project"
-    },
     {
      "t": "p",
      "html": "Welcome to my final project!"
@@ -84,11 +76,12 @@
     {
      "t": "p",
      "html": "Let's Go!"
-    },
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
+    }
+   ]
+  },
+  {
+   "key": "ideation",
+   "blocks": [
     {
      "t": "p",
      "html": "Hello, Makers"
@@ -108,18 +101,15 @@
     {
      "t": "p",
      "html": "the 2nd one is to make the robot avoid obstacles using an ultrasonic sensor and servo. The robot will be controlled remotely using a wireless connection using a mobile application and Bluetooth module"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "1- Fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "For Designing Process"
     },
     {
      "t": "p",
@@ -127,15 +117,7 @@
     },
     {
      "t": "p",
-     "html": "For Laser Cutting Preparing"
-    },
-    {
-     "t": "p",
      "html": "3- UltraMakerCura"
-    },
-    {
-     "t": "p",
-     "html": "For 3D Printing Prepari"
     },
     {
      "t": "p",
@@ -143,23 +125,11 @@
     },
     {
      "t": "p",
-     "html": "For Programing"
-    },
-    {
-     "t": "p",
      "html": "4- Fritzing"
     },
     {
      "t": "p",
-     "html": "Circuit Wiring"
-    },
-    {
-     "t": "p",
      "html": "Free Hand Sketch For the design"
-    },
-    {
-     "t": "p",
-     "html": "Robot Base"
     },
     {
      "t": "p",
@@ -183,15 +153,7 @@
     },
     {
      "t": "p",
-     "html": "Robot Top"
-    },
-    {
-     "t": "p",
      "html": "The top outer dimensions are the same as the base but I don't need more than one circle to enter servo motor wires"
-    },
-    {
-     "t": "p",
-     "html": "Robot Side /legs"
     },
     {
      "t": "p",
@@ -203,19 +165,11 @@
     },
     {
      "t": "p",
-     "html": "Import Component"
-    },
-    {
-     "t": "p",
      "html": "Start Importing the Components"
     },
     {
      "t": "p",
      "html": "make suitable holes for components fixation using Project Feature"
-    },
-    {
-     "t": "p",
-     "html": "Final Assembly"
     },
     {
      "t": "p",
@@ -258,6 +212,12 @@
      "html": "Here Is the cutting process"
     },
     {
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/01.webp",
+     "w": 800,
+     "h": 450
+    },
+    {
      "t": "p",
      "html": "2- 3D Printing Process"
     },
@@ -271,19 +231,17 @@
     },
     {
      "t": "p",
-     "html": "Prepare for slicing"
-    },
-    {
-     "t": "p",
-     "html": "Slicing"
-    },
-    {
-     "t": "p",
      "html": "Load the filament with the color i choose"
     },
     {
      "t": "p",
      "html": "Get Sure the old filament has gone"
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/02.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
@@ -296,22 +254,17 @@
     {
      "t": "p",
      "html": "Printing Process"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
-    {
-     "t": "p",
-     "html": "1- Components"
-    },
-    {
-     "t": "p",
-     "html": "Circuit Wiring Diagram"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/03.webp",
+     "w": 800,
+     "h": 449
     },
     {
      "t": "p",
@@ -324,10 +277,6 @@
     {
      "t": "p",
      "html": "The 4 DC motors are used to drive the robot's 4 wheels. They receive power from the L298N motor driver and allow the robot to move across various terrains."
-    },
-    {
-     "t": "p",
-     "html": "4x Robot Wheel 65x26mm"
     },
     {
      "t": "p",
@@ -359,15 +308,7 @@
     },
     {
      "t": "p",
-     "html": "Micro Servo Motor"
-    },
-    {
-     "t": "p",
      "html": "The servo motor is used to control the direction of the ultrasonic sensor. It allows the sensor to scan the surrounding area and detect obstacles in different directions."
-    },
-    {
-     "t": "p",
-     "html": "Ultrasonic Sensor"
     },
     {
      "t": "p",
@@ -375,15 +316,7 @@
     },
     {
      "t": "p",
-     "html": "Bluetooth Module HC-05"
-    },
-    {
-     "t": "p",
      "html": "The Bluetooth module enables wireless communication between the robot and the remote control device. It allows the user to control the movement of the robot and receive"
-    },
-    {
-     "t": "p",
-     "html": "Red Led"
     },
     {
      "t": "p",
@@ -391,23 +324,11 @@
     },
     {
      "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "p",
      "html": "The buzzer is used to alert the user when a landmine is detected. It emits a sound that indicates the presence of a landmine, allowing the user to take appropriate action."
     },
     {
      "t": "p",
-     "html": "Jumper Wires"
-    },
-    {
-     "t": "p",
      "html": "The jumper wires are used to connect the components to the Arduino board and the breadboard. They provide a flexible and convenient way to connect the various components together."
-    },
-    {
-     "t": "p",
-     "html": "Small Breadboard"
     },
     {
      "t": "p",
@@ -456,15 +377,12 @@
     {
      "t": "li",
      "html": "To power both the 5V components and the motors and wheels, you can use a voltage regulator or a power distribution board to regulate the voltage and distribute power to the different components."
-    },
-    {
-     "t": "p",
-     "html": "Project Testing"
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "1-Components Definitions"
@@ -484,10 +402,6 @@
     {
      "t": "p",
      "html": "Similarly, the magnetic sensor, LED, buzzer, and other components are defined with their respective pins so that the code knows which pins to read from or write to when interacting with these components. This also helps to ensure that the components are wired correctly and consistently, which can prevent errors and make the code more reliable."
-    },
-    {
-     "t": "p",
-     "html": "#include &lt;Wire.h&gt;"
     },
     {
      "t": "p",
@@ -715,10 +629,6 @@
     },
     {
      "t": "p",
-     "html": "int sensorValue = analogRead(Sensor);"
-    },
-    {
-     "t": "p",
      "html": "This line uses the `analogRead()` function to read the value of the magnetic sensor connected to the `Sensor` analog input pin and store the value in the `sensorValue` variable."
     },
     {
@@ -796,42 +706,35 @@
     {
      "t": "p",
      "html": "You Can Download The APP For Androind By Scanning the QR Code or Click On Donwload .apk now"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "Clear the printed Parts form supports"
     },
     {
-     "t": "p",
-     "html": "Mounting Ultrasonic and servo"
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/04.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "p",
      "html": "Mounting The Magnetic Sensor"
     },
     {
-     "t": "p",
-     "html": "Start Assembly"
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/05.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "p",
      "html": "Fixing Arduino"
-    },
-    {
-     "t": "p",
-     "html": "Fixing the LCD"
-    },
-    {
-     "t": "p",
-     "html": "Fixing The Motors"
-    },
-    {
-     "t": "p",
-     "html": "Connect Wheels With it"
     },
     {
      "t": "p",
@@ -840,11 +743,12 @@
     {
      "t": "p",
      "html": "Assembly The Front with the body"
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "I want to acknowledge the contributions of my colleague Khadija Rashwan to the project In particular, I wanted to thank her for taking the amazing shots that we used in our project. her photography skills are truly impressive, and you captured the essence of our project perfectly. I am grateful for her help and support."
@@ -868,10 +772,17 @@
     {
      "t": "p",
      "html": "Thank you again for everything you have done for me. I truly appreciate it"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Overcoming Challenges"
+     "t": "img",
+     "src": "/journals/ahmed-mokhtar-landmine-detection-robot/06.webp",
+     "w": 800,
+     "h": 518
     },
     {
      "t": "p",
@@ -884,11 +795,12 @@
     {
      "t": "p",
      "html": "During the assembly of the project, the electric current was cut off unexpectedly. However, my enthusiasm to see the project completed motivated me to continue working, even using the flashlight on my phone to illuminate the workspace."
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "If I had more time, I would do a lot of things, but according to the instructions and components we had during the diploma, let's talk about what's possible."
@@ -920,30 +832,31 @@
     {
      "t": "li",
      "html": "Create a phone application that allows users to remotely control the robot and view the location of detected mines in real-time."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1R89t6qY8VYC1W56fJclTHGhY8wgmJ982/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Robot Design Fusion file</a>"
     },
     {
      "t": "p",
-     "html": "Robot Design Fusion file"
+     "html": "<a href=\"https://drive.google.com/file/d/1BfabbnLV9hTeOSCeWFIIpzZ0-0gDaQfn/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Project Arduino Code</a>"
     },
     {
      "t": "p",
-     "html": "Full Project Arduino Code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1S_sYnjrwvIziULtg5z16kvBu_PQOMgkJ?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ultrasonic Bracket stl file</a>"
     },
     {
      "t": "p",
-     "html": "Ultrasonic Bracket stl file"
+     "html": "<a href=\"https://drive.google.com/file/d/16uoLexy6Wmj_dc9SUdtWQUL4zwVkUOjK/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Magnetic Sensor Mount stl file</a>"
     },
     {
      "t": "p",
-     "html": "Magnetic Sensor Mount stl file"
-    },
-    {
-     "t": "p",
-     "html": "Laser Cut Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1S3zgY8pYadtpjJmjzSo0UVvX7SUtsWt6?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser Cut Files</a>"
     }
    ]
   }

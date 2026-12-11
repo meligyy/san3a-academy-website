@@ -58,7 +58,7 @@
   "h": 1832
  },
  "videos": [],
- "words": 1320,
+ "words": 1259,
  "thin": false,
  "excerpt": "I had a problem organizing my desk and also a problem adjusting the time of study and work, and I had an idea of making a Desk Organizer and also observing the time of study and work.",
  "parts": [
@@ -97,12 +97,6 @@
     {
      "t": "p",
      "html": "I used Fusion 360 to CAD design of the desk organizer ."
-    },
-    {
-     "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/01.webp",
-     "w": 248,
-     "h": 210
     },
     {
      "t": "p",
@@ -198,27 +192,7 @@
     },
     {
      "t": "p",
-     "html": "fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "RDWORKS"
-    },
-    {
-     "t": "p",
-     "html": "ULTIMAKER CURA"
-    },
-    {
-     "t": "p",
      "html": "The Material"
-    },
-    {
-     "t": "p",
-     "html": "PLAYWOOD"
-    },
-    {
-     "t": "p",
-     "html": "PLA FILIMENT"
     },
     {
      "t": "p",
@@ -227,10 +201,6 @@
     {
      "t": "h",
      "text": "El Malky ML149 CO2 Laser Cutter"
-    },
-    {
-     "t": "p",
-     "html": "FDM 3D Printing"
     },
     {
      "t": "p",
@@ -269,12 +239,6 @@
      "html": "fabricated parts by laser cut"
     },
     {
-     "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/02.webp",
-     "w": 800,
-     "h": 449
-    },
-    {
      "t": "h",
      "text": "fabricated part by 3d printing"
     },
@@ -296,12 +260,6 @@
      "html": "Software:"
     },
     {
-     "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/03.webp",
-     "w": 244,
-     "h": 238
-    },
-    {
      "t": "h",
      "text": "Tinkercad"
     },
@@ -312,10 +270,6 @@
     {
      "t": "h",
      "text": "Electric Components for the Circuit:"
-    },
-    {
-     "t": "p",
-     "html": "breadboard"
     },
     {
      "t": "p",
@@ -331,10 +285,6 @@
     },
     {
      "t": "p",
-     "html": "jumper Wires"
-    },
-    {
-     "t": "p",
      "html": "Connect components to the Arduino Uno and breadboard."
     },
     {
@@ -347,15 +297,13 @@
     },
     {
      "t": "li",
-     "html": "Measures distance by sending and receiving ultrasonic waves.Sends an electrical signal to the Arduino based on the detected distance"
+     "html": "Measures distance by sending and receiving ultrasonic waves.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Measures distance by sending and receiving ultrasonic waves."
-    },
-    {
-     "t": "li",
-     "html": "Sends an electrical signal to the Arduino based on the detected distance"
+     "html": "Sends an electrical signal to the Arduino based on the detected distance",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -368,10 +316,6 @@
     {
      "t": "p",
      "html": "A DC power supply jack socket is a connector used to provide direct current (DC) power to electronic devices."
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
     },
     {
      "t": "p",
@@ -512,23 +456,22 @@
     },
     {
      "t": "li",
-     "html": "Pins:CLK_PIN &amp; DIO_PIN → TM1637 DisplaytrigPin &amp; echoPin → Ultrasonic SensorPIEZO_PIN → Buzzer"
+     "html": "Pins:"
     },
     {
      "t": "li",
-     "html": "CLK_PIN &amp; DIO_PIN → TM1637 Display"
+     "html": "CLK_PIN &amp; DIO_PIN → TM1637 Display",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "trigPin &amp; echoPin → Ultrasonic Sensor"
+     "html": "trigPin &amp; echoPin → Ultrasonic Sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "PIEZO_PIN → Buzzer"
-    },
-    {
-     "t": "p",
-     "html": "void setup"
+     "html": "PIEZO_PIN → Buzzer",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -564,11 +507,12 @@
     },
     {
      "t": "li",
-     "html": "Controls two phases:Work Time (work_TIME) → Counts down and displays time"
+     "html": "Controls two phases:"
     },
     {
      "t": "li",
-     "html": "Work Time (work_TIME) → Counts down and displays time"
+     "html": "Work Time (work_TIME) → Counts down and displays time",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -649,13 +593,13 @@
     },
     {
      "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/04.webp",
+     "src": "/journals/rana-khaled-smart-desk-organizer/01.webp",
      "w": 800,
-     "h": 1421
+     "h": 1422
     },
     {
      "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/05.webp",
+     "src": "/journals/rana-khaled-smart-desk-organizer/02.webp",
      "w": 800,
      "h": 1671
     }
@@ -690,12 +634,6 @@
      "html": "also, the fab lab specialist advised me to solve the problem of sight slots when the parts are fabricated, by use the circular sander on the tables"
     },
     {
-     "t": "img",
-     "src": "/journals/rana-khaled-smart-desk-organizer/06.webp",
-     "w": 401,
-     "h": 410
-    },
-    {
      "t": "p",
      "html": "second: wood exposed to moisture. I use wood exposed to moisture without knowing that the part is bad and I cannot assemble it with other parts."
     },
@@ -716,6 +654,12 @@
      "html": "also, the fab lap specialist advised me if I notice the machine does not cut the part correctly, I repeat the cut again before move the part from its place"
     },
     {
+     "t": "img",
+     "src": "/journals/rana-khaled-smart-desk-organizer/03.webp",
+     "w": 800,
+     "h": 418
+    },
+    {
      "t": "p",
      "html": "Also, when working with electronics, my instructor advised me to make sure that the connection is correct because if not correct, it can lead to burning the component and Arduino, like as I did"
     }
@@ -731,14 +675,6 @@
     {
      "t": "p",
      "html": "and add a design for the smartphone/tablet stand:"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "File Name [FORMAT]"
     }
    ]
   }

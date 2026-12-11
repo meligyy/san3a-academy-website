@@ -101,7 +101,7 @@
    "yt": "E0HDAsYJzSw"
   }
  ],
- "words": 1049,
+ "words": 947,
  "thin": false,
  "excerpt": "Many people suffer from diseases, especially the elderly, and they forget their medicines times and how many medications they have. This project provides you with a clock based on the design and a…",
  "parts": [
@@ -117,12 +117,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/nagat-el-taib-medicine-reminder/01.webp",
-     "w": 470,
-     "h": 309
-    },
     {
      "t": "p",
      "html": "I used fusion 360 to draw on it"
@@ -145,15 +139,7 @@
     },
     {
      "t": "p",
-     "html": "The cover"
-    },
-    {
-     "t": "p",
      "html": "The wood in the upper of middle part"
-    },
-    {
-     "t": "p",
-     "html": "The total project"
     },
     {
      "t": "video",
@@ -176,10 +162,6 @@
      "html": "I used Cura to prepare the file for the 3D printing"
     },
     {
-     "t": "p",
-     "html": "The testing part"
-    },
-    {
      "t": "video",
      "yt": "ckIvdvzNvEs"
     },
@@ -196,12 +178,10 @@
      "html": "I used RD work to prepare the file for the laser-cutting machine"
     },
     {
-     "t": "p",
-     "html": "Prusa to print"
-    },
-    {
-     "t": "p",
-     "html": "PLA to print"
+     "t": "img",
+     "src": "/journals/nagat-el-taib-medicine-reminder/01.webp",
+     "w": 800,
+     "h": 600
     },
     {
      "t": "p",
@@ -209,15 +189,7 @@
     },
     {
      "t": "p",
-     "html": "Testing part"
-    },
-    {
-     "t": "p",
      "html": "Laser cut machine to cut"
-    },
-    {
-     "t": "p",
-     "html": "Wood machine to cut"
     },
     {
      "t": "p",
@@ -297,12 +269,6 @@
     {
      "t": "p",
      "html": "I used a 5 V adaptor to power the circle as all my components do not need more than 5V and the servo need 5 v only"
-    },
-    {
-     "t": "img",
-     "src": "/journals/nagat-el-taib-medicine-reminder/03.webp",
-     "w": 331,
-     "h": 281
     }
    ]
   },
@@ -315,10 +281,6 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "at first, I put the required libraries for 7 segments, servo, and RTC module"
     },
     {
@@ -328,10 +290,6 @@
     {
      "t": "p",
      "html": "and define the servo positions for each component, define buzzer on/ true, off/ false"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -351,27 +309,11 @@
     },
     {
      "t": "p",
-     "html": "in this screen,"
-    },
-    {
-     "t": "p",
      "html": "Set the sound release by making the difference put each alarm 3 minutes"
     },
     {
      "t": "p",
-     "html": "in this screen,"
-    },
-    {
-     "t": "p",
      "html": "Set the sound to shut down after its release by 1 minute"
-    },
-    {
-     "t": "p",
-     "html": "OLED &amp; 4 Push buttons"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -383,15 +325,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "first, define the pins of the push buttons and alarm names to use easily and define hours and minutes"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -399,31 +333,15 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "first, I work on the first menu [editing medicine time]"
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "I work on the down button and give it all its order"
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "I work on the down button and give it all its order"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -431,15 +349,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "I work on the up button and give it all its order and the cancel button"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -447,15 +357,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "The movement of the cursor in the display"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -463,15 +365,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "I work on typing in the screen hour and the minute for the second medicine"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -479,15 +373,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "I work on typing in the screen hours for the third medicine"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -499,15 +385,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "Writing data in the second menu [displays the medicine time ]"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -515,15 +393,7 @@
     },
     {
      "t": "p",
-     "html": "In this screen,"
-    },
-    {
-     "t": "p",
      "html": "put the default of the hour and minutes for medicine 2 and control it by up and down"
-    },
-    {
-     "t": "p",
-     "html": "In this screen,"
     },
     {
      "t": "p",
@@ -579,10 +449,6 @@
      "html": "OLED menus and push buttons"
     },
     {
-     "t": "p",
-     "html": "7 Segment with OLED"
-    },
-    {
      "t": "video",
      "yt": "WcKnrm3opl0"
     },
@@ -616,12 +482,6 @@
    "key": "challenges",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/nagat-el-taib-medicine-reminder/04.webp",
-     "w": 617,
-     "h": 82
-    },
-    {
      "t": "p",
      "html": "Oled work with 128 * 32 in code despite its 64 in the reel"
     },
@@ -632,6 +492,12 @@
     {
      "t": "li",
      "html": "then I searched about 0.96 inches OLed and tried to work it but the code was hard"
+    },
+    {
+     "t": "img",
+     "src": "/journals/nagat-el-taib-medicine-reminder/03.webp",
+     "w": 800,
+     "h": 487
     },
     {
      "t": "p",
@@ -661,34 +527,31 @@
     {
      "t": "li",
      "html": "Put option on OLED to appear shape in medicine alarm time"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1E1_JzL27BLSjFjYu_t91XZ9p1vHprZzU/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">middle part cura</a>"
     },
     {
      "t": "p",
-     "html": "middle part cura"
+     "html": "<a href=\"https://drive.google.com/file/d/1N60UvEtQ9R2QjZUd_rRyy8E9_9XwneC4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">middle part stl</a>"
     },
     {
      "t": "p",
-     "html": "middle part stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1OMFX-Ry92tGw4z-fnLIhoahqeh9QsoXy/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">testing part</a>"
     },
     {
      "t": "p",
-     "html": "testing part"
+     "html": "<a href=\"https://drive.google.com/file/d/1t82MT2TsfwFEMIPiQBM4E_yCTpeVi0E_/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final fusion</a>"
     },
     {
      "t": "p",
-     "html": "final fusion"
-    },
-    {
-     "t": "p",
-     "html": "final code"
-    },
-    {
-     "t": "p",
-     "html": "<a href=\"https://www.behance.net/nagateltaib\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.behance.net/nagateltaib</a>"
+     "html": "<a href=\"https://drive.google.com/file/d/109Bd4kFVfTKVLOGWfyPlki7WngS698sT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">final code</a>"
     }
    ]
   }

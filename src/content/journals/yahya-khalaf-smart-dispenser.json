@@ -52,11 +52,7 @@
    "url": "https://sites.google.com/san3atech.com/md24w-yahyakhalaf/yahyas-highlights"
   }
  ],
- "cover": {
-  "src": "/journals/yahya-khalaf-smart-dispenser/cover.jpg",
-  "w": 960,
-  "h": 1280
- },
+ "cover": null,
  "videos": [],
  "words": 726,
  "thin": false,
@@ -87,12 +83,6 @@
      "html": "Fusion360 is a very useful/easy to learn tool. which I used is to design the 2.5D parts and the 3D parts."
     },
     {
-     "t": "img",
-     "src": "/journals/yahya-khalaf-smart-dispenser/01.webp",
-     "w": 399,
-     "h": 113
-    },
-    {
      "t": "p",
      "html": "For the laser cutting a 3mm thickness Plywood is used."
     },
@@ -103,10 +93,6 @@
     {
      "t": "p",
      "html": "Design and Preparations:"
-    },
-    {
-     "t": "h",
-     "text": "2.5D part ( the front part):"
     },
     {
      "t": "p",
@@ -157,25 +143,12 @@
      "html": "infill =20%"
     },
     {
-     "t": "img",
-     "src": "/journals/yahya-khalaf-smart-dispenser/02.webp",
-     "w": 504,
-     "h": 178
-    },
-    {
      "t": "p",
      "html": "then click on slicing to get the material wight and machine time."
-    }
-   ]
-  },
-  {
-   "key": "electronics",
-   "blocks": [
+    },
     {
-     "t": "img",
-     "src": "/journals/yahya-khalaf-smart-dispenser/03.webp",
-     "w": 800,
-     "h": 370
+     "t": "h",
+     "text": "Electronics & Power Management"
     },
     {
      "t": "p",
@@ -304,12 +277,6 @@
     {
      "t": "p",
      "html": "but with trial and error at the beginning and after referring to connection guide (find the link <a href=\"https://forum.arduino.cc/t/12v-relay-module/693502\" rel=\"nofollow ugc noopener\" target=\"_blank\">Here</a>) the conflict just solved."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yahya-khalaf-smart-dispenser/04.webp",
-     "w": 776,
-     "h": 324
     }
    ]
   },
@@ -319,18 +286,19 @@
     {
      "t": "p",
      "html": "if i had more time i would implement the cooling unit, so i can cool down the water, and also it would be cool to power the project with solar panels."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1GmdgvuyQRWSMD4UdlEyjWcf7C37z-WET?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">2.5D PARTS .dxf</a>"
     },
     {
      "t": "p",
-     "html": "2.5D PARTS .dxf"
-    },
-    {
-     "t": "p",
-     "html": "Design .f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1_CdymoI714AmRAc3KhrjFLpTZ8mTrkse/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design .f3d</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-halagamal",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-halagamal/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md22s-halagamal/week-1"
   },
@@ -62,7 +58,7 @@
    "yt": "SGx-NhZfYXo"
   }
  ],
- "words": 1120,
+ "words": 1114,
  "thin": false,
  "excerpt": "Inspired by littlebits, I want to make a low-cost, modular electronic kit that could be reusable to build multifunctional circuits and could be integrated with simple mechanical applications to…",
  "parts": [
@@ -115,12 +111,6 @@
      "text": "Software"
     },
     {
-     "t": "img",
-     "src": "/journals/hala-gamal-e-blox/01.webp",
-     "w": 423,
-     "h": 512
-    },
-    {
      "t": "h",
      "text": "Fusion 360"
     },
@@ -149,8 +139,8 @@
      "html": "Saving: Save each part with the extension that we will use later on fabrication."
     },
     {
-     "t": "h",
-     "text": "My electronic kit consists of 3 main designs:1) Base Plate 2) Control Box 3) Enclosures"
+     "t": "p",
+     "html": "My electronic kit consists of 3 main designs: 1) Base Plate 2) Control Box 3) Enclosures"
     },
     {
      "t": "h",
@@ -238,18 +228,6 @@
     },
     {
      "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Top"
-    },
-    {
-     "t": "p",
-     "html": "Side"
-    },
-    {
-     "t": "p",
      "html": "Front"
     },
     {
@@ -305,16 +283,12 @@
      "html": "Exporting STL Files"
     },
     {
-     "t": "p",
-     "html": "Fabrication Process"
-    },
-    {
      "t": "h",
      "text": "Software"
     },
     {
      "t": "h",
-     "text": "Ultimaker CuraSlicing software to prepare the design file to be ready for printing"
+     "text": "Ultimaker Cura Slicing software to prepare the design file to be ready for printing"
     },
     {
      "t": "h",
@@ -353,8 +327,8 @@
      "text": "1)Base Plate"
     },
     {
-     "t": "h",
-     "text": "This part is a 250×200×3 mm plate so I chose laser cutting for its fabrication."
+     "t": "p",
+     "html": "This part is a 250×200×3 mm plate so I chose laser cutting for its fabrication."
     },
     {
      "t": "h",
@@ -426,22 +400,6 @@
     },
     {
      "t": "p",
-     "html": "Top"
-    },
-    {
-     "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Side"
-    },
-    {
-     "t": "p",
-     "html": "Front"
-    },
-    {
-     "t": "p",
      "html": "Final Result of Control Box"
     },
     {
@@ -454,37 +412,43 @@
     },
     {
      "t": "li",
-     "html": "Parameters Adjustment. Scale: 100% Infill: 10%.Support: to save my print from failure.Adhesion: not neededLayer Height: 0.3Temperature: 215°C"
+     "html": "Parameters Adjustment."
     },
     {
      "t": "li",
-     "html": "Scale: 100%"
+     "html": "Scale: 100%",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Infill: 10%."
+     "html": "Infill: 10%.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Support: to save my print from failure."
+     "html": "Support: to save my print from failure.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Adhesion: not needed"
+     "html": "Adhesion: not needed",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Layer Height: 0.3"
+     "html": "Layer Height: 0.3",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Temperature: 215°C"
+     "html": "Temperature: 215°C",
+     "lvl": 1
     },
     {
      "t": "img",
-     "src": "/journals/hala-gamal-e-blox/02.webp",
+     "src": "/journals/hala-gamal-e-blox/01.webp",
      "w": 800,
-     "h": 449
+     "h": 450
     }
    ]
   },
@@ -496,58 +460,12 @@
      "text": "Software"
     },
     {
-     "t": "img",
-     "src": "/journals/hala-gamal-e-blox/03.webp",
-     "w": 353,
-     "h": 353
-    },
-    {
-     "t": "h",
-     "text": "Tinker CADTinkercad is a free software for 3D design, electronics, and coding, I used it to design and simulate my circuit."
+     "t": "p",
+     "html": "Tinker CAD Tinkercad is a free software for 3D design, electronics, and coding, I used it to design and simulate my circuit."
     },
     {
      "t": "h",
      "text": "Components"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "LCD screen"
-    },
-    {
-     "t": "p",
-     "html": "LEDs"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "p",
-     "html": "Resistors"
-    },
-    {
-     "t": "p",
-     "html": "LDR"
-    },
-    {
-     "t": "p",
-     "html": "Push buttons"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Copper wires"
     },
     {
      "t": "p",
@@ -588,18 +506,6 @@
     {
      "t": "li",
      "html": "Resistors"
-    },
-    {
-     "t": "p",
-     "html": "Circuit Of Control Box"
-    },
-    {
-     "t": "p",
-     "html": "Circuit Of Enclosures"
-    },
-    {
-     "t": "p",
-     "html": "9V Battery"
     }
    ]
   },
@@ -607,26 +513,24 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/02.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
      "t": "p",
      "html": "LDR Circuit"
     },
     {
+     "t": "img",
+     "src": "/journals/hala-gamal-e-blox/03.webp",
+     "w": 781,
+     "h": 781
+    },
+    {
      "t": "p",
      "html": "Buzzer Circuit"
-    },
-    {
-     "t": "img",
-     "src": "/journals/hala-gamal-e-blox/04.webp",
-     "w": 729,
-     "h": 729
-    },
-    {
-     "t": "p",
-     "html": "LEDs Circuit"
-    },
-    {
-     "t": "p",
-     "html": "Final Result Of Components"
     },
     {
      "t": "p",
@@ -635,12 +539,6 @@
     {
      "t": "p",
      "html": "Final Result Of Control Box"
-    },
-    {
-     "t": "img",
-     "src": "/journals/hala-gamal-e-blox/05.webp",
-     "w": 800,
-     "h": 644
     },
     {
      "t": "video",
@@ -728,26 +626,23 @@
     {
      "t": "li",
      "html": "User guide."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1GJn48QWi82HHKTO37BoPgdpKUyxZQk5V?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3D Files</a>"
     },
     {
      "t": "p",
-     "html": "F3D Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1harXZz2sTyb6AXPbou8AheGYXZKXuQvQ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files</a>"
     },
     {
      "t": "p",
-     "html": "DXF Files"
-    },
-    {
-     "t": "p",
-     "html": "STL Files"
-    },
-    {
-     "t": "p",
-     "html": "E-blox.ino"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1xFuWIskwPDsQCDzW2i2o8iSFLGg9-xyu?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL Files</a>"
     }
    ]
   }

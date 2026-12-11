@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/home"
-  },
-  {
    "title": "Week 1- Journal",
    "url": "https://sites.google.com/san3atech.com/md23w-mostafaabdellatief/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 1199
  },
  "videos": [],
- "words": 1368,
+ "words": 1357,
  "thin": false,
  "excerpt": "To use the most amount of light from the sun for the solar plate system.. because it was my graduation project as a fixed solar panel and i won't to modify this modification to increase the…",
  "parts": [
@@ -82,12 +78,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/01.webp",
-     "w": 800,
-     "h": 104
-    },
     {
      "t": "p",
      "html": "Simply it's a tracing system for the sun position.. it will follow the light from east to west ..buy using a servo motor controlled by Arduino and take a signal from a light sensor"
@@ -210,10 +200,6 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"https://drive.google.com/file/d/13xI0j9w9y8FnZBeqxFUJUgO7dOwVA1Vb/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/13xI0j9w9y8FnZBeqxFUJUgO7dOwVA1Vb/view?usp=share_link</a>"
-    },
-    {
-     "t": "p",
      "html": "and this is the DXf file as ai file"
     },
     {
@@ -222,7 +208,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/02.webp",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/01.webp",
      "w": 800,
      "h": 697
     }
@@ -308,12 +294,6 @@
      "html": "Common Positive (from the Breadboard) can go to the 5V pin."
     },
     {
-     "t": "img",
-     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/03.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
      "t": "p",
      "html": "<a href=\"https://www.tinkercad.com/things/f8J2gxA6PLf-neat-waasa/editel?sharecode=z_wqrbv8zHAwvDBlscaovoPgceAuwEf-OaKiQuFAV_4\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.tinkercad.com/things/f8J2gxA6PLf-neat-waasa/editel?sharecode=z_wqrbv8zHAwvDBlscaovoPgceAuwEf-OaKiQuFAV_4</a>"
     },
@@ -340,6 +320,12 @@
     {
      "t": "p",
      "html": "the servo motor works on 5 volts from the data sheet and the LDR sensors too"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/02.webp",
+     "w": 800,
+     "h": 708
     }
    ]
   },
@@ -736,6 +722,12 @@
      "html": "Here i put the base plate to build all components on it by using the slots ( T slot/ x slots"
     },
     {
+     "t": "img",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/03.webp",
+     "w": 800,
+     "h": 581
+    },
+    {
      "t": "p",
      "html": "Here i used the driller to open 2 holes for fixing the Arduino on the base plate"
     },
@@ -747,7 +739,7 @@
      "t": "img",
      "src": "/journals/mostafa-abdellatief-solar-panel-tracker/04.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -768,12 +760,6 @@
     {
      "t": "p",
      "html": "in the final step i checked every thing goes well the sevrvo motors moving horizontal and vertical accordoing to the average of the LDR light sensing"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/05.webp",
-     "w": 800,
-     "h": 600
     },
     {
      "t": "p",
@@ -807,7 +793,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/06.webp",
+     "src": "/journals/mostafa-abdellatief-solar-panel-tracker/05.webp",
      "w": 800,
      "h": 518
     },
@@ -831,11 +817,12 @@
     {
      "t": "p",
      "html": "LCD to shows the intensity of the light along the day"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/drive/folders/1aEpfqrtiPygK0HapnIC4UuUWsrMphaL3?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/drive/folders/1aEpfqrtiPygK0HapnIC4UuUWsrMphaL3?usp=share_link</a>"

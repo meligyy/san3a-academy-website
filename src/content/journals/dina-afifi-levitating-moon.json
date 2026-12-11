@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-dinaafifi",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md23s-dinaafifi/week-1"
   },
@@ -58,37 +54,30 @@
   "h": 1029
  },
  "videos": [],
- "words": 1610,
+ "words": 1604,
  "thin": false,
  "excerpt": "I have a deep connection with the moon and its energy. I use decor to create a harmonious, cozy atmosphere reflecting my lunar love.",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Levitating Moon"
-    },
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "p",
      "html": "I have a deep connection with the moon and its energy. I use decor to create a harmonious, cozy atmosphere reflecting my lunar love."
     },
     {
      "t": "p",
-     "html": "so when I did some research about smart projects I found this<a href=\"https://dzone.com/articles/diy-wireless-magnetic-levitating-moon-lamp\" rel=\"nofollow ugc noopener\" target=\"_blank\">wireless magnetic levitating moon</a>."
+     "html": "so when I did some research about smart projects I found this <a href=\"https://dzone.com/articles/diy-wireless-magnetic-levitating-moon-lamp\" rel=\"nofollow ugc noopener\" target=\"_blank\">wireless magnetic levitating moon</a>."
     },
     {
      "t": "p",
      "html": "I liked the idea and I wanted to add some features a clock to know the time and a sensor that detects if the body of the moon closes the base turns on lights."
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "<a href=\"https://grabcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GRABCAD</a> to download the electronic components that are mounted into the design."
@@ -190,6 +179,12 @@
      "html": "set the settings of cut at speed 20(you can put it at 15) and power 70."
     },
     {
+     "t": "img",
+     "src": "/journals/dina-afifi-levitating-moon/01.webp",
+     "w": 800,
+     "h": 926
+    },
+    {
      "t": "p",
      "html": "upload the files to the machine and let's cut some wood."
     },
@@ -207,10 +202,6 @@
     },
     {
      "t": "p",
-     "html": "glowing pla filament."
-    },
-    {
-     "t": "p",
      "html": "set the settings with % infill, 0.15 thickness, brim, and no support and slice it save the g code."
     },
     {
@@ -220,11 +211,12 @@
     {
      "t": "p",
      "html": "upload the g code in the SD card, insert it into the machine, download the file, and let's fabricate."
-    },
-    {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "LCD 2*16 to show the clock."
@@ -252,10 +244,6 @@
     {
      "t": "p",
      "html": "jumpers male\\ male, female \\male to connect the components."
-    },
-    {
-     "t": "p",
-     "html": "neopixel ring 16."
     },
     {
      "t": "p",
@@ -308,11 +296,12 @@
     {
      "t": "p",
      "html": "DC-DC step-down converter to convert 9v to 5 v with 1.5 Amp to power the neo pixel ring because it requires a high current."
-    },
-    {
-     "t": "h",
-     "text": "Project Programming"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "First I included the needed libraries for the neopixel ring ( Adafruit), RTC (RTClib.h), LCD ( liquid crystal) ad for Bluetooth (software serial. h)."
@@ -335,7 +324,7 @@
     },
     {
      "t": "p",
-     "html": "for the neopixel ring mood, I mixed between simple code and hard code <a href=\"https://lastminuteengineers.com/ws2812b-arduino-tutorial/#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">This Article</a> helped me a lot, I chose snow falke code and changed the color of the LED from <a href=\"https://www.google.com/search?q=rgb+color+codes+numbers&amp;tbm=isch&amp;ved=2ahUKEwj3lo2C4tKBAxW5rycCHdc8A8cQ2-cCegQIABAA&amp;oq=rgb+color+numbers&amp;gs_lcp=CgNpbWcQARgEMgQIIxAnMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBwgAEBgQgARQAFgAYMYqaABwAHgAgAF2iAF2kgEDMC4xmAEAqgELZ3dzLXdpei1pbWfAAQE&amp;sclient=img&amp;ei=RE4YZffkGLnfnsEP1_mMuAw&amp;bih=651&amp;biw=1366\" rel=\"nofollow ugc noopener\" target=\"_blank\">the RGB palette</a>and there were examples in the \"Adfruit neopixel. h\" library called (no delays)."
+     "html": "for the neopixel ring mood, I mixed between simple code and hard code <a href=\"https://lastminuteengineers.com/ws2812b-arduino-tutorial/#google_vignette\" rel=\"nofollow ugc noopener\" target=\"_blank\">This Article</a> helped me a lot, I chose snow falke code and changed the color of the LED from <a href=\"https://www.google.com/search?q=rgb+color+codes+numbers&amp;tbm=isch&amp;ved=2ahUKEwj3lo2C4tKBAxW5rycCHdc8A8cQ2-cCegQIABAA&amp;oq=rgb+color+numbers&amp;gs_lcp=CgNpbWcQARgEMgQIIxAnMgYIABAIEB4yBggAEAgQHjIGCAAQCBAeMgYIABAIEB4yBwgAEBgQgARQAFgAYMYqaABwAHgAgAF2iAF2kgEDMC4xmAEAqgELZ3dzLXdpei1pbWfAAQE&amp;sclient=img&amp;ei=RE4YZffkGLnfnsEP1_mMuAw&amp;bih=651&amp;biw=1366\" rel=\"nofollow ugc noopener\" target=\"_blank\">the RGB palette</a> and there were examples in the \"Adfruit neopixel. h\" library called (no delays)."
     },
     {
      "t": "p",
@@ -347,7 +336,7 @@
     },
     {
      "t": "p",
-     "html": "for the clock, I set a clock void that defines the date of the day and month, the day of the week, and finally the clock time of hours and minutes.<a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-ds3231-rtc-with-arduino-and-diy-digital-clock\" rel=\"nofollow ugc noopener\" target=\"_blank\">This site</a> helped me to make the code."
+     "html": "for the clock, I set a clock void that defines the date of the day and month, the day of the week, and finally the clock time of hours and minutes. <a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-ds3231-rtc-with-arduino-and-diy-digital-clock\" rel=\"nofollow ugc noopener\" target=\"_blank\">This site</a> helped me to make the code."
     },
     {
      "t": "p",
@@ -364,11 +353,12 @@
     {
      "t": "p",
      "html": "if 5 play the default white snowflake."
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "First, I tested the floating feature. I assembled the top of the base parts with magnets, and the floating parts with magnets and tested their float. it depends on the same polarity of magnets that make repulsion. It's balanced and move freely"
@@ -380,11 +370,12 @@
     {
      "t": "p",
      "html": "I tested the glowy parts and it was magnificent."
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "Thanks to my instructor Ahmed Atef 💐 , he was follwing up with me till the last minute and helped me alot."
@@ -404,11 +395,12 @@
     {
      "t": "p",
      "html": "<a href=\"https://www.youtube.com/results?search_query=hw+to+control+neopiel+ring+16\" rel=\"nofollow ugc noopener\" target=\"_blank\">YouTube</a> and git hub,"
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "The first circuit I made was weak so I added a relay and stepped down to regulate the circuit of the ring with 9 v power, the step-down regulated the 9v and powered the neopixel ring with 5v and high current as it requires."
@@ -416,11 +408,12 @@
     {
      "t": "p",
      "html": "The curve of the laser machine made the holes of the t-slot smaller than the design, and also I added new components that I wasn't mounting holes for, so I used a mini drill to adjust the design."
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "if there was more time I would add an Alarm &amp; day-starting message; from your mobile, you can adjust an alarm, and it won't shut down until you stand up and shake the device."
@@ -432,42 +425,39 @@
     {
      "t": "p",
      "html": "i wouldmake the moon body by the glow pla"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1OdAU4nJNttXo06ECziFajnxGI9bUf5D4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Floating moon .f3d</a>"
     },
     {
      "t": "p",
-     "html": "Floating moon .f3d"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1mqm_pQeHu2PymsrNKjojGkSGv5AKXAY0?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/1UJ6tgeRVBs0vMEK6RDo9Js6_BbU0t1ye/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Flaoting moon. fzz</a>"
     },
     {
      "t": "p",
-     "html": "Flaoting moon. fzz"
+     "html": "<a href=\"https://drive.google.com/file/d/1G5FKCdROHebqmfLUOSOcI2Uv8nBDvS5v/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Moon code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Moon code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/19fTR7OUJ4DPcm__itJBJ6a3EXoJjJZGA/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Floating moon .f3z</a>"
     },
     {
      "t": "p",
-     "html": "Floating moon .f3z"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1LAip-mAFDCv8TY7qjI4sQgagkcLeWi3W?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL files</a>"
     },
     {
      "t": "p",
-     "html": "STL files"
-    },
-    {
-     "t": "p",
-     "html": "All parts. AI"
-    },
-    {
-     "t": "p",
-     "html": "Qirat Store"
+     "html": "<a href=\"https://drive.google.com/file/d/1GTYtWfrBA3wnavpYzEokrbJGaVbBa39c/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">All parts. AI</a>"
     }
    ]
   }

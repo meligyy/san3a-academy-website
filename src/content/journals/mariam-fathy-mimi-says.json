@@ -58,7 +58,7 @@
   "h": 750
  },
  "videos": [],
- "words": 2258,
+ "words": 2154,
  "thin": false,
  "excerpt": "The idea of the project is taken from Simon-says game but in a different mode. The game is divided into two parts.",
  "parts": [
@@ -87,16 +87,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mariam-fathy-mimi-says/01.webp",
-     "w": 242,
-     "h": 221
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360 logo"
-    },
-    {
      "t": "p",
      "html": "First I designed the box of the game that the components will be put in it. I used fusion 360 to draw the parts."
     },
@@ -114,14 +104,6 @@
     },
     {
      "t": "p",
-     "html": "Creating the back component."
-    },
-    {
-     "t": "p",
-     "html": "Sketch for back component"
-    },
-    {
-     "t": "p",
      "html": "The extrusion of back component."
     },
     {
@@ -135,10 +117,6 @@
     {
      "t": "p",
      "html": "6) I extruded the part with 3 mm length as the thickness of the real wood sheet."
-    },
-    {
-     "t": "p",
-     "html": "The front component."
     },
     {
      "t": "p",
@@ -162,18 +140,6 @@
     },
     {
      "t": "p",
-     "html": "Side component."
-    },
-    {
-     "t": "p",
-     "html": "Sketch of side component."
-    },
-    {
-     "t": "p",
-     "html": "Side1 extrusion."
-    },
-    {
-     "t": "p",
      "html": "10) I created some joints between the 3 parts to see if there any error in the dimensions."
     },
     {
@@ -191,18 +157,6 @@
     {
      "t": "p",
      "html": "Joint between side1 and front components"
-    },
-    {
-     "t": "p",
-     "html": "The side 2 component."
-    },
-    {
-     "t": "p",
-     "html": "Sketch of side2 component."
-    },
-    {
-     "t": "p",
-     "html": "Extrusion of side2."
     },
     {
      "t": "p",
@@ -226,35 +180,11 @@
     },
     {
      "t": "p",
-     "html": "Bottom component"
-    },
-    {
-     "t": "p",
-     "html": "Bottom component sketch."
-    },
-    {
-     "t": "p",
-     "html": "Extrusion of bottom component."
-    },
-    {
-     "t": "p",
      "html": "Joint between front and bottom."
     },
     {
      "t": "p",
-     "html": "Fillets at the corners"
-    },
-    {
-     "t": "p",
-     "html": "Top component."
-    },
-    {
-     "t": "p",
      "html": "The projection of top component."
-    },
-    {
-     "t": "p",
-     "html": "Extrusion of top component."
     },
     {
      "t": "p",
@@ -286,27 +216,11 @@
     },
     {
      "t": "p",
-     "html": "The new sketch."
-    },
-    {
-     "t": "p",
      "html": "The extrusion of the holes."
     },
     {
      "t": "p",
-     "html": "The text sketch."
-    },
-    {
-     "t": "p",
-     "html": "The extruded text."
-    },
-    {
-     "t": "p",
      "html": "The arduino and the brackets."
-    },
-    {
-     "t": "p",
-     "html": "The bracket holes."
     },
     {
      "t": "p",
@@ -327,18 +241,6 @@
     {
      "t": "p",
      "html": "The extrusion of the power holes."
-    },
-    {
-     "t": "p",
-     "html": "Holes for sound."
-    },
-    {
-     "t": "p",
-     "html": "Holes for sound"
-    },
-    {
-     "t": "p",
-     "html": "Holes for sound."
     },
     {
      "t": "p",
@@ -371,10 +273,6 @@
     {
      "t": "p",
      "html": "Finally the captive nut is ready to be used."
-    },
-    {
-     "t": "p",
-     "html": "Sketch of the bracket."
     },
     {
      "t": "p",
@@ -430,10 +328,6 @@
     },
     {
      "t": "p",
-     "html": "Prusa i3 mk2"
-    },
-    {
-     "t": "p",
      "html": "PLA material for 3D printing"
     },
     {
@@ -451,10 +345,6 @@
     {
      "t": "li",
      "html": "Material: Wood"
-    },
-    {
-     "t": "p",
-     "html": "LaserWork software for lasercutting"
     },
     {
      "t": "p",
@@ -487,10 +377,6 @@
     {
      "t": "p",
      "html": "I selected the file to begin the printing operation."
-    },
-    {
-     "t": "p",
-     "html": "Brackets on Ultimaker Cura"
     },
     {
      "t": "p",
@@ -541,14 +427,10 @@
      "html": "I saved the files as DXF files and in the computer in the lab, I put the components on the laserwork program to be cut."
     },
     {
-     "t": "p",
-     "html": "The design on LaserWork."
-    },
-    {
      "t": "img",
-     "src": "/journals/mariam-fathy-mimi-says/02.webp",
+     "src": "/journals/mariam-fathy-mimi-says/01.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -644,16 +526,6 @@
      "html": "The Oled display is connected to the arduino with several connections. The ground is connected to the common ground on the breadboard, VCC pin is connected on 3.3V on the arduino to prevent the Oled from burning, SCL on pin 13, SDA on pin 11, CS on pin 10, RST on pin 9 and DC on pin 8."
     },
     {
-     "t": "img",
-     "src": "/journals/mariam-fathy-mimi-says/03.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
-     "t": "p",
-     "html": "Circuit diagram"
-    },
-    {
      "t": "p",
      "html": "I used 5 volt adapter since the ardiuno uno powering range is from 5V to 9V. The components also are powered with maximum 5V."
     },
@@ -672,6 +544,12 @@
     {
      "t": "p",
      "html": "The LEDs are connected to the common ground on the breadboard and the power from arduino pins."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mariam-fathy-mimi-says/02.webp",
+     "w": 800,
+     "h": 1066
     },
     {
      "t": "p",
@@ -709,10 +587,6 @@
     {
      "t": "p",
      "html": "In the last part of the code the else condition, I set if the button is released, the LED should shutdown."
-    },
-    {
-     "t": "p",
-     "html": "The first button test."
     },
     {
      "t": "p",
@@ -793,9 +667,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/mariam-fathy-mimi-says/04.webp",
+     "src": "/journals/mariam-fathy-mimi-says/03.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     },
     {
      "t": "p",
@@ -825,7 +699,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mariam-fathy-mimi-says/05.webp",
+     "src": "/journals/mariam-fathy-mimi-says/04.webp",
      "w": 800,
      "h": 1096
     },
@@ -836,14 +710,6 @@
     {
      "t": "p",
      "html": "Another challenge was naming the OLED in the code. As display function should be put in a variable to be declared to the arduino. I put the display function without its declaring variable so an error occurred."
-    },
-    {
-     "t": "p",
-     "html": "The wrong declaration."
-    },
-    {
-     "t": "p",
-     "html": "The right declaration."
     },
     {
      "t": "p",
@@ -889,50 +755,51 @@
     {
      "t": "p",
      "html": "3) Playing music as the kid should make a sequence of several clicks and play this music after the kid stop to click the buttons"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/17YYnSdb8wkJUNxdImJMs8kwRzY6Iv3wn/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design file</a>"
     },
     {
      "t": "p",
-     "html": "Design file"
+     "html": "<a href=\"https://drive.google.com/file/d/1zqxzsp9_lwDm0SKHfQxrLJX6-KCP2Gss/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code.txt</a>"
     },
     {
      "t": "p",
-     "html": "Code.txt"
+     "html": "<a href=\"https://drive.google.com/file/d/1pMtgEmFK22b1_csBkS4E2Q0KJOdKsYjo/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1bowKLOx3KyyFIWVLMTokvHDAXnQMp2Cc/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom side</a>"
     },
     {
      "t": "p",
-     "html": "Bottom side"
+     "html": "<a href=\"https://drive.google.com/file/d/1u8e_iHtre4MzsmZI0Wg4hGUpIXugjaIj/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top side</a>"
     },
     {
      "t": "p",
-     "html": "Top side"
+     "html": "<a href=\"https://drive.google.com/file/d/1pjOuu5o05A7st8WL7xJar3coc4fmHz7v/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front side</a>"
     },
     {
      "t": "p",
-     "html": "Front side"
+     "html": "<a href=\"https://drive.google.com/file/d/1u1fmrglDb_k7koagd1333Tq7ZULWI7ey/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back side</a>"
     },
     {
      "t": "p",
-     "html": "Back side"
+     "html": "<a href=\"https://drive.google.com/file/d/1FY-9hHI8mKPx3mIkJbDVJjRRka8ktUR9/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side1</a>"
     },
     {
      "t": "p",
-     "html": "Side1"
+     "html": "<a href=\"https://drive.google.com/file/d/1u67jPRuBWaLZbpdm_-JrNuChfnaMivjx/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side 2</a>"
     },
     {
      "t": "p",
-     "html": "Side 2"
-    },
-    {
-     "t": "p",
-     "html": "Bracket captive nut"
+     "html": "<a href=\"https://drive.google.com/file/d/1jszZVRmxQEP0oNA5ok2FOdbk6eWRAoZp/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bracket captive nut</a>"
     }
    ]
   }

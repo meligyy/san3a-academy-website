@@ -59,7 +59,7 @@
  "cover": {
   "src": "/journals/toka-osama-touch-sensitive-led-table/cover.jpg",
   "w": 1000,
-  "h": 646
+  "h": 831
  },
  "videos": [
   {
@@ -72,7 +72,7 @@
    "yt": "JwUDPD3U_VA"
   }
  ],
- "words": 1596,
+ "words": 1569,
  "thin": false,
  "excerpt": "I initially planned to make a touch-sensitive resin table to sense motion and imitate light accordingly. Also, It can change colors using a Bluetooth module and RGB light source.",
  "parts": [
@@ -129,12 +129,6 @@
      "html": "The design mainly consists of laser-cut plywood parts with supportive 3D-printed brackets."
     },
     {
-     "t": "img",
-     "src": "/journals/toka-osama-touch-sensitive-led-table/01.webp",
-     "w": 800,
-     "h": 602
-    },
-    {
      "t": "p",
      "html": "Now, I'll walk you through the design process."
     },
@@ -144,15 +138,7 @@
     },
     {
      "t": "p",
-     "html": "Fusion 360"
-    },
-    {
-     "t": "p",
      "html": "is a software used to design 3d and 2d designs for 3d printers and laser cutters respectively."
-    },
-    {
-     "t": "p",
-     "html": "GrabCAD"
     },
     {
      "t": "p",
@@ -240,19 +226,19 @@
     },
     {
      "t": "p",
-     "html": "Fusion 360 Design"
+     "html": "<a href=\"https://drive.google.com/file/d/1dbvhN8R3NtRc2gEu6iDCCE4NDrblWZ99/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 Design</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Uno STEP File"
+     "html": "<a href=\"https://drive.google.com/file/d/1fiTdoIjMx3pgZjDCBQ3HEwyM4-Ww9HG0/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Uno STEP File</a>"
     },
     {
      "t": "p",
-     "html": "FSR STEP File"
+     "html": "<a href=\"https://drive.google.com/file/d/1AW7KPyjk_kSfb5LCgNM0Do3zREBLO_4B/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">FSR STEP File</a>"
     },
     {
      "t": "p",
-     "html": "Mini Breadboard STEP File"
+     "html": "<a href=\"https://drive.google.com/file/d/1XU01q_R3P7XsZvCCPN9S6lsdAjKYs3Z3/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mini Breadboard STEP File</a>"
     },
     {
      "t": "p",
@@ -284,7 +270,7 @@
     },
     {
      "t": "p",
-     "html": "DXF Files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1kzkqK_T63QdVdtmmYXw2is79eIAnN1Q7?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files</a>"
     },
     {
      "t": "p",
@@ -297,12 +283,6 @@
     {
      "t": "h",
      "text": "Prusa MK2 3D Printer: 3D Printer"
-    },
-    {
-     "t": "img",
-     "src": "/journals/toka-osama-touch-sensitive-led-table/02.webp",
-     "w": 740,
-     "h": 740
     },
     {
      "t": "h",
@@ -318,11 +298,11 @@
     },
     {
      "t": "p",
-     "html": "Brackets .STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1us_GHSHYaJMRlieJcojqX2fYaxL4neoi/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Brackets .STL</a>"
     },
     {
      "t": "p",
-     "html": "Brackets GCode"
+     "html": "<a href=\"https://drive.google.com/file/d/1tMiaHBG2UVxW9xr4Oel7zHpalpx0LWUT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Brackets GCode</a>"
     }
    ]
   },
@@ -334,22 +314,8 @@
      "html": "Electronic Components"
     },
     {
-     "t": "img",
-     "src": "/journals/toka-osama-touch-sensitive-led-table/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO board"
-    },
-    {
      "t": "p",
      "html": "will be connected to the inputs and the outputs and power them. It is also going to run the code on the components."
-    },
-    {
-     "t": "p",
-     "html": "Neopixel Ring"
     },
     {
      "t": "p",
@@ -361,10 +327,6 @@
     },
     {
      "t": "p",
-     "html": "FSR"
-    },
-    {
-     "t": "p",
      "html": "Force Sensitive Resistor which is going to be the input in the circuit."
     },
     {
@@ -373,23 +335,11 @@
     },
     {
      "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
      "html": "To fix the components and connect them."
     },
     {
      "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
      "html": "Connecting the components."
-    },
-    {
-     "t": "p",
-     "html": "47 K-Ohm Resistor"
     },
     {
      "t": "p",
@@ -425,7 +375,7 @@
     },
     {
      "t": "p",
-     "html": "Circuit on Fritzing"
+     "html": "<a href=\"https://drive.google.com/file/d/1hbBxTtlETecaqhinkEY0QtiIAtyFynhg/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit on Fritzing</a>"
     },
     {
      "t": "p",
@@ -434,10 +384,6 @@
     {
      "t": "p",
      "html": "The Power Source I needed was a 5-volt Adapter to power up the Arduino board and the components connected with it."
-    },
-    {
-     "t": "p",
-     "html": "5-volt Adapter"
     }
    ]
   },
@@ -451,10 +397,6 @@
     {
      "t": "p",
      "html": "The code reads an analog sensor value, smooths it using both moving average and exponential moving average techniques and activates a random LED on the NeoPixel ring if there’s a significant change in the readings. The program continuously prints the moving averages to the Serial Monitor for monitoring purposes."
-    },
-    {
-     "t": "p",
-     "html": "Libraries and Constants"
     },
     {
      "t": "p",
@@ -486,10 +428,6 @@
     },
     {
      "t": "p",
-     "html": "Setup Function"
-    },
-    {
-     "t": "p",
      "html": "Setup: Initializes serial communication, the NeoPixel strip, and the readings array. The initial values for filteredValue and previousReading are set."
     },
     {
@@ -503,10 +441,6 @@
     {
      "t": "p",
      "html": "If the difference between the moving average and the exponential average exceeds 5, it calls the randomSpark() function."
-    },
-    {
-     "t": "p",
-     "html": "Random Spark Function"
     },
     {
      "t": "p",
@@ -778,7 +712,7 @@
     },
     {
      "t": "p",
-     "html": "Code File .INO"
+     "html": "<a href=\"https://drive.google.com/file/d/1NMuoGT3Dtqix7ompa7vYB1xbKlUjb871/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code File .INO</a>"
     }
    ]
   },
@@ -851,42 +785,43 @@
     {
      "t": "p",
      "html": "Hopefully I can make a real coffee table out of these units."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1dbvhN8R3NtRc2gEu6iDCCE4NDrblWZ99/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 Design</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360 Design"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1kzkqK_T63QdVdtmmYXw2is79eIAnN1Q7?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF Files</a>"
     },
     {
      "t": "p",
-     "html": "DXF Files"
+     "html": "<a href=\"https://drive.google.com/file/d/1tMiaHBG2UVxW9xr4Oel7zHpalpx0LWUT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Brackets GCode</a>"
     },
     {
      "t": "p",
-     "html": "Brackets GCode"
+     "html": "<a href=\"https://drive.google.com/file/d/1hbBxTtlETecaqhinkEY0QtiIAtyFynhg/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit on Fritzing</a>"
     },
     {
      "t": "p",
-     "html": "Circuit on Fritzing"
+     "html": "<a href=\"https://drive.google.com/file/d/1fiTdoIjMx3pgZjDCBQ3HEwyM4-Ww9HG0/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Uno STEP File</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Uno STEP File"
+     "html": "<a href=\"https://drive.google.com/file/d/1AW7KPyjk_kSfb5LCgNM0Do3zREBLO_4B/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">FSR STEP File</a>"
     },
     {
      "t": "p",
-     "html": "FSR STEP File"
+     "html": "<a href=\"https://drive.google.com/file/d/1XU01q_R3P7XsZvCCPN9S6lsdAjKYs3Z3/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mini Breadboard STEP File</a>"
     },
     {
      "t": "p",
-     "html": "Mini Breadboard STEP File"
-    },
-    {
-     "t": "p",
-     "html": "Code File .INO"
+     "html": "<a href=\"https://drive.google.com/file/d/1NMuoGT3Dtqix7ompa7vYB1xbKlUjb871/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code File .INO</a>"
     }
    ]
   }

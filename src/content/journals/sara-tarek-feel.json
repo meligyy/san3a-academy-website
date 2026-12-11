@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-saratarek",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-saratarek/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md22s-saratarek/week-1"
   },
@@ -58,7 +54,7 @@
   "h": 447
  },
  "videos": [],
- "words": 535,
+ "words": 501,
  "thin": false,
  "excerpt": "It's another type of interactive audiovisual art, the purpose of this project is to have fun and encourage people to deal with the kinds of arts boldly.",
  "parts": [
@@ -75,7 +71,7 @@
     },
     {
      "t": "p",
-     "html": "inspired by : <a href=\"https://www.instagram.com/p/CgzhT-HgXfM/\" rel=\"nofollow ugc noopener\" target=\"_blank\">www.instagram.com/p/CgzhT-HgXfM/</a>"
+     "html": "inspired by : "
     },
     {
      "t": "p",
@@ -87,26 +83,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/sara-tarek-feel/01.webp",
-     "w": 403,
-     "h": 154
-    },
-    {
-     "t": "p",
-     "html": "software : fusion 360"
-    },
-    {
-     "t": "p",
-     "html": "laser works"
-    },
-    {
      "t": "p",
      "html": "1- I started draw the ground of the final shape"
-    },
-    {
-     "t": "p",
-     "html": "2- draw the side"
     },
     {
      "t": "p",
@@ -115,14 +93,6 @@
     {
      "t": "p",
      "html": "4- draw the speaker hole"
-    },
-    {
-     "t": "p",
-     "html": "5- the other side"
-    },
-    {
-     "t": "p",
-     "html": "6- Extrude the sketches"
     },
     {
      "t": "p",
@@ -145,14 +115,10 @@
      "html": "-LDR sensor"
     },
     {
-     "t": "p",
-     "html": "Fabrication"
-    },
-    {
      "t": "img",
-     "src": "/journals/sara-tarek-feel/02.webp",
+     "src": "/journals/sara-tarek-feel/01.webp",
      "w": 800,
-     "h": 450
+     "h": 600
     }
    ]
   },
@@ -224,12 +190,6 @@
      "html": "and 9V to speaker and positive to pin 3"
     },
     {
-     "t": "img",
-     "src": "/journals/sara-tarek-feel/03.webp",
-     "w": 227,
-     "h": 335
-    },
-    {
      "t": "p",
      "html": "circuit components : Arduino -breadboard-wires -speaker 90*50-LDR module -adapter 5v - adapter 9v"
     },
@@ -252,16 +212,18 @@
     {
      "t": "p",
      "html": "adapter 5V for LDR sensor"
+    },
+    {
+     "t": "img",
+     "src": "/journals/sara-tarek-feel/02.webp",
+     "w": 641,
+     "h": 415
     }
    ]
   },
   {
    "key": "programming",
    "blocks": [
-    {
-     "t": "p",
-     "html": "download the pitches library"
-    },
     {
      "t": "p",
      "html": "in void set up Initiating hardware components and setting the state for every used pin."
@@ -285,10 +247,6 @@
     {
      "t": "p",
      "html": "Serial.printl"
-    },
-    {
-     "t": "p",
-     "html": "in void loop"
     },
     {
      "t": "p",
@@ -361,9 +319,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/sara-tarek-feel/04.webp",
+     "src": "/journals/sara-tarek-feel/03.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     }
    ]
   },
@@ -390,12 +348,6 @@
     {
      "t": "p",
      "html": "<a href=\"https://create.arduino.cc/projecthub/SURYATEJA/use-a-buzzer-module-piezo-speaker-using-arduino-uno-89df45\" rel=\"nofollow ugc noopener\" target=\"_blank\">USE a BUZZER MODULE (PIEZO SPEAKER) USING ARDUINO UNO - Arduino Project Hub</a>"
-    },
-    {
-     "t": "img",
-     "src": "/journals/sara-tarek-feel/05.webp",
-     "w": 800,
-     "h": 450
     }
    ]
   },
@@ -405,46 +357,43 @@
     {
      "t": "p",
      "html": "Maybe i would put each sensor in an individual cube and make a wall full of cubes that produces different sounds"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1ztghbHTtzF_TAnq50VY10UsWfWJVCqFj/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">code</a>"
     },
     {
      "t": "p",
-     "html": "code"
+     "html": "<a href=\"https://drive.google.com/file/d/1nqr3YqykX8OYQ8yLFta_716pSh3Xj-VN/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"
     },
     {
      "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://drive.google.com/file/d/1gTY5TwU193nwhutkKBsovTTdpVW7c5jQ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">stl file</a>"
     },
     {
      "t": "p",
-     "html": "stl file"
+     "html": "<a href=\"https://drive.google.com/file/d/1033zZnNaHeLxlo4UMGk_fvoqieb0uU4L/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">face dxf</a>"
     },
     {
      "t": "p",
-     "html": "face dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1Aw0GBzBeE6MY5azD5jMqwCRZhpQJj_x4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">side dxf</a>"
     },
     {
      "t": "p",
-     "html": "side dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1Aw0GBzBeE6MY5azD5jMqwCRZhpQJj_x4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">side x2 dxf</a>"
     },
     {
      "t": "p",
-     "html": "side x2 dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1Aw0GBzBeE6MY5azD5jMqwCRZhpQJj_x4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">ground dxf</a>"
     },
     {
      "t": "p",
-     "html": "ground dxf"
-    },
-    {
-     "t": "p",
-     "html": "speaker face dxf"
-    },
-    {
-     "t": "p",
-     "html": "<a href=\"https://www.facebook.com/sara.tarek.71653\" rel=\"nofollow ugc noopener\" target=\"_blank\">Sarah Tarek | Facebook</a>"
+     "html": "<a href=\"https://drive.google.com/file/d/1Aw0GBzBeE6MY5azD5jMqwCRZhpQJj_x4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">speaker face dxf</a>"
     }
    ]
   }

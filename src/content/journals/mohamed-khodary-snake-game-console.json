@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-mohamedkhodary",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-mohamedkhodary/home"
-  },
-  {
    "title": "Week # – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-mohamedkhodary/weeks/week-journal"
   },
@@ -62,7 +58,7 @@
   "h": 753
  },
  "videos": [],
- "words": 1092,
+ "words": 1083,
  "thin": false,
  "excerpt": "I am a person who loves games and my first start in this field was the snake game. This makes me nostalgic for the past",
  "parts": [
@@ -162,10 +158,6 @@
     },
     {
      "t": "p",
-     "html": "3.2mm MDF"
-    },
-    {
-     "t": "p",
      "html": "First thing in this process I imported all the DXF files in laser cad and make it fit the sheet,I used MDF and the cut parameters were"
     },
     {
@@ -180,19 +172,13 @@
      "t": "img",
      "src": "/journals/mohamed-khodary-snake-game-console/02.webp",
      "w": 800,
-     "h": 1063
+     "h": 1062
     }
    ]
   },
   {
    "key": "electronics",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/mohamed-khodary-snake-game-console/03.webp",
-     "w": 563,
-     "h": 620
-    },
     {
      "t": "p",
      "html": "I used 4 pushbuttons to control the snake directions up down right and left"
@@ -216,10 +202,6 @@
     {
      "t": "p",
      "html": "10k potentiometer for lcd contrasts"
-    },
-    {
-     "t": "p",
-     "html": "circuit schematic\n/*"
     },
     {
      "t": "p",
@@ -278,8 +260,10 @@
      "html": "I used a 9v adapter to run my hole circuit"
     },
     {
-     "t": "p",
-     "html": "9V DC adapter"
+     "t": "img",
+     "src": "/journals/mohamed-khodary-snake-game-console/03.webp",
+     "w": 800,
+     "h": 456
     }
    ]
   },
@@ -371,17 +355,17 @@
      "t": "img",
      "src": "/journals/mohamed-khodary-snake-game-console/04.webp",
      "w": 800,
-     "h": 1063
-    },
-    {
-     "t": "p",
-     "html": "Then I connected the LCD and push buttons to the Arduino and before assembling it checked my circuit."
+     "h": 1062
     },
     {
      "t": "img",
      "src": "/journals/mohamed-khodary-snake-game-console/05.webp",
      "w": 800,
-     "h": 603
+     "h": 1062
+    },
+    {
+     "t": "p",
+     "html": "Then I connected the LCD and push buttons to the Arduino and before assembling it checked my circuit."
     },
     {
      "t": "p",
@@ -406,18 +390,18 @@
      "html": "It was my first time dealing with LCD like this and it was challenging for me because the LCD has 20 pins and I have to connect all of them at the same time and it was hard to get a library for my LCD model because it is not popular so I used another library for another model but it worked on it."
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-khodary-snake-game-console/06.webp",
-     "w": 800,
-     "h": 519
-    },
-    {
      "t": "p",
      "html": "I searched about my LCD model and downloaded a data sheet (<a href=\"https://datasheetspdf.com/pdf/1396425/TOPWAY/LM12864L/1\" rel=\"nofollow ugc noopener\" target=\"_blank\">here</a>) to know what is the functionality of each pin because there was no writing on the screen."
     },
     {
      "t": "p",
      "html": "I searched a lot to know how to deal with this LCD, and I found this <a href=\"https://microdigisoft.com/interfacing-128x64-graphical-lcd-with-arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">site</a> that gives me the wiring of the LCD after the LCD worked, and my first test to write Hell World! on the LCD, I start to write my game code after the test."
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-khodary-snake-game-console/06.webp",
+     "w": 800,
+     "h": 602
     },
     {
      "t": "p",
@@ -435,34 +419,31 @@
     {
      "t": "p",
      "html": "so I want to add a menu from which you can choose which game you like to play when you run the game kit."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1oYZRkaJbZARkpLM-a991nLLkY6KFTJ_r/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code [ino]</a>"
     },
     {
      "t": "p",
-     "html": "Code [ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1jYaYzUfPvVVaBC1V0SihNV2OOyWiZKWO/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design [dxf]</a>"
     },
     {
      "t": "p",
-     "html": "Design [dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/18JNGYw9vU0DBWRVLDFw9ngD4tHJ_rAV0/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">circuit schematic [fzz]</a>"
     },
     {
      "t": "p",
-     "html": "circuit schematic [fzz]"
+     "html": "<a href=\"https://drive.google.com/file/d/1gXx-OMWo2mHROsiVkvLMESdRZ-RAzZW6/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion Project [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "Fusion Project [f3d]"
-    },
-    {
-     "t": "p",
-     "html": "linkedin"
-    },
-    {
-     "t": "p",
-     "html": "my site"
+     "html": "<a href=\"https://moekhodry11.github.io/moe/\" rel=\"nofollow ugc noopener\" target=\"_blank\">my site</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-yossefalbana",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-yossefalbana/home"
-  },
-  {
    "title": "Weeks – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-yossefalbana/weeks-journal"
   },
@@ -87,7 +83,7 @@
    "yt": "a6N0kFzuuHs"
   }
  ],
- "words": 1334,
+ "words": 1317,
  "thin": false,
  "excerpt": "My idea is to make an illustration tool that helps in making presentations to whatever you want with an interactive tool that everyone could use.",
  "parts": [
@@ -116,12 +112,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/yossef-albana-interactive-illustration-tool/01.webp",
-     "w": 512,
-     "h": 480
-    },
-    {
      "t": "p",
      "html": "I used Artcam to convert <a href=\"https://youtu.be/9A53x-tUENM?si=fq2SZ6vv_tx0gDoa\" rel=\"nofollow ugc noopener\" target=\"_blank\">images to vectors</a> and then exported them as DXF files to fabricate them."
     },
@@ -131,7 +121,7 @@
     },
     {
      "t": "p",
-     "html": "I used<a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grab Cad</a> Website to insert components like Arduino UNO."
+     "html": "I used <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Grab Cad</a> Website to insert components like Arduino UNO."
     },
     {
      "t": "h",
@@ -147,19 +137,17 @@
     },
     {
      "t": "p",
-     "html": "3D printer"
-    },
-    {
-     "t": "p",
      "html": "To print the scanner body"
     },
     {
      "t": "p",
-     "html": "Laser Cutter"
+     "html": "To cut models that will be scanned"
     },
     {
-     "t": "p",
-     "html": "To cut models that will be scanned"
+     "t": "img",
+     "src": "/journals/yossef-albana-interactive-illustration-tool/01.webp",
+     "w": 728,
+     "h": 667
     },
     {
      "t": "p",
@@ -171,23 +159,11 @@
     },
     {
      "t": "p",
-     "html": "PLA"
-    },
-    {
-     "t": "p",
      "html": "Will be used to fabricate the body"
     },
     {
      "t": "p",
-     "html": "Laser Cad"
-    },
-    {
-     "t": "p",
      "html": "TO get DXF files ready to be fabricated"
-    },
-    {
-     "t": "p",
-     "html": "Cura"
     },
     {
      "t": "p",
@@ -293,16 +269,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/yossef-albana-interactive-illustration-tool/03.webp",
-     "w": 225,
-     "h": 225
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
-    },
-    {
      "t": "p",
      "html": "The circuit brain will receive information from RFID and give commands to display a certain video."
     },
@@ -312,15 +278,7 @@
     },
     {
      "t": "p",
-     "html": "RFID Sensor"
-    },
-    {
-     "t": "p",
      "html": "Scan tags and send their information to Arduino (input)."
-    },
-    {
-     "t": "p",
-     "html": "Jumper Wire"
     },
     {
      "t": "p",
@@ -328,15 +286,7 @@
     },
     {
      "t": "p",
-     "html": "Tags"
-    },
-    {
-     "t": "p",
      "html": "Will be attached to the object that you want to present so that when a tag is scanned a certain video displayed"
-    },
-    {
-     "t": "p",
-     "html": "Processing"
     },
     {
      "t": "p",
@@ -422,10 +372,6 @@
     {
      "t": "p",
      "html": "loop (checks for RFID card t, reads its serial number, If a card is detected, repeated through the card's UID bytes and prints each byte using Serial print and loop, After printing the UID, halts the card and stops communication with the card, adding a delay before checking for the next card)."
-    },
-    {
-     "t": "p",
-     "html": "-Processing Code-"
     },
     {
      "t": "p",
@@ -559,19 +505,19 @@
     },
     {
      "t": "p",
-     "html": "Video Processing"
+     "html": "<a href=\"https://processing.org/tutorials/video\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video Processing</a>"
     },
     {
      "t": "p",
-     "html": "Delling with RFID"
+     "html": "<a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-rfid-reader-module-with-arduino\" rel=\"nofollow ugc noopener\" target=\"_blank\">Delling with RFID</a>"
     },
     {
      "t": "p",
-     "html": "PLay video using RFID"
+     "html": "<a href=\"https://www.instructables.com/RFID-reader-tags-programmed-to-play-videos/\" rel=\"nofollow ugc noopener\" target=\"_blank\">PLay video using RFID</a>"
     },
     {
      "t": "p",
-     "html": "Processing display video"
+     "html": "<a href=\"https://forum.processing.org/one/topic/rfid-and-video-26-4-2013\" rel=\"nofollow ugc noopener\" target=\"_blank\">Processing display video</a>"
     }
    ]
   },
@@ -585,12 +531,6 @@
     {
      "t": "p",
      "html": "Also when running the code and scanning the tags when a tag was scanned its video played but the other tag's videos were still playing in the background- playback error- so I added videoHandler to fix that error, My friend Anas advised me to do that."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yossef-albana-interactive-illustration-tool/04.webp",
-     "w": 741,
-     "h": 649
     }
    ]
   },
@@ -612,23 +552,23 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Arduino Code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1LjnTTD9MMlcvzCcx4DZOvv7kyT5NbWim?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
     },
     {
      "t": "p",
-     "html": "Processing Code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1FnKxI6zs0tOMq2Y69slHpRR6NbJ41tl0?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Processing Code</a>"
     },
     {
      "t": "p",
-     "html": "3d printig filles"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1rm9USqOA6HVcwuLDmk5Z9RydcqtR-AEo?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printig filles</a>"
     },
     {
      "t": "p",
-     "html": "Fusion file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1CjNwjj-b6HJkzFzj9EJdIBccBHppX1A4?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"
     },
     {
      "t": "p",
-     "html": "Laser Cutting file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1RO7X69gt17jnT_jdfjgICNdhC_YqbCei?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser Cutting file</a>"
     }
    ]
   }

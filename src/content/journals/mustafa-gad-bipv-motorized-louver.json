@@ -62,7 +62,7 @@
   "h": 649
  },
  "videos": [],
- "words": 3149,
+ "words": 2983,
  "thin": false,
  "excerpt": "Buildings represent a large part of the energy, electricity, water, and materials consumption.",
  "parts": [
@@ -82,18 +82,6 @@
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Green Building"
-    },
-    {
-     "t": "p",
-     "html": "skyscrapers"
-    },
-    {
-     "t": "p",
-     "html": "Air conditioning loads"
-    },
     {
      "t": "p",
      "html": "Benefits/Detriments of Shading Locations and Types"
@@ -224,20 +212,6 @@
      "html": "3. RD works: used to adjust the design of the Greenhouse building, adjust the power and speed of cut-speed cut, and scan before cutting by laser-cut machine."
     },
     {
-     "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/01.webp",
-     "w": 225,
-     "h": 225
-    },
-    {
-     "t": "p",
-     "html": "Ultimaker cura"
-    },
-    {
-     "t": "p",
-     "html": "RD Works V8"
-    },
-    {
      "t": "p",
      "html": "4. Tinkercad: used to make a virtual circuit and simulate it before applying it to check if it is applicable or not and to make a wiring diagram for the circuit of the device."
     },
@@ -248,18 +222,6 @@
     {
      "t": "p",
      "html": "5. GRABCAD: to find the components to install it into the device."
-    },
-    {
-     "t": "p",
-     "html": "Thinkercad"
-    },
-    {
-     "t": "p",
-     "html": "Arduino ide"
-    },
-    {
-     "t": "p",
-     "html": "GRAB CAD"
     },
     {
      "t": "h",
@@ -276,14 +238,6 @@
     {
      "t": "p",
      "html": "2. laser cutting machine (AlMalky ML149) to cut all wooden pieces."
-    },
-    {
-     "t": "p",
-     "html": "Prusa i3 MK2"
-    },
-    {
-     "t": "p",
-     "html": "Laser cutting machine"
     },
     {
      "t": "h",
@@ -304,18 +258,6 @@
     {
      "t": "p",
      "html": "3. PVC Roll as transparent material for lighting and acts as a window."
-    },
-    {
-     "t": "p",
-     "html": "PLA filament"
-    },
-    {
-     "t": "p",
-     "html": "Plywood 3mm"
-    },
-    {
-     "t": "p",
-     "html": "PVC Roll"
     },
     {
      "t": "h",
@@ -352,10 +294,6 @@
     {
      "t": "p",
      "html": "Assembly Process and showing some techniques of movements"
-    },
-    {
-     "t": "p",
-     "html": "Assembly Videos"
     },
     {
      "t": "p",
@@ -427,9 +365,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/02.webp",
+     "src": "/journals/mustafa-gad-bipv-motorized-louver/01.webp",
      "w": 800,
-     "h": 1067
+     "h": 1066
     }
    ]
   },
@@ -471,16 +409,6 @@
     {
      "t": "li",
      "html": "Breadboard and Jumper Wires(1x)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/03.webp",
-     "w": 800,
-     "h": 409
-    },
-    {
-     "t": "p",
-     "html": "Wiring Diagram Circuits"
     },
     {
      "t": "h",
@@ -544,35 +472,41 @@
     },
     {
      "t": "li",
-     "html": "Potentiometer 1:Left Pin → GND on ArduinoRight Pin → 5V on ArduinoMiddle Pin → A1 on Arduino"
+     "html": "Potentiometer 1:"
     },
     {
      "t": "li",
-     "html": "Left Pin → GND on Arduino"
+     "html": "Left Pin → GND on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Right Pin → 5V on Arduino"
+     "html": "Right Pin → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Middle Pin → A1 on Arduino"
+     "html": "Middle Pin → A1 on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Potentiometer 2:Left Pin → GND on ArduinoRight Pin → 5V on ArduinoMiddle Pin → A2 on Arduino"
+     "html": "Potentiometer 2:"
     },
     {
      "t": "li",
-     "html": "Left Pin → GND on Arduino"
+     "html": "Left Pin → GND on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Right Pin → 5V on Arduino"
+     "html": "Right Pin → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Middle Pin → A2 on Arduino"
+     "html": "Middle Pin → A2 on Arduino",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -580,35 +514,41 @@
     },
     {
      "t": "li",
-     "html": "Servo 1:Signal Wire (Yellow/Orange) → Digital Pin 9 on ArduinoVCC (Red) → 5V on ArduinoGND (Brown/Black) → GND on Arduino"
+     "html": "Servo 1:"
     },
     {
      "t": "li",
-     "html": "Signal Wire (Yellow/Orange) → Digital Pin 9 on Arduino"
+     "html": "Signal Wire (Yellow/Orange) → Digital Pin 9 on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "VCC (Red) → 5V on Arduino"
+     "html": "VCC (Red) → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND (Brown/Black) → GND on Arduino"
+     "html": "GND (Brown/Black) → GND on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Servo 2:Signal Wire (Yellow/Orange) → Digital Pin 10 on ArduinoVCC (Red) → 5V on ArduinoGND (Brown/Black) → GND on Arduino"
+     "html": "Servo 2:"
     },
     {
      "t": "li",
-     "html": "Signal Wire (Yellow/Orange) → Digital Pin 10 on Arduino"
+     "html": "Signal Wire (Yellow/Orange) → Digital Pin 10 on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "VCC (Red) → 5V on Arduino"
+     "html": "VCC (Red) → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND (Brown/Black) → GND on Arduino"
+     "html": "GND (Brown/Black) → GND on Arduino",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -620,35 +560,37 @@
     },
     {
      "t": "li",
-     "html": "VCC (Red) → 5V on ArduinoMid leg → Digital Pin 4 on ArduinoOther leg → GND on Arduino"
+     "html": "VCC (Red) → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "VCC (Red) → 5V on Arduino"
+     "html": "Mid leg → Digital Pin 4 on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Mid leg → Digital Pin 4 on Arduino"
+     "html": "Other leg → GND on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Other leg → GND on Arduino"
+     "html": "Power Switch (powerpin):"
     },
     {
      "t": "li",
-     "html": "Power Switch (powerpin):VCC (Red) → 5V on ArduinoMid leg → Digital Pin 7 on ArduinoOther leg → GND on Arduino (with a 10kΩ pull-down resistor)"
+     "html": "VCC (Red) → 5V on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "VCC (Red) → 5V on Arduino"
+     "html": "Mid leg → Digital Pin 7 on Arduino",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Mid leg → Digital Pin 7 on Arduino"
-    },
-    {
-     "t": "li",
-     "html": "Other leg → GND on Arduino (with a 10kΩ pull-down resistor)"
+     "html": "Other leg → GND on Arduino (with a 10kΩ pull-down resistor)",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -754,10 +696,6 @@
     {
      "t": "p",
      "html": "- If there’s no power, the LCD displays \"NO POWER\" and the system does nothing."
-    },
-    {
-     "t": "p",
-     "html": "Programming the Code"
     },
     {
      "t": "p",
@@ -1390,13 +1328,13 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/04.webp",
+     "src": "/journals/mustafa-gad-bipv-motorized-louver/02.webp",
      "w": 800,
-     "h": 519
+     "h": 1096
     },
     {
      "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/05.webp",
+     "src": "/journals/mustafa-gad-bipv-motorized-louver/03.webp",
      "w": 800,
      "h": 519
     },
@@ -1484,7 +1422,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mustafa-gad-bipv-motorized-louver/06.webp",
+     "src": "/journals/mustafa-gad-bipv-motorized-louver/04.webp",
      "w": 800,
      "h": 703
     },
@@ -1524,38 +1462,15 @@
     {
      "t": "p",
      "html": "3. If there is more time for extra features, I could make a mobile application to be connected to the device such that I can control any input features in no time, and also start the device using input by GUI."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360 Mustafa Green Building"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
-     "html": "DXF file Mustafa Green Building"
-    },
-    {
-     "t": "p",
-     "html": "STL files Mustafa Green Building"
-    },
-    {
-     "t": "p",
-     "html": "Code Chart Mustafa Green Building"
-    },
-    {
-     "t": "p",
-     "html": "Code Of Arduino Mustafa Green Building"
-    },
-    {
-     "t": "p",
-     "html": "Thinker Cad simulation Mustafa Green Building"
-    },
-    {
-     "t": "p",
-     "html": "All files of Mustafa Green Building"
+     "html": "<a href=\"https://www.tinkercad.com/things/3ZjASVQhSPt/editel?sharecode=2f0ACpSqZj55dGPqOQ0Wb4ER3DHyJQnOXdCgESPCccs\" rel=\"nofollow ugc noopener\" target=\"_blank\">Thinker Cad simulation Mustafa Green Building</a>"
     }
    ]
   }

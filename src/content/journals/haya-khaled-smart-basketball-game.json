@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-haya-khaled",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-haya-khaled/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25s-haya-khaled/week-1"
   },
@@ -58,7 +54,7 @@
   "h": 1333
  },
  "videos": [],
- "words": 1322,
+ "words": 1093,
  "thin": false,
  "excerpt": "I started by sketching the projections by hand using pen and paper.",
  "parts": [
@@ -100,12 +96,6 @@
     {
      "t": "p",
      "html": "Finally, I measured all the real components with a caliper and compared them with the Fusion 360 dimensions using the Dimensions Tool to ensure accuracy."
-    },
-    {
-     "t": "img",
-     "src": "/journals/haya-khaled-smart-basketball-game/01.webp",
-     "w": 561,
-     "h": 272
     },
     {
      "t": "p",
@@ -165,9 +155,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/haya-khaled-smart-basketball-game/02.webp",
+     "src": "/journals/haya-khaled-smart-basketball-game/01.webp",
      "w": 800,
-     "h": 333
+     "h": 1067
     }
    ]
   },
@@ -175,50 +165,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/haya-khaled-smart-basketball-game/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
-     "t": "p",
-     "html": "Arduino ide"
-    },
-    {
-     "t": "p",
-     "html": "buzzer"
-    },
-    {
-     "t": "p",
-     "html": "output"
-    },
-    {
-     "t": "p",
-     "html": "7 segments"
-    },
-    {
-     "t": "p",
-     "html": "output"
-    },
-    {
-     "t": "p",
-     "html": "IR"
-    },
-    {
      "t": "p",
      "html": "input"
-    },
-    {
-     "t": "p",
-     "html": "jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "mini breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Arduino uno"
     },
     {
      "t": "p",
@@ -226,23 +174,26 @@
     },
     {
      "t": "li",
-     "html": "Input Components:IR Sensor Pin 6: Detects when the ball passes through and sends a signal to the Arduino."
+     "html": "Input Components:"
     },
     {
      "t": "li",
-     "html": "IR Sensor Pin 6: Detects when the ball passes through and sends a signal to the Arduino."
+     "html": "IR Sensor Pin 6: Detects when the ball passes through and sends a signal to the Arduino.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Output Components:TM1637 7-Segment Display Pins 3,4: Shows the updated score in real-time.Buzzer Pin 5: Produces a short beep sound as feedback whenever a score is detected."
+     "html": "Output Components:"
     },
     {
      "t": "li",
-     "html": "TM1637 7-Segment Display Pins 3,4: Shows the updated score in real-time."
+     "html": "TM1637 7-Segment Display Pins 3,4: Shows the updated score in real-time.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Buzzer Pin 5: Produces a short beep sound as feedback whenever a score is detected."
+     "html": "Buzzer Pin 5: Produces a short beep sound as feedback whenever a score is detected.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -250,15 +201,17 @@
     },
     {
      "t": "li",
-     "html": "Softwares/Components Used:Software: Arduino IDE (for programming and uploading code)Components: Arduino board, IR sensor module, TM1637 7-segment display, buzzer, jumper wires,mini breadboard, power supply, connector ."
+     "html": "Softwares/Components Used:"
     },
     {
      "t": "li",
-     "html": "Software: Arduino IDE (for programming and uploading code)"
+     "html": "Software: Arduino IDE (for programming and uploading code)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Components: Arduino board, IR sensor module, TM1637 7-segment display, buzzer, jumper wires,mini breadboard, power supply, connector ."
+     "html": "Components: Arduino board, IR sensor module, TM1637 7-segment display, buzzer, jumper wires,mini breadboard, power supply, connector .",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -279,7 +232,7 @@
    "blocks": [
     {
      "t": "p",
-     "html": "7 SEGMENTS MODULE LINK"
+     "html": "<a href=\"https://lastminuteengineers.com/tm1637-arduino-tutorial/\" rel=\"nofollow ugc noopener\" target=\"_blank\">7 SEGMENTS MODULE LINK</a>"
     },
     {
      "t": "p",
@@ -395,19 +348,18 @@
     },
     {
      "t": "li",
-     "html": "I started by cleaning the code and removing any parts I didn’t need. Then installed the TM1637Display library so I could control the 4-digit display. After that, I added an IR sensor to detect objects and a buzzer to give sound feedback.In the setup, I defined the IR pin as input and the buzzer pin as output. I also set the display brightness, showed 0 at the beginning, and started the Serial Monitor for debugging.In the loop, in a if condition the program checks the IR sensor. If it detects an object, the counter goes up by 1. If the counter passes 9999, it resets back to 0. The new score is displayed on the 4-digit module and also printed on the Serial Monitor. At the same time, the buzzer makes a short sound to confirm the detection."
+     "html": "I started by cleaning the code and removing any parts I didn’t need. Then installed the TM1637Display library so I could control the 4-digit display. After that, I added an IR sensor to detect objects and a buzzer to give sound feedback.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I started by cleaning the code and removing any parts I didn’t need. Then installed the TM1637Display library so I could control the 4-digit display. After that, I added an IR sensor to detect objects and a buzzer to give sound feedback."
+     "html": "In the setup, I defined the IR pin as input and the buzzer pin as output. I also set the display brightness, showed 0 at the beginning, and started the Serial Monitor for debugging.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In the setup, I defined the IR pin as input and the buzzer pin as output. I also set the display brightness, showed 0 at the beginning, and started the Serial Monitor for debugging."
-    },
-    {
-     "t": "li",
-     "html": "In the loop, in a if condition the program checks the IR sensor. If it detects an object, the counter goes up by 1. If the counter passes 9999, it resets back to 0. The new score is displayed on the 4-digit module and also printed on the Serial Monitor. At the same time, the buzzer makes a short sound to confirm the detection."
+     "html": "In the loop, in a if condition the program checks the IR sensor. If it detects an object, the counter goes up by 1. If the counter passes 9999, it resets back to 0. The new score is displayed on the 4-digit module and also printed on the Serial Monitor. At the same time, the buzzer makes a short sound to confirm the detection.",
+     "lvl": 1
     }
    ]
   },
@@ -441,9 +393,9 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/haya-khaled-smart-basketball-game/04.webp",
+     "src": "/journals/haya-khaled-smart-basketball-game/02.webp",
      "w": 800,
-     "h": 853
+     "h": 854
     },
     {
      "t": "p",
@@ -461,38 +413,39 @@
     {
      "t": "p",
      "html": "If I had more time I would make the hoop move left and right to increase the challenge of the game. I would also turn it into a two players game, add a timer, and place an RGB LED ring around the hoop. In addition, I realized that I forgot to design a place for a switch it would have been better to add a push button so that I could restart the game without having to remove the power adapter. i also should have added barriers to stop the ball from rolling too far ."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/17DJr5vnlPrmuQx8fk_fO1F90mdJS3Z-Y?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXFs format</a>"
     },
     {
      "t": "p",
-     "html": "DXFs format"
+     "html": "<a href=\"https://www.thingiverse.com/thing:3178725\" rel=\"nofollow ugc noopener\" target=\"_blank\">Basketball thingiverse</a>"
     },
     {
      "t": "p",
-     "html": "Basketball thingiverse"
+     "html": "<a href=\"https://drive.google.com/file/d/1i0p3vuUSZZM4DxuLL7_AEgVOXMxyxcO3/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Basketball stl</a>"
     },
     {
      "t": "p",
-     "html": "Basketball stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1nMSz64oBMMzh93rpc46Sm_m6ypNALNUh/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hoop thingiverse</a>"
     },
     {
      "t": "p",
-     "html": "Hoop thingiverse"
+     "html": "<a href=\"https://drive.google.com/file/d/1nMSz64oBMMzh93rpc46Sm_m6ypNALNUh/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hoop STL</a>"
     },
     {
      "t": "p",
-     "html": "Hoop STL"
+     "html": "<a href=\"https://drive.google.com/file/d/1yQ_D1DaBqsM_3ZjskFGzPIOAdNEpau_p/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">CODE</a>"
     },
     {
      "t": "p",
-     "html": "CODE"
-    },
-    {
-     "t": "p",
-     "html": "f3z file"
+     "html": "<a href=\"https://drive.google.com/file/d/1pDvcp5NIHH7_KC_9gGgWZEfJ3xzBpnMs/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">f3z file</a>"
     }
    ]
   }

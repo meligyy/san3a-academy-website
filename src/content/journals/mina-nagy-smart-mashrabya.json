@@ -90,7 +90,7 @@
    "yt": "XHuwfygtWpM"
   }
  ],
- "words": 1564,
+ "words": 1660,
  "thin": false,
  "excerpt": "this project because it addresses one of my concerns regarding the sustainability of architecture and directly relates to my field of study and career.",
  "parts": [
@@ -158,15 +158,17 @@
     },
     {
      "t": "p",
-     "html": "7- arm hinge design"
-    },
-    {
-     "t": "p",
      "html": "8- nut pully (drive pin)"
     },
     {
      "t": "p",
      "html": "8- stepper motor mounting plate"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mina-nagy-smart-mashrabya/02.webp",
+     "w": 800,
+     "h": 360
     },
     {
      "t": "p",
@@ -203,12 +205,6 @@
     {
      "t": "p",
      "html": "3- each side of the project used 25 grams and took 2 hours 45 min"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mina-nagy-smart-mashrabya/02.webp",
-     "w": 536,
-     "h": 552
     }
    ]
   },
@@ -216,22 +212,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mina-nagy-smart-mashrabya/03.webp",
-     "w": 259,
-     "h": 181
-    },
-    {
-     "t": "p",
-     "html": "arduino uno (brain)"
-    },
-    {
      "t": "p",
      "html": "LDR sensor module [input component]"
-    },
-    {
-     "t": "p",
-     "html": "jumper wires"
     },
     {
      "t": "p",
@@ -240,10 +222,6 @@
     {
      "t": "p",
      "html": "[output component to present environment data , time and angle of shade arm]"
-    },
-    {
-     "t": "p",
-     "html": "9V adapter [power source]"
     },
     {
      "t": "p",
@@ -267,23 +245,11 @@
     },
     {
      "t": "p",
-     "html": "on/off switch"
-    },
-    {
-     "t": "p",
-     "html": "breadboard [different sizes]"
-    },
-    {
-     "t": "p",
      "html": "ethernet wall socket [adapted for communication with the arduino with jumper wires]"
     },
     {
      "t": "p",
      "html": "RTC module [input component - keeps real time to be displayed on the LCD]"
-    },
-    {
-     "t": "p",
-     "html": "2 pushbuttons [input component]"
     },
     {
      "t": "p",
@@ -504,6 +470,12 @@
      "html": "4- the lower horizontal connection is designed to be removed in order to reach all the wiring and connections"
     },
     {
+     "t": "img",
+     "src": "/journals/mina-nagy-smart-mashrabya/03.webp",
+     "w": 800,
+     "h": 795
+    },
+    {
      "t": "video",
      "yt": "XHuwfygtWpM"
     },
@@ -512,12 +484,35 @@
      "src": "/journals/mina-nagy-smart-mashrabya/04.webp",
      "w": 800,
      "h": 800
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
+    {
+     "t": "p",
+     "html": "i always asked of feed back form my instructors and peers"
     },
     {
-     "t": "img",
-     "src": "/journals/mina-nagy-smart-mashrabya/05.webp",
-     "w": 800,
-     "h": 800
+     "t": "p",
+     "html": "1-amany(my instructor) helped me in figuring out the best way of tackling the challenges in my code and in designing the 3d printed hinge."
+    },
+    {
+     "t": "p",
+     "html": "2- with instruction from her i was able to print the movinf slot pracket in the most optemum orientation to have the max strength"
+    },
+    {
+     "t": "p",
+     "html": "3- mohamed adel (my instructor) helped me in figuring out the stepper coding and trouble shooting problems"
+    },
+    {
+     "t": "p",
+     "html": "4- ahmed saeed the program director helped me in troubl shooting my mechanism and figuring out the best angle for optemum functionality of the arm moving pracket and pin pully"
+    },
+    {
+     "t": "p",
+     "html": "5- tarek helped me find out the clearance and tolerance of the 3d printed in order to print interlocking parts"
     }
    ]
   },
@@ -541,20 +536,6 @@
      "html": "2- after trouble shooting and brain storming with saeed we figured out that i need to change the degree of rotation to be 15 degrees slanted over the vertical lead screw access and that worked perfectly since now the pin met the slot only in one point in each position"
     },
     {
-     "t": "img",
-     "src": "/journals/mina-nagy-smart-mashrabya/06.webp",
-     "w": 713,
-     "h": 561
-    },
-    {
-     "t": "p",
-     "html": "new and final solution"
-    },
-    {
-     "t": "p",
-     "html": "wrong orientation"
-    },
-    {
      "t": "p",
      "html": "3d printed hinge"
     },
@@ -573,10 +554,6 @@
     {
      "t": "p",
      "html": "2nd failed print (broke when i tried to move it)"
-    },
-    {
-     "t": "p",
-     "html": "final moving hinge"
     }
    ]
   },
@@ -598,19 +575,19 @@
    "blocks": [
     {
      "t": "p",
-     "html": "fusion file [f3d]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Rty6G-zvnld4PwKkEullo7RuXp5tAQ9o?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion file [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "code [ino]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1cr0G8-xuhW3NrfDOYfSiOH3Uq2nYHJCq?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">code [ino]</a>"
     },
     {
      "t": "p",
-     "html": "3d printing [stl]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1gvPfPkeP5mhF9YopNUhAfiP_uvTy_U9z?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printing [stl]</a>"
     },
     {
      "t": "p",
-     "html": "laser cutting [DXF]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1HSnx041q9zpwimckHBiammJ3Oy2VbCZW?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">laser cutting [DXF]</a>"
     }
    ]
   }

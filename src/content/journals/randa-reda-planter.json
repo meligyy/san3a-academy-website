@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/randareda",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/randareda/home"
-  },
-  {
    "title": "Week 1# – Journal",
    "url": "https://sites.google.com/san3atech.com/randareda/week-1-journal"
   },
@@ -55,10 +51,10 @@
  "cover": {
   "src": "/journals/randa-reda-planter/cover.jpg",
   "w": 1000,
-  "h": 620
+  "h": 619
  },
  "videos": [],
- "words": 252,
+ "words": 245,
  "thin": false,
  "excerpt": "First of all I want to know you about \"Sabara\" it's not just a plant it's my friend and I don't like to ignore it so I decided to make a smart system to watering it each time it's not happy at, to…",
  "parts": [
@@ -103,12 +99,18 @@
      "html": "float switch to know the water level"
     },
     {
+     "t": "img",
+     "src": "/journals/randa-reda-planter/01.webp",
+     "w": 800,
+     "h": 495
+    },
+    {
      "t": "p",
      "html": "Moisture sensor and water pipe"
     },
     {
      "t": "img",
-     "src": "/journals/randa-reda-planter/01.webp",
+     "src": "/journals/randa-reda-planter/02.webp",
      "w": 800,
      "h": 771
     },
@@ -118,7 +120,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/randa-reda-planter/02.webp",
+     "src": "/journals/randa-reda-planter/03.webp",
      "w": 800,
      "h": 800
     },
@@ -127,45 +129,27 @@
      "html": "Sabara from right side"
     },
     {
-     "t": "p",
-     "html": "When Sabara sad"
+     "t": "img",
+     "src": "/journals/randa-reda-planter/04.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
      "html": "Sabara from back side"
-    },
-    {
-     "t": "img",
-     "src": "/journals/randa-reda-planter/03.webp",
-     "w": 800,
-     "h": 581
-    },
-    {
-     "t": "p",
-     "html": "Sabara from left side"
-    },
-    {
-     "t": "img",
-     "src": "/journals/randa-reda-planter/04.webp",
-     "w": 800,
-     "h": 577
     }
    ]
   },
   {
-   "key": "integration",
+   "key": "files",
    "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1iO9WxdINoKQxTSzGNLxgcBST8bW2lpR4/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final code [Arduino]</a>"
     },
     {
      "t": "p",
-     "html": "Final code [Arduino]"
-    },
-    {
-     "t": "p",
-     "html": "cad models [Fusion360]"
+     "html": "<a href=\"https://a360.co/3uzcrXH\" rel=\"nofollow ugc noopener\" target=\"_blank\">cad models [Fusion360]</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-asmaarageh",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-asmaarageh/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-asmaarageh/week-1-journal"
   },
@@ -55,10 +51,10 @@
  "cover": {
   "src": "/journals/asmaa-rageh-puzzle-gift-box/cover.jpg",
   "w": 1000,
-  "h": 1000
+  "h": 750
  },
  "videos": [],
- "words": 2546,
+ "words": 2332,
  "thin": false,
  "excerpt": "The idea of my project is to make a thoughtful gift box look like a puzzle and open just when you answer the question.",
  "parts": [
@@ -91,10 +87,6 @@
      "text": "Software"
     },
     {
-     "t": "p",
-     "html": "Fusion 360"
-    },
-    {
      "t": "h",
      "text": "The CAD process"
     },
@@ -124,27 +116,11 @@
     },
     {
      "t": "p",
-     "html": "I draw T - slot"
-    },
-    {
-     "t": "p",
      "html": "I created the side 1 body"
     },
     {
      "t": "p",
      "html": "I draw a side 2 sketch"
-    },
-    {
-     "t": "p",
-     "html": "I draw T- slot"
-    },
-    {
-     "t": "p",
-     "html": "The second T-slot"
-    },
-    {
-     "t": "p",
-     "html": "side 2 body"
     },
     {
      "t": "p",
@@ -156,10 +132,6 @@
     },
     {
      "t": "p",
-     "html": "The second T-slot"
-    },
-    {
-     "t": "p",
      "html": "I used Joint to put the sides in their place"
     },
     {
@@ -168,31 +140,11 @@
     },
     {
      "t": "p",
-     "html": "The second top"
-    },
-    {
-     "t": "p",
-     "html": "Mounting components"
-    },
-    {
-     "t": "p",
      "html": "I made a hole for DC Jack and Bracket"
     },
     {
      "t": "p",
-     "html": "Section part"
-    },
-    {
-     "t": "p",
-     "html": "Section part sketch"
-    },
-    {
-     "t": "p",
      "html": "I made two holes for wires and the Bracket"
-    },
-    {
-     "t": "p",
-     "html": "TOP part sketch"
     },
     {
      "t": "p",
@@ -201,10 +153,6 @@
     {
      "t": "p",
      "html": "The opening heart part (Top)"
-    },
-    {
-     "t": "p",
-     "html": "Final design"
     },
     {
      "t": "h",
@@ -225,16 +173,6 @@
     {
      "t": "p",
      "html": "After extrude the previous part I draw the second square and used circuit for the M3 screw and fillet ,finally I used extrude."
-    },
-    {
-     "t": "p",
-     "html": "Final design"
-    },
-    {
-     "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/01.webp",
-     "w": 673,
-     "h": 378
     },
     {
      "t": "p",
@@ -282,15 +220,7 @@
     },
     {
      "t": "p",
-     "html": "Exporting STL Files"
-    },
-    {
-     "t": "p",
      "html": "Click Body &gt;&gt;Save as Mesh"
-    },
-    {
-     "t": "p",
-     "html": "&gt;&gt;Ok"
     },
     {
      "t": "p",
@@ -298,15 +228,7 @@
     },
     {
      "t": "p",
-     "html": "Click create"
-    },
-    {
-     "t": "p",
      "html": "Click Save DXF for laser cutting"
-    },
-    {
-     "t": "p",
-     "html": "Click ok"
     },
     {
      "t": "h",
@@ -317,24 +239,12 @@
      "text": "Software"
     },
     {
-     "t": "p",
-     "html": "Laser work"
-    },
-    {
      "t": "h",
      "text": "Ultimaker Cura"
     },
     {
      "t": "h",
      "text": "Material"
-    },
-    {
-     "t": "p",
-     "html": "Plywood"
-    },
-    {
-     "t": "p",
-     "html": "PLA"
     },
     {
      "t": "h",
@@ -374,31 +284,33 @@
     },
     {
      "t": "li",
-     "html": "I opened the RLD file on the fab lab PC and set the Parameters. I downloaded the file from the PC to the machine.I adjusted the focus of the nozzle and tested it using the pulse button.I determined the origin point using the origin button to start cutting from it.I Clicked Frame.Finally, I Clicked START to start cutting."
+     "html": "I opened the RLD file on the fab lab PC and set the Parameters.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "I opened the RLD file on the fab lab PC and set the Parameters."
+     "html": "I downloaded the file from the PC to the machine.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "I downloaded the file from the PC to the machine.I adjusted the focus of the nozzle and tested it using the pulse button.I determined the origin point using the origin button to start cutting from it.I Clicked Frame.Finally, I Clicked START to start cutting."
+     "html": "I adjusted the focus of the nozzle and tested it using the pulse button.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "I adjusted the focus of the nozzle and tested it using the pulse button."
+     "html": "I determined the origin point using the origin button to start cutting from it.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "I determined the origin point using the origin button to start cutting from it."
+     "html": "I Clicked Frame.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "I Clicked Frame."
-    },
-    {
-     "t": "li",
-     "html": "Finally, I Clicked START to start cutting."
+     "html": "Finally, I Clicked START to start cutting.",
+     "lvl": 2
     },
     {
      "t": "h",
@@ -410,37 +322,37 @@
     },
     {
      "t": "li",
-     "html": "Parameters Adjustment.Scale: 100%Infill: 20%.Support: not neededAdhesion: YesTemperature: 215°CProfile: Extra Fast 0.3"
+     "html": "Parameters Adjustment."
     },
     {
      "t": "li",
-     "html": "Scale: 100%"
+     "html": "Scale: 100%",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Infill: 20%."
+     "html": "Infill: 20%.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Support: not needed"
+     "html": "Support: not needed",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Adhesion: Yes"
+     "html": "Adhesion: Yes",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Temperature: 215°C"
+     "html": "Temperature: 215°C",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Profile: Extra Fast 0.3"
-    },
-    {
-     "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/02.webp",
-     "w": 800,
-     "h": 800
+     "html": "Profile: Extra Fast 0.3",
+     "lvl": 1
     }
    ]
   },
@@ -452,74 +364,8 @@
      "text": "Software"
     },
     {
-     "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/03.webp",
-     "w": 330,
-     "h": 153
-    },
-    {
-     "t": "p",
-     "html": "Fritzing"
-    },
-    {
      "t": "h",
      "text": "Components"
-    },
-    {
-     "t": "p",
-     "html": "LCD"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
-     "html": "Voltage regulator x2"
-    },
-    {
-     "t": "p",
-     "html": "Relay"
-    },
-    {
-     "t": "p",
-     "html": "Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "Potentiometer"
-    },
-    {
-     "t": "p",
-     "html": "Servo Motor x2"
-    },
-    {
-     "t": "p",
-     "html": "Push buttons x3"
-    },
-    {
-     "t": "p",
-     "html": "Mini Solenoid"
-    },
-    {
-     "t": "p",
-     "html": "9v Adaptor"
-    },
-    {
-     "t": "p",
-     "html": "DC Jack"
-    },
-    {
-     "t": "p",
-     "html": "male-male Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "male-female Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Knob"
     },
     {
      "t": "h",
@@ -636,10 +482,6 @@
     {
      "t": "p",
      "html": "and connected to the two voltage regulators to power the two servos ."
-    },
-    {
-     "t": "p",
-     "html": "9 v Adaptor"
     }
    ]
   },
@@ -2220,16 +2062,10 @@
      "html": "Then, the two servos and buttons and LCD"
     },
     {
-     "t": "p",
-     "html": "connected them together"
-    },
-    {
-     "t": "p",
-     "html": "I mount sides"
-    },
-    {
-     "t": "p",
-     "html": "I mount DC jack"
+     "t": "img",
+     "src": "/journals/asmaa-rageh-puzzle-gift-box/01.webp",
+     "w": 800,
+     "h": 600
     },
     {
      "t": "p",
@@ -2237,9 +2073,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/04.webp",
+     "src": "/journals/asmaa-rageh-puzzle-gift-box/02.webp",
      "w": 800,
-     "h": 600
+     "h": 450
     },
     {
      "t": "p",
@@ -2268,12 +2104,6 @@
     {
      "t": "p",
      "html": "if I clicked the right answer the LCD will show right answer and the solenoid will open"
-    },
-    {
-     "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/05.webp",
-     "w": 800,
-     "h": 800
     }
    ]
   },
@@ -2311,7 +2141,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/asmaa-rageh-puzzle-gift-box/06.webp",
+     "src": "/journals/asmaa-rageh-puzzle-gift-box/03.webp",
      "w": 800,
      "h": 800
     },
@@ -2394,14 +2224,6 @@
     {
      "t": "p",
      "html": "so I searched for it and downloaded it on PC"
-    },
-    {
-     "t": "p",
-     "html": "file&gt;&gt;open"
-    },
-    {
-     "t": "p",
-     "html": "chose the file &gt;&gt; open"
     }
    ]
   },
@@ -2419,26 +2241,27 @@
     {
      "t": "li",
      "html": "Adding light."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1d2Ptz9dTpzfwHD81-t8ttdEGVD3I2Fju?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">F3D.files</a>"
     },
     {
      "t": "p",
-     "html": "F3D.files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1rOeKX5UbpwVhMTkM5Aeau1luJKI3JhTt?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF.files</a>"
     },
     {
      "t": "p",
-     "html": "DXF.files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1XJnoR1D99yq2z2SxF-Kmm9VBKj5iPVzK?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">STL.files</a>"
     },
     {
      "t": "p",
-     "html": "STL.files"
-    },
-    {
-     "t": "p",
-     "html": "ino.file"
+     "html": "<a href=\"https://drive.google.com/file/d/1wKcduc952DI_kYkTcXy3qJaKgtsVLtgx/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">ino.file</a>"
     }
    ]
   }

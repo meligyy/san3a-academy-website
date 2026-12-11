@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/view/lamis-el-khatieb",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/view/lamis-el-khatieb/home"
-  },
-  {
    "title": "Week #1 – Journal",
    "url": "https://sites.google.com/view/lamis-el-khatieb/week-1-journal"
   },
@@ -54,8 +50,8 @@
  ],
  "cover": {
   "src": "/journals/lamis-el-khatieb-dancing-with-walls/cover.jpg",
-  "w": 626,
-  "h": 626
+  "w": 1000,
+  "h": 691
  },
  "videos": [
   {
@@ -83,17 +79,13 @@
    "yt": "C3atLVX0p3g"
   }
  ],
- "words": 1830,
+ "words": 1791,
  "thin": false,
  "excerpt": "People are depressed and bored sitting in their homes with all the stress and online tasks and working from home; no parties, no going out nothing to change their mood and everyone is fighting his…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Project Ideation"
-    },
     {
      "t": "h",
      "text": "First thoughts"
@@ -140,11 +132,11 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"http://www.google.com/url?q=http%3A%2F%2Fmocoloco.com%2Fmiyo-lamp-by-silke-steinberg%2F&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw2uGxviMv8sq9A_GzwU4Bem\" rel=\"nofollow ugc noopener\" target=\"_blank\">http://mocoloco.com/miyo-lamp-by-silke-steinberg/</a>"
+     "html": "<a href=\"http://mocoloco.com/miyo-lamp-by-silke-steinberg/\" rel=\"nofollow ugc noopener\" target=\"_blank\">http://mocoloco.com/miyo-lamp-by-silke-steinberg/</a>"
     },
     {
      "t": "p",
-     "html": "<a href=\"http://www.google.com/url?q=http%3A%2F%2Fsilkesteinberg.com%2Fmiyo%2F&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw3NBvgayIFwBACYD0ghlJEG\" rel=\"nofollow ugc noopener\" target=\"_blank\">http://silkesteinberg.com/miyo/</a>"
+     "html": "<a href=\"http://silkesteinberg.com/miyo/\" rel=\"nofollow ugc noopener\" target=\"_blank\">http://silkesteinberg.com/miyo/</a>"
     },
     {
      "t": "p",
@@ -153,15 +145,12 @@
     {
      "t": "p",
      "html": "<a href=\"https://fb.watch/3v89sktUmw/\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://fb.watch/3v89sktUmw/</a>"
-    },
-    {
-     "t": "h",
-     "text": "Sketches!!"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "I used Fusion 360 and AutoCad to help me design and draw the pieces of the different pieces of the project."
@@ -227,9 +216,16 @@
      "html": "I have used 16mm screws to fit my design and to join the different parts together."
     },
     {
-     "t": "h",
-     "text": "Project Electronics & Power Management"
-    },
+     "t": "img",
+     "src": "/journals/lamis-el-khatieb-dancing-with-walls/01.webp",
+     "w": 800,
+     "h": 553
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Each color is connected in parallel to have more pins for the other components to be connected to the Arduino."
@@ -291,9 +287,16 @@
      "html": "Also, MOSFET was needed to distribute the current for the lights, motors to function properly."
     },
     {
-     "t": "h",
-     "text": "Project Programming"
-    },
+     "t": "img",
+     "src": "/journals/lamis-el-khatieb-dancing-with-walls/02.webp",
+     "w": 581,
+     "h": 384
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "The code was mainly created using tinkerCad blocks."
@@ -317,11 +320,12 @@
     {
      "t": "p",
      "html": "Firmata library was used...also included in the link and week #8."
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "video",
      "yt": "iVCQr8zhb08"
@@ -357,11 +361,12 @@
     {
      "t": "p",
      "html": "Third, I used the Arduino code to combine them all together with the processing library (firmata) in order to integrate all the functions together."
-    },
-    {
-     "t": "h",
-     "text": "Sharing & Collaboration"
-    },
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "Yes, I did not have the knowledge of how to weld wires together and that is why I used the jumpers which took a huge space and wires that could easily be moved."
@@ -389,11 +394,12 @@
     {
      "t": "p",
      "html": "The instructor suggested using different materials and layers to form the diffuser."
-    },
-    {
-     "t": "h",
-     "text": "Overcoming Challenges"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "To begin with, I had a problem with the mechanism of the project and how the origami would expand and contract to form the expected shape. That is why I have made an experiment using canson paper and cardboard and it worked, as shown in the video."
@@ -417,11 +423,12 @@
     {
      "t": "video",
      "yt": "C3atLVX0p3g"
-    },
-    {
-     "t": "h",
-     "text": "Future Work"
-    },
+    }
+   ]
+  },
+  {
+   "key": "future",
+   "blocks": [
     {
      "t": "p",
      "html": "I would change the material of the origami and the wires and find thinner ones or maybe more flexible ones."
@@ -433,62 +440,6 @@
     {
      "t": "p",
      "html": "will connect the mobile application that I have made and use it with speakers instead of the music coming out of the laptop."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Gear.3mf"
-    },
-    {
-     "t": "p",
-     "html": "Rack.3mf"
-    },
-    {
-     "t": "p",
-     "html": "Gear G-code"
-    },
-    {
-     "t": "p",
-     "html": "Rack G-code"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 1.rld"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 2.rld"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 3.rld"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 4.rld"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 5.rld"
-    },
-    {
-     "t": "p",
-     "html": "Sheet 6.rld"
-    },
-    {
-     "t": "p",
-     "html": "Arduino-code.ino"
-    },
-    {
-     "t": "p",
-     "html": "Processing code folder"
-    },
-    {
-     "t": "p",
-     "html": "Final Project on Fusion.dxf"
     }
    ]
   }

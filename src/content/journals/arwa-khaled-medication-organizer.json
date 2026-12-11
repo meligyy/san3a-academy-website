@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-arwakhaled",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-arwakhaled/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-arwakhaled/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 1028
  },
  "videos": [],
- "words": 2451,
+ "words": 1815,
  "thin": false,
  "excerpt": "The purpose of my project is to organize the timing and type of medication for any patient, specifically targeting individuals who often forget to take their medicine. This solution will address the…",
  "parts": [
@@ -78,12 +74,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/01.webp",
-     "w": 199,
-     "h": 200
-    },
     {
      "t": "h",
      "text": "Used Machine"
@@ -154,15 +144,7 @@
     },
     {
      "t": "p",
-     "html": "The cylinder Part"
-    },
-    {
-     "t": "p",
      "html": "I sketched a 150 mm diameter Cirlce then divide it into 7 sections\nand finally after projecting the moving part of the stepper motor, I extrued this part"
-    },
-    {
-     "t": "p",
-     "html": "The middle Part"
     },
     {
      "t": "p",
@@ -170,15 +152,7 @@
     },
     {
      "t": "p",
-     "html": "The V Part"
-    },
-    {
-     "t": "p",
      "html": "I sketched this part to dispense the pill from the cylinder to the hole that made for it"
-    },
-    {
-     "t": "p",
-     "html": "The Final enclosure"
     },
     {
      "t": "p",
@@ -186,7 +160,7 @@
     },
     {
      "t": "p",
-     "html": "The file in Fusion"
+     "html": "<a href=\"https://drive.google.com/file/d/1SfoJE__ejwdvlrKAzXhy24nujm84MTsi/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The file in Fusion</a>"
     },
     {
      "t": "h",
@@ -286,7 +260,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/02.webp",
+     "src": "/journals/arwa-khaled-medication-organizer/01.webp",
      "w": 800,
      "h": 610
     }
@@ -296,26 +270,12 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/03.webp",
-     "w": 800,
-     "h": 812
-    },
-    {
      "t": "h",
      "text": "LCD with I2C"
     },
     {
      "t": "h",
      "text": "Arduino"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
-    },
-    {
-     "t": "p",
-     "html": "Push Button"
     },
     {
      "t": "h",
@@ -340,14 +300,6 @@
     {
      "t": "h",
      "text": "Stepper motor"
-    },
-    {
-     "t": "p",
-     "html": "ULN2003 driver"
-    },
-    {
-     "t": "p",
-     "html": "White Led"
     },
     {
      "t": "li",
@@ -379,23 +331,27 @@
     },
     {
      "t": "li",
-     "html": "Control Pins:IN1 ===&gt; Pin 8 (Arduino Uno)IN2 ===&gt; Pin 9 (Arduino Uno)IN3 ===&gt; Pin 10 (Arduino Uno)IN4 ===&gt; Pin 11 (Arduino Uno)"
+     "html": "Control Pins:"
     },
     {
      "t": "li",
-     "html": "IN1 ===&gt; Pin 8 (Arduino Uno)"
+     "html": "IN1 ===&gt; Pin 8 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "IN2 ===&gt; Pin 9 (Arduino Uno)"
+     "html": "IN2 ===&gt; Pin 9 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "IN3 ===&gt; Pin 10 (Arduino Uno)"
+     "html": "IN3 ===&gt; Pin 10 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "IN4 ===&gt; Pin 11 (Arduino Uno)"
+     "html": "IN4 ===&gt; Pin 11 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -471,43 +427,51 @@
     },
     {
      "t": "li",
-     "html": "RTC (Real-Time Clock):Input Type: Current time (hours, minutes, seconds).Action Triggered:Checks if the current time matches any of the predefined alarm times.Triggers an alarm (buzzer and LED) if the time matches."
+     "html": "RTC (Real-Time Clock):"
     },
     {
      "t": "li",
-     "html": "Input Type: Current time (hours, minutes, seconds)."
+     "html": "Input Type: Current time (hours, minutes, seconds).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action Triggered:Checks if the current time matches any of the predefined alarm times.Triggers an alarm (buzzer and LED) if the time matches."
+     "html": "Action Triggered:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Checks if the current time matches any of the predefined alarm times."
+     "html": "Checks if the current time matches any of the predefined alarm times.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Triggers an alarm (buzzer and LED) if the time matches."
+     "html": "Triggers an alarm (buzzer and LED) if the time matches.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Button:Input Type: Physical button press (buttonPin set to INPUT_PULLUP).Action Triggered:Stops the buzzer and turns off the LED.Activates the stepper motor to dispense pills."
+     "html": "Button:"
     },
     {
      "t": "li",
-     "html": "Input Type: Physical button press (buttonPin set to INPUT_PULLUP)."
+     "html": "Input Type: Physical button press (buttonPin set to INPUT_PULLUP).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action Triggered:Stops the buzzer and turns off the LED.Activates the stepper motor to dispense pills."
+     "html": "Action Triggered:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Stops the buzzer and turns off the LED."
+     "html": "Stops the buzzer and turns off the LED.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Activates the stepper motor to dispense pills."
+     "html": "Activates the stepper motor to dispense pills.",
+     "lvl": 2
     },
     {
      "t": "h",
@@ -515,79 +479,94 @@
     },
     {
      "t": "li",
-     "html": "Buzzer:Control Pin: 5 (Arduino Uno)Action:Sounds an alarm when it's time to take pills.Stops when the button is pressed."
+     "html": "Buzzer:"
     },
     {
      "t": "li",
-     "html": "Control Pin: 5 (Arduino Uno)"
+     "html": "Control Pin: 5 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action:Sounds an alarm when it's time to take pills.Stops when the button is pressed."
+     "html": "Action:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sounds an alarm when it's time to take pills."
+     "html": "Sounds an alarm when it's time to take pills.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Stops when the button is pressed."
+     "html": "Stops when the button is pressed.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "LED:Control Pin: 7 (Arduino Uno)Action:Turns ON when an alarm is triggered.Turns OFF when the button is pressed."
+     "html": "LED:"
     },
     {
      "t": "li",
-     "html": "Control Pin: 7 (Arduino Uno)"
+     "html": "Control Pin: 7 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action:Turns ON when an alarm is triggered.Turns OFF when the button is pressed."
+     "html": "Action:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Turns ON when an alarm is triggered."
+     "html": "Turns ON when an alarm is triggered.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Turns OFF when the button is pressed."
+     "html": "Turns OFF when the button is pressed.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Stepper Motor:Control Pins: 8, 9, 10, 11 (Arduino Uno)Action:Rotates to dispense pills when the button is pressed during an alarm."
+     "html": "Stepper Motor:"
     },
     {
      "t": "li",
-     "html": "Control Pins: 8, 9, 10, 11 (Arduino Uno)"
+     "html": "Control Pins: 8, 9, 10, 11 (Arduino Uno)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action:Rotates to dispense pills when the button is pressed during an alarm."
+     "html": "Action:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Rotates to dispense pills when the button is pressed during an alarm."
+     "html": "Rotates to dispense pills when the button is pressed during an alarm.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "LCD Display:Control Type: I2C communication.Action:Displays the current date and time.Shows alarm messages (\"It's time to take your Pills!\") and confirmation (\"Pill dispensed!\")."
+     "html": "LCD Display:"
     },
     {
      "t": "li",
-     "html": "Control Type: I2C communication."
+     "html": "Control Type: I2C communication.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action:Displays the current date and time.Shows alarm messages (\"It's time to take your Pills!\") and confirmation (\"Pill dispensed!\")."
+     "html": "Action:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Displays the current date and time."
+     "html": "Displays the current date and time.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Shows alarm messages (\"It's time to take your Pills!\") and confirmation (\"Pill dispensed!\")."
+     "html": "Shows alarm messages (\"It's time to take your Pills!\") and confirmation (\"Pill dispensed!\").",
+     "lvl": 2
     },
     {
      "t": "h",
@@ -620,67 +599,77 @@
     },
     {
      "t": "li",
-     "html": "LiquidCrystal_I2C:Controls a 16x2 LCD display with an I2C interface (address 0x27).Displays the current date, time, and alarm messages."
+     "html": "LiquidCrystal_I2C:"
     },
     {
      "t": "li",
-     "html": "Controls a 16x2 LCD display with an I2C interface (address 0x27)."
+     "html": "Controls a 16x2 LCD display with an I2C interface (address 0x27).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Displays the current date, time, and alarm messages."
+     "html": "Displays the current date, time, and alarm messages.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "RTC_DS3231:A real-time clock module that keeps track of the current date and time.If the RTC loses power, it sets the time to the compilation time of the code."
+     "html": "RTC_DS3231:"
     },
     {
      "t": "li",
-     "html": "A real-time clock module that keeps track of the current date and time."
+     "html": "A real-time clock module that keeps track of the current date and time.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If the RTC loses power, it sets the time to the compilation time of the code."
+     "html": "If the RTC loses power, it sets the time to the compilation time of the code.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Stepper Motor:Used to dispense pills. It moves a specific number of steps (stepsPerSection = 300) when triggered."
+     "html": "Stepper Motor:"
     },
     {
      "t": "li",
-     "html": "Used to dispense pills. It moves a specific number of steps (stepsPerSection = 300) when triggered."
+     "html": "Used to dispense pills. It moves a specific number of steps (stepsPerSection = 300) when triggered.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Buzzer and LED:Act as alarms to notify the user when it's time to take pills."
+     "html": "Buzzer and LED:"
     },
     {
      "t": "li",
-     "html": "Act as alarms to notify the user when it's time to take pills."
+     "html": "Act as alarms to notify the user when it's time to take pills.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Button:A push button connected with a pull-up resistor.When pressed, it stops the alarm and triggers the stepper motor to dispense a pill."
+     "html": "Button:"
     },
     {
      "t": "li",
-     "html": "A push button connected with a pull-up resistor."
+     "html": "A push button connected with a pull-up resistor.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "When pressed, it stops the alarm and triggers the stepper motor to dispense a pill."
+     "html": "When pressed, it stops the alarm and triggers the stepper motor to dispense a pill.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Alarm Times:The system has multiple alarm times defined in the arrays alarmHours[] and alarmMinutes[].In this example, the alarms are set for 8:00, 23:59, and 1:23."
+     "html": "Alarm Times:"
     },
     {
      "t": "li",
-     "html": "The system has multiple alarm times defined in the arrays alarmHours[] and alarmMinutes[]."
+     "html": "The system has multiple alarm times defined in the arrays alarmHours[] and alarmMinutes[].",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In this example, the alarms are set for 8:00, 23:59, and 1:23."
+     "html": "In this example, the alarms are set for 8:00, 23:59, and 1:23.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -708,83 +697,97 @@
     },
     {
      "t": "li",
-     "html": "Display Current Date and Time:Fetches the current date and time from the RTC.Displays the date (year/month/day) and time (hour:minute:second) on the LCD."
+     "html": "Display Current Date and Time:"
     },
     {
      "t": "li",
-     "html": "Fetches the current date and time from the RTC."
+     "html": "Fetches the current date and time from the RTC.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Displays the date (year/month/day) and time (hour:minute:second) on the LCD."
+     "html": "Displays the date (year/month/day) and time (hour:minute:second) on the LCD.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Check for Alarm Times:Compares the current time with the predefined alarm times.If the current time matches an alarm time and the alarm hasn't been triggered yet (alarmTriggered[i] == false), it activates the alarm."
+     "html": "Check for Alarm Times:"
     },
     {
      "t": "li",
-     "html": "Compares the current time with the predefined alarm times."
+     "html": "Compares the current time with the predefined alarm times.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If the current time matches an alarm time and the alarm hasn't been triggered yet (alarmTriggered[i] == false), it activates the alarm."
+     "html": "If the current time matches an alarm time and the alarm hasn't been triggered yet (alarmTriggered[i] == false), it activates the alarm.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Alarm Activation:Displays a message on the LCD: \"It's time to take your Pills!\"Turns on the buzzer and LED to alert the user.The alarm lasts for 1 minute (60,000 milliseconds) unless the user presses the button."
+     "html": "Alarm Activation:"
     },
     {
      "t": "li",
-     "html": "Displays a message on the LCD: \"It's time to take your Pills!\""
+     "html": "Displays a message on the LCD: \"It's time to take your Pills!\"",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Turns on the buzzer and LED to alert the user."
+     "html": "Turns on the buzzer and LED to alert the user.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The alarm lasts for 1 minute (60,000 milliseconds) unless the user presses the button."
+     "html": "The alarm lasts for 1 minute (60,000 milliseconds) unless the user presses the button.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Button Press Handling:If the button is pressed:Turns off the buzzer and LED.Activates the stepper motor to dispense a pill by moving stepsPerSection steps.Displays a message on the LCD: \"Pill dispensed!\" for 2 seconds.Marks the alarm as triggered (alarmTriggered[i] = true) to prevent multiple triggers in the same minute."
+     "html": "Button Press Handling:"
     },
     {
      "t": "li",
-     "html": "If the button is pressed:Turns off the buzzer and LED.Activates the stepper motor to dispense a pill by moving stepsPerSection steps.Displays a message on the LCD: \"Pill dispensed!\" for 2 seconds.Marks the alarm as triggered (alarmTriggered[i] = true) to prevent multiple triggers in the same minute."
+     "html": "If the button is pressed:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Turns off the buzzer and LED."
+     "html": "Turns off the buzzer and LED.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Activates the stepper motor to dispense a pill by moving stepsPerSection steps."
+     "html": "Activates the stepper motor to dispense a pill by moving stepsPerSection steps.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Displays a message on the LCD: \"Pill dispensed!\" for 2 seconds."
+     "html": "Displays a message on the LCD: \"Pill dispensed!\" for 2 seconds.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Marks the alarm as triggered (alarmTriggered[i] = true) to prevent multiple triggers in the same minute."
+     "html": "Marks the alarm as triggered (alarmTriggered[i] = true) to prevent multiple triggers in the same minute.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Reset Alarms at Midnight:At midnight (00:00), all alarm triggers are reset (alarmTriggered[i] = false), allowing the alarms to activate again the next day."
+     "html": "Reset Alarms at Midnight:"
     },
     {
      "t": "li",
-     "html": "At midnight (00:00), all alarm triggers are reset (alarmTriggered[i] = false), allowing the alarms to activate again the next day."
+     "html": "At midnight (00:00), all alarm triggers are reset (alarmTriggered[i] = false), allowing the alarms to activate again the next day.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Delay:The loop runs every 1 second (delay(1000)) to avoid excessive CPU usage."
+     "html": "Delay:"
     },
     {
      "t": "li",
-     "html": "The loop runs every 1 second (delay(1000)) to avoid excessive CPU usage."
+     "html": "The loop runs every 1 second (delay(1000)) to avoid excessive CPU usage.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -804,7 +807,7 @@
     },
     {
      "t": "p",
-     "html": "The Code in arduino ide"
+     "html": "<a href=\"https://drive.google.com/file/d/1zhxAPyRQQEazwr_M4STff7kabk7cm7eJ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The Code in arduino ide</a>"
     }
    ]
   },
@@ -812,12 +815,14 @@
    "key": "integration",
    "blocks": [
     {
-     "t": "h",
-     "text": "Project Integration"
-    },
-    {
      "t": "p",
      "html": "Using Fusion 360's joint feature, measuring all the components to make sure that they'll be mounted easily, and finally mounting them after fabrication, solving the problems."
+    },
+    {
+     "t": "img",
+     "src": "/journals/arwa-khaled-medication-organizer/02.webp",
+     "w": 800,
+     "h": 1085
     },
     {
      "t": "h",
@@ -845,13 +850,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/04.webp",
-     "w": 800,
-     "h": 971
-    },
-    {
-     "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/05.webp",
+     "src": "/journals/arwa-khaled-medication-organizer/03.webp",
      "w": 800,
      "h": 971
     }
@@ -918,12 +917,6 @@
      "html": "I started by carefully rechecking the connections for the stepper motor. It turned out that some wires were connected to the wrong pins. I rewired the motor correctly, ensuring each connection matched the circuit diagram."
     },
     {
-     "t": "img",
-     "src": "/journals/arwa-khaled-medication-organizer/06.webp",
-     "w": 685,
-     "h": 334
-    },
-    {
      "t": "p",
      "html": "The Stepper motor circiut connection"
     },
@@ -967,26 +960,27 @@
     {
      "t": "p",
      "html": "Perhaps in the future, I would focus more on enhancing the enclosure by adding intricate details, creative patterns, and a more polished finish. Additionally, I might consider improving its durability, incorporating user-friendly features, or exploring different materials to make it both functional and visually appealing. This would elevate the overall design and make the project more professional and aesthetically pleasing."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/15Js9DS2AtLLaXMid4f_l_0JQuFS3Xlo3?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Pill Dispenser [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Pill Dispenser [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1zhxAPyRQQEazwr_M4STff7kabk7cm7eJ/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The Code in arduino ide</a>"
     },
     {
      "t": "p",
-     "html": "The Code in arduino ide"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1Wklkg6jqOqmRY5bXphRImbURWuMz51bI?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Pill Dispenser [Ai]</a>"
     },
     {
      "t": "p",
-     "html": "Pill Dispenser [Ai]"
-    },
-    {
-     "t": "p",
-     "html": "The file in Fusion"
+     "html": "<a href=\"https://drive.google.com/file/d/1SfoJE__ejwdvlrKAzXhy24nujm84MTsi/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">The file in Fusion</a>"
     }
    ]
   }

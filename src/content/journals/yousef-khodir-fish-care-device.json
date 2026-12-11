@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-yousefkhodir",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-yousefkhodir/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25w-yousefkhodir/week-1"
   },
@@ -55,10 +51,10 @@
  "cover": {
   "src": "/journals/yousef-khodir-fish-care-device/cover.jpg",
   "w": 1000,
-  "h": 787
+  "h": 1000
  },
  "videos": [],
- "words": 1993,
+ "words": 1933,
  "thin": false,
  "excerpt": "My project idea is a small device that helps beginner fish owners take care of their fish by",
  "parts": [
@@ -83,19 +79,21 @@
     },
     {
      "t": "li",
-     "html": "Aquarium Enthusiasts:Many aquarium owners struggle to maintain optimal water conditions manually. so my device automates this process, making it easier for both hobbyists and professionals."
+     "html": "Aquarium Enthusiasts:"
     },
     {
      "t": "li",
-     "html": "Many aquarium owners struggle to maintain optimal water conditions manually. so my device automates this process, making it easier for both hobbyists and professionals."
+     "html": "Many aquarium owners struggle to maintain optimal water conditions manually. so my device automates this process, making it easier for both hobbyists and professionals.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Environmental Monitoring Systems:Similar systems are used in large-scale environmental monitoring (e.g., lakes, rivers, and oceans) to track water quality. My project brings this technology to a smaller, more accessible scale."
+     "html": "Environmental Monitoring Systems:"
     },
     {
      "t": "li",
-     "html": "Similar systems are used in large-scale environmental monitoring (e.g., lakes, rivers, and oceans) to track water quality. My project brings this technology to a smaller, more accessible scale."
+     "html": "Similar systems are used in large-scale environmental monitoring (e.g., lakes, rivers, and oceans) to track water quality. My project brings this technology to a smaller, more accessible scale.",
+     "lvl": 1
     }
    ]
   },
@@ -105,12 +103,6 @@
     {
      "t": "h",
      "text": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-khodir-fish-care-device/01.webp",
-     "w": 600,
-     "h": 559
     },
     {
      "t": "p",
@@ -131,34 +123,6 @@
     {
      "t": "p",
      "html": "After making sure that all the sketches were fully defined, I started extruding them 3mm to match the thickness of the wood sheets."
-    },
-    {
-     "t": "p",
-     "html": "Base"
-    },
-    {
-     "t": "p",
-     "html": "Lid"
-    },
-    {
-     "t": "p",
-     "html": "Back"
-    },
-    {
-     "t": "p",
-     "html": "Front"
-    },
-    {
-     "t": "p",
-     "html": "Side a"
-    },
-    {
-     "t": "p",
-     "html": "Side b"
-    },
-    {
-     "t": "p",
-     "html": "For 3d Part"
     },
     {
      "t": "p",
@@ -197,16 +161,12 @@
      "html": "After I extruded the sketches, I had the elements of the project, so i grounded the bottom so it would be easy to connect the rest of the elements and electronics to it, then I started connecting the elements and electronics to it so that the shape of the project gradually began to appear."
     },
     {
-     "t": "p",
-     "html": "For laser cuter"
-    },
-    {
      "t": "h",
      "text": "I used Plywood sheet for laser machine."
     },
     {
-     "t": "h",
-     "text": "I used a laser cutting machine to cut the wood sheet and output the file that I modified using LaserCAD."
+     "t": "p",
+     "html": "I used a laser cutting machine to cut the wood sheet and output the file that I modified using LaserCAD."
     },
     {
      "t": "h",
@@ -219,6 +179,12 @@
     {
      "t": "p",
      "html": "I marked the pieces in black, set the power to 65 and the speed to 10, and gave the engraving the color blue, set the power to 50 and the speed to 250"
+    },
+    {
+     "t": "img",
+     "src": "/journals/yousef-khodir-fish-care-device/01.webp",
+     "w": 800,
+     "h": 450
     },
     {
      "t": "p",
@@ -235,10 +201,6 @@
     {
      "t": "p",
      "html": "I used PLA filament for 3D printer."
-    },
-    {
-     "t": "p",
-     "html": "I entered the piece"
     },
     {
      "t": "p",
@@ -311,15 +273,7 @@
     },
     {
      "t": "p",
-     "html": "Jumper Wires."
-    },
-    {
-     "t": "p",
      "html": "LCD to display sensor measurements"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Uno device controller"
     },
     {
      "t": "p",
@@ -336,10 +290,6 @@
     {
      "t": "p",
      "html": "I used fritzing to explain the circuit"
-    },
-    {
-     "t": "p",
-     "html": "Full Circuit"
     },
     {
      "t": "p",
@@ -456,6 +406,12 @@
      "html": "Then I put the side in place and connected the negative and positive terminals to the board in the vertical lines."
     },
     {
+     "t": "img",
+     "src": "/journals/yousef-khodir-fish-care-device/04.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
      "t": "p",
      "html": "Then I moved on to connect the sensor."
     },
@@ -468,18 +424,18 @@
      "html": "And I connected the last wire to the Arduino pin"
     },
     {
+     "t": "img",
+     "src": "/journals/yousef-khodir-fish-care-device/05.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
      "t": "p",
      "html": "Then I connected the Arduino's Vin to the positive pin on the board."
     },
     {
      "t": "p",
      "html": "Then I started connecting the temperature sensor. I connected a 10K resistor from the positive terminal to one of the cross-pins on the board."
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-khodir-fish-care-device/04.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "p",
@@ -520,12 +476,6 @@
     {
      "t": "p",
      "html": "Last test before assembling all parts"
-    },
-    {
-     "t": "img",
-     "src": "/journals/yousef-khodir-fish-care-device/05.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "p",
@@ -570,14 +520,8 @@
    "key": "challenges",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/yousef-khodir-fish-care-device/06.webp",
-     "w": 239,
-     "h": 239
-    },
-    {
      "t": "p",
-     "html": "The first problem I faced was drawing the hanger. I didn’t know where to start, so I got help from my Instructor ,<a href=\"https://sites.google.com/san3atech.com/ahmed-khaled/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Khaled</a>. He suggested that instead of trying to draw it in a new sketch like I was doing, I should draw it directly on the back. He helped me start drawing it, and I completed the rest."
+     "html": "The first problem I faced was drawing the hanger. I didn’t know where to start, so I got help from my Instructor , <a href=\"https://sites.google.com/san3atech.com/ahmed-khaled/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ahmed Khaled</a>. He suggested that instead of trying to draw it in a new sketch like I was doing, I should draw it directly on the back. He helped me start drawing it, and I completed the rest."
     },
     {
      "t": "p",
@@ -623,30 +567,31 @@
     {
      "t": "p",
      "html": "If I had more time I would have added a water boiler to heat the tank water based on the sensor readings."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1bAsnzRtrqyWSljk73dmeDQWmcDl2hD6f/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code [ino]</a>"
     },
     {
      "t": "p",
-     "html": "Arduino Code [ino]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/182v9osUHUceRWow7LBHlTyffJZxG94dd?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All Files [dxf]</a>"
     },
     {
      "t": "p",
-     "html": "All Files [dxf]"
+     "html": "<a href=\"https://drive.google.com/file/d/1UAS9q3FCjey3L2B926_wWKO09AAeZ-mR/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hanger [stl]</a>"
     },
     {
      "t": "p",
-     "html": "Hanger [stl]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1yl7DfZSEb66IJbc8ZGgeJf3Ia8bBMSDq?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fritzing Component [fzp]</a>"
     },
     {
      "t": "p",
-     "html": "Fritzing Component [fzp]"
-    },
-    {
-     "t": "p",
-     "html": "All Component [f3d]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1JShI8-wl3scQhNC7wYYFaAIDJUaAHSBG?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All Component [f3d]</a>"
     }
    ]
   }

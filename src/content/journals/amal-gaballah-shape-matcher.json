@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-amalgaballah",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-amalgaballah/week-1-journal"
   },
@@ -54,8 +50,8 @@
  ],
  "cover": {
   "src": "/journals/amal-gaballah-shape-matcher/cover.jpg",
-  "w": 940,
-  "h": 528
+  "w": 276,
+  "h": 172
  },
  "videos": [
   {
@@ -65,7 +61,7 @@
    "yt": "I2RwVyWc4eA"
   }
  ],
- "words": 2134,
+ "words": 1911,
  "thin": false,
  "excerpt": "In early childhood, it's important to learn child basic geometric shapes and do many activities to enforce this knowledge. Matching activity is a major activity used for this purpose. My project will…",
  "parts": [
@@ -136,26 +132,12 @@
     {
      "t": "img",
      "src": "/journals/amal-gaballah-shape-matcher/01.webp",
-     "w": 800,
-     "h": 520
-    },
-    {
-     "t": "p",
-     "html": "LaserCad V7.90.5"
+     "w": 276,
+     "h": 172
     },
     {
      "t": "p",
      "html": "El-Malky Laser cutter"
-    },
-    {
-     "t": "img",
-     "src": "/journals/amal-gaballah-shape-matcher/02.webp",
-     "w": 268,
-     "h": 168
-    },
-    {
-     "t": "p",
-     "html": "3mm Plywood sheets"
     },
     {
      "t": "video",
@@ -180,31 +162,37 @@
     },
     {
      "t": "li",
-     "html": "Components of circuit: An Arduino uno board with its cable: the brain of the circuit. 4 Pushbuttons: Input componentsLCD I2C screen: It's considered as both input and output component. It shows shapes during the game (Input) and show \" correct\" massage for right answer and \"Try again\" massage for wrong answer (output). Two led lamps with 2 Resistors (220-ohm): They are output components. Green lamp turns on with right answer and red lamp turns on with wrong answer. Each lamp is connected to 220-ohm resistor on series to protect it from burning. Breadboard &amp; Jumper wires (male-male and male- female).5V adaptor: components of circuit can be powered by 5V adaptor."
+     "html": "Components of circuit:"
     },
     {
      "t": "li",
-     "html": "An Arduino uno board with its cable: the brain of the circuit."
+     "html": "An Arduino uno board with its cable: the brain of the circuit.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "4 Pushbuttons: Input components"
+     "html": "4 Pushbuttons: Input components",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD I2C screen: It's considered as both input and output component. It shows shapes during the game (Input) and show \" correct\" massage for right answer and \"Try again\" massage for wrong answer (output)."
+     "html": "LCD I2C screen: It's considered as both input and output component. It shows shapes during the game (Input) and show \" correct\" massage for right answer and \"Try again\" massage for wrong answer (output).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Two led lamps with 2 Resistors (220-ohm): They are output components. Green lamp turns on with right answer and red lamp turns on with wrong answer. Each lamp is connected to 220-ohm resistor on series to protect it from burning."
+     "html": "Two led lamps with 2 Resistors (220-ohm): They are output components. Green lamp turns on with right answer and red lamp turns on with wrong answer. Each lamp is connected to 220-ohm resistor on series to protect it from burning.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Breadboard &amp; Jumper wires (male-male and male- female)."
+     "html": "Breadboard &amp; Jumper wires (male-male and male- female).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "5V adaptor: components of circuit can be powered by 5V adaptor."
+     "html": "5V adaptor: components of circuit can be powered by 5V adaptor.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -231,26 +219,12 @@
      "html": "I connected pushbuttons, lcd screen and lamps on parallel as demonstrated in Tinkercad design."
     },
     {
-     "t": "img",
-     "src": "/journals/amal-gaballah-shape-matcher/03.webp",
-     "w": 800,
-     "h": 518
-    },
-    {
-     "t": "p",
-     "html": "Complete circuit"
-    },
-    {
      "t": "p",
      "html": "Actually, I used the components of my project several times during the diploma, and I am familiar with them. The LCD screen can be empowered by 5 volt. I added 220-ohm resistors to each led lamp to avoid burning with this voltage."
     },
     {
      "t": "p",
      "html": "During the design of the project, I used the cable of Arduino as a power source (5 volt. After finishing the project, I used the 5v adaptor."
-    },
-    {
-     "t": "p",
-     "html": "5v adaptor"
     }
    ]
   },
@@ -471,15 +445,13 @@
     },
     {
      "t": "li",
-     "html": "We made IF condition that if (correctButton == selectedShape) the green lamp will turn on for 1 second, \"Correct\" massage will appear on the screen and the score will increase by 1 then another shape will appear on the screen, otherwise the red lamp will turn on for 1 second, \"Try again\" massage will appear on the screen and the same shape will appear again.We made another IF condition within the case of correct answer that if the score=4, another 4 shapes will appear on the screen randomly and if the score=8, the first 4 shapes will appear again randomly."
+     "html": "We made IF condition that if (correctButton == selectedShape) the green lamp will turn on for 1 second, \"Correct\" massage will appear on the screen and the score will increase by 1 then another shape will appear on the screen, otherwise the red lamp will turn on for 1 second, \"Try again\" massage will appear on the screen and the same shape will appear again.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "We made IF condition that if (correctButton == selectedShape) the green lamp will turn on for 1 second, \"Correct\" massage will appear on the screen and the score will increase by 1 then another shape will appear on the screen, otherwise the red lamp will turn on for 1 second, \"Try again\" massage will appear on the screen and the same shape will appear again."
-    },
-    {
-     "t": "li",
-     "html": "We made another IF condition within the case of correct answer that if the score=4, another 4 shapes will appear on the screen randomly and if the score=8, the first 4 shapes will appear again randomly."
+     "html": "We made another IF condition within the case of correct answer that if the score=4, another 4 shapes will appear on the screen randomly and if the score=8, the first 4 shapes will appear again randomly.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -740,46 +712,47 @@
     {
      "t": "p",
      "html": "This will be a higher level of identification to the kid. He will identify that the door is a rectangle, a piece of pizza is a triangle, a cake is a circle and so on. I think this will be more interesting to the kid than basic shapes. But of course, this will need another type of screens."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1K3H2Q2lV3JmBILFv7dfK77TOLIfhnTHU/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">ino file</a>"
     },
     {
      "t": "p",
-     "html": "ino file"
+     "html": "<a href=\"https://drive.google.com/file/d/1p73-JeKhp0XoCgOFKMl2_2fwa6frLOGX/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360"
+     "html": "<a href=\"https://drive.google.com/file/d/1nOuRDHPvHYrE4v5JOZOWILih2X2HCY3P/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">lasercad.plt</a>"
     },
     {
      "t": "p",
-     "html": "lasercad.plt"
+     "html": "<a href=\"https://drive.google.com/file/d/1P3yBPagAurZ4Xyy84FQgmrJYuYpLS8O1/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">upper face.dxf</a>"
     },
     {
      "t": "p",
-     "html": "upper face.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1QLP2vjqIsJJrvwC_CkUoNEIc4s7B5Tsz/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">base.dxf</a>"
     },
     {
      "t": "p",
-     "html": "base.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1kPxVnoer3Ljc3RmIIk0yQYAXe-ROnv_C/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">front side.dxf</a>"
     },
     {
      "t": "p",
-     "html": "front side.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1hjK0weAZHMmlcDAyV9UDmlF2FTJKRYrB/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">back side.dxf</a>"
     },
     {
      "t": "p",
-     "html": "back side.dxf"
+     "html": "<a href=\"https://drive.google.com/file/d/1B5Fp43cKg45NRJtV5rM4iia_Z9rz4wpq/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">left side</a>"
     },
     {
      "t": "p",
-     "html": "left side"
-    },
-    {
-     "t": "p",
-     "html": "Right side"
+     "html": "<a href=\"https://drive.google.com/file/d/1JjCaG4mzZBY93Ff1jY2Ww0FmBVu787U4/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Right side</a>"
     }
    ]
   }

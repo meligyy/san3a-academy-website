@@ -81,17 +81,13 @@
    "yt": "x0KcdNU7xk4"
   }
  ],
- "words": 2267,
+ "words": 2224,
  "thin": false,
  "excerpt": "The purpose of the project is to make the child grow in an Islamic educational environment and to use technology in the service of the Islamic religion",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "p",
-     "html": "Title of Media"
-    },
     {
      "t": "p",
      "html": "Muslim child watch"
@@ -122,22 +118,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/01.webp",
-     "w": 800,
-     "h": 430
-    },
-    {
-     "t": "p",
-     "html": "Software Design"
-    },
-    {
      "t": "p",
      "html": "I used the Fusion 360 program because it was one of the design requirements, and if it was not like that, I would have used it also because in practice, I think that it is the best program in the field of designing products because it works easily and with an interface that is closer to simplicity in its use"
-    },
-    {
-     "t": "p",
-     "html": "Laser work"
     },
     {
      "t": "p",
@@ -149,19 +131,11 @@
     },
     {
      "t": "p",
-     "html": "laserCuter machine"
-    },
-    {
-     "t": "p",
      "html": "machine"
     },
     {
      "t": "p",
      "html": "I used an engraving machine to cut out a design that we carefully selected to suit our needs"
-    },
-    {
-     "t": "p",
-     "html": "Wood 3mm"
     },
     {
      "t": "p",
@@ -173,10 +147,6 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura"
-    },
-    {
-     "t": "p",
      "html": "Software Design"
     },
     {
@@ -185,19 +155,11 @@
     },
     {
      "t": "p",
-     "html": "Pursa 3D print"
-    },
-    {
-     "t": "p",
      "html": "machine"
     },
     {
      "t": "p",
      "html": "We have chosen a 3D printing machine in order to print the design that we made Slice Les on the design program"
-    },
-    {
-     "t": "p",
-     "html": "PLA plastic black."
     },
     {
      "t": "p",
@@ -320,12 +282,6 @@
      "html": "Make the speed: 60 mm / s"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/02.webp",
-     "w": 670,
-     "h": 132
-    },
-    {
      "t": "p",
      "html": "In the end, you must save the file on disk to transfer it to a 3D machine to print it, make sure of the gcode format, and name the file in the correct way so that it can be recognized"
     },
@@ -347,12 +303,6 @@
      "html": "We designed the circuit on Tinkercad"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/03.webp",
-     "w": 800,
-     "h": 210
-    },
-    {
      "t": "p",
      "html": "electronic component:"
     },
@@ -366,54 +316,6 @@
     },
     {
      "t": "p",
-     "html": "breadboard"
-    },
-    {
-     "t": "p",
-     "html": "wire male"
-    },
-    {
-     "t": "p",
-     "html": "push bottom"
-    },
-    {
-     "t": "p",
-     "html": "LCD I2C"
-    },
-    {
-     "t": "p",
-     "html": "Arduino"
-    },
-    {
-     "t": "p",
-     "html": "resistor"
-    },
-    {
-     "t": "p",
-     "html": "adapter power"
-    },
-    {
-     "t": "p",
-     "html": "speaker"
-    },
-    {
-     "t": "p",
-     "html": "on/of switch"
-    },
-    {
-     "t": "p",
-     "html": "RTC module"
-    },
-    {
-     "t": "p",
-     "html": "wire male or female"
-    },
-    {
-     "t": "p",
-     "html": "LED"
-    },
-    {
-     "t": "p",
      "html": "As we can see in the picture, we must connect the model as we see in its data sheet"
     },
     {
@@ -423,6 +325,12 @@
     {
      "t": "p",
      "html": "We have started connecting and testing the project on the Simulation website so that we know if there are some errors that may occur, so we connected the ring as we see in the picture with the following components"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-telb-muslim-child-watch/01.webp",
+     "w": 800,
+     "h": 428
     },
     {
      "t": "p",
@@ -527,12 +435,18 @@
      "html": "After that, we went to the front part, where we installed the buttons, as we see in this front part"
     },
     {
+     "t": "img",
+     "src": "/journals/mohamed-telb-muslim-child-watch/02.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
      "t": "p",
      "html": "After that, we installed the LCD screen, as you can see, after installing the buttons, so that the shape is complete and that all parts have been installed in the correct place in the device"
     },
     {
      "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/04.webp",
+     "src": "/journals/mohamed-telb-muslim-child-watch/03.webp",
      "w": 800,
      "h": 600
     },
@@ -543,12 +457,6 @@
     {
      "t": "p",
      "html": "After that, we started locking the front part of the device with screws, as we can see, and we did not encounter any problems when closing one of the faces, because the screw will remain in the Captive Nut that we previously designed."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/05.webp",
-     "w": 800,
-     "h": 600
     },
     {
      "t": "video",
@@ -577,12 +485,6 @@
      "html": "The problem was that there were many differences that had changed in the mp3 module library called DFrobotdfplayermini library. When an update was made to it, they changed many functions and labels, and therefore I found it difficult and I did not know this reason at all except when more research, investigation, and review of the data sheet and documentation of the library The problem was solved when I knew the problem, because I logged in and found out the new names, and they were used"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-telb-muslim-child-watch/06.webp",
-     "w": 259,
-     "h": 168
-    },
-    {
      "t": "p",
      "html": "The second problem is how to write in Arabic, and we have solved this problem as we mentioned in its part in writing the code"
     }
@@ -597,39 +499,36 @@
     },
     {
      "t": "p",
-     "html": "RTC module"
-    },
-    {
-     "t": "p",
      "html": "And also put the morning and evening remembrances with the RTC moudle so that it works as soon as its time is due with the call to prayer when the time comes for the call to prayer and also that I can write everything that is said in the chants, the Qur’an, etc."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1zcIntS-hoyTuz4tXmrNM9jAfd-KDiK8G/view?usp=share_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">datasheet for mini mp3</a>"
     },
     {
      "t": "p",
-     "html": "datasheet for mini mp3"
+     "html": "<a href=\"https://drive.google.com/file/d/1nUx1eNen6mQVxcbBiWSEwOm7jCXrMqFT/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Ultimaker project</a>"
     },
     {
      "t": "p",
-     "html": "Ultimaker project"
+     "html": "<a href=\"https://drive.google.com/file/d/1e56QAj6ry0cxEGLzga879ulfTrkHbQOH/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion 360 project</a>"
     },
     {
      "t": "p",
-     "html": "Fusion 360 project"
+     "html": "<a href=\"https://maxpromer.github.io/LCD-Character-Creator/\" rel=\"nofollow ugc noopener\" target=\"_blank\">LCD-Character-to create Arabic language or any symbol</a>"
     },
     {
      "t": "p",
-     "html": "LCD-Character-to create Arabic language or any symbol"
+     "html": "<a href=\"https://drive.google.com/file/d/18R-JavfmgebSwAxcg7tU0dRiHA0ms8m6/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino code</a>"
     },
     {
      "t": "p",
-     "html": "Arduino code"
-    },
-    {
-     "t": "p",
-     "html": "DXF"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1LuEHYXF8lN5ry6a8oK54ArG7QAl2_Tke?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF</a>"
     }
    ]
   }

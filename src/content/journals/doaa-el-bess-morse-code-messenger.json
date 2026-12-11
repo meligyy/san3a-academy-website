@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md22s-doaael-bess",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/home"
-  },
-  {
    "title": "Week #1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md22s-doaael-bess/week-1-journal"
   },
@@ -58,7 +54,7 @@
   "h": 799
  },
  "videos": [],
- "words": 2095,
+ "words": 2044,
  "thin": false,
  "excerpt": "Last series I watched was stranger things where they used Morse Code sometimes to send messages securely. I was interested in learning it so I started searching for sources to learn it. The most…",
  "parts": [
@@ -81,12 +77,6 @@
     {
      "t": "p",
      "html": "All designs were made using Fusion 360. All parts included were downloaded from <a href=\"https://grabcad.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">grab cad</a>."
-    },
-    {
-     "t": "img",
-     "src": "/journals/doaa-el-bess-morse-code-messenger/01.webp",
-     "w": 800,
-     "h": 559
     },
     {
      "t": "li",
@@ -181,10 +171,6 @@
      "html": "8. More details for user interface to make the project user friendly."
     },
     {
-     "t": "p",
-     "html": "9. After final touches."
-    },
-    {
      "t": "h",
      "text": "Power bank holder design process"
     },
@@ -241,6 +227,12 @@
      "html": "I had a problem during fabrication \" wrapping \" that the part went of bed at some points. I had a discussion with the fab lab specialist Roaa and we finally decided to leave it to finish printing and see. After some layers it started to print well again and the deformation didn't affect the functionality of the part, luckily."
     },
     {
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/01.webp",
+     "w": 800,
+     "h": 1067
+    },
+    {
      "t": "h",
      "text": "Top 3D printed part"
     },
@@ -268,62 +260,12 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/doaa-el-bess-morse-code-messenger/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
      "t": "p",
      "html": "Arduino Nano (BRAIN ) + USB cable"
     },
     {
-     "t": "p",
-     "html": "3 Push buttons"
-    },
-    {
-     "t": "p",
-     "html": "RGB LED"
-    },
-    {
-     "t": "p",
-     "html": "LCD I2C"
-    },
-    {
-     "t": "p",
-     "html": "Male - Male Jumper Wires"
-    },
-    {
-     "t": "p",
-     "html": "Male - Female Jumper Wires"
-    },
-    {
-     "t": "p",
-     "html": "Green LED"
-    },
-    {
-     "t": "p",
-     "html": "LED Holder 3mm"
-    },
-    {
-     "t": "p",
-     "html": "Half Breadboard"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF Switch"
-    },
-    {
-     "t": "p",
-     "html": "male to terminal wires"
-    },
-    {
      "t": "h",
-     "text": "Female DC Power (2.1mm)Plastic Connector for Box"
-    },
-    {
-     "t": "p",
-     "html": "Wiring diagram"
+     "text": "Female DC Power (2.1mm) Plastic Connector for Box"
     },
     {
      "t": "p",
@@ -473,18 +415,6 @@
     {
      "t": "p",
      "html": "void action1 () --&gt; learn letters"
-    },
-    {
-     "t": "p",
-     "html": "void action2 () --&gt; practice letters"
-    },
-    {
-     "t": "p",
-     "html": "void action3 () --&gt; practice words"
-    },
-    {
-     "t": "p",
-     "html": "void action4 () --&gt; write sentences"
     }
    ]
   },
@@ -500,26 +430,28 @@
      "html": "perfect fit for power bank"
     },
     {
-     "t": "p",
-     "html": "running the cable of power bank into enclosure"
+     "t": "img",
+     "src": "/journals/doaa-el-bess-morse-code-messenger/03.webp",
+     "w": 780,
+     "h": 780
     },
     {
      "t": "p",
-     "html": "first wiring integration test"
+     "html": "running the cable of power bank into enclosure"
     },
     {
      "t": "p",
      "html": "using heat shrink to connect and protect exposed wires"
     },
     {
-     "t": "p",
-     "html": "connecting resistor to led"
-    },
-    {
      "t": "img",
      "src": "/journals/doaa-el-bess-morse-code-messenger/04.webp",
-     "w": 800,
-     "h": 800
+     "w": 780,
+     "h": 780
+    },
+    {
+     "t": "p",
+     "html": "connecting resistor to led"
     },
     {
      "t": "p",
@@ -550,12 +482,6 @@
      "html": "How we close our enclosure !? put your nut --&gt;"
     },
     {
-     "t": "img",
-     "src": "/journals/doaa-el-bess-morse-code-messenger/05.webp",
-     "w": 800,
-     "h": 767
-    },
-    {
      "t": "p",
      "html": "Close the top part, and screw your screw :'D It's that simple ^_^"
     }
@@ -566,7 +492,7 @@
    "blocks": [
     {
      "t": "p",
-     "html": "See this!? integrating it wasn't that simple. Because of the printing problem the slider shrank and couldn't fit the holder =(\nbut luckily I have best peers and instructors ever, almost every one was helping me to make it wider using file sets, heater gun, and soldering station till it finally fit in. Special thanks to my lovely instructor, <a href=\"https://sites.google.com/san3atech.cohttps://sites.google.com/san3atech.com/esraa-rageh/profilem/esraa-rageh/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Esraa</a>, and my peers, <a href=\"https://sites.google.com/san3atech.com/md22s-ahmedfikry\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fikry</a> , <a href=\"https://sites.google.com/san3atech.com/md22s-rawanalleithy\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rawan</a> , and <a href=\"https://sites.google.com/san3atech.com/md22s-yasenelfeky/home\" rel=\"nofollow ugc noopener\" target=\"_blank\">Yasen</a> ^_^ couldn't have done it without their support and help &lt;3."
+     "html": "See this!? integrating it wasn't that simple. Because of the printing problem the slider shrank and couldn't fit the holder =(\nbut luckily I have best peers and instructors ever, almost every one was helping me to make it wider using file sets, heater gun, and soldering station till it finally fit in. Special thanks to my lovely instructor, Esraa, and my peers, <a href=\"https://sites.google.com/san3atech.com/md22s-ahmedfikry\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fikry</a> , <a href=\"https://sites.google.com/san3atech.com/md22s-rawanalleithy\" rel=\"nofollow ugc noopener\" target=\"_blank\">Rawan</a> , and <a href=\"https://sites.google.com/san3atech.com/md22s-yasenelfeky/home\" rel=\"nofollow ugc noopener\" target=\"_blank\">Yasen</a> ^_^ couldn't have done it without their support and help &lt;3."
     }
    ]
   },
@@ -621,38 +547,39 @@
     {
      "t": "li",
      "html": "I would solve the depouncing problem in hardware"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1v64YBC6xkhAcW0f2Gq6J613OpxpjfElr/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom part. f3d</a>"
     },
     {
      "t": "p",
-     "html": "Bottom part. f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1RUf9569cGq56R_EQySeSY7tqVfJjAQte/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom part.stl</a>"
     },
     {
      "t": "p",
-     "html": "Bottom part.stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1Nd4DS5DKD-AAMAgjHawgzui5ukuqbR9k/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top part.f3d</a>"
     },
     {
      "t": "p",
-     "html": "Top part.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1jNBbXhxg9VzJLdQqORTTiVUpcotXB4Zk/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top part.stl</a>"
     },
     {
      "t": "p",
-     "html": "Top part.stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1IlnPow6cqpVdql6xg7zJ64EuG7N70PlG/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Morse code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Morse code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1DQ6Fki1cuTaeWeAzb8TQ09g_4PPAE530/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Power bank holder.f3d</a>"
     },
     {
      "t": "p",
-     "html": "Power bank holder.f3d"
-    },
-    {
-     "t": "p",
-     "html": "power bank holder.stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1upLi0UrLpGcA1L4t-7YwGUKoy_rKTKlq/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">power bank holder.stl</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-hodamohammed",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-hodamohammed/week-1-journal"
   },
@@ -83,7 +79,7 @@
    "yt": "Dh61KA9PKAE"
   }
  ],
- "words": 1464,
+ "words": 1459,
  "thin": false,
  "excerpt": "My project is inspired by the idea of integrating both types of greenhouses (shade and full sunlight) into one greenhouse (Greeny Glow) that should:",
  "parts": [
@@ -122,12 +118,6 @@
     {
      "t": "p",
      "html": "Done through Fusion 360."
-    },
-    {
-     "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/01.webp",
-     "w": 204,
-     "h": 166
     },
     {
      "t": "li",
@@ -187,11 +177,7 @@
     },
     {
      "t": "p",
-     "html": "Mounting on Fusion"
-    },
-    {
-     "t": "p",
-     "html": "The components are downloaded through <a href=\"http://abcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCad</a>to be mounted into the component."
+     "html": "The components are downloaded through <a href=\"http://abcad.com/library\" rel=\"nofollow ugc noopener\" target=\"_blank\">GrabCad</a> to be mounted into the component."
     },
     {
      "t": "p",
@@ -203,11 +189,7 @@
     },
     {
      "t": "p",
-     "html": "(DHT sensor mounting)"
-    },
-    {
-     "t": "p",
-     "html": "Final project design.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1duAOoCOr3BbStCrfjhvzyHwdOrEkoKuP/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final project design.f3d</a>"
     },
     {
      "t": "p",
@@ -242,12 +224,6 @@
      "html": "The hexagonal part holds the spaces for the DC fan, IR sensor, DHT sensor, Arduino screws and nuts."
     },
     {
-     "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/02.webp",
-     "w": 573,
-     "h": 348
-    },
-    {
      "t": "p",
      "html": "The chamber side at the top holds the hole for the light sensor (LDR)."
     },
@@ -273,7 +249,7 @@
     },
     {
      "t": "p",
-     "html": "DXF and ai fabrication files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/10WetdKDL4aPm-FPOwF4NPFK7t57os-Ps?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF and ai fabrication files</a>"
     }
    ]
   },
@@ -289,14 +265,8 @@
      "html": "I decided to use Fritzing as it supports adding more advanced components that are not used through Tinkercad."
     },
     {
-     "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/03.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
      "t": "p",
-     "html": "FinalProjectWiringFritzing.fzz"
+     "html": "<a href=\"https://drive.google.com/file/d/1sXRq_tdDL_Tj5nXgiKqVMFuQO5znvt2D/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">FinalProjectWiringFritzing.fzz</a>"
     },
     {
      "t": "li",
@@ -405,13 +375,19 @@
     },
     {
      "t": "p",
-     "html": "Final project minimum features code.ino"
+     "html": "<a href=\"https://drive.google.com/file/d/1huuABC1dcp2dn-otx_Qzie91TPdHyHH2/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final project minimum features code.ino</a>"
     }
    ]
   },
   {
    "key": "integration",
    "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/01.webp",
+     "w": 800,
+     "h": 1096
+    },
     {
      "t": "video",
      "yt": "ILyle7DdBqc"
@@ -429,24 +405,18 @@
      "yt": "ElfJuzcJhlE"
     },
     {
+     "t": "img",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/02.webp",
+     "w": 800,
+     "h": 604
+    },
+    {
      "t": "p",
      "html": "The breadboard is stuck using its adhesive base."
     },
     {
-     "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/04.webp",
-     "w": 800,
-     "h": 1046
-    },
-    {
      "t": "p",
      "html": "The fan, the DHT sensor, and the IR sensor are on the bottom side of the large compartment of the electronic components (to sense the humidity, temperature and motion inside the greenhouse)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/05.webp",
-     "w": 800,
-     "h": 1283
     },
     {
      "t": "video",
@@ -467,7 +437,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/06.webp",
+     "src": "/journals/hoda-mohammed-greeny-glow-greenhouse/03.webp",
      "w": 611,
      "h": 1258
     }
@@ -479,26 +449,27 @@
     {
      "t": "p",
      "html": "I would've added a water source and a soil moisture sensor that controls the needed water by the plant inside and waters it automatically."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/10WetdKDL4aPm-FPOwF4NPFK7t57os-Ps?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF and ai fabrication files</a>"
     },
     {
      "t": "p",
-     "html": "DXF and ai fabrication files"
+     "html": "<a href=\"https://drive.google.com/file/d/1duAOoCOr3BbStCrfjhvzyHwdOrEkoKuP/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final project design.f3d</a>"
     },
     {
      "t": "p",
-     "html": "Final project design.f3d"
+     "html": "<a href=\"https://drive.google.com/file/d/1huuABC1dcp2dn-otx_Qzie91TPdHyHH2/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final project minimum features code.ino</a>"
     },
     {
      "t": "p",
-     "html": "Final project minimum features code.ino"
-    },
-    {
-     "t": "p",
-     "html": "FinalProjectWiringFritzing.fzz"
+     "html": "<a href=\"https://drive.google.com/file/d/1sXRq_tdDL_Tj5nXgiKqVMFuQO5znvt2D/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">FinalProjectWiringFritzing.fzz</a>"
     }
    ]
   }

@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23w-fatmaelweshahy",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23w-fatmaelweshahy/home"
-  },
-  {
    "title": "week 1",
    "url": "https://sites.google.com/san3atech.com/md23w-fatmaelweshahy/week-1"
   },
@@ -65,7 +61,7 @@
    "yt": "GlPLhCsqRSE"
   }
  ],
- "words": 1378,
+ "words": 1307,
  "thin": false,
  "excerpt": "I'm a curious person who needs to know how things work, as I work as an environmental specialist I deal with environmental measuring systems so I wondered how the VOCs system works inside....",
  "parts": [
@@ -104,20 +100,6 @@
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/01.webp",
-     "w": 225,
-     "h": 180
-    },
-    {
-     "t": "p",
-     "html": "Fusion 360 (Design)"
-    },
-    {
-     "t": "p",
-     "html": "GRABCAD"
     },
     {
      "t": "p",
@@ -176,16 +158,12 @@
      "html": "In the end, to cut the final design we save it as DXF, from CREATE we choose to save DXF for laser cutting then, we choose each component and save it."
     },
     {
-     "t": "h",
-     "text": "I know I'm not perfect in Documentation So IF you feel Lost get in touch with me"
+     "t": "p",
+     "html": "I know I'm not perfect in Documentation So IF you feel Lost get in touch with me"
     },
     {
      "t": "h",
      "text": "Software"
-    },
-    {
-     "t": "p",
-     "html": "LaserWorkV6"
     },
     {
      "t": "p",
@@ -194,10 +172,6 @@
     {
      "t": "h",
      "text": "Machine"
-    },
-    {
-     "t": "p",
-     "html": "Morn LaserCutter (Laser Cut)"
     },
     {
      "t": "h",
@@ -225,7 +199,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/02.webp",
+     "src": "/journals/fatma-elweshahy-environmental-monitor/01.webp",
      "w": 738,
      "h": 1269
     }
@@ -239,22 +213,8 @@
      "html": "INPUTs"
     },
     {
-     "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/03.webp",
-     "w": 225,
-     "h": 225
-    },
-    {
-     "t": "p",
-     "html": "VOCs Sensor QM135"
-    },
-    {
      "t": "p",
      "html": "Detect the level Of VOCs"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF Switch"
     },
     {
      "t": "p",
@@ -266,23 +226,11 @@
     },
     {
      "t": "p",
-     "html": "RGB LED"
-    },
-    {
-     "t": "p",
      "html": "Give (Blue &amp; Green &amp; Red) light"
     },
     {
      "t": "p",
-     "html": "Resistor 330/220 Ohm"
-    },
-    {
-     "t": "p",
      "html": "Protect the RGB from High Voltage"
-    },
-    {
-     "t": "p",
-     "html": "Buzzer"
     },
     {
      "t": "p",
@@ -294,15 +242,7 @@
     },
     {
      "t": "p",
-     "html": "USB Cable"
-    },
-    {
-     "t": "p",
      "html": "To connect Arduino with Laptop"
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
     },
     {
      "t": "p",
@@ -310,15 +250,7 @@
     },
     {
      "t": "p",
-     "html": "DC Adaptor 5 Volt"
-    },
-    {
-     "t": "p",
      "html": "Source of Electricity"
-    },
-    {
-     "t": "p",
-     "html": "Wires"
     },
     {
      "t": "p",
@@ -326,39 +258,37 @@
     },
     {
      "t": "p",
-     "html": "BreadBoard"
-    },
-    {
-     "t": "p",
      "html": "To connect the circuit to Arduino"
     },
     {
      "t": "li",
-     "html": "Action: sound, flashlightGreen light (normal VOCs level)Red light (high level of VOCs) and BUZZ Sound Blue light (moderate VOCs level)Sensing: VOC (Volatile Organic conc) Sensor User Input: air"
+     "html": "Action: sound, flashlight",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Action: sound, flashlight"
+     "html": "Green light (normal VOCs level)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Green light (normal VOCs level)"
+     "html": "Red light (high level of VOCs) and BUZZ Sound",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Red light (high level of VOCs) and BUZZ Sound"
+     "html": "Blue light (moderate VOCs level)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Blue light (moderate VOCs level)"
+     "html": "Sensing: VOC (Volatile Organic conc) Sensor",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Sensing: VOC (Volatile Organic conc) Sensor"
-    },
-    {
-     "t": "li",
-     "html": "User Input: air"
+     "html": "User Input: air",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -366,15 +296,7 @@
     },
     {
      "t": "p",
-     "html": "Circuit on TINKERCAD"
-    },
-    {
-     "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE"
     },
     {
      "t": "p",
@@ -648,19 +570,19 @@
     },
     {
      "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/04.webp",
+     "src": "/journals/fatma-elweshahy-environmental-monitor/02.webp",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "t": "img",
+     "src": "/journals/fatma-elweshahy-environmental-monitor/03.webp",
      "w": 800,
      "h": 800
     },
     {
      "t": "h",
      "text": "Closing the wooden Box with nail & nuts and letting my nephews color it"
-    },
-    {
-     "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/05.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "p",
@@ -963,20 +885,6 @@
     {
      "t": "p",
      "html": "I Got another challenge connecting RGB with resistors and Jumpers but jumpers keep Disconnecting Easily, so I decided to solder the resistors with RGB to make them all one part"
-    },
-    {
-     "t": "img",
-     "src": "/journals/fatma-elweshahy-environmental-monitor/06.webp",
-     "w": 387,
-     "h": 400
-    },
-    {
-     "t": "p",
-     "html": "unfixed RGB with resistors"
-    },
-    {
-     "t": "p",
-     "html": "RGB solder with resistors"
     }
    ]
   },
@@ -990,42 +898,15 @@
     {
      "t": "li",
      "html": "sending sms to phone by Bluetooth."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "TINKERCAD"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
      "t": "p",
-     "html": "ARDUINO CODE *INI"
-    },
-    {
-     "t": "p",
-     "html": "FUSION 360"
-    },
-    {
-     "t": "p",
-     "html": "top"
-    },
-    {
-     "t": "p",
-     "html": "dxf ground"
-    },
-    {
-     "t": "p",
-     "html": "side"
-    },
-    {
-     "t": "p",
-     "html": "side 2"
-    },
-    {
-     "t": "p",
-     "html": "side 2 power"
+     "html": "<a href=\"https://www.tinkercad.com/things/3W2BmC8ipOY-spectacular-jofo-gaaris/editel?sharecode=YpD5E2ublpXmacWOg4R9vEnKXhN_Kg6Bdoane_9J8R8\" rel=\"nofollow ugc noopener\" target=\"_blank\">TINKERCAD</a>"
     }
    ]
   }

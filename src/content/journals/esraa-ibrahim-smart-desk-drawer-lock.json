@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-esraaibrahim",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/home"
-  },
-  {
    "title": "Week 1 # – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/week-1-journal"
   },
@@ -52,13 +48,9 @@
    "url": "https://sites.google.com/san3atech.com/md25w-esraaibrahim/final-project-showcase"
   }
  ],
- "cover": {
-  "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/cover.jpg",
-  "w": 960,
-  "h": 595
- },
+ "cover": null,
  "videos": [],
- "words": 2027,
+ "words": 1925,
  "thin": false,
  "excerpt": "The project is about designing a smart lock for office drawers using a solenoid lock, controlled by an encrypted card and keypad. The goal is to enhance security and ease of access to stored items…",
  "parts": [
@@ -122,36 +114,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/01.webp",
-     "w": 800,
-     "h": 450
-    },
-    {
-     "t": "p",
-     "html": "For design"
-    },
-    {
-     "t": "p",
-     "html": "RFID Block"
-    },
-    {
-     "t": "p",
-     "html": "Relay Block"
-    },
-    {
-     "t": "p",
-     "html": "Solenoid Block"
-    },
-    {
-     "t": "p",
-     "html": "Mini Bread Board Block"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Block"
-    },
     {
      "t": "p",
      "html": "🦾You can get all blocks via grab cad website step file extension."
@@ -277,30 +239,6 @@
      "html": "After that, I positioned all the components in their places and sketched the cover with its holes for screw fastening"
     },
     {
-     "t": "p",
-     "html": "3D Printer"
-    },
-    {
-     "t": "p",
-     "html": "PLA"
-    },
-    {
-     "t": "p",
-     "html": "Laser cutter"
-    },
-    {
-     "t": "p",
-     "html": "MDF 3 MM"
-    },
-    {
-     "t": "p",
-     "html": "Cura"
-    },
-    {
-     "t": "p",
-     "html": "Laser CAD"
-    },
-    {
      "t": "h",
      "text": "1. Preparing the 3D Model"
     },
@@ -353,22 +291,12 @@
      "html": "The printer started building the layers gradually until the final model was complete."
     },
     {
-     "t": "h",
-     "text": "5. Removing and Finishing the Part"
-    },
-    {
      "t": "li",
      "html": "After printing was completed, the part was carefully removed from the print bed."
     },
     {
      "t": "li",
      "html": "sanding or trimming was done to remove excess supports or improve the final finish."
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/02.webp",
-     "w": 800,
-     "h": 423
     },
     {
      "t": "h",
@@ -417,10 +345,6 @@
     {
      "t": "li",
      "html": "Speed: Set to 10 mm/s, which provides a clean and accurate cut."
-    },
-    {
-     "t": "h",
-     "text": "3. Uploading the File to the Machine"
     },
     {
      "t": "li",
@@ -472,54 +396,8 @@
      "html": "Used Electronics"
     },
     {
-     "t": "img",
-     "src": "/journals/esraa-ibrahim-smart-desk-drawer-lock/03.webp",
-     "w": 800,
-     "h": 689
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
-    },
-    {
-     "t": "p",
-     "html": "Relay"
-    },
-    {
-     "t": "p",
-     "html": "RFID"
-    },
-    {
-     "t": "p",
-     "html": "threded insert m3"
-    },
-    {
-     "t": "p",
-     "html": "Mini Bread board"
-    },
-    {
-     "t": "p",
-     "html": "Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "USB Cable"
-    },
-    {
-     "t": "p",
-     "html": "12 v power supply"
-    },
-    {
-     "t": "p",
-     "html": "M3 screws *6mm"
-    },
-    {
      "t": "p",
      "html": "You can Follow this diagram to connect the circuit"
-    },
-    {
-     "t": "p",
-     "html": "Solenoid lock 12v"
     },
     {
      "t": "p",
@@ -563,15 +441,17 @@
     },
     {
      "t": "li",
-     "html": "If the tag is authorized:The Arduino activates the relay.The relay powers the solenoid lock, unlocking it."
+     "html": "If the tag is authorized:"
     },
     {
      "t": "li",
-     "html": "The Arduino activates the relay."
+     "html": "The Arduino activates the relay.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "The relay powers the solenoid lock, unlocking it."
+     "html": "The relay powers the solenoid lock, unlocking it.",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -587,59 +467,70 @@
     },
     {
      "t": "li",
-     "html": "RFID Module → ArduinoVCC → 3.3VGND → GNDSDA → Pin 10SCK → Pin 13MOSI → Pin 11MISO → Pin 12RST → Pin 9"
+     "html": "RFID Module → Arduino"
     },
     {
      "t": "li",
-     "html": "VCC → 3.3V"
+     "html": "VCC → 3.3V",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND → GND"
+     "html": "GND → GND",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "SDA → Pin 10"
+     "html": "SDA → Pin 10",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "SCK → Pin 13"
+     "html": "SCK → Pin 13",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "MOSI → Pin 11"
+     "html": "MOSI → Pin 11",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "MISO → Pin 12"
+     "html": "MISO → Pin 12",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "RST → Pin 9"
+     "html": "RST → Pin 9",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Relay Module → ArduinoVCC → 5VGND → GNDIN → Digital Pin 7"
+     "html": "Relay Module → Arduino"
     },
     {
      "t": "li",
-     "html": "VCC → 5V"
+     "html": "VCC → 5V",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "GND → GND"
+     "html": "GND → GND",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "IN → Digital Pin 7"
+     "html": "IN → Digital Pin 7",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Solenoid LockConnected to the relay module and external power supply."
+     "html": "Solenoid Lock"
     },
     {
      "t": "li",
-     "html": "Connected to the relay module and external power supply."
+     "html": "Connected to the relay module and external power supply.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -765,10 +656,6 @@
     {
      "t": "p",
      "html": "✅ Show \"Tap RFID Tag on reader\" on the computer screen."
-    },
-    {
-     "t": "p",
-     "html": "🔹 Main Code (loop())"
     },
     {
      "t": "p",
@@ -916,30 +803,6 @@
     {
      "t": "p",
      "html": "improvement would be designing a PCB instead of using many jumpers, which would make the wiring neater and reduce potential connection issues"
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "dxf for led"
-    },
-    {
-     "t": "p",
-     "html": "CODE FILE"
-    },
-    {
-     "t": "p",
-     "html": "STL FILE"
-    },
-    {
-     "t": "p",
-     "html": "3 D DESIGN"
-    },
-    {
-     "t": "p",
-     "html": "ASSEM"
     }
    ]
   }

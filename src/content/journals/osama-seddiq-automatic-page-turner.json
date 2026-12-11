@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-osama-seddiq",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/home"
-  },
-  {
    "title": "Week # – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-osama-seddiq/week-journal"
   },
@@ -62,7 +58,7 @@
   "h": 750
  },
  "videos": [],
- "words": 2406,
+ "words": 2290,
  "thin": false,
  "excerpt": "I’m building an Automated Book/Page Turner, and the whole idea came from thinking about how something as simple as turning a page can actually be a big challenge for some people — like the elderly or…",
  "parts": [
@@ -82,20 +78,6 @@
   {
    "key": "construction",
    "blocks": [
-    {
-     "t": "img",
-     "src": "/journals/osama-seddiq-automatic-page-turner/01.webp",
-     "w": 225,
-     "h": 225
-    },
-    {
-     "t": "p",
-     "html": "Software: Fusion360"
-    },
-    {
-     "t": "p",
-     "html": "Software: GrabCad library"
-    },
     {
      "t": "p",
      "html": "Book stand design:"
@@ -182,43 +164,7 @@
     },
     {
      "t": "p",
-     "html": "Side panels"
-    },
-    {
-     "t": "p",
-     "html": "Duplication using Paste"
-    },
-    {
-     "t": "p",
-     "html": "The little front side"
-    },
-    {
-     "t": "p",
      "html": "Assembly of the three parts"
-    },
-    {
-     "t": "p",
-     "html": "Back panel"
-    },
-    {
-     "t": "p",
-     "html": "Bottom panel"
-    },
-    {
-     "t": "p",
-     "html": "Assembly of parts made"
-    },
-    {
-     "t": "p",
-     "html": "Book panel"
-    },
-    {
-     "t": "p",
-     "html": "Book panel extension"
-    },
-    {
-     "t": "p",
-     "html": "Assembly of parts made"
     },
     {
      "t": "p",
@@ -243,10 +189,6 @@
     {
      "t": "p",
      "html": "Top panel of the box"
-    },
-    {
-     "t": "p",
-     "html": "Assembly of parts made"
     },
     {
      "t": "p",
@@ -282,14 +224,6 @@
     },
     {
      "t": "p",
-     "html": "Software: RDWorks"
-    },
-    {
-     "t": "p",
-     "html": "Material: 3mm wood sheets"
-    },
-    {
-     "t": "p",
      "html": "Machine: El Malky ML149 CO2 Laser Cutter"
     },
     {
@@ -310,10 +244,6 @@
     },
     {
      "t": "p",
-     "html": "Book panel"
-    },
-    {
-     "t": "p",
      "html": "Back and a side panel and the enclosing box"
     },
     {
@@ -323,10 +253,6 @@
     {
      "t": "p",
      "html": "Book panel extension, fornt height and a the other side panel [removed the place for on/off switch from this side]"
-    },
-    {
-     "t": "p",
-     "html": "Cutting parameters"
     },
     {
      "t": "p",
@@ -369,16 +295,14 @@
      "html": "Finally closed the machine doors and watched the magic happens!"
     },
     {
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/01.webp",
+     "w": 800,
+     "h": 600
+    },
+    {
      "t": "p",
      "html": "For 3D Print:"
-    },
-    {
-     "t": "p",
-     "html": "Software: Ultimaker Cura"
-    },
-    {
-     "t": "p",
-     "html": "Material: PLA filament"
     },
     {
      "t": "p",
@@ -456,58 +380,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/osama-seddiq-automatic-page-turner/03.webp",
-     "w": 140,
-     "h": 200
-    },
-    {
-     "t": "p",
-     "html": "Software: Fritzing"
-    },
-    {
-     "t": "p",
-     "html": "Software: Tinkercad"
-    },
-    {
-     "t": "p",
-     "html": "Component: Arduino Uno board"
-    },
-    {
-     "t": "p",
-     "html": "Component: Stepdown converter"
-    },
-    {
-     "t": "p",
-     "html": "Components: Jumper wires"
-    },
-    {
-     "t": "p",
-     "html": "Components: Micro Servo motor"
-    },
-    {
-     "t": "p",
-     "html": "Components: Breadboard"
-    },
-    {
      "t": "p",
      "html": "Component: Micro Servo metal gears"
-    },
-    {
-     "t": "p",
-     "html": "Component: Push button"
-    },
-    {
-     "t": "p",
-     "html": "Component: Crocodile wires"
-    },
-    {
-     "t": "p",
-     "html": "Component: Switch"
-    },
-    {
-     "t": "p",
-     "html": "Components: 5V adapter"
     },
     {
      "t": "p",
@@ -564,14 +438,6 @@
     {
      "t": "p",
      "html": "Since my project will be on desk, I decided to use power adaptor instead of batteries because it is not moving. In the ciruciut, I am using two servo motors, so to avoid putting load on arduino due to the current which the motors will take under load, I seperated the power given to each. To give arduino power it is done through dc jack or the VIN pin and each one takes minimum 7V, for that reason I chose to power the circuit with 9V giving arduino its power thorugh VIN and power servos with 5V using step-down converter."
-    },
-    {
-     "t": "p",
-     "html": "9V adapter"
-    },
-    {
-     "t": "p",
-     "html": "Stepdown converter"
     }
    ]
   },
@@ -621,10 +487,6 @@
     {
      "t": "p",
      "html": "Using examples as guide to write the button state detection"
-    },
-    {
-     "t": "p",
-     "html": "Code for my circuit"
     }
    ]
   },
@@ -680,8 +542,10 @@
      "html": "Mounting the on/off switch"
     },
     {
-     "t": "p",
-     "html": "Connecting with crocodile wires"
+     "t": "img",
+     "src": "/journals/osama-seddiq-automatic-page-turner/03.webp",
+     "w": 780,
+     "h": 733
     },
     {
      "t": "p",
@@ -700,6 +564,10 @@
      "html": "Mounting the servo at the bottom of the book panel"
     },
     {
+     "t": "p",
+     "html": "The other servo enclosed in the box"
+    },
+    {
      "t": "img",
      "src": "/journals/osama-seddiq-automatic-page-turner/04.webp",
      "w": 780,
@@ -707,33 +575,11 @@
     },
     {
      "t": "p",
-     "html": "The other servo enclosed in the box"
-    },
-    {
-     "t": "p",
-     "html": "Attached with screws"
-    },
-    {
-     "t": "p",
      "html": "Connecting the box with book panel extension"
     },
     {
      "t": "p",
-     "html": "Hardly connected the screws"
-    },
-    {
-     "t": "p",
      "html": "Connecting the other panel and the fourth t-slot"
-    },
-    {
-     "t": "p",
-     "html": "Connected the push button"
-    },
-    {
-     "t": "img",
-     "src": "/journals/osama-seddiq-automatic-page-turner/05.webp",
-     "w": 800,
-     "h": 600
     },
     {
      "t": "p",
@@ -763,21 +609,9 @@
     },
     {
      "t": "img",
-     "src": "/journals/osama-seddiq-automatic-page-turner/06.webp",
+     "src": "/journals/osama-seddiq-automatic-page-turner/05.webp",
      "w": 670,
      "h": 1040
-    },
-    {
-     "t": "p",
-     "html": "Before"
-    },
-    {
-     "t": "p",
-     "html": "After"
-    },
-    {
-     "t": "p",
-     "html": "Motor box"
     },
     {
      "t": "p",
@@ -799,46 +633,35 @@
     {
      "t": "p",
      "html": "I would modify the motor mechanism and add a wheeled arm to improve page-turning flexibility and accommodate varying book heights. Also, I would connect a small screen to view the time spend reading the book since first page flip after turning it on."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1GgSeshuvprXFzfIqqxvLQONoZWaG7-Or/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">pageTurner design [f3d]</a>"
     },
     {
      "t": "p",
-     "html": "CAD files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1vK8WUTjgL7eaCQMns79uJRWlmCFAKzjz?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Laser cutting files [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "pageTurner design [f3d]"
+     "html": "<a href=\"https://drive.google.com/drive/folders/15qMriRUkb6Pb7H6janPEKXktxF_5iD2H?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D printing files [STL]</a>"
     },
     {
      "t": "p",
-     "html": "Laser cutting files [DXF]"
+     "html": "<a href=\"https://www.tinkercad.com/things/7nH1yqIp5Rh/editel?returnTo=%2Fdashboard&amp;sharecode=V6u5ue2NvhNSmCAuuHwc1C2UzAdKVsIcid-vOs7NBwc\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit on tinkered</a>"
     },
     {
      "t": "p",
-     "html": "3D printing files [STL]"
+     "html": "<a href=\"https://drive.google.com/file/d/1RwHwlqRl9RBImNRG7LGOf8h6gcsoi24R/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">sketch for fritzing wiring diagram</a>"
     },
     {
      "t": "p",
-     "html": "Circuit diagram"
-    },
-    {
-     "t": "p",
-     "html": "Circuit on tinkered"
-    },
-    {
-     "t": "p",
-     "html": "sketch for fritzing wiring diagram"
-    },
-    {
-     "t": "p",
-     "html": "Programming (arduino code)"
-    },
-    {
-     "t": "p",
-     "html": "pageTurner [ino]"
+     "html": "<a href=\"https://drive.google.com/file/d/1Eu1amB5a1QWWGnRqqX6WvEJzXvfrBKl0/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">pageTurner [ino]</a>"
     }
    ]
   }

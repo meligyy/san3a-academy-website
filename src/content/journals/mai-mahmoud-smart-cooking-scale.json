@@ -62,7 +62,7 @@
   "h": 1098
  },
  "videos": [],
- "words": 2497,
+ "words": 2248,
  "thin": false,
  "excerpt": "",
  "parts": [
@@ -103,10 +103,6 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "h",
-     "text": "(List the softwares/tools/materials...etc that you used)"
-    },
-    {
      "t": "p",
      "html": "Inspiration"
     },
@@ -137,16 +133,8 @@
      "html": "Software"
     },
     {
-     "t": "p",
-     "html": "Fusion 360"
-    },
-    {
      "t": "h",
      "text": "Fritzing"
-    },
-    {
-     "t": "p",
-     "html": "Arduino"
     },
     {
      "t": "h",
@@ -154,31 +142,11 @@
     },
     {
      "t": "p",
-     "html": "RDWORKSV8"
-    },
-    {
-     "t": "p",
      "html": "Machines"
     },
     {
      "t": "p",
-     "html": "ElMalky Laser Cutter"
-    },
-    {
-     "t": "p",
-     "html": "PRUSA 3D Priter"
-    },
-    {
-     "t": "p",
      "html": "Material"
-    },
-    {
-     "t": "p",
-     "html": "PLYWOOD 3mm"
-    },
-    {
-     "t": "p",
-     "html": "3D Printing Filament"
     },
     {
      "t": "p",
@@ -286,7 +254,7 @@
     },
     {
      "t": "h",
-     "text": "Copied the right side to the Left Part- I made a \"Copy\" and \"Paste New\""
+     "text": "Copied the right side to the Left Part - I made a \"Copy\" and \"Paste New\""
     },
     {
      "t": "h",
@@ -442,10 +410,6 @@
     },
     {
      "t": "h",
-     "text": "(List the softwares/tools/materials...etc that you used)"
-    },
-    {
-     "t": "h",
      "text": "RDWORKS Full Design"
     },
     {
@@ -561,16 +525,6 @@
    "blocks": [
     {
      "t": "h",
-     "text": "(List the softwares/tools/components...etc that you used)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/03.webp",
-     "w": 800,
-     "h": 410
-    },
-    {
-     "t": "h",
      "text": "Fritzing"
     },
     {
@@ -592,6 +546,12 @@
     {
      "t": "h",
      "text": "HX711"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/03.webp",
+     "w": 800,
+     "h": 546
     },
     {
      "t": "h",
@@ -635,35 +595,40 @@
     },
     {
      "t": "li",
-     "html": "Load Cell + HX711 Module\nFunction: The load cell senses the applied weight, and the HX711 amplifies and converts the small analog signal into a digital value.In the system: It measures the quantity of ingredients added and sends the data to the Arduino for processing."
+     "html": "Load Cell + HX711 Module"
     },
     {
      "t": "li",
-     "html": "Function: The load cell senses the applied weight, and the HX711 amplifies and converts the small analog signal into a digital value."
+     "html": "Function: The load cell senses the applied weight, and the HX711 amplifies and converts the small analog signal into a digital value.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In the system: It measures the quantity of ingredients added and sends the data to the Arduino for processing."
+     "html": "In the system: It measures the quantity of ingredients added and sends the data to the Arduino for processing.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Joystick Module\nFunction: Provides analog signals (X and Y movement) and a digital button press.In the system: Used to scroll between different recipes and select one from the menu displayed on the LCD."
+     "html": "Joystick Module"
     },
     {
      "t": "li",
-     "html": "Function: Provides analog signals (X and Y movement) and a digital button press."
+     "html": "Function: Provides analog signals (X and Y movement) and a digital button press.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In the system: Used to scroll between different recipes and select one from the menu displayed on the LCD."
+     "html": "In the system: Used to scroll between different recipes and select one from the menu displayed on the LCD.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "On/Off Switch\nFunction: Allows the user to control the system’s operation or reset it."
+     "html": "On/Off Switch"
     },
     {
      "t": "li",
-     "html": "Function: Allows the user to control the system’s operation or reset it."
+     "html": "Function: Allows the user to control the system’s operation or reset it.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -671,15 +636,17 @@
     },
     {
      "t": "li",
-     "html": "LCD Screen (16×4)\nFunction: Displays recipe names, step-by-step instructions, target ingredient weights, and the real-time measured weight.In the system: Guides the user through each recipe step and provides immediate feedback when the correct ingredient weight is reached."
+     "html": "LCD Screen (16×4)"
     },
     {
      "t": "li",
-     "html": "Function: Displays recipe names, step-by-step instructions, target ingredient weights, and the real-time measured weight."
+     "html": "Function: Displays recipe names, step-by-step instructions, target ingredient weights, and the real-time measured weight.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "In the system: Guides the user through each recipe step and provides immediate feedback when the correct ingredient weight is reached."
+     "html": "In the system: Guides the user through each recipe step and provides immediate feedback when the correct ingredient weight is reached.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -691,19 +658,18 @@
     },
     {
      "t": "li",
-     "html": "Receives digital weight values from the HX711 and inputs from the joystick and switch.Runs the recipe logic: shows available recipes, waits for ingredient additions, compares actual weight with target weight, and moves to the next step automatically.Sends processed data and messages to the LCD."
+     "html": "Receives digital weight values from the HX711 and inputs from the joystick and switch.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Receives digital weight values from the HX711 and inputs from the joystick and switch."
+     "html": "Runs the recipe logic: shows available recipes, waits for ingredient additions, compares actual weight with target weight, and moves to the next step automatically.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Runs the recipe logic: shows available recipes, waits for ingredient additions, compares actual weight with target weight, and moves to the next step automatically."
-    },
-    {
-     "t": "li",
-     "html": "Sends processed data and messages to the LCD."
+     "html": "Sends processed data and messages to the LCD.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -743,47 +709,53 @@
     },
     {
      "t": "li",
-     "html": "Load CellHX711 ModuleJoystick ModuleArduino UnoLCD 16×4i2c ModuleOn/Off SwitchBreadboardJumper Wires9V Adapter"
+     "html": "Load Cell",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Load Cell"
+     "html": "HX711 Module",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "HX711 Module"
+     "html": "Joystick Module",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Joystick Module"
+     "html": "Arduino Uno",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Uno"
+     "html": "LCD 16×4",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD 16×4"
+     "html": "i2c Module",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "i2c Module"
+     "html": "On/Off Switch",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "On/Off Switch"
+     "html": "Breadboard",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Breadboard"
+     "html": "Jumper Wires",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Jumper Wires"
-    },
-    {
-     "t": "li",
-     "html": "9V Adapter"
+     "html": "9V Adapter",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -791,19 +763,13 @@
     },
     {
      "t": "li",
-     "html": "Arduino IDE – coding and uploading the recipe-based scale program.Fritzing – designing and documenting the circuit connections."
+     "html": "Arduino IDE – coding and uploading the recipe-based scale program.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino IDE – coding and uploading the recipe-based scale program."
-    },
-    {
-     "t": "li",
-     "html": "Fritzing – designing and documenting the circuit connections."
-    },
-    {
-     "t": "h",
-     "text": "(List the softwares/tools/components...etc that you used)"
+     "html": "Fritzing – designing and documenting the circuit connections.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -851,43 +817,48 @@
     },
     {
      "t": "li",
-     "html": "Arduino UnoLoad CellHX711Joystick ModuleLCD 16×4i2c ModuleOn/Off SwitchBreadboardJumper Wires"
+     "html": "Arduino Uno",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino Uno"
+     "html": "Load Cell",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Load Cell"
+     "html": "HX711",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "HX711"
+     "html": "Joystick Module",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Joystick Module"
+     "html": "LCD 16×4",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "LCD 16×4"
+     "html": "i2c Module",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "i2c Module"
+     "html": "On/Off Switch",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "On/Off Switch"
+     "html": "Breadboard",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Breadboard"
-    },
-    {
-     "t": "li",
-     "html": "Jumper Wires"
+     "html": "Jumper Wires",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -895,15 +866,13 @@
     },
     {
      "t": "li",
-     "html": "Arduino IDE – for programming the systemFritzing – for circuit design documentation"
+     "html": "Arduino IDE – for programming the system",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Arduino IDE – for programming the system"
-    },
-    {
-     "t": "li",
-     "html": "Fritzing – for circuit design documentation"
+     "html": "Fritzing – for circuit design documentation",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -920,7 +889,7 @@
     },
     {
      "t": "p",
-     "html": "Link of Joystick Reference"
+     "html": "<a href=\"https://projecthub.arduino.cc/hibit/using-joystick-module-with-arduino-0ffdd4\" rel=\"nofollow ugc noopener\" target=\"_blank\">Link of Joystick Reference</a>"
     },
     {
      "t": "p",
@@ -945,10 +914,6 @@
     {
      "t": "p",
      "html": "Then, we linked these readings to the LCD screen scenario, allowing it to scroll up and down and display different screens and recipes."
-    },
-    {
-     "t": "h",
-     "text": "1. Library Inclusions and Object Setup"
     },
     {
      "t": "li",
@@ -1089,10 +1054,6 @@
     {
      "t": "li",
      "html": "Finally, there’s a short delay (delay(300)) to avoid overly fast updates."
-    },
-    {
-     "t": "h",
-     "text": "8. void chooseRecipe(int y, int btn)"
     },
     {
      "t": "li",
@@ -1236,6 +1197,12 @@
      "text": "ELECTRIC CIRCUIT"
     },
     {
+     "t": "img",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/04.webp",
+     "w": 800,
+     "h": 1031
+    },
+    {
      "t": "h",
      "text": "Arduino Connections"
     },
@@ -1256,24 +1223,10 @@
      "text": "Assembly of the wood parts"
     },
     {
-     "t": "h",
-     "text": "Assembly of the wood parts with the circuit before mounting the components"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/04.webp",
-     "w": 800,
-     "h": 604
-    },
-    {
-     "t": "p",
-     "html": "Full Assembly and Enclosure"
-    },
-    {
      "t": "img",
      "src": "/journals/mai-mahmoud-smart-cooking-scale/05.webp",
      "w": 800,
-     "h": 480
+     "h": 768
     }
    ]
   },
@@ -1328,10 +1281,6 @@
      "html": "At what point did I have to pause to research or learn more before moving on?\nI had to pause as soon as I noticed these negative readings, because they completely stopped the project from working correctly. This pushed me to study how the HX711 calibration factor operates and how the tare function resets the scale. Only after learning how to properly calibrate with known weights could I continue building the project."
     },
     {
-     "t": "p",
-     "html": "What are some mistakes, pitfalls, or challenges that others can avoid?"
-    },
-    {
      "t": "li",
      "html": "Skipping proper calibration of the scale, without it, readings can be completely wrong or even negative."
     },
@@ -1363,22 +1312,23 @@
     {
      "t": "p",
      "html": "Adding this part in the future would make the project more complete and user-friendly, as it connects the scale with a custom-designed holder for the ingredients."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1j-SlN6jsgB15Md0x5lRmRnoeIZPbFWRI/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino file</a>"
     },
     {
      "t": "p",
-     "html": "Arduino file"
+     "html": "<a href=\"https://drive.google.com/file/d/1y-Gy6Lyyj8homJ_XoLQsNTp8DYK8u4Hv/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Autodesk Fusion 360 File 3D Model</a>"
     },
     {
      "t": "p",
-     "html": "Autodesk Fusion 360 File 3D Model"
-    },
-    {
-     "t": "p",
-     "html": "DXF files for Laser Cutting"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1AmMeDCfzXiXBkl2SADC69TzeNIKW6fsn?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files for Laser Cutting</a>"
     }
    ]
   }

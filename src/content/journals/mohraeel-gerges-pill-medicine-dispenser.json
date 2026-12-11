@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/home"
-  },
-  {
    "title": "Week 1",
    "url": "https://sites.google.com/san3atech.com/md25w-mohraeelgerges/week-1"
   },
@@ -58,7 +54,7 @@
   "h": 754
  },
  "videos": [],
- "words": 2190,
+ "words": 2132,
  "thin": false,
  "excerpt": "The idea of my project is pill medicine dispenser to Improve healthcare and reduce medical errors due to incorrect or missed medication.",
  "parts": [
@@ -81,12 +77,6 @@
     {
      "t": "li",
      "html": "I started by creating an initial sketch for the first side, then applied an Extrude of 3 mm (matching the thickness of the wood used)."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/01.webp",
-     "w": 484,
-     "h": 314
     },
     {
      "t": "p",
@@ -222,23 +212,11 @@
     },
     {
      "t": "p",
-     "html": "Fusion 360"
-    },
-    {
-     "t": "p",
      "html": "for designing the 2d and 3d parts."
     },
     {
      "t": "p",
-     "html": "RDCAM"
-    },
-    {
-     "t": "p",
      "html": "For calibrate parameters (speed-power) and prepare file for laser cutting."
-    },
-    {
-     "t": "p",
-     "html": "Cura"
     },
     {
      "t": "p",
@@ -322,15 +300,7 @@
     },
     {
      "t": "p",
-     "html": "Laser Cutter machine"
-    },
-    {
-     "t": "p",
      "html": "For cutting 2d design."
-    },
-    {
-     "t": "p",
-     "html": "3D Printer"
     },
     {
      "t": "p",
@@ -338,15 +308,11 @@
     },
     {
      "t": "p",
-     "html": "3mm plywood sheets"
-    },
-    {
-     "t": "p",
      "html": "For laser-cut."
     },
     {
      "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/02.webp",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/01.webp",
      "w": 800,
      "h": 1056
     },
@@ -390,12 +356,6 @@
     {
      "t": "p",
      "html": "SDA to SDA of Arduino"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/03.webp",
-     "w": 800,
-     "h": 413
     },
     {
      "t": "p",
@@ -479,10 +439,6 @@
     },
     {
      "t": "p",
-     "html": "simulation of buzzer wiring"
-    },
-    {
-     "t": "p",
      "html": "6. I also used a bluetooth speaker motherboard to create a temporary voice assistant"
     },
     {
@@ -491,15 +447,7 @@
     },
     {
      "t": "p",
-     "html": "full circuit diagram"
-    },
-    {
-     "t": "p",
      "html": "Here's a list of electronics and tools I used:"
-    },
-    {
-     "t": "p",
-     "html": "avometer"
     },
     {
      "t": "p",
@@ -507,43 +455,7 @@
     },
     {
      "t": "p",
-     "html": "on/off switch"
-    },
-    {
-     "t": "p",
-     "html": "breadboard"
-    },
-    {
-     "t": "p",
-     "html": "stepper motor"
-    },
-    {
-     "t": "p",
      "html": "stepper motor driver expansion board"
-    },
-    {
-     "t": "p",
-     "html": "stepper motor driver"
-    },
-    {
-     "t": "p",
-     "html": "jumpers"
-    },
-    {
-     "t": "p",
-     "html": "rtc module"
-    },
-    {
-     "t": "p",
-     "html": "lcd"
-    },
-    {
-     "t": "p",
-     "html": "arduino uno with cable"
-    },
-    {
-     "t": "p",
-     "html": "rca female"
     },
     {
      "t": "p",
@@ -572,10 +484,6 @@
     {
      "t": "p",
      "html": "The 5V output from the Arduino is used to power other components like the RTC module and lcd."
-    },
-    {
-     "t": "p",
-     "html": "Why This Setup?"
     },
     {
      "t": "p",
@@ -664,6 +572,12 @@
      "html": "I assembled the two parts of the plate together using screws."
     },
     {
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/02.webp",
+     "w": 800,
+     "h": 1058
+    },
+    {
      "t": "p",
      "html": "I mounted the coupler to the base of the plate using screws."
     },
@@ -674,12 +588,6 @@
     {
      "t": "p",
      "html": "I mounted the stepper motor inside its housing."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/04.webp",
-     "w": 800,
-     "h": 981
     },
     {
      "t": "p",
@@ -702,14 +610,14 @@
      "html": "Then, I attached the base to the box and started screwing all sides of the box."
     },
     {
-     "t": "p",
-     "html": "Then, I filled the plate with rivets and mounted it."
+     "t": "img",
+     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/03.webp",
+     "w": 800,
+     "h": 678
     },
     {
-     "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/05.webp",
-     "w": 800,
-     "h": 685
+     "t": "p",
+     "html": "Then, I filled the plate with rivets and mounted it."
     },
     {
      "t": "p",
@@ -752,12 +660,6 @@
     {
      "t": "p",
      "html": "I always made sure to select Arduino Uno as the Board, and I would change the Port in the software or install it and change the port of the laptop until the code uploaded successfully."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohraeel-gerges-pill-medicine-dispenser/06.webp",
-     "w": 800,
-     "h": 470
     },
     {
      "t": "p",
@@ -803,34 +705,6 @@
     {
      "t": "p",
      "html": "Additionally, I would redesign the entire project to use a tube system instead of a rotating disc. This would allow for better control, ensuring that only one pill is dispensed at a time. This improvement would make the device more suitable for users with visual impairments, Alzheimer’s, or other conditions, as it would be easier and safer to use."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "codes [ino]"
-    },
-    {
-     "t": "p",
-     "html": "design [3mf]"
-    },
-    {
-     "t": "p",
-     "html": "2d parts [AI]"
-    },
-    {
-     "t": "p",
-     "html": "2d parts [dxf]"
-    },
-    {
-     "t": "p",
-     "html": "3d parts [stl]"
-    },
-    {
-     "t": "p",
-     "html": "3d parts [gcode]"
     }
    ]
   }

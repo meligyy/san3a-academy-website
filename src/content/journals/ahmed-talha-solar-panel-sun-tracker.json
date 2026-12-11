@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md24s-ahmedtalha",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md24s-ahmedtalha/week-1-journal"
   },
@@ -62,7 +58,7 @@
    "yt": "8gvDRPyfTRE"
   }
  ],
- "words": 1351,
+ "words": 1295,
  "thin": false,
  "excerpt": "The primary goal of the project is to build a system that tracks the sun for a solar panel, helping it get the most efficient energy throughout the day. The system uses light sensors to detect where…",
  "parts": [
@@ -143,12 +139,6 @@
      "html": "Which contains connector , Solar panel holder as shown in figure ."
     },
     {
-     "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/01.webp",
-     "w": 800,
-     "h": 518
-    },
-    {
      "t": "h",
      "text": "LAser Cutting Toolchain :"
     },
@@ -199,12 +189,6 @@
     {
      "t": "li",
      "html": "At the end, I picked up the item once it finished, then turned it off."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/02.webp",
-     "w": 800,
-     "h": 341
     }
    ]
   },
@@ -214,12 +198,6 @@
     {
      "t": "p",
      "html": "Circuit Wiring Diagram and Summary of the components onTinkerCad"
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/03.webp",
-     "w": 800,
-     "h": 456
     },
     {
      "t": "p",
@@ -247,10 +225,6 @@
     },
     {
      "t": "p",
-     "html": "Arduino Uno"
-    },
-    {
-     "t": "p",
      "html": "(Brain)"
     },
     {
@@ -259,15 +233,17 @@
     },
     {
      "t": "p",
-     "html": "LDR sensor Module"
-    },
-    {
-     "t": "p",
      "html": "(Input)"
     },
     {
      "t": "p",
      "html": "Serve as input components, detecting sunlight intensity and sending data to the Arduino."
+    },
+    {
+     "t": "img",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/01.webp",
+     "w": 800,
+     "h": 800
     },
     {
      "t": "p",
@@ -283,19 +259,11 @@
     },
     {
      "t": "p",
-     "html": "LCD display I2C"
-    },
-    {
-     "t": "p",
      "html": "(Output)"
     },
     {
      "t": "p",
      "html": "Display Messages for the user as Powering Up the system and the mode of the system"
-    },
-    {
-     "t": "p",
-     "html": "ON/OFF switch"
     },
     {
      "t": "p",
@@ -328,11 +296,12 @@
     },
     {
      "t": "li",
-     "html": "Averaging is used to smooth out the light readings from the LDRs. By taking the average of the readings from pairs of LDRs, the system can reduce noise and fluctuations caused by sudden changes in light intensity. This provides a more reliable input for decision-making in servo adjustments. For example:The average of the top left and top right LDR readings helps determine if the light is more intense on the top side of the setup, prompting the vertical servo to adjust accordingly."
+     "html": "Averaging is used to smooth out the light readings from the LDRs. By taking the average of the readings from pairs of LDRs, the system can reduce noise and fluctuations caused by sudden changes in light intensity. This provides a more reliable input for decision-making in servo adjustments. For example:"
     },
     {
      "t": "li",
-     "html": "The average of the top left and top right LDR readings helps determine if the light is more intense on the top side of the setup, prompting the vertical servo to adjust accordingly."
+     "html": "The average of the top left and top right LDR readings helps determine if the light is more intense on the top side of the setup, prompting the vertical servo to adjust accordingly.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -533,15 +502,15 @@
     },
     {
      "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/04.webp",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/02.webp",
      "w": 800,
-     "h": 1067
+     "h": 600
     },
     {
      "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/05.webp",
+     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/03.webp",
      "w": 800,
-     "h": 600
+     "h": 1067
     }
    ]
   },
@@ -551,12 +520,6 @@
     {
      "t": "p",
      "html": "I was stuck at the Upper part of the design . My Instructor Eman helped me with this inspiration from a Camera stabilizer. She recommended at first to print it on the 3D printer but after that because of shortage of time she advised to use laser cutting instead."
-    },
-    {
-     "t": "img",
-     "src": "/journals/ahmed-talha-solar-panel-sun-tracker/06.webp",
-     "w": 505,
-     "h": 327
     }
    ]
   },
@@ -566,26 +529,6 @@
     {
      "t": "p",
      "html": "Implementing the nice to have Features to control the system manually using and Android GUI . Also investing more time to the design to make it's appearance cooler . I guess using the 3D priniting for the Upper part of the solar tracker and the panel holder will help with project appearance ."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Final_project [f3d']"
-    },
-    {
-     "t": "p",
-     "html": "Panel_Holder[f3d]"
-    },
-    {
-     "t": "p",
-     "html": "Final_Code[.ino]"
-    },
-    {
-     "t": "p",
-     "html": "Final_project[dxf]"
     }
    ]
   }

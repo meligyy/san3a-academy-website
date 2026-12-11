@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md23s-nayerasamy",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md23s-nayerasamy/week-1-journal"
   },
@@ -55,14 +51,14 @@
  "cover": {
   "src": "/journals/nayera-samy-lumos-lamp/cover.jpg",
   "w": 1000,
-  "h": 1480
+  "h": 526
  },
  "videos": [
   {
    "yt": "8EqNwHPk8NI"
   }
  ],
- "words": 2652,
+ "words": 2639,
  "thin": false,
  "excerpt": "My project is a smart lamp, that only work when it's dark and someone is sitting Infront of it.",
  "parts": [
@@ -105,12 +101,6 @@
     {
      "t": "p",
      "html": "For designing the smart lamp body i used fusion 360 software, as it helps in design, assemble all the parts of the design together, and extrude it to see it as a 2.5D design, then saving these files in the form of DXF. format."
-    },
-    {
-     "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/01.webp",
-     "w": 800,
-     "h": 450
     },
     {
      "t": "p",
@@ -254,10 +244,6 @@
     },
     {
      "t": "p",
-     "html": "Lamp base"
-    },
-    {
-     "t": "p",
      "html": "The 2nd side of the lamp"
     },
     {
@@ -351,10 +337,6 @@
     {
      "t": "li",
      "html": "DC jack: 8mm."
-    },
-    {
-     "t": "p",
-     "html": "Top"
     },
     {
      "t": "p",
@@ -513,22 +495,10 @@
      "html": "adjusting the place of the start point"
     },
     {
-     "t": "p",
-     "html": "adjusting the focus"
-    },
-    {
-     "t": "p",
-     "html": "selecting the origin"
-    },
-    {
-     "t": "p",
-     "html": "starting the fabrication process."
-    },
-    {
      "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/02.webp",
+     "src": "/journals/nayera-samy-lumos-lamp/01.webp",
      "w": 800,
-     "h": 1777
+     "h": 1778
     },
     {
      "t": "p",
@@ -554,12 +524,6 @@
     {
      "t": "li",
      "html": "Also, we use tinker cad to write the code in the form of a code block to make easier for us as a beginners in coding and using ARDUINO."
-    },
-    {
-     "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/03.webp",
-     "w": 800,
-     "h": 265
     },
     {
      "t": "p",
@@ -744,12 +708,6 @@
      "html": "This is after the fabrication of the Lamp body."
     },
     {
-     "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/04.webp",
-     "w": 800,
-     "h": 883
-    },
-    {
      "t": "p",
      "html": "assembling the lamp together and mounting the circuit inside the base box, also mounting the LED strip inside the void of the lamp through sticking it by the double face tape that's found on the back of the lamp."
     },
@@ -758,12 +716,18 @@
      "html": "after the connection and wiring the circuit, the IR and LDR sensor are mounted in their places, also the ON/OFF switch is mounted in its' place, as well as the power jack."
     },
     {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/02.webp",
+     "w": 800,
+     "h": 421
+    },
+    {
      "t": "p",
      "html": "this is after mounting the on/off switch in it's designed place, also the power jack in the chasse of the box."
     },
     {
      "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/05.webp",
+     "src": "/journals/nayera-samy-lumos-lamp/03.webp",
      "w": 800,
      "h": 410
     },
@@ -826,14 +790,14 @@
      "html": "Some mistakes that others can avoid is to properly connect the jumpers to the LED strip(soldering) as mine had some problem while using the cutlery to permanently connect the wires to one of its ends, it made me so confused as I thought that there must be something wrong with the code, but the problem was with the LED strip wiring."
     },
     {
-     "t": "img",
-     "src": "/journals/nayera-samy-lumos-lamp/06.webp",
-     "w": 763,
-     "h": 741
-    },
-    {
      "t": "p",
      "html": "code of the LED strip with the H-bridge."
+    },
+    {
+     "t": "img",
+     "src": "/journals/nayera-samy-lumos-lamp/04.webp",
+     "w": 800,
+     "h": 1066
     },
     {
      "t": "p",
@@ -855,26 +819,27 @@
     {
      "t": "li",
      "html": "Also, I would do the feature of the Bluetooth module that will make it capable of controlling the lamp through the mobile app."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1kmIEMa1wFL9Y5nOeFXLZkFXkTmh-usA0/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart lamp [.f3d]</a>"
     },
     {
      "t": "p",
-     "html": "Smart lamp [.f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1MjQJLJgoEbZewdSNfvN9fJ60tkHBDB3m/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base box [RLD]</a>"
     },
     {
      "t": "p",
-     "html": "Base box [RLD]"
+     "html": "<a href=\"https://drive.google.com/file/d/176pKSyLu7jejUCOGeZpZkXq0G9XxX6Rt/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart lamp [.RLD]</a>"
     },
     {
      "t": "p",
-     "html": "Smart lamp [.RLD]"
-    },
-    {
-     "t": "p",
-     "html": "Code"
+     "html": "<a href=\"https://drive.google.com/file/d/13hlclzeJbgX-oSiPUNO4dETW38R6eMNS/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code</a>"
     }
    ]
   }

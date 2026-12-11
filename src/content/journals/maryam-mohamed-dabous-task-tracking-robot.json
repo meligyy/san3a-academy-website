@@ -78,7 +78,7 @@
    "yt": "MshnD0oVyjo"
   }
  ],
- "words": 3971,
+ "words": 3874,
  "thin": false,
  "excerpt": "The project is a smart task-tracking robot that helps young adults stay focused and motivated throughout the day. The device allows the user to:",
  "parts": [
@@ -111,18 +111,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/01.webp",
-     "w": 472,
-     "h": 427
-    },
-    {
      "t": "p",
      "html": "at first of design i opened a new component and started with the face first making the sketch and mak it fully defined then i opened the placement for the 2 oled and lcd screen and make circles 3 m for the screw and nuts , after that extroded it to 0.3 (wood thikness) and add applience with wood matriel"
-    },
-    {
-     "t": "p",
-     "html": "for the head component,"
     },
     {
      "t": "p",
@@ -130,15 +120,7 @@
     },
     {
      "t": "p",
-     "html": "for the head front ,"
-    },
-    {
-     "t": "p",
      "html": "this part will have the arduino inside it so i joint the arduino component and mke the screw places at it to hold the arduino and at one side i opend the places for usb and power supply"
-    },
-    {
-     "t": "p",
-     "html": "project time line"
     },
     {
      "t": "p",
@@ -219,12 +201,6 @@
     {
      "t": "p",
      "html": "my file took 1:33 min at the machine and half a sheet"
-    },
-    {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/02.webp",
-     "w": 306,
-     "h": 254
     }
    ]
   },
@@ -240,18 +216,8 @@
      "text": "COMPONENTS"
     },
     {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/03.webp",
-     "w": 591,
-     "h": 552
-    },
-    {
      "t": "p",
      "html": "Jumper wires to connect components together"
-    },
-    {
-     "t": "p",
-     "html": "Arduino UNO"
     },
     {
      "t": "p",
@@ -339,15 +305,17 @@
     },
     {
      "t": "li",
-     "html": "SCL → A5 (نفس SCL للـ LCD)الشاشة الأولى عنوانها 0x3Cالشاشة الثانية لازم يكون عنوانها 0x3D"
+     "html": "SCL → A5 (نفس SCL للـ LCD)"
     },
     {
      "t": "li",
-     "html": "الشاشة الأولى عنوانها 0x3C"
+     "html": "الشاشة الأولى عنوانها 0x3C",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "الشاشة الثانية لازم يكون عنوانها 0x3D"
+     "html": "الشاشة الثانية لازم يكون عنوانها 0x3D",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -428,23 +396,27 @@
     },
     {
      "t": "li",
-     "html": "From the mobile app, you send a number (1, 2, 3, or 4):1 → 45 minutes2 → 60 minutes (1 hour)3 → 30 minutes4 → 45 minutes"
+     "html": "From the mobile app, you send a number (1, 2, 3, or 4):"
     },
     {
      "t": "li",
-     "html": "1 → 45 minutes"
+     "html": "1 → 45 minutes",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "2 → 60 minutes (1 hour)"
+     "html": "2 → 60 minutes (1 hour)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "3 → 30 minutes"
+     "html": "3 → 30 minutes",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "4 → 45 minutes"
+     "html": "4 → 45 minutes",
+     "lvl": 1
     },
     {
      "t": "li",
@@ -452,19 +424,22 @@
     },
     {
      "t": "li",
-     "html": "During the countdown:If the pushbutton is pressed before the timer ends, the LCD shows “Winner”, the green LED turns ON, and the buzzer beeps.If the timer reaches zero without pressing the button, the LCD shows “Loser”, the red LED turns ON, and the buzzer beeps.When there are 5 minutes left, the buzzer makes a short beep to warn that time is almost finished."
+     "html": "During the countdown:"
     },
     {
      "t": "li",
-     "html": "If the pushbutton is pressed before the timer ends, the LCD shows “Winner”, the green LED turns ON, and the buzzer beeps."
+     "html": "If the pushbutton is pressed before the timer ends, the LCD shows “Winner”, the green LED turns ON, and the buzzer beeps.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If the timer reaches zero without pressing the button, the LCD shows “Loser”, the red LED turns ON, and the buzzer beeps."
+     "html": "If the timer reaches zero without pressing the button, the LCD shows “Loser”, the red LED turns ON, and the buzzer beeps.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "When there are 5 minutes left, the buzzer makes a short beep to warn that time is almost finished."
+     "html": "When there are 5 minutes left, the buzzer makes a short beep to warn that time is almost finished.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -2840,6 +2815,12 @@
      "html": "1"
     },
     {
+     "t": "img",
+     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/01.webp",
+     "w": 652,
+     "h": 900
+    },
+    {
      "t": "p",
      "html": "first, i started with the face i assembled the screens with screw and nuts"
     },
@@ -2848,14 +2829,14 @@
      "html": "2"
     },
     {
-     "t": "p",
-     "html": "then, i put the face in the head and assembled it with t-slots"
+     "t": "img",
+     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/02.webp",
+     "w": 800,
+     "h": 826
     },
     {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/04.webp",
-     "w": 800,
-     "h": 607
+     "t": "p",
+     "html": "then, i put the face in the head and assembled it with t-slots"
     },
     {
      "t": "p",
@@ -2872,12 +2853,6 @@
     {
      "t": "p",
      "html": "4"
-    },
-    {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/05.webp",
-     "w": 800,
-     "h": 800
     },
     {
      "t": "p",
@@ -2905,12 +2880,6 @@
      "html": "i needed to make some part but the machine shifted while it was fabricating so i had to refabricate"
     },
     {
-     "t": "img",
-     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/06.webp",
-     "w": 800,
-     "h": 800
-    },
-    {
      "t": "p",
      "html": "at the design stage and fabrication:"
     },
@@ -2921,6 +2890,12 @@
     {
      "t": "p",
      "html": "while coding i was struggle with the OLED code: at first after get the animation code from github i needed to divide the eyes so i had to see tutorials and changed the dimensions after that while connected the oleds with the Arduino (each one of them worked so good ) the 2 leds refused to work together (by the way i changed the address at the code as menna said) what i discovered is that i had to change the address -physically- for one of them to be different from the other one."
+    },
+    {
+     "t": "img",
+     "src": "/journals/maryam-mohamed-dabous-task-tracking-robot/03.webp",
+     "w": 652,
+     "h": 500
     }
    ]
   },
@@ -2930,58 +2905,59 @@
     {
      "t": "p",
      "html": "i would create a better design and make it more smarter like adding speaker and appliction just for it to insert my tasks details."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1VrZate3MH3OebPjrNQXaqdvluOA5uc3X/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">f*3d fusion design file</a>"
     },
     {
      "t": "p",
-     "html": "f*3d fusion design file"
+     "html": "<a href=\"https://drive.google.com/file/d/1XVP2MRHxoCA6uTufHjGV1BWBWhzWQXDg/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">RDworks file (rld)</a>"
     },
     {
      "t": "p",
-     "html": "RDworks file (rld)"
+     "html": "<a href=\"https://drive.google.com/file/d/13LHw_MnJ7PoYH_mon0izTKWDApptIz-q/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">ai cutting file</a>"
     },
     {
      "t": "p",
-     "html": "ai cutting file"
+     "html": "<a href=\"https://drive.google.com/file/d/1v_FXiF-thDsZob7kXLMy4PJNxlPiuVvK/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printing head (gcode)</a>"
     },
     {
      "t": "p",
-     "html": "3d printing head (gcode)"
+     "html": "<a href=\"https://drive.google.com/file/d/1AVMPbGnmRu6e1ApLbV5X59lhOoV5Dn5I/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3d printing head (stl)</a>"
     },
     {
      "t": "p",
-     "html": "3d printing head (stl)"
+     "html": "<a href=\"https://drive.google.com/file/d/1pcRTm0s3E6sKmFwW-f6BYR5soSLanI02/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">back stl</a>"
     },
     {
      "t": "p",
-     "html": "back stl"
+     "html": "<a href=\"https://drive.google.com/file/d/1v_FXiF-thDsZob7kXLMy4PJNxlPiuVvK/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">back gcode</a>"
     },
     {
      "t": "p",
-     "html": "back gcode"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1OSK64l0urttfcI86Sw0KqSoqXswnZSmo?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">right oled code</a>"
     },
     {
      "t": "p",
-     "html": "right oled code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1WbQoTaoJqXdEs1k0XKKu_0yysb5B6Vkf?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">left oled</a>"
     },
     {
      "t": "p",
-     "html": "left oled"
+     "html": "<a href=\"https://drive.google.com/file/d/13LHw_MnJ7PoYH_mon0izTKWDApptIz-q/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">ai cutting file</a>"
     },
     {
      "t": "p",
-     "html": "ai cutting file"
+     "html": "<a href=\"https://drive.google.com/drive/folders/113gU3P2TdE6rmu067C62oByKRz-qwWRY?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">the 2 oled code</a>"
     },
     {
      "t": "p",
-     "html": "the 2 oled code"
-    },
-    {
-     "t": "p",
-     "html": "timer code"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1GCEkXix8sr5GanA_CPEV2kyTuWAz298_?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">timer code</a>"
     }
    ]
   }

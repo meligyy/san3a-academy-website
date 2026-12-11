@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25w-mennatullahmohammed/weeks/week-1-journal"
   },
@@ -62,7 +58,7 @@
    "yt": "0gnXxQdW0Is"
   }
  ],
- "words": 3048,
+ "words": 2784,
  "thin": false,
  "excerpt": "As an educator, it is my priority to make sure that educational content is accessible to everyone. I have seen students with visual and hearing impairments struggle in the age of adolescence because…",
  "parts": [
@@ -181,18 +177,6 @@
     {
      "t": "li",
      "html": "I then exported the 3D files as STL and Step files. to make sure that they'll be easily imported in the original design."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mennatullah-bissar-accessible-education-device/01.webp",
-     "w": 705,
-     "h": 530
-    },
-    {
-     "t": "img",
-     "src": "/journals/mennatullah-bissar-accessible-education-device/02.webp",
-     "w": 800,
-     "h": 778
     },
     {
      "t": "p",
@@ -372,36 +356,6 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/mennatullah-bissar-accessible-education-device/03.webp",
-     "w": 800,
-     "h": 665
-    },
-    {
-     "t": "p",
-     "html": "MP3 Module + SD card"
-    },
-    {
-     "t": "p",
-     "html": "Speaker"
-    },
-    {
-     "t": "p",
-     "html": "Ultrasonic sensor"
-    },
-    {
-     "t": "p",
-     "html": "OLED"
-    },
-    {
-     "t": "p",
-     "html": "Toggle switch"
-    },
-    {
-     "t": "p",
-     "html": "Push Button"
-    },
-    {
      "t": "h",
      "text": "1. Microcontroller:"
     },
@@ -415,55 +369,65 @@
     },
     {
      "t": "li",
-     "html": "Six Push Buttons – Each button corresponds to either:An English letterAn Arabic letterA numberWhen pressed, a button triggers:A sound output via the MP3 module.A visual representation of the corresponding sign language letter or number on the OLED display."
+     "html": "Six Push Buttons – Each button corresponds to either:"
     },
     {
      "t": "li",
-     "html": "An English letter"
+     "html": "An English letter",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "An Arabic letter"
+     "html": "An Arabic letter",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "A number"
+     "html": "A number",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "When pressed, a button triggers:A sound output via the MP3 module.A visual representation of the corresponding sign language letter or number on the OLED display."
+     "html": "When pressed, a button triggers:",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "A sound output via the MP3 module."
+     "html": "A sound output via the MP3 module.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "A visual representation of the corresponding sign language letter or number on the OLED display."
+     "html": "A visual representation of the corresponding sign language letter or number on the OLED display.",
+     "lvl": 2
     },
     {
      "t": "li",
-     "html": "Toggle Switch – Allows switching between two modes:Sound Mode – The system plays the corresponding letter/number sound.Image Mode – The OLED screen displays the sign language representation of the pressed button."
+     "html": "Toggle Switch – Allows switching between two modes:"
     },
     {
      "t": "li",
-     "html": "Sound Mode – The system plays the corresponding letter/number sound."
+     "html": "Sound Mode – The system plays the corresponding letter/number sound.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Image Mode – The OLED screen displays the sign language representation of the pressed button."
+     "html": "Image Mode – The OLED screen displays the sign language representation of the pressed button.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Ultrasonic Sensor (HC-SR04) – Acts as an energy-saving feature by detecting the presence of a person:If someone is in front of the circuit, the system activates and responds to button presses.If no one is detected, the circuit remains inactive to conserve power."
+     "html": "Ultrasonic Sensor (HC-SR04) – Acts as an energy-saving feature by detecting the presence of a person:"
     },
     {
      "t": "li",
-     "html": "If someone is in front of the circuit, the system activates and responds to button presses."
+     "html": "If someone is in front of the circuit, the system activates and responds to button presses.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If no one is detected, the circuit remains inactive to conserve power."
+     "html": "If no one is detected, the circuit remains inactive to conserve power.",
+     "lvl": 1
     },
     {
      "t": "h",
@@ -568,19 +532,22 @@
     },
     {
      "t": "li",
-     "html": "Logic:Sends a short trigger pulse.Waits for the echo return pulse.Calculates distance based on pulse duration."
+     "html": "Logic:"
     },
     {
      "t": "li",
-     "html": "Sends a short trigger pulse."
+     "html": "Sends a short trigger pulse.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Waits for the echo return pulse."
+     "html": "Waits for the echo return pulse.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Calculates distance based on pulse duration."
+     "html": "Calculates distance based on pulse duration.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -604,10 +571,6 @@
     },
     {
      "t": "p",
-     "html": "6) Setup Function ."
-    },
-    {
-     "t": "p",
      "html": "7) Loop Function (Processing Inputs):"
     },
     {
@@ -616,51 +579,56 @@
     },
     {
      "t": "li",
-     "html": "Reads button presses and responds accordingly based on the toggle switch position:If TOGGLE_PIN_1 is LOW → Play sound via MP3 module.If TOGGLE_PIN_2 is LOW → Display an image on the OLED."
+     "html": "Reads button presses and responds accordingly based on the toggle switch position:"
     },
     {
      "t": "li",
-     "html": "If TOGGLE_PIN_1 is LOW → Play sound via MP3 module."
+     "html": "If TOGGLE_PIN_1 is LOW → Play sound via MP3 module.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If TOGGLE_PIN_2 is LOW → Display an image on the OLED."
+     "html": "If TOGGLE_PIN_2 is LOW → Display an image on the OLED.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Logic:Checks if the toggle switch is in sound mode (TOGGLE_PIN_1 LOW).If button A is pressed → Play audio file 1.If button B is pressed → Play audio file 2.If the toggle switch is in image mode (TOGGLE_PIN_2 LOW).If button A is pressed → Show image \"A\".If button B is pressed → Show image \"B\".Updates button states to detect fresh presses."
+     "html": "Logic:"
     },
     {
      "t": "li",
-     "html": "Checks if the toggle switch is in sound mode (TOGGLE_PIN_1 LOW)."
+     "html": "Checks if the toggle switch is in sound mode (TOGGLE_PIN_1 LOW).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If button A is pressed → Play audio file 1."
+     "html": "If button A is pressed → Play audio file 1.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If button B is pressed → Play audio file 2."
+     "html": "If button B is pressed → Play audio file 2.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If the toggle switch is in image mode (TOGGLE_PIN_2 LOW)."
+     "html": "If the toggle switch is in image mode (TOGGLE_PIN_2 LOW).",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If button A is pressed → Show image \"A\"."
+     "html": "If button A is pressed → Show image \"A\".",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "If button B is pressed → Show image \"B\"."
+     "html": "If button B is pressed → Show image \"B\".",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Updates button states to detect fresh presses."
-    },
-    {
-     "t": "p",
-     "html": "8) Play sound function"
+     "html": "Updates button states to detect fresh presses.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -672,15 +640,17 @@
     },
     {
      "t": "li",
-     "html": "Logic:Compares button state. Based on the button plays the track on the SD card."
+     "html": "Logic:"
     },
     {
      "t": "li",
-     "html": "Compares button state."
+     "html": "Compares button state.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Based on the button plays the track on the SD card."
+     "html": "Based on the button plays the track on the SD card.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -688,11 +658,8 @@
     },
     {
      "t": "li",
-     "html": "The volume chosen \"30\" is also stated in the code."
-    },
-    {
-     "t": "p",
-     "html": "9) Display Image Function"
+     "html": "The volume chosen \"30\" is also stated in the code.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -704,23 +671,27 @@
     },
     {
      "t": "li",
-     "html": "Logic:Clears previous content.Uses the BitMaps as reference. Shows the sign language image.Updates the display."
+     "html": "Logic:"
     },
     {
      "t": "li",
-     "html": "Clears previous content."
+     "html": "Clears previous content.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Uses the BitMaps as reference."
+     "html": "Uses the BitMaps as reference.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Shows the sign language image."
+     "html": "Shows the sign language image.",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "Updates the display."
+     "html": "Updates the display.",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -752,11 +723,11 @@
     },
     {
      "t": "li",
-     "html": "DFMini MP3 Player Library – Used for controlling the MP3 module, this <a href=\"https://www.youtube.com/watch?v=PBdqgHj_AkU\" rel=\"nofollow ugc noopener\" target=\"_blank\">video</a>had a complete guide. Reference:<a href=\"https://github.com/Makuna/DFMiniMp3\" rel=\"nofollow ugc noopener\" target=\"_blank\">GitHub - Makuna/DFMiniMp3</a>."
+     "html": "DFMini MP3 Player Library – Used for controlling the MP3 module, this <a href=\"https://www.youtube.com/watch?v=PBdqgHj_AkU\" rel=\"nofollow ugc noopener\" target=\"_blank\">video</a> had a complete guide. Reference: <a href=\"https://github.com/Makuna/DFMiniMp3\" rel=\"nofollow ugc noopener\" target=\"_blank\">GitHub - Makuna/DFMiniMp3</a>."
     },
     {
      "t": "li",
-     "html": "Adafruit SSD1306 OLED Display Library – Used for managing the OLED display and rendering graphics. Reference:<a href=\"https://www.instructables.com/How-to-Display-Images-on-OLED-Using-Arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Instructables</a>."
+     "html": "Adafruit SSD1306 OLED Display Library – Used for managing the OLED display and rendering graphics. Reference: <a href=\"https://www.instructables.com/How-to-Display-Images-on-OLED-Using-Arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Instructables</a>."
     },
     {
      "t": "li",
@@ -863,7 +834,7 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/mennatullah-bissar-accessible-education-device/04.webp",
+     "src": "/journals/mennatullah-bissar-accessible-education-device/01.webp",
      "w": 800,
      "h": 800
     },
@@ -915,26 +886,27 @@
     {
      "t": "p",
      "html": "And increasing the Arduino memory to support the very large bitmaps."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1dZEGRts4TUe5aluE4m3Mw4-Y-Sfk9iqs?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">TactiBee code. ino + MP3 library</a>"
     },
     {
      "t": "p",
-     "html": "TactiBee code. ino + MP3 library"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1pqpoydaLHmgn2hBgJSRqJdT5imLs07T2?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design DXF files</a>"
     },
     {
      "t": "p",
-     "html": "Design DXF files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1ga_qE3-cEuxHpbaDgixSyIlkiV9lDUWd?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design STL files</a>"
     },
     {
      "t": "p",
-     "html": "Design STL files"
-    },
-    {
-     "t": "p",
-     "html": "Design F3D files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/166fuB8BuYNzmpvqwqKzJnQtW-1KaKqcZ?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Design F3D files</a>"
     }
    ]
   }

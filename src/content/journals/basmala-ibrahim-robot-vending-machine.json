@@ -12,10 +12,6 @@
  "site": "https://sites.google.com/san3atech.com/md25s-basmala-ibrahim",
  "pages": [
   {
-   "title": "Home",
-   "url": "https://sites.google.com/san3atech.com/md25s-basmala-ibrahim/home"
-  },
-  {
    "title": "Week 1 – Journal",
    "url": "https://sites.google.com/san3atech.com/md25s-basmala-ibrahim/week-1-journal"
   },
@@ -62,7 +58,7 @@
   "h": 762
  },
  "videos": [],
- "words": 1131,
+ "words": 1100,
  "thin": false,
  "excerpt": "The idea of my project is to design a smart robot-shaped vending machine Instead of the traditional way of pressing buttons, this machine is interactive – when children or guests point at the robot,…",
  "parts": [
@@ -83,12 +79,6 @@
      "text": "Software I used"
     },
     {
-     "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/01.webp",
-     "w": 283,
-     "h": 250
-    },
-    {
      "t": "p",
      "html": "360 fusion for 2D and3D modelling"
     },
@@ -106,31 +96,11 @@
     },
     {
      "t": "p",
-     "html": "overall design"
-    },
-    {
-     "t": "p",
      "html": "Body parts"
     },
     {
      "t": "p",
-     "html": "front"
-    },
-    {
-     "t": "p",
-     "html": "right side"
-    },
-    {
-     "t": "p",
-     "html": "back (made by projection )"
-    },
-    {
-     "t": "p",
      "html": "left side (used copy &amp; past tool)"
-    },
-    {
-     "t": "p",
-     "html": "parts in the back"
     },
     {
      "t": "p",
@@ -146,23 +116,7 @@
     },
     {
      "t": "p",
-     "html": "head part"
-    },
-    {
-     "t": "p",
-     "html": "bottom part"
-    },
-    {
-     "t": "p",
      "html": "sides part (the second side, I copied and pasted it )"
-    },
-    {
-     "t": "p",
-     "html": "top part"
-    },
-    {
-     "t": "p",
-     "html": "Front part"
     },
     {
      "t": "h",
@@ -193,22 +147,14 @@
      "html": "Printer: Prusa MK3 3D Printer/ Prusa MK3 S Plus 3D Printer"
     },
     {
+     "t": "img",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/01.webp",
+     "w": 661,
+     "h": 490
+    },
+    {
      "t": "p",
      "html": "PLA"
-    },
-    {
-     "t": "p",
-     "html": "holder for spring"
-    },
-    {
-     "t": "p",
-     "html": "shaft"
-    },
-    {
-     "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/02.webp",
-     "w": 617,
-     "h": 656
     }
    ]
   },
@@ -238,12 +184,6 @@
     {
      "t": "li",
      "html": "connect in2 with pin 6"
-    },
-    {
-     "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/03.webp",
-     "w": 624,
-     "h": 756
     },
     {
      "t": "li",
@@ -308,6 +248,12 @@
     {
      "t": "li",
      "html": "9V adaptor → used to power the DC motor through the H-Bridge module, since the motor requires high voltage, then the 9V is transferred to 5V through the Vin pin in the Arduino"
+    },
+    {
+     "t": "img",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/02.webp",
+     "w": 800,
+     "h": 326
     }
    ]
   },
@@ -317,10 +263,6 @@
     {
      "t": "p",
      "html": "For programming, I used this app"
-    },
-    {
-     "t": "p",
-     "html": "Arduino IDE"
     },
     {
      "t": "p",
@@ -753,7 +695,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/04.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/03.webp",
      "w": 800,
      "h": 1170
     },
@@ -763,7 +705,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/05.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/04.webp",
      "w": 800,
      "h": 696
     },
@@ -790,12 +732,6 @@
      "html": "First problem: when I downloaded the holder, it was meshed, so I can't make a join between it and the DC motor"
     },
     {
-     "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/06.webp",
-     "w": 800,
-     "h": 568
-    },
-    {
      "t": "p",
      "html": "1) I used generate face group"
     },
@@ -813,10 +749,6 @@
     },
     {
      "t": "p",
-     "html": "I made it parametric"
-    },
-    {
-     "t": "p",
      "html": "Then I joined for it and the DC motor"
     },
     {
@@ -826,6 +758,12 @@
     {
      "t": "p",
      "html": "so I used a Foam headband insert between the 2 sides of the spring to reduce this noise"
+    },
+    {
+     "t": "img",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/05.webp",
+     "w": 800,
+     "h": 433
     }
    ]
   },
@@ -835,26 +773,27 @@
     {
      "t": "p",
      "html": "I would make the head move by a servo motor and make space for another spring for candy"
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1m9GW0tBtBZbm1HMuFuy73btfkM40mB1B?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">DXF files</a>"
     },
     {
      "t": "p",
-     "html": "DXF files"
+     "html": "<a href=\"https://drive.google.com/file/d/1eAj9HE1NRAF5R1rOaNi62Cff52uXrs49/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">fusion files</a>"
     },
     {
      "t": "p",
-     "html": "fusion files"
+     "html": "<a href=\"https://drive.google.com/file/d/16H8Ddv1wHajjKH_zloCs_XKxtS_E6_PJ/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">arduino code</a>"
     },
     {
      "t": "p",
-     "html": "arduino code"
-    },
-    {
-     "t": "p",
-     "html": "stl files"
+     "html": "<a href=\"https://drive.google.com/drive/folders/1BMzds7EIRtAnTGJcVbyuFOyXjeeqTwkd?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">stl files</a>"
     }
    ]
   }

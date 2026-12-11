@@ -58,7 +58,7 @@
   "h": 619
  },
  "videos": [],
- "words": 1473,
+ "words": 1466,
  "thin": false,
  "excerpt": "The Tesla CyberTruck is a super truck with very high torque that can pull up to 3x its weight. I was inspired by this car model. It also has some very wild features like the evasion system and the…",
  "parts": [
@@ -102,13 +102,7 @@
      "t": "img",
      "src": "/journals/omar-elgendy-smart-dababa/01.webp",
      "w": 800,
-     "h": 424
-    },
-    {
-     "t": "img",
-     "src": "/journals/omar-elgendy-smart-dababa/02.webp",
-     "w": 760,
-     "h": 462
+     "h": 518
     }
    ]
   },
@@ -177,7 +171,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/omar-elgendy-smart-dababa/03.webp",
+     "src": "/journals/omar-elgendy-smart-dababa/02.webp",
      "w": 800,
      "h": 731
     },
@@ -228,12 +222,6 @@
      "html": "As for the electrical parts, their screw locations were pre-made in the design and cut on the laser cutter. They were connected using M3 nuts and screws. We also have 2 (+) openings to run wires under the car chassis."
     },
     {
-     "t": "img",
-     "src": "/journals/omar-elgendy-smart-dababa/04.webp",
-     "w": 503,
-     "h": 399
-    },
-    {
      "t": "p",
      "html": "The implementation was as shown in the design. The M3 screws were a perfect fit in their places and fixed the electronics and parts with nuts from the bottom of the base part. When screwing the electronics into place, make sure not to apply high tension on the screw to avoid breaking your electronics. Use as little tension as possible with just enough to fix your component in place."
     },
@@ -243,9 +231,15 @@
     },
     {
      "t": "img",
-     "src": "/journals/omar-elgendy-smart-dababa/05.webp",
+     "src": "/journals/omar-elgendy-smart-dababa/03.webp",
      "w": 800,
      "h": 601
+    },
+    {
+     "t": "img",
+     "src": "/journals/omar-elgendy-smart-dababa/04.webp",
+     "w": 800,
+     "h": 1066
     },
     {
      "t": "p",
@@ -280,12 +274,6 @@
     {
      "t": "p",
      "html": "While making any laser cutting project, take care of your parameters very well like the laser focus, kerf, and power."
-    },
-    {
-     "t": "img",
-     "src": "/journals/omar-elgendy-smart-dababa/06.webp",
-     "w": 500,
-     "h": 324
     }
    ]
   },
@@ -295,38 +283,35 @@
     {
      "t": "p",
      "html": "I would include another battery and upgrade the enclosure of the car. The extra battery will be to provide a higher power balance for the car as it consumes very huge amounts of power for a 7.4 battery. The better enclosure would include a mount for the batteries and better wire placement and organisation."
-    },
+    }
+   ]
+  },
+  {
+   "key": "files",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Final Project Design Files"
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1WHJ9aRH9PNQT7mv9oQFzul7cIF7jPKws/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Front Bumper [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Front Bumper [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1OACgzrwLcaX877kVQhE9OpIN-w5AyM-c/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Base [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Base [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1O8HShHt15XgswAWAwa2X0AOBDVr4zYqE/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back Bumper [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Back Bumper [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1uJEMe8JuSCAVtIWG2l35CHbinr_oEojF/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Separator [DXF]</a>"
     },
     {
      "t": "p",
-     "html": "Separator [DXF]"
+     "html": "<a href=\"https://drive.google.com/file/d/1nuP39DCn_J0zg93lx2w8TzP5wl0E5P2f/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code [.ino]</a>"
     },
     {
      "t": "p",
-     "html": "Side Panel [DXF]"
-    },
-    {
-     "t": "p",
-     "html": "Arduino Code [.ino]"
-    },
-    {
-     "t": "p",
-     "html": "Car Project [.f3d]"
+     "html": "<a href=\"https://drive.google.com/file/d/1F8yXrhB0_mlmuy8GJaHootZyl9ceu0hB/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Car Project [.f3d]</a>"
     }
    ]
   }

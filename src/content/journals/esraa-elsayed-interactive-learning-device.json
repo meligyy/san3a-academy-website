@@ -62,7 +62,7 @@
   "h": 1280
  },
  "videos": [],
- "words": 774,
+ "words": 723,
  "thin": false,
  "excerpt": "to Solve the problem of traditional education and provide information in an interactive and enjoyable manner.",
  "parts": [
@@ -93,12 +93,6 @@
     {
      "t": "p",
      "html": "Software"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-elsayed-interactive-learning-device/01.webp",
-     "w": 450,
-     "h": 450
     },
     {
      "t": "h",
@@ -198,15 +192,13 @@
     },
     {
      "t": "p",
-     "html": "1000 ohm resistor"
-    },
-    {
-     "t": "p",
      "html": "jumpers For connecting electrical components with each other."
     },
     {
-     "t": "p",
-     "html": "breadboard"
+     "t": "img",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/01.webp",
+     "w": 500,
+     "h": 394
     },
     {
      "t": "p",
@@ -218,10 +210,6 @@
     },
     {
      "t": "p",
-     "html": "Speaker"
-    },
-    {
-     "t": "p",
      "html": "The DF Player mini mp3 player is used to store the sound tracks on it."
     },
     {
@@ -229,38 +217,12 @@
      "html": "An USB cable for uploading the code on the Arduino"
     },
     {
-     "t": "p",
-     "html": "push button"
-    },
-    {
      "t": "h",
      "text": "materials and machine"
     },
     {
      "t": "p",
-     "html": "\"PRUSA Printer \""
-    },
-    {
-     "t": "p",
      "html": "I3 MK2"
-    },
-    {
-     "t": "p",
-     "html": "Acrylic colors"
-    },
-    {
-     "t": "p",
-     "html": "transparent PLA filament"
-    },
-    {
-     "t": "p",
-     "html": "black PLA filament"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-elsayed-interactive-learning-device/02.webp",
-     "w": 500,
-     "h": 500
     },
     {
      "t": "h",
@@ -373,15 +335,17 @@
     },
     {
      "t": "li",
-     "html": "When you press a certain button, a certain sound plays.Action: audio file (mp3 file)User Input: push buttons"
+     "html": "When you press a certain button, a certain sound plays."
     },
     {
      "t": "li",
-     "html": "Action: audio file (mp3 file)"
+     "html": "Action: audio file (mp3 file)",
+     "lvl": 1
     },
     {
      "t": "li",
-     "html": "User Input: push buttons"
+     "html": "User Input: push buttons",
+     "lvl": 1
     },
     {
      "t": "p",
@@ -397,13 +361,7 @@
     },
     {
      "t": "p",
-     "html": "<a href=\"https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.google.com/url?q=https%3A%2F%2Fwiki.dfrobot.com%2FDFPlayer_Mini_SKU_DFR0299&amp;sa=D</a>"
-    },
-    {
-     "t": "img",
-     "src": "/journals/esraa-elsayed-interactive-learning-device/03.webp",
-     "w": 800,
-     "h": 450
+     "html": "<a href=\"https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299</a>"
     }
    ]
   },
@@ -481,13 +439,13 @@
     },
     {
      "t": "img",
-     "src": "/journals/esraa-elsayed-interactive-learning-device/04.webp",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/02.webp",
      "w": 800,
      "h": 1067
     },
     {
      "t": "img",
-     "src": "/journals/esraa-elsayed-interactive-learning-device/05.webp",
+     "src": "/journals/esraa-elsayed-interactive-learning-device/03.webp",
      "w": 800,
      "h": 1067
     }
@@ -520,34 +478,6 @@
     {
      "t": "p",
      "html": "I'm going to make my design bigger to let in the LED strip, it was going to be a great thing for kids."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "DNA [stl]"
-    },
-    {
-     "t": "p",
-     "html": "box cover [stl]"
-    },
-    {
-     "t": "p",
-     "html": "DNA box [stl]"
-    },
-    {
-     "t": "p",
-     "html": "arduino code"
-    },
-    {
-     "t": "p",
-     "html": "DNA [f3d]"
-    },
-    {
-     "t": "p",
-     "html": "DNA box[f3d]"
     }
    ]
   }

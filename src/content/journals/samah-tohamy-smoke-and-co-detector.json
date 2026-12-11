@@ -55,10 +55,10 @@
  "cover": {
   "src": "/journals/samah-tohamy-smoke-and-co-detector/cover.jpg",
   "w": 1000,
-  "h": 753
+  "h": 752
  },
  "videos": [],
- "words": 1414,
+ "words": 1593,
  "thin": false,
  "excerpt": "",
  "parts": [
@@ -143,12 +143,6 @@
      "html": "After all of that I had been joined all parts together and the electronic components."
     },
     {
-     "t": "img",
-     "src": "/journals/samah-tohamy-smoke-and-co-detector/01.webp",
-     "w": 800,
-     "h": 446
-    },
-    {
      "t": "h",
      "text": "Machine:"
     },
@@ -217,12 +211,6 @@
      "html": "Close the door of the machine and click start."
     },
     {
-     "t": "img",
-     "src": "/journals/samah-tohamy-smoke-and-co-detector/02.webp",
-     "w": 800,
-     "h": 453
-    },
-    {
      "t": "h",
      "text": "Machine:"
     },
@@ -273,8 +261,84 @@
    ]
   },
   {
-   "key": "programming",
+   "key": "electronics",
    "blocks": [
+    {
+     "t": "p",
+     "html": "1.Arduino uno board:"
+    },
+    {
+     "t": "p",
+     "html": "The board used for the connections of breadboard containing wires and the remaining wires of the components."
+    },
+    {
+     "t": "p",
+     "html": "3. CO and smoke sensor:"
+    },
+    {
+     "t": "p",
+     "html": "The sensor is detecting the presence of smoke and CO (input)"
+    },
+    {
+     "t": "p",
+     "html": "5.Resistor:"
+    },
+    {
+     "t": "p",
+     "html": "The 220 ohm resistor used to reduce the flow of current in order to give the required amount of electric current for each component."
+    },
+    {
+     "t": "p",
+     "html": "7. Arduino Cable:"
+    },
+    {
+     "t": "p",
+     "html": "The cable used to connect the Arduino uno board with PC to allow the board programming."
+    },
+    {
+     "t": "p",
+     "html": "9. Bottom:"
+    },
+    {
+     "t": "p",
+     "html": "I used bottom to make the circuit turn on and turn off. (input)"
+    },
+    {
+     "t": "p",
+     "html": "2. Breadboard:"
+    },
+    {
+     "t": "p",
+     "html": "This board used to connect the components with the Arduino board in order to reduce the number of used wires."
+    },
+    {
+     "t": "p",
+     "html": "4. LED:"
+    },
+    {
+     "t": "p",
+     "html": "LED used to be green at the save mode and when the CO or smoke level increase green LED will be turn off and the red one will be turned on. (output)"
+    },
+    {
+     "t": "p",
+     "html": "6. Jumper wires:"
+    },
+    {
+     "t": "p",
+     "html": "Those wires used for connections between component, breadboard, and Arduino board."
+    },
+    {
+     "t": "p",
+     "html": "8. Buzzer:"
+    },
+    {
+     "t": "p",
+     "html": "The buzzer to give sound with the increasing level of smoke and CO. (output)"
+    },
+    {
+     "t": "p",
+     "html": "I used LCD to print the mode either save or not. (output)"
+    },
     {
      "t": "p",
      "html": "According to the circuit, I used 2 LEDs (one is red and the other is green. I connected with two resistors (220 ohm) to reduce the current reaches to them. And I connect the positive of the LEDs as the following:"
@@ -380,7 +444,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/samah-tohamy-smoke-and-co-detector/03.webp",
+     "src": "/journals/samah-tohamy-smoke-and-co-detector/01.webp",
      "w": 800,
      "h": 1063
     }
@@ -400,42 +464,6 @@
     {
      "t": "li",
      "html": "fabricated the sides of the enclosure with much length to contain the component freely."
-    },
-    {
-     "t": "h",
-     "text": "Final Project Design Files"
-    },
-    {
-     "t": "p",
-     "html": "Arduino file"
-    },
-    {
-     "t": "p",
-     "html": "Top.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Front.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Back.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Right. dxf"
-    },
-    {
-     "t": "p",
-     "html": "Left.dxf"
-    },
-    {
-     "t": "p",
-     "html": "Bird. Stl"
-    },
-    {
-     "t": "p",
-     "html": "Enclosure.f3d"
     }
    ]
   }
