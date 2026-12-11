@@ -37,7 +37,7 @@ const T = ar
       stats: { chapters: (n) => arN(n, 'فصول', 'فصل'), photos: (n) => arN(n, 'صور', 'صورة'), videos: (n) => arN(n, 'فيديوهات', 'فيديو'), code: (n) => arN(n, 'سطور كود', 'سطر كود'), mins: (n) => arN(n, 'دقايق قراءة', 'دقيقة قراءة') },
       statsLabel: 'اليوميات بالأرقام', code: 'كود', lines: (n) => `${num(n)} ${arN(n, 'سطور', 'سطر')}`,
       copy: 'انسخ', copied: 'اتنسخ', copyLabel: 'انسخ الكود', showAll: (n) => `اعرض الـ${num(n)} سطر كلهم`, showLess: 'اعرض أقل',
-      read: 'اتقرا', top: 'لأول الصفحة', zoom: 'كبّر الصورة', lbClose: 'اقفل', lbPrev: 'الصورة اللي قبلها', lbNext: 'الصورة اللي بعدها', lbOf: 'من',
+      read: 'اتقرا', top: 'لأول الصفحة', zoom: 'كبّر الصورة', viewer: 'عارض الصور', lbClose: 'اقفل', lbPrev: 'الصورة اللي قبلها', lbNext: 'الصورة اللي بعدها', lbOf: 'من',
     }
   : {
       kicker: 'Maker Journal', journals: 'Maker Journals', by: 'By', fp: 'Maker Diploma final project', untitled: 'Final project',
@@ -51,7 +51,7 @@ const T = ar
       stats: { chapters: (n) => (n === 1 ? 'chapter' : 'chapters'), photos: (n) => (n === 1 ? 'photo' : 'photos'), videos: (n) => (n === 1 ? 'video' : 'videos'), code: (n) => (n === 1 ? 'line of code' : 'lines of code'), mins: () => 'min read' },
       statsLabel: 'The journal in numbers', code: 'Code', lines: (n) => `${n} ${n === 1 ? 'line' : 'lines'}`,
       copy: 'Copy', copied: 'Copied', copyLabel: 'Copy the code', showAll: (n) => `Show all ${n} lines`, showLess: 'Show less',
-      read: 'read', top: 'Back to top', zoom: 'Open the photo larger', lbClose: 'Close', lbPrev: 'Previous photo', lbNext: 'Next photo', lbOf: 'of',
+      read: 'read', top: 'Back to top', zoom: 'Open the photo larger', viewer: 'Photo viewer', lbClose: 'Close', lbPrev: 'Previous photo', lbNext: 'Next photo', lbOf: 'of',
     };
 const title = j.project || T.untitled;
 const round = roundLabel(j.round, lang);
@@ -90,10 +90,13 @@ const span = (n, N) => {
 };
 // a paragraph written in Arabic reads right to left inside the English journal
 const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); if (/[;{}]|\/\/|\w\(/.test(t)) return false; return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
+const say = (h) => (rtl(h) ? { lang: 'ar', dir: 'rtl' } : { lang: 'en', dir: 'auto' });
 const body = (h) => h.replace(/\n/g, '<br>').replace(/<\/a>/g, `<span class="sr-only" lang="${lang}"> (${L.new_tab})</span></a>`);
 let vidN = 0, codeN = 0;
 // a code box: its coloured lines, language and size; long boxes open folded (journal.js)
+const nVid = all.filter((b) => b.t === 'video').length;
 const prep = (b) => {
+  if (b.t === 'video') return { ...b, n: ++vidN };
   if (b.t !== 'code') return b;
   const h = highlight(b.text, b.lang);
   return { ...b, html: h.html, lines: h.lines, lab: (LANG_LABEL[b.lang] || LANG_LABEL.code)[lang], slim: h.lines < 3, fold: h.lines > COLLAPSE, id: `jr-code-${++codeN}` };
@@ -130,9 +133,9 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     <header class="jr-hero" data-jr-hero>
       <div class:list={['container', 'jr-hero-in', !j.cover && 'jr-hero-in--one']}>
         <div class="jr-hero-txt">
-          <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title }]} />
-          <span class="eyebrow"><span class="diamond"></span>{T.kicker} · {round}</span>
-          <h1 class="jr-title" lang="en" dir="auto">{title}</h1>
+          <Breadcrumb lang={lang} items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title, lang: 'en' }]} />
+          <span class="eyebrow"><span class="diamond"></span><span lang="en">{T.kicker}</span> · {round}</span>
+          <h1 class="jr-title" id="jr-top" tabindex="-1" lang="en" dir="auto">{title}</h1>
           <p class="jr-by">{T.by} <b lang="en" dir="auto">{j.name}</b><span class="jr-dot" aria-hidden="true">·</span>{T.fp}</p>
           {tags.length > 0 && <ul class="jr-tags">{tags.map((t) => <li>{t}</li>)}</ul>}
           <div class="jr-actions">
@@ -181,7 +184,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
             <p class="jr-rail-foot" data-jr-meter hidden>
               <svg class="jr-ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" /><circle class="jr-ring-v" cx="18" cy="18" r="15.5" pathLength="100" /></svg>
               <span><b data-jr-pct>{ar ? '٠٪' : '0%'}</b> {T.read}</span>
-              <a href="#top" data-jr-top>{T.top}</a>
+              <a href="#jr-top" data-jr-top>{T.top}</a>
             </p>
           </nav>
         </>
@@ -198,9 +201,9 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
             </header>
             <div class="jr-text" dir="ltr">
               {groups(p.blocks).map(prep).map((b) => (
-                b.t === 'h' ? (b.html ? <h3 dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} /> : <h3 dir="auto" lang={rtl(b.text) ? 'ar' : 'en'}>{b.text}</h3>)
-                : b.t === 'p' ? <p dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} />
-                : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} dir="auto" lang={rtl(li.html) ? 'ar' : 'en'} set:html={body(li.html)} />)}</ul>
+                b.t === 'h' ? (b.html ? <h3 {...say(b.html)} set:html={body(b.html)} /> : <h3 {...say(b.text)}>{b.text}</h3>)
+                : b.t === 'p' ? <p {...say(b.html)} set:html={body(b.html)} />
+                : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} {...say(li.html)} set:html={body(li.html)} />)}</ul>
                 : b.t === 'imgs' ? (
                   <div class:list={['jr-gal', b.items.length === 1 ? 'jr-gal--1' : 'jr-gal--n']}>
                     {b.items.map((im, n) => (
@@ -215,27 +218,27 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
                 )
                 : b.t === 'code' ? (
                   <figure class:list={['jr-code', b.slim && 'jr-code--slim', 'reveal']} dir="ltr" data-code>
-                    <figcaption class:list={['jr-code-bar', b.slim && 'sr-only']}>
+                    <figcaption class:list={['jr-code-bar', b.slim && 'sr-only']} id={`${b.id}-cap`}>
                       <span class="jr-code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
                       <span class="jr-code-lang" lang={lang} dir="auto">{T.code} · {b.lab}</span>
                       <span class="jr-code-n" lang={lang} dir="auto">{T.lines(b.lines)}</span>
                     </figcaption>
-                    <pre id={b.id} tabindex="0" data-lines={b.lines} data-fold={b.fold ? '' : undefined}><code set:html={b.html} /></pre>
-                    <button type="button" class="jr-code-copy" data-copy-btn hidden lang={lang}><Icon name="copy" /><span data-copy-t>{T.copy}</span><span class="sr-only"> ({T.copyLabel})</span></button>
+                    <pre id={b.id} lang="en" translate="no" tabindex="0" data-lines={b.lines} data-fold={b.fold ? '' : undefined}><code set:html={b.html} /></pre>
+                    <button type="button" class="jr-code-copy" data-copy-btn hidden lang={lang} aria-describedby={`${b.id}-cap`}><Icon name="copy" /><span data-copy-t>{T.copy}</span></button>
                     {b.fold && <button type="button" class="jr-code-more" data-more aria-expanded="true" aria-controls={b.id} hidden lang={lang} data-all={T.showAll(b.lines)}>{T.showLess}</button>}
                   </figure>
                 )
                 : b.t === 'video' && b.yt ? (
-                  <a class="jr-vid reveal" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${++vidN} (YouTube)`}>
+                  <a class="jr-vid reveal" dir={ar ? 'rtl' : 'ltr'} href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${b.n} (YouTube)`}>
                     <span class="jr-vid-play"><Icon name="play" /></span>
-                    <span class="jr-vid-t"><b lang={lang}>{T.video}</b><small lang={lang}>{T.ytSub}</small></span>
+                    <span class="jr-vid-t"><b lang={lang}>{T.video}{nVid > 1 && <span class="sr-only"> {num(b.n)} {T.lbOf} {num(nVid)}</span>}</b><small lang={lang}>{T.ytSub}</small></span>
                     <span class="sr-only" data-newtab lang={lang}> (YouTube, {L.new_tab})</span>
                   </a>
                 )
                 : b.t === 'video' && b.drive ? (
-                  <a class="jr-vid jr-vid--link reveal" href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener">
+                  <a class="jr-vid jr-vid--link reveal" dir={ar ? 'rtl' : 'ltr'} href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener">
                     <span class="jr-vid-play"><Icon name="play" /></span>
-                    <span class="jr-vid-t"><b lang={lang}>{T.videoDrive}</b><small lang={lang}>{T.driveSub}</small></span>
+                    <span class="jr-vid-t"><b lang={lang}>{T.videoDrive}{nVid > 1 && <span class="sr-only"> {num(b.n)} {T.lbOf} {num(nVid)}</span>}</b><small lang={lang}>{T.driveSub}</small></span>
                     <Icon name="arrow" class="jr-vid-go" />
                   </a>
                 )
@@ -259,7 +262,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     </div>
 
     {/* the photo viewer (journal.js); without JavaScript a photo link opens the photo itself */}
-    <dialog class="jr-lb" aria-label={T.zoom} data-lb-dialog lang={lang}>
+    <dialog class="jr-lb" aria-label={T.viewer} data-lb-dialog lang={lang}>
       <figure class="jr-lb-fig" data-lb-fig><img alt="" data-lb-img /><figcaption data-lb-cap data-of={T.lbOf}></figcaption></figure>
       <button type="button" class="jr-lb-btn jr-lb-x" data-lb-close><Icon name="close" /><span class="sr-only">{T.lbClose}</span></button>
       <button type="button" class="jr-lb-btn jr-lb-prev" data-lb-prev><Icon name="chevron" /><span class="sr-only">{T.lbPrev}</span></button>
@@ -386,7 +389,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-text :global(li::marker) { color: var(--red); }
   .jr-text :global(li.jr-sub) { margin-inline-start: 1.4em; list-style-type: circle; }
   .jr-text :global(a) { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
-  .jr-text :global([dir="rtl"]) { font-family: var(--f-body-ar, inherit); text-align: right; }
+  .jr-text :global([lang="ar"]) { font-family: var(--f-ar); }
   .jr-text :global(:not(pre) > code) { padding: .12em .42em; border-radius: 5px; background: var(--paper-3); color: var(--wine); font-family: var(--f-mono); font-size: .88em; overflow-wrap: anywhere; }
 
   /* photos: one on its own, or a gallery; each opens larger (journal.js) */
@@ -417,18 +420,21 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-code pre:focus-visible { outline: 2px solid #ff8fa3; outline-offset: -2px; }
   .jr-code code { display: block; min-width: max-content; padding-inline-end: 20px; }
   .jr-code :global(.cl) { counter-increment: ln; }
-  .jr-code :global(.cl)::before { content: counter(ln); display: inline-block; width: 3.4ch; margin-inline-end: 1.6ch; padding-inline-end: .6ch; text-align: right; color: #8c727c; border-inline-end: 1px solid rgba(255, 255, 255, .08); -webkit-user-select: none; user-select: none; }
-  .jr-code--slim { margin: 12px 0 16px; border-radius: 10px; }
-  .jr-code--slim pre { padding: 11px 104px 11px 16px; }
+  .jr-code :global(.cl)::before { content: counter(ln); display: inline-block; width: 3.4ch; margin-inline-end: 1.6ch; padding-inline-end: .6ch; text-align: right; color: #9a808a; border-inline-end: 1px solid rgba(255, 255, 255, .08); -webkit-user-select: none; user-select: none; }
+  .jr-code--slim { display: flex; align-items: center; margin: 12px 0 16px; border-radius: 10px; }
+  .jr-code--slim pre { flex: 1; min-width: 0; padding: 11px 12px 11px 16px; }
   .jr-code--slim :global(.cl)::before { display: none; }
   .jr-code-copy { position: absolute; inset-block-start: 6px; inset-inline-end: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 11px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 7px; background: rgba(255, 255, 255, .06); color: #f3e9ee; font: 600 .8rem/1 var(--f-body); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
   .jr-code-copy :global(svg) { width: 15px; height: 15px; }
   .jr-code-copy:hover, .jr-code-copy:focus-visible { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .3); }
   .jr-code-copy.is-done { background: #1f6f3d; border-color: #2c9a55; color: #fff; }
-  .jr-code--slim .jr-code-copy { inset-block-start: 50%; transform: translateY(-50%); }
+  .jr-code--slim .jr-code-copy { position: static; flex: none; margin-inline-end: 8px; }
   .jr-code.is-folded pre { max-height: calc(1.62em * 18 + 14px); overflow-y: hidden; -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent); mask-image: linear-gradient(180deg, #000 62%, transparent); }
   .jr-code-more { display: block; width: 100%; padding: 13px 16px; border: 0; border-top: 1px solid rgba(255, 255, 255, .08); background: #24121b; color: #ffb3c0; font: 700 .88rem/1.2 var(--f-body); cursor: pointer; }
   .jr-code-more:hover, .jr-code-more:focus-visible { background: #2f1823; color: #fff; }
+  .jr-code-more:focus-visible { outline: 3px solid #ff8fa3; outline-offset: -3px; }
+  .jr-rail ol a:focus-visible { outline-offset: -3px; }
+  .jr-title:focus:not(:focus-visible) { outline: none; }
   .jr-code :global(.c-com) { color: #b49aa6; font-style: italic; }
   .jr-code :global(.c-str) { color: #a5e6b8; }
   .jr-code :global(.c-pre) { color: #ffa77a; }
@@ -441,7 +447,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   /* videos: YouTube plays here (journal.js); Drive opens in a new tab */
   .jr-vid { position: relative; display: flex; align-items: center; gap: 16px; margin: 14px 0 18px; padding: 14px 18px 14px 14px; border-radius: 14px; overflow: hidden; text-decoration: none !important; color: #fff !important;
     background: radial-gradient(420px 140px at 0% 50%, rgba(207, 32, 39, .55), transparent 70%), linear-gradient(120deg, var(--night), var(--plum)); box-shadow: 0 16px 34px -22px rgba(36, 13, 24, .8); transition: transform .35s var(--ease), box-shadow .35s; }
-  :global(html[dir="rtl"]) .jr-vid { padding: 14px 14px 14px 18px; }
+  .jr-vid[dir="rtl"] { padding: 14px 14px 14px 18px; background: radial-gradient(420px 140px at 100% 50%, rgba(207, 32, 39, .55), transparent 70%), linear-gradient(240deg, var(--night), var(--plum)); }
   .jr-vid:hover { transform: translateY(-2px); box-shadow: 0 22px 40px -22px rgba(36, 13, 24, .85); }
   .jr-vid-play { position: relative; flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--red); transition: transform .35s var(--ease); }
   .jr-vid-play::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .35); transform: scale(.9); opacity: 0; transition: transform .5s var(--ease), opacity .5s; }
@@ -452,7 +458,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-vid-t b { font-family: var(--f-sub); font-size: 1.04rem; }
   .jr-vid-t small { font-size: .84rem; color: var(--on-dark-2); }
   .jr-vid :global(.jr-vid-go) { margin-inline-start: auto; width: 22px; height: 22px; opacity: .8; }
-  :global(html[dir="rtl"]) .jr-vid :global(.jr-vid-go) { transform: scaleX(-1); }
+  .jr-vid[dir="rtl"] :global(.jr-vid-go) { transform: scaleX(-1); }
   :global(.jr-iframe) { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; margin: 14px 0 18px; border: 0; border-radius: 14px; background: #000; }
 
   /* ---------- after the journal ---------- */
@@ -490,7 +496,11 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-rel-card:hover img { transform: scale(1.05); }
   .jr-rel-card > span:last-child { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 18px; }
   .jr-rel-card small { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--red); }
-  :global(html[lang="ar"]) .jr-rel-card small { letter-spacing: 0; font-size: .84rem; }
+  :global(html[lang="ar"]) .jr-rel-card small { letter-spacing: 0; font-size: .9rem; }
+  /* Arabic: small text no smaller than the site's Arabic labels (13.5px) and notes (14px) */
+  :global(html[lang="ar"]) .jr-rail .n, :global(html[lang="ar"]) .jr-now ol a .n, :global(html[lang="ar"]) .jr-code-copy,
+  :global(html[lang="ar"]) .jr-code-bar, :global(html[lang="ar"]) .jr-tags li, :global(html[lang="ar"]) .jr-pn-a span { font-size: .9rem; }
+  :global(html[lang="ar"]) .jr-vid-t small, :global(html[lang="ar"]) .jr-stats span, :global(html[lang="ar"]) .jr-rail-foot { font-size: .95rem; }
   .jr-rel-card b { font-family: var(--f-sub); font-size: 1.04rem; color: var(--ink); }
   .jr-rel-card > span > span { font-size: .9rem; color: var(--ink-2); }
   .jr-rel-card:hover b { color: var(--red); }
@@ -521,9 +531,10 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   @media (max-width: 1023px) {
     .jr-layout { --tl: 44px; grid-template-columns: minmax(0, 1fr); padding-top: 0; }
     .jr-rail { display: none; }
-    .jr-now { display: block; position: sticky; top: var(--header-h); z-index: 40; margin-inline: calc(-1 * var(--gutter)); margin-bottom: clamp(22px, 4vw, 32px); background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--line); box-shadow: 0 10px 24px -20px rgba(36, 13, 24, .5); }
+    .jr-now { display: block; position: sticky; top: var(--header-h); z-index: 40; margin-inline: calc(-1 * var(--gutter)); margin-bottom: clamp(22px, 4vw, 32px); background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 10px 24px -20px rgba(36, 13, 24, .5); }
     .jr-now summary { position: relative; display: flex; align-items: center; gap: 10px; padding: 12px var(--gutter) 13px; cursor: pointer; list-style: none; font-size: .95rem; }
     .jr-now summary::-webkit-details-marker { display: none; }
+    .jr-now summary:focus-visible { outline-offset: -3px; }
     .jr-now-k { flex: none; font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
     .jr-now-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; color: var(--ink); }
     .jr-now :global(.jr-now-chev) { flex: none; width: 20px; height: 20px; color: var(--red); transition: transform .25s; }

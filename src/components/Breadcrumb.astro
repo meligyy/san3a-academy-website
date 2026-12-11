@@ -4,7 +4,7 @@
 // current page and is not linked. `light` is for pale backgrounds (default: dark page heroes).
 import { lp } from '../lib/url.js';
 import { seo } from '../lib/seo.js';
-interface Props { lang: 'en' | 'ar'; items: { label: string; href?: string }[]; light?: boolean; class?: string }
+interface Props { lang: 'en' | 'ar'; items: { label: string; href?: string; lang?: string }[]; light?: boolean; class?: string }
 const { lang, items, light = false, class: cls } = Astro.props;
 const ld = seo(Astro.site).breadcrumbLd(lang, items);
 const last = items.length - 1;
@@ -13,7 +13,7 @@ const last = items.length - 1;
   {items.map((it, i) => (
     <>
       {i > 0 && <span class="bc-sep" aria-hidden="true">/</span>}
-      {it.href && i < last ? <a href={lp(lang, it.href)}><bdi>{it.label}</bdi></a> : <span aria-current={i === last ? 'page' : undefined}><bdi>{it.label}</bdi></span>}
+      {it.href && i < last ? <a href={lp(lang, it.href)}><bdi lang={it.lang}>{it.label}</bdi></a> : <span aria-current={i === last ? 'page' : undefined}><bdi lang={it.lang}>{it.label}</bdi></span>}
     </>
   ))}
 </nav>

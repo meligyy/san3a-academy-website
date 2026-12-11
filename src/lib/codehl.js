@@ -32,16 +32,17 @@ function tokens(src, py) {
     if (!py && (m = at(/\/\*[\s\S]*?(?:\*\/|$)/y))) { push('c-com', m); i += m.length; lineStart = false; continue; }
     if (!py && (m = at(/\/\/[^\n]*/y))) { push('c-com', m); i += m.length; continue; }
     if (py && (m = at(/#[^\n]*/y))) { push('c-com', m); i += m.length; continue; }
-    if (!py && lineStart && (m = at(/#\s*[A-Za-z]+/y))) {
+    if (!py && lineStart && (m = at(/#[ \t]*[A-Za-z]+/y))) {
       push('c-pre', m); i += m.length; lineStart = false;
-      if (/include/.test(m) && (m = at(/\s*<[^>\n]*>/y))) { push('c-str', m); i += m.length; }
+      if (/include/.test(m) && (m = at(/[ \t]*<[^>\n]*>/y))) { push('c-str', m); i += m.length; }
       continue;
     }
     lineStart = false;
     if (py && (m = at(/(?:[rRbBfFuU]{0,2})("""|''')[\s\S]*?(?:\1|$)/y))) { push('c-str', m); i += m.length; continue; }
     if ((m = at(/"(?:\\.|[^"\\\n])*"?/y))) { push('c-str', m); i += m.length; continue; }
     if ((m = at(/'(?:\\.|[^'\\\n])*'?/y))) { push('c-str', m); i += m.length; continue; }
-    if ((m = at(/(?:0[xX][\da-fA-F]+|0[bB][01]+|\d+\.?\d*(?:[eE][-+]?\d+)?)[uUlLfF]*\b/y))) { push('c-num', m); i += m.length; continue; }
+    // (a name never starts with a digit, so a number needs no word boundary: no backtracking on long digit runs)
+    if ((m = at(/(?:0[xX][\da-fA-F]+|0[bB][01]+|\d+(?:\.\d*)?(?:[eE][-+]?\d+)?)[uUlLfF]*/y))) { push('c-num', m); i += m.length; continue; }
     if ((m = at(/[A-Za-z_]\w*/y))) {
       i += m.length;
       const next = (src.slice(i).match(/^\s*(\S)/) || [])[1];

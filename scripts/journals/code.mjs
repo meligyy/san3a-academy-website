@@ -204,7 +204,7 @@ export function groupCode(blocks) {
     const tick = backticks(b);
     if (tick) { items.push({ b: tick }); continue; }
     const like = (html) => (b.t === 'h' ? { t: 'h', text: decode(html), html } : { ...b, html });
-    const lines = decode(b.html ?? b.text ?? '').split('\n').map((l) => l.replace(/\s+$/, ''));
+    const lines = (b.html !== undefined ? decode(b.html) : String(b.text ?? '')).split('\n').map((l) => l.replace(/\s+$/, ''));
     const parts = lines.map(cls);
     if (lines.length === 1) {
       const p = parts[0];

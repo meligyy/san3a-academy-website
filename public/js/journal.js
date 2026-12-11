@@ -118,6 +118,15 @@
   if (location.hash) pinHash();
   update();
 
+  // Back to top: the page's very top, with the keyboard on the journal's title
+  var topLink = art.querySelector('[data-jr-top]'), h1 = art.querySelector('.jr-title');
+  if (topLink && h1) topLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    pinned = null;
+    w.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    h1.focus({ preventScroll: true });
+  });
+
   // the chapter menu (phones) closes when a chapter is picked, on Escape and on a tap outside it
   if (now) {
     now.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) now.open = false; });
