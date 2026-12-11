@@ -587,7 +587,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     /* a jump to a chapter lands below the chapter menu (on the chapters, not the page: the page's own room at the
        top would make the sticky menu scroll the page when it takes keyboard focus) */
     :global(html:not(.no-js):has(.jr-now)) { scroll-padding-top: calc(var(--header-h) + 72px); }
-    .jr-now summary { scroll-margin-top: -72px; }
+    .jr-now summary, .jr-now ol a { scroll-margin-top: -72px; }
   }
   /* reduced motion: no lean, no wipes; the reading bar and the chapter dots still follow the reader */
   @media (prefers-reduced-motion: reduce) {

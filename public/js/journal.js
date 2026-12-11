@@ -39,14 +39,16 @@
   var hero = art.querySelector('[data-jr-hero]'), cover = art.querySelector('[data-jr-cover]');
   var active = null, frame = 0;
   // a chapter you jump to (from the rail, the menu or a shared #link) stays the current one until the page moves on
-  // from where the jump left it (by any means: wheel, keys, Tab, the scrollbar): a short chapter's top lands under the
-  // header, above the line that otherwise decides. The jump's own scrolling settles first.
-  var pinned = null, pinTop = null, settleT = 0;
-  var settle = function () {
-    clearTimeout(settleT);
-    settleT = setTimeout(function () { var pe = pinned && d.getElementById(pinned); pinTop = pe ? pe.getBoundingClientRect().top : null; }, 180);
+  // from where the jump lands it (by any means: wheel, keys, Tab, the scrollbar): a short chapter's top lands under the
+  // header, above the line that otherwise decides. The jump has landed once the chapter's top reaches its spot under
+  // the header (or the page can go no further); a jump that never lands (the reader scrolled on) lets go.
+  var pinned = null, pinTop = null, pinT = 0;
+  var pinTo = function (id) {
+    pinned = id; pinTop = null;
+    clearTimeout(pinT);
+    pinT = setTimeout(function () { if (pinned === id && pinTop === null) { pinned = null; sched(); } }, 1600);
+    sched();
   };
-  var pinTo = function (id) { pinned = id; pinTop = null; settle(); sched(); };
   var pinHash = function () {
     var id = decodeURIComponent(location.hash.slice(1));
     if (id && parts.some(function (p) { return p.id === id; })) pinTo(id); else { pinned = null; sched(); }
@@ -77,7 +79,15 @@
     }
     var cur = null;
     var pin = pinned && d.getElementById(pinned);
-    if (pin && pinTop !== null && Math.abs(pin.getBoundingClientRect().top - pinTop) > 8) { pinned = null; pinTop = null; pin = null; }
+    if (pin) {
+      var pt = pin.getBoundingClientRect().top;
+      if (pinTop === null) {
+        var spot = parseFloat(getComputedStyle(d.documentElement).scrollPaddingTop) || 0;
+        if (Math.abs(pt - spot) < 3 || w.innerHeight + w.scrollY >= d.documentElement.scrollHeight - 2) pinTop = pt;
+      } else if (Math.abs(pt - pinTop) > 8) { pinned = null; pinTop = null; pin = null; }
+    }
+    // the open chapter menu closes once its bar has left the screen (past the end of the journal)
+    if (now && now.open) { var nr = now.getBoundingClientRect(); if (nr.bottom < 0 || nr.top > vh) now.open = false; }
     parts.forEach(function (sec) {
       var r = sec.getBoundingClientRect();
       var f = clamp((line - r.top) / Math.max(1, r.height));
@@ -109,7 +119,9 @@
     }
   };
   var sched = function () { if (!frame) frame = requestAnimationFrame(update); };
-  w.addEventListener('scroll', function () { if (pinned && pinTop === null) settle(); sched(); }, { passive: true });
+  w.addEventListener('scroll', sched, { passive: true });
+  // the reader scrolling while a jump is still under way: the jump is over
+  ['wheel', 'touchmove'].forEach(function (ev) { w.addEventListener(ev, function () { if (pinned && pinTop === null) { pinned = null; sched(); } }, { passive: true }); });
   w.addEventListener('resize', sched);
   w.addEventListener('load', sched);
   w.addEventListener('hashchange', pinHash);
@@ -117,7 +129,8 @@
   // that scroll the page (Space, Page Down, arrows) scroll the page and not the list (a link to the chapter already in
   // the address still counts as a jump)
   each('.jr-rail a[href^="#"], .jr-now a[href^="#"]', function (a) {
-    a.addEventListener('click', function () {
+    a.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // a new tab or window: this page stays
       var id = a.getAttribute('href').slice(1), h = d.getElementById('h-' + id);
       pinTo(id);
       // after the browser's own jump to the chapter, which would otherwise leave the keyboard nowhere
@@ -148,10 +161,15 @@
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && now.open) { now.open = false; if (summary) summary.focus(); } });
     d.addEventListener('click', function (e) {
       if (!now.open || now.contains(e.target)) return;
-      e.preventDefault();
-      e.stopPropagation();
+      var r = now.getBoundingClientRect(), shown = !!now.offsetParent && r.bottom > 0 && r.top < w.innerHeight;
       now.open = false;
+      // a tap on the journal around the open menu only closes it (the photo, video or link there stays as it is); a
+      // tap anywhere else (the site header, the footer), or with the menu out of sight, does what it does
+      if (shown && e.target.closest && e.target.closest('.jr-body')) { e.preventDefault(); e.stopPropagation(); }
     }, true);
+    // the menu is for phones and tablets: a wider screen (a tablet turned) closes it
+    var mqNow = w.matchMedia && w.matchMedia('(max-width: 1023px)');
+    if (mqNow) { var shut = function () { now.open = false; }; if (mqNow.addEventListener) mqNow.addEventListener('change', shut); else if (mqNow.addListener) mqNow.addListener(shut); }
   }
 
   // (the journal in numbers count up through site.js, like every [data-count] number on the site)
