@@ -106,6 +106,8 @@ function isCode(s) {
   if (/[;}]$/.test(s) && lineKind(s) === 'strong' && !/^[A-Z][a-z]+\s+[a-z]/.test(s)) return true;
   const c = s.replace(/\s*[;{]\s*$/, '');
   if (/^[A-Za-z_][\w.]*(?:->\w+)*\((?:[^()]|\([^()]*\))*\)$/.test(c)) return true;
+  // a library object made with its settings: "Adafruit_SSD1306 display(...)", "Servo myservo(9)" (not "Servo Motor (SG90)")
+  if (new RegExp(`^(?:${LIBS}|[A-Z][A-Za-z0-9]*_\\w*)\\s+[a-z_]\\w*\\(.*\\)$`).test(c)) return true;
   return RX.decl.test(c) && !proseish(c);
 }
 // is this an explanation (the rest of such a line)? Brackets may hold anything; outside them, no code.
