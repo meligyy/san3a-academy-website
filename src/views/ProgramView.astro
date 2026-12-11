@@ -104,6 +104,13 @@ const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}?text=${encodeURICompo
 
 // Course structured data, built only from what the page itself says.
 const pageUrl = S.page(lang, path);
+// a published price in the structured data too ("5,000 EGP" / "٥٬٠٠٠ جنيه" -> 5000); a "From …" price is the lowest
+// of several, so it stays out rather than standing for the whole course
+const priceNum = (v) => {
+  const t = String(v || '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[٬,]/g, '');
+  return /^\s*(?:from|يبدأ من)/i.test(t) ? null : +(t.match(/\d+(?:\.\d+)?/) || [])[0] || null;
+};
+const paidPrice = !p.funded ? priceNum(c.price) : null;
 const courseSchema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
@@ -119,6 +126,7 @@ const courseSchema = {
   ...(has(c.modules) ? { syllabusSections: c.modules.map((m) => ({ '@type': 'Syllabus', name: m.title, ...(m.summary ? { description: m.summary } : {}) })) } : {}),
   ...(c.certificate ? { educationalCredentialAwarded: c.certificate } : {}),
   ...(p.funded ? { isAccessibleForFree: true, offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'EGP', url: `${pageUrl}#apply` } } : {}),
+  ...(paidPrice ? { offers: { '@type': 'Offer', category: 'Paid', price: paidPrice, priceCurrency: 'EGP', url: `${pageUrl}#apply` } } : {}),
   ...(has(p.funders) ? { funder: p.funders.map((name) => ({ '@type': 'Organization', name })) } : {}),
   hasCourseInstance: {
     '@type': 'CourseInstance',
@@ -156,7 +164,7 @@ const onlFacts = onl ? [
   ['level', L.level, c.level],
   ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
   ['pin', L.location, onl.location],
-  ['money', L.fees, onl.price || L.online_fee_fallback],
+  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : L.online_fee_fallback],
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
 const onlHeroFacts = onl ? [
   ['clock', L.duration, cut(onl.duration)],
@@ -230,6 +238,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
             </ul>
           )}
           {hasFees && <a class="facts-more" href="#fees" {...IN}>{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
+          {onl?.price && <a class="facts-more" href="#fees" {...ON}>{L.fees_details} <Icon name="arrow" class="arrow" /></a>}
         </aside>
       </div>
     </div>
@@ -509,7 +518,8 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
           <div class="fees" {...ON}>
             <div class="card card-pad">
               <div class="price">{onl.price || L.online_fee_fallback}</div>
-              <p class="muted">{L.online_fees_body}</p>
+              {onl.priceNote && <p class="muted">{onl.priceNote}</p>}
+              <p class="muted">{onl.price ? L.online_fees_body_priced : L.online_fees_body}</p>
               <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>
             </div>
           </div>
@@ -568,7 +578,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
           <div class="apply-head" {...ON}>
             <span class="eyebrow"><span class="diamond"></span>{L.delivery_online}</span>
             <h2 class="h-xl">{L.online_apply_title}</h2>
-            <p class="lead mb-0">{L.online_apply_lead}</p>
+            <p class="lead mb-0">{onl.price ? L.online_apply_lead_priced : L.online_apply_lead}</p>
           </div>
           <div class="interest-card ol-apply" {...ON}>
             <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
@@ -611,7 +621,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
   <div class="mobile-apply" data-mobile-apply>
     <span class="m-facts" {...IN}>{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
     <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
-    {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{onl.duration && <span class="m-f">{cut(onl.duration)}</span>}</span>}
+    {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{(onl.price || onl.duration) && <span class="m-f">{onl.price || cut(onl.duration)}</span>}</span>}
     {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>}
   </div>
 </Base>
