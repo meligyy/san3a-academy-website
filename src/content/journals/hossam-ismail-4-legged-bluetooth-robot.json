@@ -58,13 +58,29 @@
    "h": 270
   }
  },
- "videos": [],
- "words": 709,
+ "videos": [
+  {
+   "drive": "1r0EjD9yxBzGn7OpSF8FzVuBQPnpD9it_"
+  },
+  {
+   "drive": "15qMXe5nnXbvXqsnAFhkNqbkmWdEb6sG7"
+  },
+  {
+   "drive": "1i0h2xmZ69NcPkq2oOTyZgiVwZ95egORo"
+  },
+  {
+   "drive": "1T6YjG8ZRibJnl_Cp-X4u5UzYN5XmVLIO"
+  }
+ ],
+ "demo": {
+  "drive": "1i0h2xmZ69NcPkq2oOTyZgiVwZ95egORo"
+ },
+ "words": 710,
  "thin": false,
  "excerpt": "At First, I wanted to make a 2-legged jumping bot but I don’t have much time and focus to do it so I did a 4-Legged bot that can be controlled with a Bluetooth module or run on its own with an…",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
     {
      "t": "p",
@@ -81,7 +97,12 @@
     {
      "t": "p",
      "html": "Spot Mini by Boston Dynamics\nBioRobotics\nSelf-Driving Cars"
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "First I used Fusion 360 Software for CAD design\nThe steps were:\nDesign A box with relative dimensions\nDownload Components from GrabCAD\nConnect these Components the box"
@@ -94,6 +115,19 @@
      "t": "p",
      "html": "Speed adjusted to 25\nPower adjusted to 65"
     },
+    {
+     "t": "video",
+     "drive": "1r0EjD9yxBzGn7OpSF8FzVuBQPnpD9it_"
+    },
+    {
+     "t": "video",
+     "drive": "15qMXe5nnXbvXqsnAFhkNqbkmWdEb6sG7"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
      "t": "p",
      "html": "Hardware and Software Components used:"
@@ -160,6 +194,10 @@
     },
     {
      "t": "p",
+     "html": "Steps"
+    },
+    {
+     "t": "p",
      "html": "1. Connect Ultrasonic Sensor"
     },
     {
@@ -193,7 +231,12 @@
     {
      "t": "p",
      "html": "DC motors run on 9v Battery and the are connected in Parallel with the Circuit\nThe Arduino takes 3.3 - 5v from the Battery\nUltrasonic Sensor 5V / 2mA\nThe Consumption Rate of the Battery is adequate and can allow the car to run for more than 40 Minutes"
-    },
+    }
+   ]
+  },
+  {
+   "key": "programming",
+   "blocks": [
     {
      "t": "p",
      "html": "Coding was not that Hard"
@@ -205,11 +248,29 @@
     {
      "t": "p",
      "html": "First, we Assign Pin Numbers and Connect Each Component to a Pin Number\nSecond, in the Void Setup we Assign the Input and the Outputs\nThird, the Void loop we put the Action that we want it to always continue till a condition happens\nFourth, Define the Condition of Moving Forward when the Ultrasonic Read that no Object within the assigned distance\nFifth, in case of the ultrasonic detects an object then it retreats backward then one wheel moves forward to change direction then it back to the beginning of the code."
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "I had problems in driling Holes within the Drawing so I had to use a hand Driller to Make Holes"
     },
+    {
+     "t": "video",
+     "drive": "1i0h2xmZ69NcPkq2oOTyZgiVwZ95egORo"
+    },
+    {
+     "t": "video",
+     "drive": "1T6YjG8ZRibJnl_Cp-X4u5UzYN5XmVLIO"
+    }
+   ]
+  },
+  {
+   "key": "sharing",
+   "blocks": [
     {
      "t": "p",
      "html": "In a week I had many feedback\nI worked on Code First and I had my peers revision on the code as syntax and logic."
@@ -221,7 +282,12 @@
     {
      "t": "p",
      "html": "Moiz and Haneen gave me much of their time and I had the chance to get less troubles in the code,"
-    },
+    }
+   ]
+  },
+  {
+   "key": "challenges",
+   "blocks": [
     {
      "t": "p",
      "html": "Design Challenges\nI had many problems in design as I am not a friendly User for Fusion 360\nAlso I used to work on another project and I used CardBoard to model it working and this Failed and Took much Time\nI also couldn't make some limbs as I draw it on paper and imagined it so Fusion needed more time"

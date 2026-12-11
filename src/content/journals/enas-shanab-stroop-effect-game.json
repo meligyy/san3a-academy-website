@@ -65,9 +65,18 @@
  "videos": [
   {
    "yt": "Y4HGUWuxVDo"
+  },
+  {
+   "drive": "1koMl9_x-sytIq22GrvSqCu59NEbm-P9l"
+  },
+  {
+   "drive": "1Nu-SeulkhnLDrzG3bQ-sAJo9Vm3gJBe3"
   }
  ],
- "words": 2142,
+ "demo": {
+  "drive": "1koMl9_x-sytIq22GrvSqCu59NEbm-P9l"
+ },
+ "words": 2152,
  "thin": false,
  "excerpt": "The Stroop effect is the delay in reaction time that occurs when people are asked to name the ink color of a word that spells out a different color, for example, the word \"BLUE\" written in red ink.…",
  "parts": [
@@ -104,12 +113,20 @@
      "html": "After that, I created another sketch on top of the screen to place my buttons. I kept a distance of 15 mm between the buttons and positioned them 25 mm away from the screen."
     },
     {
+     "t": "p",
+     "html": "3MM EXTRUDE"
+    },
+    {
      "t": "h",
      "text": "Back side :"
     },
     {
      "t": "p",
      "html": "For the back part, I used the same dimensions: length 140 mm and width 100 mm. I created tabs with a length of 10 mm and a height of 3 mm, keeping a distance of 15 mm between each tab. The distance from the top and bottom was 26.667 mm because I only drew two tabs there."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
     },
     {
      "t": "h",
@@ -120,8 +137,16 @@
      "html": "For the right side, I kept the height at 140 mm and the width at 60 mm. I created 4 T-slot holes on the sides, with one at the top and one at the bottom, to ensure the box fits securely."
     },
     {
+     "t": "h",
+     "text": "3MM EXTRUDE"
+    },
+    {
      "t": "p",
      "html": "For the other side, I used the same dimensions, but I created a project for the Arduino adapter and cable to mark the positions of the openings where they will be installed."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
     },
     {
      "t": "h",
@@ -130,6 +155,10 @@
     {
      "t": "p",
      "html": "For the top side, I drew a sketch with a length of 60 mm and a width of 100 mm so it would fit the box properly. I also created a project for the Arduino screw holes from the bottom, because I was unsure whether to place the Arduino on the top or the bottom, so I did the same for both sides."
+    },
+    {
+     "t": "p",
+     "html": "3MM EXTRUDE"
     },
     {
      "t": "h",
@@ -150,6 +179,14 @@
     {
      "t": "p",
      "html": "After saving the files as DXF, I used Laser Work to adjust the parameters for the edges so they would be cut smoothly with the laser."
+    },
+    {
+     "t": "p",
+     "html": "3MM PLYWOOD"
+    },
+    {
+     "t": "h",
+     "text": "ELMALKY LASER CUTTING MACHINE"
     },
     {
      "t": "p",
@@ -895,6 +932,10 @@
      "html": "Button 5 → Pin 6"
     },
     {
+     "t": "video",
+     "drive": "1koMl9_x-sytIq22GrvSqCu59NEbm-P9l"
+    },
+    {
      "t": "img",
      "src": "/journals/enas-shanab-stroop-effect-game/02.webp",
      "w": 721,
@@ -921,6 +962,10 @@
     {
      "t": "p",
      "html": "Everything was neatly fitted inside the box, the wiring was perfect, and everything worked as expected — this is the final product."
+    },
+    {
+     "t": "video",
+     "drive": "1Nu-SeulkhnLDrzG3bQ-sAJo9Vm3gJBe3"
     },
     {
      "t": "p",

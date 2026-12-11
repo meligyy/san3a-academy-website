@@ -74,7 +74,17 @@
    "h": 583
   }
  },
- "videos": [],
+ "videos": [
+  {
+   "drive": "1zZDBzCIAAyXtjR0OvGbEC5zx33xYeE2f"
+  },
+  {
+   "drive": "1Rq0q2aWYGO5U03uIpj60CrgXWanVnIgD"
+  }
+ ],
+ "demo": {
+  "drive": "1Rq0q2aWYGO5U03uIpj60CrgXWanVnIgD"
+ },
  "words": 861,
  "thin": false,
  "excerpt": "I wanted to join the maker diploma from the very first beginning to learn more about how to design and make smart products.",
@@ -224,6 +234,10 @@
      "html": "Designed according to the step files of the micro and standard servo motors and those are the final stl files to print"
     },
     {
+     "t": "video",
+     "drive": "1zZDBzCIAAyXtjR0OvGbEC5zx33xYeE2f"
+    },
+    {
      "t": "p",
      "html": "Note : at the tip of the last link the used step file is a 4-horn star but it is only used for dimensions, in implementation process and assembly a 2-horn star is used."
     },
@@ -232,18 +246,20 @@
      "html": "Malky design laser cutting machine"
     },
     {
+     "t": "h",
+     "text": "3-mm Ply wood"
+    },
+    {
      "t": "p",
      "html": "Fusion 360 for exporting dxf files as well as designing"
     },
     {
      "t": "p",
-     "html": "Prusa I3 MK3S 3D-printer"
+     "html": "RDworks for cutting preparations"
     },
     {
-     "t": "img",
-     "src": "/journals/omar-moukhtar-robogrib/01.webp",
-     "w": 339,
-     "h": 339
+     "t": "p",
+     "html": "Prusa I3 MK3S 3D-printer"
     },
     {
      "t": "p",
@@ -251,7 +267,11 @@
     },
     {
      "t": "p",
-     "html": "Ultimaker Cura for model slicing"
+     "html": "M3 bolts&amp;nuts"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker Cura for model slicing"
     },
     {
      "t": "p",
@@ -280,11 +300,19 @@
    "blocks": [
     {
      "t": "p",
-     "html": "bluetooth module (input device reciever)"
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "h",
+     "text": "bluetooth module (input device reciever)"
     },
     {
      "t": "p",
      "html": "arduino bluecontrol (friendly app that enable easy controlling of the robotic arm)"
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
     },
     {
      "t": "p",
@@ -299,8 +327,20 @@
      "html": "any phone (input device giving orders)"
     },
     {
+     "t": "h",
+     "text": "TinkerCad"
+    },
+    {
      "t": "p",
      "html": "Power Supply (needed as many servos were used)"
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "h",
+     "text": "Jumper Wires"
     },
     {
      "t": "li",
@@ -335,6 +375,10 @@
     {
      "t": "p",
      "html": "also integrating the project together is simple but takes a long time and need some patience\nEvery step is illustrated well in the photos above but I only had few 3mm screws so I mounted everything together using holes that are diagonal (except for the box which needed more t slots)"
+    },
+    {
+     "t": "video",
+     "drive": "1Rq0q2aWYGO5U03uIpj60CrgXWanVnIgD"
     }
    ]
   },

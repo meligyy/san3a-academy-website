@@ -62,8 +62,48 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 2154,
+ "videos": [
+  {
+   "drive": "1FgUkRYEGGXUDh8u51dLx7BC-kgf9K9gc"
+  },
+  {
+   "drive": "1FjUqgg62lUh7PJv3tEjp9NUUJPBqNxEj"
+  },
+  {
+   "drive": "1FkHkyzAIQIhLPFDVr4Z3YiKRsb6FnW83"
+  },
+  {
+   "drive": "1G9Pw0TpHtp4avAFpGsx1sLqsBrZYbiOC"
+  },
+  {
+   "drive": "1Gw7VBOji3IZA5O5iYzacNwOXpvHNp9Jf"
+  },
+  {
+   "drive": "1GZh63jjCimeCtftAwywi6SJ3ZbyeLZpx"
+  },
+  {
+   "drive": "1Gu8aUYl5uGegYS92uz1MJ6fTxKKFP2F0"
+  },
+  {
+   "drive": "1H3Qu-j6Y5DVc1f-1DDA4gSP0oOzfdLRu"
+  },
+  {
+   "drive": "1IpOKa-bwR21Mkmv8djvOmHMxp22JXOnJ"
+  },
+  {
+   "drive": "1ItnSVoWBNJ6OyR89ZzXWUfVZZZIt6JgX"
+  },
+  {
+   "drive": "1GymQUN6wxpBHyatS6vOcERxlJOZSN8yk"
+  },
+  {
+   "drive": "1G9fFVhCM7VgXBcRtZhvsYNLP0TDsBnCk"
+  }
+ ],
+ "demo": {
+  "drive": "1Gw7VBOji3IZA5O5iYzacNwOXpvHNp9Jf"
+ },
+ "words": 2240,
  "thin": false,
  "excerpt": "The idea of the project is taken from Simon-says game but in a different mode. The game is divided into two parts.",
  "parts": [
@@ -92,6 +132,10 @@
    "key": "construction",
    "blocks": [
     {
+     "t": "h",
+     "text": "Fusion 360 logo"
+    },
+    {
      "t": "p",
      "html": "First I designed the box of the game that the components will be put in it. I used fusion 360 to draw the parts."
     },
@@ -109,6 +153,14 @@
     },
     {
      "t": "p",
+     "html": "Creating the back component."
+    },
+    {
+     "t": "p",
+     "html": "Sketch for back component"
+    },
+    {
+     "t": "p",
      "html": "The extrusion of back component."
     },
     {
@@ -122,6 +174,10 @@
     {
      "t": "p",
      "html": "6) I extruded the part with 3 mm length as the thickness of the real wood sheet."
+    },
+    {
+     "t": "p",
+     "html": "The front component."
     },
     {
      "t": "p",
@@ -145,6 +201,18 @@
     },
     {
      "t": "p",
+     "html": "Side component."
+    },
+    {
+     "t": "p",
+     "html": "Sketch of side component."
+    },
+    {
+     "t": "p",
+     "html": "Side1 extrusion."
+    },
+    {
+     "t": "p",
      "html": "10) I created some joints between the 3 parts to see if there any error in the dimensions."
     },
     {
@@ -162,6 +230,18 @@
     {
      "t": "p",
      "html": "Joint between side1 and front components"
+    },
+    {
+     "t": "p",
+     "html": "The side 2 component."
+    },
+    {
+     "t": "p",
+     "html": "Sketch of side2 component."
+    },
+    {
+     "t": "p",
+     "html": "Extrusion of side2."
     },
     {
      "t": "p",
@@ -185,11 +265,35 @@
     },
     {
      "t": "p",
+     "html": "Bottom component"
+    },
+    {
+     "t": "p",
+     "html": "Bottom component sketch."
+    },
+    {
+     "t": "p",
+     "html": "Extrusion of bottom component."
+    },
+    {
+     "t": "p",
      "html": "Joint between front and bottom."
     },
     {
      "t": "p",
+     "html": "Fillets at the corners"
+    },
+    {
+     "t": "p",
+     "html": "Top component."
+    },
+    {
+     "t": "p",
      "html": "The projection of top component."
+    },
+    {
+     "t": "p",
+     "html": "Extrusion of top component."
     },
     {
      "t": "p",
@@ -221,11 +325,27 @@
     },
     {
      "t": "p",
+     "html": "The new sketch."
+    },
+    {
+     "t": "p",
      "html": "The extrusion of the holes."
     },
     {
      "t": "p",
+     "html": "The text sketch."
+    },
+    {
+     "t": "p",
+     "html": "The extruded text."
+    },
+    {
+     "t": "p",
      "html": "The arduino and the brackets."
+    },
+    {
+     "t": "p",
+     "html": "The bracket holes."
     },
     {
      "t": "p",
@@ -246,6 +366,18 @@
     {
      "t": "p",
      "html": "The extrusion of the power holes."
+    },
+    {
+     "t": "p",
+     "html": "Holes for sound."
+    },
+    {
+     "t": "p",
+     "html": "Holes for sound"
+    },
+    {
+     "t": "p",
+     "html": "Holes for sound."
     },
     {
      "t": "p",
@@ -278,6 +410,10 @@
     {
      "t": "p",
      "html": "Finally the captive nut is ready to be used."
+    },
+    {
+     "t": "p",
+     "html": "Sketch of the bracket."
     },
     {
      "t": "p",
@@ -333,6 +469,10 @@
     },
     {
      "t": "p",
+     "html": "Prusa i3 mk2"
+    },
+    {
+     "t": "p",
      "html": "PLA material for 3D printing"
     },
     {
@@ -352,12 +492,16 @@
      "html": "Material: Wood"
     },
     {
+     "t": "h",
+     "text": "LaserWork software for lasercutting"
+    },
+    {
      "t": "p",
      "html": "El-Malky machine for laser cutting"
     },
     {
-     "t": "p",
-     "html": "3mm Wood used in Lasercutting"
+     "t": "h",
+     "text": "3mm Wood used in Lasercutting"
     },
     {
      "t": "p",
@@ -384,6 +528,10 @@
      "html": "I selected the file to begin the printing operation."
     },
     {
+     "t": "h",
+     "text": "Brackets on Ultimaker Cura"
+    },
+    {
      "t": "p",
      "html": "I decided to make the design half printed half cut. So the top and the bottom sides are designed to be 3D printed."
     },
@@ -408,8 +556,16 @@
      "html": "I selected the file to begin the printing operation."
     },
     {
+     "t": "video",
+     "drive": "1FgUkRYEGGXUDh8u51dLx7BC-kgf9K9gc"
+    },
+    {
      "t": "p",
      "html": "The top and bottom parts on the bed."
+    },
+    {
+     "t": "video",
+     "drive": "1FjUqgg62lUh7PJv3tEjp9NUUJPBqNxEj"
     },
     {
      "t": "p",
@@ -432,6 +588,10 @@
      "html": "I saved the files as DXF files and in the computer in the lab, I put the components on the laserwork program to be cut."
     },
     {
+     "t": "p",
+     "html": "The design on LaserWork."
+    },
+    {
      "t": "img",
      "src": "/journals/mariam-fathy-mimi-says/01.webp",
      "w": 800,
@@ -442,8 +602,16 @@
      "html": "The four sides after lasercutting."
     },
     {
+     "t": "video",
+     "drive": "1FkHkyzAIQIhLPFDVr4Z3YiKRsb6FnW83"
+    },
+    {
      "t": "p",
      "html": "The video for the lasercutting process."
+    },
+    {
+     "t": "video",
+     "drive": "1G9Pw0TpHtp4avAFpGsx1sLqsBrZYbiOC"
     },
     {
      "t": "p",
@@ -531,6 +699,10 @@
      "html": "The Oled display is connected to the arduino with several connections. The ground is connected to the common ground on the breadboard, VCC pin is connected on 3.3V on the arduino to prevent the Oled from burning, SCL on pin 13, SDA on pin 11, CS on pin 10, RST on pin 9 and DC on pin 8."
     },
     {
+     "t": "h",
+     "text": "Circuit diagram"
+    },
+    {
      "t": "p",
      "html": "I used 5 volt adapter since the ardiuno uno powering range is from 5V to 9V. The components also are powered with maximum 5V."
     },
@@ -595,6 +767,10 @@
     },
     {
      "t": "p",
+     "html": "The first button test."
+    },
+    {
+     "t": "p",
      "html": "All the buttons with the LEDs."
     },
     {
@@ -643,12 +819,28 @@
      "html": "After that I tested the OLED and started to control it."
     },
     {
+     "t": "video",
+     "drive": "1Gw7VBOji3IZA5O5iYzacNwOXpvHNp9Jf"
+    },
+    {
      "t": "p",
      "html": "Testing the buttons."
     },
     {
+     "t": "video",
+     "drive": "1GZh63jjCimeCtftAwywi6SJ3ZbyeLZpx"
+    },
+    {
+     "t": "video",
+     "drive": "1Gu8aUYl5uGegYS92uz1MJ6fTxKKFP2F0"
+    },
+    {
      "t": "p",
      "html": "Testing the OLED."
+    },
+    {
+     "t": "video",
+     "drive": "1H3Qu-j6Y5DVc1f-1DDA4gSP0oOzfdLRu"
     },
     {
      "t": "p",
@@ -679,6 +871,14 @@
     {
      "t": "p",
      "html": "Mounting arduino and breadboard."
+    },
+    {
+     "t": "video",
+     "drive": "1IpOKa-bwR21Mkmv8djvOmHMxp22JXOnJ"
+    },
+    {
+     "t": "video",
+     "drive": "1ItnSVoWBNJ6OyR89ZzXWUfVZZZIt6JgX"
     }
    ]
   },
@@ -718,11 +918,23 @@
     },
     {
      "t": "p",
+     "html": "The wrong declaration."
+    },
+    {
+     "t": "p",
+     "html": "The right declaration."
+    },
+    {
+     "t": "p",
      "html": "Second challenge was clearing the OLED. The OLED was typing all the colors on each other. So after searching and the help of my instructors Asmaa and Menna, we reached to a solution. The solution was to type 'display.fillScreen(black) after every iteration."
     },
     {
      "t": "p",
      "html": "The code without display.fillScreen(BLACK)."
+    },
+    {
+     "t": "video",
+     "drive": "1GymQUN6wxpBHyatS6vOcERxlJOZSN8yk"
     },
     {
      "t": "p",
@@ -739,6 +951,10 @@
     {
      "t": "p",
      "html": "After I printed the top and bottom sides, the lasercut parts did not fit in the printed parts. So my friend Mayar told me use the iron file and the cutter to broaden the tabs to make the other parts fit in the printed tabs."
+    },
+    {
+     "t": "video",
+     "drive": "1G9fFVhCM7VgXBcRtZhvsYNLP0TDsBnCk"
     },
     {
      "t": "p",

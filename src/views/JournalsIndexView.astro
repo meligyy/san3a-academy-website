@@ -98,7 +98,7 @@ const schema = {
             <a class="jx-card" href={lp(lang, `/blog/journals/${j.slug}/`)}>
               <span class="jx-img">
                 {j.cover ? <img {...thumb(j)} sizes="(max-width: 860px) 46vw, (max-width: 1080px) 31vw, 280px" width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" /> : <span class="jx-ph" aria-hidden="true"><Icon name="journal" /></span>}
-                {j.videos.length > 0 && <span class="jx-vid"><Icon name="play" />{T.video}</span>}
+                {j.demo && <span class="jx-vid"><Icon name="play" />{T.video}</span>}
               </span>
               <span class="jx-body">
                 <span class="jx-round">{roundLabel(j.round, lang)}</span>

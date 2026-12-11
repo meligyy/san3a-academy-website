@@ -65,9 +65,15 @@
  "videos": [
   {
    "yt": "K2gXB2HDYMs"
+  },
+  {
+   "drive": "1RlatFptVm0igGZVLvfSyRgXYWB64JN-N"
   }
  ],
- "words": 1055,
+ "demo": {
+  "drive": "1RlatFptVm0igGZVLvfSyRgXYWB64JN-N"
+ },
+ "words": 1113,
  "thin": false,
  "excerpt": "Smart Energy Guard is a compact device designed to monitor the power consumption of home appliances connected to a power strip. It goes beyond simple energy tracking by detecting human presence in…",
  "parts": [
@@ -100,6 +106,14 @@
      "text": "Cad Software"
     },
     {
+     "t": "p",
+     "html": "CAD Software"
+    },
+    {
+     "t": "p",
+     "html": "For Electronics"
+    },
+    {
      "t": "h",
      "text": "Shechts"
     },
@@ -128,6 +142,10 @@
      "html": "This the sketch of my left roof of the house (enclosure)"
     },
     {
+     "t": "h",
+     "text": "The right roof"
+    },
+    {
      "t": "p",
      "html": "This is the sketch for holding a lamp"
     },
@@ -137,7 +155,27 @@
     },
     {
      "t": "p",
+     "html": "Front side part"
+    },
+    {
+     "t": "p",
+     "html": "Back Side"
+    },
+    {
+     "t": "p",
      "html": "The Right and left side"
+    },
+    {
+     "t": "p",
+     "html": "Bottom"
+    },
+    {
+     "t": "p",
+     "html": "the lefts roof"
+    },
+    {
+     "t": "h",
+     "text": "The Right Roof"
     },
     {
      "t": "p",
@@ -149,11 +187,23 @@
     },
     {
      "t": "p",
+     "html": "3mm Plywood sheet"
+    },
+    {
+     "t": "h",
+     "text": "RdWorks Cam Software"
+    },
+    {
+     "t": "p",
      "html": "EL Malky ML 149 C02 Laser Cutter"
     },
     {
      "t": "h",
      "text": "Fabrication Process"
+    },
+    {
+     "t": "h",
+     "text": "the parameters in RDWORKS"
     },
     {
      "t": "p",
@@ -223,6 +273,86 @@
      "text": "Tools"
     },
     {
+     "t": "p",
+     "html": "Fritzing for wiring"
+    },
+    {
+     "t": "p",
+     "html": "For components"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Board"
+    },
+    {
+     "t": "p",
+     "html": "LCD I2C"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic"
+    },
+    {
+     "t": "p",
+     "html": "Voltage Sensor 25V"
+    },
+    {
+     "t": "p",
+     "html": "Current Sensor ACS712/5A"
+    },
+    {
+     "t": "p",
+     "html": "Crocodile Wire"
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
+    },
+    {
+     "t": "p",
+     "html": "Avometer"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Relay 1 channel"
+    },
+    {
+     "t": "p",
+     "html": "Voltage Regulator 5V"
+    },
+    {
+     "t": "p",
+     "html": "5V dc fan"
+    },
+    {
+     "t": "p",
+     "html": "Light bulb"
+    },
+    {
+     "t": "p",
+     "html": "Led"
+    },
+    {
+     "t": "p",
+     "html": "220ohm resistor"
+    },
+    {
+     "t": "p",
+     "html": "9v power Adaptor"
+    },
+    {
      "t": "h",
      "text": "Wiring Circuit in Fritzing"
     },
@@ -272,6 +402,10 @@
      "html": "After calibrating everything in the Void loop, I first made a condition to stablish the voltage and current so that the noise become less and then I calculated the power and energy to know how munch my device consumed (monitoring)"
     },
     {
+     "t": "h",
+     "text": "Printing all data"
+    },
+    {
      "t": "p",
      "html": "this part, I started to write down an if condition who is telling \"if the ultrasonics doest sense any presence, their will be a 10s were the buzzer ring as alarm to alert the user , if it does not see someone the relay turn off the current and their will be a red led who will turn on and the buzzer shut down\""
     }
@@ -280,6 +414,10 @@
   {
    "key": "integration",
    "blocks": [
+    {
+     "t": "video",
+     "drive": "1RlatFptVm0igGZVLvfSyRgXYWB64JN-N"
+    },
     {
      "t": "p",
      "html": "A video of simulation for the energy monitoring system"

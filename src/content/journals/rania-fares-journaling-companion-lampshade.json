@@ -90,7 +90,10 @@
    "yt": "S6PfnW0cx8s"
   }
  ],
- "words": 4154,
+ "demo": {
+  "yt": "S6PfnW0cx8s"
+ },
+ "words": 4202,
  "thin": false,
  "excerpt": "My project is a journaling companion lampshade that combines calming ambient light, motivational prompts, and interactive features to create a peaceful writing routine. The device generates a daily…",
  "parts": [
@@ -327,8 +330,8 @@
      "html": "<a href=\"https://drive.google.com/file/d/1CXQ9yMH6UFEe5uy_TBidnUFge14wxIjj/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Fusion File</a>"
     },
     {
-     "t": "p",
-     "html": "Laser Cutting"
+     "t": "h",
+     "text": "Laser Cutting"
     },
     {
      "t": "li",
@@ -478,6 +481,10 @@
      "src": "/journals/rania-fares-journaling-companion-lampshade/01.webp",
      "w": 714,
      "h": 750
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtube.com/shorts/M0m78EqoOUU?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">youtube.com/shorts/M0m78EqoOUU?feature=share</a>"
     }
    ]
   },
@@ -671,8 +678,16 @@
      "yt": "9Bo2E-nRTHc"
     },
     {
+     "t": "p",
+     "html": "<a href=\"https://youtube.com/shorts/4DvzUYKdkG4?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">youtube.com/shorts/4DvzUYKdkG4?feature=share</a>"
+    },
+    {
      "t": "h",
      "text": "CIRCUIT CONSTRUCTION PART 2"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtube.com/shorts/oOsf0Y1uB_M?feature=share\" rel=\"nofollow ugc noopener\" target=\"_blank\">youtube.com/shorts/oOsf0Y1uB_M?feature=share</a>"
     },
     {
      "t": "h",
@@ -685,6 +700,10 @@
     {
      "t": "h",
      "text": "Circuit Diagram"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1UAVZo73q0LfQtXBwn3UUVtzwnMyK-rE3/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Final Project.pdf (Google Drive)</a>"
     },
     {
      "t": "p",
@@ -880,6 +899,10 @@
      "html": "While running, the LCD shows “Lightening ON – Press HOME to exit.”"
     },
     {
+     "t": "h",
+     "text": "4. Integration in the Main Code"
+    },
+    {
      "t": "li",
      "html": "The main file (Main.ino) initializes all hardware components (lcd.init(), setupNeoPixel(), etc.)."
     },
@@ -894,6 +917,10 @@
     {
      "t": "h",
      "text": "First Code Done by Me"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://docs.google.com/document/d/1Y_qc7zbzp7FWro_EbYrfMriSPUtsNYpxo7kHEvlUo9g/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">First Code (Google Docs)</a>"
     },
     {
      "t": "h",
@@ -934,6 +961,10 @@
     {
      "t": "li",
      "html": "To fix this, I added the filterToASCII() function so only supported characters are sent to the screen."
+    },
+    {
+     "t": "h",
+     "text": "2. What the ASCII filter does"
     },
     {
      "t": "p",
@@ -992,8 +1023,8 @@
      "html": "If all quotes are plain English with normal characters → I don’t really need it."
     },
     {
-     "t": "h",
-     "text": "What I Learned About Arduino Memory and Quotes Storage"
+     "t": "p",
+     "html": "What I Learned About Arduino Memory and Quotes Storage"
     },
     {
      "t": "p",
@@ -1158,8 +1189,8 @@
      "text": "}"
     },
     {
-     "t": "h",
-     "text": "I learned how to make a Rainbow Animation:"
+     "t": "p",
+     "html": "I learned how to make a Rainbow Animation:"
     },
     {
      "t": "h",
@@ -1309,6 +1340,18 @@
     {
      "t": "p",
      "html": "I uploaded the full code and asked it to generate a Flow-Chart."
+    },
+    {
+     "t": "h",
+     "text": "(Code is AI-Assisted)"
+    },
+    {
+     "t": "h",
+     "text": "Full Final Code"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://docs.google.com/document/d/19a2jH3QSbP8hZb8IQM-rH5daLTY7gU6Xts3iceUh9wU/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Full Project Code (Google Docs)</a>"
     }
    ]
   },
@@ -1446,6 +1489,10 @@
      "text": "Project Testing"
     },
     {
+     "t": "h",
+     "text": "1. Minimum Feature Test – Random Quote Generation"
+    },
+    {
      "t": "li",
      "html": "Verified that the LCD successfully displayed a random motivational quote upon system start or button press."
     },
@@ -1521,6 +1568,10 @@
      "t": "li",
      "html": "At completion, the buzzer/indicator activated (if included), and the system returned to the home screen.",
      "lvl": 1
+    },
+    {
+     "t": "h",
+     "text": "4. System Integration Test (Final Assembly)"
     },
     {
      "t": "li",

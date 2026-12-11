@@ -58,8 +58,24 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 3410,
+ "videos": [
+  {
+   "drive": "1svTUGhMipvaVT9PK93a_kg2TrRkkDQOC"
+  },
+  {
+   "drive": "1K-r_cdZD3sJ8k5oAb5QLRXiKRmtKIHxL"
+  },
+  {
+   "drive": "1yTFgoZf8mF8k0HiKAnFBvPch-glJ2uZU"
+  },
+  {
+   "drive": "1-aUBpHtKfFNSnNBpLep1nb63cTJ_y1oE"
+  }
+ ],
+ "demo": {
+  "drive": "1K-r_cdZD3sJ8k5oAb5QLRXiKRmtKIHxL"
+ },
+ "words": 3475,
  "thin": false,
  "excerpt": "Make a gas leak detector to preserving lives from the threat of the silent killer (natural gas). It increases safety and security levels inside your home, as soon as the natural gas leaks from the…",
  "parts": [
@@ -166,6 +182,10 @@
     {
      "t": "li",
      "html": "Save each side of the project as DXF file by using Fuion 360 \" Save DXF for Laser cutting\" this tool help to save the project for laser cutting with the main drawing lines to avoid any wrong line mistakes for cutting process."
+    },
+    {
+     "t": "video",
+     "drive": "1svTUGhMipvaVT9PK93a_kg2TrRkkDQOC"
     },
     {
      "t": "p",
@@ -393,8 +413,12 @@
      "html": "I used Tinker cad to draw the circuit by adding the components together and the Code as below picture and link"
     },
     {
-     "t": "h",
-     "text": "The components integrate together to form smart system as following:-"
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/kmcbQuEnZg6\" rel=\"nofollow ugc noopener\" target=\"_blank\">Circuit design Gas detector with Led | Tinkercad</a>"
+    },
+    {
+     "t": "p",
+     "html": "The components integrate together to form smart system as following:-"
     },
     {
      "t": "li",
@@ -1007,8 +1031,8 @@
    "key": "integration",
    "blocks": [
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1031,8 +1055,8 @@
      "html": "connect positive line to 5v pin in Arduino &amp; Ground line to GND pin in Arduino."
     },
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1047,8 +1071,8 @@
      "html": "Put the positive + pin in the Arduino digital pin no. 4."
     },
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1067,8 +1091,8 @@
      "html": "Put the AO pin in the Arduino analog pin no. A1."
     },
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1087,8 +1111,8 @@
      "html": "Put the NO pin in the Arduino digital pin no. 12."
     },
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1107,8 +1131,8 @@
      "html": "Connect the Ground in the barrel jack adapter female to the CMM or general hole in the Relay."
     },
     {
-     "t": "h",
-     "text": "Integrate the project’s modules together as below:-"
+     "t": "p",
+     "html": "Integrate the project’s modules together as below:-"
     },
     {
      "t": "p",
@@ -1133,14 +1157,26 @@
      "h": 350
     },
     {
-     "t": "p",
-     "html": "The testing result came very well by running the Arduino code as video below:\nWhen the Gas sensor detect Gas --&gt; the red led turn on &amp; Fan turn on &amp; buzzer play sound &amp; Gas level display on the LCD screen."
-    },
-    {
      "t": "img",
      "src": "/journals/mohamed-abdelmoaty-gas-leak-detector/04.webp",
      "w": 800,
      "h": 410
+    },
+    {
+     "t": "p",
+     "html": "The testing result came very well by running the Arduino code as video below:\nWhen the Gas sensor detect Gas --&gt; the red led turn on &amp; Fan turn on &amp; buzzer play sound &amp; Gas level display on the LCD screen."
+    },
+    {
+     "t": "video",
+     "drive": "1K-r_cdZD3sJ8k5oAb5QLRXiKRmtKIHxL"
+    },
+    {
+     "t": "video",
+     "drive": "1yTFgoZf8mF8k0HiKAnFBvPch-glJ2uZU"
+    },
+    {
+     "t": "video",
+     "drive": "1-aUBpHtKfFNSnNBpLep1nb63cTJ_y1oE"
     }
    ]
   },

@@ -75,7 +75,7 @@
    "yt": "i2pK4Ykv1jg"
   }
  ],
- "words": 5175,
+ "words": 5170,
  "thin": false,
  "excerpt": "Purpose: make chess clocks affordable and available in Egypt.",
  "parts": [
@@ -186,6 +186,10 @@
     {
      "t": "h",
      "text": "Design Process"
+    },
+    {
+     "t": "h",
+     "text": "First Step"
     },
     {
      "t": "p",
@@ -756,6 +760,10 @@
    "blocks": [
     {
      "t": "p",
+     "html": "Timer Class Pseudocode"
+    },
+    {
+     "t": "p",
      "html": "CLASS Timer"
     },
     {
@@ -867,8 +875,8 @@
      "html": "END"
     },
     {
-     "t": "p",
-     "html": "FUNCTION getRemaining() -&gt; returns time structure"
+     "t": "h",
+     "text": "FUNCTION getRemaining() -> returns time structure"
     },
     {
      "t": "p",
@@ -989,6 +997,10 @@
     {
      "t": "p",
      "html": "END METHOD"
+    },
+    {
+     "t": "p",
+     "html": "CLASS ChessClock"
     },
     {
      "t": "p",
@@ -1266,8 +1278,8 @@
      "html": "IF 'needsUpdate' is TRUE THEN SWITCH on the currently 'selectedTcField': CASE Increment: Print blank spaces over the increment value. CASE Bonus Minutes: Print blank spaces over the bonus minutes value. CASE Moves for Bonus: Print blank spaces over the moves value. END SWITCH END IF END PROCEDURE"
     },
     {
-     "t": "p",
-     "html": "// --4- Bluetooth Command Handler Pseudocode"
+     "t": "h",
+     "text": "// --4- Bluetooth Command Handler Pseudocode"
     },
     {
      "t": "p",

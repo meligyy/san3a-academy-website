@@ -63,13 +63,22 @@
    "yt": "B2ofutpavb0"
   },
   {
+   "drive": "1cErCx4h-mMhM0mTxQ8x-Bra4-8IUDEQq"
+  },
+  {
    "yt": "itbOnyDfA3E"
   },
   {
    "yt": "wxVyb6ImqU8"
+  },
+  {
+   "drive": "1c1QprwK3N7H5PAj71lFjIxW-oUomOsI_"
   }
  ],
- "words": 1357,
+ "demo": {
+  "drive": "1cErCx4h-mMhM0mTxQ8x-Bra4-8IUDEQq"
+ },
+ "words": 1411,
  "thin": false,
  "excerpt": "I am making a smart kinetic Rig for stop-motion puppet animation. The animator changes the position of the puppet to the desired position using buttons or graphical user interface. The animator can…",
  "parts": [
@@ -135,6 +144,54 @@
     },
     {
      "t": "p",
+     "html": "GF gear generator"
+    },
+    {
+     "t": "p",
+     "html": "Hole"
+    },
+    {
+     "t": "p",
+     "html": "Creating gearbox from cube"
+    },
+    {
+     "t": "p",
+     "html": "Lid part"
+    },
+    {
+     "t": "p",
+     "html": "Rack"
+    },
+    {
+     "t": "p",
+     "html": "Pinion with hole"
+    },
+    {
+     "t": "p",
+     "html": "bottom cuts"
+    },
+    {
+     "t": "p",
+     "html": "motor holder part"
+    },
+    {
+     "t": "p",
+     "html": "Pinion"
+    },
+    {
+     "t": "p",
+     "html": "Rack and pinion assembled"
+    },
+    {
+     "t": "p",
+     "html": "side cuts and joints"
+    },
+    {
+     "t": "p",
+     "html": "Assembly"
+    },
+    {
+     "t": "p",
      "html": "Base Design Process"
     },
     {
@@ -163,11 +220,71 @@
     },
     {
      "t": "p",
-     "html": "Final Assembly"
+     "html": "Components"
     },
     {
      "t": "p",
-     "html": "Software used for file preparation"
+     "html": "Front sketch"
+    },
+    {
+     "t": "p",
+     "html": "Back extruded"
+    },
+    {
+     "t": "p",
+     "html": "Top sketch"
+    },
+    {
+     "t": "p",
+     "html": "Base sketch"
+    },
+    {
+     "t": "p",
+     "html": "Front extruded"
+    },
+    {
+     "t": "p",
+     "html": "sides sketch"
+    },
+    {
+     "t": "p",
+     "html": "Top extruded"
+    },
+    {
+     "t": "p",
+     "html": "Base extruded"
+    },
+    {
+     "t": "p",
+     "html": "Back sketch"
+    },
+    {
+     "t": "p",
+     "html": "Sides extruded"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 1"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 2"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 3"
+    },
+    {
+     "t": "p",
+     "html": "Assembly 4"
+    },
+    {
+     "t": "p",
+     "html": "Final Assembly"
+    },
+    {
+     "t": "h",
+     "text": "Software used for file preparation"
     },
     {
      "t": "li",
@@ -178,8 +295,8 @@
      "html": "Ultimaker Cura to prepare files for 3D printing."
     },
     {
-     "t": "p",
-     "html": "Machines"
+     "t": "h",
+     "text": "Machines"
     },
     {
      "t": "li",
@@ -208,8 +325,8 @@
      "html": "Plastic filament."
     },
     {
-     "t": "p",
-     "html": "Laser Cutting"
+     "t": "h",
+     "text": "Laser Cutting"
     },
     {
      "t": "li",
@@ -233,7 +350,11 @@
     },
     {
      "t": "p",
-     "html": "3D printing"
+     "html": "laser-cut parts"
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
     },
     {
      "t": "li",
@@ -253,6 +374,10 @@
     },
     {
      "t": "p",
+     "html": "Time 3h and 34min"
+    },
+    {
+     "t": "p",
      "html": "weight 40g"
     },
     {
@@ -266,6 +391,10 @@
     {
      "t": "p",
      "html": "colour black"
+    },
+    {
+     "t": "p",
+     "html": "Time 1h and 38min"
     },
     {
      "t": "p",
@@ -408,8 +537,8 @@
      "html": "Initialising stepper library."
     },
     {
-     "t": "p",
-     "html": "Setup function"
+     "t": "h",
+     "text": "Setup function"
     },
     {
      "t": "li",
@@ -424,8 +553,8 @@
      "html": "initialising serial connection to be used for debugging."
     },
     {
-     "t": "p",
-     "html": "Loop function"
+     "t": "h",
+     "text": "Loop function"
     },
     {
      "t": "li",
@@ -489,8 +618,16 @@
      "html": "Mount components and connect the sides to the base."
     },
     {
+     "t": "video",
+     "drive": "1cErCx4h-mMhM0mTxQ8x-Bra4-8IUDEQq"
+    },
+    {
      "t": "p",
      "html": "Test before closing the enclosure."
+    },
+    {
+     "t": "p",
+     "html": "Voila !"
     },
     {
      "t": "p",
@@ -565,12 +702,16 @@
      "html": "I lost my screw adaptor terminal at the ODC and I had to use the adaptor to supply the motor so i inserted a screw inside to connect with the 5V terminal and a crocodile from outside to connect to the ground terminal."
     },
     {
-     "t": "p",
-     "html": "Technical Problem"
+     "t": "h",
+     "text": "Technical Problem"
     },
     {
      "t": "li",
      "html": "I used AccelStepper library to control the stepper direction but the motor goes only in the clockwise direction. It vibrates and struggles when it's trying to move in the counter clockwise direction."
+    },
+    {
+     "t": "video",
+     "drive": "1c1QprwK3N7H5PAj71lFjIxW-oUomOsI_"
     }
    ]
   },

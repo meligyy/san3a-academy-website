@@ -7,6 +7,10 @@ import parse as P
 SP = P.SP
 # keys.json: one entry per published row of the index (made by index.py from index.json)
 keys = json.load(open(SP + '/keys.json'))
+# --cached: parse the pages fetched last time (raw/) and use the photos already downloaded, without going online;
+# for re-running the importer after a change to parse.py
+CACHED = '--cached' in sys.argv
+ARGS = [a for a in sys.argv[1:] if a != '--cached']
 os.makedirs(SP + '/img', exist_ok=True); os.makedirs(SP + '/out', exist_ok=True)
 # candidates to download per part; convert.mjs keeps the best real photos among them (logos and flat graphics out)
 CAPS = {'construction': 6, 'electronics': 3, 'integration': 6, 'challenges': 2}
@@ -26,8 +30,11 @@ def run(key):
     meta = keys[key]
     url = 'https://sites.google.com' + meta['page']
     raw = f'{SP}/raw/{key}.html'
-    r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-o', raw, '-w', '%{http_code}', url], capture_output=True, text=True)
-    if r.stdout != '200': return key, 'page ' + r.stdout
+    if CACHED:
+        if not os.path.exists(raw) or os.path.getsize(raw) < 20000: return key, 'no cached page'
+    else:
+        r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-o', raw, '-w', '%{http_code}', url], capture_output=True, text=True)
+        if r.stdout != '200': return key, 'page ' + r.stdout
     d = P.parse_html(key, open(raw, encoding='utf-8', errors='ignore').read())
     showcase = 'showcase' in key
     caps = CAPS_SHOWCASE if showcase else CAPS
@@ -53,6 +60,7 @@ def run(key):
     def fetch(src, name):
         out = f'{SP}/img/{key}--{name}.jpg'
         if os.path.exists(out) and os.path.getsize(out) > 2000: return name
+        if CACHED: return None
         rr = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-o', out, '-w', '%{http_code}', src + '=w1000'], capture_output=True, text=True)
         return name if rr.stdout == '200' and os.path.getsize(out) > 2000 else None
     if cover:
@@ -73,7 +81,7 @@ def run(key):
     json.dump(d, open(f'{SP}/out/{key}.json', 'w'), ensure_ascii=False)
     return key, f"ok imgs={sum(1 for p in d['parts'] for b in p['blocks'] if b['t']=='img')} cover={bool(d['cover'])}"
 
-only = sys.argv[1:] or list(keys)
+only = ARGS or list(keys)
 res = {}
 with concurrent.futures.ThreadPoolExecutor(5) as ex:
     for k, st in ex.map(run, only): res[k] = st

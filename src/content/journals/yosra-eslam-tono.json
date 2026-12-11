@@ -62,8 +62,15 @@
    "h": 354
   }
  },
- "videos": [],
- "words": 1282,
+ "videos": [
+  {
+   "drive": "1OXFqYJu4HStFLYrs-MoC6jFZ5c9fKokF"
+  },
+  {
+   "drive": "1GjT0coyjUjN5fJdZQBaUYGRetsvfb0Z0"
+  }
+ ],
+ "words": 1293,
  "thin": false,
  "excerpt": "An educational toy to learn Childrens the musical tones through piano instrument.",
  "parts": [
@@ -162,6 +169,10 @@
     {
      "t": "p",
      "html": "Upload a push button and create a joint with the top part hole"
+    },
+    {
+     "t": "p",
+     "html": "Assembly"
     },
     {
      "t": "p",
@@ -309,6 +320,10 @@
    "blocks": [
     {
      "t": "p",
+     "html": "First, include"
+    },
+    {
+     "t": "p",
      "html": "the libraries"
     },
     {
@@ -345,6 +360,10 @@
     },
     {
      "t": "p",
+     "html": "Then setup"
+    },
+    {
+     "t": "p",
      "html": "serial and pixel begin"
     },
     {
@@ -360,12 +379,20 @@
      "html": "turn on the backlight"
     },
     {
+     "t": "h",
+     "text": "Then setup"
+    },
+    {
      "t": "p",
      "html": "in the beginning, the LCD screen will give the kid instructions (like how to play)"
     },
     {
      "t": "p",
      "html": "so we will set the cursor and write"
+    },
+    {
+     "t": "h",
+     "text": "Void loop"
     },
     {
      "t": "p",
@@ -430,6 +457,10 @@
     {
      "t": "p",
      "html": "define a variable for the data we received from the serial port"
+    },
+    {
+     "t": "p",
+     "html": "Load tones"
     },
     {
      "t": "p",
@@ -583,6 +614,10 @@
     {
      "t": "p",
      "html": "I sand it with files"
+    },
+    {
+     "t": "p",
+     "html": "Too many jumpers so"
     },
     {
      "t": "p",

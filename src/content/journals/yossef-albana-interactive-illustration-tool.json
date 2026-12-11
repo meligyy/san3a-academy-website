@@ -88,7 +88,10 @@
    "yt": "a6N0kFzuuHs"
   }
  ],
- "words": 1317,
+ "demo": {
+  "yt": "JQ7ztyvHWjo"
+ },
+ "words": 1315,
  "thin": false,
  "excerpt": "My idea is to make an illustration tool that helps in making presentations to whatever you want with an interactive tool that everyone could use.",
  "parts": [
@@ -142,7 +145,15 @@
     },
     {
      "t": "p",
+     "html": "3D printer"
+    },
+    {
+     "t": "p",
      "html": "To print the scanner body"
+    },
+    {
+     "t": "h",
+     "text": "Laser Cutter"
     },
     {
      "t": "p",
@@ -163,12 +174,24 @@
      "html": "Will be used to fabricate models"
     },
     {
+     "t": "h",
+     "text": "PLA"
+    },
+    {
      "t": "p",
      "html": "Will be used to fabricate the body"
     },
     {
+     "t": "h",
+     "text": "Laser Cad"
+    },
+    {
      "t": "p",
      "html": "TO get DXF files ready to be fabricated"
+    },
+    {
+     "t": "h",
+     "text": "Cura"
     },
     {
      "t": "p",
@@ -274,6 +297,10 @@
    "key": "electronics",
    "blocks": [
     {
+     "t": "h",
+     "text": "Arduino UNO"
+    },
+    {
      "t": "p",
      "html": "The circuit brain will receive information from RFID and give commands to display a certain video."
     },
@@ -282,16 +309,32 @@
      "html": "(the Action)"
     },
     {
+     "t": "h",
+     "text": "RFID Sensor"
+    },
+    {
      "t": "p",
      "html": "Scan tags and send their information to Arduino (input)."
+    },
+    {
+     "t": "h",
+     "text": "Jumper Wire"
     },
     {
      "t": "p",
      "html": "Connect the RFID to the Arduino"
     },
     {
+     "t": "h",
+     "text": "Tags"
+    },
+    {
      "t": "p",
      "html": "Will be attached to the object that you want to present so that when a tag is scanned a certain video displayed"
+    },
+    {
+     "t": "h",
+     "text": "Processing"
     },
     {
      "t": "p",
@@ -306,8 +349,8 @@
      "html": "Using <a href=\"https://fritzing.org/download/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fritzing</a> to design the circuit"
     },
     {
-     "t": "p",
-     "html": "RFID to Arduino connections"
+     "t": "h",
+     "text": "RFID to Arduino connections"
     },
     {
      "t": "li",
@@ -377,6 +420,10 @@
     {
      "t": "p",
      "html": "loop (checks for RFID card t, reads its serial number, If a card is detected, repeated through the card's UID bytes and prints each byte using Serial print and loop, After printing the UID, halts the card and stops communication with the card, adding a delay before checking for the next card)."
+    },
+    {
+     "t": "h",
+     "text": "-Processing Code-"
     },
     {
      "t": "p",

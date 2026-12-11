@@ -75,9 +75,27 @@
   },
   {
    "yt": "JwUDPD3U_VA"
+  },
+  {
+   "drive": "1wbFFkfknjEo9fwld4UQ6mRNTAce_3pU_"
+  },
+  {
+   "drive": "1MUcwRWq-1Y6MfuJvpOSj_ce2DZd82Ur8"
+  },
+  {
+   "drive": "1bwjApQ7mLCqwc4BD6lcq1SMUqBIlcard"
+  },
+  {
+   "drive": "1KIpZeIoDP-i5V99zKeVFuT_lAcR8Gpv4"
+  },
+  {
+   "drive": "1_nw43xYZcfOrizhWLOadBIfm-BwEXGw4"
   }
  ],
- "words": 1569,
+ "demo": {
+  "drive": "1KIpZeIoDP-i5V99zKeVFuT_lAcR8Gpv4"
+ },
+ "words": 1620,
  "thin": false,
  "excerpt": "I initially planned to make a touch-sensitive resin table to sense motion and imitate light accordingly. Also, It can change colors using a Bluetooth module and RGB light source.",
  "parts": [
@@ -142,8 +160,16 @@
      "html": "CAD Design Tools"
     },
     {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
      "t": "p",
      "html": "is a software used to design 3d and 2d designs for 3d printers and laser cutters respectively."
+    },
+    {
+     "t": "h",
+     "text": "GrabCAD"
     },
     {
      "t": "p",
@@ -152,6 +178,10 @@
     {
      "t": "p",
      "html": "Laser Cut and 3D-Printed Design"
+    },
+    {
+     "t": "video",
+     "drive": "1wbFFkfknjEo9fwld4UQ6mRNTAce_3pU_"
     },
     {
      "t": "p",
@@ -250,16 +280,21 @@
      "html": "Laser Cut Fabrication"
     },
     {
-     "t": "h",
-     "text": "RDWorks: Laser Cutter software to prepare the *.DXF file for Laser Cutting"
+     "t": "p",
+     "html": "RDWorks: Laser Cutter software to prepare the *.DXF file for Laser Cutting"
     },
     {
      "t": "h",
-     "text": "El Malky Laser Cutter: Laser Cutting Machine."
+     "text": "El Malky Laser Cutter: Laser Cutting Machine.",
+     "html": "<a href=\"https://docs.google.com/document/d/1Nl8ChpG7lo_7wjOKeReSWcG1JG3CaZiR7SuXWyCnZZQ/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">El Malky Laser Cutter</a>: Laser Cutting Machine."
     },
     {
-     "t": "h",
-     "text": "3mm Plywood: For cutting the design on the laser cutter."
+     "t": "p",
+     "html": "3mm Plywood: For cutting the design on the laser cutter."
+    },
+    {
+     "t": "video",
+     "drive": "1MUcwRWq-1Y6MfuJvpOSj_ce2DZd82Ur8"
     },
     {
      "t": "p",
@@ -282,16 +317,21 @@
      "html": "3D Printing Fabrication"
     },
     {
-     "t": "h",
-     "text": "Ultimaker Cura: Software to prepare the *.STL file that you designed."
+     "t": "p",
+     "html": "Ultimaker Cura: Software to prepare the *.STL file that you designed."
     },
     {
      "t": "h",
-     "text": "Prusa MK2 3D Printer: 3D Printer"
+     "text": "Prusa MK2 3D Printer: 3D Printer",
+     "html": "<a href=\"https://docs.google.com/document/d/1E_ev3od2XaTfEBzDrLfp2YHUPI6rpQXo55-ihuSESvM/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Prusa MK2 3D Printer</a>: 3D Printer"
     },
     {
      "t": "h",
      "text": "PLA filament: The 3D Printing material."
+    },
+    {
+     "t": "video",
+     "drive": "1bwjApQ7mLCqwc4BD6lcq1SMUqBIlcard"
     },
     {
      "t": "p",
@@ -319,8 +359,16 @@
      "html": "Electronic Components"
     },
     {
+     "t": "h",
+     "text": "Arduino UNO board"
+    },
+    {
      "t": "p",
      "html": "will be connected to the inputs and the outputs and power them. It is also going to run the code on the components."
+    },
+    {
+     "t": "h",
+     "text": "Neopixel Ring"
     },
     {
      "t": "p",
@@ -331,6 +379,10 @@
      "html": "It connects through DI (Digital Input), 5V &amp; GND"
     },
     {
+     "t": "h",
+     "text": "FSR"
+    },
+    {
      "t": "p",
      "html": "Force Sensitive Resistor which is going to be the input in the circuit."
     },
@@ -339,12 +391,24 @@
      "html": "<a href=\"https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr\" rel=\"nofollow ugc noopener\" target=\"_blank\">Connection Method</a>"
     },
     {
+     "t": "h",
+     "text": "Breadboard"
+    },
+    {
      "t": "p",
      "html": "To fix the components and connect them."
     },
     {
      "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
      "html": "Connecting the components."
+    },
+    {
+     "t": "h",
+     "text": "47 K-Ohm Resistor"
     },
     {
      "t": "p",
@@ -389,6 +453,10 @@
     {
      "t": "p",
      "html": "The Power Source I needed was a 5-volt Adapter to power up the Arduino board and the components connected with it."
+    },
+    {
+     "t": "p",
+     "html": "5-volt Adapter"
     }
    ]
   },
@@ -402,6 +470,10 @@
     {
      "t": "p",
      "html": "The code reads an analog sensor value, smooths it using both moving average and exponential moving average techniques and activates a random LED on the NeoPixel ring if there’s a significant change in the readings. The program continuously prints the moving averages to the Serial Monitor for monitoring purposes."
+    },
+    {
+     "t": "h",
+     "text": "Libraries and Constants"
     },
     {
      "t": "p",
@@ -432,6 +504,10 @@
      "html": "Exponential Moving Average: Uses a smoothing factor alpha to weigh the latest reading more heavily."
     },
     {
+     "t": "h",
+     "text": "Setup Function"
+    },
+    {
      "t": "p",
      "html": "Setup: Initializes serial communication, the NeoPixel strip, and the readings array. The initial values for filteredValue and previousReading are set."
     },
@@ -446,6 +522,10 @@
     {
      "t": "p",
      "html": "If the difference between the moving average and the exponential average exceeds 5, it calls the randomSpark() function."
+    },
+    {
+     "t": "h",
+     "text": "Random Spark Function"
     },
     {
      "t": "p",
@@ -731,6 +811,10 @@
     {
      "t": "p",
      "html": "The Lid is 3mm plywood with epoxy resin poured in the pattern with a little bit of pigment to act as a light diffuser."
+    },
+    {
+     "t": "video",
+     "drive": "1KIpZeIoDP-i5V99zKeVFuT_lAcR8Gpv4"
     }
    ]
   },
@@ -761,6 +845,10 @@
     {
      "t": "p",
      "html": "The second one was the unstably of the FSR, where again <a href=\"https://sites.google.com/san3atech.com/ahmed-khaled/profile\" rel=\"nofollow ugc noopener\" target=\"_blank\">Mego</a> suggested we add an average reading to the FSR to the code to make the FRS reading more sensitive, responsive, and stable."
+    },
+    {
+     "t": "video",
+     "drive": "1_nw43xYZcfOrizhWLOadBIfm-BwEXGw4"
     }
    ]
   },

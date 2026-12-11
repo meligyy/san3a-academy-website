@@ -83,7 +83,10 @@
    "yt": "A3EryrWkpQQ"
   }
  ],
- "words": 3113,
+ "demo": {
+  "yt": "9s569sUI64s"
+ },
+ "words": 3142,
  "thin": false,
  "excerpt": "The idea of my project started about two years ago when I came across a YouTube video by the amazing Tomas Burns, where he showcased his little robot friend Alexatron. I was blown away by how alive…",
  "parts": [
@@ -95,12 +98,20 @@
      "html": "The idea of my project started about two years ago when I came across a YouTube video by the amazing Tomas Burns, where he showcased his little robot friend Alexatron. I was blown away by how alive the robot felt — the way it moved, “thought,” and especially the way it looked. The most captivating part for me was the animatronic eyes. Even though the eyes weren’t actually seeing anything, they looked so realistic that they gave the robot a sense of life. That left a big impression on me, and from that moment I knew I wanted to make something similar one day."
     },
     {
+     "t": "h",
+     "text": "Thomas Burns"
+    },
+    {
      "t": "p",
      "html": "When I joined the Maker Diploma, I immediately thought back to Alexatron. I couldn’t build the full robot, but I decided to focus on the animatronic eye. The challenge was figuring out how to implement it — I didn’t just want to build eyes and stop there, I wanted to integrate them into something meaningful."
     },
     {
      "t": "p",
      "html": "That’s when I stumbled upon another inspiring creator, Esser50k, and his amazing Halloween project. His idea of using just one animatronic eye on a pumpkin sparked a new direction for me. Instead of making a pair of eyes for a humanoid robot, I decided to use a single animatronic eye as the centerpiece of a game. That was the turning point, and from there my project “Follow the Eye” was born."
+    },
+    {
+     "t": "h",
+     "text": "Esser50K"
     },
     {
      "t": "p",
@@ -152,8 +163,44 @@
      "html": "So, I imported each STL file into Fusion 360 as a mesh body, then used Face Groups to make the geometry easier for the software to understand. After that, I applied the Convert Mesh tool to turn the mesh into a solid body. Sometimes the conversion worked instantly, while other times I had to merge face groups or tinker with the geometry to get it right."
     },
     {
+     "t": "h",
+     "text": "Fusion 360"
+    },
+    {
      "t": "p",
      "html": "This process was repeated for all eight parts of the eye assembly"
+    },
+    {
+     "t": "p",
+     "html": "Y Axis arm"
+    },
+    {
+     "t": "p",
+     "html": "Servo Horn"
+    },
+    {
+     "t": "p",
+     "html": "X Axis arm"
+    },
+    {
+     "t": "p",
+     "html": "Eyelid arm"
+    },
+    {
+     "t": "p",
+     "html": "Bottom eyelid"
+    },
+    {
+     "t": "p",
+     "html": "Eyelid frame"
+    },
+    {
+     "t": "p",
+     "html": "Top eyelid"
+    },
+    {
+     "t": "p",
+     "html": "Servos holder"
     },
     {
      "t": "p",
@@ -225,11 +272,39 @@
     },
     {
      "t": "p",
+     "html": "DXF for Laser extension"
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood"
+    },
+    {
+     "t": "p",
+     "html": "Malky ML64"
+    },
+    {
+     "t": "h",
+     "text": "LaserCad software"
+    },
+    {
+     "t": "p",
      "html": "When the parts came out, I performed a quick fit test—and everything matched perfectly. With the structure ready, I moved on to coloring. The raw wooden look wasn’t convincing enough, so I applied a black and gold theme I had settled on earlier in Fusion. The first layer of paint didn’t meet my expectations, so I added a second coat, which looked amazing. To highlight the details, I used a metallic gold marker on the exposed edges and the tongues of the T-slots. This gave the enclosure a polished, arcade-inspired aesthetic."
     },
     {
      "t": "p",
      "html": "Next came the animatronic eye. I sliced the STL files in Cura, carefully setting the printing parameters to ensure rigidity since many parts would be moving and interacting. The full print time was around seven hours—too long—so I split it into two files."
+    },
+    {
+     "t": "p",
+     "html": "PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "Creality Ender 3 pro"
+    },
+    {
+     "t": "h",
+     "text": "Cura Software"
     },
     {
      "t": "p",
@@ -333,6 +408,10 @@
      "html": "The lighting and display components provide real-time game feedback and create an arcade-themed experience."
     },
     {
+     "t": "h",
+     "text": "Circuit diagram/Steps"
+    },
+    {
      "t": "p",
      "html": "For the power source, I went with the simplest and most straightforward solution: a 5V DC adapter. Since the Arduino Uno can be powered directly from a 5V supply via the Vin/5V pin, I decided to design the entire power side of the circuit around this standard voltage."
     },
@@ -422,8 +501,8 @@
      "html": "pixelFlash(color, times) flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
     },
     {
-     "t": "p",
-     "html": "4. Game Logic"
+     "t": "h",
+     "text": "4. Game Logic"
     },
     {
      "t": "li",

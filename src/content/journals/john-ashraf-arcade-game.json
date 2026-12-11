@@ -60,10 +60,34 @@
  },
  "videos": [
   {
+   "drive": "1DaPPfPpb8HbHHqbYZU45U-yXfAPakjPT"
+  },
+  {
+   "drive": "191JNr4X0MK4nH7naOat7TCOb9v9-TfYl"
+  },
+  {
+   "drive": "1Zj8SD-oo1kC0BlM3LUt-OTd2WR4kQ7sr"
+  },
+  {
+   "drive": "10KCP_GJj3qRUMC__7Tk7dRZu0JsN2ywb"
+  },
+  {
+   "drive": "1-ic9tPWzQGs3jVIXTnTrIIUF4XdBpCC0"
+  },
+  {
+   "drive": "111x7qQ6UEs6RzkWdD7qBpP9nJWr4vqaE"
+  },
+  {
+   "drive": "1DT8ADiIpRaq-zrEPU011byswPvq4JZvd"
+  },
+  {
    "yt": "zuO79Y35Lms"
   }
  ],
- "words": 3217,
+ "demo": {
+  "drive": "1-ic9tPWzQGs3jVIXTnTrIIUF4XdBpCC0"
+ },
+ "words": 3259,
  "thin": false,
  "excerpt": "At first, my idea was to make a 1 vs 1 game where two players could compete. But since I did not have enough parts, I changed it into a 1 player pinball-style game.",
  "parts": [
@@ -100,8 +124,24 @@
      "html": "The process included sketching the rack-and-pinion layout, modeling the gear to fit the stepper motor speed, generating and adjusting the rack, and creating the bearing holder inspired by Silkplast tape rolls. After printing and testing, the mechanism was refined and then combined with the electronics: the solenoid to shoot the ball, IR sensors to detect goals and losses, and an LCD to show the score and game status."
     },
     {
+     "t": "h",
+     "text": "Autodesk Fusion"
+    },
+    {
      "t": "p",
      "html": "We had a quota of plywood sheets 3mm which I designed the chassis and components of in Autodesk fusion. We also had PLA filament which the complex objects were made of."
+    },
+    {
+     "t": "p",
+     "html": "Orange PLA Filament"
+    },
+    {
+     "t": "p",
+     "html": "Plywood sheets"
+    },
+    {
+     "t": "h",
+     "text": "M3 screw & nut"
     },
     {
      "t": "p",
@@ -136,8 +176,8 @@
      "html": "This project has been tinkered with alot so not a single sketch holds any important info\nlike for example this simple piece is made out of 4 sketches\nnone of them will hold any descent info on its own\nso will only include components pictures"
     },
     {
-     "t": "p",
-     "html": "THEE MAGIC LINE"
+     "t": "h",
+     "text": "THEE MAGIC LINE"
     },
     {
      "t": "li",
@@ -180,6 +220,10 @@
      "html": "To keep the rack in place, I designed and printed bearing holders. These holders guide the rack and stop it from slipping or lifting during play, making the movement stable and reliable."
     },
     {
+     "t": "h",
+     "text": "Gear and Rack Design"
+    },
+    {
      "t": "p",
      "html": "To make the gear, I asked ChatGPT to help calculate the dimensions. I gave the motor speed (around 14 RPM, very slow) and explained that I needed a larger gear, at least 50 mm in diameter, to move the player left and right faster. Using those numbers, I was able to design a gear that fit my needs."
     },
@@ -194,6 +238,10 @@
     {
      "t": "p",
      "html": "all of this to do this"
+    },
+    {
+     "t": "video",
+     "drive": "1DaPPfPpb8HbHHqbYZU45U-yXfAPakjPT"
     },
     {
      "t": "p",
@@ -412,6 +460,10 @@
      "html": "Second version was made bulkier to withstand the movement also added wings so I could fix it to the chassis with screws"
     },
     {
+     "t": "h",
+     "text": "old vs new"
+    },
+    {
      "t": "p",
      "html": "<a href=\"http://deepnest.io\" rel=\"nofollow ugc noopener\" target=\"_blank\">Deepnest.io</a> was used to order .dxf files to use least amount of wood"
     },
@@ -422,6 +474,10 @@
     {
      "t": "p",
      "html": "importing files into lightburn and picking 70% for power and 10% for speed."
+    },
+    {
+     "t": "video",
+     "drive": "191JNr4X0MK4nH7naOat7TCOb9v9-TfYl"
     },
     {
      "t": "img",
@@ -444,7 +500,71 @@
     },
     {
      "t": "p",
+     "html": "JF-0826B"
+    },
+    {
+     "t": "p",
+     "html": "IR-Module"
+    },
+    {
+     "t": "p",
+     "html": "Relay-Module"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer 5v"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "HW-504"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "12v DC adapter"
+    },
+    {
+     "t": "p",
+     "html": "Female Power Connector"
+    },
+    {
+     "t": "p",
+     "html": "LCD Screen (I2C 16x2)"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "1N-4007 Diode"
+    },
+    {
+     "t": "p",
+     "html": "L7805CV (Step Down)"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Power Switch"
+    },
+    {
+     "t": "p",
      "html": "M/M F/M Wires"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
+     "t": "p",
+     "html": "28BYJ-48 + ULN2003 Driver"
     },
     {
      "t": "p",
@@ -611,8 +731,8 @@
      "html": "OUT → +5V rail (used by Arduino Uno, stepper driver, LCD, IR sensors, LEDs, joystick, buzzer, and relay)"
     },
     {
-     "t": "p",
-     "html": "Inputs &amp; Outputs Components"
+     "t": "h",
+     "text": "Inputs & Outputs Components"
     },
     {
      "t": "li",
@@ -661,6 +781,14 @@
     {
      "t": "p",
      "html": "Testing motor and joystick"
+    },
+    {
+     "t": "video",
+     "drive": "1Zj8SD-oo1kC0BlM3LUt-OTd2WR4kQ7sr"
+    },
+    {
+     "t": "video",
+     "drive": "10KCP_GJj3qRUMC__7Tk7dRZu0JsN2ywb"
     },
     {
      "t": "li",
@@ -741,6 +869,10 @@
      "html": "To start off we going to be building up to get same result as in this video\nthe player being able to move left and right"
     },
     {
+     "t": "video",
+     "drive": "1-ic9tPWzQGs3jVIXTnTrIIUF4XdBpCC0"
+    },
+    {
      "t": "p",
      "html": "Starting with the rack:\nI grabbed the 3d printed pieces and put the bearing gears in them, they are held together by the tightness of the part as well as being free to rotate in there place"
     },
@@ -769,6 +901,10 @@
      "html": "Next up we trying to make the playground\nit should look something like this"
     },
     {
+     "t": "video",
+     "drive": "111x7qQ6UEs6RzkWdD7qBpP9nJWr4vqaE"
+    },
+    {
      "t": "p",
      "html": "Its a simple box with t-slots at the top and finger tabs at the bottom\nthe important part is the tunnel that returns the ball\nits held to the top using t-slots and it goes in at an angle"
     },
@@ -787,6 +923,14 @@
     {
      "t": "p",
      "html": "double check everything before closing the box as debugging is really difficulty in this tight space"
+    },
+    {
+     "t": "p",
+     "html": "aaaaand its done"
+    },
+    {
+     "t": "video",
+     "drive": "1DT8ADiIpRaq-zrEPU011byswPvq4JZvd"
     },
     {
      "t": "p",
@@ -832,6 +976,18 @@
     },
     {
      "t": "p",
+     "html": "Rack and pinion"
+    },
+    {
+     "t": "p",
+     "html": "Screw-and-nut system"
+    },
+    {
+     "t": "p",
+     "html": "Scotch yoke mechanism"
+    },
+    {
+     "t": "p",
      "html": "2. Very Slow Stepper Motor"
     },
     {
@@ -855,8 +1011,8 @@
      "html": "Getting the gear to fit on the motor shaft was tricky. At first it was either too loose (slipping) or too tight (risk of damage). I didn’t want to glue it permanently. After several tests and adjustments to the hole diameter, I got the perfect fit — tight enough to stay in place, but still removable."
     },
     {
-     "t": "p",
-     "html": "4. Torque and Rack Friction"
+     "t": "h",
+     "text": "4. Torque and Rack Friction"
     },
     {
      "t": "p",
@@ -871,8 +1027,8 @@
      "html": "Another issue was the rack slipping out of alignment. My solution was to use a bearing-based holder, which I 3D printed. The bearing keeps the rack pressed in place while still allowing smooth movement. I explained this design earlier in the fabrication section.\nAs well as putting 2 3mm gears on top of each other to make a 6mm width gear."
     },
     {
-     "t": "p",
-     "html": "6. IR Sensor False Triggers"
+     "t": "h",
+     "text": "6. IR Sensor False Triggers"
     },
     {
      "t": "p",

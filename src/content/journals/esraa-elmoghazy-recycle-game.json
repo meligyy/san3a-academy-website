@@ -58,8 +58,18 @@
    "h": 404
   }
  },
- "videos": [],
- "words": 1629,
+ "videos": [
+  {
+   "drive": "1vrSwJCOBT2lt0dBASbV4HqNIEuPka6va"
+  },
+  {
+   "drive": "1pibYYBq_Dgc-A6IxwFwKY8pYNxxNtMIW"
+  }
+ ],
+ "demo": {
+  "drive": "1vrSwJCOBT2lt0dBASbV4HqNIEuPka6va"
+ },
+ "words": 1702,
  "thin": false,
  "excerpt": "My Idea is educational game is about smart bin game for the kids to classify our waste to encourage them how can them deal with the waste.",
  "parts": [
@@ -226,6 +236,30 @@
     },
     {
      "t": "p",
+     "html": "2-The extruded side."
+    },
+    {
+     "t": "p",
+     "html": "3-extruded back."
+    },
+    {
+     "t": "p",
+     "html": "4-extruded middle part."
+    },
+    {
+     "t": "p",
+     "html": "5-Extruded separator"
+    },
+    {
+     "t": "p",
+     "html": "6-extruded front side."
+    },
+    {
+     "t": "p",
+     "html": "7-extruded upper side."
+    },
+    {
+     "t": "p",
      "html": "8-extruded show components side with components."
     },
     {
@@ -234,7 +268,19 @@
     },
     {
      "t": "p",
+     "html": "mounting of Arduino uno."
+    },
+    {
+     "t": "p",
+     "html": "import the IR SENSORS."
+    },
+    {
+     "t": "p",
      "html": "FINALLY, the whole design, showing the components."
+    },
+    {
+     "t": "p",
+     "html": "All sides"
     },
     {
      "t": "p",
@@ -249,8 +295,8 @@
      "text": "Ultimaker Cura"
     },
     {
-     "t": "h",
-     "text": "Slicing software to prepare the design file to be ready for printing"
+     "t": "p",
+     "html": "Slicing software to prepare the design file to be ready for printing"
     },
     {
      "t": "h",
@@ -293,8 +339,8 @@
      "html": "Laser Cutting"
     },
     {
-     "t": "h",
-     "text": "downloading the design then save it To .STL"
+     "t": "p",
+     "html": "downloading the design then save it To .STL"
     },
     {
      "t": "h",
@@ -428,16 +474,48 @@
      "html": "Fritzing is an electronics design and prototyping platform for makers, hobbyists, and educators. Easily create and document your electronic projects"
     },
     {
-     "t": "h",
-     "text": "I used it to design and simulate my circuit."
+     "t": "p",
+     "html": "I used it to design and simulate my circuit."
     },
     {
      "t": "p",
      "html": "components"
     },
     {
+     "t": "h",
+     "text": "Arduino Uno"
+    },
+    {
      "t": "p",
      "html": "<a href=\"https://store.fut-electronics.com/products/125khz-rfid-code-reader-uart\" rel=\"nofollow ugc noopener\" target=\"_blank\">RFID 13.56 MHz (Read - Write) MFRC522</a>"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "LCD screen"
+    },
+    {
+     "t": "p",
+     "html": "LEDs"
+    },
+    {
+     "t": "p",
+     "html": "Resistors 220 ohm"
+    },
+    {
+     "t": "p",
+     "html": "IR sensor"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
     },
     {
      "t": "p",
@@ -678,6 +756,10 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "video",
+     "drive": "1vrSwJCOBT2lt0dBASbV4HqNIEuPka6va"
+    },
+    {
      "t": "p",
      "html": "At first I used an item, It was read by RFID sensor then IR sensor, If this item is correct the green lamp will turn on and the message \" correct item\" will be on LCD screen."
     },
@@ -710,6 +792,10 @@
      "html": "BEFORE soldering"
     },
     {
+     "t": "h",
+     "text": "AFTER soldering"
+    },
+    {
      "t": "p",
      "html": "The smart device's physical parts/ chassis and electronic components are fully integrated in one assembly."
     },
@@ -736,6 +822,10 @@
     {
      "t": "h",
      "text": "Final Result"
+    },
+    {
+     "t": "video",
+     "drive": "1pibYYBq_Dgc-A6IxwFwKY8pYNxxNtMIW"
     },
     {
      "t": "p",

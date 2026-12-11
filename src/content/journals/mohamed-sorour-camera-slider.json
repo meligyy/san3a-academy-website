@@ -90,7 +90,10 @@
    "yt": "PDF41rJpgsM"
   }
  ],
- "words": 561,
+ "demo": {
+  "yt": "XJ6wRPD1OWc"
+ },
+ "words": 749,
  "thin": false,
  "excerpt": "my project is a camera slider that moves on a single axis (X) axis, consists of 4 main parts",
  "parts": [
@@ -187,12 +190,28 @@
      "text": "12- USBC breakout board"
     },
     {
+     "t": "h",
+     "text": "13- hex screw 3mm*10mm, 3mm nuts"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-sorour-camera-slider/01.webp",
+     "w": 800,
+     "h": 518
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-sorour-camera-slider/02.webp",
+     "w": 450,
+     "h": 376
+    },
+    {
      "t": "p",
      "html": "1 at first I use fusion 360 software and exported our model as DXF files and Stl files for a 3d printer"
     },
     {
-     "t": "h",
-     "text": "2 then I used RDworks to control co2 laser machine parameters"
+     "t": "p",
+     "html": "2 then I used RDworks to control co2 laser machine parameters"
     },
     {
      "t": "p",
@@ -203,12 +222,12 @@
      "html": "4 now we move to a 3D printer by using CURA software to slice a 3d (STL file) model"
     },
     {
-     "t": "h",
-     "text": "fusion 360 where i design all my files"
+     "t": "p",
+     "html": "fusion 360 where i design all my files"
     },
     {
-     "t": "h",
-     "text": "I started by designing a case for a NEMA 17 stepper motor"
+     "t": "p",
+     "html": "I started by designing a case for a NEMA 17 stepper motor"
     },
     {
      "t": "p",
@@ -239,34 +258,41 @@
      "text": "laser cutting steps"
     },
     {
+     "t": "p",
+     "html": "1-turn on the machine and make sure of precautions setups"
+    },
+    {
+     "t": "p",
+     "html": "2-load your RD file to the machine"
+    },
+    {
      "t": "h",
      "text": "3- adjust focal lenth"
     },
     {
      "t": "h",
-     "text": "my files has been cut by co2 laser"
+     "text": "4-set origin point and hit start"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/01.webp",
-     "w": 800,
-     "h": 518
+     "t": "p",
+     "html": "my files has been cut by co2 laser"
     },
     {
-     "t": "h",
-     "text": "this file showing my hing construction its aa big bart of my projict"
+     "t": "p",
+     "html": "this file showing my hing construction its aa big bart of my projict"
     },
     {
      "t": "video",
      "yt": "TOCDo6_r0aI"
-    },
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
     {
-     "t": "h",
-     "text": "Project Electronics , Power Management"
-    },
-    {
-     "t": "h",
-     "text": "My major pice in this project is (Arduino UNO)"
+     "t": "p",
+     "html": "My major pice in this project is (Arduino UNO)"
     },
     {
      "t": "h",
@@ -289,12 +315,6 @@
      "text": "the movement controller user tactile input"
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/02.webp",
-     "w": 450,
-     "h": 376
-    },
-    {
      "t": "h",
      "text": "stepper motor NEMA 17"
     },
@@ -305,6 +325,84 @@
     {
      "t": "p",
      "html": "I decided to make this project works on 12v DC because its communally used for different projects and we can get it easily from a battery source or wall plug adaptor,"
+    },
+    {
+     "t": "h",
+     "text": "and why I used 2 amps m"
+    },
+    {
+     "t": "p",
+     "html": "my NEMA17 consumes about 1.4 amps and Arduino needs 200MA"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-sorour-camera-slider/03.webp",
+     "w": 800,
+     "h": 608
+    },
+    {
+     "t": "h",
+     "text": "LCD 16*2"
+    },
+    {
+     "t": "p",
+     "html": "the graphical output shows the current position of the camera carriage"
+    },
+    {
+     "t": "h",
+     "text": "power adaptor 12v2a"
+    },
+    {
+     "t": "h",
+     "text": "the power source"
+    },
+    {
+     "t": "h",
+     "text": "pushbuttons"
+    },
+    {
+     "t": "h",
+     "text": "feature input tactile switch"
+    },
+    {
+     "t": "h",
+     "text": "limit switch"
+    },
+    {
+     "t": "p",
+     "html": "the switch who's detect the home position for the camera carriage"
+    },
+    {
+     "t": "h",
+     "text": "USB C breakout board"
+    },
+    {
+     "t": "h",
+     "text": "input port to control or reprograming Arduino"
+    },
+    {
+     "t": "h",
+     "text": "Wiring"
+    },
+    {
+     "t": "p",
+     "html": "1* connecting my joystick XVR with pin A0, VCC with 5V, GND"
+    },
+    {
+     "t": "h",
+     "text": "2-wiring A4988 driver with my stepper"
+    },
+    {
+     "t": "h",
+     "text": "3- wiring pin 2 with driver DIR"
+    },
+    {
+     "t": "h",
+     "text": "4- wiring pin 3 with driver step"
+    },
+    {
+     "t": "p",
+     "html": "5-wiring my limit switch with pin 7 and the same pin with 10K ohm resistor to the ground and the other pin of my limit switch with 5V"
     }
    ]
   },
@@ -312,8 +410,8 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "h",
-     "text": "my code works on minimum features which consist of two functions"
+     "t": "p",
+     "html": "my code works on minimum features which consist of two functions"
     },
     {
      "t": "h",
@@ -407,22 +505,16 @@
      "html": "2*when I was adding a USB type C port to my Arduino I faced a problem connecting"
     },
     {
-     "t": "h",
-     "text": "the wire right but after searching a web"
+     "t": "p",
+     "html": "the wire right but after searching a web"
     },
     {
-     "t": "h",
-     "text": "but after searching the web I found a good video showing the right wiring"
+     "t": "p",
+     "html": "but after searching the web I found a good video showing the right wiring"
     },
     {
      "t": "video",
      "yt": "sOnSNd0hL2Q"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-sorour-camera-slider/03.webp",
-     "w": 800,
-     "h": 608
     }
    ]
   },

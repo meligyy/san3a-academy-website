@@ -65,9 +65,33 @@
  "videos": [
   {
    "yt": "z2rBOLqbkQE"
+  },
+  {
+   "drive": "1yX4Xk30aKS5yX-IFpnvOZM5V6i8PSM3l"
+  },
+  {
+   "drive": "1IN5gnSLq9pAAOo8KPj4xJw1M-vtQ8AaB"
+  },
+  {
+   "drive": "1LkHIhqd301voMu4K7FJrbsgwNTlNQu6R"
+  },
+  {
+   "drive": "1IxiPMoUoULgQsxhf2nxsof4egh7vT1bX"
+  },
+  {
+   "drive": "1HgPCo70Ip9DBcWgbTzXZyE7WW0jo76zP"
+  },
+  {
+   "drive": "1Jwe_IDAZ1UWUEfFu851ccSStWtqnvKLy"
+  },
+  {
+   "drive": "1dzEw_MHsng5ZJ8mGpJJlrj-IjjedM_CQ"
   }
  ],
- "words": 1686,
+ "demo": {
+  "drive": "1IN5gnSLq9pAAOo8KPj4xJw1M-vtQ8AaB"
+ },
+ "words": 1708,
  "thin": false,
  "excerpt": "Ms. Helpy is a teacher's assistance whose main job is to reinforce students' positive behavior. It also makes them aware of the noise they made in the classroom. The teacher can easily set a…",
  "parts": [
@@ -120,32 +144,76 @@
      "html": "It looks like a box but without bottom as it will be attached to the top side of the body."
     },
     {
+     "t": "p",
+     "html": "Face"
+    },
+    {
+     "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "p",
+     "html": "Back"
+    },
+    {
      "t": "h",
      "text": "Body & Keypad Support"
+    },
+    {
+     "t": "h",
+     "text": "Front"
     },
     {
      "t": "p",
      "html": "I identified a place for the LCD 16x2 i2c, Keypad 3x4 and the sound sensor"
     },
     {
+     "t": "h",
+     "text": "Right Side"
+    },
+    {
      "t": "p",
      "html": "There is a hole for the screw to attach the sound sensor to the right side"
+    },
+    {
+     "t": "h",
+     "text": "Left Side"
     },
     {
      "t": "p",
      "html": "Both sides (right &amp; left) have a place for the servo motor."
     },
     {
+     "t": "h",
+     "text": "Back"
+    },
+    {
      "t": "p",
      "html": "I identified a place for the push button in the middle of the back. Two places for the Arduino's power source and USB. I made an extra place for the adaptor."
+    },
+    {
+     "t": "h",
+     "text": "Top"
     },
     {
      "t": "p",
      "html": "I made press-fit holes to assembly the head over the body"
     },
     {
+     "t": "h",
+     "text": "Bottom"
+    },
+    {
      "t": "p",
      "html": "I made press-fit holes to assembly the feet under the body"
+    },
+    {
+     "t": "h",
+     "text": "Keypad Support"
     },
     {
      "t": "p",
@@ -160,6 +228,30 @@
      "html": "One of the sides has a place for attaching the servo motor. The back has an extended part at the"
     },
     {
+     "t": "p",
+     "html": "Front"
+    },
+    {
+     "t": "p",
+     "html": "Side with servo"
+    },
+    {
+     "t": "p",
+     "html": "Back with a sign"
+    },
+    {
+     "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "Bottom"
+    },
+    {
      "t": "h",
      "text": "Foot"
     },
@@ -169,7 +261,35 @@
     },
     {
      "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "p",
+     "html": "Bottom"
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutting Machine"
+    },
+    {
+     "t": "p",
+     "html": "4 Sheets of Wood"
+    },
+    {
+     "t": "p",
+     "html": "LaserCad"
+    },
+    {
+     "t": "p",
+     "html": "Screw &amp; nuts"
+    },
+    {
+     "t": "p",
      "html": "to assemble parts together"
+    },
+    {
+     "t": "video",
+     "drive": "1yX4Xk30aKS5yX-IFpnvOZM5V6i8PSM3l"
     },
     {
      "t": "h",
@@ -419,12 +539,24 @@
      "html": "I tested the sound sensor alone to check the detection of the sound. I connected it to a digital pin first but the instructor advised me to connect it with an analog pin to control the sound level easily."
     },
     {
+     "t": "video",
+     "drive": "1IN5gnSLq9pAAOo8KPj4xJw1M-vtQ8AaB"
+    },
+    {
      "t": "p",
      "html": "Sound Sensor, buzzer and servo motor test (minimum feature)"
     },
     {
      "t": "p",
      "html": "I tested the sound sensor with the servo motor and the buzzer all together. When the sound sensor detects a certain sound level, the servo motor changes its position to raise the arm and the buzzer produces a tone."
+    },
+    {
+     "t": "video",
+     "drive": "1LkHIhqd301voMu4K7FJrbsgwNTlNQu6R"
+    },
+    {
+     "t": "video",
+     "drive": "1IxiPMoUoULgQsxhf2nxsof4egh7vT1bX"
     },
     {
      "t": "p",
@@ -435,16 +567,32 @@
      "html": "I tested the push button with the servo motor. When the push button is pressed, the servo motor changes its position to raise the arm."
     },
     {
-     "t": "p",
-     "html": "Countdown Timer test (Complete feature)"
+     "t": "video",
+     "drive": "1HgPCo70Ip9DBcWgbTzXZyE7WW0jo76zP"
+    },
+    {
+     "t": "video",
+     "drive": "1Jwe_IDAZ1UWUEfFu851ccSStWtqnvKLy"
+    },
+    {
+     "t": "h",
+     "text": "Countdown Timer test (Complete feature)"
     },
     {
      "t": "p",
      "html": "I tested the keypad 3x4, buzzer and the LCD 16x2 i2c all together."
     },
     {
+     "t": "h",
+     "text": "All features together"
+    },
+    {
      "t": "p",
      "html": "I didn't find sound sensor on Tinkercad, so I added IR."
+    },
+    {
+     "t": "video",
+     "drive": "1dzEw_MHsng5ZJ8mGpJJlrj-IjjedM_CQ"
     }
    ]
   },

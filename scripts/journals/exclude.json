@@ -1,16 +1,181 @@
 {
-  "_about": "Journals or lines left out by hand (convert.mjs). skip: the whole journal; drop: lines matching these patterns (case-insensitive); cover: 'build' to use the best photo of the build instead of the showcase or first photo (when those show something else).",
-  "alaa-elboushy-bringing-nature-home": { "drop": ["^slogan$", "بنكُح|بنكح", "trees are banned", "شاعر الغية", "همّوت نفسي|هموت نفسي"] },
-  "youssef-abdelmaksoud-automated-kitchen-tool": { "skip": true },
-  "ahmed-osama-robot-arm": { "cover": "build" },
-  "haneen-faris-dr-shalaby-nurse-robot": { "cover": "build" },
-  "lobna-ibrahim-rfid-audio-player": { "cover": "build" },
-  "marian-mourice-mushroom-leather": { "cover": "build" },
-  "rania-essam-camera-slider": { "cover": "build" },
-  "mohamed-hanafy-nobel-care": { "cover": "build" },
-  "lina-moharram-azouz-rc-car": { "cover": "build" },
-  "mayar-wael-pinball-machine": { "cover": "build" },
-  "kholoud-nageh-arachne": { "cover": "build" },
-  "mohammed-abdulfattah-mini-cybertruck": { "cover": "build" },
-  "omar-bouh-helper-robot": { "cover": "build" }
+ "_about": "Journals, lines and photos left out by hand (convert.mjs, covers.mjs; see README.md). skip: the whole journal; drop: lines matching these patterns (case-insensitive); images: photos that aren't the maker's, by fingerprint (manifest.json); cover: 'build', 'showcase', 'none' or a photo's fingerprint; demo: a video id for 'Watch the demo', or 'none'.",
+ "ahmed-abdellah-ludus": {
+  "images": [
+   "810006fffe00061e"
+  ]
+ },
+ "ahmed-osama-robot-arm": {
+  "cover": "build"
+ },
+ "alaa-elboushy-bringing-nature-home": {
+  "drop": [
+   "^slogan$",
+   "بنكُح|بنكح",
+   "trees are banned",
+   "شاعر الغية",
+   "همّوت نفسي|هموت نفسي"
+  ]
+ },
+ "alaa-soliman-rolly": {
+  "images": [
+   "001c7c7fef5e1000"
+  ]
+ },
+ "amal-gaballah-shape-matcher": {
+  "cover": "showcase"
+ },
+ "aya-shawky-hand-resistance-rehab-device": {
+  "images": [
+   "819f0f80c08091a1"
+  ]
+ },
+ "aya-soudi-mediocare": {
+  "images": [
+   "1c1c1e3e3e3c1c18"
+  ]
+ },
+ "basmala-ibrahim-robot-vending-machine": {
+  "images": [
+   "ff383838783880f8"
+  ]
+ },
+ "ester-michael-homework-board": {
+  "cover": "f7c1c0c0e1e1c1f3"
+ },
+ "haneen-faris-dr-shalaby-nurse-robot": {
+  "cover": "build"
+ },
+ "hend-atef-remote-light-control": {
+  "images": [
+   "f1f8f8f0f8c200ff"
+  ]
+ },
+ "hussien-elkazaz-reckless-geniebot": {
+  "images": [
+   "819f0d81818081e1"
+  ]
+ },
+ "jekso-game-controller": {
+  "drop": [
+   "^YouTube:"
+  ]
+ },
+ "kholoud-nageh-arachne": {
+  "cover": "build"
+ },
+ "kholoud-sayed-home-security-alarm": {
+  "images": [
+   "ffa3e1f0f0e1e18f"
+  ]
+ },
+ "kirsten-dillen-posture-health-device": {
+  "images": [
+   "e99cb1e1050001ff"
+  ]
+ },
+ "lina-moharram-azouz-rc-car": {
+  "cover": "build"
+ },
+ "lobna-ibrahim-rfid-audio-player": {
+  "cover": "build"
+ },
+ "mahmoud-ezzat-gaming-steering-wheel": {
+  "images": [
+   "819f0d80c08081e1"
+  ],
+  "cover": "showcase"
+ },
+ "mai-mahmoud-smart-cooking-scale": {
+  "images": [
+   "af8bb92141a1933c"
+  ]
+ },
+ "malak-lashen-smart-tea-maker": {
+  "images": [
+   "bf23270702230381"
+  ]
+ },
+ "marian-mourice-mushroom-leather": {
+  "cover": "build"
+ },
+ "mayar-wael-pinball-machine": {
+  "cover": "build"
+ },
+ "mennatullah-mostafa-fun-factory-box": {
+  "cover": "showcase"
+ },
+ "mina-apd-elnor-bluetooth-speaker": {
+  "images": [
+   "ffa38b818585c0ef"
+  ]
+ },
+ "mohamed-ali-basketball-alarm-clock": {
+  "images": [
+   "cfff1b2703030303"
+  ]
+ },
+ "mohamed-atef-al72ona-bgd-smoke-alarm": {
+  "images": [
+   "0030383c2e07e7ff",
+   "ff4fffffa838c181"
+  ]
+ },
+ "mohamed-hanafy-nobel-care": {
+  "cover": "build"
+ },
+ "mohamed-khodary-snake-game-console": {
+  "drop": [
+   "^my site$"
+  ]
+ },
+ "mohammed-abdulfattah-mini-cybertruck": {
+  "cover": "build"
+ },
+ "mohraeel-gerges-pill-medicine-dispenser": {
+  "images": [
+   "e181c18387efe1e1"
+  ]
+ },
+ "nada-harag-upcycled-product-design": {
+  "images": [
+   "9d3df1f9f9898d00"
+  ]
+ },
+ "nada-mohy-popeye": {
+  "images": [
+   "1838b07878e36371",
+   "f1f8f8f0f8c080fb"
+  ]
+ },
+ "omar-bouh-helper-robot": {
+  "cover": "build"
+ },
+ "omar-moukhtar-robogrib": {
+  "images": [
+   "ff8780e4808081c1"
+  ]
+ },
+ "omnia-siah-homework-helper": {
+  "images": [
+   "f0e0f8f8f0e0e0e0"
+  ]
+ },
+ "rania-essam-camera-slider": {
+  "cover": "build"
+ },
+ "rehab-mahmoud-mongiz-nazillak-aho": {
+  "cover": "fefff6f640607e7a"
+ },
+ "samir-walaa-enclosed-outdoor-space": {
+  "images": [
+   "ff990080818081c3"
+  ]
+ },
+ "shadi-hegab-automatic-sanitizer-dispenser": {
+  "cover": "ffe7e7e7e7e7e7ff"
+ },
+ "youssef-abdelmaksoud-automated-kitchen-tool": {
+  "skip": true
+ }
 }

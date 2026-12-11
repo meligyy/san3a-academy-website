@@ -62,8 +62,18 @@
    "h": 506
   }
  },
- "videos": [],
- "words": 2925,
+ "videos": [
+  {
+   "drive": "1wC2ElrSzSoj0vry-qM9v-Phs3uhVYaFV"
+  },
+  {
+   "drive": "1uzlo7oEIFp5J2Gfi984RtwDbvuFfuxZe"
+  }
+ ],
+ "demo": {
+  "drive": "1uzlo7oEIFp5J2Gfi984RtwDbvuFfuxZe"
+ },
+ "words": 2953,
  "thin": false,
  "excerpt": "My final project is called “Around Me, The Rotating Globe.” It is a small interactive system where the user has two main options:",
  "parts": [
@@ -118,6 +128,10 @@
     {
      "t": "p",
      "html": "To design my project I moved to Fusion 360, a powerful and user-friendly CAD software. It allowed me to design and build the digital model of my project using its many tools and menus. After finishing the design, I used the GrabCad website to bring back the different electronic components to integrate them into the design."
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
     },
     {
      "t": "p",
@@ -208,8 +222,8 @@
      "html": "finally choose the thickness you want for that part"
     },
     {
-     "t": "p",
-     "html": "Step 2 : copy and paste"
+     "t": "h",
+     "text": "Step 2 : copy and paste"
     },
     {
      "t": "p",
@@ -224,8 +238,8 @@
      "html": "In this step, we copy side 1 and paste it again to create a new part, which we call side 3. Then, we modify this side by inverting the X-slot."
     },
     {
-     "t": "p",
-     "html": "Step 4 : copy and paste"
+     "t": "h",
+     "text": "Step 4 : copy and paste"
     },
     {
      "t": "p",
@@ -248,8 +262,8 @@
      "html": "then select the two part you want to join."
     },
     {
-     "t": "p",
-     "html": "Step 6 : Bottom and Projection"
+     "t": "h",
+     "text": "Step 6 : Bottom and Projection"
     },
     {
      "t": "p",
@@ -264,16 +278,32 @@
      "html": "Design Final Look in Fusion 360"
     },
     {
+     "t": "video",
+     "drive": "1wC2ElrSzSoj0vry-qM9v-Phs3uhVYaFV"
+    },
+    {
      "t": "p",
      "html": "LASER CUTTING STEPS: DIFFERENTS PARTS"
+    },
+    {
+     "t": "h",
+     "text": "RDWorks V8"
     },
     {
      "t": "p",
      "html": "The software that allowed me to modify the design and add a circular base"
     },
     {
+     "t": "h",
+     "text": "El Malky ML149 CO2"
+    },
+    {
      "t": "p",
      "html": "The Laser cut machine used at FabLab Egypt"
+    },
+    {
+     "t": "h",
+     "text": "Plywood"
     },
     {
      "t": "p",
@@ -284,8 +314,8 @@
      "html": "Exported all the faces as \"dxf\" format using \"DXF for laser cutting\""
     },
     {
-     "t": "h",
-     "text": "Step 2: we try to make all the elements the samcolor (blue) to cut"
+     "t": "p",
+     "html": "Step 2: we try to make all the elements the samcolor (blue) to cut"
     },
     {
      "t": "p",
@@ -328,20 +358,32 @@
      "html": "3D PRINTING STEPS:"
     },
     {
+     "t": "h",
+     "text": "Ultimaker Cura"
+    },
+    {
      "t": "p",
      "html": "the software that allowed me to slice the design, modify the size as well as the quality"
+    },
+    {
+     "t": "h",
+     "text": "Prusa i3 mk3"
     },
     {
      "t": "p",
      "html": "The 3D Printers machine used at FabLab Egypt"
     },
     {
+     "t": "h",
+     "text": "PLA filament"
+    },
+    {
      "t": "p",
      "html": "The types of filaments used for the assignment"
     },
     {
-     "t": "h",
-     "text": "Step 1: Download the .stl file from Fusion 360"
+     "t": "p",
+     "html": "Step 1: Download the .stl file from Fusion 360"
     },
     {
      "t": "p",
@@ -372,8 +414,8 @@
      "html": "Adhesion: off(Our design is small and therefore does not require an adhesion tray)"
     },
     {
-     "t": "h",
-     "text": "Step 5 : Download the .gcode file on the Prusa machine"
+     "t": "p",
+     "html": "Step 5 : Download the .gcode file on the Prusa machine"
     },
     {
      "t": "li",
@@ -526,6 +568,10 @@
      "html": "We set the pins in Arduino for the LEDs that indicate the country selection."
     },
     {
+     "t": "h",
+     "text": "Part 3 : Setup Function"
+    },
+    {
      "t": "p",
      "html": "In this part, we initialize all components when the Arduino starts:"
     },
@@ -544,6 +590,10 @@
     {
      "t": "li",
      "html": "Configure the stepper motor with the correct steps per revolution."
+    },
+    {
+     "t": "h",
+     "text": "Part 4 : Loop Function"
     },
     {
      "t": "p",
@@ -594,8 +644,8 @@
      "html": "After finishing, it returns the motor back to the initial position (so the globe comes back to where it started)."
     },
     {
-     "t": "p",
-     "html": "Part 6 : Select Country Function"
+     "t": "h",
+     "text": "Part 6 : Select Country Function"
     },
     {
      "t": "p",
@@ -620,8 +670,8 @@
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "Part 7 : Reset Program Function"
+     "t": "h",
+     "text": "Part 7 : Reset Program Function"
     },
     {
      "t": "p",
@@ -652,8 +702,16 @@
      "html": "To code the Stepper motor:"
     },
     {
+     "t": "p",
+     "html": "<a href=\"https://circuitdigest.com/microcontroller-projects/interfacing-TMC2209-stepper-motor-driver-with-arduino-uno-basic-direction-and-stepping-control\" rel=\"nofollow ugc noopener\" target=\"_blank\">Interfacing TMC2209 Stepper Motor Driver with Arduino UNO – Basic Direction and Stepping Control</a>"
+    },
+    {
      "t": "li",
      "html": "To code the menu with Arduino et le LCD"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://circuitdigest.com/microcontroller-projects/arduino-smart-restaurant-menu-ordering-menu-ordering-system\" rel=\"nofollow ugc noopener\" target=\"_blank\">Smart Restaurant Menu Ordering System using Arduino</a>"
     }
    ]
   },
@@ -767,6 +825,10 @@
     {
      "t": "p",
      "html": "Demo Video :"
+    },
+    {
+     "t": "video",
+     "drive": "1uzlo7oEIFp5J2Gfi984RtwDbvuFfuxZe"
     },
     {
      "t": "p",

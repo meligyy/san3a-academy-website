@@ -66,8 +66,36 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 4450,
+ "videos": [
+  {
+   "drive": "1IY6fc6dsB4pol7MHf-vKA1pNp6TYHomW"
+  },
+  {
+   "drive": "1IXykh3xTsSHfkLivbQpj5R1BoLO4wwYZ"
+  },
+  {
+   "drive": "1moef33jmBEty5CkhBw1ViZpnfCXxScBf"
+  },
+  {
+   "drive": "1nLeRYzfpBPAzwI1fafuzXa-R8qqfjPMC"
+  },
+  {
+   "drive": "164yEXLJpZoujgZneLTCYKBTOIEB8uMxd"
+  },
+  {
+   "drive": "1sj203dpTtZsSqdhwWG4Arx3gpNlcJTCm"
+  },
+  {
+   "drive": "1EUbLedK_aNTWgwGtmThiGIsSxZHbPXG-"
+  },
+  {
+   "drive": "1M9TUilaw5QWwJn-3b1iYdQUzHP4-8uVz"
+  }
+ ],
+ "demo": {
+  "drive": "1moef33jmBEty5CkhBw1ViZpnfCXxScBf"
+ },
+ "words": 4461,
  "thin": false,
  "excerpt": "Usually, I have a hard time waking up in the morning, So I thought of a solution to help me with this problem. Imagine an alarm clock shaped like a basketball hoop, And the alarm doesn't stop until…",
  "parts": [
@@ -196,6 +224,10 @@
      "html": "Cutting : speed 8 &amp; power 70 for the Aclyric hoop"
     },
     {
+     "t": "video",
+     "drive": "1IY6fc6dsB4pol7MHf-vKA1pNp6TYHomW"
+    },
+    {
      "t": "p",
      "html": "At the lab, I downloaded the files into the machine and started cutting on the plywood and the Aclyric sheet"
     },
@@ -224,6 +256,10 @@
     {
      "t": "li",
      "html": "The second was: 30% infill with a .15 mm profile."
+    },
+    {
+     "t": "video",
+     "drive": "1IXykh3xTsSHfkLivbQpj5R1BoLO4wwYZ"
     },
     {
      "t": "p",
@@ -281,6 +317,10 @@
     {
      "t": "h",
      "text": "Simulation Video"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1y15aP2e4NYkb4jUBici08PTU-MUDLCNM/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Simulation (Google Drive)</a>"
     },
     {
      "t": "p",
@@ -501,6 +541,10 @@
     },
     {
      "t": "p",
+     "html": "byte right[] = {"
+    },
+    {
+     "t": "p",
      "html": "B00000,"
     },
     {
@@ -529,7 +573,7 @@
     },
     {
      "t": "p",
-     "html": "};"
+     "html": "byte left[] = {"
     },
     {
      "t": "p",
@@ -561,7 +605,7 @@
     },
     {
      "t": "p",
-     "html": "};"
+     "html": "byte buzz[] = {"
     },
     {
      "t": "p",
@@ -589,7 +633,7 @@
     },
     {
      "t": "p",
-     "html": "};"
+     "html": "byte bluetooth[] = {"
     },
     {
      "t": "p",
@@ -3053,6 +3097,10 @@
      "html": "Here's a video testing it"
     },
     {
+     "t": "video",
+     "drive": "1moef33jmBEty5CkhBw1ViZpnfCXxScBf"
+    },
+    {
      "t": "p",
      "html": "Now we have the Joystick module, It is made up of two potentiometers working in the x-axis and the y-axis and a push button."
     },
@@ -3061,12 +3109,20 @@
      "html": "Here's a video testing it:"
     },
     {
+     "t": "video",
+     "drive": "1nLeRYzfpBPAzwI1fafuzXa-R8qqfjPMC"
+    },
+    {
      "t": "p",
      "html": "Up next we have the RTC module. It uses the DS1307 IC with a 32.768kHZ crystal oscillator, It uses a range or predefined addresses to tell you the time and date using I2C bus serial communication."
     },
     {
      "t": "p",
      "html": "Here's a video testing it:"
+    },
+    {
+     "t": "video",
+     "drive": "164yEXLJpZoujgZneLTCYKBTOIEB8uMxd"
     },
     {
      "t": "p",
@@ -3097,8 +3153,16 @@
      "html": "Here's a video testing them:"
     },
     {
+     "t": "video",
+     "drive": "1sj203dpTtZsSqdhwWG4Arx3gpNlcJTCm"
+    },
+    {
      "t": "p",
      "html": "Now i just uploaded the .ino file and tested everything in the System and it worked out Great."
+    },
+    {
+     "t": "video",
+     "drive": "1EUbLedK_aNTWgwGtmThiGIsSxZHbPXG-"
     },
     {
      "t": "p",
@@ -3115,6 +3179,10 @@
     {
      "t": "p",
      "html": "🥁 And now with the grand finale wit the project showcase. 🥁"
+    },
+    {
+     "t": "video",
+     "drive": "1M9TUilaw5QWwJn-3b1iYdQUzHP4-8uVz"
     }
    ]
   },
@@ -3145,12 +3213,6 @@
     {
      "t": "p",
      "html": "And also i had to cut a hole in the back and in the side for the rosetta for the power of the arduino"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-basketball-alarm-clock/02.webp",
-     "w": 564,
-     "h": 584
     }
    ]
   },

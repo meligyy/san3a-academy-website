@@ -58,8 +58,27 @@
    "h": 514
   }
  },
- "videos": [],
- "words": 2305,
+ "videos": [
+  {
+   "drive": "14pbQC7CIQgh6fSDB5-yzlbQoLV23XaSR"
+  },
+  {
+   "drive": "1zVqs5YAw1NqH5WKFmhtVoK1Fm7S8EnKZ"
+  },
+  {
+   "drive": "1xwss65Ly_4_P_Tsny-aW3ArpAIVuONcO"
+  },
+  {
+   "drive": "1y2yBi_4O6w-1s5eZ-DyWcfhuauKQ5Ext"
+  },
+  {
+   "drive": "1xbFtTCwpIexL0Rr4owqmraIwRnlgQI19"
+  }
+ ],
+ "demo": {
+  "drive": "1xbFtTCwpIexL0Rr4owqmraIwRnlgQI19"
+ },
+ "words": 2319,
  "thin": false,
  "excerpt": "Al-Mashrabiya is an architectural element which is characteristic of traditional architecture in the Islamic world and beyond] It is a type of projecting oriel window enclosed with carved wood…",
  "parts": [
@@ -172,8 +191,64 @@
      "text": "Arduino IDE"
     },
     {
+     "t": "p",
+     "html": "bluetooth terminal"
+    },
+    {
      "t": "h",
      "text": "Arduino Bluetooth Control"
+    },
+    {
+     "t": "p",
+     "html": "Materials : polywood 3mm"
+    },
+    {
+     "t": "p",
+     "html": "arduino"
+    },
+    {
+     "t": "p",
+     "html": "jumpers"
+    },
+    {
+     "t": "p",
+     "html": "9v adaptor"
+    },
+    {
+     "t": "p",
+     "html": "resistor"
+    },
+    {
+     "t": "p",
+     "html": "DHT SENSOR"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "BREADBOARD"
+    },
+    {
+     "t": "p",
+     "html": "BLUETOOTH"
+    },
+    {
+     "t": "p",
+     "html": "LDR SENSOR"
+    },
+    {
+     "t": "p",
+     "html": "Potentiometer"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF SWITCH"
+    },
+    {
+     "t": "h",
+     "text": "SWITCH"
     },
     {
      "t": "p",
@@ -204,10 +279,6 @@
      "html": "I extruded each part into a solid shape with a thickness of three millimeters."
     },
     {
-     "t": "p",
-     "html": "3."
-    },
-    {
      "t": "li",
      "html": "Importing specific components into the file and positioning them exactly where they would be placed , I could not the Red Circle on/off switch so i searched for its dimensions and draw it in the sketch"
     },
@@ -216,16 +287,8 @@
      "html": "I projected the curves of the holes needed for the components and extruded them to accommodate screws or allow space for wires, ensuring a seamless integration of electronics into the final product."
     },
     {
-     "t": "p",
-     "html": "4."
-    },
-    {
      "t": "li",
      "html": "Using the \"joint\" command in the assembly menu proved to be highly beneficial as it allowed me to visualize how the design would be assembled prior to cutting the sheet material. First selection will be the part that moves to the second selected part.and created T-slots on all sides"
-    },
-    {
-     "t": "p",
-     "html": "5."
     },
     {
      "t": "li",
@@ -260,10 +323,6 @@
      "html": "Prepare files for the laser cutting machine. I exported each sketch as a separate DXF file and then imported them into Laserworks to begin the cutting process and assembly of the final product."
     },
     {
-     "t": "p",
-     "html": "2."
-    },
-    {
      "t": "li",
      "html": "Upload laser-cut files on Laserworks software."
     },
@@ -272,8 +331,8 @@
      "html": "adjust laser power and speed used to cut polywood."
     },
     {
-     "t": "p",
-     "html": "3."
+     "t": "video",
+     "drive": "14pbQC7CIQgh6fSDB5-yzlbQoLV23XaSR"
     },
     {
      "t": "li",
@@ -300,16 +359,8 @@
      "html": "Mounting test before adding the circuit."
     },
     {
-     "t": "p",
-     "html": "5."
-    },
-    {
      "t": "li",
      "html": "i attached the faces with T-Slot to make sure the structure is strong"
-    },
-    {
-     "t": "p",
-     "html": "6."
     },
     {
      "t": "li",
@@ -457,6 +508,18 @@
     {
      "t": "li",
      "html": "the upper side of the breadboard was connected to 9 volt then from it to PIN VIN to power the arduino , then form pin v5 to the lower part power the sensors and screen."
+    },
+    {
+     "t": "video",
+     "drive": "1zVqs5YAw1NqH5WKFmhtVoK1Fm7S8EnKZ"
+    },
+    {
+     "t": "video",
+     "drive": "1xwss65Ly_4_P_Tsny-aW3ArpAIVuONcO"
+    },
+    {
+     "t": "video",
+     "drive": "1y2yBi_4O6w-1s5eZ-DyWcfhuauKQ5Ext"
     },
     {
      "t": "p",
@@ -1008,6 +1071,10 @@
     {
      "t": "li",
      "html": "as an output, the project adjusts the servo positions and displays the current temperature on the LCD screen."
+    },
+    {
+     "t": "video",
+     "drive": "1xbFtTCwpIexL0Rr4owqmraIwRnlgQI19"
     },
     {
      "t": "img",

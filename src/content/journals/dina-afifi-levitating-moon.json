@@ -58,8 +58,27 @@
    "h": 494
   }
  },
- "videos": [],
- "words": 1604,
+ "videos": [
+  {
+   "drive": "12BOfZyBhJOpEvTREKh2gcEVOG8E9Td4F"
+  },
+  {
+   "drive": "14mw1OCHiSB5BwKIaUuhIfs79G7QhDe_5"
+  },
+  {
+   "drive": "12DnCDyl05rbp8NHgjk1FVRPZS3AgHJoa"
+  },
+  {
+   "drive": "15-fTHXCCg15WtExDBoydTxkkEnQ6kdHk"
+  },
+  {
+   "drive": "11MnfKuZMLizWU7CYFklR3sFRIdphQvFz"
+  }
+ ],
+ "demo": {
+  "drive": "11MnfKuZMLizWU7CYFklR3sFRIdphQvFz"
+ },
+ "words": 1611,
  "thin": false,
  "excerpt": "I have a deep connection with the moon and its energy. I use decor to create a harmonious, cozy atmosphere reflecting my lunar love.",
  "parts": [
@@ -168,8 +187,8 @@
      "html": "Laser CAd to prepare the files"
     },
     {
-     "t": "p",
-     "html": "el malky laser cutting machine"
+     "t": "h",
+     "text": "el malky laser cutting machine"
     },
     {
      "t": "p",
@@ -178,6 +197,10 @@
     {
      "t": "p",
      "html": "put the dxf files on laser cad and try to adjust the parts to fit the sheet."
+    },
+    {
+     "t": "video",
+     "drive": "12BOfZyBhJOpEvTREKh2gcEVOG8E9Td4F"
     },
     {
      "t": "p",
@@ -194,6 +217,10 @@
      "html": "upload the files to the machine and let's cut some wood."
     },
     {
+     "t": "video",
+     "drive": "12DnCDyl05rbp8NHgjk1FVRPZS3AgHJoa"
+    },
+    {
      "t": "h",
      "text": "For 3D parts:"
     },
@@ -207,11 +234,19 @@
     },
     {
      "t": "p",
+     "html": "glowing pla filament."
+    },
+    {
+     "t": "p",
      "html": "set the settings with % infill, 0.15 thickness, brim, and no support and slice it save the g code."
     },
     {
      "t": "p",
      "html": "I used a Prusa i3 mk2 machine"
+    },
+    {
+     "t": "video",
+     "drive": "15-fTHXCCg15WtExDBoydTxkkEnQ6kdHk"
     },
     {
      "t": "p",
@@ -249,6 +284,10 @@
     {
      "t": "p",
      "html": "jumpers male\\ male, female \\male to connect the components."
+    },
+    {
+     "t": "p",
+     "html": "neopixel ring 16."
     },
     {
      "t": "p",
@@ -307,6 +346,10 @@
   {
    "key": "programming",
    "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://docs.google.com/document/d/145xOGCJo6g43X_IYCOLswQYR5sHGSI22vtajaaGHlks/edit?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Code (Google Docs)</a>"
+    },
     {
      "t": "p",
      "html": "First I included the needed libraries for the neopixel ring ( Adafruit), RTC (RTClib.h), LCD ( liquid crystal) ad for Bluetooth (software serial. h)."
@@ -369,6 +412,10 @@
      "html": "First, I tested the floating feature. I assembled the top of the base parts with magnets, and the floating parts with magnets and tested their float. it depends on the same polarity of magnets that make repulsion. It's balanced and move freely"
     },
     {
+     "t": "video",
+     "drive": "11MnfKuZMLizWU7CYFklR3sFRIdphQvFz"
+    },
+    {
      "t": "p",
      "html": "then I put the components and connected them the same way explained in the fritzing circuit after checking the fabrication and every component individually."
     },
@@ -400,6 +447,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://www.youtube.com/results?search_query=hw+to+control+neopiel+ring+16\" rel=\"nofollow ugc noopener\" target=\"_blank\">YouTube</a> and git hub,"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://lastminuteengineers.com/\" rel=\"nofollow ugc noopener\" target=\"_blank\">Last Minute Engineers</a>"
     }
    ]
   },

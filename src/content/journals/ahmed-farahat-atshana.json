@@ -62,8 +62,45 @@
    "h": 640
   }
  },
- "videos": [],
- "words": 1266,
+ "videos": [
+  {
+   "drive": "1tKLF6LjobI-1W70HcxgbvhltWWcc6t0_"
+  },
+  {
+   "drive": "1pq5DX0JWQmc_AI7nvdnQUwsDjhusum1b"
+  },
+  {
+   "drive": "1AcT7oYCevGayaagEPAevFm40864kHISR"
+  },
+  {
+   "drive": "1tRigVIeq1KsK7GfCD7AgfJZmTfanuVeb"
+  },
+  {
+   "drive": "1PygDmm_r75ByEfFBxNeZg34gOExuI2WK"
+  },
+  {
+   "drive": "1FlmV5GK_r03_AisZNiigsO7__lGi1Us_"
+  },
+  {
+   "drive": "1JwQkM-5Q_4e0_iFwzDr-9JPHwcDbXUJJ"
+  },
+  {
+   "drive": "16c3le3nESh6mukq7rWg_v990vE-ZLb6p"
+  },
+  {
+   "drive": "1OyqlPzXxQUmA7kghAyebNXBF1rNEPfiC"
+  },
+  {
+   "drive": "1euSTWpigyvJiE2fgItY2iu3b9GZbj_o6"
+  },
+  {
+   "drive": "1h1g8W3jRSJeZKjNGcW9NvUi97nIv3Fpv"
+  }
+ ],
+ "demo": {
+  "drive": "1OyqlPzXxQUmA7kghAyebNXBF1rNEPfiC"
+ },
+ "words": 1304,
  "thin": false,
  "excerpt": "My mother's family has land and farmers, and we also have a small farm behind the house, but when we come to water the plants, my father operates the water pump for a long time to water all the…",
  "parts": [
@@ -73,6 +110,10 @@
     {
      "t": "p",
      "html": "My mother's family has land and farmers, and we also have a small farm behind the house, but when we come to water the plants, my father operates the water pump for a long time to water all the plants, but its noise also makes me ache. In order to reduce water waste, I decided to implement a project that reduces water use in the agricultural sector in order to achieve one of SDGs."
+    },
+    {
+     "t": "p",
+     "html": "Similar Projects"
     },
     {
      "t": "p",
@@ -128,12 +169,20 @@
      "html": "I assembled all the sides together."
     },
     {
+     "t": "h",
+     "text": "For Laser Cutter"
+    },
+    {
      "t": "p",
      "html": "laser Cad for preparing the file for cutting"
     },
     {
      "t": "p",
      "html": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "h",
+     "text": "PLY wood 3mm"
     },
     {
      "t": "p",
@@ -180,8 +229,16 @@
      "html": "Laser Cutter Machine Test"
     },
     {
+     "t": "video",
+     "drive": "1tKLF6LjobI-1W70HcxgbvhltWWcc6t0_"
+    },
+    {
      "t": "p",
      "html": "Laser Cutting Fabrication Processes"
+    },
+    {
+     "t": "video",
+     "drive": "1pq5DX0JWQmc_AI7nvdnQUwsDjhusum1b"
     },
     {
      "t": "p",
@@ -212,12 +269,32 @@
      "html": "I designed the legs of the device to be like the legs of a chair, so that when I put them on the desk, they are raised above the desk surface."
     },
     {
+     "t": "h",
+     "text": "For 3D printing"
+    },
+    {
      "t": "p",
      "html": "Ultimaker Cura Software for slicing and preparing the file to be printed"
     },
     {
      "t": "p",
      "html": "3D Printer Ceality Ender 3 Pro 3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "PLA plastic filament"
+    },
+    {
+     "t": "video",
+     "drive": "1PygDmm_r75ByEfFBxNeZg34gOExuI2WK"
+    },
+    {
+     "t": "video",
+     "drive": "1FlmV5GK_r03_AisZNiigsO7__lGi1Us_"
+    },
+    {
+     "t": "video",
+     "drive": "1JwQkM-5Q_4e0_iFwzDr-9JPHwcDbXUJJ"
     },
     {
      "t": "p",
@@ -260,6 +337,10 @@
      "src": "/journals/ahmed-farahat-atshana/01.webp",
      "w": 800,
      "h": 1326
+    },
+    {
+     "t": "video",
+     "drive": "16c3le3nESh6mukq7rWg_v990vE-ZLb6p"
     }
    ]
   },
@@ -328,7 +409,15 @@
     },
     {
      "t": "p",
+     "html": "Relay"
+    },
+    {
+     "t": "p",
      "html": "Control module for Water Pump."
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
     },
     {
      "t": "p",
@@ -336,7 +425,15 @@
     },
     {
      "t": "p",
+     "html": "Arduino Cable"
+    },
+    {
+     "t": "p",
      "html": "Communication wire to install code."
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
     },
     {
      "t": "p",
@@ -344,7 +441,15 @@
     },
     {
      "t": "p",
+     "html": "Adaptor (9V)"
+    },
+    {
+     "t": "p",
      "html": "Powering the circuit."
+    },
+    {
+     "t": "h",
+     "text": "Humidity Sensor"
     },
     {
      "t": "p",
@@ -352,11 +457,23 @@
     },
     {
      "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
      "html": "foundation to connect the wires"
     },
     {
      "t": "p",
+     "html": "Op-Amp"
+    },
+    {
+     "t": "p",
      "html": "used for controlling generated sounds."
+    },
+    {
+     "t": "h",
+     "text": "Water Pump"
     },
     {
      "t": "p",
@@ -406,6 +523,10 @@
     {
      "t": "p",
      "html": "Define Soil Moisture Sensor Pin"
+    },
+    {
+     "t": "h",
+     "text": "Define Water Pump Pin"
     },
     {
      "t": "p",
@@ -470,6 +591,10 @@
     {
      "t": "p",
      "html": "Create a function for adding random sounds."
+    },
+    {
+     "t": "p",
+     "html": "Mozzi handle music."
     }
    ]
   },
@@ -479,6 +604,10 @@
     {
      "t": "p",
      "html": "I started off by testing the circuit on its own with the code to make sure that everything is working correctly without any errors"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1nOyP-Q9amnpXZdrQMQ5yg6GVmHUDy3Nu/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Music of MP3 (Google Drive)</a>"
     },
     {
      "t": "p",
@@ -507,6 +636,30 @@
      "src": "/journals/ahmed-farahat-atshana/03.webp",
      "w": 800,
      "h": 518
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1LJi1OnHRDH5XIhiK2qQAlAn6D7WMMqHO/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Electrical Installations (Google Drive)</a>"
+    },
+    {
+     "t": "p",
+     "html": "All electrical components together."
+    },
+    {
+     "t": "p",
+     "html": "Videos for all Functions."
+    },
+    {
+     "t": "video",
+     "drive": "1OyqlPzXxQUmA7kghAyebNXBF1rNEPfiC"
+    },
+    {
+     "t": "video",
+     "drive": "1euSTWpigyvJiE2fgItY2iu3b9GZbj_o6"
+    },
+    {
+     "t": "video",
+     "drive": "1h1g8W3jRSJeZKjNGcW9NvUi97nIv3Fpv"
     }
    ]
   },
@@ -561,6 +714,10 @@
     {
      "t": "p",
      "html": "3axis"
+    },
+    {
+     "t": "p",
+     "html": "Second Challenge"
     },
     {
      "t": "p",

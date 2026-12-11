@@ -62,8 +62,30 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 2231,
+ "videos": [
+  {
+   "drive": "1OahgvMI49ajROcCUaeu7qhvmVKQHTWiN"
+  },
+  {
+   "drive": "1KWp2hA4Jjre5SnDbtp0OStvST4bLu_YJ"
+  },
+  {
+   "drive": "1OnIESfvuSkQVqvB6ybjpGo4N9gu69Ect"
+  },
+  {
+   "drive": "1MhJwyq0Dy7fsG7NKMEvJ456of5WQpjfu"
+  },
+  {
+   "drive": "1OP6mpv6PGZPouBXvNilYti47QuvSvsUG"
+  },
+  {
+   "drive": "1OO3_MAaYDQUYPdaI4t5kNlXJIJkYLHVM"
+  }
+ ],
+ "demo": {
+  "drive": "1OnIESfvuSkQVqvB6ybjpGo4N9gu69Ect"
+ },
+ "words": 2295,
  "thin": false,
  "excerpt": "my inspiration from those application Interactive Mural, such as a game and at the same time developing their skills.",
  "parts": [
@@ -365,6 +387,34 @@
     },
     {
      "t": "p",
+     "html": "select bottoms, tops part"
+    },
+    {
+     "t": "p",
+     "html": "extruded parts."
+    },
+    {
+     "t": "p",
+     "html": "select sides parts."
+    },
+    {
+     "t": "p",
+     "html": "extrude the parts."
+    },
+    {
+     "t": "p",
+     "html": "select front, back parts."
+    },
+    {
+     "t": "p",
+     "html": "front part extruded"
+    },
+    {
+     "t": "p",
+     "html": "back part ."
+    },
+    {
+     "t": "p",
      "html": "back part of screen holder and back part of geometric shapes."
     },
     {
@@ -389,6 +439,10 @@
     },
     {
      "t": "p",
+     "html": "draw all this shapes."
+    },
+    {
+     "t": "p",
      "html": "extrude the shapes with 30 mm"
     },
     {
@@ -409,7 +463,11 @@
     },
     {
      "t": "p",
-     "html": "extrude it"
+     "html": "draw a rectangle."
+    },
+    {
+     "t": "h",
+     "text": "extrude it"
     },
     {
      "t": "li",
@@ -446,6 +504,10 @@
     {
      "t": "p",
      "html": "This is Morn MT3050D CO2 Laser Cutter."
+    },
+    {
+     "t": "p",
+     "html": "3mm MDF."
     },
     {
      "t": "p",
@@ -533,6 +595,10 @@
     },
     {
      "t": "p",
+     "html": "PLA material."
+    },
+    {
+     "t": "p",
      "html": "choose a component, right-click on it and choose to save it as mesh.(stl file)"
     },
     {
@@ -569,8 +635,28 @@
      "html": "show the name of the shape, but to test it try the output on LEDs."
     },
     {
+     "t": "p",
+     "html": "how reed switch work."
+    },
+    {
      "t": "h",
      "text": "Components"
+    },
+    {
+     "t": "p",
+     "html": "Reed switch"
+    },
+    {
+     "t": "p",
+     "html": "resistors (220 Ohm)"
+    },
+    {
+     "t": "p",
+     "html": "Arduino"
+    },
+    {
+     "t": "h",
+     "text": "LEDs"
     },
     {
      "t": "p",
@@ -579,6 +665,10 @@
     {
      "t": "p",
      "html": "reed switch has two legs one of it connect to 5v with Arduino and the other one is common between resistor (with 330 ohm) and digital pin with Arduino"
+    },
+    {
+     "t": "h",
+     "text": "breadboard testing"
     },
     {
      "t": "p",
@@ -591,6 +681,10 @@
     {
      "t": "p",
      "html": "here testing if the reed switch is close/HIGH the LED light up."
+    },
+    {
+     "t": "video",
+     "drive": "1OahgvMI49ajROcCUaeu7qhvmVKQHTWiN"
     },
     {
      "t": "p",
@@ -622,6 +716,14 @@
     },
     {
      "t": "p",
+     "html": "capacitor 100uf."
+    },
+    {
+     "t": "p",
+     "html": "adaptor 12v."
+    },
+    {
+     "t": "p",
      "html": "put a capacitor between (+,-) 12v of the power source this prevents the initial inrush of current from damaging the pixels."
     },
     {
@@ -633,6 +735,10 @@
     {
      "t": "p",
      "html": "breadboard testing"
+    },
+    {
+     "t": "video",
+     "drive": "1KWp2hA4Jjre5SnDbtp0OStvST4bLu_YJ"
     },
     {
      "t": "p",
@@ -816,6 +922,10 @@
      "html": "Arduino code of question part"
     },
     {
+     "t": "h",
+     "text": "declare pins"
+    },
+    {
      "t": "p",
      "html": "send number when push the button."
     }
@@ -824,6 +934,26 @@
   {
    "key": "integration",
    "blocks": [
+    {
+     "t": "p",
+     "html": "front part"
+    },
+    {
+     "t": "p",
+     "html": "top, bottom part"
+    },
+    {
+     "t": "p",
+     "html": "back part"
+    },
+    {
+     "t": "p",
+     "html": "side part"
+    },
+    {
+     "t": "p",
+     "html": "screen holder part"
+    },
     {
      "t": "img",
      "src": "/journals/asmaa-saied-educational-interactive-wall/02.webp",
@@ -839,10 +969,18 @@
      "html": "geometric shapes."
     },
     {
+     "t": "p",
+     "html": "assembly parts"
+    },
+    {
      "t": "img",
      "src": "/journals/asmaa-saied-educational-interactive-wall/03.webp",
      "w": 800,
      "h": 519
+    },
+    {
+     "t": "h",
+     "text": "First part: reed switch"
     },
     {
      "t": "p",
@@ -861,12 +999,36 @@
      "html": "Second part: RGB LEDs strips"
     },
     {
+     "t": "h",
+     "text": "the box for RGB"
+    },
+    {
      "t": "p",
      "html": "make to small circle 3mm and big one to 10 mm."
     },
     {
      "t": "p",
+     "html": "fix the strips ."
+    },
+    {
+     "t": "p",
      "html": "make another hole to the push button"
+    },
+    {
+     "t": "video",
+     "drive": "1OnIESfvuSkQVqvB6ybjpGo4N9gu69Ect"
+    },
+    {
+     "t": "video",
+     "drive": "1MhJwyq0Dy7fsG7NKMEvJ456of5WQpjfu"
+    },
+    {
+     "t": "video",
+     "drive": "1OP6mpv6PGZPouBXvNilYti47QuvSvsUG"
+    },
+    {
+     "t": "video",
+     "drive": "1OO3_MAaYDQUYPdaI4t5kNlXJIJkYLHVM"
     },
     {
      "t": "p",
@@ -921,6 +1083,14 @@
     {
      "t": "p",
      "html": "so, making functions each one included separated code and calling these functions in void loop, that make the code work smoothely."
+    },
+    {
+     "t": "p",
+     "html": "include all library"
+    },
+    {
+     "t": "h",
+     "text": "declare all pin"
     },
     {
      "t": "p",

@@ -62,8 +62,39 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 1754,
+ "videos": [
+  {
+   "drive": "1aJfSgxYFcI86W7_1HJzDwLCbNj3nxgIb"
+  },
+  {
+   "drive": "1RRUpdfSfSbGvASrFZ6O6JJiSdsqd6KsT"
+  },
+  {
+   "drive": "1WyGKNmigQzjlRoDgZySMrDR_eGG_xVy7"
+  },
+  {
+   "drive": "1vQfPCMPKglw6SsWuec5t_iOJ0Ml4EjzS"
+  },
+  {
+   "drive": "1Ru9rkyEjEYOep8IGYPKShQhA-CFOIl0H"
+  },
+  {
+   "drive": "1wtmnVCZ64Vu-BcV4AA-QSGH8s8Omf4ue"
+  },
+  {
+   "drive": "1UD5dAVT96Go2jccLEKlar71P7su7h_eE"
+  },
+  {
+   "drive": "1pmSUiBHXDc9TNAOXN3rie-3-lymydrA1"
+  },
+  {
+   "drive": "18RK4GrVXwdA99vBS_TmtOQ7xOrhfxodz"
+  }
+ ],
+ "demo": {
+  "drive": "1aJfSgxYFcI86W7_1HJzDwLCbNj3nxgIb"
+ },
+ "words": 1789,
  "thin": false,
  "excerpt": "project is an automated card shuffler and dealer, designed to shuffle and distribute playing cards. The goal is to make card games faster, and more enjoyable by removing the hassle of manual…",
  "parts": [
@@ -255,6 +286,10 @@
     },
     {
      "t": "p",
+     "html": "Plywood 3mm, 50*30mm"
+    },
+    {
+     "t": "p",
      "html": "STEP 1: Prepare Files"
     },
     {
@@ -299,6 +334,26 @@
     },
     {
      "t": "p",
+     "html": "Sheet 1"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 2"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 3"
+    },
+    {
+     "t": "p",
+     "html": "Sheet 4"
+    },
+    {
+     "t": "h",
+     "text": "Sheet 5"
+    },
+    {
+     "t": "p",
      "html": "STEP 2: Send Files to the Machine for Fabricate"
     },
     {
@@ -310,6 +365,10 @@
     {
      "t": "p",
      "html": "3D PRINTING PROCESS"
+    },
+    {
+     "t": "h",
+     "text": "Cura software For Design"
     },
     {
      "t": "p",
@@ -359,6 +418,54 @@
     {
      "t": "p",
      "html": "Electronics Components"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "Regulator"
+    },
+    {
+     "t": "p",
+     "html": "Adapter 9v"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "2 IR Sensors"
+    },
+    {
+     "t": "p",
+     "html": "2 H-Bridge L298n"
+    },
+    {
+     "t": "p",
+     "html": "3 Geared motor"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
+     "t": "p",
+     "html": "DC power Jack"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
     },
     {
      "t": "p",
@@ -486,8 +593,8 @@
      "html": "The Actual Wiring Connection"
     },
     {
-     "t": "p",
-     "html": "9v Adapter"
+     "t": "h",
+     "text": "9v Adapter"
     },
     {
      "t": "li",
@@ -641,8 +748,8 @@
      "html": "Ensured updates are displayed at the right moments in the workflow."
     },
     {
-     "t": "p",
-     "html": "Step 4: Full code"
+     "t": "h",
+     "text": "Step 4: Full code"
     },
     {
      "t": "li",
@@ -682,6 +789,10 @@
      "html": "Fitting All Parts: Assembled all components to ensure proper alignment and secure fitting before final testing."
     },
     {
+     "t": "h",
+     "text": "Attach Motors"
+    },
+    {
      "t": "p",
      "html": "Securing Shuffle Motors: Fixed the shuffle motors to their wooden base using screws and clamps for stability."
     },
@@ -714,8 +825,16 @@
      "html": "Powered the system and tested the shuffling mechanism to ensure smooth and random card mixing"
     },
     {
+     "t": "video",
+     "drive": "1aJfSgxYFcI86W7_1HJzDwLCbNj3nxgIb"
+    },
+    {
      "t": "p",
      "html": "Test Dealer"
+    },
+    {
+     "t": "video",
+     "drive": "1RRUpdfSfSbGvASrFZ6O6JJiSdsqd6KsT"
     },
     {
      "t": "p",
@@ -724,6 +843,14 @@
     {
      "t": "p",
      "html": "Test Power On &amp; Start Shuffling"
+    },
+    {
+     "t": "video",
+     "drive": "1WyGKNmigQzjlRoDgZySMrDR_eGG_xVy7"
+    },
+    {
+     "t": "video",
+     "drive": "1vQfPCMPKglw6SsWuec5t_iOJ0Ml4EjzS"
     },
     {
      "t": "p",
@@ -736,6 +863,10 @@
     {
      "t": "p",
      "html": "First Try Test Dealer after shuffle done"
+    },
+    {
+     "t": "video",
+     "drive": "1Ru9rkyEjEYOep8IGYPKShQhA-CFOIl0H"
     },
     {
      "t": "p",
@@ -754,12 +885,20 @@
      "html": "Tested the integration of both the shuffler and dealer to ensure they work together seamlessly."
     },
     {
+     "t": "video",
+     "drive": "1wtmnVCZ64Vu-BcV4AA-QSGH8s8Omf4ue"
+    },
+    {
      "t": "p",
      "html": "Final Video 🐼🥳"
     },
     {
      "t": "p",
      "html": "Note: The pause in the middle of the video was to flip the cards that got reversed during shuffling."
+    },
+    {
+     "t": "video",
+     "drive": "1UD5dAVT96Go2jccLEKlar71P7su7h_eE"
     }
    ]
   },
@@ -795,6 +934,10 @@
     },
     {
      "t": "p",
+     "html": "Solution"
+    },
+    {
+     "t": "p",
      "html": "Second challenge"
     },
     {
@@ -804,6 +947,14 @@
     {
      "t": "p",
      "html": "The solution was to buy a new sensor and use a voltage regulator to ensure it receives a stable 5V supply."
+    },
+    {
+     "t": "video",
+     "drive": "1pmSUiBHXDc9TNAOXN3rie-3-lymydrA1"
+    },
+    {
+     "t": "p",
+     "html": "Solution"
     },
     {
      "t": "p",
@@ -816,6 +967,10 @@
     {
      "t": "p",
      "html": "The solution was to add a thin strip at the top of the slot, reducing the opening by about 1mm. This improved the process, but sometimes the card exits more slowly."
+    },
+    {
+     "t": "p",
+     "html": "Solution"
     },
     {
      "t": "p",
@@ -841,6 +996,10 @@
     {
      "t": "p",
      "html": "This feature will automate the dealer process, allowing users to set the number of cards to be distributed to each player. It will improve accuracy and efficiency, making the dealing process hands-free and customizable."
+    },
+    {
+     "t": "video",
+     "drive": "18RK4GrVXwdA99vBS_TmtOQ7xOrhfxodz"
     },
     {
      "t": "p",

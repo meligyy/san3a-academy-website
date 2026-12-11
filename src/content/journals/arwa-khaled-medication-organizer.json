@@ -58,7 +58,17 @@
    "h": 493
   }
  },
- "videos": [],
+ "videos": [
+  {
+   "drive": "1GF5OJt30XUHkIgkYF69JcjtlLPQUPsJ0"
+  },
+  {
+   "drive": "1et4bBXmOYLE1kHgNxVpuRnNecNnczbVd"
+  }
+ ],
+ "demo": {
+  "drive": "1GF5OJt30XUHkIgkYF69JcjtlLPQUPsJ0"
+ },
  "words": 1815,
  "thin": false,
  "excerpt": "The purpose of my project is to organize the timing and type of medication for any patient, specifically targeting individuals who often forget to take their medicine. This solution will address the…",
@@ -148,16 +158,32 @@
      "html": "Then projected the \" LCD, Push button, Led\" on the front side\nand made a hole to the pill to be dispensed\nand for the Back side\nI Projected the Arduino Uno sockets"
     },
     {
+     "t": "h",
+     "text": "The cylinder Part"
+    },
+    {
      "t": "p",
      "html": "I sketched a 150 mm diameter Cirlce then divide it into 7 sections\nand finally after projecting the moving part of the stepper motor, I extrued this part"
+    },
+    {
+     "t": "h",
+     "text": "The middle Part"
     },
     {
      "t": "p",
      "html": "I sketched the Middle part by project the inner parts of the project' body\nThen Project The Stepper motor to this part and extrude it"
     },
     {
+     "t": "h",
+     "text": "The V Part"
+    },
+    {
      "t": "p",
      "html": "I sketched this part to dispense the pill from the cylinder to the hole that made for it"
+    },
+    {
+     "t": "h",
+     "text": "The Final enclosure"
     },
     {
      "t": "p",
@@ -283,6 +309,14 @@
      "text": "Arduino"
     },
     {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
+    {
      "t": "h",
      "text": "Half breadboard"
     },
@@ -305,6 +339,14 @@
     {
      "t": "h",
      "text": "Stepper motor"
+    },
+    {
+     "t": "p",
+     "html": "ULN2003 driver"
+    },
+    {
+     "t": "h",
+     "text": "White Led"
     },
     {
      "t": "li",
@@ -830,6 +872,14 @@
      "h": 1085
     },
     {
+     "t": "video",
+     "drive": "1GF5OJt30XUHkIgkYF69JcjtlLPQUPsJ0"
+    },
+    {
+     "t": "video",
+     "drive": "1et4bBXmOYLE1kHgNxVpuRnNecNnczbVd"
+    },
+    {
      "t": "h",
      "text": "Mounting"
     },
@@ -922,8 +972,8 @@
      "html": "I started by carefully rechecking the connections for the stepper motor. It turned out that some wires were connected to the wrong pins. I rewired the motor correctly, ensuring each connection matched the circuit diagram."
     },
     {
-     "t": "p",
-     "html": "The Stepper motor circiut connection"
+     "t": "h",
+     "text": "The Stepper motor circiut connection"
     },
     {
      "t": "p",

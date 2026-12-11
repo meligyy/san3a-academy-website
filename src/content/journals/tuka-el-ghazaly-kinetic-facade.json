@@ -58,8 +58,24 @@
    "h": 411
   }
  },
- "videos": [],
- "words": 594,
+ "videos": [
+  {
+   "drive": "1ahMDOUe8hjyaSg8D9H7vI4i-FWWVldgH"
+  },
+  {
+   "drive": "14eBtfFosBs3uQCONhcbY0Ty-OkupuLkp"
+  },
+  {
+   "drive": "1aNNwT1w2-Qod0izEUXDEQuJFYMsqs5IJ"
+  },
+  {
+   "drive": "17C9rKnilcw4valirlXspn36oBaZRzO_r"
+  }
+ ],
+ "demo": {
+  "drive": "1aNNwT1w2-Qod0izEUXDEQuJFYMsqs5IJ"
+ },
+ "words": 699,
  "thin": false,
  "excerpt": "The project is about designing a kinetic façade — a building envelope that moves or adapts dynamically depending on external conditions (sunlight, heat, wind, user needs). Instead of a static façade,…",
  "parts": [
@@ -85,6 +101,10 @@
     {
      "t": "li",
      "html": "It can create aesthetic dynamism — the building feels alive."
+    },
+    {
+     "t": "h",
+     "text": "2. Why I Care About This"
     },
     {
      "t": "p",
@@ -124,20 +144,24 @@
      "text": "Pinion module"
     },
     {
+     "t": "video",
+     "drive": "1ahMDOUe8hjyaSg8D9H7vI4i-FWWVldgH"
+    },
+    {
      "t": "h",
      "text": "Video of the mechanism"
     },
     {
-     "t": "h",
-     "text": "I love using Auto constrain. It saves time"
+     "t": "p",
+     "html": "I love using Auto constrain. It saves time"
     },
     {
-     "t": "h",
-     "text": "Create a frame with a retangle opening so that the pinion module can move"
+     "t": "p",
+     "html": "Create a frame with a retangle opening so that the pinion module can move"
     },
     {
-     "t": "h",
-     "text": "Create a blocker to ensure the mechanism does not fall out"
+     "t": "p",
+     "html": "Create a blocker to ensure the mechanism does not fall out"
     },
     {
      "t": "p",
@@ -158,6 +182,10 @@
     {
      "t": "p",
      "html": "For the top enclosure, don't for get an opening for the wires and the sensors."
+    },
+    {
+     "t": "video",
+     "drive": "14eBtfFosBs3uQCONhcbY0Ty-OkupuLkp"
     },
     {
      "t": "h",
@@ -228,6 +256,10 @@
      "html": "Lazer Cut"
     },
     {
+     "t": "p",
+     "html": "Laser Parameter"
+    },
+    {
      "t": "img",
      "src": "/journals/tuka-el-ghazaly-kinetic-facade/01.webp",
      "w": 800,
@@ -236,6 +268,42 @@
     {
      "t": "p",
      "html": "Set the Plywood 3mm"
+    },
+    {
+     "t": "p",
+     "html": "Stablize it"
+    },
+    {
+     "t": "p",
+     "html": "Dont forget to focus"
+    },
+    {
+     "t": "p",
+     "html": "Download the File"
+    },
+    {
+     "t": "p",
+     "html": "3D Print"
+    },
+    {
+     "t": "p",
+     "html": "Upload the pieces"
+    },
+    {
+     "t": "p",
+     "html": "Fix the parameters"
+    },
+    {
+     "t": "p",
+     "html": "Clean the sheet"
+    },
+    {
+     "t": "p",
+     "html": "Load the Filament"
+    },
+    {
+     "t": "p",
+     "html": "Watch the first layer"
     },
     {
      "t": "img",
@@ -287,6 +355,26 @@
     {
      "t": "p",
      "html": "Figuring out how to power the project wasn’t as easy as I thought. At first, I wanted to use just one power source for everything, but that didn’t really work. The Arduino needs around 9V to run properly, while the servo motor can only take 5V. If I gave the servo 9V, it would probably burn out. If I gave the Arduino only 5V, it wouldn’t be as stable. So the best solution was to give each one what it needs: the Arduino runs on a 9V battery, and the servo has its own 5V battery. This way both parts get the right amount of power, and the system runs smoothly without problems. To make it clear, I marked the inputs as “Arduino: 9V” and “Servo: 5V” so there’s no confusion when plugging them in."
+    },
+    {
+     "t": "p",
+     "html": "Servo Motor"
+    },
+    {
+     "t": "p",
+     "html": "Arduino"
+    },
+    {
+     "t": "p",
+     "html": "9V Adapter"
+    },
+    {
+     "t": "p",
+     "html": "5V Adapter"
+    },
+    {
+     "t": "p",
+     "html": "LDR Sensor"
     }
    ]
   },
@@ -331,8 +419,16 @@
      "html": "Build the enclosure, Do not forget the wire openings"
     },
     {
+     "t": "video",
+     "drive": "1aNNwT1w2-Qod0izEUXDEQuJFYMsqs5IJ"
+    },
+    {
      "t": "p",
      "html": "Trial"
+    },
+    {
+     "t": "video",
+     "drive": "17C9rKnilcw4valirlXspn36oBaZRzO_r"
     },
     {
      "t": "p",
@@ -371,20 +467,20 @@
      "text": "I notice the last gear fall out"
     },
     {
-     "t": "h",
-     "text": "I added the plastic piece of the servo motor"
+     "t": "p",
+     "html": "I added the plastic piece of the servo motor"
     },
     {
      "t": "p",
      "html": "It was not enough"
     },
     {
-     "t": "h",
-     "text": "I added a cap yet there was still a gap"
+     "t": "p",
+     "html": "I added a cap yet there was still a gap"
     },
     {
-     "t": "h",
-     "text": "An instructure suggest to make a wooden ring"
+     "t": "p",
+     "html": "An instructure suggest to make a wooden ring"
     },
     {
      "t": "h",
@@ -402,6 +498,18 @@
     {
      "t": "p",
      "html": "Make the project on a bigger scale, I want to make a wall full of the the kinetic module. Perhaps I will make an architectural project with this prototype. In addition, I am curious if i added an LED hexagonal frame to create and nice aesthetics."
+    },
+    {
+     "t": "p",
+     "html": "Closed Facade"
+    },
+    {
+     "t": "p",
+     "html": "Half open half close"
+    },
+    {
+     "t": "p",
+     "html": "Building"
     }
    ]
   },

@@ -62,8 +62,21 @@
    "h": 312
   }
  },
- "videos": [],
- "words": 1229,
+ "videos": [
+  {
+   "drive": "1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb"
+  },
+  {
+   "drive": "1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY"
+  },
+  {
+   "drive": "1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR"
+  }
+ ],
+ "demo": {
+  "drive": "1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb"
+ },
+ "words": 1415,
  "thin": false,
  "excerpt": "The idea of my project is to make a smart curtain with a light sensor for the sun,It also shows the daily temperature and humidity on the LCD, the user can be controll it by phone to open and close…",
  "parts": [
@@ -124,36 +137,36 @@
      "text": "3M SCREWS AND NUTS"
     },
     {
-     "t": "h",
-     "text": "design stage ( I used Program Fusion 360 to make a 2.5D design)"
+     "t": "p",
+     "html": "design stage ( I used Program Fusion 360 to make a 2.5D design)"
     },
     {
      "t": "p",
      "html": "here I started drawing the base for the project, which represents the floor of the room"
     },
     {
-     "t": "h",
-     "text": "Then I drew the back part that represents the wall and has a window"
+     "t": "p",
+     "html": "Then I drew the back part that represents the wall and has a window"
     },
     {
-     "t": "h",
-     "text": "Here I drew the parts in which the motors and the curtain will be installed"
+     "t": "p",
+     "html": "Here I drew the parts in which the motors and the curtain will be installed"
     },
     {
-     "t": "h",
-     "text": "Then I drew the part that represents the side wall"
+     "t": "p",
+     "html": "Then I drew the part that represents the side wall"
     },
     {
-     "t": "h",
-     "text": "Here I drew the part on which the component box will be installed"
+     "t": "p",
+     "html": "Here I drew the part on which the component box will be installed"
     },
     {
-     "t": "h",
-     "text": "Then I drew the outside of the component box"
+     "t": "p",
+     "html": "Then I drew the outside of the component box"
     },
     {
-     "t": "h",
-     "text": "These are the sides of the component box"
+     "t": "p",
+     "html": "These are the sides of the component box"
     },
     {
      "t": "p",
@@ -176,12 +189,12 @@
      "html": "Finally, I made sure that all the slots and the studs are set and assembled correctly"
     },
     {
-     "t": "h",
-     "text": "After completion, I extracted the file with the extension DXF"
+     "t": "p",
+     "html": "After completion, I extracted the file with the extension DXF"
     },
     {
-     "t": "h",
-     "text": "Then I entered them into the RDWORKS program to make the laser cutting settings"
+     "t": "p",
+     "html": "Then I entered them into the RDWORKS program to make the laser cutting settings"
     },
     {
      "t": "h",
@@ -231,20 +244,20 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "h",
-     "text": "DC MOTORS To control the movement of the curtain"
+     "t": "p",
+     "html": "DC MOTORS To control the movement of the curtain"
     },
     {
      "t": "h",
      "text": "Arduino for writing code and programming components"
     },
     {
-     "t": "p",
-     "html": "LDR Sensor for light sensitivity"
+     "t": "h",
+     "text": "LDR Sensor for light sensitivity"
     },
     {
-     "t": "h",
-     "text": "lcd i2c To write the temperature and humidity on it"
+     "t": "p",
+     "html": "lcd i2c To write the temperature and humidity on it"
     },
     {
      "t": "h",
@@ -255,8 +268,8 @@
      "html": "dc motor driver To control the direction and speed of the motors"
     },
     {
-     "t": "h",
-     "text": "RTC module To set a specific time and date and time"
+     "t": "p",
+     "html": "RTC module To set a specific time and date and time"
     },
     {
      "t": "h",
@@ -271,8 +284,8 @@
      "text": "wires to connect components together"
     },
     {
-     "t": "h",
-     "text": "9v adapter To supply the components with the required current"
+     "t": "p",
+     "html": "9v adapter To supply the components with the required current"
     },
     {
      "t": "p",
@@ -287,24 +300,24 @@
      "html": "At first, I connected 2 motors to the driver and connected the control wires to the Arduino .. I also connected the place of connection of the 9 volt adapter"
     },
     {
-     "t": "h",
-     "text": "These are the wiring connections to the driver"
+     "t": "p",
+     "html": "These are the wiring connections to the driver"
     },
     {
      "t": "p",
      "html": "Then I connected the LDR sensor to pin No. 2 to the Arduino"
     },
     {
-     "t": "h",
-     "text": "Then I connected the bluetooth module to the arduino to control the curtain remotely"
+     "t": "p",
+     "html": "Then I connected the bluetooth module to the arduino to control the curtain remotely"
     },
     {
      "t": "p",
      "html": "And here I connected the DHT sensor"
     },
     {
-     "t": "h",
-     "text": "I also connected the LCD to show the daily temperature and humidity on it"
+     "t": "p",
+     "html": "I also connected the LCD to show the daily temperature and humidity on it"
     },
     {
      "t": "p",
@@ -343,8 +356,8 @@
      "html": "pin 2 for LDR pin 10 for DHT11"
     },
     {
-     "t": "h",
-     "text": "It is the method of connecting the DC motors and the LDR sensor"
+     "t": "p",
+     "html": "It is the method of connecting the DC motors and the LDR sensor"
     },
     {
      "t": "p",
@@ -485,6 +498,10 @@
      "html": "Here the LCD shows the temperature and humidity"
     },
     {
+     "t": "video",
+     "drive": "1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb"
+    },
+    {
      "t": "p",
      "html": "Explain how the motor controls the curtain"
     },
@@ -493,12 +510,20 @@
      "html": "<a href=\"https://drive.google.com/file/d/1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1jndEwM7aj0dhNVBukd1KjkZ88FX3igMb/view?usp=sharing</a>"
     },
     {
+     "t": "video",
+     "drive": "1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY"
+    },
+    {
      "t": "p",
      "html": "Finally, this is our smart curtain"
     },
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://drive.google.com/file/d/1GmpIZPBNw_K80t_cnJQgMlxgBVXme_hY/view?usp=sharing</a>"
+    },
+    {
+     "t": "video",
+     "drive": "1ZsXfrJrfK-AvHdqY5O-pBpH_EdwmD_KR"
     },
     {
      "t": "p",
@@ -537,10 +562,6 @@
     {
      "t": "p",
      "html": "<a href=\"https://youtu.be/RHvIHQJatOI\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/RHvIHQJatOI</a>"
-    },
-    {
-     "t": "p",
-     "html": "<a href=\"https://youtu.be/1e9sYWjpXtY\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://youtu.be/1e9sYWjpXtY</a>"
     },
     {
      "t": "p",

@@ -62,8 +62,15 @@
    "h": 312
   }
  },
- "videos": [],
- "words": 2351,
+ "videos": [
+  {
+   "drive": "1crZ7K-QhNxEw1oskVJyDFcZtNJ49xudQ"
+  },
+  {
+   "drive": "1c4xIaqK-bnD6eVOgW2xqY_EV98mJP3yG"
+  }
+ ],
+ "words": 2400,
  "thin": false,
  "excerpt": "the idea of this project is to make a device that can protect the filament from the moisture absorbed from the air by controlling the temperature and humidity needed for the used filament. This…",
  "parts": [
@@ -349,11 +356,23 @@
     },
     {
      "t": "p",
+     "html": "Acrylic"
+    },
+    {
+     "t": "p",
      "html": "Tools"
     },
     {
      "t": "p",
      "html": "screw :to connect all parts of the box"
+    },
+    {
+     "t": "p",
+     "html": "screwdriver"
+    },
+    {
+     "t": "p",
+     "html": "sanding"
     },
     {
      "t": "p",
@@ -465,8 +484,16 @@
      "html": "To determine the required temperature value of the heater in Celsius depends on the type of the filament."
     },
     {
+     "t": "h",
+     "text": "3-Thermistor"
+    },
+    {
      "t": "p",
      "html": "To measure the heater temperature to prevent exceeding a specific value."
+    },
+    {
+     "t": "h",
+     "text": "4-DHT11 Sensor"
     },
     {
      "t": "p",
@@ -505,20 +532,40 @@
      "html": "There are other components that I used to combine my circuit together as :"
     },
     {
+     "t": "h",
+     "text": "Beadboard"
+    },
+    {
      "t": "p",
      "html": "To get more pins and connect the whole circuit together."
+    },
+    {
+     "t": "h",
+     "text": "Jumpers"
     },
     {
      "t": "p",
      "html": "To connect all components to Arduino and breadboard"
     },
     {
+     "t": "h",
+     "text": "Arduino UNO"
+    },
+    {
      "t": "p",
      "html": "the used microcontroller and we programming it using C Arduino language."
     },
     {
+     "t": "h",
+     "text": "Power Supply"
+    },
+    {
      "t": "p",
      "html": "To receive all circuit power from."
+    },
+    {
+     "t": "h",
+     "text": "Relay"
     },
     {
      "t": "p",
@@ -529,8 +576,16 @@
      "html": "Used Tools"
     },
     {
+     "t": "h",
+     "text": "Avometer"
+    },
+    {
      "t": "p",
      "html": "To test the wires and read the used resistance values"
+    },
+    {
+     "t": "h",
+     "text": "Electricity Jac"
     },
     {
      "t": "p",
@@ -561,12 +616,12 @@
      "html": "<a href=\"https://mechatrofice.com/arduino/arduino-temperature-controller\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://mechatrofice.com/arduino/arduino-temperature-controller</a>"
     },
     {
-     "t": "h",
-     "text": "connecting the fan and the heater each on a relay and test them"
+     "t": "p",
+     "html": "connecting the fan and the heater each on a relay and test them"
     },
     {
-     "t": "h",
-     "text": "Testing the connection of LCD with DHT11 ,potentiometer and Fan"
+     "t": "p",
+     "html": "Testing the connection of LCD with DHT11 ,potentiometer and Fan"
     },
     {
      "t": "p",
@@ -575,6 +630,10 @@
     {
      "t": "p",
      "html": "Through my connection process I followed some phases:"
+    },
+    {
+     "t": "h",
+     "text": "1- Connect The LCD"
     },
     {
      "t": "p",
@@ -642,12 +701,12 @@
      "html": "Arduino code structure and explanation"
     },
     {
-     "t": "h",
-     "text": "pins declaration for potentiometer and thermistor and LCD importing library"
+     "t": "p",
+     "html": "pins declaration for potentiometer and thermistor and LCD importing library"
     },
     {
-     "t": "h",
-     "text": "importing DHT11 library and pins then display its reading on LCD"
+     "t": "p",
+     "html": "importing DHT11 library and pins then display its reading on LCD"
     },
     {
      "t": "h",
@@ -775,6 +834,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/1Vtek3sImvwIlqRT1tOFuF8SQMY9eJz1m/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino Code</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1AWEoBBB2pUwMhXsQJHemRoordz0-pKvy/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Back side</a>"
     },
     {
      "t": "p",

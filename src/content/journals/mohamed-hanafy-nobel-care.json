@@ -74,8 +74,21 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 2993,
+ "videos": [
+  {
+   "drive": "1bVCOsL9-rlfnajEiAzcvCzCz7WlpnDKg"
+  },
+  {
+   "drive": "1bXwagVp2LxDsHPzfwdMuHJHuI_EBUc7d"
+  },
+  {
+   "drive": "1bb1ZU_NLMQGIPmKfoQZPUeeefkZF4xO9"
+  }
+ ],
+ "demo": {
+  "drive": "1bb1ZU_NLMQGIPmKfoQZPUeeefkZF4xO9"
+ },
+ "words": 3002,
  "thin": false,
  "excerpt": "The Medication Reminder Alarm is designed to help individuals, especially the elderly or those with busy schedules, take their medications on time through simple auditory and visual alerts. Inspired…",
  "parts": [
@@ -300,8 +313,8 @@
      "html": "Save Final File: Save the completed design file with a final version name for future reference and exporting."
     },
     {
-     "t": "p",
-     "html": "Rendering shot"
+     "t": "h",
+     "text": "Rendering shot"
     },
     {
      "t": "li",
@@ -390,6 +403,10 @@
      "lvl": 1
     },
     {
+     "t": "video",
+     "drive": "1bVCOsL9-rlfnajEiAzcvCzCz7WlpnDKg"
+    },
+    {
      "t": "img",
      "src": "/journals/mohamed-hanafy-nobel-care/01.webp",
      "w": 800,
@@ -408,6 +425,10 @@
     {
      "t": "p",
      "html": "Final assembly without electronics"
+    },
+    {
+     "t": "video",
+     "drive": "1bXwagVp2LxDsHPzfwdMuHJHuI_EBUc7d"
     },
     {
      "t": "p",
@@ -783,6 +804,10 @@
     {
      "t": "li",
      "html": "Buzzer activation and deactivation using the push button."
+    },
+    {
+     "t": "video",
+     "drive": "1bb1ZU_NLMQGIPmKfoQZPUeeefkZF4xO9"
     }
    ]
   },
@@ -820,6 +845,10 @@
    "blocks": [
     {
      "t": "p",
+     "html": "1. Getting Stuck: Where I Turned for Help ( الحقني يا عرابي )"
+    },
+    {
+     "t": "p",
      "html": "Throughout the project, I encountered various challenges in different aspects like design, coding, and especially fabrication."
     },
     {
@@ -827,8 +856,16 @@
      "html": "Mentor Support: When I struggled with fabrication, I go to Abdelrahman Orabi and here is a photo of how we try again and again to get the final fabricational parts."
     },
     {
+     "t": "h",
+     "text": "2. Pausing for Research or Learning"
+    },
+    {
      "t": "li",
      "html": "Rotary Encoder: When adding the rotary encoder, I had to stop and research how to properly implement it for changing alarm durations. I watched tutorials and read Arduino guides to understand how to debounce and read the encoder correctly, preventing erratic behavior when turning it. the references and videos was provided by Omnia Anas."
+    },
+    {
+     "t": "h",
+     "text": "3. Common Mistakes, Pitfalls, and Challenges"
     },
     {
      "t": "h",

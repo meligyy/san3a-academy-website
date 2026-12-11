@@ -61,9 +61,21 @@
  "videos": [
   {
    "yt": "8gvDRPyfTRE"
+  },
+  {
+   "drive": "10_BqbXkvNk8WRd_SI0B1XDNZFo9r7SPk"
+  },
+  {
+   "drive": "1XMHbCPsCK812eF-w2gmK-pavRdeo_0a3"
+  },
+  {
+   "drive": "16OroPZa9TsHYfGGiGlDsjhY2WEMB2BD_"
   }
  ],
- "words": 1295,
+ "demo": {
+  "drive": "1XMHbCPsCK812eF-w2gmK-pavRdeo_0a3"
+ },
+ "words": 1306,
  "thin": false,
  "excerpt": "The primary goal of the project is to build a system that tracks the sun for a solar panel, helping it get the most efficient energy throughout the day. The system uses light sensors to detect where…",
  "parts": [
@@ -194,6 +206,10 @@
     {
      "t": "li",
      "html": "At the end, I picked up the item once it finished, then turned it off."
+    },
+    {
+     "t": "video",
+     "drive": "10_BqbXkvNk8WRd_SI0B1XDNZFo9r7SPk"
     }
    ]
   },
@@ -230,11 +246,19 @@
     },
     {
      "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
      "html": "(Brain)"
     },
     {
      "t": "p",
      "html": "Acts as the control unit, processing inputs from sensors and controlling the servos."
+    },
+    {
+     "t": "p",
+     "html": "LDR sensor Module"
     },
     {
      "t": "p",
@@ -264,11 +288,19 @@
     },
     {
      "t": "p",
+     "html": "LCD display I2C"
+    },
+    {
+     "t": "p",
      "html": "(Output)"
     },
     {
      "t": "p",
      "html": "Display Messages for the user as Powering Up the system and the mode of the system"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch"
     },
     {
      "t": "p",
@@ -516,6 +548,18 @@
      "src": "/journals/ahmed-talha-solar-panel-sun-tracker/03.webp",
      "w": 800,
      "h": 1067
+    },
+    {
+     "t": "video",
+     "drive": "1XMHbCPsCK812eF-w2gmK-pavRdeo_0a3"
+    },
+    {
+     "t": "h",
+     "text": "DEMo"
+    },
+    {
+     "t": "video",
+     "drive": "16OroPZa9TsHYfGGiGlDsjhY2WEMB2BD_"
     }
    ]
   },

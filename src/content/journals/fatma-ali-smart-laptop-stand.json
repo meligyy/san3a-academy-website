@@ -66,14 +66,37 @@
    "h": 356
   }
  },
- "videos": [],
- "words": 1640,
+ "videos": [
+  {
+   "drive": "1Mh7qjOP073_ZW_dbCNPYzPIdVZATmp-u"
+  },
+  {
+   "drive": "1bii8n3pgokZ_1BwxXiWkUQ2dXNLYqkFR"
+  },
+  {
+   "drive": "1nAJ4jDJrBHnnYsSnERFlzsppCHv-6omK"
+  },
+  {
+   "drive": "1rr9taqd8NVzCS1GhVVymlWHDJQ4Yoy8e"
+  },
+  {
+   "drive": "1OC3Rfp9m9_fmJL_u4xYCz6ymIRmw4wTS"
+  }
+ ],
+ "demo": {
+  "drive": "1bii8n3pgokZ_1BwxXiWkUQ2dXNLYqkFR"
+ },
+ "words": 1735,
  "thin": false,
  "excerpt": "I’m concerned about this issue because it directly impacts my work. When the laptop overheats, it occasionally shuts down unexpectedly, causing me to lose unsaved progress.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Problem: Laptop overheating."
+    },
     {
      "t": "p",
      "html": "I’m concerned about this issue because it directly impacts my work. When the laptop overheats, it occasionally shuts down unexpectedly, causing me to lose unsaved progress."
@@ -102,6 +125,18 @@
     {
      "t": "p",
      "html": "Link:- <a href=\"https://www.youtube.com/watch?v=7riGolu7BpA\" rel=\"nofollow ugc noopener\" target=\"_blank\">Inspiration design</a>"
+    },
+    {
+     "t": "p",
+     "html": "Softwares"
+    },
+    {
+     "t": "p",
+     "html": "Auto Desk Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Snipping tool"
     },
     {
      "t": "p",
@@ -173,6 +208,14 @@
     },
     {
      "t": "p",
+     "html": "Draw the top side"
+    },
+    {
+     "t": "h",
+     "text": "Extrude the top side"
+    },
+    {
+     "t": "p",
      "html": "Draw the curved front side of the stnad"
     },
     {
@@ -181,7 +224,19 @@
     },
     {
      "t": "p",
+     "html": "Draw the front side"
+    },
+    {
+     "t": "h",
+     "text": "Extrude the front side"
+    },
+    {
+     "t": "p",
      "html": "Draw the back side with T slots"
+    },
+    {
+     "t": "h",
+     "text": "Extrude it"
     },
     {
      "t": "p",
@@ -193,7 +248,27 @@
     },
     {
      "t": "p",
+     "html": "Project over the Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Mount the Arduino"
+    },
+    {
+     "t": "p",
      "html": "Final outcome for Arduino place"
+    },
+    {
+     "t": "p",
+     "html": "Project place for LCD"
+    },
+    {
+     "t": "p",
+     "html": "Mount the LCD"
+    },
+    {
+     "t": "h",
+     "text": "Final place after projection"
     },
     {
      "t": "p",
@@ -205,11 +280,31 @@
     },
     {
      "t": "p",
+     "html": "Projecting and assembling components"
+    },
+    {
+     "t": "video",
+     "drive": "1Mh7qjOP073_ZW_dbCNPYzPIdVZATmp-u"
+    },
+    {
+     "t": "p",
      "html": "Fusion 360"
     },
     {
      "t": "p",
+     "html": "Final Project"
+    },
+    {
+     "t": "p",
      "html": "Software, Materials and Machines."
+    },
+    {
+     "t": "p",
+     "html": "RDWorks"
+    },
+    {
+     "t": "h",
+     "text": "3 mm wood sheets"
     },
     {
      "t": "p",
@@ -285,11 +380,31 @@
     },
     {
      "t": "p",
+     "html": "Import sides"
+    },
+    {
+     "t": "h",
+     "text": "Download and save sides"
+    },
+    {
+     "t": "p",
      "html": "Download and save rest of sides"
+    },
+    {
+     "t": "h",
+     "text": "Choose the file"
     },
     {
      "t": "p",
      "html": "Adjust the dimensions, origin, frame for printing"
+    },
+    {
+     "t": "p",
+     "html": "After printing 1"
+    },
+    {
+     "t": "p",
+     "html": "After printing 2"
     }
    ]
   },
@@ -302,7 +417,51 @@
     },
     {
      "t": "p",
+     "html": "Fritizng app"
+    },
+    {
+     "t": "p",
+     "html": "Arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "Jumpers"
+    },
+    {
+     "t": "p",
+     "html": "Infrared sensor"
+    },
+    {
+     "t": "p",
+     "html": "DHT sensor"
+    },
+    {
+     "t": "p",
+     "html": "Fan"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Switch"
+    },
+    {
+     "t": "p",
+     "html": "Avometer"
+    },
+    {
+     "t": "p",
+     "html": "LCD"
+    },
+    {
+     "t": "p",
      "html": "2 Channel Relays Module RM1v"
+    },
+    {
+     "t": "p",
+     "html": "Convertor"
     },
     {
      "t": "p",
@@ -319,6 +478,10 @@
     {
      "t": "p",
      "html": "Fritzing wiring"
+    },
+    {
+     "t": "p",
+     "html": "12 v adaptor"
     },
     {
      "t": "p",
@@ -435,7 +598,27 @@
     },
     {
      "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
      "html": "Coding"
+    },
+    {
+     "t": "p",
+     "html": "Pre setup"
+    },
+    {
+     "t": "p",
+     "html": "Void setup"
+    },
+    {
+     "t": "p",
+     "html": "Void loop part 1"
+    },
+    {
+     "t": "h",
+     "text": "Void loop part 2"
     },
     {
      "t": "p",
@@ -448,6 +631,10 @@
     {
      "t": "p",
      "html": "Pre setup"
+    },
+    {
+     "t": "p",
+     "html": "1- Open Arduino IDE then open empty sketch."
     },
     {
      "t": "p",
@@ -551,6 +738,10 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "video",
+     "drive": "1bii8n3pgokZ_1BwxXiWkUQ2dXNLYqkFR"
+    },
+    {
      "t": "p",
      "html": "1- Adjust the converter to supply 9 volts."
     },
@@ -612,15 +803,39 @@
     },
     {
      "t": "p",
+     "html": "Mounting the fan"
+    },
+    {
+     "t": "p",
+     "html": "Wiring the components together"
+    },
+    {
+     "t": "p",
+     "html": "Mounting the LCD"
+    },
+    {
+     "t": "p",
      "html": "Mounting all of componnets together"
+    },
+    {
+     "t": "video",
+     "drive": "1nAJ4jDJrBHnnYsSnERFlzsppCHv-6omK"
     },
     {
      "t": "p",
      "html": "First trial"
     },
     {
+     "t": "video",
+     "drive": "1rr9taqd8NVzCS1GhVVymlWHDJQ4Yoy8e"
+    },
+    {
      "t": "p",
      "html": "Trial without the laptop"
+    },
+    {
+     "t": "video",
+     "drive": "1OC3Rfp9m9_fmJL_u4xYCz6ymIRmw4wTS"
     },
     {
      "t": "p",
@@ -642,6 +857,10 @@
     {
      "t": "p",
      "html": "3- I had difficulty creating proper ventilation for the fan, and it was recommended to design slots in the centre as well as additional ones at the back, allowing air to flow in and out of the cooling laptop stand"
+    },
+    {
+     "t": "p",
+     "html": "Fritzing app"
     },
     {
      "t": "p",

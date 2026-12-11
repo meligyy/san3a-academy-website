@@ -62,8 +62,30 @@
    "h": 641
   }
  },
- "videos": [],
- "words": 1100,
+ "videos": [
+  {
+   "drive": "1LCmvvaPUF_izRG6nKVa6Nr_ugHUfR5T6"
+  },
+  {
+   "drive": "1Xd3RV7jfF-drJtEL3USL-y3c39QiIDdS"
+  },
+  {
+   "drive": "196MnUASft17Y4DuQ5XP3UTvIaVCTvNdh"
+  },
+  {
+   "drive": "1RyDZDS__j6jA-AIIIgNVfwEyvSkvpRCq"
+  },
+  {
+   "drive": "1_32Hv2OHv14cdO7D289hOvt1WlRgi636"
+  },
+  {
+   "drive": "1m4YN6bzI65Yji1FX9Hk8mkCizWCaMoyO"
+  }
+ ],
+ "demo": {
+  "drive": "1_32Hv2OHv14cdO7D289hOvt1WlRgi636"
+ },
+ "words": 1121,
  "thin": false,
  "excerpt": "The idea of my project is to design a smart robot-shaped vending machine Instead of the traditional way of pressing buttons, this machine is interactive – when children or guests point at the robot,…",
  "parts": [
@@ -101,11 +123,31 @@
     },
     {
      "t": "p",
+     "html": "overall design"
+    },
+    {
+     "t": "p",
      "html": "Body parts"
     },
     {
      "t": "p",
+     "html": "front"
+    },
+    {
+     "t": "p",
+     "html": "right side"
+    },
+    {
+     "t": "h",
+     "text": "back (made by projection )"
+    },
+    {
+     "t": "p",
      "html": "left side (used copy &amp; past tool)"
+    },
+    {
+     "t": "p",
+     "html": "parts in the back"
     },
     {
      "t": "p",
@@ -121,7 +163,23 @@
     },
     {
      "t": "p",
+     "html": "head part"
+    },
+    {
+     "t": "h",
+     "text": "bottom part"
+    },
+    {
+     "t": "p",
      "html": "sides part (the second side, I copied and pasted it )"
+    },
+    {
+     "t": "p",
+     "html": "top part"
+    },
+    {
+     "t": "p",
+     "html": "Front part"
     },
     {
      "t": "h",
@@ -144,6 +202,18 @@
      "html": "I took the time from the CNC machine"
     },
     {
+     "t": "video",
+     "drive": "1LCmvvaPUF_izRG6nKVa6Nr_ugHUfR5T6"
+    },
+    {
+     "t": "video",
+     "drive": "1Xd3RV7jfF-drJtEL3USL-y3c39QiIDdS"
+    },
+    {
+     "t": "video",
+     "drive": "196MnUASft17Y4DuQ5XP3UTvIaVCTvNdh"
+    },
+    {
      "t": "h",
      "text": "Software and machines I used (3d print)"
     },
@@ -152,14 +222,20 @@
      "html": "Printer: Prusa MK3 3D Printer/ Prusa MK3 S Plus 3D Printer"
     },
     {
-     "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/01.webp",
-     "w": 661,
-     "h": 490
+     "t": "p",
+     "html": "PLA"
     },
     {
      "t": "p",
-     "html": "PLA"
+     "html": "holder for spring"
+    },
+    {
+     "t": "p",
+     "html": "shaft"
+    },
+    {
+     "t": "video",
+     "drive": "1RyDZDS__j6jA-AIIIgNVfwEyvSkvpRCq"
     }
    ]
   },
@@ -256,7 +332,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/02.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/01.webp",
      "w": 800,
      "h": 326
     }
@@ -268,6 +344,10 @@
     {
      "t": "p",
      "html": "For programming, I used this app"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
     },
     {
      "t": "p",
@@ -700,7 +780,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/03.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/02.webp",
      "w": 800,
      "h": 1170
     },
@@ -710,13 +790,21 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/04.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/03.webp",
      "w": 800,
      "h": 696
     },
     {
      "t": "p",
      "html": "after that, I connected all the LED matrix with 320 ohm resistor"
+    },
+    {
+     "t": "video",
+     "drive": "1_32Hv2OHv14cdO7D289hOvt1WlRgi636"
+    },
+    {
+     "t": "video",
+     "drive": "1m4YN6bzI65Yji1FX9Hk8mkCizWCaMoyO"
     }
    ]
   },
@@ -753,6 +841,10 @@
      "html": "I choose to convert mesh"
     },
     {
+     "t": "h",
+     "text": "I made it parametric"
+    },
+    {
      "t": "p",
      "html": "Then I joined for it and the DC motor"
     },
@@ -766,7 +858,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/basmala-ibrahim-robot-vending-machine/05.webp",
+     "src": "/journals/basmala-ibrahim-robot-vending-machine/04.webp",
      "w": 800,
      "h": 433
     }

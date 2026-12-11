@@ -60,10 +60,34 @@
  },
  "videos": [
   {
+   "drive": "17KYzNMFtuAgZF1mt6sAz7pD9V_4wyM-U"
+  },
+  {
+   "drive": "1xAZBh3b7HsZxTBJhPHVRRxXUSdKvnplH"
+  },
+  {
+   "drive": "1mlnGT-3GTp5PtL51-8UcLq35lZbdTW8t"
+  },
+  {
+   "drive": "1mB5yaZnVkFENpAVMNgaz-LaQH-oC0y0M"
+  },
+  {
+   "drive": "17Bjc3IIfRFVS3GWxidy5hxQeKSvato1U"
+  },
+  {
+   "drive": "1Fq2Vt43LvuvylQUpbx_rsJYFuvXb92o_"
+  },
+  {
+   "drive": "1knHKro115ov3i3G3Dyd7QK_97-FdTH_D"
+  },
+  {
    "yt": "0gnXxQdW0Is"
   }
  ],
- "words": 2784,
+ "demo": {
+  "drive": "1mB5yaZnVkFENpAVMNgaz-LaQH-oC0y0M"
+ },
+ "words": 2815,
  "thin": false,
  "excerpt": "As an educator, it is my priority to make sure that educational content is accessible to everyone. I have seen students with visual and hearing impairments struggle in the age of adolescence because…",
  "parts": [
@@ -91,6 +115,10 @@
   {
    "key": "construction",
    "blocks": [
+    {
+     "t": "video",
+     "drive": "17KYzNMFtuAgZF1mt6sAz7pD9V_4wyM-U"
+    },
     {
      "t": "p",
      "html": "Here's an overview of the design process featuring the 2.5D components. Now, let's have a look at the details behind the process observed."
@@ -228,6 +256,14 @@
      "html": "I made sure I closed the glass door of the laser cutter and then pressed \"start\"."
     },
     {
+     "t": "video",
+     "drive": "1xAZBh3b7HsZxTBJhPHVRRxXUSdKvnplH"
+    },
+    {
+     "t": "video",
+     "drive": "1mlnGT-3GTp5PtL51-8UcLq35lZbdTW8t"
+    },
+    {
      "t": "p",
      "html": "For 3D printing:"
     },
@@ -360,6 +396,30 @@
   {
    "key": "electronics",
    "blocks": [
+    {
+     "t": "p",
+     "html": "MP3 Module + SD card"
+    },
+    {
+     "t": "p",
+     "html": "Speaker"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic sensor"
+    },
+    {
+     "t": "p",
+     "html": "OLED"
+    },
+    {
+     "t": "p",
+     "html": "Toggle switch"
+    },
+    {
+     "t": "p",
+     "html": "Push Button"
+    },
     {
      "t": "h",
      "text": "1. Microcontroller:"
@@ -576,6 +636,10 @@
     },
     {
      "t": "p",
+     "html": "6) Setup Function ."
+    },
+    {
+     "t": "p",
      "html": "7) Loop Function (Processing Inputs):"
     },
     {
@@ -637,6 +701,10 @@
     },
     {
      "t": "p",
+     "html": "8) Play sound function"
+    },
+    {
+     "t": "p",
      "html": "Purpose:"
     },
     {
@@ -665,6 +733,10 @@
      "t": "li",
      "html": "The volume chosen \"30\" is also stated in the code.",
      "lvl": 1
+    },
+    {
+     "t": "p",
+     "html": "9) Display Image Function"
     },
     {
      "t": "p",
@@ -752,6 +824,18 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "video",
+     "drive": "1mB5yaZnVkFENpAVMNgaz-LaQH-oC0y0M"
+    },
+    {
+     "t": "video",
+     "drive": "17Bjc3IIfRFVS3GWxidy5hxQeKSvato1U"
+    },
+    {
+     "t": "video",
+     "drive": "1Fq2Vt43LvuvylQUpbx_rsJYFuvXb92o_"
+    },
+    {
      "t": "p",
      "html": "1️) OLED Responsiveness to Button Presses:"
     },
@@ -810,6 +894,10 @@
     {
      "t": "p",
      "html": "4) Full System Integration (OLED, MP3, Toggle, and Ultrasonic Sensor) and enclosure"
+    },
+    {
+     "t": "video",
+     "drive": "1knHKro115ov3i3G3Dyd7QK_97-FdTH_D"
     }
    ]
   },
@@ -870,6 +958,10 @@
     {
      "t": "p",
      "html": "It was very challenging to enable the OLED to display a picture instead of just text. Until I researched and found that there is an image to BitMAP converter where you can add the images and then reference them throughout the code. However, it makes the code too big."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.instructables.com/How-to-Display-Images-on-OLED-Using-Arduino/\" rel=\"nofollow ugc noopener\" target=\"_blank\">How to Display Images on OLED Using Arduino</a>"
     }
    ]
   },

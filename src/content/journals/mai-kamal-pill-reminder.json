@@ -66,8 +66,33 @@
    "h": 258
   }
  },
- "videos": [],
- "words": 1699,
+ "videos": [
+  {
+   "drive": "1bedZluWP6edlIINt0hCKz2R0m-dNrTI_"
+  },
+  {
+   "drive": "1PpmhZNwNv7zIxwLd17pzz81_HF9nT1qF"
+  },
+  {
+   "drive": "1bAU2RuTIAbIaoHVNPas4SubRyTVqLtae"
+  },
+  {
+   "drive": "1akcyA-kK-EjK4uG2JNR5vYGVJxNkd7n_"
+  },
+  {
+   "drive": "1OikoqLmrkmWzTTgec07VCe6OUUaJHKkW"
+  },
+  {
+   "drive": "1kIqNDotZujVLOOb8YpeQ-X6cIxtJm-un"
+  },
+  {
+   "drive": "1_RhVHnVajGikSJxnN7JJg2KVecP-iMr0"
+  }
+ ],
+ "demo": {
+  "drive": "1bAU2RuTIAbIaoHVNPas4SubRyTVqLtae"
+ },
+ "words": 1714,
  "thin": false,
  "excerpt": "the project is a pill reminder for patient who had a lot of medicine and forget to take it on the time.",
  "parts": [
@@ -257,11 +282,15 @@
     },
     {
      "t": "p",
-     "html": "adding T-slot for screws"
+     "html": "modify slots"
     },
     {
      "t": "p",
-     "html": "sketch components holder and accessories"
+     "html": "adding T-slot for screws"
+    },
+    {
+     "t": "h",
+     "text": "sketch components holder and accessories"
     },
     {
      "t": "p",
@@ -299,6 +328,50 @@
     {
      "t": "h",
      "text": "LCD (Character LCD 4×20) Blue"
+    },
+    {
+     "t": "p",
+     "html": "piezo 5v"
+    },
+    {
+     "t": "p",
+     "html": "LEDs"
+    },
+    {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Breadboards"
+    },
+    {
+     "t": "p",
+     "html": "touch button"
+    },
+    {
+     "t": "p",
+     "html": "I2C"
+    },
+    {
+     "t": "p",
+     "html": "keypad"
+    },
+    {
+     "t": "p",
+     "html": "RTC module"
+    },
+    {
+     "t": "p",
+     "html": "5V adaptor"
+    },
+    {
+     "t": "p",
+     "html": "wires"
+    },
+    {
+     "t": "p",
+     "html": "electric Tape"
     },
     {
      "t": "p",
@@ -443,6 +516,14 @@
      "html": "5V adaptor"
     },
     {
+     "t": "video",
+     "drive": "1bedZluWP6edlIINt0hCKz2R0m-dNrTI_"
+    },
+    {
+     "t": "video",
+     "drive": "1PpmhZNwNv7zIxwLd17pzz81_HF9nT1qF"
+    },
+    {
      "t": "p",
      "html": "Testing"
     }
@@ -466,6 +547,10 @@
     {
      "t": "p",
      "html": "most part of the system go through the un-equality of the alarm and real time and the rest of code shows alarm behavior."
+    },
+    {
+     "t": "p",
+     "html": "__libraries____________________________________"
     },
     {
      "t": "p",
@@ -712,6 +797,10 @@
      "html": "before we continue we have to discuss EEPROM first"
     },
     {
+     "t": "h",
+     "text": "2- set_in_EEPROM()"
+    },
+    {
      "t": "p",
      "html": "Simply, EEPROM is a non-volatile memory has 1024 place to save the data."
     },
@@ -941,16 +1030,32 @@
      "html": "LCD &amp; Keypad &amp; EEPROM and RTC"
     },
     {
+     "t": "video",
+     "drive": "1bAU2RuTIAbIaoHVNPas4SubRyTVqLtae"
+    },
+    {
      "t": "p",
      "html": "Piezo with LEDs"
+    },
+    {
+     "t": "video",
+     "drive": "1akcyA-kK-EjK4uG2JNR5vYGVJxNkd7n_"
     },
     {
      "t": "p",
      "html": "LCD &amp; Keypad &amp; EEPROM with Piezo &amp; LEDs"
     },
     {
+     "t": "video",
+     "drive": "1OikoqLmrkmWzTTgec07VCe6OUUaJHKkW"
+    },
+    {
      "t": "p",
      "html": "test LCD with keypad"
+    },
+    {
+     "t": "video",
+     "drive": "1kIqNDotZujVLOOb8YpeQ-X6cIxtJm-un"
     }
    ]
   },
@@ -967,7 +1072,7 @@
     },
     {
      "t": "p",
-     "html": "this is my first brother's notebook \"Spam Filtering\" on <a href=\"https://www.kaggle.com/superahmed91\" rel=\"nofollow ugc noopener\" target=\"_blank\">kaggle</a>"
+     "html": "this is my first brother's notebook \"Spam Filtering\" on kaggle"
     }
    ]
   },
@@ -977,6 +1082,10 @@
     {
      "t": "p",
      "html": "1-i had a problem in RTC how it works unfortunately my first RTC module was broken that take me 2 days ti know that was After trying many options and codes the problem was that there is no increment in time so I hade to replace it again from the store and that time it works\nI check it with <a href=\"https://drive.google.com/file/d/1W4YaX_wIL58b9IxNJ6fJYKPrmk4U4FIr/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">that code</a>"
+    },
+    {
+     "t": "video",
+     "drive": "1_RhVHnVajGikSJxnN7JJg2KVecP-iMr0"
     },
     {
      "t": "p",

@@ -58,8 +58,21 @@
    "h": 499
   }
  },
- "videos": [],
- "words": 2919,
+ "videos": [
+  {
+   "drive": "1O8xJwdTxGmc0W0z46fRPXM-IIYNp4A3o"
+  },
+  {
+   "drive": "1pPzqhYeli1O5xUCLR_Gl7ihqEMBCzn-t"
+  },
+  {
+   "drive": "1U-QNT6CUMyAqbBZem-ODsgre_FqGGLGj"
+  }
+ ],
+ "demo": {
+  "drive": "1U-QNT6CUMyAqbBZem-ODsgre_FqGGLGj"
+ },
+ "words": 2971,
  "thin": false,
  "excerpt": "I imagined what it would be like to have a small robot by my side something that could move around safely, avoid obstacles, and even help carry things when I needed an extra hand. I care about this…",
  "parts": [
@@ -94,6 +107,10 @@
     {
      "t": "p",
      "html": "Made a component to each side"
+    },
+    {
+     "t": "h",
+     "text": "The Project's Side"
     },
     {
      "t": "p",
@@ -196,6 +213,10 @@
      "html": "Then assembled with the ohter parts using joint"
     },
     {
+     "t": "video",
+     "drive": "1O8xJwdTxGmc0W0z46fRPXM-IIYNp4A3o"
+    },
+    {
      "t": "h",
      "text": "Used Software"
     },
@@ -269,11 +290,13 @@
     },
     {
      "t": "h",
-     "text": "HC-SR04 Casing + Angle Adjustable Cradle"
+     "text": "HC-SR04 Casing + Angle Adjustable Cradle",
+     "html": "<a href=\"https://www.thingiverse.com/thing:1799012\" rel=\"nofollow ugc noopener\" target=\"_blank\">HC-SR04 Casing + Angle Adjustable Cradle</a>"
     },
     {
      "t": "h",
-     "text": "Servo Mount for Ultrasonic (Sonar) Sensor"
+     "text": "Servo Mount for Ultrasonic (Sonar) Sensor",
+     "html": "<a href=\"https://www.thingiverse.com/thing:45831\" rel=\"nofollow ugc noopener\" target=\"_blank\">Servo Mount for Ultrasonic (Sonar) Sensor</a>"
     },
     {
      "t": "p",
@@ -396,11 +419,71 @@
     },
     {
      "t": "p",
+     "html": "Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "LED"
+    },
+    {
+     "t": "p",
+     "html": "Resistor 220ohm"
+    },
+    {
+     "t": "p",
      "html": "Servo motor :"
     },
     {
      "t": "p",
+     "html": "Ultrasonic Sensor (HC-SR04)"
+    },
+    {
+     "t": "p",
      "html": "Motor driver L298N"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Cable for Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "DC power jack"
+    },
+    {
+     "t": "p",
+     "html": "Bluetooth HC-05"
+    },
+    {
+     "t": "p",
+     "html": "dc Yellow gear motor"
+    },
+    {
+     "t": "p",
+     "html": "Wheel 70mm"
+    },
+    {
+     "t": "p",
+     "html": "Adaptor 9V"
+    },
+    {
+     "t": "p",
+     "html": "Motor driver L298N"
+    },
+    {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
     },
     {
      "t": "h",
@@ -430,6 +513,10 @@
     {
      "t": "p",
      "html": "I googled how to join obstacle avoidance using ultrasonic sensor + servo with Bluetooth control and found some <a href=\"https://srituhobby.com/how-to-make-a-multi-function-arduino-robot/\" rel=\"nofollow ugc noopener\" target=\"_blank\">website</a> that gave me a sample code. Once I understood it, I extracted the parts I needed, modified them, and rewrote the code in my own way."
+    },
+    {
+     "t": "p",
+     "html": "Firstly, library is included."
     },
     {
      "t": "p",
@@ -571,6 +658,10 @@
     {
      "t": "p",
      "html": "Mode autonomous"
+    },
+    {
+     "t": "video",
+     "drive": "1U-QNT6CUMyAqbBZem-ODsgre_FqGGLGj"
     },
     {
      "t": "p",

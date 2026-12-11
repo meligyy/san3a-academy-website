@@ -50,12 +50,12 @@
  ],
  "cover": {
   "src": "/journals/amal-gaballah-shape-matcher/cover.jpg",
-  "w": 276,
-  "h": 172,
+  "w": 940,
+  "h": 528,
   "thumb": {
    "src": "/journals/amal-gaballah-shape-matcher/thumb.webp",
-   "w": 276,
-   "h": 172
+   "w": 480,
+   "h": 270
   }
  },
  "videos": [
@@ -66,7 +66,10 @@
    "yt": "I2RwVyWc4eA"
   }
  ],
- "words": 1911,
+ "demo": {
+  "yt": "I2RwVyWc4eA"
+ },
+ "words": 1920,
  "thin": false,
  "excerpt": "In early childhood, it's important to learn child basic geometric shapes and do many activities to enforce this knowledge. Matching activity is a major activity used for this purpose. My project will…",
  "parts": [
@@ -135,6 +138,10 @@
      "html": "Material: I used sheet of 3mm plywood sheet in cutting."
     },
     {
+     "t": "p",
+     "html": "LaserCad V7.90.5"
+    },
+    {
      "t": "img",
      "src": "/journals/amal-gaballah-shape-matcher/01.webp",
      "w": 276,
@@ -143,6 +150,10 @@
     {
      "t": "p",
      "html": "El-Malky Laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "3mm Plywood sheets"
     },
     {
      "t": "video",
@@ -224,12 +235,20 @@
      "html": "I connected pushbuttons, lcd screen and lamps on parallel as demonstrated in Tinkercad design."
     },
     {
+     "t": "h",
+     "text": "Complete circuit"
+    },
+    {
      "t": "p",
      "html": "Actually, I used the components of my project several times during the diploma, and I am familiar with them. The LCD screen can be empowered by 5 volt. I added 220-ohm resistors to each led lamp to avoid burning with this voltage."
     },
     {
      "t": "p",
      "html": "During the design of the project, I used the cable of Arduino as a power source (5 volt. After finishing the project, I used the 5v adaptor."
+    },
+    {
+     "t": "p",
+     "html": "5v adaptor"
     }
    ]
   },
@@ -761,5 +780,6 @@
     }
    ]
   }
- ]
+ ],
+ "og": "/journals/amal-gaballah-shape-matcher/og.jpg"
 }

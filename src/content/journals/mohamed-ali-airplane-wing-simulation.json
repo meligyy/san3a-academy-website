@@ -91,7 +91,10 @@
    "yt": "sV8HCwSh0i0"
   }
  ],
- "words": 669,
+ "demo": {
+  "yt": "HbJ7dMsUZfk"
+ },
+ "words": 680,
  "thin": false,
  "excerpt": "I will create a simulation of an airplane wing, how it works, how the air controls it, and how the wing moves up and down.",
  "parts": [
@@ -109,14 +112,31 @@
     {
      "t": "p",
      "html": "link : <a href=\"https://www.youtube.com/watch?v=ufeky6EIXQ4\" rel=\"nofollow ugc noopener\" target=\"_blank\">How Does A Plane Wing Work?</a>"
-    },
-    {
-     "t": "h",
-     "text": "Project Construction \"CAD\""
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Upper part"
+    },
+    {
+     "t": "p",
+     "html": "Top inside details"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "h",
+     "text": "Base inside details"
     },
     {
      "t": "p",
@@ -127,17 +147,38 @@
      "html": "to fix the components at the bottom without showing the screws."
     },
     {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/01.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
+     "t": "p",
+     "html": "Aluminum bar fixing piece"
+    },
+    {
+     "t": "p",
+     "html": "Limit switch mounting piece"
+    },
+    {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/02.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
      "t": "p",
      "html": "A hole was made to pass the excess lead screw."
     },
     {
      "t": "p",
      "html": "Holes are made in the base and top to attach the wing."
-    },
-    {
-     "t": "h",
-     "text": "Project Construction\"Fabrication\""
-    },
+    }
+   ]
+  },
+  {
+   "key": "construction",
+   "blocks": [
     {
      "t": "p",
      "html": "( 3D printing )"
@@ -147,12 +188,18 @@
      "html": "[1] I used Cura to determine the appropriate parameters for printing."
     },
     {
+     "t": "img",
+     "src": "/journals/mohamed-ali-airplane-wing-simulation/03.webp",
+     "w": 800,
+     "h": 1071
+    },
+    {
      "t": "p",
      "html": "Braket 1 for Ultra Sonic"
     },
     {
-     "t": "p",
-     "html": "Braket 2 for limit switch"
+     "t": "h",
+     "text": "Braket 2 for limit switch"
     },
     {
      "t": "p",
@@ -208,6 +255,10 @@
     },
     {
      "t": "p",
+     "html": "How I used it?"
+    },
+    {
+     "t": "p",
      "html": "1) Make sure that the file you're printing is yours. 2) Put your plywood sheet."
     },
     {
@@ -248,8 +299,8 @@
      "html": "signal pin --&gt; Arduino pin 2"
     },
     {
-     "t": "p",
-     "html": "Stepper motor"
+     "t": "h",
+     "text": "Stepper motor"
     },
     {
      "t": "li",
@@ -322,20 +373,8 @@
      "html": "i connected the turbo fans and test it."
     },
     {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/01.webp",
-     "w": 800,
-     "h": 1071
-    },
-    {
      "t": "p",
      "html": "Then I connected the all electrical circuit."
-    },
-    {
-     "t": "img",
-     "src": "/journals/mohamed-ali-airplane-wing-simulation/02.webp",
-     "w": 800,
-     "h": 1071
     },
     {
      "t": "p",

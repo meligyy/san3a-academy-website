@@ -58,8 +58,18 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 1333,
+ "videos": [
+  {
+   "drive": "14z-KR1d15VtFidRvZE_4EiDe0h88E4bC"
+  },
+  {
+   "drive": "1oerl4wr4q3K--U_CrAmwszWpBUgR0xPA"
+  }
+ ],
+ "demo": {
+  "drive": "14z-KR1d15VtFidRvZE_4EiDe0h88E4bC"
+ },
+ "words": 1360,
  "thin": false,
  "excerpt": "is used to limit the total time of every chess game, so that there is no need to end up spending days finishing chess games. With a chess clock, players have a set amount of time for all their moves…",
  "parts": [
@@ -228,8 +238,8 @@
      "html": "now clock main parts is ready"
     },
     {
-     "t": "p",
-     "html": "Board"
+     "t": "h",
+     "text": "Board"
     },
     {
      "t": "li",
@@ -260,6 +270,10 @@
      "html": "make one 3 mm hole in the center of board to easy fix sensor."
     },
     {
+     "t": "h",
+     "text": "chess pieces"
+    },
+    {
      "t": "p",
      "html": "i got chess pieces from this site ⬇️\nthey have simple and awesome shapes, I've chosen the one with 30 mm squares."
     },
@@ -286,6 +300,10 @@
      "html": "for laser cutting i've used Laserwork program to adjust cutting setting, i've exported every component as dxf files from Fusion with dxf extension."
     },
     {
+     "t": "h",
+     "text": "cutting setting"
+    },
+    {
      "t": "p",
      "html": "some edit with Laserwork, here write text speed cut on part and scan for png file"
     },
@@ -310,8 +328,8 @@
      "html": "<a href=\"https://www.pngwing.com/en/free-png-pbiiv\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess knight</a>"
     },
     {
-     "t": "p",
-     "html": "chess board scan and cut"
+     "t": "h",
+     "text": "chess board scan and cut"
     },
     {
      "t": "p",
@@ -334,6 +352,30 @@
     },
     {
      "t": "p",
+     "html": "LCD i2c"
+    },
+    {
+     "t": "p",
+     "html": "bread board"
+    },
+    {
+     "t": "p",
+     "html": "5 small push buttons"
+    },
+    {
+     "t": "p",
+     "html": "vibration sensor module (801s)"
+    },
+    {
+     "t": "p",
+     "html": "two big push buttons"
+    },
+    {
+     "t": "h",
+     "text": "Arduino UNO"
+    },
+    {
+     "t": "p",
      "html": "this project circuit is required to have LCD screen and at least 7 push buttons,"
     },
     {
@@ -343,6 +385,10 @@
     {
      "t": "p",
      "html": "here is Tinkercad's link for project ⬇️"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.tinkercad.com/things/99Eueuy9CUH-fabulous-bruticus/editel?returnTo=%2Fdashboard&amp;sharecode=o5eTsh995gsBj7Svj54BHyopcYeCIFV2Mv33gRSgI88\" rel=\"nofollow ugc noopener\" target=\"_blank\">Login - Tinkercad</a>"
     },
     {
      "t": "p",
@@ -402,6 +448,10 @@
      "html": "put this if condition first"
     },
     {
+     "t": "h",
+     "text": "how LCD buttons work"
+    },
+    {
      "t": "p",
      "html": "so to solve this problem i've separeted every push button with only one pin"
     },
@@ -448,7 +498,19 @@
     },
     {
      "t": "p",
+     "html": "test sensor reading"
+    },
+    {
+     "t": "video",
+     "drive": "14z-KR1d15VtFidRvZE_4EiDe0h88E4bC"
+    },
+    {
+     "t": "p",
      "html": "test minimum feature for clock part and assemble them together, \"which have to count descending for one player and stop another player counter\"."
+    },
+    {
+     "t": "video",
+     "drive": "1oerl4wr4q3K--U_CrAmwszWpBUgR0xPA"
     },
     {
      "t": "p",
@@ -555,6 +617,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/15grXxAwtCdXQVXdW6rdJwRavlOW3pKJW/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">chess pieces gcode</a>"
+    },
+    {
+     "t": "p",
+     "html": "interesting for more pictures, videos and see how it works visit showcase ⬇️"
     },
     {
      "t": "p",

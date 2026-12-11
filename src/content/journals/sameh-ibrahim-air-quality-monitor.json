@@ -69,9 +69,21 @@
  "videos": [
   {
    "yt": "d0__kRE6MnU"
+  },
+  {
+   "drive": "1WC1ZzhcHxE6YbI-3AYdwfA00CdA9d_ak"
+  },
+  {
+   "drive": "1vOORn9fGi2cBcQYML48Rt9o7wVo4IHmV"
+  },
+  {
+   "drive": "1gc0uoFPDUnmQ6yZD1RIzrcoA3Dn4_Xzl"
   }
  ],
- "words": 435,
+ "demo": {
+  "drive": "1gc0uoFPDUnmQ6yZD1RIzrcoA3Dn4_Xzl"
+ },
+ "words": 465,
  "thin": false,
  "excerpt": "The Idea Behind My Project is an Air Quality Monitor with an Alert System, This device would continuously measure key air quality parameters and provide real-time feedback to the user. When air…",
  "parts": [
@@ -125,6 +137,30 @@
     },
     {
      "t": "p",
+     "html": "Top"
+    },
+    {
+     "t": "p",
+     "html": "canairi"
+    },
+    {
+     "t": "p",
+     "html": "wing"
+    },
+    {
+     "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Side"
+    },
+    {
+     "t": "h",
+     "text": "final assembly"
+    },
+    {
+     "t": "p",
      "html": "Laser Cutter Machine to cut the Plywood sheet"
     },
     {
@@ -140,6 +176,14 @@
      "src": "/journals/sameh-ibrahim-air-quality-monitor/01.webp",
      "w": 800,
      "h": 632
+    },
+    {
+     "t": "video",
+     "drive": "1WC1ZzhcHxE6YbI-3AYdwfA00CdA9d_ak"
+    },
+    {
+     "t": "video",
+     "drive": "1vOORn9fGi2cBcQYML48Rt9o7wVo4IHmV"
     },
     {
      "t": "p",
@@ -166,7 +210,59 @@
    "blocks": [
     {
      "t": "p",
+     "html": "BUZZER FOR SOUND ALARET"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "5V adaptor"
+    },
+    {
+     "t": "p",
+     "html": "DHT11 SENSORE"
+    },
+    {
+     "t": "p",
+     "html": "MQ135 SENSOR"
+    },
+    {
+     "t": "p",
+     "html": "arduino cable"
+    },
+    {
+     "t": "p",
+     "html": "mini breadbord"
+    },
+    {
+     "t": "p",
+     "html": "switch for reset"
+    },
+    {
+     "t": "p",
+     "html": "servo motor"
+    },
+    {
+     "t": "p",
+     "html": "lcd"
+    },
+    {
+     "t": "h",
+     "text": "socket for adaptor"
+    },
+    {
+     "t": "p",
      "html": "I used fritzing to explain the circuit"
+    },
+    {
+     "t": "h",
+     "text": "circuit by Fritizing"
     },
     {
      "t": "p",
@@ -180,6 +276,10 @@
     {
      "t": "p",
      "html": "The provided code is for an Arduino-based project that uses sensors to monitor environmental conditions such as humidity, temperature, and gas concentration (CO2). It also includes a buzzer, a servo motor, and an LCD to provide feedback and warnings."
+    },
+    {
+     "t": "p",
+     "html": "IDE SOFTWARE"
     }
    ]
   },
@@ -221,6 +321,10 @@
      "src": "/journals/sameh-ibrahim-air-quality-monitor/04.webp",
      "w": 800,
      "h": 722
+    },
+    {
+     "t": "video",
+     "drive": "1gc0uoFPDUnmQ6yZD1RIzrcoA3Dn4_Xzl"
     }
    ]
   },

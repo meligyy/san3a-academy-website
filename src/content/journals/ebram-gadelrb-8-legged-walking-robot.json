@@ -61,9 +61,27 @@
  "videos": [
   {
    "yt": "XDn6Cj4p-Z8"
+  },
+  {
+   "drive": "11XeP9O-Aciev9dAMgij2P_BYUM_zTk7Y"
+  },
+  {
+   "drive": "1c6DCTfP0zHg_SvnXM9AxiQjGvvYo1WBO"
+  },
+  {
+   "drive": "1iPFB253XnN98I8oo9beDbxF6ny2hHMKn"
+  },
+  {
+   "drive": "1ZiD-cUC-4opKoOc-VFQRBAH7cWg-08eB"
+  },
+  {
+   "drive": "1SDRNn4sV6bM9G-XGL13DRH_GUzVIIQHw"
   }
  ],
- "words": 2714,
+ "demo": {
+  "drive": "1SDRNn4sV6bM9G-XGL13DRH_GUzVIIQHw"
+ },
+ "words": 2745,
  "thin": false,
  "excerpt": "My project is an eight-legged walking robot inspired by the Theo Jansen mechanism, controlled through a mobile phone. Unlike traditional wheeled robots that struggle on rough terrain, this design…",
  "parts": [
@@ -105,6 +123,10 @@
     },
     {
      "t": "p",
+     "html": "Website"
+    },
+    {
+     "t": "p",
      "html": "Website Used: Fusion 360"
     },
     {
@@ -113,7 +135,15 @@
     },
     {
      "t": "p",
+     "html": "Source of Inspiration"
+    },
+    {
+     "t": "p",
      "html": "<a href=\"https://youtu.be/YRPqI5m-tEY\" rel=\"nofollow ugc noopener\" target=\"_blank\">YouTube Video</a>"
+    },
+    {
+     "t": "p",
+     "html": "System Parts"
     },
     {
      "t": "p",
@@ -224,8 +254,8 @@
      "text": "Fabrication Method: Laser Cutting"
     },
     {
-     "t": "h",
-     "text": "Amount: 4x2 Main Gears and 4 System Holders"
+     "t": "p",
+     "html": "Amount: 4x2 Main Gears and 4 System Holders"
     },
     {
      "t": "h",
@@ -300,8 +330,8 @@
      "html": "<a href=\"https://drive.google.com/file/d/14ozoGOcmz3w-hk7c8ygfSn9FPjeYSKKh/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Side Wall (.F3D)</a>"
     },
     {
-     "t": "h",
-     "text": "Front Wall (Back Wall + A few add-ons)"
+     "t": "p",
+     "html": "Front Wall (Back Wall + A few add-ons)"
     },
     {
      "t": "p",
@@ -424,12 +454,28 @@
      "html": "M3 Bolts and Nuts with different lengths\n(x4 Bolts + x8 Nuts)"
     },
     {
+     "t": "h",
+     "text": "6mm Metal Rod (x1)"
+    },
+    {
      "t": "p",
      "html": "606ZZ 6 x 17 x 6 mm Deep Groove Ball Bearing (x4)"
     },
     {
      "t": "p",
      "html": "Final Assembly"
+    },
+    {
+     "t": "video",
+     "drive": "11XeP9O-Aciev9dAMgij2P_BYUM_zTk7Y"
+    },
+    {
+     "t": "video",
+     "drive": "1c6DCTfP0zHg_SvnXM9AxiQjGvvYo1WBO"
+    },
+    {
+     "t": "p",
+     "html": "Machines Used"
     },
     {
      "t": "h",
@@ -450,6 +496,10 @@
     {
      "t": "p",
      "html": "I sliced the model using Ultimaker Cura, then uploaded the G-code to a Prusa i3 Mk3/Mk3s for printing, using PLA filament as the material."
+    },
+    {
+     "t": "p",
+     "html": "Prusa i3 Mk3/Mk3s"
     },
     {
      "t": "h",
@@ -510,6 +560,14 @@
     {
      "t": "p",
      "html": "Once everything was set up, we started the cutting process, and the machine followed the design precisely. After the piece was cut, I used brown spray paint to give it a more polished and finished look."
+    },
+    {
+     "t": "video",
+     "drive": "1iPFB253XnN98I8oo9beDbxF6ny2hHMKn"
+    },
+    {
+     "t": "video",
+     "drive": "1ZiD-cUC-4opKoOc-VFQRBAH7cWg-08eB"
     },
     {
      "t": "p",
@@ -701,6 +759,10 @@
      "html": "Integration: Arduino turns LEDs on/off or blinks them depending on conditions."
     },
     {
+     "t": "p",
+     "html": "Software Used"
+    },
+    {
      "t": "h",
      "text": "Fritzing"
     },
@@ -711,6 +773,10 @@
     {
      "t": "li",
      "html": "Description: Fritzing is an open-source software that allows you to create circuit diagrams, breadboard views, and PCB layouts in a visual and beginner-friendly way. In this project, Fritzing was used to represent the wiring of Arduino with sensors, motors, and other components for clear documentation and prototyping."
+    },
+    {
+     "t": "p",
+     "html": "Circuit"
     },
     {
      "t": "h",
@@ -1099,6 +1165,14 @@
     {
      "t": "p",
      "html": "Step 5: Fully assembled the Robot after testing all the electronic components"
+    },
+    {
+     "t": "h",
+     "text": "Demo"
+    },
+    {
+     "t": "video",
+     "drive": "1SDRNn4sV6bM9G-XGL13DRH_GUzVIIQHw"
     }
    ]
   },

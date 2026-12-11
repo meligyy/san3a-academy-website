@@ -81,13 +81,20 @@
    "yt": "v13fbTNwPuQ"
   }
  ],
- "words": 1372,
+ "demo": {
+  "yt": "cyQWsaIMTfE"
+ },
+ "words": 1394,
  "thin": false,
  "excerpt": "It's a robot car have a lot of options it can help the home agriculture or in the large scale. This project mainly made to encourage the planting and make it more interactive.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Agricultural robot"
+    },
     {
      "t": "p",
      "html": "<a href=\"https://www.idtechex.com/it/research-article/idtechex-outlines-the-future-of-the-agricultural-robotics-industry/25744\" rel=\"nofollow ugc noopener\" target=\"_blank\">source</a>"
@@ -112,6 +119,10 @@
     {
      "t": "li",
      "html": "Software: Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "Fusion360"
     },
     {
      "t": "h",
@@ -203,6 +214,14 @@
     },
     {
      "t": "p",
+     "html": "laserworks"
+    },
+    {
+     "t": "h",
+     "text": "from file >> Import file"
+    },
+    {
+     "t": "p",
      "html": "choose the needed Dxf file to import"
     },
     {
@@ -226,6 +245,18 @@
     {
      "t": "p",
      "html": "Laser cut bottom"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut Top"
+    },
+    {
+     "t": "p",
+     "html": "Laser servo housing"
+    },
+    {
+     "t": "p",
+     "html": "Laser cut Link"
     }
    ]
   },
@@ -393,6 +424,10 @@
      "html": "servo motor\nٍSIG to pin 5 Arduino pin\nVCC to 5 volt out from the voltage regulator\nGND to the common ground in the breadboard"
     },
     {
+     "t": "h",
+     "text": "TinkerCAD simulation"
+    },
+    {
      "t": "p",
      "html": "All Components placed in its place"
     },
@@ -461,6 +496,14 @@
     },
     {
      "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "h",
+     "text": "Void setup"
+    },
+    {
+     "t": "p",
      "html": "It has the dentification of the pin modes between input and output."
     },
     {
@@ -470,6 +513,10 @@
     {
      "t": "p",
      "html": "I used the enable pin mode(pin 6-11) because the 2 DC motors that I have were not have the same speed. so i used a 2 different values of PWM form the 2 motors to be synchronous."
+    },
+    {
+     "t": "p",
+     "html": "Text Code"
     },
     {
      "t": "p",
@@ -493,6 +540,10 @@
     },
     {
      "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
      "html": "Void LOOP"
     },
     {
@@ -505,6 +556,10 @@
     },
     {
      "t": "p",
+     "html": "Text Code"
+    },
+    {
+     "t": "p",
      "html": "Void LOOP"
     },
     {
@@ -514,6 +569,10 @@
     {
      "t": "p",
      "html": "6-- sixth option : if you press 6 in the GUI &gt;&gt; the action will be &gt;&gt; The car and the pump will stop"
+    },
+    {
+     "t": "p",
+     "html": "GUI"
     },
     {
      "t": "p",

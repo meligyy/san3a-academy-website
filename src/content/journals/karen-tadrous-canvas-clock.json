@@ -61,15 +61,40 @@
  "videos": [
   {
    "yt": "KoSKXEI5jus"
+  },
+  {
+   "drive": "1fMT8TYB0Hidr3ASRynNGNElbcXsx8qpq"
+  },
+  {
+   "drive": "1-KPOjlXp32cNQdCotbABY5Wf71OGi1bs"
+  },
+  {
+   "drive": "1-qIy3oefx_Y1gXmzAZu5gn-4LtIanLY3"
+  },
+  {
+   "drive": "1EiJXddN80wBQ4g4UBv7IcH49ooT3Vdww"
+  },
+  {
+   "drive": "1LMO3O_MtBmDFTg2as0vyA1mwCd1JhN9W"
+  },
+  {
+   "drive": "1iTKfNIxKttjBuf9yb-4lXvRwLrs23woI"
   }
  ],
- "words": 1989,
+ "demo": {
+  "drive": "1-KPOjlXp32cNQdCotbABY5Wf71OGi1bs"
+ },
+ "words": 2013,
  "thin": false,
  "excerpt": "Canvas Clock is an object I designed to sit on a desk. Right now, it has two modes: an ambient light mode that gives off a soft colourful glow, and a clock mode that shows the time on an RGB NeoPixel…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Magna Doodle"
+    },
     {
      "t": "p",
      "html": "Ping Pong LED Clock <a href=\"https://www.instructables.com/Ping-Pong-Ball-LED-Clock/\" rel=\"nofollow ugc noopener\" target=\"_blank\">(Instructables)</a>"
@@ -93,6 +118,10 @@
     {
      "t": "p",
      "html": "I was inspired by simple, analog drawing toys like the Etch A Sketch and Magna Doodle. I used to spend hours with a Magna Doodle as a kid, so I asked myself: how could I bring that feeling back into something I’d actually use today? This project is my way of reimagining those toys, keeping the tactile, hands-on part I loved, while turning it into something new that still gives that same wow factor."
+    },
+    {
+     "t": "p",
+     "html": "Etch-a-Sketch"
     }
    ]
   },
@@ -176,8 +205,8 @@
      "html": "15) Final design (without components)"
     },
     {
-     "t": "p",
-     "html": "16) Final design (with components)"
+     "t": "h",
+     "text": "16) Final design (with components)"
     },
     {
      "t": "p",
@@ -241,6 +270,14 @@
      "html": "Clicked \"download\" to send file to laser cutter"
     },
     {
+     "t": "p",
+     "html": "Placing and fixing sheet"
+    },
+    {
+     "t": "p",
+     "html": "Adjusting focus"
+    },
+    {
      "t": "h",
      "text": "Laser Cutting:"
     },
@@ -277,6 +314,10 @@
      "html": "Removed parts after cut, confirmed proper size and clean cut"
     },
     {
+     "t": "video",
+     "drive": "1fMT8TYB0Hidr3ASRynNGNElbcXsx8qpq"
+    },
+    {
      "t": "p",
      "html": "Setting the parameters for the cut"
     },
@@ -295,6 +336,54 @@
   {
    "key": "electronics",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Mini breadboard"
+    },
+    {
+     "t": "p",
+     "html": "5v adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Female DC power adaptor"
+    },
+    {
+     "t": "p",
+     "html": "Crocodile wires"
+    },
+    {
+     "t": "p",
+     "html": "Push button"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF switch"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "SMPS 5Vdc (5A)"
+    },
+    {
+     "t": "p",
+     "html": "8x8 neopixel matrix (WS2812)"
+    },
+    {
+     "t": "p",
+     "html": "RTC module"
+    },
+    {
+     "t": "h",
+     "text": "For the circuit design"
+    },
     {
      "t": "li",
      "html": "Input Components:"
@@ -511,6 +600,10 @@
      "html": "1) I began by testing parts of my project individually using libraries or code found on the internet:"
     },
     {
+     "t": "video",
+     "drive": "1-KPOjlXp32cNQdCotbABY5Wf71OGi1bs"
+    },
+    {
      "t": "p",
      "html": "Testing the rainbow effect using code I found on the internet"
     },
@@ -523,8 +616,16 @@
      "html": "2) After checking that both modes work properly, I integrated them using a button to change between modes and an ON/OFF switch:"
     },
     {
+     "t": "video",
+     "drive": "1-qIy3oefx_Y1gXmzAZu5gn-4LtIanLY3"
+    },
+    {
      "t": "p",
      "html": "Adding a button to change between both modes"
+    },
+    {
+     "t": "video",
+     "drive": "1EiJXddN80wBQ4g4UBv7IcH49ooT3Vdww"
     },
     {
      "t": "p",
@@ -567,6 +668,10 @@
      "html": "Secured the top and bottom t-slots using screws &amp; nuts on each side"
     },
     {
+     "t": "video",
+     "drive": "1LMO3O_MtBmDFTg2as0vyA1mwCd1JhN9W"
+    },
+    {
      "t": "p",
      "html": "Final functioning smart device with minimum and complete features."
     },
@@ -598,6 +703,10 @@
     {
      "t": "p",
      "html": "By luck, he had a spare neopixel matrix which had only DIN connections and not DOUT, so we replaced one of the matrices and the code worked properly!"
+    },
+    {
+     "t": "video",
+     "drive": "1iTKfNIxKttjBuf9yb-4lXvRwLrs23woI"
     },
     {
      "t": "p",
@@ -646,8 +755,8 @@
      "html": "Remembering my previous failed laser-cutting attempt where some x-slots were missing, I decided to cut off the front slots with a cutter and this time, it fit perfectly."
     },
     {
-     "t": "p",
-     "html": "Cutting off the x-slots"
+     "t": "h",
+     "text": "Cutting off the x-slots"
     },
     {
      "t": "p",
@@ -678,8 +787,8 @@
      "html": "Switch did not fit its designated spot"
     },
     {
-     "t": "p",
-     "html": "Drilling holes for the Arduino"
+     "t": "h",
+     "text": "Drilling holes for the Arduino"
     },
     {
      "t": "p",

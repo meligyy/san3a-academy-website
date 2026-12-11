@@ -62,8 +62,18 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 2290,
+ "videos": [
+  {
+   "drive": "1qZ0Zan9BLv0Lq6jqFcJ26gjLMbAThMY0"
+  },
+  {
+   "drive": "1WrcyG9HuoYXPYT7j5vv7AMow0hGJKjZZ"
+  }
+ ],
+ "demo": {
+  "drive": "1WrcyG9HuoYXPYT7j5vv7AMow0hGJKjZZ"
+ },
+ "words": 2365,
  "thin": false,
  "excerpt": "I’m building an Automated Book/Page Turner, and the whole idea came from thinking about how something as simple as turning a page can actually be a big challenge for some people — like the elderly or…",
  "parts": [
@@ -83,6 +93,14 @@
   {
    "key": "construction",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Software: Fusion360"
+    },
+    {
+     "t": "p",
+     "html": "Software: GrabCad library"
+    },
     {
      "t": "p",
      "html": "Book stand design:"
@@ -169,11 +187,47 @@
     },
     {
      "t": "p",
+     "html": "Side panels"
+    },
+    {
+     "t": "p",
+     "html": "Duplication using Paste"
+    },
+    {
+     "t": "p",
+     "html": "The little front side"
+    },
+    {
+     "t": "p",
      "html": "Assembly of the three parts"
     },
     {
      "t": "p",
-     "html": "Mini stand to hold book"
+     "html": "Back panel"
+    },
+    {
+     "t": "p",
+     "html": "Bottom panel"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of parts made"
+    },
+    {
+     "t": "p",
+     "html": "Book panel"
+    },
+    {
+     "t": "p",
+     "html": "Book panel extension"
+    },
+    {
+     "t": "p",
+     "html": "Assembly of parts made"
+    },
+    {
+     "t": "h",
+     "text": "Mini stand to hold book"
     },
     {
      "t": "p",
@@ -194,6 +248,10 @@
     {
      "t": "p",
      "html": "Top panel of the box"
+    },
+    {
+     "t": "h",
+     "text": "Assembly of parts made"
     },
     {
      "t": "p",
@@ -229,6 +287,14 @@
     },
     {
      "t": "p",
+     "html": "Software: RDWorks"
+    },
+    {
+     "t": "h",
+     "text": "Material: 3mm wood sheets"
+    },
+    {
+     "t": "p",
      "html": "Machine: El Malky ML149 CO2 Laser Cutter"
     },
     {
@@ -248,16 +314,24 @@
      "html": "As my design only needs cutting, I adjusted the parameters for the speed to be 40mm/s and for the power to be 55%."
     },
     {
+     "t": "h",
+     "text": "Book panel"
+    },
+    {
      "t": "p",
      "html": "Back and a side panel and the enclosing box"
     },
     {
-     "t": "p",
-     "html": "Bottom panel in one sheet"
+     "t": "h",
+     "text": "Bottom panel in one sheet"
     },
     {
      "t": "p",
      "html": "Book panel extension, fornt height and a the other side panel [removed the place for on/off switch from this side]"
+    },
+    {
+     "t": "h",
+     "text": "Cutting parameters"
     },
     {
      "t": "p",
@@ -308,6 +382,14 @@
     {
      "t": "p",
      "html": "For 3D Print:"
+    },
+    {
+     "t": "p",
+     "html": "Software: Ultimaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "Material: PLA filament"
     },
     {
      "t": "p",
@@ -386,7 +468,51 @@
    "blocks": [
     {
      "t": "p",
+     "html": "Software: Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Software: Tinkercad"
+    },
+    {
+     "t": "p",
+     "html": "Component: Arduino Uno board"
+    },
+    {
+     "t": "p",
+     "html": "Component: Stepdown converter"
+    },
+    {
+     "t": "p",
+     "html": "Components: Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Components: Micro Servo motor"
+    },
+    {
+     "t": "p",
+     "html": "Components: Breadboard"
+    },
+    {
+     "t": "p",
      "html": "Component: Micro Servo metal gears"
+    },
+    {
+     "t": "p",
+     "html": "Component: Push button"
+    },
+    {
+     "t": "p",
+     "html": "Component: Crocodile wires"
+    },
+    {
+     "t": "p",
+     "html": "Component: Switch"
+    },
+    {
+     "t": "p",
+     "html": "Components: 5V adapter"
     },
     {
      "t": "p",
@@ -437,12 +563,24 @@
      "html": "Circuit simulation on tinkercad to test (without step-down and real power source used)"
     },
     {
+     "t": "video",
+     "drive": "1qZ0Zan9BLv0Lq6jqFcJ26gjLMbAThMY0"
+    },
+    {
      "t": "p",
      "html": "Real circuit implementation"
     },
     {
      "t": "p",
      "html": "Since my project will be on desk, I decided to use power adaptor instead of batteries because it is not moving. In the ciruciut, I am using two servo motors, so to avoid putting load on arduino due to the current which the motors will take under load, I seperated the power given to each. To give arduino power it is done through dc jack or the VIN pin and each one takes minimum 7V, for that reason I chose to power the circuit with 9V giving arduino its power thorugh VIN and power servos with 5V using step-down converter."
+    },
+    {
+     "t": "p",
+     "html": "9V adapter"
+    },
+    {
+     "t": "p",
+     "html": "Stepdown converter"
     }
    ]
   },
@@ -492,6 +630,10 @@
     {
      "t": "p",
      "html": "Using examples as guide to write the button state detection"
+    },
+    {
+     "t": "p",
+     "html": "Code for my circuit"
     }
    ]
   },
@@ -547,6 +689,10 @@
      "html": "Mounting the on/off switch"
     },
     {
+     "t": "p",
+     "html": "Connecting with crocodile wires"
+    },
+    {
      "t": "img",
      "src": "/journals/osama-seddiq-automatic-page-turner/03.webp",
      "w": 780,
@@ -573,6 +719,10 @@
      "html": "The other servo enclosed in the box"
     },
     {
+     "t": "p",
+     "html": "Attached with screws"
+    },
+    {
      "t": "img",
      "src": "/journals/osama-seddiq-automatic-page-turner/04.webp",
      "w": 780,
@@ -583,12 +733,24 @@
      "html": "Connecting the box with book panel extension"
     },
     {
+     "t": "h",
+     "text": "Hardly connected the screws"
+    },
+    {
      "t": "p",
      "html": "Connecting the other panel and the fourth t-slot"
     },
     {
+     "t": "h",
+     "text": "Connected the push button"
+    },
+    {
      "t": "p",
      "html": "Final look of the panel (top view)"
+    },
+    {
+     "t": "video",
+     "drive": "1WrcyG9HuoYXPYT7j5vv7AMow0hGJKjZZ"
     },
     {
      "t": "p",
@@ -617,6 +779,10 @@
      "src": "/journals/osama-seddiq-automatic-page-turner/05.webp",
      "w": 670,
      "h": 1040
+    },
+    {
+     "t": "h",
+     "text": "Motor box"
     },
     {
      "t": "p",

@@ -62,8 +62,30 @@
    "h": 213
   }
  },
- "videos": [],
- "words": 1293,
+ "videos": [
+  {
+   "drive": "13uT6Qvdgr2kMKDMEpI7KHKg4lQmivqDH"
+  },
+  {
+   "drive": "1OmYoMDJVA40Js_5nMi0QU_w0smUYpax9"
+  },
+  {
+   "drive": "11nQvq7ADt_kGs5gCiJqFVtjuACv38Rab"
+  },
+  {
+   "drive": "1BwY1KpyNlWn8nWLewSQgrkO2MDPhnqE-"
+  },
+  {
+   "drive": "1yYwQv9UuH4y-dmsQ7XpIBkd0AwytDLui"
+  },
+  {
+   "drive": "1lDGTZKorbHnH58w5EPg-zT9IMsHNrUae"
+  }
+ ],
+ "demo": {
+  "drive": "11nQvq7ADt_kGs5gCiJqFVtjuACv38Rab"
+ },
+ "words": 1324,
  "thin": false,
  "excerpt": "This marks my last project for the maker diploma so I was really excited and eager to come up with one final project which will sum up the past 3 months of hard work",
  "parts": [
@@ -104,8 +126,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "h",
-     "text": "I first started by drawing the bottom box and I will highlight the main steps:"
+     "t": "p",
+     "html": "I first started by drawing the bottom box and I will highlight the main steps:"
     },
     {
      "t": "p",
@@ -132,8 +154,8 @@
      "html": "and here you can see my final model for the base"
     },
     {
-     "t": "h",
-     "text": "Then I drew the arm itself and will also highlight the main steps"
+     "t": "p",
+     "html": "Then I drew the arm itself and will also highlight the main steps"
     },
     {
      "t": "p",
@@ -221,11 +243,19 @@
     },
     {
      "t": "p",
+     "html": "cut speed: 25"
+    },
+    {
+     "t": "p",
      "html": "cut power: 60"
     },
     {
      "t": "p",
      "html": "time: 10 minutes"
+    },
+    {
+     "t": "video",
+     "drive": "13uT6Qvdgr2kMKDMEpI7KHKg4lQmivqDH"
     },
     {
      "t": "p",
@@ -234,6 +264,10 @@
     {
      "t": "p",
      "html": "Here are my parts after the 3D printer finished"
+    },
+    {
+     "t": "video",
+     "drive": "1OmYoMDJVA40Js_5nMi0QU_w0smUYpax9"
     },
     {
      "t": "p",
@@ -351,6 +385,10 @@
      "html": "let me take you through some steps of my journey"
     },
     {
+     "t": "video",
+     "drive": "11nQvq7ADt_kGs5gCiJqFVtjuACv38Rab"
+    },
+    {
      "t": "p",
      "html": "Here I was welding the MPU6050 pins"
     },
@@ -395,6 +433,10 @@
      "html": "Here you can see the arm after being fully assembled and wires are connected"
     },
     {
+     "t": "video",
+     "drive": "1BwY1KpyNlWn8nWLewSQgrkO2MDPhnqE-"
+    },
+    {
      "t": "p",
      "html": "here you can see me testing the servo orientation before placing the other part above it and I repeated the same steps for each servo"
     },
@@ -405,6 +447,10 @@
     {
      "t": "p",
      "html": "Here you can see our two parts assembeled together"
+    },
+    {
+     "t": "video",
+     "drive": "1yYwQv9UuH4y-dmsQ7XpIBkd0AwytDLui"
     },
     {
      "t": "p",
@@ -439,6 +485,10 @@
     {
      "t": "p",
      "html": "3) one of my two Bluetooth modules didn't properly work even though it was just fine the day before and let's it was too late to buy a new one so I tried to just get rid of the Bluetooth module and I had this brilliant idea which is why won't I just connect the mpu6050 with the same Arduino as the arm and then I won't need the Bluetooth and I did and it worked * relieved face*"
+    },
+    {
+     "t": "video",
+     "drive": "1lDGTZKorbHnH58w5EPg-zT9IMsHNrUae"
     }
    ]
   },

@@ -62,8 +62,30 @@
    "h": 879
   }
  },
- "videos": [],
- "words": 1259,
+ "videos": [
+  {
+   "drive": "17f0pzn9sm80t6k9ThdwJ4nLRFctRLlLi"
+  },
+  {
+   "drive": "1Zqe39ePw0t_5ZKVQYVOSpAqBvr5lMiRO"
+  },
+  {
+   "drive": "1ZsL3Se4fQvKKpSX1Jb8OsVKF_T79K-QA"
+  },
+  {
+   "drive": "1ZnQYZx8aeYQD6IgdoX2HMvjTehTTzR4z"
+  },
+  {
+   "drive": "1cSQVKQFD3ozDlG133c751ezOD6NCQo3T"
+  },
+  {
+   "drive": "1cw4rXdocruuGDss_WpuUOPvrZ9BaCE0B"
+  }
+ ],
+ "demo": {
+  "drive": "1ZnQYZx8aeYQD6IgdoX2HMvjTehTTzR4z"
+ },
+ "words": 1273,
  "thin": false,
  "excerpt": "I had a problem organizing my desk and also a problem adjusting the time of study and work, and I had an idea of making a Desk Organizer and also observing the time of study and work.",
  "parts": [
@@ -184,6 +206,10 @@
      "html": "I made slots for the tape by using a tool project, and I did circular slots for 3mm screw"
     },
     {
+     "t": "video",
+     "drive": "17f0pzn9sm80t6k9ThdwJ4nLRFctRLlLi"
+    },
+    {
      "t": "p",
      "html": "The full design"
     },
@@ -197,7 +223,27 @@
     },
     {
      "t": "p",
+     "html": "fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "RDWORKS"
+    },
+    {
+     "t": "p",
+     "html": "ULTIMAKER CURA"
+    },
+    {
+     "t": "p",
      "html": "The Material"
+    },
+    {
+     "t": "p",
+     "html": "PLAYWOOD"
+    },
+    {
+     "t": "p",
+     "html": "PLA FILIMENT"
     },
     {
      "t": "p",
@@ -206,6 +252,10 @@
     {
      "t": "h",
      "text": "El Malky ML149 CO2 Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "FDM 3D Printing"
     },
     {
      "t": "p",
@@ -244,8 +294,16 @@
      "html": "fabricated parts by laser cut"
     },
     {
+     "t": "video",
+     "drive": "1Zqe39ePw0t_5ZKVQYVOSpAqBvr5lMiRO"
+    },
+    {
      "t": "h",
      "text": "fabricated part by 3d printing"
+    },
+    {
+     "t": "video",
+     "drive": "1ZsL3Se4fQvKKpSX1Jb8OsVKF_T79K-QA"
     },
     {
      "t": "p",
@@ -278,6 +336,10 @@
     },
     {
      "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
      "html": "helps organize connections without soldering."
     },
     {
@@ -287,6 +349,10 @@
     {
      "t": "p",
      "html": "Supplies a stable 9V power to circuits and Arduino"
+    },
+    {
+     "t": "h",
+     "text": "jumper Wires"
     },
     {
      "t": "p",
@@ -321,6 +387,10 @@
     {
      "t": "p",
      "html": "A DC power supply jack socket is a connector used to provide direct current (DC) power to electronic devices."
+    },
+    {
+     "t": "h",
+     "text": "Arduino Uno"
     },
     {
      "t": "p",
@@ -360,7 +430,8 @@
     },
     {
      "t": "h",
-     "text": "electronic circuit in Tinkercad: link"
+     "text": "electronic circuit in Tinkercad: link",
+     "html": "electronic circuit in Tinkercad: <a href=\"https://www.tinkercad.com/things/an9XLmQ6ZaM-time-tracker\" rel=\"nofollow ugc noopener\" target=\"_blank\">link</a>"
     },
     {
      "t": "li",
@@ -448,8 +519,8 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "p",
-     "html": "1. Declaring Variables &amp; Libraries"
+     "t": "h",
+     "text": "1. Declaring Variables & Libraries"
     },
     {
      "t": "li",
@@ -477,6 +548,10 @@
      "t": "li",
      "html": "PIEZO_PIN → Buzzer",
      "lvl": 1
+    },
+    {
+     "t": "h",
+     "text": "void setup"
     },
     {
      "t": "p",
@@ -507,8 +582,8 @@
      "html": "If the distance is≥ 60 cm, the timer resets"
     },
     {
-     "t": "p",
-     "html": "Countdown Timer Function (promodor())"
+     "t": "h",
+     "text": "Countdown Timer Function (promodor())"
     },
     {
      "t": "li",
@@ -577,6 +652,10 @@
      "html": "after assembling the electronics components, connect the Arduino to the laptop by USB to upload the code"
     },
     {
+     "t": "video",
+     "drive": "1ZnQYZx8aeYQD6IgdoX2HMvjTehTTzR4z"
+    },
+    {
      "t": "p",
      "html": "assemble the fabricated parts and try to assemble the electronics in the fabricated part"
     },
@@ -590,11 +669,23 @@
     },
     {
      "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1cwO5cz9ilhc5Yzu-Re4s5IiB7syCIGWw/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">Video from Rana🐱 (Google Drive)</a>"
+    },
+    {
+     "t": "p",
      "html": "video that I do assembly of fabricated parts and assembly of the electronics components"
+    },
+    {
+     "t": "video",
+     "drive": "1cSQVKQFD3ozDlG133c751ezOD6NCQo3T"
     },
     {
      "t": "p",
      "html": "connect the electronics component by power and test if it work"
+    },
+    {
+     "t": "video",
+     "drive": "1cw4rXdocruuGDss_WpuUOPvrZ9BaCE0B"
     },
     {
      "t": "img",

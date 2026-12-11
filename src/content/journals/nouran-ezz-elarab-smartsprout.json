@@ -62,8 +62,33 @@
    "h": 640
   }
  },
- "videos": [],
- "words": 2258,
+ "videos": [
+  {
+   "drive": "10IXfQMYUkRN-qLo4lBJx4VucHUiqYjEw"
+  },
+  {
+   "drive": "1DBlIoi36yWaGD3pgeyPysbSomi3mJih5"
+  },
+  {
+   "drive": "10bMKN-k3uforEJk4MoCgckExmsqXSRTa"
+  },
+  {
+   "drive": "1J9hp4chROYxEnRTqFnTkfkOoj1UCqHIF"
+  },
+  {
+   "drive": "1dUX4uHQWKZOXu-mktNFY3HItw7Yu6M1E"
+  },
+  {
+   "drive": "1ZIrqO7pSZE-LN5tzREdtVVp3SgzqCEVl"
+  },
+  {
+   "drive": "1Ay_8lF6faZwTi-z84EkIRkDEdHdGr55L"
+  }
+ ],
+ "demo": {
+  "drive": "1J9hp4chROYxEnRTqFnTkfkOoj1UCqHIF"
+ },
+ "words": 2261,
  "thin": false,
  "excerpt": "I have a deep affection for pottery art. My passion lies in working with clay to create aesthetically pleasing objects. Consequently, I noticed the importance of consistent watering for the plants in…",
  "parts": [
@@ -114,6 +139,10 @@
     {
      "t": "p",
      "html": "Machine"
+    },
+    {
+     "t": "p",
+     "html": "Moron Laser Cutter."
     },
     {
      "t": "p",
@@ -176,6 +205,10 @@
      "html": "Then I joined all the sides together and mounted the components."
     },
     {
+     "t": "video",
+     "drive": "10IXfQMYUkRN-qLo4lBJx4VucHUiqYjEw"
+    },
+    {
      "t": "p",
      "html": "For laser cutting,\nI imported the dxf file into the laserwork software, organized the cutting order, and reviewed all the design settings, including size, power, and speed."
     },
@@ -198,6 +231,10 @@
     {
      "t": "p",
      "html": "In the end, I finished using the device, picked it up, and switched it off."
+    },
+    {
+     "t": "video",
+     "drive": "1DBlIoi36yWaGD3pgeyPysbSomi3mJih5"
     },
     {
      "t": "p",
@@ -365,6 +402,10 @@
      "html": "then connect the NO pin of the relay to the ground rail connect COM pin to the water pump negative wire and connect the positive wire of the pump to the 5V (regulator output) rail."
     },
     {
+     "t": "video",
+     "drive": "10bMKN-k3uforEJk4MoCgckExmsqXSRTa"
+    },
+    {
      "t": "p",
      "html": "My power source is a 9V DC adaptor.\nI use it with two voltage regulators that have an output of 5V.\nto avoid the voltage drop that happens when multiple components are connected to the Arduino's 5V pin, the total current drawn by those components can cause a voltage drop across the internal resistance of the Arduino's power supply circuitry. This can result in a lower voltage than the expected 5V, which may affect the proper functioning of the components."
     }
@@ -399,14 +440,30 @@
      "html": "To make it easier to test my components, I first divided them into two groups: the moisture sensor and the water pump, and the water level sensor and the LCD."
     },
     {
+     "t": "video",
+     "drive": "1J9hp4chROYxEnRTqFnTkfkOoj1UCqHIF"
+    },
+    {
+     "t": "video",
+     "drive": "1dUX4uHQWKZOXu-mktNFY3HItw7Yu6M1E"
+    },
+    {
      "t": "p",
      "html": "Once they had a good working connection, I connected them."
+    },
+    {
+     "t": "video",
+     "drive": "1ZIrqO7pSZE-LN5tzREdtVVp3SgzqCEVl"
     },
     {
      "t": "img",
      "src": "/journals/nouran-ezz-elarab-smartsprout/01.webp",
      "w": 655,
      "h": 1024
+    },
+    {
+     "t": "video",
+     "drive": "1Ay_8lF6faZwTi-z84EkIRkDEdHdGr55L"
     }
    ]
   },

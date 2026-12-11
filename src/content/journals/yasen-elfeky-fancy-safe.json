@@ -62,8 +62,33 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 1235,
+ "videos": [
+  {
+   "drive": "1IhzyJmJVAAIcxkkrmHUPVqH9YPmkzHDH"
+  },
+  {
+   "drive": "1qfVZQlASnDQWFGXGkczJhoJkCBFTOb1T"
+  },
+  {
+   "drive": "1LyBZBeFTgZIEYN9yl_jQnSsLY_uNYaUe"
+  },
+  {
+   "drive": "1eof0rP9_cTlLIfNdIsduFBTOgVqIChoA"
+  },
+  {
+   "drive": "1XCcWus4KrBC2g6OwTALKcYIDCuTpD5mq"
+  },
+  {
+   "drive": "1OX8gHlNzh8sSlbhT_A5NfOg5h2XSG4HQ"
+  },
+  {
+   "drive": "16TKpr570H11gTf6voMIuYbWGHbm48w9L"
+  }
+ ],
+ "demo": {
+  "drive": "1eof0rP9_cTlLIfNdIsduFBTOgVqIChoA"
+ },
+ "words": 1254,
  "thin": false,
  "excerpt": "the final project is a safe !! but with some fancy features and cool effects.",
  "parts": [
@@ -104,6 +129,22 @@
      "html": "firstly let me introduce to you the softwares I've used in the design process"
     },
     {
+     "t": "p",
+     "html": "inkscape"
+    },
+    {
+     "t": "p",
+     "html": "Grabcad"
+    },
+    {
+     "t": "p",
+     "html": "fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "illustrator"
+    },
+    {
      "t": "h",
      "text": "the design process"
     },
@@ -116,12 +157,20 @@
      "html": "then started cad design based on sketch dimensions shown above (version 1) using fusion 360 software"
     },
     {
+     "t": "video",
+     "drive": "1IhzyJmJVAAIcxkkrmHUPVqH9YPmkzHDH"
+    },
+    {
      "t": "p",
      "html": "in this version 1, there were some problems with the design some of them were the efficiency it was too large and weight more than my quota can cover and probably would be fragile if printed in this shape so I redesigned it but with the same concept (hexagonal box ) and added some features to it"
     },
     {
      "t": "p",
      "html": "version 2 design"
+    },
+    {
+     "t": "video",
+     "drive": "1qfVZQlASnDQWFGXGkczJhoJkCBFTOb1T"
     },
     {
      "t": "li",
@@ -180,8 +229,28 @@
      "html": "finally design version 3"
     },
     {
+     "t": "video",
+     "drive": "1LyBZBeFTgZIEYN9yl_jQnSsLY_uNYaUe"
+    },
+    {
      "t": "p",
      "html": "those some of the components of the project"
+    },
+    {
+     "t": "p",
+     "html": "prusa mk3 printer"
+    },
+    {
+     "t": "p",
+     "html": "cura slicer"
+    },
+    {
+     "t": "p",
+     "html": "laser cutting machine"
+    },
+    {
+     "t": "p",
+     "html": "soldering station"
     },
     {
      "t": "p",
@@ -190,6 +259,10 @@
     {
      "t": "p",
      "html": "first I cut a prototype to test the functionality of my mechanism and design.....and as I hoped it worked properly"
+    },
+    {
+     "t": "h",
+     "text": "testing phase"
     },
     {
      "t": "p",
@@ -328,11 +401,12 @@
     {
      "t": "p",
      "html": "if the frequency of the signal lower than 1000 then (print it on serial monitor and go to another if in it to see if the signal in the range of the passkey right or no if right open the safe and unlock rotation lock also light up the led, if not close the safe, turn off the lights and lock the rotation"
-    },
-    {
-     "t": "h",
-     "text": "Project Integration & Testing (fun time)"
-    },
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
     {
      "t": "p",
      "html": "then inserted the pins that lock the lid"
@@ -342,8 +416,16 @@
      "html": "fixing the wood to the sides in the threaded inserts"
     },
     {
+     "t": "video",
+     "drive": "1eof0rP9_cTlLIfNdIsduFBTOgVqIChoA"
+    },
+    {
      "t": "p",
      "html": "testing the colors that I want and patterns"
+    },
+    {
+     "t": "video",
+     "drive": "1OX8gHlNzh8sSlbhT_A5NfOg5h2XSG4HQ"
     },
     {
      "t": "p",
@@ -366,8 +448,16 @@
      "html": "threaded inserts insertion"
     },
     {
+     "t": "video",
+     "drive": "16TKpr570H11gTf6voMIuYbWGHbm48w9L"
+    },
+    {
      "t": "p",
      "html": "testing lid functionality"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1gNk_tDynOZUwUrgl36uM1hQviKVVrm1p/view\" rel=\"nofollow ugc noopener\" target=\"_blank\">acrylic final (Google Drive)</a>"
     }
    ]
   },

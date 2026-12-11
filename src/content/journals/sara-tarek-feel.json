@@ -58,14 +58,31 @@
    "h": 342
   }
  },
- "videos": [],
- "words": 501,
+ "videos": [
+  {
+   "drive": "13e4kec8_NzfaKRvIB8gZJlxY1C7iO8nJ"
+  },
+  {
+   "drive": "1YVtG5uJtI2ArT4jgIIL3N4knNGkYYGoi"
+  },
+  {
+   "drive": "1vkSXXAKQZSUziGc2MXIxv0WRr6j5eMvy"
+  }
+ ],
+ "demo": {
+  "drive": "1vkSXXAKQZSUziGc2MXIxv0WRr6j5eMvy"
+ },
+ "words": 496,
  "thin": false,
  "excerpt": "It's another type of interactive audiovisual art, the purpose of this project is to have fun and encourage people to deal with the kinds of arts boldly.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "video",
+     "drive": "13e4kec8_NzfaKRvIB8gZJlxY1C7iO8nJ"
+    },
     {
      "t": "p",
      "html": "It's another type of interactive audiovisual art, the purpose of this project is to have fun and encourage people to deal with the kinds of arts boldly."
@@ -77,10 +94,6 @@
     {
      "t": "p",
      "html": "inspired by : "
-    },
-    {
-     "t": "p",
-     "html": "https://www.instagram.com/reel/CbF0WusgsZn/?utm_source=ig_web_copy_link"
     }
    ]
   },
@@ -89,7 +102,19 @@
    "blocks": [
     {
      "t": "p",
+     "html": "software : fusion 360"
+    },
+    {
+     "t": "h",
+     "text": "laser works"
+    },
+    {
+     "t": "p",
      "html": "1- I started draw the ground of the final shape"
+    },
+    {
+     "t": "h",
+     "text": "2- draw the side"
     },
     {
      "t": "p",
@@ -101,7 +126,15 @@
     },
     {
      "t": "p",
-     "html": "7- make sides a component"
+     "html": "5- the other side"
+    },
+    {
+     "t": "p",
+     "html": "6- Extrude the sketches"
+    },
+    {
+     "t": "h",
+     "text": "7- make sides a component"
     },
     {
      "t": "p",
@@ -118,6 +151,10 @@
     {
      "t": "p",
      "html": "-LDR sensor"
+    },
+    {
+     "t": "p",
+     "html": "Fabrication"
     },
     {
      "t": "img",
@@ -230,6 +267,10 @@
    "key": "programming",
    "blocks": [
     {
+     "t": "h",
+     "text": "download the pitches library"
+    },
+    {
      "t": "p",
      "html": "in void set up Initiating hardware components and setting the state for every used pin."
     },
@@ -252,6 +293,10 @@
     {
      "t": "p",
      "html": "Serial.printl"
+    },
+    {
+     "t": "h",
+     "text": "in void loop"
     },
     {
      "t": "p",
@@ -321,6 +366,10 @@
     {
      "t": "p",
      "html": "After fabracation I collected the pieces together and then installed the sensors in the face and did not lock it to try it first"
+    },
+    {
+     "t": "video",
+     "drive": "1vkSXXAKQZSUziGc2MXIxv0WRr6j5eMvy"
     },
     {
      "t": "img",

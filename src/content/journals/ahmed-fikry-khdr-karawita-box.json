@@ -66,14 +66,28 @@
    "h": 298
   }
  },
- "videos": [],
- "words": 1730,
+ "videos": [
+  {
+   "drive": "1qMfJOKWWNW64Ar-JcsvPm2RIx9g4IyWc"
+  },
+  {
+   "drive": "19hlZy2XzW6tN7-kZOwt6KXYsNy0D1FNv"
+  }
+ ],
+ "demo": {
+  "drive": "1qMfJOKWWNW64Ar-JcsvPm2RIx9g4IyWc"
+ },
+ "words": 1742,
  "thin": false,
  "excerpt": "Obviously, the box could work in the Industry field and a good example of that is the FABLAB.",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Khdr Karawita Box"
+    },
     {
      "t": "p",
      "html": "Inspiration"
@@ -97,6 +111,10 @@
     {
      "t": "p",
      "html": "The main function of the project is to detect harmful gases such as CO2 by using the MQ-135 sensor. Then with code, i set 3 levels and use RGB LED for indicating the percentage of CO2 currently and start to alert the surrounding people by sounds coming from the buzzer built in the box that contains all the components inside. This box could work in factories or even in the FabLab itself."
+    },
+    {
+     "t": "p",
+     "html": "Laser Cutter / FabLab"
     }
    ]
   },
@@ -180,8 +198,8 @@
      "html": "Living Hinge"
     },
     {
-     "t": "p",
-     "html": "DXF file from 3axis website"
+     "t": "h",
+     "text": "DXF file from 3axis website"
     },
     {
      "t": "p",
@@ -252,6 +270,10 @@
      "html": "Laser Cutter"
     },
     {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
      "t": "h",
      "text": "RDworks"
     },
@@ -262,6 +284,10 @@
     {
      "t": "p",
      "html": "Import the DXF files in RDworks then to cut the parts you need to put the speed on 10m/s and the power on 30 to prevent the edges become burnt."
+    },
+    {
+     "t": "p",
+     "html": "FRONT"
     },
     {
      "t": "p",
@@ -283,11 +309,23 @@
     },
     {
      "t": "p",
-     "html": "-------------------------------------------------------------&gt;&gt;"
+     "html": "ASSEMBLY"
     },
     {
      "t": "p",
-     "html": "-------------------------------------------------------------&gt;&gt;"
+     "html": "CIRCUIT connections"
+    },
+    {
+     "t": "p",
+     "html": "CIRCUIT connections ||"
+    },
+    {
+     "t": "p",
+     "html": "MOUNTING"
+    },
+    {
+     "t": "p",
+     "html": "Khdr Karawita Box"
     },
     {
      "t": "p",
@@ -430,6 +468,10 @@
      "html": "\"ppm\" is the correct way to express the percentage of CO2 calculated by a certain function."
     },
     {
+     "t": "h",
+     "text": "Coding steps ||"
+    },
+    {
      "t": "p",
      "html": "First, 1st condition is just a check for ON/OFF switch. If the switch gives HIGH to the Arduino, the program will start. If not, the whole system will be turned off."
     },
@@ -465,6 +507,14 @@
     {
      "t": "p",
      "html": "Complete feature circuit"
+    },
+    {
+     "t": "video",
+     "drive": "1qMfJOKWWNW64Ar-JcsvPm2RIx9g4IyWc"
+    },
+    {
+     "t": "video",
+     "drive": "19hlZy2XzW6tN7-kZOwt6KXYsNy0D1FNv"
     },
     {
      "t": "p",

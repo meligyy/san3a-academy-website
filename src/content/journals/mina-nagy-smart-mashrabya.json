@@ -95,7 +95,10 @@
    "yt": "XHuwfygtWpM"
   }
  ],
- "words": 1660,
+ "demo": {
+  "yt": "d_tFHSH-PaA"
+ },
+ "words": 1674,
  "thin": false,
  "excerpt": "this project because it addresses one of my concerns regarding the sustainability of architecture and directly relates to my field of study and career.",
  "parts": [
@@ -163,6 +166,10 @@
     },
     {
      "t": "p",
+     "html": "7- arm hinge design"
+    },
+    {
+     "t": "p",
      "html": "8- nut pully (drive pin)"
     },
     {
@@ -218,7 +225,15 @@
    "blocks": [
     {
      "t": "p",
+     "html": "arduino uno (brain)"
+    },
+    {
+     "t": "p",
      "html": "LDR sensor module [input component]"
+    },
+    {
+     "t": "h",
+     "text": "jumper wires"
     },
     {
      "t": "p",
@@ -229,6 +244,10 @@
      "html": "[output component to present environment data , time and angle of shade arm]"
     },
     {
+     "t": "h",
+     "text": "9V adapter [power source]"
+    },
+    {
      "t": "p",
      "html": "2 A4988 – Stepper Motor Driver on Expansion Board [output component to control the stepper motor]"
     },
@@ -237,8 +256,8 @@
      "html": "DHT11 sensor module [input component]"
     },
     {
-     "t": "p",
-     "html": "2 Stepper Motor NEMA 17"
+     "t": "h",
+     "text": "2 Stepper Motor NEMA 17"
     },
     {
      "t": "p",
@@ -250,11 +269,23 @@
     },
     {
      "t": "p",
+     "html": "on/off switch"
+    },
+    {
+     "t": "h",
+     "text": "breadboard [different sizes]"
+    },
+    {
+     "t": "p",
      "html": "ethernet wall socket [adapted for communication with the arduino with jumper wires]"
     },
     {
      "t": "p",
      "html": "RTC module [input component - keeps real time to be displayed on the LCD]"
+    },
+    {
+     "t": "h",
+     "text": "2 pushbuttons [input component]"
     },
     {
      "t": "p",
@@ -542,6 +573,14 @@
     },
     {
      "t": "p",
+     "html": "new and final solution"
+    },
+    {
+     "t": "p",
+     "html": "wrong orientation"
+    },
+    {
+     "t": "p",
      "html": "3d printed hinge"
     },
     {
@@ -559,6 +598,10 @@
     {
      "t": "p",
      "html": "2nd failed print (broke when i tried to move it)"
+    },
+    {
+     "t": "p",
+     "html": "final moving hinge"
     }
    ]
   },

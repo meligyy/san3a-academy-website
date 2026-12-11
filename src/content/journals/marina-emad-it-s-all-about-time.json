@@ -59,7 +59,7 @@
   }
  },
  "videos": [],
- "words": 1801,
+ "words": 1811,
  "thin": false,
  "excerpt": "So it's so important for me to do a clock as i always wanted to make my own one with the features i've always wanted in it and i decided to start by the simple features of time and date with numbers…",
  "parts": [
@@ -96,8 +96,8 @@
      "html": "I used fusion360 to design and assymble my 3d and 2d parts of the clock i made"
     },
     {
-     "t": "p",
-     "html": "Fusion360"
+     "t": "h",
+     "text": "Fusion360"
     },
     {
      "t": "li",
@@ -162,6 +162,22 @@
     {
      "t": "li",
      "html": "I made holes to mount the nuts inside them for the screws to be fixed well"
+    },
+    {
+     "t": "p",
+     "html": "Laser wok software"
+    },
+    {
+     "t": "p",
+     "html": "cura software"
+    },
+    {
+     "t": "p",
+     "html": "Polywood"
+    },
+    {
+     "t": "h",
+     "text": "PLA filament"
     },
     {
      "t": "p",
@@ -241,10 +257,6 @@
      "html": "(in the next steps you should put the GND o the arduino with the (-) of the adaptor on the other side of the breadboard to unify all the grounds)"
     },
     {
-     "t": "p",
-     "html": "(2)"
-    },
-    {
      "t": "li",
      "html": "Now connect the RTC module by connecting the 5V to the (+) of the breadboard, and GND to the (-) of the adaptor side of the breadboard"
     },
@@ -281,10 +293,6 @@
      "html": "And finally connect the DIN to pin (10) of the arduino"
     },
     {
-     "t": "p",
-     "html": "(4)"
-    },
-    {
      "t": "li",
      "html": "Now connect the two pushbuttons :"
     },
@@ -301,16 +309,24 @@
      "html": "Then connct the other terminal of each pushbutton together on the bredboard then take a common wire from them and connect it to the unified GNDs"
     },
     {
-     "t": "p",
-     "html": "(5)"
-    },
-    {
      "t": "li",
      "html": "Finally connect the ON/OFF switch by cutting in the (+) wire of the adaptor and connect it to one of the switch terminals and connect the other terminal to the (+) of the breadboard"
     },
     {
+     "t": "h",
+     "text": "Half breadboard"
+    },
+    {
      "t": "p",
      "html": "Adaptor 9V was the power source because the arduino can only power the RTC module wih 5V .. so i needed from 7V to 9V external power source to put it on the Vin pin in arduino to power the LED matrix .. but by adding a regulator so that the Matrix can take the current it needs."
+    },
+    {
+     "t": "p",
+     "html": "pushbuttons (input components)"
+    },
+    {
+     "t": "p",
+     "html": "RTC module (input component)"
     },
     {
      "t": "p",
@@ -323,6 +339,10 @@
     {
      "t": "p",
      "html": "Power jack/connector plug female"
+    },
+    {
+     "t": "p",
+     "html": "Regulator"
     }
    ]
   },

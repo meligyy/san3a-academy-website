@@ -26,8 +26,18 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 100,
+ "videos": [
+  {
+   "drive": "15tukIKSVY_2uqJ4jtEasG0Li3QCJcgG1"
+  },
+  {
+   "drive": "1TZGCiGNvXvFiCeXenL8w5khKy0LsvLwo"
+  }
+ ],
+ "demo": {
+  "drive": "15tukIKSVY_2uqJ4jtEasG0Li3QCJcgG1"
+ },
+ "words": 121,
  "thin": true,
  "excerpt": "Every footstep can power a whole building. Imagine this:",
  "parts": [
@@ -59,6 +69,10 @@
   {
    "key": "integration",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Bridge"
+    },
     {
      "t": "img",
      "src": "/journals/al-shaimaa-el-sayed-smart-bridge/01.webp",
@@ -106,8 +120,29 @@
    ]
   },
   {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "video",
+     "drive": "15tukIKSVY_2uqJ4jtEasG0Li3QCJcgG1"
+    },
+    {
+     "t": "video",
+     "drive": "1TZGCiGNvXvFiCeXenL8w5khKy0LsvLwo"
+    }
+   ]
+  },
+  {
    "key": "files",
    "blocks": [
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/drive/folders/1xLOhxfaPsI6DYvdkPREuO3lC6GfnoITt?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Folder on Google Drive</a>"
+    },
+    {
+     "t": "p",
+     "html": "I use Fusion 360 to sketch the design for the bridge; previously, I sketched on paper."
+    },
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/file/d/1QFg67EJjf3w2-SGmWoOwMae00f7VY-6_/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">Fusion file</a>"

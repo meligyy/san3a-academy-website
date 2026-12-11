@@ -62,8 +62,18 @@
    "h": 640
   }
  },
- "videos": [],
- "words": 1810,
+ "videos": [
+  {
+   "drive": "1UT_n-FyRKTl3zhLWnmn3hIAnFeJ5EQQJ"
+  },
+  {
+   "drive": "1BeKceWl-GG-kYJBrIrtmcQujfwW09RUJ"
+  }
+ ],
+ "demo": {
+  "drive": "1UT_n-FyRKTl3zhLWnmn3hIAnFeJ5EQQJ"
+ },
+ "words": 1836,
  "thin": false,
  "excerpt": "Many people around me working in an office have neck/shoulder/and or lower back pain. (Is this part of aging!? I don't think so.) When you sit longer than an hour, it is advised by many health…",
  "parts": [
@@ -289,8 +299,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "h",
-     "text": "Parts of the electronic circuit - divided in groups"
+     "t": "p",
+     "html": "Parts of the electronic circuit - divided in groups"
     },
     {
      "t": "h",
@@ -317,8 +327,8 @@
      "html": "<a href=\"https://forum.arduino.cc/t/trouble-controlling-two-stepper-motors-at-the-same-time/646452/3\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino forum - trouble shooting</a>"
     },
     {
-     "t": "h",
-     "text": "Helpful articles and links about making 2 stepper motors work simultaneously and move 2 ways:"
+     "t": "p",
+     "html": "Helpful articles and links about making 2 stepper motors work simultaneously and move 2 ways:"
     },
     {
      "t": "p",
@@ -365,14 +375,12 @@
      "html": "<a href=\"https://drive.google.com/file/d/1mDdDuOrq_PcncLT26hjvnGjBBWIZOIvA/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Arduino code for mini mp3 [ino]</a>"
     },
     {
-     "t": "img",
-     "src": "/journals/kirsten-dillen-posture-health-device/03.webp",
-     "w": 800,
-     "h": 514
+     "t": "p",
+     "html": "We will go with option 3"
     },
     {
      "t": "p",
-     "html": "We will go with option 3"
+     "html": "Wiring set up"
     },
     {
      "t": "p",
@@ -469,12 +477,20 @@
      "html": "The testing was mostly done at the end by adjusting the motor movement to the illustrations. I also increased the volume of the speaker again to 30 after hearing the motor's noise too much."
     },
     {
+     "t": "video",
+     "drive": "1UT_n-FyRKTl3zhLWnmn3hIAnFeJ5EQQJ"
+    },
+    {
      "t": "h",
      "text": "Before adjusting the code to the drawings"
     },
     {
      "t": "p",
      "html": "First test run, to see how the movement of the motors reflects on the movement of the drawings. I changed it from 2000 to 3000 steps after this test run to show one illustration per movement. Check the final video in the final project proposal."
+    },
+    {
+     "t": "video",
+     "drive": "1BeKceWl-GG-kYJBrIrtmcQujfwW09RUJ"
     }
    ]
   },

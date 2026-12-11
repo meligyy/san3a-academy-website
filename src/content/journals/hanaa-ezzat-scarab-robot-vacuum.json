@@ -66,13 +66,19 @@
    "yt": "Fjy3K5oFV5s"
   },
   {
+   "drive": "12Z3MoLMF4rHgsm7LheNMMz8QLbGR1Bnj"
+  },
+  {
    "yt": "nt-44j15xeI"
   },
   {
    "yt": "nUas-A0THDo"
   }
  ],
- "words": 1382,
+ "demo": {
+  "drive": "12Z3MoLMF4rHgsm7LheNMMz8QLbGR1Bnj"
+ },
+ "words": 1410,
  "thin": false,
  "excerpt": "My project is a robot vacuum cleaner that moves around the place and cleans the ground by suction of the existing waste the shape was inspired by the scarab so I called it the scarab🐞.",
  "parts": [
@@ -122,6 +128,22 @@
     },
     {
      "t": "p",
+     "html": "step 1"
+    },
+    {
+     "t": "p",
+     "html": "step 3"
+    },
+    {
+     "t": "p",
+     "html": "step 2"
+    },
+    {
+     "t": "h",
+     "text": "step4"
+    },
+    {
+     "t": "p",
      "html": "Thirdly, I designed the waste collection box 📦 where I drew 6 sides and then I drew the fan slots on the back and the slot of the collection pipe on the front side, and then I saved the file in DXF format."
     },
     {
@@ -141,8 +163,8 @@
      "html": "I made a projection of the motor's hole (which is the part on which the brush will be mounted) and then I made an extrude for the outer circle and I made 3 angle rectangles including 120 degrees and then I made an extrude 15 ml for the circular part except for the motor's hole and rectangles and then I made an extrude for the rectangles measuring 10 millimeters and then I saved the body in STL format."
     },
     {
-     "t": "p",
-     "html": "Second: Air Passage Pipe Design"
+     "t": "h",
+     "text": "Second: Air Passage Pipe Design"
     },
     {
      "t": "p",
@@ -158,7 +180,15 @@
     },
     {
      "t": "p",
+     "html": "Cura,"
+    },
+    {
+     "t": "p",
      "html": "It is an open-source slicing software for 3D printers. It opens (.stl) files of the object to-be-printed design and it produces the code which the 3D printer follows to print the model correctly."
+    },
+    {
+     "t": "h",
+     "text": "Laser work"
     },
     {
      "t": "p",
@@ -171,6 +201,10 @@
     {
      "t": "p",
      "html": "3D Printer ( Prusa i3 mk2 )"
+    },
+    {
+     "t": "p",
+     "html": "Materials"
     },
     {
      "t": "h",
@@ -221,7 +255,55 @@
     },
     {
      "t": "p",
+     "html": "arduino uno"
+    },
+    {
+     "t": "p",
+     "html": "DC Motor"
+    },
+    {
+     "t": "p",
+     "html": "Fan"
+    },
+    {
+     "t": "p",
+     "html": "USB"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic Sensor"
+    },
+    {
+     "t": "p",
+     "html": "on/ off switch"
+    },
+    {
+     "t": "p",
+     "html": "Wires"
+    },
+    {
+     "t": "p",
+     "html": "breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Battery"
+    },
+    {
+     "t": "p",
+     "html": "Wheel"
+    },
+    {
+     "t": "p",
      "html": "Metal Caster Wheel 20 mm"
+    },
+    {
+     "t": "p",
+     "html": "Motor Driver"
+    },
+    {
+     "t": "h",
+     "text": "Screws"
     },
     {
      "t": "p",
@@ -302,6 +384,10 @@
     {
      "t": "video",
      "yt": "Fjy3K5oFV5s"
+    },
+    {
+     "t": "video",
+     "drive": "12Z3MoLMF4rHgsm7LheNMMz8QLbGR1Bnj"
     }
    ]
   },
@@ -339,11 +425,35 @@
     },
     {
      "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "h",
+     "text": "After modification"
+    },
+    {
+     "t": "p",
      "html": "While printing🖨️ the shape shown in the picture below, I made the rectangles thick of 3 millimeters, and I found that it was very weak, so I adjusted the sizes again."
     },
     {
      "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "h",
+     "text": "After modification"
+    },
+    {
+     "t": "p",
      "html": "While printing the shape shown in the picture below I did not do ...... So while printing it moved from a position and the process of printing it failed 😓 🥴the first time so I modified the settings again and it succeeded 😊 the next time."
+    },
+    {
+     "t": "p",
+     "html": "Before modification"
+    },
+    {
+     "t": "p",
+     "html": "After modification"
     }
    ]
   },

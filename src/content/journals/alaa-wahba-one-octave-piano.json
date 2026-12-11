@@ -58,8 +58,60 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 2298,
+ "videos": [
+  {
+   "drive": "1rr1zkow9BjlUxos324pnjfDVw1T1jbl5"
+  },
+  {
+   "drive": "1IJHg9DwwEfMhIYdo90C0WVGD672L4NsL"
+  },
+  {
+   "drive": "1S0StFL3CyIKoSMQ1FvMZ5tCN-zjTOBTI"
+  },
+  {
+   "drive": "1OJAO34LR_PAumhm3UqJCr1IicChwObz0"
+  },
+  {
+   "drive": "1_ZFgW1SkEWk1aiHFghUx0hBaBGyMi6pO"
+  },
+  {
+   "drive": "1I_rRZTVRB4Ubjcfc-TggjzNzUOTwj1jj"
+  },
+  {
+   "drive": "1jVvtfwjYoGYiwgMDVoyK9IPdeC1ey02l"
+  },
+  {
+   "drive": "1JMEh4l29jjCFuOZ3N1troKp83g_ddwtT"
+  },
+  {
+   "drive": "1_QsnN2qUu_xPjoh1nN7On8GVNcR2hT74"
+  },
+  {
+   "drive": "1WlWTgb7Xxd9ytVm8_NSmL8PidKu41PM0"
+  },
+  {
+   "drive": "1LPNtv9FUp_pT_SXUcvdQs-K3Q9h0JXgq"
+  },
+  {
+   "drive": "1ni0JJg5AzgqdXIQF0Fe1klfALVdR3O7N"
+  },
+  {
+   "drive": "1D1gcdHFOoQLsCIA0hvP2QNi6uT7G5urb"
+  },
+  {
+   "drive": "18R289KcVDfwD9bXldV9FpWgTCIEyv8Th"
+  },
+  {
+   "drive": "1KkCwJda9L8A5gC8erJpJRGBg7sYqc9_l"
+  },
+  {
+   "drive": "1uLF_5wh7ET_tsxNrIMFlI1_92KpieC_6"
+  }
+ ],
+ "demo": {
+  "drive": "1_QsnN2qUu_xPjoh1nN7On8GVNcR2hT74"
+ },
+ "words": 2300,
  "thin": false,
  "excerpt": "I wanted to make a project that I'd love and enjoy, this is why I choose music since I've been playing guitar from a young age.",
  "parts": [
@@ -172,6 +224,14 @@
      "html": "Then at the lab, I downloaded the files to the machine and started cutting on MDF sheets and here's how the process went."
     },
     {
+     "t": "video",
+     "drive": "1rr1zkow9BjlUxos324pnjfDVw1T1jbl5"
+    },
+    {
+     "t": "video",
+     "drive": "1IJHg9DwwEfMhIYdo90C0WVGD672L4NsL"
+    },
+    {
      "t": "img",
      "src": "/journals/alaa-wahba-one-octave-piano/01.webp",
      "w": 800,
@@ -198,16 +258,32 @@
      "html": "The process of printing took a lot of time this is why I printed them on separate days."
     },
     {
+     "t": "video",
+     "drive": "1S0StFL3CyIKoSMQ1FvMZ5tCN-zjTOBTI"
+    },
+    {
      "t": "p",
      "html": "Printing the support"
+    },
+    {
+     "t": "video",
+     "drive": "1OJAO34LR_PAumhm3UqJCr1IicChwObz0"
     },
     {
      "t": "p",
      "html": "Printing the first Black key"
     },
     {
+     "t": "video",
+     "drive": "1_ZFgW1SkEWk1aiHFghUx0hBaBGyMi6pO"
+    },
+    {
      "t": "p",
      "html": "Printing the first White key"
+    },
+    {
+     "t": "video",
+     "drive": "1I_rRZTVRB4Ubjcfc-TggjzNzUOTwj1jj"
     },
     {
      "t": "p",
@@ -246,11 +322,19 @@
     },
     {
      "t": "p",
+     "html": "RGB leds."
+    },
+    {
+     "t": "p",
      "html": "Bluetooth Module to commuincate with Processing."
     },
     {
      "t": "p",
      "html": "12 Limit switches representing the piano keys."
+    },
+    {
+     "t": "h",
+     "text": "Processing for UI"
     },
     {
      "t": "p",
@@ -424,12 +508,24 @@
     {
      "t": "p",
      "html": "After uploading the code"
+    },
+    {
+     "t": "video",
+     "drive": "1jVvtfwjYoGYiwgMDVoyK9IPdeC1ey02l"
+    },
+    {
+     "t": "video",
+     "drive": "1JMEh4l29jjCFuOZ3N1troKp83g_ddwtT"
     }
    ]
   },
   {
    "key": "integration",
    "blocks": [
+    {
+     "t": "video",
+     "drive": "1_QsnN2qUu_xPjoh1nN7On8GVNcR2hT74"
+    },
     {
      "t": "p",
      "html": "So first I wanted to test how the Key would hit the buttons and I figured out we needed an extra part (length) to make sure that when you press the button it press the limit switch."
@@ -439,8 +535,16 @@
      "html": "After that I realized that the jumper wires were too long so I decided to use smaller electric wires."
     },
     {
+     "t": "video",
+     "drive": "1WlWTgb7Xxd9ytVm8_NSmL8PidKu41PM0"
+    },
+    {
      "t": "p",
      "html": "Testing The basic mode"
+    },
+    {
+     "t": "video",
+     "drive": "1LPNtv9FUp_pT_SXUcvdQs-K3Q9h0JXgq"
     },
     {
      "t": "p",
@@ -449,6 +553,10 @@
     {
      "t": "p",
      "html": "I'm not gonna lie but this was the HARDEST part, the part where you use rubber bands to fix the keys on the support keys, it took me more than an hour to just mount these keys and it needed so much patience."
+    },
+    {
+     "t": "video",
+     "drive": "1ni0JJg5AzgqdXIQF0Fe1klfALVdR3O7N"
     },
     {
      "t": "p",
@@ -467,12 +575,24 @@
      "html": "then I added the extra length for the piano keys."
     },
     {
+     "t": "video",
+     "drive": "1D1gcdHFOoQLsCIA0hvP2QNi6uT7G5urb"
+    },
+    {
      "t": "p",
      "html": "Testing the basic mode."
     },
     {
+     "t": "video",
+     "drive": "18R289KcVDfwD9bXldV9FpWgTCIEyv8Th"
+    },
+    {
      "t": "p",
      "html": "Sequence detection of \"married life\""
+    },
+    {
+     "t": "video",
+     "drive": "1KkCwJda9L8A5gC8erJpJRGBg7sYqc9_l"
     },
     {
      "t": "p",
@@ -555,6 +675,10 @@
     {
      "t": "p",
      "html": "Sara, The lab specialist told me that I should've used plywood instead of MDF because the curvature was small and it won't hold."
+    },
+    {
+     "t": "video",
+     "drive": "1uLF_5wh7ET_tsxNrIMFlI1_92KpieC_6"
     },
     {
      "t": "p",

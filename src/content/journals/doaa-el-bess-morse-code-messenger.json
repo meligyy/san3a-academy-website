@@ -58,8 +58,15 @@
    "h": 384
   }
  },
- "videos": [],
- "words": 2044,
+ "videos": [
+  {
+   "drive": "1xBTwJlL7siZRQkA2PTXU6bk3gbBihS1p"
+  }
+ ],
+ "demo": {
+  "drive": "1xBTwJlL7siZRQkA2PTXU6bk3gbBihS1p"
+ },
+ "words": 2092,
  "thin": false,
  "excerpt": "Last series I watched was stranger things where they used Morse Code sometimes to send messages securely. I was interested in learning it so I started searching for sources to learn it. The most…",
  "parts": [
@@ -176,6 +183,10 @@
      "html": "8. More details for user interface to make the project user friendly."
     },
     {
+     "t": "p",
+     "html": "9. After final touches."
+    },
+    {
      "t": "h",
      "text": "Power bank holder design process"
     },
@@ -201,7 +212,8 @@
     },
     {
      "t": "h",
-     "text": "Bottom"
+     "text": "Bottom",
+     "html": "<a href=\"https://drive.google.com/file/d/1RUf9569cGq56R_EQySeSY7tqVfJjAQte/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Bottom</a>"
     },
     {
      "t": "p",
@@ -209,7 +221,8 @@
     },
     {
      "t": "h",
-     "text": "Top"
+     "text": "Top",
+     "html": "<a href=\"https://drive.google.com/file/d/1jNBbXhxg9VzJLdQqORTTiVUpcotXB4Zk/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Top</a>"
     },
     {
      "t": "p",
@@ -217,7 +230,8 @@
     },
     {
      "t": "h",
-     "text": "Holder"
+     "text": "Holder",
+     "html": "<a href=\"https://drive.google.com/file/d/1upLi0UrLpGcA1L4t-7YwGUKoy_rKTKlq/view?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">Holder</a>"
     },
     {
      "t": "p",
@@ -269,8 +283,52 @@
      "html": "Arduino Nano (BRAIN ) + USB cable"
     },
     {
+     "t": "p",
+     "html": "3 Push buttons"
+    },
+    {
+     "t": "p",
+     "html": "RGB LED"
+    },
+    {
+     "t": "p",
+     "html": "LCD I2C"
+    },
+    {
+     "t": "p",
+     "html": "Male - Male Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "Male - Female Jumper Wires"
+    },
+    {
+     "t": "p",
+     "html": "Green LED"
+    },
+    {
+     "t": "p",
+     "html": "LED Holder 3mm"
+    },
+    {
+     "t": "p",
+     "html": "Half Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "ON/OFF Switch"
+    },
+    {
      "t": "h",
-     "text": "Female DC Power (2.1mm) Plastic Connector for Box"
+     "text": "male to terminal wires"
+    },
+    {
+     "t": "p",
+     "html": "Female DC Power (2.1mm) Plastic Connector for Box"
+    },
+    {
+     "t": "h",
+     "text": "Wiring diagram"
     },
     {
      "t": "p",
@@ -420,6 +478,18 @@
     {
      "t": "p",
      "html": "void action1 () --&gt; learn letters"
+    },
+    {
+     "t": "p",
+     "html": "void action2 () --&gt; practice letters"
+    },
+    {
+     "t": "p",
+     "html": "void action3 () --&gt; practice words"
+    },
+    {
+     "t": "p",
+     "html": "void action4 () --&gt; write sentences"
     }
    ]
   },
@@ -445,6 +515,10 @@
      "html": "running the cable of power bank into enclosure"
     },
     {
+     "t": "h",
+     "text": "first wiring integration test"
+    },
+    {
      "t": "p",
      "html": "using heat shrink to connect and protect exposed wires"
     },
@@ -467,8 +541,8 @@
      "html": "wiring the power bank with on/off switch: red wire + to one leg of on/off switch and the other leg to 5v in arduino, white wire - to GND in arduino"
     },
     {
-     "t": "p",
-     "html": "connecting push buttons with terminals"
+     "t": "h",
+     "text": "connecting push buttons with terminals"
     },
     {
      "t": "p",
@@ -489,6 +563,10 @@
     {
      "t": "p",
      "html": "Close the top part, and screw your screw :'D It's that simple ^_^"
+    },
+    {
+     "t": "video",
+     "drive": "1xBTwJlL7siZRQkA2PTXU6bk3gbBihS1p"
     }
    ]
   },

@@ -62,14 +62,34 @@
    "h": 271
   }
  },
- "videos": [],
- "words": 1958,
+ "videos": [
+  {
+   "drive": "1rHSaFy_sIkx72xA7__iRAgJ-454B8Ibs"
+  },
+  {
+   "drive": "1GS3SPMG-8nStSzD1kqjBbygnVGb-aUcF"
+  },
+  {
+   "drive": "1xT9EOiR7PNr1aH7sf0-65iZoEbJV94vW"
+  },
+  {
+   "drive": "1EXBbtcJrE4PRe24ChSbNOTAzccD_SYVL"
+  }
+ ],
+ "demo": {
+  "drive": "1rHSaFy_sIkx72xA7__iRAgJ-454B8Ibs"
+ },
+ "words": 1979,
  "thin": false,
  "excerpt": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and…",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Similar device to Rolly."
+    },
     {
      "t": "p",
      "html": "My project, Rolly, is a low-cost, handheld digital ruler designed for visually impaired students pursuing STEM subjects. Rolly measures distance by rolling a tactile wheel across an object and announcing the measurement through audio feedback. It provides precise, real-time readings in centimeters, helping blind students perform laboratory and classroom measurements independently."
@@ -104,8 +124,16 @@
      "html": "On the base, I planned the internal mounting layout with the wheel’s diameter, the sensor’s slit positions, and the arrangement of the Arduino and compact breadboard all in mind."
     },
     {
+     "t": "h",
+     "text": "Sides"
+    },
+    {
      "t": "p",
      "html": "I created full-defined sketched with all features I need to include. Then, using the extrude command, I created bodies from those sketches. Further, I used the joint command to assemble the sides."
+    },
+    {
+     "t": "h",
+     "text": "Importing the Electronics"
     },
     {
      "t": "p",
@@ -130,6 +158,10 @@
     {
      "t": "p",
      "html": "Doing the section analysis to view the available spaces for jumper wires."
+    },
+    {
+     "t": "h",
+     "text": "Importing the logo"
     },
     {
      "t": "p",
@@ -194,6 +226,10 @@
     {
      "t": "p",
      "html": "After cutting, I removed the six panels, cleaned off any residue, and lightly sanded the edges for a smooth finish before assembling the box and installing the electronics along with the 3D-printed wheel-and-sensor mount."
+    },
+    {
+     "t": "h",
+     "text": "3D printing"
     },
     {
      "t": "p",
@@ -329,6 +365,10 @@
     },
     {
      "t": "p",
+     "html": "Part of the code"
+    },
+    {
+     "t": "p",
      "html": "Overall Function"
     },
     {
@@ -398,6 +438,10 @@
     {
      "t": "li",
      "html": "If the whole number is zero, it simply plays the audio file “zero.” Otherwise it breaks the number into digits from left to right. It finds the largest divisor of 10 (div) to isolate each digit. For example, if whole is 123, it plays “1,” then “2,” then “3.” After each digit it waits about 800 ms to give the DFPlayer time to start the next file. It plays the “point” file, then the two decimal digits individually—again with short delays. Finally it plays the file for “centimeters,” waits a second, and ends. The audio files must be pre-loaded on the DFPlayer’s SD card in folder 1 with specific file numbers: 001.mp3 through 010.mp3 for digits 0–9, 011.mp3 for “point,” 012.mp3 for “centimeters,” and so on. So if the measured distance is 12.34 cm, the playback sequence is: One Two point Three Four centimeters."
+    },
+    {
+     "t": "p",
+     "html": "Part of the code"
     }
    ]
   },
@@ -411,6 +455,14 @@
     {
      "t": "p",
      "html": "Testing the wheel sensor with OLED!"
+    },
+    {
+     "t": "video",
+     "drive": "1rHSaFy_sIkx72xA7__iRAgJ-454B8Ibs"
+    },
+    {
+     "t": "video",
+     "drive": "1GS3SPMG-8nStSzD1kqjBbygnVGb-aUcF"
     },
     {
      "t": "p",
@@ -467,6 +519,18 @@
     {
      "t": "li",
      "html": "Load the Arduino sketch through the Arduino IDE, ensuring the DFPlayer SD card contains the pre-recorded distance audio files (I created the Audio files using AI TTS tool in the references section below)."
+    },
+    {
+     "t": "h",
+     "text": "Proof of functionality!"
+    },
+    {
+     "t": "video",
+     "drive": "1xT9EOiR7PNr1aH7sf0-65iZoEbJV94vW"
+    },
+    {
+     "t": "video",
+     "drive": "1EXBbtcJrE4PRe24ChSbNOTAzccD_SYVL"
     }
    ]
   },
@@ -489,12 +553,6 @@
     {
      "t": "p",
      "html": "I’ll highlight the most time-consuming task I tackled. Initially, I was inspired by online resources to embed the audio numbers directly in the code and use the Arduino PCM library. This approach plays back uncompressed 8-bit PCM (Pulse-Code Modulation) audio through a single digital output pin and a simple low-pass filter—just a resistor and capacitor or a small speaker. The plan would have allowed me to eliminate the bulky DFPlayer and further reduce the device’s size."
-    },
-    {
-     "t": "img",
-     "src": "/journals/alaa-soliman-rolly/02.webp",
-     "w": 800,
-     "h": 446
     },
     {
      "t": "p",
@@ -597,6 +655,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://www.youtube.com/watch?v=_45VomiyUk0\" rel=\"nofollow ugc noopener\" target=\"_blank\">https://www.youtube.com/watch?v=_45VomiyUk0</a>"
+    },
+    {
+     "t": "p",
+     "html": "What is the Difference between Absolute and Incremental Encoders?"
     },
     {
      "t": "p",

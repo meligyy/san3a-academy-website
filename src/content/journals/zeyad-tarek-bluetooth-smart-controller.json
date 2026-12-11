@@ -63,7 +63,7 @@
   }
  },
  "videos": [],
- "words": 1679,
+ "words": 1709,
  "thin": false,
  "excerpt": "I have long been interested in smart devices that are controlled remotely, as I see them in many devices around me, and thus I was inspired to want them to be controlled via a smartphone.",
  "parts": [
@@ -99,6 +99,26 @@
   {
    "key": "construction",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "UltiMaker Cura"
+    },
+    {
+     "t": "p",
+     "html": "RD_Work"
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
+    },
     {
      "t": "p",
      "html": "The first thing I made was the first part, which was the horizontal part of the car, and I began to take into account the presence of different things that would be installed on this part."
@@ -159,6 +179,10 @@
     },
     {
      "t": "p",
+     "html": "DXF"
+    },
+    {
+     "t": "p",
      "html": "STL"
     }
    ]
@@ -167,12 +191,20 @@
    "key": "electronics",
    "blocks": [
     {
+     "t": "h",
+     "text": "Bluetooth module application"
+    },
+    {
      "t": "p",
      "html": "The forms of data that will be sent to the Arduino"
     },
     {
      "t": "p",
      "html": "The type of data that will be sent to the Bluetooth module"
+    },
+    {
+     "t": "p",
+     "html": "Circuit diagram"
     },
     {
      "t": "img",
@@ -185,8 +217,28 @@
      "html": "Arduino Uno"
     },
     {
+     "t": "p",
+     "html": "Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "Step Down Converter"
+    },
+    {
+     "t": "p",
+     "html": "LM298"
+    },
+    {
+     "t": "p",
+     "html": "Battery 9v"
+    },
+    {
      "t": "h",
      "text": "Bluetooth Module"
+    },
+    {
+     "t": "h",
+     "text": "Wires male female"
     },
     {
      "t": "p",
@@ -494,12 +546,16 @@
      "html": "delay(50);"
     },
     {
-     "t": "p",
-     "html": "}"
+     "t": "h",
+     "text": "Step 1"
     },
     {
      "t": "p",
      "html": "First, I defined all the variables in my code and defined the type of data that would be sent through the Bluetooth module"
+    },
+    {
+     "t": "h",
+     "text": "Step 3"
     },
     {
      "t": "p",
@@ -511,6 +567,14 @@
     },
     {
      "t": "p",
+     "html": "Step 5"
+    },
+    {
+     "t": "h",
+     "text": "Step 2"
+    },
+    {
+     "t": "p",
      "html": "The void setup() function is a pre-defined function in the Arduino programming language that is executed once when the board is powered on or reset. The setup() function is used to initialize the board and set up any necessary configurations or variables before the main program loop begins executing in the void loop() function."
     },
     {
@@ -518,8 +582,16 @@
      "html": "In my Void Setup, I defined each IN of the motor drive and defined the servo pin, which is bin 9."
     },
     {
+     "t": "h",
+     "text": "Step 4"
+    },
+    {
      "t": "p",
      "html": "If data 1 is sent from the Bluetooth module to the Arduino, the car is stopped, if 2 is sent, the car is started forward, if 3 is sent, the car is started in reverse, and if 5 is sent, the arm is raised up and 6 is sent, the arm is lowered down."
+    },
+    {
+     "t": "p",
+     "html": "Step 6"
     }
    ]
   },
@@ -549,6 +621,22 @@
     {
      "t": "p",
      "html": "Connecting motor wires"
+    },
+    {
+     "t": "p",
+     "html": "Testing the motors"
+    },
+    {
+     "t": "p",
+     "html": "electrical circuit"
+    },
+    {
+     "t": "p",
+     "html": "Battery wires"
+    },
+    {
+     "t": "p",
+     "html": "Side assembly"
     }
    ]
   },

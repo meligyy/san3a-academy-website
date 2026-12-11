@@ -49,8 +49,24 @@
   }
  ],
  "cover": null,
- "videos": [],
- "words": 1925,
+ "videos": [
+  {
+   "drive": "1-vITVUW6V1PI2OqlzoLpsNy9KN4Rk_Qp"
+  },
+  {
+   "drive": "1hPmHkin26-fnyD6xIpPb4mb5S4tTVZrD"
+  },
+  {
+   "drive": "1Wsv3ZJHi0Gxt0eXgcLiHT5QkyZSYB51Z"
+  },
+  {
+   "drive": "1qLuBtk-9S1WsFz1vA5gD0OQkMO2mH_PE"
+  }
+ ],
+ "demo": {
+  "drive": "1hPmHkin26-fnyD6xIpPb4mb5S4tTVZrD"
+ },
+ "words": 1981,
  "thin": false,
  "excerpt": "The project is about designing a smart lock for office drawers using a solenoid lock, controlled by an encrypted card and keypad. The goal is to enhance security and ease of access to stored items…",
  "parts": [
@@ -116,11 +132,39 @@
    "blocks": [
     {
      "t": "p",
+     "html": "For design"
+    },
+    {
+     "t": "p",
+     "html": "RFID Block"
+    },
+    {
+     "t": "p",
+     "html": "Relay Block"
+    },
+    {
+     "t": "p",
+     "html": "Solenoid Block"
+    },
+    {
+     "t": "p",
+     "html": "Mini Bread Board Block"
+    },
+    {
+     "t": "h",
+     "text": "Arduino Block"
+    },
+    {
+     "t": "p",
      "html": "🦾You can get all blocks via grab cad website step file extension."
     },
     {
      "t": "p",
      "html": "Source of inspiration"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://youtube.com/shorts/U4XsQTJcDpc?si=8uohmjNbrAsDAPM2\" rel=\"nofollow ugc noopener\" target=\"_blank\">Hidden/Invisible RFID Card Lock For Drawer,Cabinet or Wardrobe By Escozor</a>"
     },
     {
      "t": "p",
@@ -239,6 +283,30 @@
      "html": "After that, I positioned all the components in their places and sketched the cover with its holes for screw fastening"
     },
     {
+     "t": "p",
+     "html": "3D Printer"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Laser cutter"
+    },
+    {
+     "t": "p",
+     "html": "MDF 3 MM"
+    },
+    {
+     "t": "p",
+     "html": "Cura"
+    },
+    {
+     "t": "p",
+     "html": "Laser CAD"
+    },
+    {
      "t": "h",
      "text": "1. Preparing the 3D Model"
     },
@@ -289,6 +357,10 @@
     {
      "t": "li",
      "html": "The printer started building the layers gradually until the final model was complete."
+    },
+    {
+     "t": "h",
+     "text": "5. Removing and Finishing the Part"
     },
     {
      "t": "li",
@@ -347,6 +419,10 @@
      "html": "Speed: Set to 10 mm/s, which provides a clean and accurate cut."
     },
     {
+     "t": "h",
+     "text": "3. Uploading the File to the Machine"
+    },
+    {
      "t": "li",
      "html": "The file was imported into LaserCAD software and positioned correctly on the workspace."
     },
@@ -383,6 +459,10 @@
      "html": "The dimensions and edge quality were checked to ensure accuracy, with no excessive burns."
     },
     {
+     "t": "video",
+     "drive": "1-vITVUW6V1PI2OqlzoLpsNy9KN4Rk_Qp"
+    },
+    {
      "t": "p",
      "html": "\"I left the white plastic part to 3D print overnight in the lab... and picked it up the next day with a free layer of dust and mystery stains!\" 😅"
     }
@@ -397,7 +477,47 @@
     },
     {
      "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Relay"
+    },
+    {
+     "t": "p",
+     "html": "RFID"
+    },
+    {
+     "t": "p",
+     "html": "threded insert m3"
+    },
+    {
+     "t": "p",
+     "html": "Mini Bread board"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "USB Cable"
+    },
+    {
+     "t": "p",
+     "html": "12 v power supply"
+    },
+    {
+     "t": "h",
+     "text": "M3 screws *6mm"
+    },
+    {
+     "t": "p",
      "html": "You can Follow this diagram to connect the circuit"
+    },
+    {
+     "t": "p",
+     "html": "Solenoid lock 12v"
     },
     {
      "t": "p",
@@ -658,6 +778,10 @@
      "html": "✅ Show \"Tap RFID Tag on reader\" on the computer screen."
     },
     {
+     "t": "h",
+     "text": "🔹 Main Code (loop())"
+    },
+    {
      "t": "p",
      "html": "📌 This loop runs forever, checking for new RFID cards."
     },
@@ -748,6 +872,23 @@
     {
      "t": "p",
      "html": "📌 This prevents the reader from continuously detecting the same card."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "video",
+     "drive": "1hPmHkin26-fnyD6xIpPb4mb5S4tTVZrD"
+    },
+    {
+     "t": "video",
+     "drive": "1Wsv3ZJHi0Gxt0eXgcLiHT5QkyZSYB51Z"
+    },
+    {
+     "t": "video",
+     "drive": "1qLuBtk-9S1WsFz1vA5gD0OQkMO2mH_PE"
     }
    ]
   },

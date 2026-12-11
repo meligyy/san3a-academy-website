@@ -98,7 +98,10 @@
    "yt": "HdTLIE0NK2c"
   }
  ],
- "words": 2623,
+ "demo": {
+  "yt": "r9_SX9H8wmI"
+ },
+ "words": 2687,
  "thin": false,
  "excerpt": "We all know how difficult it is to make a 5-10-year-old child sit for some time to finish his homework, and for that, I want to help others.",
  "parts": [
@@ -143,14 +146,8 @@
      "html": "The software helped me to design and present my idea."
     },
     {
-     "t": "img",
-     "src": "/journals/omnia-siah-homework-helper/01.webp",
-     "w": 270,
-     "h": 277
-    },
-    {
-     "t": "p",
-     "html": "Autodesk Fusion 360"
+     "t": "h",
+     "text": "Autodesk Fusion 360"
     },
     {
      "t": "p",
@@ -163,6 +160,10 @@
     {
      "t": "p",
      "html": "I made the first rule \"crate component\"."
+    },
+    {
+     "t": "h",
+     "text": "STEP 1"
     },
     {
      "t": "p",
@@ -241,6 +242,10 @@
      "html": "After that I made a new copy of the hand."
     },
     {
+     "t": "h",
+     "text": "STEP 3"
+    },
+    {
      "t": "p",
      "html": "using the DFX extension I could save all surfaces that I need as DFX to cut them with a laser machine."
     },
@@ -257,6 +262,10 @@
      "text": "Tool Chain"
     },
     {
+     "t": "h",
+     "text": "Ultimaker Cura"
+    },
+    {
      "t": "p",
      "html": "The software helped me to prepare my design for a 3D printer."
     },
@@ -266,11 +275,19 @@
     },
     {
      "t": "p",
+     "html": "laserWork"
+    },
+    {
+     "t": "h",
+     "text": "3D printer"
+    },
+    {
+     "t": "p",
      "html": "The machine helped me to implement my design."
     },
     {
      "t": "img",
-     "src": "/journals/omnia-siah-homework-helper/02.webp",
+     "src": "/journals/omnia-siah-homework-helper/01.webp",
      "w": 284,
      "h": 177
     },
@@ -279,12 +296,20 @@
      "html": "Laser Cutting"
     },
     {
+     "t": "h",
+     "text": "PLA"
+    },
+    {
      "t": "p",
      "html": "The material helped me to implement my design in 3D printing."
     },
     {
      "t": "p",
      "html": "The material that helped me to implement my design in laser cutting."
+    },
+    {
+     "t": "h",
+     "text": "plywood 3mm"
     },
     {
      "t": "p",
@@ -321,6 +346,10 @@
     {
      "t": "p",
      "html": "scan power 👉 25 speed 👉 300"
+    },
+    {
+     "t": "h",
+     "text": "STEP 3"
     },
     {
      "t": "p",
@@ -369,6 +398,10 @@
     {
      "t": "p",
      "html": "4-Build plate: adhesion."
+    },
+    {
+     "t": "h",
+     "text": "First 3D Printing"
     },
     {
      "t": "p",
@@ -440,32 +473,36 @@
      "text": "The brine off electronic circut"
     },
     {
+     "t": "p",
+     "html": "Arduino uno and usb"
+    },
+    {
      "t": "h",
      "text": "Action components"
     },
     {
-     "t": "h",
-     "text": "Neopixel bar 8 led as a counter for finishing tasks."
+     "t": "p",
+     "html": "Neopixel bar 8 led as a counter for finishing tasks."
     },
     {
-     "t": "h",
-     "text": "LCD i2c for previewing the tasks number menu."
+     "t": "p",
+     "html": "LCD i2c for previewing the tasks number menu."
     },
     {
-     "t": "h",
-     "text": "the buzzer sound sounds when the child completes the task."
+     "t": "p",
+     "html": "the buzzer sound sounds when the child completes the task."
     },
     {
      "t": "h",
      "text": "Input components"
     },
     {
-     "t": "h",
-     "text": "On-off switch to open or close game."
+     "t": "p",
+     "html": "On-off switch to open or close game."
     },
     {
-     "t": "h",
-     "text": "joystick to choose the task number from the menu."
+     "t": "p",
+     "html": "joystick to choose the task number from the menu."
     },
     {
      "t": "h",
@@ -474,6 +511,10 @@
     {
      "t": "p",
      "html": "I chose to use a 9V regulator because the Arduino needs from 5V to 12V, and the rest of the components in the circuit need 5V."
+    },
+    {
+     "t": "p",
+     "html": "9V adaptor"
     },
     {
      "t": "p",
@@ -794,8 +835,12 @@
      "html": "1-Assemble the four sides with the front face and install the arms on both sides of the board in the slots designated for them."
     },
     {
+     "t": "p",
+     "html": "Front view after installation."
+    },
+    {
      "t": "img",
-     "src": "/journals/omnia-siah-homework-helper/03.webp",
+     "src": "/journals/omnia-siah-homework-helper/02.webp",
      "w": 800,
      "h": 1314
     },
@@ -808,8 +853,12 @@
      "html": "3- Install the joystick in it's designated location"
     },
     {
+     "t": "p",
+     "html": "Front view after installation."
+    },
+    {
      "t": "img",
-     "src": "/journals/omnia-siah-homework-helper/04.webp",
+     "src": "/journals/omnia-siah-homework-helper/03.webp",
      "w": 800,
      "h": 1164
     },
@@ -818,12 +867,32 @@
      "html": "4- Installing the neopixel in the place designated for it."
     },
     {
+     "t": "h",
+     "text": "Front view after installation"
+    },
+    {
      "t": "p",
      "html": "Place the board and Arduino in place and install them."
     },
     {
      "t": "p",
+     "html": "front"
+    },
+    {
+     "t": "p",
+     "html": "side 1"
+    },
+    {
+     "t": "h",
+     "text": "side 2"
+    },
+    {
+     "t": "p",
      "html": "The bottom is where the on and off switch is located."
+    },
+    {
+     "t": "p",
+     "html": "back"
     }
    ]
   },
@@ -960,6 +1029,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/drive/folders/1G2KJsXsMkAWK4x6CXZcfIop3ADwaijhG?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">final code</a>"
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://drive.google.com/file/d/1KtSrWtBhbfe6Uz9BjY0ELwggMYvnMqfw/view?usp=drive_link\" rel=\"nofollow ugc noopener\" target=\"_blank\">3D printing file</a>"
     }
    ]
   }

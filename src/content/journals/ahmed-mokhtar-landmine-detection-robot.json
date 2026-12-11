@@ -58,8 +58,18 @@
    "h": 480
   }
  },
- "videos": [],
- "words": 3508,
+ "videos": [
+  {
+   "drive": "1jBQX9l96Hy5pg3tet5_Cxz7R85MzefJx"
+  },
+  {
+   "drive": "1R-KfrOhDpbbUgt51-GoVpYMwvLEnKNba"
+  },
+  {
+   "drive": "1fW9KlA3VSU1wRleqUICLsfR0ztGQIm0q"
+  }
+ ],
+ "words": 3540,
  "thin": false,
  "excerpt": "My final project is to build a landmine detection robot. I am excited to work on this project as it combines my interests in robotics and humanitarian issues, and I believe it has the potential to…",
  "parts": [
@@ -118,7 +128,15 @@
     },
     {
      "t": "p",
+     "html": "For Designing Process"
+    },
+    {
+     "t": "p",
      "html": "2- RdWorks"
+    },
+    {
+     "t": "p",
+     "html": "For Laser Cutting Preparing"
     },
     {
      "t": "p",
@@ -126,15 +144,31 @@
     },
     {
      "t": "p",
+     "html": "For 3D Printing Prepari"
+    },
+    {
+     "t": "p",
      "html": "4- Arduino IDE"
+    },
+    {
+     "t": "p",
+     "html": "For Programing"
     },
     {
      "t": "p",
      "html": "4- Fritzing"
     },
     {
+     "t": "h",
+     "text": "Circuit Wiring"
+    },
+    {
      "t": "p",
      "html": "Free Hand Sketch For the design"
+    },
+    {
+     "t": "h",
+     "text": "Robot Base"
     },
     {
      "t": "p",
@@ -157,8 +191,16 @@
      "html": "Later I made other Circles to be closer to the motors"
     },
     {
+     "t": "h",
+     "text": "Robot Top"
+    },
+    {
      "t": "p",
      "html": "The top outer dimensions are the same as the base but I don't need more than one circle to enter servo motor wires"
+    },
+    {
+     "t": "h",
+     "text": "Robot Side /legs"
     },
     {
      "t": "p",
@@ -170,11 +212,19 @@
     },
     {
      "t": "p",
+     "html": "Import Component"
+    },
+    {
+     "t": "p",
      "html": "Start Importing the Components"
     },
     {
      "t": "p",
      "html": "make suitable holes for components fixation using Project Feature"
+    },
+    {
+     "t": "h",
+     "text": "Final Assembly"
     },
     {
      "t": "p",
@@ -213,6 +263,10 @@
      "html": "Name the file and download it to the machine"
     },
     {
+     "t": "video",
+     "drive": "1jBQX9l96Hy5pg3tet5_Cxz7R85MzefJx"
+    },
+    {
      "t": "p",
      "html": "Here Is the cutting process"
     },
@@ -233,6 +287,14 @@
     {
      "t": "p",
      "html": "I download an open source Ultrasonic and servo motor mounting and edit their orientation to be like that"
+    },
+    {
+     "t": "p",
+     "html": "Prepare for slicing"
+    },
+    {
+     "t": "h",
+     "text": "Slicing"
     },
     {
      "t": "p",
@@ -257,6 +319,10 @@
      "html": "(Mukh.11g.78mins)"
     },
     {
+     "t": "video",
+     "drive": "1R-KfrOhDpbbUgt51-GoVpYMwvLEnKNba"
+    },
+    {
      "t": "p",
      "html": "Printing Process"
     }
@@ -273,23 +339,39 @@
     },
     {
      "t": "p",
-     "html": "The Arduino board serves as the brain of the landmine detection robot. It is responsible for processing the input from the magnetic sensor, as well as controlling the movement of the robot using the L298N motor driver. It also communicates with the remote control device through the Bluetooth module."
+     "html": "1- Components"
     },
     {
      "t": "p",
-     "html": "4x Mini DC Gearbox Motors"
+     "html": "Circuit Wiring Diagram"
+    },
+    {
+     "t": "h",
+     "text": "Arduino Uno"
+    },
+    {
+     "t": "p",
+     "html": "The Arduino board serves as the brain of the landmine detection robot. It is responsible for processing the input from the magnetic sensor, as well as controlling the movement of the robot using the L298N motor driver. It also communicates with the remote control device through the Bluetooth module."
+    },
+    {
+     "t": "h",
+     "text": "4x Mini DC Gearbox Motors"
     },
     {
      "t": "p",
      "html": "The 4 DC motors are used to drive the robot's 4 wheels. They receive power from the L298N motor driver and allow the robot to move across various terrains."
     },
     {
+     "t": "h",
+     "text": "4x Robot Wheel 65x26mm"
+    },
+    {
      "t": "p",
      "html": "The 4 wheels are attached to the DC motors and allow the robot to move across various terrains"
     },
     {
-     "t": "p",
-     "html": "Magnetic Sensor (magnetic Reed Switch)"
+     "t": "h",
+     "text": "Magnetic Sensor (magnetic Reed Switch)"
     },
     {
      "t": "p",
@@ -304,36 +386,64 @@
      "html": "The L298N motor driver is used to control the movement of the robot. It takes input signals from the Arduino board and converts them into outputs that can drive the motors of the robot. It allows the robot to move forward, backward, turn left, and turn right."
     },
     {
-     "t": "p",
-     "html": "I2C LCD"
+     "t": "h",
+     "text": "I2C LCD"
     },
     {
      "t": "li",
      "html": "The I2C LCD display provides feedback on the status of the robot, such as the battery level, the sensitivity of the magnetic sensor, and the location of any detected landmines. It allows the user to monitor the status of the robot and make adjustments as needed."
     },
     {
+     "t": "h",
+     "text": "Micro Servo Motor"
+    },
+    {
      "t": "p",
      "html": "The servo motor is used to control the direction of the ultrasonic sensor. It allows the sensor to scan the surrounding area and detect obstacles in different directions."
+    },
+    {
+     "t": "h",
+     "text": "Ultrasonic Sensor"
     },
     {
      "t": "p",
      "html": "The ultrasonic sensor is used to detect obstacles in the path of the robot. It emits high-frequency sound waves and measures the time it takes for the sound waves to bounce back from an obstacle, allowing the robot to determine the distance to the obstacle."
     },
     {
+     "t": "h",
+     "text": "Bluetooth Module HC-05"
+    },
+    {
      "t": "p",
      "html": "The Bluetooth module enables wireless communication between the robot and the remote control device. It allows the user to control the movement of the robot and receive"
+    },
+    {
+     "t": "h",
+     "text": "Red Led"
     },
     {
      "t": "p",
      "html": "The red LED is an optional component that can be used to indicate when a landmine is detected. It can be connected to a digital pin on the Arduino board and be programmed to turn on when a landmine is detected."
     },
     {
+     "t": "h",
+     "text": "Buzzer"
+    },
+    {
      "t": "p",
      "html": "The buzzer is used to alert the user when a landmine is detected. It emits a sound that indicates the presence of a landmine, allowing the user to take appropriate action."
     },
     {
+     "t": "h",
+     "text": "Jumper Wires"
+    },
+    {
      "t": "p",
      "html": "The jumper wires are used to connect the components to the Arduino board and the breadboard. They provide a flexible and convenient way to connect the various components together."
+    },
+    {
+     "t": "h",
+     "text": "Small Breadboard"
     },
     {
      "t": "p",
@@ -382,6 +492,14 @@
     {
      "t": "li",
      "html": "To power both the 5V components and the motors and wheels, you can use a voltage regulator or a power distribution board to regulate the voltage and distribute power to the different components."
+    },
+    {
+     "t": "video",
+     "drive": "1fW9KlA3VSU1wRleqUICLsfR0ztGQIm0q"
+    },
+    {
+     "t": "p",
+     "html": "Project Testing"
     }
    ]
   },
@@ -407,6 +525,10 @@
     {
      "t": "p",
      "html": "Similarly, the magnetic sensor, LED, buzzer, and other components are defined with their respective pins so that the code knows which pins to read from or write to when interacting with these components. This also helps to ensure that the components are wired correctly and consistently, which can prevent errors and make the code more reliable."
+    },
+    {
+     "t": "p",
+     "html": "#include &lt;Wire.h&gt;"
     },
     {
      "t": "p",
@@ -634,6 +756,10 @@
     },
     {
      "t": "p",
+     "html": "int sensorValue = analogRead(Sensor);"
+    },
+    {
+     "t": "p",
      "html": "This line uses the `analogRead()` function to read the value of the magnetic sensor connected to the `Sensor` analog input pin and store the value in the `sensorValue` variable."
     },
     {
@@ -722,6 +848,10 @@
      "html": "Clear the printed Parts form supports"
     },
     {
+     "t": "p",
+     "html": "Mounting Ultrasonic and servo"
+    },
+    {
      "t": "img",
      "src": "/journals/ahmed-mokhtar-landmine-detection-robot/04.webp",
      "w": 800,
@@ -732,6 +862,10 @@
      "html": "Mounting The Magnetic Sensor"
     },
     {
+     "t": "p",
+     "html": "Start Assembly"
+    },
+    {
      "t": "img",
      "src": "/journals/ahmed-mokhtar-landmine-detection-robot/05.webp",
      "w": 800,
@@ -740,6 +874,18 @@
     {
      "t": "p",
      "html": "Fixing Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Fixing the LCD"
+    },
+    {
+     "t": "p",
+     "html": "Fixing The Motors"
+    },
+    {
+     "t": "h",
+     "text": "Connect Wheels With it"
     },
     {
      "t": "p",

@@ -94,7 +94,7 @@
    "yt": "0aBS6jLyvxI"
   }
  ],
- "words": 4020,
+ "words": 4046,
  "thin": false,
  "excerpt": "My project, named Ludus, is an innovative twist on the classic game of Tic-Tac-Toe. It uses joystick modules and an 8×8 NeoPixel RGB LED matrix to create an interactive experience where the game is…",
  "parts": [
@@ -131,10 +131,8 @@
    "key": "construction",
    "blocks": [
     {
-     "t": "img",
-     "src": "/journals/ahmed-abdellah-ludus/01.webp",
-     "w": 316,
-     "h": 316
+     "t": "h",
+     "text": "LaserCAD"
     },
     {
      "t": "p",
@@ -389,7 +387,15 @@
     },
     {
      "t": "p",
+     "html": "Importing components"
+    },
+    {
+     "t": "p",
      "html": "Mounting components"
+    },
+    {
+     "t": "p",
+     "html": "Hello, Ludus!"
     },
     {
      "t": "p",
@@ -549,6 +555,10 @@
   {
    "key": "electronics",
    "blocks": [
+    {
+     "t": "p",
+     "html": "Circuit simulation on TinkerCAD"
+    },
     {
      "t": "h",
      "text": "Description of the Electronic Circuit for Ludus"
@@ -729,14 +739,38 @@
      "html": "OLED ( LCD I2C)"
     },
     {
+     "t": "p",
+     "html": "Arduino UNO"
+    },
+    {
+     "t": "p",
+     "html": "Small Breadboard"
+    },
+    {
+     "t": "p",
+     "html": "OLED 0.96 inch"
+    },
+    {
+     "t": "p",
+     "html": "Joystick module"
+    },
+    {
      "t": "img",
-     "src": "/journals/ahmed-abdellah-ludus/02.webp",
+     "src": "/journals/ahmed-abdellah-ludus/01.webp",
      "w": 800,
      "h": 600
     },
     {
      "t": "p",
      "html": "Neopixel 8*8"
+    },
+    {
+     "t": "p",
+     "html": "Buzzer"
+    },
+    {
+     "t": "h",
+     "text": "Jumper wires"
     },
     {
      "t": "p",
@@ -840,6 +874,10 @@
     {
      "t": "p",
      "html": "DC-DC Step-down module"
+    },
+    {
+     "t": "p",
+     "html": "On/Off switch"
     }
    ]
   },
@@ -1535,6 +1573,10 @@
     {
      "t": "li",
      "html": "A huge thank you to Abdelrahman Oraby and Mahmoud Walid for their constant support. I asked Abdelrahman to help me figure out the idea of the DC-DC Stepdown module and he guided me through what to with it, Yasen helped me with its connection. Abdelrahman helped with the Neopixel pins as my design required to have the pins in a specific angle."
+    },
+    {
+     "t": "p",
+     "html": "Fixing the NeoPixel pins"
     }
    ]
   },
@@ -1572,6 +1614,10 @@
     {
      "t": "p",
      "html": "Cursor moving diagonally only"
+    },
+    {
+     "t": "h",
+     "text": "Debugging the joystick"
     },
     {
      "t": "p",

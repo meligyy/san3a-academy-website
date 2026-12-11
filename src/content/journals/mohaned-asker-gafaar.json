@@ -58,8 +58,42 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 3055,
+ "videos": [
+  {
+   "drive": "1gzIqI18hBfdmkOL39rNiJzWpGEU8XoHd"
+  },
+  {
+   "drive": "1G73_g6sSa1_H-XVMbMDg0lnVoe0T4g1p"
+  },
+  {
+   "drive": "1bh9fV4JHivdlNUeeL-JVK0sUFJEpu99b"
+  },
+  {
+   "drive": "1BX3pCVxwDOwjCzbbtTcs66Lc2YAU4unu"
+  },
+  {
+   "drive": "1DqU_WDaiJSuB8oqKJgxy8U3Qfj8srTFj"
+  },
+  {
+   "drive": "1XjAkurcwrsVzy47Vc-IfZroFH0yIYlZT"
+  },
+  {
+   "drive": "1rkwhy09SKTaVYjPqp4FE5kkDk-0USwId"
+  },
+  {
+   "drive": "1H0NNEerRDcBmol4mT-Eb8xNKlGWS2o1-"
+  },
+  {
+   "drive": "1G4UZiZujRUwxEm3in46NSHrH7EY2wkXW"
+  },
+  {
+   "drive": "1L3SIu4i0UkAUNQeeTlYK6-HdKwxggg7n"
+  }
+ ],
+ "demo": {
+  "drive": "1H0NNEerRDcBmol4mT-Eb8xNKlGWS2o1-"
+ },
+ "words": 3056,
  "thin": false,
  "excerpt": "I have always wanted to build a humanoid robot and have a keen interest in calibrating motor motion for various mechanisms.",
  "parts": [
@@ -287,6 +321,10 @@
      "lvl": 1
     },
     {
+     "t": "video",
+     "drive": "1gzIqI18hBfdmkOL39rNiJzWpGEU8XoHd"
+    },
+    {
      "t": "p",
      "html": "This is a video of the process"
     },
@@ -358,8 +396,16 @@
      "html": "Copy the foot to create the other foot."
     },
     {
+     "t": "video",
+     "drive": "1G73_g6sSa1_H-XVMbMDg0lnVoe0T4g1p"
+    },
+    {
      "t": "p",
      "html": "After finishing the sketches I extruded them and joint them together."
+    },
+    {
+     "t": "video",
+     "drive": "1bh9fV4JHivdlNUeeL-JVK0sUFJEpu99b"
     },
     {
      "t": "p",
@@ -370,8 +416,20 @@
      "html": "The final outcome after adding appearance"
     },
     {
+     "t": "h",
+     "text": "PLA"
+    },
+    {
      "t": "p",
      "html": "The material I used is Plywood 3m Thickness sheets for laser cutting and white PLA Filament for the 3D printer."
+    },
+    {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
+     "t": "h",
+     "text": "Cura"
     },
     {
      "t": "p",
@@ -386,6 +444,10 @@
      "html": "Cura helps me slice and generate the .gcode file extension that the printer uses."
     },
     {
+     "t": "h",
+     "text": "Lasercad"
+    },
+    {
      "t": "p",
      "html": "A laser cutter is a machine that uses a laser beam to cut into some sheets of wood or acrylic."
     },
@@ -394,8 +456,20 @@
      "html": "I connected my laptop to the machine, opened it, downloaded the file, replaced the sheet properly, checked the focus, and checked the air suction. After these steps, I set the origin and clicked on the box bottom to check if the design would fit on the sheet and finally clicked on start closed the door of the machine, and waited for it to finish cutting while watching it carefully."
     },
     {
+     "t": "h",
+     "text": "Laser Cutting Machine"
+    },
+    {
      "t": "p",
      "html": "This is the process of laser cutting the parts."
+    },
+    {
+     "t": "video",
+     "drive": "1BX3pCVxwDOwjCzbbtTcs66Lc2YAU4unu"
+    },
+    {
+     "t": "video",
+     "drive": "1DqU_WDaiJSuB8oqKJgxy8U3Qfj8srTFj"
     },
     {
      "t": "p",
@@ -412,12 +486,35 @@
      "html": "I wanted to color the parts so I sprayed them with black spray to complete the final look of my robot."
     },
     {
+     "t": "video",
+     "drive": "1XjAkurcwrsVzy47Vc-IfZroFH0yIYlZT"
+    },
+    {
      "t": "p",
      "html": "I upload the G-code that I generate from Cura and the machine starts to heat up and start to print the filament layer by layer as the design to make a 3D model of it."
     },
     {
+     "t": "h",
+     "text": "3D Printing Machine"
+    },
+    {
      "t": "p",
      "html": "Then I fabricated the 3D-printed Parts. Unfortunately, I faced a challenge with the machine and I had to print them again in FabLab Egypt."
+    },
+    {
+     "t": "video",
+     "drive": "1rkwhy09SKTaVYjPqp4FE5kkDk-0USwId"
+    }
+   ]
+  },
+  {
+   "key": "electronics",
+   "blocks": [
+    {
+     "t": "img",
+     "src": "/journals/mohaned-asker-gafaar/02.webp",
+     "w": 800,
+     "h": 1066
     },
     {
      "t": "p",
@@ -617,8 +714,16 @@
    "key": "programming",
    "blocks": [
     {
+     "t": "h",
+     "text": "Blocky IDE"
+    },
+    {
      "t": "p",
      "html": "I used Arduino IDE to code my circuit with the help of Blocky IDE from the open-source Otto which I took the dances and the moves."
+    },
+    {
+     "t": "h",
+     "text": "Arduino IDE"
     },
     {
      "t": "p",
@@ -1206,10 +1311,8 @@
      "html": "The Final Outcome:"
     },
     {
-     "t": "img",
-     "src": "/journals/mohaned-asker-gafaar/02.webp",
-     "w": 800,
-     "h": 1066
+     "t": "video",
+     "drive": "1H0NNEerRDcBmol4mT-Eb8xNKlGWS2o1-"
     }
    ]
   },
@@ -1319,10 +1422,12 @@
      "lvl": 1
     },
     {
-     "t": "img",
-     "src": "/journals/mohaned-asker-gafaar/03.webp",
-     "w": 800,
-     "h": 1066
+     "t": "video",
+     "drive": "1G4UZiZujRUwxEm3in46NSHrH7EY2wkXW"
+    },
+    {
+     "t": "video",
+     "drive": "1L3SIu4i0UkAUNQeeTlYK6-HdKwxggg7n"
     }
    ]
   },

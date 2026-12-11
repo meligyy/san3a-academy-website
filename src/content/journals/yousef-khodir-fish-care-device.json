@@ -58,8 +58,33 @@
    "h": 480
   }
  },
- "videos": [],
- "words": 1933,
+ "videos": [
+  {
+   "drive": "13H39t1ISvG7RxK-ueV4RX_vqb-Aiz3yf"
+  },
+  {
+   "drive": "13LKyCTyYYQ_61JCH98Yr07Vh5g2en7_v"
+  },
+  {
+   "drive": "1ObPinFkHSULLUnFlbSg-F8C8ektnnr6F"
+  },
+  {
+   "drive": "1GY1PZNg2xTk95D79_D80kEauAVqpBbDI"
+  },
+  {
+   "drive": "1OAEgpGIi4NvtcVZSB85Y_8a8eCSw5Vq3"
+  },
+  {
+   "drive": "147EZuBZKJteguTpQkVrePvZU_HyKpWhB"
+  },
+  {
+   "drive": "1-uzY1oJxusQ4UXgJ5q0OJj3YibLHh1KN"
+  }
+ ],
+ "demo": {
+  "drive": "1ObPinFkHSULLUnFlbSg-F8C8ektnnr6F"
+ },
+ "words": 1958,
  "thin": false,
  "excerpt": "My project idea is a small device that helps beginner fish owners take care of their fish by",
  "parts": [
@@ -131,6 +156,34 @@
     },
     {
      "t": "p",
+     "html": "Base"
+    },
+    {
+     "t": "p",
+     "html": "Lid"
+    },
+    {
+     "t": "p",
+     "html": "Back"
+    },
+    {
+     "t": "p",
+     "html": "Front"
+    },
+    {
+     "t": "p",
+     "html": "Side a"
+    },
+    {
+     "t": "p",
+     "html": "Side b"
+    },
+    {
+     "t": "h",
+     "text": "For 3d Part"
+    },
+    {
+     "t": "p",
      "html": "I started drawing a sketch over the back. And I gave it dimensions so that its width would be 3m greater than the thickness of the wood on each side."
     },
     {
@@ -150,8 +203,8 @@
      "html": "I drew a panel in the middle and used the mirror tool."
     },
     {
-     "t": "p",
-     "html": "Now the shape is ready"
+     "t": "h",
+     "text": "Now the shape is ready"
     },
     {
      "t": "p",
@@ -166,6 +219,10 @@
      "html": "After I extruded the sketches, I had the elements of the project, so i grounded the bottom so it would be easy to connect the rest of the elements and electronics to it, then I started connecting the elements and electronics to it so that the shape of the project gradually began to appear."
     },
     {
+     "t": "p",
+     "html": "For laser cuter"
+    },
+    {
      "t": "h",
      "text": "I used Plywood sheet for laser machine."
     },
@@ -174,8 +231,8 @@
      "html": "I used a laser cutting machine to cut the wood sheet and output the file that I modified using LaserCAD."
     },
     {
-     "t": "h",
-     "text": "I used LaserCAD to modify my design to cut it on the laser machine."
+     "t": "p",
+     "html": "I used LaserCAD to modify my design to cut it on the laser machine."
     },
     {
      "t": "p",
@@ -184,6 +241,10 @@
     {
      "t": "p",
      "html": "I marked the pieces in black, set the power to 65 and the speed to 10, and gave the engraving the color blue, set the power to 50 and the speed to 250"
+    },
+    {
+     "t": "video",
+     "drive": "13H39t1ISvG7RxK-ueV4RX_vqb-Aiz3yf"
     },
     {
      "t": "img",
@@ -208,6 +269,10 @@
      "html": "I used PLA filament for 3D printer."
     },
     {
+     "t": "h",
+     "text": "I entered the piece"
+    },
+    {
      "t": "p",
      "html": "Then I used the mirror tool to duplicate it."
     },
@@ -224,6 +289,10 @@
      "src": "/journals/yousef-khodir-fish-care-device/02.webp",
      "w": 800,
      "h": 800
+    },
+    {
+     "t": "video",
+     "drive": "13LKyCTyYYQ_61JCH98Yr07Vh5g2en7_v"
     }
    ]
   },
@@ -278,7 +347,15 @@
     },
     {
      "t": "p",
+     "html": "Jumper Wires."
+    },
+    {
+     "t": "p",
      "html": "LCD to display sensor measurements"
+    },
+    {
+     "t": "h",
+     "text": "Arduino Uno device controller"
     },
     {
      "t": "p",
@@ -295,6 +372,10 @@
     {
      "t": "p",
      "html": "I used fritzing to explain the circuit"
+    },
+    {
+     "t": "h",
+     "text": "Full Circuit"
     },
     {
      "t": "p",
@@ -467,6 +548,10 @@
      "html": "Then I connected the negative terminal of the LED to the same line as the 220 resistor that I had previously connected to the negative terminal of the board."
     },
     {
+     "t": "video",
+     "drive": "1ObPinFkHSULLUnFlbSg-F8C8ektnnr6F"
+    },
+    {
      "t": "p",
      "html": "I tested the circuit before connecting the LCD."
     },
@@ -477,6 +562,10 @@
     {
      "t": "p",
      "html": "Then I connected the SDA pin to the A4 pin of the Arduino, and I connected the SCL pin to the A5 pin of the Arduino"
+    },
+    {
+     "t": "video",
+     "drive": "1GY1PZNg2xTk95D79_D80kEauAVqpBbDI"
     },
     {
      "t": "p",
@@ -491,12 +580,24 @@
      "html": "Device Test"
     },
     {
+     "t": "video",
+     "drive": "1OAEgpGIi4NvtcVZSB85Y_8a8eCSw5Vq3"
+    },
+    {
      "t": "p",
      "html": "The temperature and turbidity are good"
     },
     {
+     "t": "video",
+     "drive": "147EZuBZKJteguTpQkVrePvZU_HyKpWhB"
+    },
+    {
      "t": "p",
      "html": "The turbidity is higher than usual, but not too much (the buzzer sound is relatively low)"
+    },
+    {
+     "t": "video",
+     "drive": "1-uzY1oJxusQ4UXgJ5q0OJj3YibLHh1KN"
     },
     {
      "t": "p",
@@ -541,8 +642,8 @@
      "html": "Then I passed the wire"
     },
     {
-     "t": "p",
-     "html": "Then I collected it again"
+     "t": "h",
+     "text": "Then I collected it again"
     },
     {
      "t": "p",
@@ -597,6 +698,10 @@
     {
      "t": "p",
      "html": "<a href=\"https://drive.google.com/drive/folders/1JShI8-wl3scQhNC7wYYFaAIDJUaAHSBG?usp=sharing\" rel=\"nofollow ugc noopener\" target=\"_blank\">All Component [f3d]</a>"
+    },
+    {
+     "t": "p",
+     "html": "You can follow my LinkedIn Account Yousef Khodeir"
     }
    ]
   }

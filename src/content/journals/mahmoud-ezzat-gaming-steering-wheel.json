@@ -51,11 +51,11 @@
  "cover": {
   "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/cover.jpg",
   "w": 1000,
-  "h": 750,
+  "h": 620,
   "thumb": {
    "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/thumb.webp",
    "w": 480,
-   "h": 360
+   "h": 298
   }
  },
  "videos": [
@@ -75,7 +75,10 @@
    "yt": "f5ogRVLXSLA"
   }
  ],
- "words": 474,
+ "demo": {
+  "yt": "f5ogRVLXSLA"
+ },
+ "words": 537,
  "thin": false,
  "excerpt": "I was a member of the Pixels team on the Projects and Competitions committee and it was my role to search for ideas for simulation-related projects that were not popular, and this idea was the best,…",
  "parts": [
@@ -144,12 +147,16 @@
      "text": "steering wheel sketch"
     },
     {
-     "t": "h",
-     "text": "I used this design mechanism to make my pedals"
+     "t": "p",
+     "html": "I used this design mechanism to make my pedals"
     },
     {
-     "t": "h",
-     "text": "and pedal base i used a this website to make it by my own dimensions"
+     "t": "p",
+     "html": "<a href=\"https://www.thingiverse.com/thing:4300675\" rel=\"nofollow ugc noopener\" target=\"_blank\">Pédale / Pedal / Throttle gas with potentiometer for go kart, ride on, power wheel by stephanemermet</a>"
+    },
+    {
+     "t": "p",
+     "html": "and pedal base i used a this website to make it by my own dimensions"
     },
     {
      "t": "p",
@@ -181,8 +188,8 @@
      "text": "the input :"
     },
     {
-     "t": "h",
-     "text": "potentiometer (for steering angle) potentiometer (for throttle angle) limit switch (for brake state)"
+     "t": "p",
+     "html": "potentiometer (for steering angle) potentiometer (for throttle angle) limit switch (for brake state)"
     },
     {
      "t": "h",
@@ -191,12 +198,6 @@
     {
      "t": "h",
      "text": "graphical action (control the pc game)"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mahmoud-ezzat-gaming-steering-wheel/01.webp",
-     "w": 498,
-     "h": 346
     },
     {
      "t": "h",
@@ -230,6 +231,10 @@
     {
      "t": "p",
      "html": "in the second photo\nmake a joystick button state decision depend on read the state of every input pin that was set up before\nread the analog value of A0 and A1 as an input sticks"
+    },
+    {
+     "t": "p",
+     "html": "the wiring"
     }
    ]
   },
@@ -245,8 +250,8 @@
      "html": "(pedals, pedals base, steering wheel, and steering wheel base)"
     },
     {
-     "t": "h",
-     "text": "integrate the wheel with the wheel base by potentiometer"
+     "t": "p",
+     "html": "integrate the wheel with the wheel base by potentiometer"
     },
     {
      "t": "video",

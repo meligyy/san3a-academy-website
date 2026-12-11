@@ -66,18 +66,21 @@
    "h": 547
   }
  },
- "videos": [],
- "words": 2248,
+ "videos": [
+  {
+   "drive": "1fXJBbPnVUKoVYTEhYYdC-VpxeWnWsQYA"
+  }
+ ],
+ "demo": {
+  "drive": "1fXJBbPnVUKoVYTEhYYdC-VpxeWnWsQYA"
+ },
+ "words": 2366,
  "thin": false,
  "excerpt": "",
  "parts": [
   {
    "key": "ideation",
    "blocks": [
-    {
-     "t": "h",
-     "text": "Include images and videos of similar projects"
-    },
     {
      "t": "li",
      "html": "The idea of my project is to build a smart cooking scale that works as a recipe assistant and guides users step by step while preparing food."
@@ -109,16 +112,6 @@
    "blocks": [
     {
      "t": "p",
-     "html": "Inspiration"
-    },
-    {
-     "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/01.webp",
-     "w": 500,
-     "h": 493
-    },
-    {
-     "t": "p",
      "html": "The inspiration for my project came from my personal interest in healthy eating, which I started focusing on at the beginning of 2025."
     },
     {
@@ -138,8 +131,16 @@
      "html": "Software"
     },
     {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
      "t": "h",
      "text": "Fritzing"
+    },
+    {
+     "t": "p",
+     "html": "Arduino"
     },
     {
      "t": "h",
@@ -147,11 +148,31 @@
     },
     {
      "t": "p",
+     "html": "RDWORKSV8"
+    },
+    {
+     "t": "p",
      "html": "Machines"
     },
     {
      "t": "p",
+     "html": "ElMalky Laser Cutter"
+    },
+    {
+     "t": "p",
+     "html": "PRUSA 3D Priter"
+    },
+    {
+     "t": "p",
      "html": "Material"
+    },
+    {
+     "t": "p",
+     "html": "PLYWOOD 3mm"
+    },
+    {
+     "t": "p",
+     "html": "3D Printing Filament"
     },
     {
      "t": "p",
@@ -234,8 +255,8 @@
      "text": "Right Side"
     },
     {
-     "t": "h",
-     "text": "Sketch of the connection for the Inclined part"
+     "t": "p",
+     "html": "Sketch of the connection for the Inclined part"
     },
     {
      "t": "h",
@@ -258,8 +279,8 @@
      "text": "Left Side"
     },
     {
-     "t": "h",
-     "text": "Copied the right side to the Left Part - I made a \"Copy\" and \"Paste New\""
+     "t": "p",
+     "html": "Copied the right side to the Left Part - I made a \"Copy\" and \"Paste New\""
     },
     {
      "t": "h",
@@ -366,48 +387,48 @@
      "text": "Inclined part"
     },
     {
-     "t": "h",
-     "text": "Sketch of the Inclined Part - Cut for the Screen and Joystick module."
+     "t": "p",
+     "html": "Sketch of the Inclined Part - Cut for the Screen and Joystick module."
     },
     {
      "t": "h",
      "text": "Assembly of all the parts"
     },
     {
-     "t": "h",
-     "text": "Assembly of all the parts with the Electronic Components"
+     "t": "p",
+     "html": "Assembly of all the parts with the Electronic Components"
     },
     {
      "t": "li",
      "html": "Dimensions are according to the Real Components"
     },
     {
-     "t": "h",
-     "text": "Assembly of all the parts with the Electronic Components"
+     "t": "p",
+     "html": "Assembly of all the parts with the Electronic Components"
     },
     {
      "t": "li",
      "html": "Dimensions are according to the Real Components"
     },
     {
-     "t": "h",
-     "text": "Assembly of all the parts with the Electronic Components"
+     "t": "p",
+     "html": "Assembly of all the parts with the Electronic Components"
     },
     {
      "t": "li",
      "html": "Dimensions are according to the Real Components"
     },
     {
-     "t": "h",
-     "text": "Assembly of all the parts with the Electronic Components"
+     "t": "p",
+     "html": "Assembly of all the parts with the Electronic Components"
     },
     {
      "t": "li",
      "html": "Dimensions are according to the Real Components"
     },
     {
-     "t": "h",
-     "text": "Assembly of all the parts with the Electronic Components"
+     "t": "p",
+     "html": "Assembly of all the parts with the Electronic Components"
     },
     {
      "t": "li",
@@ -519,7 +540,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/02.webp",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/01.webp",
      "w": 800,
      "h": 629
     }
@@ -554,7 +575,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/03.webp",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/02.webp",
      "w": 800,
      "h": 546
     },
@@ -921,6 +942,10 @@
      "html": "Then, we linked these readings to the LCD screen scenario, allowing it to scroll up and down and display different screens and recipes."
     },
     {
+     "t": "h",
+     "text": "1. Library Inclusions and Object Setup"
+    },
+    {
      "t": "li",
      "html": "The code starts by including essential libraries: Wire.h for I2C communication, LiquidCrystal_I2C.h for controlling the LCD, and HX711.h for the weight sensor."
     },
@@ -1059,6 +1084,10 @@
     {
      "t": "li",
      "html": "Finally, there’s a short delay (delay(300)) to avoid overly fast updates."
+    },
+    {
+     "t": "h",
+     "text": "8. void chooseRecipe(int y, int btn)"
     },
     {
      "t": "li",
@@ -1203,7 +1232,7 @@
     },
     {
      "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/04.webp",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/03.webp",
      "w": 800,
      "h": 1031
     },
@@ -1212,8 +1241,8 @@
      "text": "Arduino Connections"
     },
     {
-     "t": "h",
-     "text": "Connection of the Load Cell with the HX711"
+     "t": "p",
+     "html": "Connection of the Load Cell with the HX711"
     },
     {
      "t": "h",
@@ -1229,9 +1258,21 @@
     },
     {
      "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/05.webp",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/04.webp",
      "w": 800,
      "h": 768
+    },
+    {
+     "t": "p",
+     "html": "Assembly of the wood parts with the circuit before mounting the components"
+    },
+    {
+     "t": "p",
+     "html": "Full Assembly and Enclosure"
+    },
+    {
+     "t": "video",
+     "drive": "1fXJBbPnVUKoVYTEhYYdC-VpxeWnWsQYA"
     }
    ]
   },
@@ -1265,7 +1306,7 @@
    "blocks": [
     {
      "t": "img",
-     "src": "/journals/mai-mahmoud-smart-cooking-scale/06.webp",
+     "src": "/journals/mai-mahmoud-smart-cooking-scale/05.webp",
      "w": 800,
      "h": 479
     },

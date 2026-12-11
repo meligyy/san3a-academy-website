@@ -58,8 +58,27 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 1940,
+ "videos": [
+  {
+   "drive": "1BfkhWXPzGcv7zt2aJ2eXe3Xk_5Btmv67"
+  },
+  {
+   "drive": "11rpmYGS8KsDUunr47wKM9IY7FeJAN0uB"
+  },
+  {
+   "drive": "1vmVxB-578IeS1IDmVtg4NEgZB6oQn_Nu"
+  },
+  {
+   "drive": "1vfWNZ0fI2bMmue0A24HaK_1kBoWoGBus"
+  },
+  {
+   "drive": "1rBPPKi4527bwIx_fhRUQ2sHHQGl_CIzz"
+  }
+ ],
+ "demo": {
+  "drive": "1rBPPKi4527bwIx_fhRUQ2sHHQGl_CIzz"
+ },
+ "words": 1914,
  "thin": false,
  "excerpt": "A gaming steering wheel which control a car game and PC race gaming",
  "parts": [
@@ -132,6 +151,10 @@
      "html": "Inside Design"
     },
     {
+     "t": "h",
+     "text": "Front Design"
+    },
+    {
      "t": "p",
      "html": "First i sketch a circuit and another smaller one with rectangle in the center then after adding the electrical components, I use extrude cut tool to edit the main front sketch."
     },
@@ -176,6 +199,10 @@
      "html": "Here, I added the needed components for main functions and then extrude cut the required joints."
     },
     {
+     "t": "video",
+     "drive": "1BfkhWXPzGcv7zt2aJ2eXe3Xk_5Btmv67"
+    },
+    {
      "t": "p",
      "html": "Tesla Car Design"
     },
@@ -196,8 +223,8 @@
      "html": "Modify the car design to be able to move using Arduino."
     },
     {
-     "t": "p",
-     "html": "Extruding DXF files"
+     "t": "h",
+     "text": "Extruding DXF files"
     },
     {
      "t": "li",
@@ -234,6 +261,10 @@
     {
      "t": "p",
      "html": "Overview"
+    },
+    {
+     "t": "video",
+     "drive": "11rpmYGS8KsDUunr47wKM9IY7FeJAN0uB"
     },
     {
      "t": "p",
@@ -344,8 +375,16 @@
      "html": "Laser cutter for fabrication"
     },
     {
+     "t": "video",
+     "drive": "1vmVxB-578IeS1IDmVtg4NEgZB6oQn_Nu"
+    },
+    {
      "t": "p",
      "html": "3D printer for fabrication"
+    },
+    {
+     "t": "video",
+     "drive": "1vfWNZ0fI2bMmue0A24HaK_1kBoWoGBus"
     }
    ]
   },
@@ -521,8 +560,8 @@
      "html": "<a href=\"https://www.tinkercad.com/things/dU47fUk3EGu-copy-of-bluetooth/editel?sharecode=G6Ig3VvKmoaLYraFX2aSTMB754eSKmSd2At6q51dzWw\" rel=\"nofollow ugc noopener\" target=\"_blank\">Steering wheel circuit diagram</a> 🔗"
     },
     {
-     "t": "p",
-     "html": "Steering wheel"
+     "t": "h",
+     "text": "Steering wheel"
     },
     {
      "t": "li",
@@ -533,8 +572,8 @@
      "html": "The main power source is the USB cable to connect Arduino to the laptop as the steering can control pc games."
     },
     {
-     "t": "p",
-     "html": "Tesla car"
+     "t": "h",
+     "text": "Tesla car"
     },
     {
      "t": "li",
@@ -582,8 +621,8 @@
      "html": "Check the Bluetooth serial also then read the output by using \"serial.write\" fun."
     },
     {
-     "t": "p",
-     "html": "Slave At commands"
+     "t": "h",
+     "text": "Slave At commands"
     },
     {
      "t": "li",
@@ -626,12 +665,12 @@
      "html": "AT+UART=38400,0,0 (To fix the baud rate at 38400)"
     },
     {
-     "t": "p",
-     "html": "The main purpose of the code is to read inputs from sensors like direction, angle of direction, gas pedal and break pedal then send the data as string variable to the car using Bluetooth module."
+     "t": "h",
+     "text": "Steering Wheel code"
     },
     {
      "t": "p",
-     "html": "1."
+     "html": "The main purpose of the code is to read inputs from sensors like direction, angle of direction, gas pedal and break pedal then send the data as string variable to the car using Bluetooth module."
     },
     {
      "t": "p",
@@ -639,15 +678,7 @@
     },
     {
      "t": "p",
-     "html": "2."
-    },
-    {
-     "t": "p",
      "html": "Setup function which initializes the pins mode and speed of Bluetooth serial communication."
-    },
-    {
-     "t": "p",
-     "html": "3."
     },
     {
      "t": "p",
@@ -655,15 +686,7 @@
     },
     {
      "t": "p",
-     "html": "4."
-    },
-    {
-     "t": "p",
      "html": "Tesla control mode is divided into sub-functions that read inputs and then set the required variables to control the car."
-    },
-    {
-     "t": "p",
-     "html": "5."
     },
     {
      "t": "p",
@@ -671,23 +694,11 @@
     },
     {
      "t": "p",
-     "html": "6."
-    },
-    {
-     "t": "p",
      "html": "To control the speed depending on gas and break pedal inputs."
     },
     {
      "t": "p",
-     "html": "7."
-    },
-    {
-     "t": "p",
      "html": "To read analog potentiometer input and then map it to control the speed value of a single right or left motor to change the direction."
-    },
-    {
-     "t": "p",
-     "html": "8."
     },
     {
      "t": "p",
@@ -703,15 +714,7 @@
     },
     {
      "t": "p",
-     "html": "1."
-    },
-    {
-     "t": "p",
      "html": "Inclusion, definition and global variables required for tesla car functions."
-    },
-    {
-     "t": "p",
-     "html": "2."
     },
     {
      "t": "p",
@@ -719,15 +722,7 @@
     },
     {
      "t": "p",
-     "html": "3."
-    },
-    {
-     "t": "p",
      "html": "To receive input string from Bluetooth serial then apply the values on the right and left motor to control speed and direction of the car."
-    },
-    {
-     "t": "p",
-     "html": "4."
     },
     {
      "t": "p",
@@ -789,6 +784,10 @@
     {
      "t": "p",
      "html": "Final integration"
+    },
+    {
+     "t": "video",
+     "drive": "1rBPPKi4527bwIx_fhRUQ2sHHQGl_CIzz"
     }
    ]
   },
@@ -821,8 +820,8 @@
      "html": "The Tesla sketches after extruding it from Coreldraw can not be extruded as they weren't fully closed, SoI searched for a solution then I found this <a href=\"https://www.youtube.com/watch?v=eIJBWq0Ti9E\" rel=\"nofollow ugc noopener\" target=\"_blank\">tutorial</a> on YouTube that helped me to fix this problem by using a line and then changing its position until an area is created."
     },
     {
-     "t": "p",
-     "html": "Software Problems"
+     "t": "h",
+     "text": "Software Problems"
     },
     {
      "t": "li",
@@ -854,8 +853,8 @@
      "html": "Add some colors to the car."
     },
     {
-     "t": "p",
-     "html": "Steering wheel"
+     "t": "h",
+     "text": "Steering wheel"
     },
     {
      "t": "li",

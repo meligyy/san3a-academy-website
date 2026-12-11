@@ -58,8 +58,21 @@
    "h": 360
   }
  },
- "videos": [],
- "words": 933,
+ "videos": [
+  {
+   "drive": "1_lSS7oGb0TxaUXziZ8aY_u5KP2O9Dd7h"
+  },
+  {
+   "drive": "1-UaBIpS8wBETGugz1lf06A0CIEyKv6rJ"
+  },
+  {
+   "drive": "1JRjVtofi4W8kO75fM38UBA3mtJZ-Wtzg"
+  }
+ ],
+ "demo": {
+  "drive": "1JRjVtofi4W8kO75fM38UBA3mtJZ-Wtzg"
+ },
+ "words": 988,
  "thin": false,
  "excerpt": "The project is an air hockey game. This is the first time for me to make a game. I love the idea cause I want to affect many people as much as I can. I believe in the strong of leaving your effect. I…",
  "parts": [
@@ -98,6 +111,22 @@
     {
      "t": "p",
      "html": "The Laser Cutter machine \"Malky ML64 CO2\" will be used to cut these parts."
+    },
+    {
+     "t": "p",
+     "html": "Fusion 360"
+    },
+    {
+     "t": "p",
+     "html": "Prusa i3 MK2"
+    },
+    {
+     "t": "p",
+     "html": "LaserCAD"
+    },
+    {
+     "t": "h",
+     "text": "Laser cutter machine"
     },
     {
      "t": "p",
@@ -164,6 +193,18 @@
      "html": "Exported the bodies to STL files to be prepared on Ultimaker Cura software and get the Gcode to be sent for printing"
     },
     {
+     "t": "video",
+     "drive": "1_lSS7oGb0TxaUXziZ8aY_u5KP2O9Dd7h"
+    },
+    {
+     "t": "p",
+     "html": "The base"
+    },
+    {
+     "t": "h",
+     "text": "The two sides"
+    },
+    {
      "t": "p",
      "html": "The front that I will duplicate"
     },
@@ -172,8 +213,16 @@
      "html": "Bottom of the control box"
     },
     {
+     "t": "h",
+     "text": "The control box"
+    },
+    {
      "t": "p",
      "html": "The goal box which I will duplicate"
+    },
+    {
+     "t": "p",
+     "html": "The full design"
     },
     {
      "t": "h",
@@ -234,6 +283,18 @@
     {
      "t": "li",
      "html": "No adhesion is needed cause it will be on the bed plate."
+    },
+    {
+     "t": "p",
+     "html": "The pusher"
+    },
+    {
+     "t": "p",
+     "html": "The disc"
+    },
+    {
+     "t": "p",
+     "html": "The corner"
     },
     {
      "t": "img",
@@ -363,6 +424,22 @@
     {
      "t": "p",
      "html": "Arduino UNO rev3 to send signals to components in my circuit to make it a smart one."
+    },
+    {
+     "t": "p",
+     "html": "I did a simulation for the circuit then I did the wiring as shown."
+    },
+    {
+     "t": "video",
+     "drive": "1-UaBIpS8wBETGugz1lf06A0CIEyKv6rJ"
+    },
+    {
+     "t": "h",
+     "text": "The full circuit"
+    },
+    {
+     "t": "p",
+     "html": "I used a 5V adapter to power the LCD, the Buzzer, and the two IR."
     }
    ]
   },
@@ -416,6 +493,18 @@
     {
      "t": "p",
      "html": "The end of the manual mode"
+    },
+    {
+     "t": "p",
+     "html": "The automatic mode"
+    },
+    {
+     "t": "p",
+     "html": "First player condition."
+    },
+    {
+     "t": "p",
+     "html": "Second player condition."
     }
    ]
   },
@@ -425,6 +514,10 @@
     {
      "t": "p",
      "html": "I tested every component at first, then I trayed everything together."
+    },
+    {
+     "t": "video",
+     "drive": "1JRjVtofi4W8kO75fM38UBA3mtJZ-Wtzg"
     }
    ]
   },

@@ -58,8 +58,36 @@
    "h": 853
   }
  },
- "videos": [],
- "words": 2401,
+ "videos": [
+  {
+   "drive": "1b7_QRGLHtHOuqpMDIZhLK5ki9IKQ6-Kb"
+  },
+  {
+   "drive": "1SL5P3NFyboBD2f6IItoFHqdclG6jApEB"
+  },
+  {
+   "drive": "1J5efgBVkj5b86bbjNp0LjX3fzVo51xhm"
+  },
+  {
+   "drive": "1jOHN4LMwjOKrT1LH5EmaF_HKvzXcIovv"
+  },
+  {
+   "drive": "13Ds_OD0sR8YwgYOnC5nXxE8F8r8d2dwN"
+  },
+  {
+   "drive": "1xqlUrfHbkhslWGwKMJwlR2GwLeHACSY_"
+  },
+  {
+   "drive": "1HJ_6wMXMd5QUZvGHje_UOyzUOuSexTog"
+  },
+  {
+   "drive": "1b4iVEoMYBdNvHygVcEl3Oap454f3goYQ"
+  }
+ ],
+ "demo": {
+  "drive": "1b7_QRGLHtHOuqpMDIZhLK5ki9IKQ6-Kb"
+ },
+ "words": 2405,
  "thin": false,
  "excerpt": "A smart hydrate reminder that reminds you to drink water.",
  "parts": [
@@ -289,6 +317,10 @@
     {
      "t": "li",
      "html": "Common Positive (from the Breadboard) can go to the 5V pin."
+    },
+    {
+     "t": "p",
+     "html": "The circuit on Tinkercad"
     },
     {
      "t": "p",
@@ -699,32 +731,64 @@
      "html": "place the on/off switch and the adapter socket in their slots in the base and connect them with conductive terminals to join the jumpers."
     },
     {
+     "t": "video",
+     "drive": "1b7_QRGLHtHOuqpMDIZhLK5ki9IKQ6-Kb"
+    },
+    {
      "t": "p",
      "html": "Assembly of the enclosure parts together"
+    },
+    {
+     "t": "video",
+     "drive": "1SL5P3NFyboBD2f6IItoFHqdclG6jApEB"
     },
     {
      "t": "p",
      "html": "Test the circuit and the FSR sensitivity by hand pressure to se the Neopixel ring output colors according to the different pressure and sreial monitor values."
     },
     {
+     "t": "video",
+     "drive": "1J5efgBVkj5b86bbjNp0LjX3fzVo51xhm"
+    },
+    {
      "t": "p",
      "html": "Testing with a bottle full of water to see the Neopixel Color changing to red according to the high value of the FSR reading on serial monitor. So this is the range for red color."
+    },
+    {
+     "t": "video",
+     "drive": "1jOHN4LMwjOKrT1LH5EmaF_HKvzXcIovv"
     },
     {
      "t": "p",
      "html": "Taking the bottle off the coaster to see the ring’s color changing from red to white that indicate the lowest load applied on the FSR sensor. Sometimes it blinks between blue and white as the transition between their values is in a small range."
     },
     {
+     "t": "video",
+     "drive": "13Ds_OD0sR8YwgYOnC5nXxE8F8r8d2dwN"
+    },
+    {
      "t": "p",
      "html": "Neopixel gives the blue color with a lowest level of water."
+    },
+    {
+     "t": "video",
+     "drive": "1xqlUrfHbkhslWGwKMJwlR2GwLeHACSY_"
     },
     {
      "t": "p",
      "html": "Neopixel gives the yellow color with a different level of water."
     },
     {
+     "t": "video",
+     "drive": "1HJ_6wMXMd5QUZvGHje_UOyzUOuSexTog"
+    },
+    {
      "t": "p",
      "html": "Neopixel gives the green color with a medium level of water."
+    },
+    {
+     "t": "video",
+     "drive": "1b4iVEoMYBdNvHygVcEl3Oap454f3goYQ"
     }
    ]
   },

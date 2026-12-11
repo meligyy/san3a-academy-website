@@ -62,8 +62,33 @@
    "h": 667
   }
  },
- "videos": [],
- "words": 1557,
+ "videos": [
+  {
+   "drive": "1QQPJThnxuTWHMmC2hYYCT1V_HV2n1Uoz"
+  },
+  {
+   "drive": "1hF7MdkCVDvRJItQ1thbsA2c8hVly5aAP"
+  },
+  {
+   "drive": "1AjCEspuR2FbT6M2V-dXnmR8eNpSFwwOW"
+  },
+  {
+   "drive": "1C0IQIYyX85CjjaSBC3Z135DxQ65glId-"
+  },
+  {
+   "drive": "1sjhJraIBql2bfkVtZIS7Lv-H5ecBPBYY"
+  },
+  {
+   "drive": "1eOuNh4oShkDL2xCcUbaqe22F0LTjojfg"
+  },
+  {
+   "drive": "1iGkNPqmqIOPCpFC1yfZYyNVLJVsrYlGV"
+  }
+ ],
+ "demo": {
+  "drive": "1iGkNPqmqIOPCpFC1yfZYyNVLJVsrYlGV"
+ },
+ "words": 1583,
  "thin": false,
  "excerpt": "what inspired me to make it is my desire to save my money in a cool safe",
  "parts": [
@@ -152,8 +177,16 @@
      "html": "I designed the handle like that to make it rotate as in a real safe ,it's just decorative but I learned a lot designing it."
     },
     {
+     "t": "video",
+     "drive": "1QQPJThnxuTWHMmC2hYYCT1V_HV2n1Uoz"
+    },
+    {
      "t": "p",
      "html": "a video of the design process , although beng a bit messy"
+    },
+    {
+     "t": "video",
+     "drive": "1hF7MdkCVDvRJItQ1thbsA2c8hVly5aAP"
     },
     {
      "t": "p",
@@ -162,6 +195,10 @@
     {
      "t": "p",
      "html": "I used grab cad to get the electronic components"
+    },
+    {
+     "t": "h",
+     "text": "Ultimaker Cura"
     },
     {
      "t": "p",
@@ -197,6 +234,22 @@
     },
     {
      "t": "p",
+     "html": "the laser cutting process"
+    },
+    {
+     "t": "video",
+     "drive": "1AjCEspuR2FbT6M2V-dXnmR8eNpSFwwOW"
+    },
+    {
+     "t": "video",
+     "drive": "1C0IQIYyX85CjjaSBC3Z135DxQ65glId-"
+    },
+    {
+     "t": "video",
+     "drive": "1sjhJraIBql2bfkVtZIS7Lv-H5ecBPBYY"
+    },
+    {
+     "t": "p",
      "html": "For 3d printed parts Firstly I exported them as an Stl from fusion 360"
     },
     {
@@ -217,8 +270,20 @@
      "html": "Buzzer\noutput\nto make a tone for the wrong password or the wrong one"
     },
     {
+     "t": "h",
+     "text": "crocodile wires\npower management"
+    },
+    {
      "t": "p",
      "html": "Leds\noutput\nred led to alarm with wrong password\ngreen led for the right password"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires\npower management"
+    },
+    {
+     "t": "h",
+     "text": "breadboard\npower management"
     },
     {
      "t": "p",
@@ -235,6 +300,14 @@
     {
      "t": "p",
      "html": "solenoid lock\noutput\nto lock the safe till the right password is entered"
+    },
+    {
+     "t": "p",
+     "html": "12v adapter\npower source"
+    },
+    {
+     "t": "h",
+     "text": "220 resistors\npower management"
     },
     {
      "t": "p",
@@ -311,6 +384,10 @@
      "html": "here a video of the circuit operating\nusing the 5v from the laptop only\nwhich is why the solenoid doesn't operate but the relay does"
     },
     {
+     "t": "video",
+     "drive": "1eOuNh4oShkDL2xCcUbaqe22F0LTjojfg"
+    },
+    {
      "t": "p",
      "html": "for the power source I used the 12v 2A adaptor"
     },
@@ -340,8 +417,8 @@
      "html": "for determining how many rows and columns the Keypad has"
     },
     {
-     "t": "p",
-     "html": "for defining the keypad buttons"
+     "t": "h",
+     "text": "for defining the keypad buttons"
     },
     {
      "t": "p",
@@ -417,6 +494,22 @@
      "html": "all components of the project"
     },
     {
+     "t": "p",
+     "html": "m3 screws and nuts"
+    },
+    {
+     "t": "p",
+     "html": "3d printed brackets"
+    },
+    {
+     "t": "p",
+     "html": "wood panels"
+    },
+    {
+     "t": "p",
+     "html": "safe handle"
+    },
+    {
      "t": "img",
      "src": "/journals/zaineldeen-faheem-smart-piggy-bank/02.webp",
      "w": 800,
@@ -445,8 +538,8 @@
      "h": 800
     },
     {
-     "t": "p",
-     "html": "Starting at the top part"
+     "t": "h",
+     "text": "Starting at the top part"
     },
     {
      "t": "p",
@@ -455,6 +548,14 @@
     {
      "t": "p",
      "html": "the brackets for the top part"
+    },
+    {
+     "t": "p",
+     "html": "putting the arduino"
+    },
+    {
+     "t": "p",
+     "html": "placing the relay"
     },
     {
      "t": "p",
@@ -497,6 +598,14 @@
      "html": "connecting the LEDs and the keypad to the arduino"
     },
     {
+     "t": "p",
+     "html": "connecting the LCD"
+    },
+    {
+     "t": "p",
+     "html": "sealing the top part"
+    },
+    {
      "t": "h",
      "text": "Video showing the safe at work"
     },
@@ -515,6 +624,10 @@
     {
      "t": "p",
      "html": "4.openning the safe with soft toneand the green led"
+    },
+    {
+     "t": "video",
+     "drive": "1iGkNPqmqIOPCpFC1yfZYyNVLJVsrYlGV"
     }
    ]
   },
@@ -555,6 +668,10 @@
     {
      "t": "p",
      "html": "the same as shown in the picture"
+    },
+    {
+     "t": "h",
+     "text": "click on the picture"
     },
     {
      "t": "p",

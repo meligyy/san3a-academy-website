@@ -62,8 +62,27 @@
    "h": 298
   }
  },
- "videos": [],
- "words": 2265,
+ "videos": [
+  {
+   "drive": "1y8VDujuPaQE5mgTj3wQs0rxlTkumoCna"
+  },
+  {
+   "drive": "17ega90-WwXiv1GkSXszsbE3XgGMYwTLv"
+  },
+  {
+   "drive": "1wsbG9LxpSlAiOPtgToAQ7EiJQuM4dnKe"
+  },
+  {
+   "drive": "1zjXabcjSdXiIWZNPA5GMmYzV1uNtXG_l"
+  },
+  {
+   "drive": "1VKhc57TlRXHXxkf-I-luc_lGpii2o_rA"
+  }
+ ],
+ "demo": {
+  "drive": "1VKhc57TlRXHXxkf-I-luc_lGpii2o_rA"
+ },
+ "words": 2273,
  "thin": false,
  "excerpt": "My project is called Fayd فيض. which in Arabic means a flow of emotions and feelings that embraces you. It is a mental health robot and mobile application that helps people build new habits and…",
  "parts": [
@@ -86,6 +105,10 @@
     {
      "t": "h",
      "text": "SOFTWARE"
+    },
+    {
+     "t": "h",
+     "text": "Fusion 360"
     },
     {
      "t": "p",
@@ -164,6 +187,10 @@
      "html": "Finally, I started the cutting process."
     },
     {
+     "t": "video",
+     "drive": "1y8VDujuPaQE5mgTj3wQs0rxlTkumoCna"
+    },
+    {
      "t": "p",
      "html": "3D printing\nLoad the G-code file onto the printer’s SD card."
     },
@@ -186,6 +213,10 @@
     {
      "t": "li",
      "html": "Finally, begin the printing process."
+    },
+    {
+     "t": "video",
+     "drive": "17ega90-WwXiv1GkSXszsbE3XgGMYwTLv"
     },
     {
      "t": "h",
@@ -223,6 +254,10 @@
      "text": "5*PushButtons"
     },
     {
+     "t": "p",
+     "html": "Joystick"
+    },
+    {
      "t": "h",
      "text": "breadboard"
     },
@@ -235,8 +270,16 @@
      "text": "Servo Motor SG-90"
     },
     {
+     "t": "p",
+     "html": "LED"
+    },
+    {
      "t": "h",
      "text": "LCD 20*4"
+    },
+    {
+     "t": "p",
+     "html": "5v Power Adaptor"
     },
     {
      "t": "h",
@@ -445,8 +488,16 @@
      "html": "With a complete electrical connection on the breadboard, the project was successfully powered."
     },
     {
+     "t": "video",
+     "drive": "1wsbG9LxpSlAiOPtgToAQ7EiJQuM4dnKe"
+    },
+    {
      "t": "p",
      "html": "An additional note: I made the same wiring on Tinkercad, but since the Fritzing doesn’t support code simulation, and because Tinkercad doesn’t have all the components I used in the project, I replaced the joystick with push buttons to move and select. The purpose was only to make sure the project works and performs its function."
+    },
+    {
+     "t": "video",
+     "drive": "1zjXabcjSdXiIWZNPA5GMmYzV1uNtXG_l"
     },
     {
      "t": "p",
@@ -924,8 +975,20 @@
      "html": "Website Design"
     },
     {
+     "t": "h",
+     "text": "For QR Code Design"
+    },
+    {
      "t": "p",
      "html": "Using ChatGPT for Image Design and Gemini"
+    },
+    {
+     "t": "p",
+     "html": "Figma"
+    },
+    {
+     "t": "p",
+     "html": "Flutter Programming"
     },
     {
      "t": "p",
@@ -946,6 +1009,15 @@
     {
      "t": "p",
      "html": "To create a QR code, click on Flow 1 or any flow, and Figma will generate a link for you. You take this link and enter it on a QR code generator website. It will create a shortened QR code that you can copy and add to the cards. Any changes made to the design will automatically update the QR code."
+    }
+   ]
+  },
+  {
+   "key": "integration",
+   "blocks": [
+    {
+     "t": "video",
+     "drive": "1VKhc57TlRXHXxkf-I-luc_lGpii2o_rA"
     }
    ]
   },

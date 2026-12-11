@@ -62,8 +62,45 @@
    "h": 297
   }
  },
- "videos": [],
- "words": 3042,
+ "videos": [
+  {
+   "drive": "1lT2zGL6FldY-QiF72g8JJWjEOLb72n80"
+  },
+  {
+   "drive": "1FtoakYCu2BFYP0lEbtgP-SkltHUtk2a8"
+  },
+  {
+   "drive": "1RH5Qg-Ok-nZQiBvIWxHC25nPNS6g2I7n"
+  },
+  {
+   "drive": "1arLIkcU6TrR3CHlEiLHPlyP_rWq5UphI"
+  },
+  {
+   "drive": "15HVyZ-D0NGj7_l_Z-dbdXNZ-2y7sOW08"
+  },
+  {
+   "drive": "15ab9_cIrx_PX04d90LG9MCjXy8o3dnjg"
+  },
+  {
+   "drive": "1pO5YFrCnd9N3BlNE2MqysOKjLwTh44dZ"
+  },
+  {
+   "drive": "1sXVx4IlpatDIJwf0973uxL1b_aQEO_-c"
+  },
+  {
+   "drive": "1vfvp6RDqSv1CVEaVyeEH5dPGWyqSQmLS"
+  },
+  {
+   "drive": "1L9muj2NyaiK1Vt2IRh5z_uLrXQ4I9lqL"
+  },
+  {
+   "drive": "146u7YYSeqaAZWnNKOe0AwLyYqwudaKBI"
+  }
+ ],
+ "demo": {
+  "drive": "1pO5YFrCnd9N3BlNE2MqysOKjLwTh44dZ"
+ },
+ "words": 3044,
  "thin": false,
  "excerpt": "What inspired me also and encouraged me to proceed with my idea is finding Michael Henry's (Meet & Treat) and Nihal Emad's (Vendorama) final projects. Their projects were similar to the idea I had in…",
  "parts": [
@@ -104,8 +141,16 @@
      "html": "Finally, I exported the multiple parts in *.DXF format using the Save DXF for Laser Cutting plugin. Also, I used LaserWork V6 to prepare the Smart Candy Box parts for laser cutting and saved the file in .rld format."
     },
     {
+     "t": "video",
+     "drive": "1lT2zGL6FldY-QiF72g8JJWjEOLb72n80"
+    },
+    {
      "t": "p",
      "html": "I kept thinking of a creative way to attach the vending coil spring to the DC motor when it rotates, and I designed this holder part as a 3D print to bind them together using Autodesk Fusion 360. I projected the DC motor to get the dimensions for the holder and added 0.3 mm because of the 3D print shrinkage ratio. I created the holder as 3 parts: one for the DC motor and 2 for the coil spring to go in and out of. Then, I extruded the parts into a 3D part and assembled the 3 parts together as a rigid group to be 3D printed. Finally, I mounted the holder onto the DC motor to make sure it fits and exported the part in *.STL format to use Ultimaker-Cura to prepare it for 3D printing."
+    },
+    {
+     "t": "video",
+     "drive": "1FtoakYCu2BFYP0lEbtgP-SkltHUtk2a8"
     },
     {
      "t": "p",
@@ -118,6 +163,14 @@
     {
      "t": "p",
      "html": "To fabricate/laser cut the Smart Candy Box, I downloaded the file to the laser cutter machine and used the arrow keys to select my file. Then, I placed a plywood sheet in the laser cutter and adjusted the focus. Also, I made sure that the origin was in the right place and tracked the frame of the laser cut to make sure it would fit the plywood sheet. Finally, I closed the machine's cover and pressed on start. It took 11 minutes and 42 seconds in total to finish laser cutting all parts."
+    },
+    {
+     "t": "video",
+     "drive": "1RH5Qg-Ok-nZQiBvIWxHC25nPNS6g2I7n"
+    },
+    {
+     "t": "video",
+     "drive": "1arLIkcU6TrR3CHlEiLHPlyP_rWq5UphI"
     },
     {
      "t": "img",
@@ -140,6 +193,10 @@
     {
      "t": "p",
      "html": "To fabricate/print the 3D parts, I inserted the SD card that has my sliced models into the 3D printer. Then, I clicked the control knob to access the printer's settings, selected my file, changed the filament to white, and waited a couple of minutes to preheat the bed and print out what was left from the old filament. Finally, I started printing."
+    },
+    {
+     "t": "video",
+     "drive": "15HVyZ-D0NGj7_l_Z-dbdXNZ-2y7sOW08"
     },
     {
      "t": "img",
@@ -225,6 +282,10 @@
      "src": "/journals/lenah-hafez-smart-candy-box/03.webp",
      "w": 800,
      "h": 819
+    },
+    {
+     "t": "video",
+     "drive": "15ab9_cIrx_PX04d90LG9MCjXy8o3dnjg"
     },
     {
      "t": "p",
@@ -753,6 +814,10 @@
    "key": "integration",
    "blocks": [
     {
+     "t": "video",
+     "drive": "1pO5YFrCnd9N3BlNE2MqysOKjLwTh44dZ"
+    },
+    {
      "t": "p",
      "html": "I started implementing, breadboarding, developing the code, and testing the physical circuit one component at a time with an Arduino board to check that everything was working. I connected the DC motor to the L298D motor driver to control the rotation direction and speed. Then, I wired the NeoPixel sticks and downloaded the Adafruit_NeoPixel library. After that, I connected both components to a pushbutton and added the buzzer. Next, I moved to the wiring and testing of the LCD and downloaded the LiquidCrystal_I2C library. Then, I connected the Ultrasonic sensor and programmed it to be an input for the LCD."
     },
@@ -785,8 +850,8 @@
      "html": "Inside the box"
     },
     {
-     "t": "p",
-     "html": "Top view without the lid"
+     "t": "h",
+     "text": "Top view without the lid"
     },
     {
      "t": "p",
@@ -795,6 +860,10 @@
     {
      "t": "p",
      "html": "LCD on and ultrasonic sensor not activated yet"
+    },
+    {
+     "t": "p",
+     "html": "Ultrasonic sensor activated"
     },
     {
      "t": "p",
@@ -810,11 +879,23 @@
     },
     {
      "t": "p",
+     "html": "Beep sound from buzzer"
+    },
+    {
+     "t": "h",
+     "text": "Press the pushbutton"
+    },
+    {
+     "t": "p",
      "html": "DC motor rotates and the attached spring coil pushes the candy bar out"
     },
     {
      "t": "p",
      "html": "NeoPixel sticks turn on and change colors"
+    },
+    {
+     "t": "video",
+     "drive": "1sXVx4IlpatDIJwf0973uxL1b_aQEO_-c"
     },
     {
      "t": "p",
@@ -823,6 +904,10 @@
     {
      "t": "p",
      "html": "The Smart Candy Box dispenses candy just like a vending machine"
+    },
+    {
+     "t": "video",
+     "drive": "1vfvp6RDqSv1CVEaVyeEH5dPGWyqSQmLS"
     }
    ]
   },
@@ -874,8 +959,16 @@
      "html": "In addition, some nice-to-have features that I wanted to add are a weight sensor system that detects when the candy supply is running low and automatically notifies me (via Bluetooth) to refill the box. And a servo motor that opens the device's door to get the candy after it has been dispensed."
     },
     {
+     "t": "video",
+     "drive": "1L9muj2NyaiK1Vt2IRh5z_uLrXQ4I9lqL"
+    },
+    {
      "t": "p",
      "html": "HitTheNumber!"
+    },
+    {
+     "t": "video",
+     "drive": "146u7YYSeqaAZWnNKOe0AwLyYqwudaKBI"
     },
     {
      "t": "p",

@@ -18,7 +18,8 @@ PARTS = [  # template part titles -> key (checked in this order)
     ('future', r'future work'),
 ]
 # a part title is a short heading that is exactly one of the template's titles (never body text that mentions one)
-TITLE_RX = re.compile(r'^\s*(?:\d+\s*[-.)]\s*)?(project (ideation|description|construction|electronics( (&|and) power management)?|programming|integration( (&|and) testing)?|shots|demo( video)?)|sharing (&|and) collaboration|overcoming challenges|future work|(final project )?design files)\W*$', re.I)
+# (a short quoted or bracketed note after it is fine: 'Project Construction "CAD"', 'Project Integration & Testing (fun time)')
+TITLE_RX = re.compile(r'^\s*(?:\d+\s*[-.)]\s*)?(project (ideation|description|construction|electronics(\s*(,|&|and)\s*power management)?|programming|integration( (&|and) testing)?|shots|demo( video)?)|sharing (&|and) collaboration|overcoming challenges|future work|(final project )?design files)\s*(["\u201c(\[][^"\u201d)\]]{1,30}["\u201d)\]])?\W*$', re.I)
 def part_key(t):
     t = re.sub(r'\s+', ' ', t or '').strip()
     if not t or len(t.split()) > 7 or not TITLE_RX.match(t): return None
@@ -27,6 +28,26 @@ def part_key(t):
         if re.search(rx, tl): return k
     return None
 
+# the template's questions and the part each one belongs to (from where they sit in 240+ journals); used to start a
+# part whose title the maker deleted, so its answers aren't filed under the part before
+Q_PART = [
+    ('ideation', r'tell us about the idea of your project|include images and videos of similar projects'),
+    ('construction', r'explain the cad process|explain the fabrication process'),
+    ('electronics', r'describe your electronic circuit|what is your power source'),
+    ('programming', r'describe the code of your project'),
+    ('integration', r'demonstrate with text and visuals|include a demo video'),
+    ('sharing', r'did you ask for feedback'),
+    ('challenges', r'when you got stuck|at what point did you have to pause|what are some mistakes'),
+    ('future', r'if you had more time'),
+]
+def q_part(t):
+    tl = (t or '').lower()
+    for k, rx in Q_PART:
+        if re.search(rx, tl): return k
+    return None
+# the same questions (and the template's other prompts) as convert.mjs's TEMPLATE_Q
+TEMPLATE_Q = re.compile(r'(tell us about the idea of your project|explain the cad process|explain the fabrication process|describe your electronic circuit|what is your power source|describe the code of your project|demonstrate with text and visuals|did you ask for feedback|when you got stuck|if you had more time|list the softwares?/tools|at what point did you have to pause|what are some mistakes|include a demo video|describe the project idea and general features|sketch your project|what problem (are you|does your project) solv|include images and videos of similar projects)', re.I)
+
 def clean(t):
     t = unicodedata.normalize('NFC', t).replace('\u00a0', ' ').replace('\u200b', '')
     t = re.sub(r'[ \t\r\f\v]+', ' ', t)
@@ -34,13 +55,22 @@ def clean(t):
     return t
 
 def unwrap(href):
-    """Google's redirect wrapper (http or https) -> the real address."""
+    """Google's redirect wrapper (http or https) -> the real address. Two copies of one Drive/Docs link pasted
+    together become the first copy (two different files pasted together stay as they are: links.py drops them)."""
     from urllib.parse import urlparse, parse_qs
     u = urlparse(href)
     if u.netloc.endswith('google.com') and u.path == '/url':
         q = parse_qs(u.query)
         for k in ('q', 'url'):
-            if q.get(k) and q[k][0].startswith(('http://', 'https://')): return q[k][0]
+            if q.get(k) and q[k][0].startswith(('http://', 'https://')): href = q[k][0]; break
+    cut = [m.start() for m in re.finditer(r'https?://', href)]
+    if len(cut) > 1:
+        bits = [href[a:b] for a, b in zip(cut, cut[1:] + [len(href)])]
+        ids = set()
+        for x in bits:
+            m = re.search(r'/(?:file/)?d/([A-Za-z0-9_-]{20,})', x) or re.search(r'[?&]id=([A-Za-z0-9_-]{20,})', x)
+            ids.add(m.group(1) if m else x)
+        if len(ids) == 1: return bits[0]
     return href
 
 def link(href, inner):
@@ -93,6 +123,24 @@ def drive_id(src):
     m = re.search(r'drive\.google\.com/file/d/([A-Za-z0-9_-]{20,})', src)
     return m.group(1) if m else None
 
+VIDEO_EXT = re.compile(r'\.(mp4|mov|m4v|webm|mkv|avi|wmv|3gp|mpe?g)\s*$', re.I)
+def embed(src, label):
+    """An embedded Google Drive/Docs file: {'drive': id} for a video, else {'href', 'text'} for a link to it
+    (Drive images such as GIFs are left out)."""
+    name = clean(re.sub(r'^\s*(drive|document|spreadsheet|presentation|drive folder|video)\s*,?\s*', '', label or '', flags=re.I))
+    m = re.search(r'drive\.google\.com/file/d/([A-Za-z0-9_-]{20,})', src)
+    if m:
+        if VIDEO_EXT.search(name): return {'drive': m.group(1)}
+        if re.search(r'\.(gif|png|jpe?g|webp|heic)\s*$', name, re.I): return None
+        return {'href': f'https://drive.google.com/file/d/{m.group(1)}/view', 'text': f'{name or "File"} (Google Drive)'}
+    m = re.search(r'docs\.google\.com/(document|spreadsheets|presentation)/d/([A-Za-z0-9_-]{20,})', src)
+    if m:
+        kind = {'document': 'Google Docs', 'spreadsheets': 'Google Sheets', 'presentation': 'Google Slides'}[m.group(1)]
+        return {'href': f'https://docs.google.com/{m.group(1)}/d/{m.group(2)}/edit?usp=sharing', 'text': f'{name or kind} ({kind})'}
+    m = re.search(r'drive\.google\.com/embeddedfolderview\?id=([A-Za-z0-9_-]{20,})', src)
+    if m: return {'href': f'https://drive.google.com/drive/folders/{m.group(1)}?usp=sharing', 'text': 'Folder on Google Drive' if not name or name.lower() == 'folder' else f'{name} (Google Drive folder)'}
+    return None
+
 CUE = re.compile(r'(shown|see|attached|following|picture|photo|image|figure|fig\.?)\s*(below|above|here)?|below|above', re.I)
 
 def parse_html(key, text):
@@ -106,13 +154,15 @@ def parse_html(key, text):
     parts = []; cur = {'key': 'intro', 'title': '', 'blocks': []}
     seen_img = set(); videos = []
     secs = [s for s in soup.find_all('section') if 'yaqOZd' in (s.get('class') or [])]
+    started = set()
     def start(k, t):
         nonlocal cur
         if cur['blocks'] or cur['key'] != 'intro': parts.append(cur)
         cur = {'key': k, 'title': t, 'blocks': []}
+        started.add(k)
     for s in secs:
         cls = s.get('class') or []
-        for el in s.find_all(['h1', 'h2', 'h3', 'p', 'li', 'img', 'iframe']):
+        for el in s.find_all(['h1', 'h2', 'h3', 'p', 'li', 'img', 'iframe', 'a']):
             # elements nested in one we take whole
             if el.name == 'p' and el.find_parent('li'): continue
             if el.name == 'p' and el.find_parent(['h1', 'h2', 'h3']): continue
@@ -129,28 +179,47 @@ def parse_html(key, text):
                 cur['blocks'].append({'t': 'img', 'src': base, **({'cue': True} if cue else {})})
                 continue
             if el.name == 'iframe':
-                y = yt_id(el.get('src', ''))
-                if y and y not in videos:
-                    videos.append(y); cur['blocks'].append({'t': 'video', 'yt': y})
-                dv = drive_id(el.get('src', ''))
-                if dv and ('d:' + dv) not in videos:
-                    videos.append('d:' + dv); cur['blocks'].append({'t': 'video', 'drive': dv})
+                src = el.get('src') or el.get('data-src') or ''  # Google Sites keeps Drive and Docs embeds in data-src
+                y = yt_id(src)
+                if y:
+                    if y not in videos: videos.append(y); cur['blocks'].append({'t': 'video', 'yt': y})
+                    continue
+                emb = embed(src, el.get('aria-label', ''))
+                if emb and emb.get('drive'):
+                    if ('d:' + emb['drive']) not in videos: videos.append('d:' + emb['drive']); cur['blocks'].append({'t': 'video', 'drive': emb['drive']})
+                elif emb:
+                    cur['blocks'].append({'t': 'p', 'html': link(emb['href'], html.escape(emb['text'], quote=False))})
+                continue
+            if el.name == 'a':  # a Google Sites link card (a link with its page's title) outside any paragraph
+                if 'TqzB8b' not in (el.get('class') or []) or el.find_parent(['p', 'li', 'h1', 'h2', 'h3']): continue
+                href = el.get('href', '')
+                if not href.startswith(('http://', 'https://')): continue
+                t = el.select_one('.nWW5Nb')
+                txt = clean(t.get_text(' ') if t else el.get_text(' '))
+                if re.search(r'youtu\.?be', unwrap(href)) and re.match(r'(whatsapp video|vid[_ -]?\d|img[_ -]?\d|\d{6,})', txt, re.I):
+                    txt = 'Video on YouTube'  # a phone's file name as the video's title
+                if txt: cur['blocks'].append({'t': 'p', 'html': link(href, html.escape(unwrap(txt) if txt.startswith('http') else txt, quote=False))})
                 continue
             if el.name in ('h1', 'h2', 'h3'):
                 txt = heading_text(el)
                 if not txt: continue
                 k = part_key(txt)
                 if k: start(k, txt); continue
-                if re.match(r'^\d+\s*[-.)]', txt) and len(txt.split()) > 5:
+                qp = q_part(txt)
+                if qp and qp != cur['key'] and qp not in started: start(qp, '')
+                if TEMPLATE_Q.search(txt) and (len(txt.split()) <= 40 or re.match(r'^\d+\s*[-.)]', txt)):  # a numbered question can be long
                     cur['blocks'].append({'t': 'q', 'text': re.sub(r'^\d+\s*[-.)]\s*', '', txt)})
                 else:
                     a = el.find_parent('a', href=re.compile(r'^https?://'))
-                    cur['blocks'].append({'t': 'h', 'text': txt, **({'href': unwrap(a['href'])} if a else {})})
+                    inner = inline_html(el) if not a and el.find('a', href=re.compile(r'^https?://')) else ''
+                    cur['blocks'].append({'t': 'h', 'text': txt, **({'href': unwrap(a['href'])} if a else {}), **({'html': inner} if '<a ' in inner else {})})
                 continue
             plain = clean(el.get_text(''))
             if not plain: continue
             if el.name == 'p' and 'lQAHbd' in cls and part_key(plain):  # a title set as a paragraph in a title band
                 start(part_key(plain), plain); continue
+            qp = q_part(plain) if len(plain.split()) <= 60 else None
+            if qp and qp != cur['key'] and qp not in started: start(qp, '')
             a = el.find_parent('a', href=re.compile(r'^https?://'))
             h = inline_html(el, a['href'] if a else None)
             if not re.sub(r'<[^>]+>', '', h).strip(): continue  # an item that only held a nested list

@@ -47,8 +47,9 @@ const groups = (blocks) => {
 const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); if (/[;{}]|\/\/|\w\(/.test(t)) return false; return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
 const body = (h) => h.replace(/\n/g, '<br>').replace(/<\/a>/g, `<span class="sr-only" lang="${lang}"> (${L.new_tab})</span></a>`);
 let vidN = 0;
-const yt = j.videos.find((v) => v.yt);
-const firstVideoHref = yt ? `https://www.youtube.com/watch?v=${yt.yt}` : j.videos[0]?.drive ? `https://drive.google.com/file/d/${j.videos[0].drive}/view` : null;
+// the hero's demo: a video from the maker's Integration & testing part (the importer picks it; inspiration videos never)
+const yt = j.demo?.yt ? j.demo : null;
+const demoHref = j.demo?.yt ? `https://www.youtube.com/watch?v=${j.demo.yt}` : j.demo?.drive ? `https://drive.google.com/file/d/${j.demo.drive}/view` : null;
 // neighbours in the list (newest round first) and journals on the same theme
 const i = journals.findIndex((x) => x.slug === j.slug);
 const prev = i > 0 ? journals[i - 1] : null;
@@ -84,7 +85,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
           <p class="jr-by">{T.by} <b lang="en" dir="auto">{j.name}</b><span class="jr-dot" aria-hidden="true">·</span>{T.fp}</p>
           {tags.length > 0 && <ul class="jr-tags">{tags.map((t) => <li>{t}</li>)}</ul>}
           <div class="jr-actions">
-            {firstVideoHref && <a class="btn btn-primary" href={firstVideoHref} target="_blank" rel="noopener"><Icon name="play" />{T.demo}<span class="sr-only"> ({L.new_tab})</span></a>}
+            {demoHref && <a class="btn btn-primary" href={demoHref} target="_blank" rel="noopener"><Icon name="play" />{T.demo}<span class="sr-only"> ({L.new_tab})</span></a>}
             <a class="btn btn-outline" href={j.source} target="_blank" rel="noopener">{T.full}<span class="sr-only"> ({L.new_tab})</span></a>
           </div>
         </div>
@@ -109,7 +110,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
             <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
             <div class="jr-text" dir="ltr">
               {groups(p.blocks).map((b) => (
-                b.t === 'h' ? <h3 dir="auto" lang={rtl(b.text) ? 'ar' : 'en'}>{b.text}</h3>
+                b.t === 'h' ? (b.html ? <h3 dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} /> : <h3 dir="auto" lang={rtl(b.text) ? 'ar' : 'en'}>{b.text}</h3>)
                 : b.t === 'p' ? <p dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} />
                 : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} dir="auto" lang={rtl(li.html) ? 'ar' : 'en'} set:html={body(li.html)} />)}</ul>
                 : b.t === 'img' ? <figure class="jr-fig"><img src={url(b.src)} width={b.w} height={b.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" /></figure>

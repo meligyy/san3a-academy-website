@@ -62,8 +62,36 @@
    "h": 640
   }
  },
- "videos": [],
- "words": 1856,
+ "videos": [
+  {
+   "drive": "1M0tVFiilBa_8-X3gwfjcync4OFxqdC2H"
+  },
+  {
+   "drive": "1wYrajwZrev7GPVta_rljySNkCy2t34gw"
+  },
+  {
+   "drive": "17DznVFBfFThmjIOLWt3Yd15fQ-fD7tgQ"
+  },
+  {
+   "drive": "1-S3IgEBZsFSChMU1c_jjwVXnBznMT7wB"
+  },
+  {
+   "drive": "1neE2Pajsh1Uqo255xJlhXfUViEuyMcMS"
+  },
+  {
+   "drive": "18yfXBvFXjdXpuYhktBKD9I9xwKKVDRFJ"
+  },
+  {
+   "drive": "1sOkhWO8Jgjg7L7BSP5k0jWtn10FlTzQL"
+  },
+  {
+   "drive": "198PPzUV6KWXplxj8ULS8VyTTO-q8BSzc"
+  }
+ ],
+ "demo": {
+  "drive": "198PPzUV6KWXplxj8ULS8VyTTO-q8BSzc"
+ },
+ "words": 1867,
  "thin": false,
  "excerpt": "Personally, the 'otto Robot' concept was new to me, and it was the first time I had ever built something like it. But I felt really excited when it was proposed, and I loved the idea of adding a…",
  "parts": [
@@ -116,8 +144,20 @@
      "html": "Then, I designed the top plate (roof) to be wider in order to support the robot's body, incorporating four screw holes."
     },
     {
+     "t": "video",
+     "drive": "1M0tVFiilBa_8-X3gwfjcync4OFxqdC2H"
+    },
+    {
+     "t": "video",
+     "drive": "1wYrajwZrev7GPVta_rljySNkCy2t34gw"
+    },
+    {
      "t": "p",
      "html": "I created a 46x53 cm rectangle, then extruded it by 3 mm. After that, I created a circle with a 20 mm diameter on one of the sides, with a smaller 8 mm diameter circle inside it. I then extruded this by 3 mm. Finally, I used the 'Mirror' tool for it, and this was the final part of the design."
+    },
+    {
+     "t": "video",
+     "drive": "17DznVFBfFThmjIOLWt3Yd15fQ-fD7tgQ"
     },
     {
      "t": "p",
@@ -126,6 +166,22 @@
     {
      "t": "p",
      "html": "The final outcome after adding appearance"
+    },
+    {
+     "t": "p",
+     "html": "PLA"
+    },
+    {
+     "t": "p",
+     "html": "Plywood"
+    },
+    {
+     "t": "p",
+     "html": "RDworks software"
+    },
+    {
+     "t": "h",
+     "text": "Cura software"
     },
     {
      "t": "p",
@@ -140,6 +196,18 @@
      "html": "After I designed the robot's body with a DXF extension to use it in RDWorks and aligned all the parts, I exported it with an .ai extension to load it onto the computer connected to the laser machine. Then, I set the speed to 30 and the power to 50, specified the parts to be cut, and started the machine."
     },
     {
+     "t": "p",
+     "html": "All Parts of body"
+    },
+    {
+     "t": "p",
+     "html": "speed and power"
+    },
+    {
+     "t": "video",
+     "drive": "1-S3IgEBZsFSChMU1c_jjwVXnBznMT7wB"
+    },
+    {
      "t": "img",
      "src": "/journals/inas-ali-storyteller-otto/01.webp",
      "w": 723,
@@ -152,6 +220,18 @@
     {
      "t": "p",
      "html": "As for the 3D printing, I created the design in .stl extension to import it into Cura for slicing. I checked which print orientation would be the fastest in terms of time. I adjusted the temperature to 120°C, the layer height to 0.2mm, and the infill to 20%. Finally, I exported the file in .gcode format to load it onto the 3D printer."
+    },
+    {
+     "t": "video",
+     "drive": "1neE2Pajsh1Uqo255xJlhXfUViEuyMcMS"
+    },
+    {
+     "t": "video",
+     "drive": "18yfXBvFXjdXpuYhktBKD9I9xwKKVDRFJ"
+    },
+    {
+     "t": "video",
+     "drive": "1sOkhWO8Jgjg7L7BSP5k0jWtn10FlTzQL"
     }
    ]
   },
@@ -465,6 +545,10 @@
      "src": "/journals/inas-ali-storyteller-otto/03.webp",
      "w": 800,
      "h": 1066
+    },
+    {
+     "t": "video",
+     "drive": "198PPzUV6KWXplxj8ULS8VyTTO-q8BSzc"
     }
    ]
   },

@@ -62,17 +62,34 @@
    "h": 298
   }
  },
- "videos": [],
- "words": 2325,
+ "videos": [
+  {
+   "drive": "1kr7G7BsPUzeIh9A7cpnmOhbyq7lnSisx"
+  },
+  {
+   "drive": "1xfNvwXY7AC3kQ0bnaRxWkwqRi5TrLVeq"
+  },
+  {
+   "drive": "1PHoncCXiKFp5EDG_gXHDQcvI07wXSTZE"
+  }
+ ],
+ "demo": {
+  "drive": "1kr7G7BsPUzeIh9A7cpnmOhbyq7lnSisx"
+ },
+ "words": 2381,
  "thin": false,
  "excerpt": "I'm teaching my student about weather tools .That's how I got inspired to create a smart weather forecasting tool.",
  "parts": [
   {
-   "key": "intro",
+   "key": "ideation",
    "blocks": [
     {
-     "t": "h",
-     "text": "weather forecasting smart device"
+     "t": "p",
+     "html": "weather forecasting smart device"
+    },
+    {
+     "t": "p",
+     "html": "To measuring weather condition"
     },
     {
      "t": "p",
@@ -255,8 +272,8 @@
    "key": "electronics",
    "blocks": [
     {
-     "t": "h",
-     "text": "the inputs of my project are rain drop sensor DHT sensor and air pressure sensor"
+     "t": "p",
+     "html": "the inputs of my project are rain drop sensor DHT sensor and air pressure sensor"
     },
     {
      "t": "p",
@@ -279,8 +296,8 @@
      "html": "to detect the rains"
     },
     {
-     "t": "p",
-     "html": "DHT 11 sensor wiring diagram"
+     "t": "h",
+     "text": "DHT 11 sensor wiring diagram"
     },
     {
      "t": "p",
@@ -403,6 +420,14 @@
      "src": "/journals/waad-ahmed-weather-forecasting-device/02.webp",
      "w": 800,
      "h": 600
+    },
+    {
+     "t": "p",
+     "html": "i used 5v adaptor as all the component need 5v"
+    },
+    {
+     "t": "p",
+     "html": "i connected one side on graund and ather side on vn in arduino"
     }
    ]
   },
@@ -1356,6 +1381,10 @@
     {
      "t": "p",
      "html": "when its not running the green led turn on (normal)"
+    },
+    {
+     "t": "p",
+     "html": "Finally , I integrated all the previous codes in one code it will be attached below"
     }
    ]
   },
@@ -1377,6 +1406,14 @@
      "text": "LEDStesting and integration with sensors"
     },
     {
+     "t": "video",
+     "drive": "1kr7G7BsPUzeIh9A7cpnmOhbyq7lnSisx"
+    },
+    {
+     "t": "video",
+     "drive": "1xfNvwXY7AC3kQ0bnaRxWkwqRi5TrLVeq"
+    },
+    {
      "t": "h",
      "text": "sensors with LCD integration"
     },
@@ -1389,6 +1426,10 @@
     {
      "t": "p",
      "html": "here is the final result mounting i placed the LCD and DHT sensors on the front side and the rain drop sensor on its holser and the air pressure sensor inside the encluser"
+    },
+    {
+     "t": "video",
+     "drive": "1PHoncCXiKFp5EDG_gXHDQcvI07wXSTZE"
     }
    ]
   },

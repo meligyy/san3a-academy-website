@@ -61,9 +61,15 @@
  "videos": [
   {
    "yt": "9IiYOTzJ2uw"
+  },
+  {
+   "drive": "1xfrV-5_hMkFNwlv8hPomSZ_gKwGHT7Fy"
   }
  ],
- "words": 3280,
+ "demo": {
+  "drive": "1xfrV-5_hMkFNwlv8hPomSZ_gKwGHT7Fy"
+ },
+ "words": 3287,
  "thin": false,
  "excerpt": "I have grown up with the Hello Crazies of science asylum and the What If of Vsauce. Time moves forward and around the age of 15, I have a few papers telling what I then thought was a scientific…",
  "parts": [
@@ -77,6 +83,10 @@
     {
      "t": "p",
      "html": "The real engineer"
+    },
+    {
+     "t": "h",
+     "text": "LEGO Spike Essentials kit"
     },
     {
      "t": "p",
@@ -158,6 +168,10 @@
     {
      "t": "p",
      "html": "Base with projected holes of Arduino"
+    },
+    {
+     "t": "p",
+     "html": "Side with reset button"
     },
     {
      "t": "p",
@@ -378,8 +392,8 @@
    "key": "programming",
    "blocks": [
     {
-     "t": "p",
-     "html": "Include libraries and define variables"
+     "t": "h",
+     "text": "Include libraries and define variables"
     },
     {
      "t": "p",
@@ -391,15 +405,31 @@
     },
     {
      "t": "p",
-     "html": "Function handling the touch sensor"
+     "html": "Volt sensor variables setup"
     },
     {
      "t": "p",
-     "html": "Function handling the volt sensor"
+     "html": "Setting Arduino pins connections"
+    },
+    {
+     "t": "p",
+     "html": "Preparing content blocks"
+    },
+    {
+     "t": "p",
+     "html": "Function handling the touch sensor"
+    },
+    {
+     "t": "h",
+     "text": "Function handling the volt sensor"
     },
     {
      "t": "p",
      "html": "Controlling the LCD with the joystick"
+    },
+    {
+     "t": "h",
+     "text": "Displaying the main menu"
     },
     {
      "t": "p",
@@ -407,7 +437,11 @@
     },
     {
      "t": "p",
-     "html": "Setting the pinmodes of pins"
+     "html": "Updating the 7segment"
+    },
+    {
+     "t": "h",
+     "text": "Setting the pinmodes of pins"
     },
     {
      "t": "p",
@@ -3045,6 +3079,18 @@
     {
      "t": "p",
      "html": "Had to do some aerobics to fix tricky components"
+    },
+    {
+     "t": "p",
+     "html": "Closing the yummy sandwich"
+    },
+    {
+     "t": "h",
+     "text": "Full test video"
+    },
+    {
+     "t": "video",
+     "drive": "1xfrV-5_hMkFNwlv8hPomSZ_gKwGHT7Fy"
     }
    ]
   },

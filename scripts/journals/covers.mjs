@@ -28,7 +28,9 @@ for (const f of fs.readdirSync(`${SP}/showcase`)) {
   const slug = f.replace(/\.jpg$/, '');
   const cf = `${REPO}/src/content/journals/${slug}.json`;
   if (!fs.existsSync(cf)) continue;
-  if ((EXCLUDE[slug] || {}).cover === 'build' || (await photoScore(`${SP}/showcase/${f}`)) < 4.5) { skipped++; continue; }
+  // exclude.json's "cover" wins: 'showcase' always takes this photo; build, none or a photo's fingerprint never do
+  const want = (EXCLUDE[slug] || {}).cover;
+  if ((want && want !== 'showcase') || (want !== 'showcase' && (await photoScore(`${SP}/showcase/${f}`)) < 4.5)) { skipped++; continue; }
   const j = JSON.parse(fs.readFileSync(cf, 'utf8'));
   let buf;
   try { buf = await sharp(`${SP}/showcase/${f}`).rotate().resize({ width: 1000, withoutEnlargement: true }).jpeg({ quality: 72, progressive: true, mozjpeg: true }).toBuffer(); } catch { continue; }

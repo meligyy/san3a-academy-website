@@ -67,7 +67,7 @@
   }
  },
  "videos": [],
- "words": 725,
+ "words": 760,
  "thin": false,
  "excerpt": "The idea of the project is to make a lamp that the user can physically interact with in order to control its features.",
  "parts": [
@@ -124,6 +124,10 @@
      "html": "I drew a rectangle in order to split the upper part from the base so I can modify them separately."
     },
     {
+     "t": "h",
+     "text": "Split body tool"
+    },
+    {
      "t": "p",
      "html": "I used Shell tool to cut the enclosure and create opening for light to emit."
     },
@@ -137,11 +141,19 @@
     },
     {
      "t": "p",
+     "html": "Extrude"
+    },
+    {
+     "t": "p",
      "html": "New sketch for the lid."
     },
     {
      "t": "p",
      "html": "project tool, to use these points as guides to draw the lid and its slots."
+    },
+    {
+     "t": "p",
+     "html": "Extrude."
     },
     {
      "t": "p",
@@ -158,6 +170,10 @@
     {
      "t": "p",
      "html": "then added appearance with the desired material."
+    },
+    {
+     "t": "p",
+     "html": "rendered view."
     },
     {
      "t": "p",
@@ -192,6 +208,14 @@
      "html": "After pre-heating and loading the desired color"
     },
     {
+     "t": "p",
+     "html": "Skirt"
+    },
+    {
+     "t": "p",
+     "html": "First layer"
+    },
+    {
      "t": "img",
      "src": "/journals/mohamed-ismail-pent-lamp/01.webp",
      "w": 800,
@@ -210,6 +234,14 @@
      "html": "Will be easier to remove."
     },
     {
+     "t": "p",
+     "html": "First layer"
+    },
+    {
+     "t": "p",
+     "html": "After 1 hour"
+    },
+    {
      "t": "img",
      "src": "/journals/mohamed-ismail-pent-lamp/02.webp",
      "w": 800,
@@ -223,6 +255,34 @@
     {
      "t": "p",
      "html": "Components used:"
+    },
+    {
+     "t": "p",
+     "html": "Arduino Nano"
+    },
+    {
+     "t": "p",
+     "html": "NeoPixel Strip"
+    },
+    {
+     "t": "p",
+     "html": "Mercury tilt switch"
+    },
+    {
+     "t": "p",
+     "html": "5V Power Supply"
+    },
+    {
+     "t": "p",
+     "html": "Jumper wires"
+    },
+    {
+     "t": "p",
+     "html": "Mini breadboard"
+    },
+    {
+     "t": "p",
+     "html": "DC power Jack Socket"
     },
     {
      "t": "p",
@@ -265,6 +325,10 @@
      "html": "Wiring diagram:"
     },
     {
+     "t": "h",
+     "text": "5V Power Supply"
+    },
+    {
      "t": "p",
      "html": "It has the needed operating voltage for the components which is 5V."
     },
@@ -277,6 +341,10 @@
   {
    "key": "programming",
    "blocks": [
+    {
+     "t": "p",
+     "html": "// include the output library"
+    },
     {
      "t": "p",
      "html": "#include &lt;Adafruit_NeoPixel.h&gt;"
@@ -444,12 +512,20 @@
    "key": "challenges",
    "blocks": [
     {
+     "t": "h",
+     "text": "Sweep"
+    },
+    {
      "t": "p",
      "html": "To extrude a surface to a specific direction it's better to use Sweep tool."
     },
     {
      "t": "p",
      "html": "By drawing a line in the desired direction of then choosing it as a path for the extruded shape."
+    },
+    {
+     "t": "p",
+     "html": "Extrude."
     }
    ]
   },
