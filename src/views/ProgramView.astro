@@ -172,7 +172,7 @@ const onlHeroFacts = onl ? [
   ['level', L.level, cut(c.level)],
   ['globe', L.language, cut(c.language)],
   ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
-  ['money', L.fees, onl.price || L.online_fee_fallback],
+  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : L.online_fee_fallback],
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
 // what each view shows: on a page without an online version, nothing is marked
 const IN = onl ? { 'data-mode': 'inperson' } : {};
