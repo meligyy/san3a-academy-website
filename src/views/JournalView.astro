@@ -196,7 +196,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
               <span class="jr-part-dot" aria-hidden="true"><Icon name={ICON[p.key] || 'journal'} /></span>
               <div>
                 {chapters.length > 1 && <span class="jr-part-k">{T.chapter(k + 1, chapters.length)}</span>}
-                <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
+                <h2 class="jr-part-h" id={`h-${p.key}`} tabindex="-1">{partTitle(p.key, lang)}</h2>
               </div>
             </header>
             <div class="jr-text" dir="ltr">
@@ -208,7 +208,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
                   <div class:list={['jr-gal', b.items.length === 1 ? 'jr-gal--1' : 'jr-gal--n']}>
                     {b.items.map((im, n) => (
                       <figure class:list={['jr-fig', 'reveal', b.items.length % 2 && n === 0 && 'jr-fig--lead']} style={`--d:${Math.min(n, 5) * 70}ms;--span:${span(n, b.items.length)}`}>
-                        <a class="jr-zoom" href={url(im.src)} data-lb>
+                        <a class="jr-zoom" href={url(im.src)} data-lb style={b.items.length === 1 ? `width:min(100%, ${im.w}px)` : undefined}>
                           <img src={url(im.src)} width={im.w} height={im.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" />
                           <span class="jr-zoom-i"><Icon name="expand" /><span class="sr-only">{T.zoom}</span></span>
                         </a>
@@ -229,7 +229,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
                   </figure>
                 )
                 : b.t === 'video' && b.yt ? (
-                  <a class="jr-vid reveal" dir={ar ? 'rtl' : 'ltr'} href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${b.n} (YouTube)`}>
+                  <a class="jr-vid reveal" dir={ar ? 'rtl' : 'ltr'} href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${num(b.n)}${nVid > 1 ? ` ${T.lbOf} ${num(nVid)}` : ''} (YouTube)`}>
                     <span class="jr-vid-play"><Icon name="play" /></span>
                     <span class="jr-vid-t"><b lang={lang}>{T.video}{nVid > 1 && <span class="sr-only"> {num(b.n)} {T.lbOf} {num(nVid)}</span>}</b><small lang={lang}>{T.ytSub}</small></span>
                     <span class="sr-only" data-newtab lang={lang}> (YouTube, {L.new_tab})</span>
@@ -344,7 +344,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-layout { --tl: 64px; display: grid; grid-template-columns: 236px minmax(0, 784px); gap: clamp(24px, 3.4vw, 56px); justify-content: center; padding-block: clamp(32px, 4.4vw, 64px); }
   .jr-layout--one { grid-template-columns: minmax(0, 784px); }
   .jr-now { display: none; }
-  .jr-rail { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; max-height: calc(100vh - var(--header-h) - 56px); overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .jr-rail { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; max-height: calc(100vh - var(--header-h) - 56px); overflow-x: hidden; overflow-y: auto; scrollbar-width: thin; }
   .jr-rail-h { margin: 0 0 12px; padding-inline: 10px; font-family: var(--f-body); font-size: var(--fs-label); font-weight: 700; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--ink-3); }
   .jr-rail ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
   .jr-rail ol a { --f: 0; display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: baseline; gap: 0 8px; padding: 8px 10px 9px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: .93rem; line-height: 1.3; transition: background-color .25s, color .25s; }
@@ -398,6 +398,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-gal--n .jr-fig { grid-column: span var(--span, 2); }
   .jr-fig { margin: 0; --d: 0ms; transition-delay: var(--d); }
   .jr-zoom { position: relative; display: block; overflow: hidden; border-radius: var(--radius); background: var(--paper-alt); }
+  .jr-gal--1 .jr-zoom { margin-inline: auto; }
   .jr-fig img { display: block; width: 100%; height: auto; transition: transform 1.1s var(--ease), clip-path 1s var(--ease); clip-path: inset(0 0 14% 0); transform: scale(1.05); }
   .jr-gal--1 .jr-fig img { max-height: min(72vh, 620px); object-fit: contain; }
   .jr-gal--n .jr-fig img { aspect-ratio: 4 / 3; object-fit: cover; }
@@ -421,20 +422,21 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-code code { display: block; min-width: max-content; padding-inline-end: 20px; }
   .jr-code :global(.cl) { counter-increment: ln; }
   .jr-code :global(.cl)::before { content: counter(ln); display: inline-block; width: 3.4ch; margin-inline-end: 1.6ch; padding-inline-end: .6ch; text-align: right; color: #9a808a; border-inline-end: 1px solid rgba(255, 255, 255, .08); -webkit-user-select: none; user-select: none; }
-  .jr-code--slim { display: flex; align-items: center; margin: 12px 0 16px; border-radius: 10px; }
-  .jr-code--slim pre { flex: 1; min-width: 0; padding: 11px 12px 11px 16px; }
+  .jr-code--slim { display: flex; align-items: flex-start; margin: 12px 0 16px; border-radius: 10px; }
+  .jr-code--slim pre { flex: 1; min-width: 0; padding: 11px 12px 11px 16px; scrollbar-width: thin; }
+  .jr-code--slim code { padding-inline-end: 0; }
   .jr-code--slim :global(.cl)::before { display: none; }
   .jr-code-copy { position: absolute; inset-block-start: 6px; inset-inline-end: 8px; display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 11px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 7px; background: rgba(255, 255, 255, .06); color: #f3e9ee; font: 600 .8rem/1 var(--f-body); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
   .jr-code-copy :global(svg) { width: 15px; height: 15px; }
   .jr-code-copy:hover, .jr-code-copy:focus-visible { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .3); }
   .jr-code-copy.is-done { background: #1f6f3d; border-color: #2c9a55; color: #fff; }
-  .jr-code--slim .jr-code-copy { position: static; flex: none; margin-inline-end: 8px; }
+  .jr-code--slim .jr-code-copy { position: static; flex: none; margin: 6px 8px 0 0; }
   .jr-code.is-folded pre { max-height: calc(1.62em * 18 + 14px); overflow-y: hidden; -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent); mask-image: linear-gradient(180deg, #000 62%, transparent); }
   .jr-code-more { display: block; width: 100%; padding: 13px 16px; border: 0; border-top: 1px solid rgba(255, 255, 255, .08); background: #24121b; color: #ffb3c0; font: 700 .88rem/1.2 var(--f-body); cursor: pointer; }
   .jr-code-more:hover, .jr-code-more:focus-visible { background: #2f1823; color: #fff; }
   .jr-code-more:focus-visible { outline: 3px solid #ff8fa3; outline-offset: -3px; }
   .jr-rail ol a:focus-visible { outline-offset: -3px; }
-  .jr-title:focus:not(:focus-visible) { outline: none; }
+  .jr-title:focus:not(:focus-visible), .jr-part-h:focus:not(:focus-visible) { outline: none; }
   .jr-code :global(.c-com) { color: #b49aa6; font-style: italic; }
   .jr-code :global(.c-str) { color: #a5e6b8; }
   .jr-code :global(.c-pre) { color: #ffa77a; }
@@ -542,7 +544,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     .jr-now-bar { position: absolute; inset-inline: 0; bottom: -1px; height: 3px; background: transparent; }
     .jr-now-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--red), var(--crimson)); transform: scaleX(var(--p, 0)); transform-origin: left center; }
     :global(html[dir="rtl"]) .jr-now-bar i { transform-origin: right center; }
-    .jr-now ol { position: absolute; top: 100%; inset-inline: 0; list-style: none; margin: 0; padding: 4px var(--gutter) 14px; display: grid; gap: 2px; max-height: 60vh; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(36, 13, 24, .45); }
+    .jr-now ol { position: absolute; top: 100%; inset-inline: 0; list-style: none; margin: 0; padding: 4px var(--gutter) 14px; display: grid; gap: 2px; max-height: 60vh; overflow-y: auto; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(36, 13, 24, .45); }
     /* without JavaScript nothing closes the menu after a pick, so it stays at the top of the article */
     :global(.no-js) .jr-now { position: relative; top: auto; }
     .jr-now ol a { display: flex; gap: 10px; align-items: baseline; padding: 9px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; }
@@ -584,7 +586,8 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     :global(.jr-progress) { display: none; }
     /* a jump to a chapter lands below the chapter menu (on the chapters, not the page: the page's own room at the
        top would make the sticky menu scroll the page when it takes keyboard focus) */
-    .jr-part { scroll-margin-top: 56px; }
+    :global(html:not(.no-js):has(.jr-now)) { scroll-padding-top: calc(var(--header-h) + 72px); }
+    .jr-now summary { scroll-margin-top: -72px; }
   }
   /* reduced motion: no lean, no wipes; the reading bar and the chapter dots still follow the reader */
   @media (prefers-reduced-motion: reduce) {

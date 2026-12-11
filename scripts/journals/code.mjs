@@ -102,17 +102,21 @@ export function lineKind(raw) {
 function isCode(s) {
   s = s.trim();
   if (!s || depth(s) !== 0 || count(s, /"/g) % 2 || wordy(s)) return false;
-  if (RX.preproc.test(s) || RX.func.test(s) || RX.ctrl.test(s) || /^case\s+\S+$|^default$/.test(s)) return true;
+  if (RX.preproc.test(s) || RX.func.test(s) || RX.ctrl.test(s) || /^case\s+\S+$|^default$|^\}?\s*else$/.test(s)) return true;
   if (/[;}]$/.test(s) && lineKind(s) === 'strong' && !/^[A-Z][a-z]+\s+[a-z]/.test(s)) return true;
   const c = s.replace(/\s*[;{]\s*$/, '');
-  if (/^[A-Za-z_][\w.]*(?:->\w+)*\((?:[^()]|\([^()]*\))*\)$/.test(c)) return true;
+  if (/^[A-Za-z_][\w.]*(?:->\w+)*\((?:[^()]|\([^()]*\))*\)$/.test(c)) {
+    // "MISOI(violet wire)" is a label: two plain words in the brackets, the first not a type ("lookDirection(int dir)" is code)
+    const w = c.slice(c.indexOf('(') + 1, -1).match(/^\s*([A-Za-z]+)\s+[A-Za-z]+/);
+    return !(w && !new RegExp(`^(?:${TYPES})$`).test(w[1]) && !/[,"'=<>+*\/-]/.test(c.slice(c.indexOf('('))));
+  }
   // a library object made with its settings: "Adafruit_SSD1306 display(...)", "Servo myservo(9)" (not "Servo Motor (SG90)")
   if (new RegExp(`^(?:${LIBS}|[A-Z][A-Za-z0-9]*_\\w*)\\s+[a-z_]\\w*\\(.*\\)$`).test(c)) return true;
   return RX.decl.test(c) && !proseish(c);
 }
 // is this an explanation (the rest of such a line)? Brackets may hold anything; outside them, no code.
 function isProse(s, needWord, minWords = 3) {
-  const bare = s.replace(/\([^()]*\)/g, ' ').replace(/;\s*$/, '');
+  const bare = s.replace(/\([^()]*\)/g, ' ').replace(/;\s*$/, '').replace(/;\s+(?=[a-z])/g, ', ');
   if (!/^\p{L}/u.test(s) || /[;={}]/.test(bare)) return false;
   if (count(s, /\p{L}+/gu) < minWords || lineKind(s) === 'strong') return false;
   return !needWord || /[؀-ۿ]/.test(s) || count(s, PROSE_WORDS) >= 1;
@@ -131,6 +135,23 @@ function splitTail(t) {
   return null;
 }
 
+/** "increaseValue() and decreaseValue()", "relayOff(), relayOn()": html with each one set as code, or null. */
+function codeList(s) {
+  const parts = [];
+  let depthAt = 0, start = 0;
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === '(') depthAt++;
+    else if (s[i] === ')') depthAt--;
+    if (depthAt !== 0) continue;
+    const m = /^(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or|&)\s+|\s*\/\s*)/.exec(s.slice(i));
+    if (m && m[0].length && i > start) { parts.push(s.slice(start, i), m[0]); i += m[0].length - 1; start = i + 1; }
+  }
+  parts.push(s.slice(start));
+  if (parts.length < 3) return null;
+  for (let i = 0; i < parts.length; i += 2) if (!isCode(parts[i])) return null;
+  return parts.map((x, i) => (i % 2 ? esc(x) : `<code>${esc(x.trim())}</code>`)).join('');
+}
+
 /** A line of text that starts with code: the text, with the code set as code. "code: what it does",
  *  "code --> what it does", "#include <Servo.h> to call the library", "lcd.init() starts the LCD". */
 function labelled(t) {
@@ -142,15 +163,19 @@ function labelled(t) {
   while ((m = re.exec(t)) && m.index < lim) {
     const code = t.slice(0, m.index), rest = t.slice(m.index + m[0].length);
     const colon = m[0].includes(':');
-    if (!isCode(code) || !isProse(rest, false, colon ? 3 : 1)) continue; // after an arrow one word is enough
-    return `<code>${esc(code.trim())}</code>${colon ? ': ' : ' → '}${esc(rest.trim())}`;
+    if (!isProse(rest, false, colon ? 3 : 1)) continue; // after an arrow one word is enough
+    const html = isCode(code) ? `<code>${esc(code.trim())}</code>` : codeList(code);
+    if (!html) continue;
+    return `${html}${colon ? ': ' : ' → '}${esc(rest.trim())}`;
   }
-  // a call or a condition that is the subject of the sentence: "lcd.init() initializes the LCD."
-  for (let k = 0; k < lim; k++) {
+  // a call or a condition that is the subject of the sentence: "lcd.init() initializes the LCD." (the longest one first,
+  // so "safeAngle() and angleToPulse() keep..." sets both)
+  for (let k = lim - 1; k > 0; k--) {
     if (t[k] !== ')' || !/\s/.test(t[k + 1] || '')) continue;
     const code = t.slice(0, k + 1), rest = t.slice(k + 1).trim();
-    if (depth(code) !== 0 || !isCode(code) || !isProse(rest, true)) continue;
-    return `<code>${esc(code.trim())}</code> ${esc(rest)}`;
+    if (depth(code) !== 0 || !isProse(rest, true)) continue;
+    const html = isCode(code) ? `<code>${esc(code.trim())}</code>` : codeList(code);
+    if (html) return `${html} ${esc(rest)}`;
   }
   return null;
 }
@@ -267,6 +292,19 @@ export function groupCode(blocks) {
     out.push(it.html !== undefined ? it.like(it.html) : it.b);
   }
   flush();
+  // 3. two or more "one line of code, then a line explaining it" in a row: each pair is one line of text with the code set
+  //    as code, like "pixels.begin(); Initializes the matrix" written on one line
+  const oneLine = (x) => x && x.t === 'code' && !x.text.trim().includes('\n');
+  const note = (x) => x && (x.t === 'li' || x.t === 'p') && x.html && !/<code>|<a\s/i.test(x.html) && !decode(x.html).includes('\n') && !lineKind(decode(x.html)) && /^\p{L}/u.test(decode(x.html).trim());
+  for (let i = 0; i < out.length; i++) {
+    let n = 0;
+    while (oneLine(out[i + 2 * n]) && note(out[i + 2 * n + 1])) n++;
+    if (n < 2) continue;
+    const merged = [];
+    for (let k = 0; k < n; k++) merged.push({ ...out[i + 2 * k + 1], html: `<code>${esc(out[i + 2 * k].text.trim())}</code> ${out[i + 2 * k + 1].html}` });
+    out.splice(i, 2 * n, ...merged);
+    i += n - 1;
+  }
   return out;
 }
 

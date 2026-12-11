@@ -1204,161 +1204,76 @@
      "html": "This code effectively announces the winner both visually (on the OLED screen and the Neopixel matrix) and audibly (with a buzzer sound)."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "blinkWinner(winnerColor);"
+     "t": "li",
+     "html": "<code>blinkWinner(winnerColor);</code> Calls a function blinkWinner(), passing winnerColor as an argument. This makes the NeoPixel blinks in the color representing the winner."
     },
     {
      "t": "li",
-     "html": "Calls a function blinkWinner(), passing winnerColor as an argument. This makes the NeoPixel blinks in the color representing the winner."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.clearDisplay();"
+     "html": "<code>display.clearDisplay();</code> Clears the OLED display before showing new content."
     },
     {
      "t": "li",
-     "html": "Clears the OLED display before showing new content."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.setTextSize(2);"
+     "html": "<code>display.setTextSize(2);</code> Sets the text size to 2 for better readability."
     },
     {
      "t": "li",
-     "html": "Sets the text size to 2 for better readability."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.setTextColor(SSD1306_WHITE);"
+     "html": "<code>display.setTextColor(SSD1306_WHITE);</code> Sets the text color to white."
     },
     {
      "t": "li",
-     "html": "Sets the text color to white."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.setCursor(5, 20);"
+     "html": "<code>display.setCursor(5, 20);</code> Sets the cursor position at (5,20) pixels on the OLED screen."
     },
     {
      "t": "li",
-     "html": "Sets the cursor position at (5,20) pixels on the OLED screen."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.print(\"Player \");"
+     "html": "<code>display.print(\"Player \");</code> Prints \"Player \" on the display."
     },
     {
      "t": "li",
-     "html": "Prints \"Player \" on the display."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.print(currentPlayer);"
+     "html": "<code>display.print(currentPlayer);</code> Prints the value of currentPlayer, indicating which player won."
     },
     {
      "t": "li",
-     "html": "Prints the value of currentPlayer, indicating which player won."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.println(\" Wins!\");"
+     "html": "<code>display.println(\" Wins!\");</code> Prints \" Wins!\" and moves to the next line."
     },
     {
      "t": "li",
-     "html": "Prints \" Wins!\" and moves to the next line."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.display();"
+     "html": "<code>display.display();</code> Updates the OLED screen to show the new text."
     },
     {
      "t": "li",
-     "html": "Updates the OLED screen to show the new text."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "tone(BUZZER, 1000, 1000);"
+     "html": "<code>tone(BUZZER, 1000, 1000);</code> Generates a 1000 Hz sound on the buzzer for 1 second."
     },
     {
      "t": "li",
-     "html": "Generates a 1000 Hz sound on the buzzer for 1 second."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "delay(2000);"
+     "html": "<code>delay(2000);</code> Pauses execution for 2 seconds to allow the message to be displayed."
     },
     {
      "t": "li",
-     "html": "Pauses execution for 2 seconds to allow the message to be displayed."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "noTone(BUZZER);"
-    },
-    {
-     "t": "li",
-     "html": "Stops the buzzer sound."
+     "html": "<code>noTone(BUZZER);</code> Stops the buzzer sound."
     },
     {
      "t": "h",
      "text": "12. Restarting the game"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "turnStartTime = millis();"
+     "t": "li",
+     "html": "<code>turnStartTime = millis();</code> Stores the current time (in milliseconds) to track the turn duration."
     },
     {
      "t": "li",
-     "html": "Stores the current time (in milliseconds) to track the turn duration."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "currentPlayer = 1;"
+     "html": "<code>currentPlayer = 1;</code> Resets the game to start with Player 1."
     },
     {
      "t": "li",
-     "html": "Resets the game to start with Player 1."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "cursorX = 0; cursorY = 0;"
+     "html": "<code>cursorX = 0; cursorY = 0;</code> Resets the cursor position to the top-left corner."
     },
     {
      "t": "li",
-     "html": "Resets the cursor position to the top-left corner."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "memset(grid, 0, sizeof(grid));"
+     "html": "<code>memset(grid, 0, sizeof(grid));</code> Clears the game grid by setting all its elements to 0."
     },
     {
      "t": "li",
-     "html": "Clears the game grid by setting all its elements to 0."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "updateDisplay();"
-    },
-    {
-     "t": "li",
-     "html": "Refreshes the display to reflect the reset state."
+     "html": "<code>updateDisplay();</code> Refreshes the display to reflect the reset state."
     },
     {
      "t": "h",

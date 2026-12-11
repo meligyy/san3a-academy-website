@@ -236,7 +236,7 @@
     },
     {
      "t": "li",
-     "html": "int switchState = digitalRead(switchPin): Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW.",
+     "html": "<code>int switchState = digitalRead(switchPin)</code>: Reads the state of the switch. If the switch is closed, switchState will be HIGH; otherwise, it will be LOW.",
      "lvl": 1
     },
     {
@@ -246,7 +246,7 @@
     },
     {
      "t": "li",
-     "html": "else: If the switch is open, the code within the else block executes, turning off all devices.",
+     "html": "<code>else</code>: If the switch is open, the code within the else block executes, turning off all devices.",
      "lvl": 1
     },
     {
@@ -269,7 +269,7 @@
     },
     {
      "t": "li",
-     "html": "<code>analogRead(humidityPin)</code> and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.",
+     "html": "<code>analogRead(humidityPin)</code> and <code>analogRead(temperaturePin)</code>: Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.",
      "lvl": 1
     },
     {

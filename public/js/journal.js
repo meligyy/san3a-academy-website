@@ -38,15 +38,19 @@
   if (meter) meter.hidden = false;
   var hero = art.querySelector('[data-jr-hero]'), cover = art.querySelector('[data-jr-cover]');
   var active = null, frame = 0;
-  // a chapter you jump to (from the rail, the menu or a shared #link) stays the current one until you scroll on your
-  // own: a short chapter's top lands under the header, above the line that otherwise decides
-  var pinned = null;
+  // a chapter you jump to (from the rail, the menu or a shared #link) stays the current one until the page moves on
+  // from where the jump left it (by any means: wheel, keys, Tab, the scrollbar): a short chapter's top lands under the
+  // header, above the line that otherwise decides. The jump's own scrolling settles first.
+  var pinned = null, pinTop = null, settleT = 0;
+  var settle = function () {
+    clearTimeout(settleT);
+    settleT = setTimeout(function () { var pe = pinned && d.getElementById(pinned); pinTop = pe ? pe.getBoundingClientRect().top : null; }, 180);
+  };
+  var pinTo = function (id) { pinned = id; pinTop = null; settle(); sched(); };
   var pinHash = function () {
     var id = decodeURIComponent(location.hash.slice(1));
-    pinned = id && parts.some(function (p) { return p.id === id; }) ? id : null;
-    sched();
+    if (id && parts.some(function (p) { return p.id === id; })) pinTo(id); else { pinned = null; sched(); }
   };
-  var unpin = function () { if (pinned) { pinned = null; sched(); } };
   var mark = function (sec, on) {
     [rail[sec.id], menu[sec.id]].forEach(function (a) {
       if (!a) return;
@@ -73,6 +77,7 @@
     }
     var cur = null;
     var pin = pinned && d.getElementById(pinned);
+    if (pin && pinTop !== null && Math.abs(pin.getBoundingClientRect().top - pinTop) > 8) { pinned = null; pinTop = null; pin = null; }
     parts.forEach(function (sec) {
       var r = sec.getBoundingClientRect();
       var f = clamp((line - r.top) / Math.max(1, r.height));
@@ -104,16 +109,20 @@
     }
   };
   var sched = function () { if (!frame) frame = requestAnimationFrame(update); };
-  w.addEventListener('scroll', sched, { passive: true });
+  w.addEventListener('scroll', function () { if (pinned && pinTop === null) settle(); sched(); }, { passive: true });
   w.addEventListener('resize', sched);
   w.addEventListener('load', sched);
   w.addEventListener('hashchange', pinHash);
-  ['wheel', 'touchmove', 'mousedown', 'keydown'].forEach(function (ev) {
-    w.addEventListener(ev, function (e) { if (ev !== 'keydown' || /^(Arrow|Page|Home|End| )/.test(e.key)) unpin(); }, { passive: true });
-  });
-  // a chapter link to the chapter already in the address still counts as a jump
+  // a chapter picked from the rail or the menu: it is the current one, and the keyboard goes to its title, so the keys
+  // that scroll the page (Space, Page Down, arrows) scroll the page and not the list (a link to the chapter already in
+  // the address still counts as a jump)
   each('.jr-rail a[href^="#"], .jr-now a[href^="#"]', function (a) {
-    a.addEventListener('click', function () { pinned = a.getAttribute('href').slice(1); sched(); });
+    a.addEventListener('click', function () {
+      var id = a.getAttribute('href').slice(1), h = d.getElementById('h-' + id);
+      pinTo(id);
+      // after the browser's own jump to the chapter, which would otherwise leave the keyboard nowhere
+      if (h) setTimeout(function () { h.focus({ preventScroll: true }); }, 0);
+    });
   });
   if (location.hash) pinHash();
   update();
@@ -127,11 +136,22 @@
     h1.focus({ preventScroll: true });
   });
 
-  // the chapter menu (phones) closes when a chapter is picked, on Escape and on a tap outside it
+  // the chapter menu (phones) lies over the article while open: it closes when a chapter is picked, when the keyboard
+  // leaves it, on Escape, and on a tap outside it (that tap only closes it: what lies under the menu stays as it is)
   if (now) {
+    var summary = now.querySelector('summary'), byPointer = false, ptrT = 0;
+    // a tap or click moves focus before its click arrives: that click (below) decides, not the focus change
+    d.addEventListener('pointerdown', function () { byPointer = true; clearTimeout(ptrT); ptrT = setTimeout(function () { byPointer = false; }, 800); }, true);
+    d.addEventListener('keydown', function () { byPointer = false; }, true); // a key (Tab) moves focus by keyboard
     now.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) now.open = false; });
-    now.addEventListener('keydown', function (e) { if (e.key === 'Escape' && now.open) { now.open = false; var s = now.querySelector('summary'); if (s) s.focus(); } });
-    d.addEventListener('click', function (e) { if (now.open && !now.contains(e.target)) now.open = false; });
+    now.addEventListener('focusout', function (e) { if (!byPointer && now.open && e.relatedTarget && !now.contains(e.relatedTarget)) now.open = false; });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && now.open) { now.open = false; if (summary) summary.focus(); } });
+    d.addEventListener('click', function (e) {
+      if (!now.open || now.contains(e.target)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      now.open = false;
+    }, true);
   }
 
   // (the journal in numbers count up through site.js, like every [data-count] number on the site)

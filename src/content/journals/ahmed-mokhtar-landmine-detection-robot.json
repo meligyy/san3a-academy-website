@@ -554,31 +554,16 @@
      "html": "These lines define the pins used to control an L298N motor driver module. ENA and ENB are the enable pins, and IN1 through IN4 are the input pins."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "#define Sensor A0"
+     "t": "li",
+     "html": "<code>#define Sensor A0</code> This line defines the analog input pin used to read data from a magnetic sensor."
     },
     {
      "t": "li",
-     "html": "This line defines the analog input pin used to read data from a magnetic sensor."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "#define BUZZER 11"
+     "html": "<code>#define BUZZER 11</code> This line defines the digital output pin used to control a buzzer."
     },
     {
      "t": "li",
-     "html": "This line defines the digital output pin used to control a buzzer."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "#define LED 7"
-    },
-    {
-     "t": "li",
-     "html": "This line defines the digital output pin used to control an LED."
+     "html": "<code>#define LED 7</code> This line defines the digital output pin used to control an LED."
     },
     {
      "t": "p",
