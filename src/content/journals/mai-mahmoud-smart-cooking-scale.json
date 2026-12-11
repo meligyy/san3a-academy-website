@@ -1036,31 +1036,16 @@
      "text": "6. Tracking Variables"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "int currentRecipe = 0;"
+     "t": "li",
+     "html": "<code>int currentRecipe = 0;</code> keeps track of which recipe is currently selected."
     },
     {
      "t": "li",
-     "html": "keeps track of which recipe is currently selected."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "int currentStep = 0;"
+     "html": "<code>int currentStep = 0;</code> monitors which ingredient step the user is on."
     },
     {
      "t": "li",
-     "html": "monitors which ingredient step the user is on."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "int mode = 0;"
-    },
-    {
-     "t": "li",
-     "html": "manages the system’s current mode (for example, navigating menus or adding ingredients)."
+     "html": "<code>int mode = 0;</code> manages the system’s current mode (for example, navigating menus or adding ingredients)."
     },
     {
      "t": "li",

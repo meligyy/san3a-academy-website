@@ -461,104 +461,60 @@
      "html": "2. Servo Control Functions (Eye Movement)"
     },
     {
-     "t": "p",
-     "html": "safeAngle()"
+     "t": "li",
+     "html": "<code>safeAngle()</code> and angleToPulse() keep servo angles within limits and map them to PCA9685 pulse widths."
     },
     {
      "t": "li",
-     "html": "and angleToPulse() keep servo angles within limits and map them to PCA9685 pulse widths."
-    },
-    {
-     "t": "p",
-     "html": "setServo()"
-    },
-    {
-     "t": "li",
-     "html": "sends the pulse to the correct channel."
+     "html": "<code>setServo()</code> sends the pulse to the correct channel."
     },
     {
      "t": "li",
      "html": "shuteye(), openeye(), and blinkEye() simulate natural eyelid movement."
     },
     {
-     "t": "p",
-     "html": "randomEyeMovement()"
+     "t": "li",
+     "html": "<code>randomEyeMovement()</code> moves the eye randomly for 1.5 seconds before starting a round."
     },
     {
      "t": "li",
-     "html": "moves the eye randomly for 1.5 seconds before starting a round."
-    },
-    {
-     "t": "p",
-     "html": "lookDirection(int dir)"
-    },
-    {
-     "t": "li",
-     "html": "makes the eye look in one of four fixed directions (North, East, South, West)."
+     "html": "<code>lookDirection(int dir)</code> makes the eye look in one of four fixed directions (North, East, South, West)."
     },
     {
      "t": "p",
      "html": "3. LED and NeoPixel Functions (Game Feedback)"
     },
     {
-     "t": "p",
-     "html": "showTargetLED(int dir)"
+     "t": "li",
+     "html": "<code>showTargetLED(int dir)</code> turns on one of the four direction LEDs to match the eye’s gaze."
     },
     {
      "t": "li",
-     "html": "turns on one of the four direction LEDs to match the eye’s gaze."
-    },
-    {
-     "t": "p",
-     "html": "clearTargetLEDs()"
+     "html": "<code>clearTargetLEDs()</code> resets all LEDs."
     },
     {
      "t": "li",
-     "html": "resets all LEDs."
-    },
-    {
-     "t": "p",
-     "html": "showPixels(color)"
+     "html": "<code>showPixels(color)</code> fills the NeoPixel sticks with a chosen color."
     },
     {
      "t": "li",
-     "html": "fills the NeoPixel sticks with a chosen color."
-    },
-    {
-     "t": "p",
-     "html": "pixelFlash(color, times)"
-    },
-    {
-     "t": "li",
-     "html": "flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
+     "html": "<code>pixelFlash(color, times)</code> flashes the NeoPixels in red (wrong input / game over) or green (correct input / score increase)."
     },
     {
      "t": "h",
      "text": "4. Game Logic"
     },
     {
-     "t": "p",
-     "html": "startRound()"
+     "t": "li",
+     "html": "<code>startRound()</code> begins a new round: the eye moves randomly, then settles in one of the four directions, the corresponding LED lights up, and a timer starts."
     },
     {
      "t": "li",
-     "html": "begins a new round: the eye moves randomly, then settles in one of the four directions, the corresponding LED lights up, and a timer starts."
-    },
-    {
-     "t": "p",
-     "html": "checkJoystickDir(int dir)"
+     "html": "<code>checkJoystickDir(int dir)</code> checks if the joystick is pushed toward the correct direction."
     },
     {
      "t": "li",
-     "html": "checks if the joystick is pushed toward the correct direction."
-    },
-    {
-     "t": "p",
-     "html": "playGameMode(int mode)"
-    },
-    {
-     "t": "li",
-     "html": "manages the reaction time and scoring based on the selected difficulty. If the player reacts correctly and quickly, their score increases. If they are wrong or too slow, the score resets and a “Game Over” or “Wrong” message is shown."
+     "html": "<code>playGameMode(int mode)</code> manages the reaction time and scoring based on the selected difficulty. If the player reacts correctly and quickly, their score increases. If they are wrong or too slow, the score resets and a “Game Over” or “Wrong” message is shown."
     },
     {
      "t": "p",

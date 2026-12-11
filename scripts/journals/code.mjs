@@ -1,10 +1,11 @@
 // Maker Journals importer: the makers' code, in code boxes. Google Sites keeps code the makers pasted as one
 // paragraph (or heading, or list item) per line; this finds those runs of code lines and makes each run one
-// { t: 'code', lang, text } block, which the journal page shows as a code box. A line that starts with code and
-// ends with an explanation ("lcd.setCursor(10, 0); Here I set the location") is split: the code goes in the box,
-// the explanation follows it as text. "code: what it does" and "code --> what it does" lines stay text, with the
-// code set as code. Used by convert.mjs; `node scripts/journals/code.mjs` re-runs it on the content files
-// already written (it is idempotent).
+// { t: 'code', lang, text } block, which the journal page shows as a code box. A line in a listing that ends with
+// an explanation ("lcd.setCursor(10, 0); Here I set the location") is split: the code stays in the box, the
+// explanation follows it as text. A line of code that explains itself on its own ("pinMode(BUZZER, OUTPUT); sets the
+// buzzer as an output", "lcd.init() starts the LCD", "#include <Wire.h>: talks to the OLED", "void dot () --> one
+// beep") stays text, with the code set as code. Used by convert.mjs; `node scripts/journals/code.mjs` re-runs it on
+// the content files already written (running it twice changes nothing).
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -18,9 +19,10 @@ const depth = (s) => count(s, /\(/g) - count(s, /\)/g);
 const TYPES = 'void|int|long|short|float|double|bool|boolean|char|byte|word|String|unsigned|signed|const|static|volatile|uint8_t|uint16_t|uint32_t|uint64_t|int8_t|int16_t|int32_t|int64_t|size_t|auto|struct|enum|typedef';
 const LIBS = 'Servo|LiquidCrystal_I2C|LiquidCrystal|SoftwareSerial|DHT|RTC_DS1307|RTC_DS3231|RTC_DS3232|Adafruit_NeoPixel|DFRobotDFPlayerMini|MFRC522|Stepper|AccelStepper|WiFiClient|WebServer|BluetoothSerial|Keypad|HX711|Adafruit_SSD1306|MD_Parola|MD_MAX72XX|TM1637Display|Encoder|Bounce';
 const API = 'pinMode|digitalWrite|digitalRead|analogWrite|analogRead|analogReference|delay|delayMicroseconds|millis|micros|tone|noTone|map|constrain|random|randomSeed|attachInterrupt|detachInterrupt|pulseIn|shiftOut|shiftIn';
+const ITEM = `(?:"[^"]*"|'[^']*'|0x[0-9a-fA-F]+|0b[01]+|-?\\d+(?:\\.\\d+)?|B[01]{5,8}|[A-Za-z_]\\w*)`;
 const RX = {
-  preproc: /^#\s*(?:include\s*[<"]|define\s+\w|ifn?def\s+\w|if\s+(?:defined|!|\d|\w+\s*(?:[=!<>]=?|&&|\|\|))|else\s*$|elif\b|endif\b|pragma\s|undef\s+\w)/,
-  // a type, then a name, then = ; , ( : ) or the end: "int x = 0;" is one, "String has extra overhead" is not
+  preproc: /^#\s*(?:include\s*[<"]|define\s+\w|ifn?def\s+\w|if\s*(?:\(|defined|!|\d|\w+\s*(?:[=!<>]=?|&&|\|\|))|else\s*$|elif\b|endif\b|pragma\s|undef\s+\w)/,
+  // a type, then a name, then = ; , ( : ) { or the end: "int x = 0;" is one, "String has extra overhead" is not
   decl: new RegExp(`^(?:${TYPES})\\b[\\s*&]+(?:(?:${TYPES})\\b[\\s*&]+)*[A-Za-z_]\\w*(?:\\[[^\\]]*\\])*(?:\\s+PROGMEM)?\\s*(?:[=;,(:){]|$)`),
   func: new RegExp(`^(?:${TYPES})(?:\\s+(?:${TYPES}))*[\\s*&]+[A-Za-z_]\\w*\\s*\\([^)]*\\)\\s*\\{?\\s*$`),
   ctrl: /^\}?\s*(?:if|else\s+if|for|while|switch)\s*\(.*\)\s*\{?\s*$/,
@@ -34,20 +36,25 @@ const RX = {
   callStmt: /^[A-Za-z_]\w*\s*\([^;]*\)\s*;\s*$/,
   assign: /^[A-Za-z_][\w.\[\]>-]*\s*(?:[-+*/%|&^]?=|\+\+|--)\s*[^=].*;\s*$/,
   incr: /^[A-Za-z_][\w.\[\]]*\s*(?:\+\+|--)\s*;\s*$/,
-  // a declaration of a library's own type: "MD_EyePair E[MAX_EYE_PAIR];", "Otto Otto;"
+  // a declaration of a library's own type: "MD_EyePair E[MAX_EYE_PAIR];" (an underscore or CamelCase, not "Input Type;")
   typedDecl: /^(?=[A-Z_]\w*(?:_|[a-z0-9][A-Z]))[A-Z_][A-Za-z0-9_]*(?:<[^>]+>)?\s+[A-Za-z_]\w*(?:\[[^\]]*\])?(?:\s*\([^)]*\))?\s*;\s*$/,
   typedArray: /^(?=[A-Z_]\w*(?:_|[a-z0-9][A-Z]))[A-Z_][A-Za-z0-9_]*\s+[A-Za-z_]\w*(?:\[[^\]]*\])+\s*=\s*\{\s*$/, // "ToneStep melody[] = {"
   libDecl: new RegExp(`^(?:${LIBS})\\s+[A-Za-z_]\\w*(?:\\[[^\\]]*\\])?(?:\\s*\\([^)]*\\))?\\s*;\\s*$`),
+  // code only next to code: "Otto Otto;", "Oscillator servo[N_SERVOS];", "timeHH = 0, timeM = 0,"
+  objDecl: /^[A-Z][A-Za-z0-9_]*\s+[A-Za-z_]\w*(?:\[[^\]]*\])*\s*;\s*$/,
+  assignList: /^(?:[A-Za-z_]\w*(?:\[[^\]]*\])?\s*=\s*[^,=;]+,\s*)+$/,
   endsStmt: /;\s*$/,
   braces: /^[\s{}()\[\];,]*$/,
   closeBrace: /^\}\s*[;)]?\s*(?:\/\/.*)?$|^\};?$|^\)\s*;?$|^\}\s*,?\s*$/,
   comment: /^(?:\/\/|\/\*|\*\/|\*\s)/,
   numbered: /^\d+\s*[-.)]\s*\p{L}/u,
-  arrayItem: /^(?:"[^"]*"|'[^']*'|0x[0-9a-fA-F]+|0b[01]+|-?\d+(?:\.\d+)?|B[01]{5,8}|[A-Za-z_]\w*)\s*(?:,\s*(?:"[^"]*"|'[^']*'|0x[0-9a-fA-F]+|0b[01]+|-?\d+(?:\.\d+)?|B[01]{5,8}|[A-Za-z_]\w*)\s*)*,?\s*\}?;?\s*$/,
+  arrayItem: new RegExp(`^${ITEM}\\s*(?:,\\s*${ITEM}\\s*)*,?\\s*\\}?\\s*[,;]?\\s*$`),
   py: /^(?:import\s+[\w.]+(?:\s+as\s+\w+)?|from\s+[\w.]+\s+import\s+[\w*, ]+|def\s+\w+\s*\(.*\)\s*:|class\s+\w+.*:|(?:el)?if\s+.+:|else\s*:|while\s+.+:|for\s+\w+(?:\s*,\s*\w+)*\s+in\s+.+:|try\s*:|except.*:|print\s*\(.*\)|\w+(?:\.\w+)*\s*=\s*[\w.]+\(.*\)|time\.sleep\(.*\))\s*(?:#.*)?$/,
 };
 // words that only prose has: a line full of them is an explanation, not code
 const PROSE_WORDS = /\b(the|this|that|which|then|when|we|i|my|our|you|your|is|are|was|were|will|would|so|because|here|there|these|those|used|use|using|to|of|and|with|for|on|in|it|be|an|a|if|any|from|by|as|its|what|after|before|also|can|has|have|each|every|all)\b/gi;
+// keywords, which code has side by side ("unsigned long", "else if", "for x in")
+const KW = new Set('if else for while do switch case default break continue return goto void int long short float double bool boolean char byte word unsigned signed const static volatile struct enum typedef auto new delete true false and or not in is def class import from as with pass lambda elif try except'.split(' '));
 // the code a line holds: no comment (a comment can be prose), no stray braces around a statement
 const codePart = (t) => t.replace(/\s*\/\/.*$/, '').replace(/\/\*.*?\*\//g, ' ').trim()
   .replace(/^[{}]\s*(?=\S)/, '').replace(/;(?:\s*\})+\s*$/, ';').trim();
@@ -58,6 +65,9 @@ function proseish(t) {
   const pw = count(t, PROSE_WORDS), ratio = pw / words.length, punct = count(t, /[;{}()=<>\[\]]/g);
   return pw >= 2 && ratio > 0.2 && (punct <= 2 || (words.length >= 7 && ratio >= 0.3 && punct <= 5));
 }
+// three plain words in a row (not keywords), outside strings and comments: a sentence, whatever else the line has
+const wordy = (t) => (t.replace(/"[^"]*"|'[^']*'/g, '""').replace(/\/\/.*$/, '').replace(/\/\*.*?\*\//g, ' ')
+  .match(/(?:\b[A-Za-z][a-z]+\b +){2,}\b[A-Za-z][a-z]+\b/g) || []).some((m) => m.split(/ +/).filter((w) => !KW.has(w)).length >= 3);
 
 /** 'strong' (code for sure), 'weak' (code only next to code: a brace, a comment, an array item) or null. */
 export function lineKind(raw) {
@@ -69,19 +79,20 @@ export function lineKind(raw) {
   if (RX.numbered.test(t)) return null; // "2) The secondary parts;" is a numbered line of text
   const c = codePart(t);
   if (!c) return 'weak';
-  if (proseish(c)) return null;
+  if (proseish(c) || wordy(c)) return null;
   if (RX.preproc.test(c) || RX.func.test(c) || RX.ctrl.test(c) || RX.elseLine.test(c) || RX.doLine.test(c) || RX.jump.test(c)) return 'strong';
-  if (RX.ctrlOpen.test(c) && !proseish(c)) return 'strong';
-  if (RX.decl.test(c) && (RX.endsStmt.test(c) || /[=({]/.test(c)) && !proseish(c)) return 'strong';
+  if (RX.ctrlOpen.test(c)) return 'strong';
+  if (RX.decl.test(c) && (RX.endsStmt.test(c) || /[=({]/.test(c))) return 'strong';
   if (RX.apiCall.test(c) || RX.methodCall.test(c) || RX.callStmt.test(c) || RX.assign.test(c) || RX.incr.test(c) || RX.typedDecl.test(c) || RX.typedArray.test(c) || RX.libDecl.test(c)) return 'strong';
   if (RX.caseLine.test(c)) return 'strong';
-  if (RX.py.test(c) && !proseish(c)) return 'strong';
-  if (RX.endsStmt.test(c) && /\w\(|=/.test(c) && !proseish(c)) return 'strong'; // a call (no space before the bracket) or assignment
+  if (RX.py.test(c)) return 'strong';
+  if (RX.endsStmt.test(c) && /\w\(|=/.test(c)) return 'strong'; // a call (no space before the bracket) or assignment
   // a call or a list split over lines: "display.fillRoundRect(x, y, w, h," then "radius, WHITE);"
   if (depth(c) > 0 && /^[A-Za-z_][\w.\[\]]*\s*(?:\(|=)/.test(c) && /[,(+\-*/&|]\s*$/.test(c)) return 'weak';
   if (depth(c) < 0 && /\)\s*;\s*$/.test(c)) return 'weak';
-  if (/^(?:&&|\|\|)\s*\S/.test(c) && !proseish(c)) return 'weak'; // "&& (reading == HIGH)) {"
+  if (/^(?:&&|\|\|)\s*\S/.test(c)) return 'weak'; // "&& (reading == HIGH)) {"
   if (/^(?:\.{3}|…)$/.test(c)) return 'weak'; // "..." for code left out
+  if (RX.objDecl.test(c) || RX.assignList.test(c)) return 'weak';
   if (RX.arrayItem.test(c) && /[,"'{}]|0x|0b|^\d+$|^B[01]{5,8}$/.test(c)) return 'weak';
   return null;
 }
@@ -90,7 +101,7 @@ export function lineKind(raw) {
 // a #include, a signature, an if/for, a typed declaration, a call written name(...) with no space before the bracket.
 function isCode(s) {
   s = s.trim();
-  if (!s || depth(s) !== 0 || count(s, /"/g) % 2) return false;
+  if (!s || depth(s) !== 0 || count(s, /"/g) % 2 || wordy(s)) return false;
   if (RX.preproc.test(s) || RX.func.test(s) || RX.ctrl.test(s) || /^case\s+\S+$|^default$/.test(s)) return true;
   if (/[;}]$/.test(s) && lineKind(s) === 'strong' && !/^[A-Z][a-z]+\s+[a-z]/.test(s)) return true;
   const c = s.replace(/\s*[;{]\s*$/, '');
@@ -98,17 +109,18 @@ function isCode(s) {
   return RX.decl.test(c) && !proseish(c);
 }
 // is this an explanation (the rest of such a line)? Brackets may hold anything; outside them, no code.
-function isProse(s, needWord) {
+function isProse(s, needWord, minWords = 3) {
   const bare = s.replace(/\([^()]*\)/g, ' ').replace(/;\s*$/, '');
   if (!/^\p{L}/u.test(s) || /[;={}]/.test(bare)) return false;
-  if (count(s, /\p{L}+/gu) < 3 || lineKind(s) === 'strong') return false;
+  if (count(s, /\p{L}+/gu) < minWords || lineKind(s) === 'strong') return false;
   return !needWord || /[؀-ۿ]/.test(s) || count(s, PROSE_WORDS) >= 1;
 }
 
-/** "code explanation" -> [code, explanation]: the start is code up to a ; { } or ), the rest a sentence. */
+/** A line in a listing with an explanation after it: [code, explanation], the code a whole statement (; { or }). */
 function splitTail(t) {
-  for (let k = t.length - 1; k > 0; k--) {
-    if (!';{})'.includes(t[k])) continue;
+  const cut = t.search(/\/\/|\/\*/); // a comment is the maker's own note: it stays with the code
+  for (let k = (cut >= 0 ? cut : t.length) - 1; k > 0; k--) {
+    if (!';{}'.includes(t[k])) continue;
     const code = t.slice(0, k + 1).trim();
     const rest = t.slice(k + 1).replace(/^\s*(?::|-+>|→)?\s*/, '');
     if (!rest || !isProse(rest, true) || !isCode(code)) continue;
@@ -117,31 +129,50 @@ function splitTail(t) {
   return null;
 }
 
-/** "code: what it does" or "code --> what it does": the text, with the code set as code. */
+/** A line of text that starts with code: the text, with the code set as code. "code: what it does",
+ *  "code --> what it does", "#include <Servo.h> to call the library", "lcd.init() starts the LCD". */
 function labelled(t) {
-  const inc = t.match(/^(#\s*include\s*[<"][^>"]+[>"])\s+(\p{L}.*)$/u); // "#include <Servo.h> to call the library"
+  const inc = t.match(/^(#\s*include\s*[<"][^>"]+[>"])\s+(\p{L}.*)$/u);
   if (inc && isProse(inc[2], false)) return `<code>${esc(inc[1])}</code> ${esc(inc[2])}`;
+  const cut = t.search(/\/\/|\/\*/), lim = cut >= 0 ? cut : t.length; // nothing after a comment mark is a separator
   const re = /\s*:\s+|\s+(?:-{1,3}>|→|⟶)\s+/g;
   let m;
-  while ((m = re.exec(t))) {
+  while ((m = re.exec(t)) && m.index < lim) {
     const code = t.slice(0, m.index), rest = t.slice(m.index + m[0].length);
-    if (!isCode(code) || !isProse(rest, false)) continue;
-    const sep = m[0].includes(':') ? ': ' : ' → ';
-    return `<code>${esc(code.trim())}</code>${sep}${esc(rest.trim())}`;
+    const colon = m[0].includes(':');
+    if (!isCode(code) || !isProse(rest, false, colon ? 3 : 1)) continue; // after an arrow one word is enough
+    return `<code>${esc(code.trim())}</code>${colon ? ': ' : ' → '}${esc(rest.trim())}`;
+  }
+  // a call or a condition that is the subject of the sentence: "lcd.init() initializes the LCD."
+  for (let k = 0; k < lim; k++) {
+    if (t[k] !== ')' || !/\s/.test(t[k + 1] || '')) continue;
+    const code = t.slice(0, k + 1), rest = t.slice(k + 1).trim();
+    if (depth(code) !== 0 || !isCode(code) || !isProse(rest, true)) continue;
+    return `<code>${esc(code.trim())}</code> ${esc(rest)}`;
   }
   return null;
 }
 
-/** One line: [{ line, kind }] for code, [{ html }] for text, or null for a line to leave as it is. */
+/** One line: [{ line, kind, tail? }] for code, [{ html }] for text, or null for a line to leave as it is. */
 function classify(line) {
   const t = line.trim();
   if (!t) return [{ line, kind: 'weak' }];
   const lab = labelled(t);
   if (lab) return [{ html: lab }];
   const sp = splitTail(t);
-  if (sp) return [{ line: sp[0], kind: 'strong' }, { html: esc(sp[1]) }];
+  if (sp) return [{ line: sp[0], kind: 'strong', tail: labelled(sp[1]) || esc(sp[1]) }];
   const kind = lineKind(t);
   return kind ? [{ line, kind }] : null;
+}
+
+/** Text that marks code with backticks ("the `analogRead()` function reads the `Sensor` pin"): the code set as code.
+ *  Only when there are two or more and each is a name or a call, so a backtick used as an apostrophe stays. */
+function backticks(b) {
+  const h = b.html ?? esc(b.text ?? '');
+  const spans = h.match(/`[^`\n]+`/g);
+  if (!spans || spans.length < 2 || !spans.every((s) => /^`[A-Za-z_][\w.]*(?:\([^()`]*\))?`$/.test(s))) return null;
+  const html = h.replace(/`([^`\n]+)`/g, '<code>$1</code>');
+  return b.t === 'h' ? { t: 'h', text: decode(html), html } : { ...b, html };
 }
 
 function language(lines) {
@@ -153,7 +184,7 @@ function language(lines) {
 
 /** Groups a part's blocks: runs of code lines become one code block. Blocks already grouped are left alone. */
 export function groupCode(blocks) {
-  // 1. one entry per line: { line, kind } for code, { html } for text from a split line, { b } for a block as it is
+  // 1. one entry per line: { line, kind, tail? } for code, { html } for text from a split block, { b } for a block as it is
   const items = [];
   // the lines of a /* comment */ that code opened are code too, whatever they say (up to 40 of them)
   let inComment = 0;
@@ -168,48 +199,68 @@ export function groupCode(blocks) {
   };
   for (const b of blocks) {
     if (!['p', 'h', 'li'].includes(b.t) || /<a\s|<code>/i.test(b.html || '')) { items.push({ b }); inComment = 0; continue; }
+    const tick = backticks(b);
+    if (tick) { items.push({ b: tick }); continue; }
     const like = (html) => (b.t === 'h' ? { t: 'h', text: decode(html), html } : { ...b, html });
     const lines = decode(b.html ?? b.text ?? '').split('\n').map((l) => l.replace(/\s+$/, ''));
     const parts = lines.map(cls);
     if (lines.length === 1) {
       const p = parts[0];
       if (!p) items.push({ b });
-      else for (const x of p) items.push(x.html !== undefined ? { html: x.html, like } : { ...x, b: p.length === 1 ? b : undefined });
+      else if (p[0].html !== undefined) items.push({ html: p[0].html, like });
+      else items.push({ ...p[0], b, like });
       continue;
     }
     // a block of several lines: split it only if one of them is surely code
-    if (!parts.some((p) => p && p.some((x) => x.kind === 'strong'))) { items.push({ b }); continue; }
+    if (!parts.some((p) => p && p[0].kind === 'strong')) { items.push({ b }); continue; }
     lines.forEach((l, i) => {
-      if (parts[i]) for (const x of parts[i]) items.push(x.html !== undefined ? { html: x.html, like } : x);
-      else if (l.trim()) items.push({ html: esc(l.trim()), like });
+      const p = parts[i];
+      if (!p) { if (l.trim()) items.push({ html: esc(l.trim()), like }); return; }
+      items.push(p[0].html !== undefined ? { html: p[0].html, like } : { ...p[0], like });
     });
   }
-  // 2. a run of code lines with two that are surely code (or one, ending a statement) becomes a box
+  // a stray character between two code lines ("a", "}ر", "/ comment" for "// comment") is part of the code
+  for (let i = 1; i < items.length - 1; i++) {
+    const x = items[i];
+    if (x.line !== undefined || !x.b || !['p', 'li'].includes(x.b.t)) continue;
+    const t = decode(x.b.html ?? '').trim();
+    if (!(t.length <= 2 || /^\}.{1,2}$/u.test(t) || /^\/ \S/.test(t))) continue;
+    if (items[i - 1].line !== undefined && items[i + 1].line !== undefined) items[i] = { line: t, kind: 'weak', b: x.b };
+  }
+  // 2. a run of code lines with one that is surely code (and a lone line, a whole statement) becomes a box
   const out = [];
   let run = [];
+  // a line that is not in a box: back as it was; code that explains itself, or a lone signature, set as code
+  const lone = (x) => {
+    const t = x.line.trim();
+    const back = (html) => (x.like ? x.like(html) : { t: 'p', html });
+    if (x.tail !== undefined) return back(`<code>${esc(t)}</code> ${x.tail}`);
+    if (x.kind === 'strong' && (RX.func.test(t) || RX.preproc.test(t) || RX.ctrl.test(t))) return back(`<code>${esc(t)}</code>`);
+    return x.b || back(esc(t));
+  };
   const flush = () => {
     while (run.length && !run[run.length - 1].line.trim()) run.pop();
     while (run.length && !run[0].line.trim()) run.shift();
     if (!run.length) return;
     const strong = run.filter((x) => x.kind === 'strong').length;
     const first = codePart(run[0].line.trim());
-    const ok = strong >= 2 || (strong >= 1 && run.length >= 2) || (strong === 1 && /[;{}]$|^#\s*include/.test(first));
+    const last = run[run.length - 1];
+    const ok = run.length > 1 ? strong >= 1 : strong === 1 && last.tail === undefined && /[;{}]$|^#\s*(?:include|define)\b/.test(first);
     if (ok) {
       const lines = run.map((x) => x.line);
       out.push({ t: 'code', lang: language(lines), text: lines.join('\n') });
+      if (last.tail !== undefined) out.push(last.like(last.tail)); // the explanation of the box's last line
     } else {
-      // not a box after all: each line back as it was; a lone signature or #define is set as code
-      for (const x of run) {
-        const t = x.line.trim();
-        const inline = x.kind === 'strong' && (RX.func.test(t) || RX.preproc.test(t) || RX.ctrl.test(t)) ? `<code>${esc(t)}</code>` : null;
-        if (x.b) out.push(inline ? (x.b.t === 'h' ? { t: 'h', text: t, html: inline } : { ...x.b, html: inline }) : x.b);
-        else if (t) out.push({ t: 'p', html: inline || esc(t) });
-      }
+      for (const x of run) if (x.line.trim() || x.b) out.push(lone(x));
     }
     run = [];
   };
   for (const it of items) {
-    if (it.line !== undefined) { run.push(it); continue; }
+    if (it.line !== undefined) {
+      run.push(it);
+      if (it.tail !== undefined) flush(); // the explanation follows its line, so a box ends there
+      continue;
+    }
     flush();
     out.push(it.html !== undefined ? it.like(it.html) : it.b);
   }

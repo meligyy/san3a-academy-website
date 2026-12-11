@@ -379,33 +379,7 @@
     {
      "t": "code",
      "lang": "arduino",
-     "text": "/************* Object instances *************/\nLiquidCrystal_I2C lcd(0x27, 20, 4);\nRTC_DS1307 rtc;\nSoftwareSerial FPSerial( /*rx =*/ 5, /*tx =*/ 6);\nDFRobotDFPlayerMini myDFPlayer;\n/*********** Global int variables ***********/\nint mode = 0, x = A1, y = A0, sw = 2, navigateX = 0, navigateY = 0, timeH = 0,"
-    },
-    {
-     "t": "p",
-     "html": "timeHH = 0, timeM = 0, timeMM = 0, timeS = 0, timeSS = 0, buzzer = 3,"
-    },
-    {
-     "t": "p",
-     "html": "alarmH = 0, alarmHH = 0, alarmM = 0, alarmMM = 0, alarmHours = 0, alarmMinutes = 0,"
-    },
-    {
-     "t": "p",
-     "html": "alarmState = 0, ballCount = 1, ballsEntered = 0, IR = 4, tempBall = 1, bestScore = 0,"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "score = 0, song = 5, volume = 20, tempSong = 1, stopWatchH = 0, stopWatchHH = 0, stopWatchM = 0, stopWatchMM = 0, stopWatchHours = 0, stopWatchMinutes = 0;\n/********** Global boolean variables **********/\nbool alarmOn = false, alarmBuzzer = false, ble = false, stopWatchOn = false;\n/******** Global String variables *************/\nString time, date, secondsString, minutesString,hoursString;\n/********** Global char variables *************/\nchar timeChar[9] = {\n0\n}, cursor = 0, reading = 0;\nchar * songNames[] = {\n\"SonoChinoSadame\",\n\"BloodyStream\",\n\"StandProud\",\n\"EndOfTheWorld\",\n\"CrazyNoisyTown\",\n\"Chase\",\n\"GreatDays\",\n\"FightingGold\",\n\"BetrayerRequiem\",\n\"StoneOcean\"\n};\n/********* Global timing variables *******/\nunsigned long previousMillis = 0, currentMillis = 0, alarmPrevMillis = 0,"
-    },
-    {
-     "t": "p",
-     "html": "alarmCurrentMillis = 0, navigateCurrent = 0, navigatePrev = 0, stopWatchCurrent = 0,"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "stopWatchPrev = 0;"
+     "text": "/************* Object instances *************/\nLiquidCrystal_I2C lcd(0x27, 20, 4);\nRTC_DS1307 rtc;\nSoftwareSerial FPSerial( /*rx =*/ 5, /*tx =*/ 6);\nDFRobotDFPlayerMini myDFPlayer;\n/*********** Global int variables ***********/\nint mode = 0, x = A1, y = A0, sw = 2, navigateX = 0, navigateY = 0, timeH = 0,\ntimeHH = 0, timeM = 0, timeMM = 0, timeS = 0, timeSS = 0, buzzer = 3,\nalarmH = 0, alarmHH = 0, alarmM = 0, alarmMM = 0, alarmHours = 0, alarmMinutes = 0,\nalarmState = 0, ballCount = 1, ballsEntered = 0, IR = 4, tempBall = 1, bestScore = 0,\nscore = 0, song = 5, volume = 20, tempSong = 1, stopWatchH = 0, stopWatchHH = 0, stopWatchM = 0, stopWatchMM = 0, stopWatchHours = 0, stopWatchMinutes = 0;\n/********** Global boolean variables **********/\nbool alarmOn = false, alarmBuzzer = false, ble = false, stopWatchOn = false;\n/******** Global String variables *************/\nString time, date, secondsString, minutesString,hoursString;\n/********** Global char variables *************/\nchar timeChar[9] = {\n0\n}, cursor = 0, reading = 0;\nchar * songNames[] = {\n\"SonoChinoSadame\",\n\"BloodyStream\",\n\"StandProud\",\n\"EndOfTheWorld\",\n\"CrazyNoisyTown\",\n\"Chase\",\n\"GreatDays\",\n\"FightingGold\",\n\"BetrayerRequiem\",\n\"StoneOcean\"\n};\n/********* Global timing variables *******/\nunsigned long previousMillis = 0, currentMillis = 0, alarmPrevMillis = 0,\nalarmCurrentMillis = 0, navigateCurrent = 0, navigatePrev = 0, stopWatchCurrent = 0,\nstopWatchPrev = 0;"
     },
     {
      "t": "p",

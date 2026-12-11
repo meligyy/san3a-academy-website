@@ -420,26 +420,16 @@
      "html": "The setup() function is a standard Arduino function that is executed once when the program starts."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pinMode(analogInPin, INPUT);"
-    },
-    {
      "t": "li",
-     "html": "sets analogInPin as an input pin, indicating that it will be used to read analog values (potentiometer values)."
+     "html": "<code>pinMode(analogInPin, INPUT);</code> sets analogInPin as an input pin, indicating that it will be used to read analog values (potentiometer values)."
     },
     {
      "t": "li",
      "html": "The following lines set EN1Pin, IN1Pin, and IN2Pin as output pins, indicating that they will be used to send control signals to the motor driver."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "Serial.begin(9600);"
-    },
-    {
      "t": "li",
-     "html": "initializes serial communication with a baud rate of 9600, which is often used for debugging and sending data to a computer."
+     "html": "<code>Serial.begin(9600);</code> initializes serial communication with a baud rate of 9600, which is often used for debugging and sending data to a computer."
     },
     {
      "t": "code",
@@ -451,22 +441,12 @@
      "html": "The loop() function is another standard Arduino function that runs repeatedly after the setup() function."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "sensorValue = analogRead(analogInPin);"
+     "t": "li",
+     "html": "<code>sensorValue = analogRead(analogInPin);</code> reads the analog value from the potentiometer connected to analogInPin and stores it in the sensorValue variable."
     },
     {
      "t": "li",
-     "html": "reads the analog value from the potentiometer connected to analogInPin and stores it in the sensorValue variable."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "Serial.println(sensorValue);"
-    },
-    {
-     "t": "li",
-     "html": "sends the sensor value to the serial monitor for debugging purposes. It will display the analog value on your computer screen."
+     "html": "<code>Serial.println(sensorValue);</code> sends the sensor value to the serial monitor for debugging purposes. It will display the analog value on your computer screen."
     },
     {
      "t": "li",
@@ -477,13 +457,8 @@
      "html": "If sensorValue is 100 or greater, it sets IN1Pin to HIGH (usually for forward motion) and IN2Pin to LOW (usually for backward motion). It also uses analogWrite(EN1Pin, sensorValue); to control the motor speed based on the potentiometer reading."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "delay(300);"
-    },
-    {
      "t": "li",
-     "html": "introduces a delay of 300 milliseconds (0.3 seconds) before the loop repeats. This slows down the loop to make it easier to observe changes in the motor's behavior."
+     "html": "<code>delay(300);</code> introduces a delay of 300 milliseconds (0.3 seconds) before the loop repeats. This slows down the loop to make it easier to observe changes in the motor's behavior."
     }
    ]
   },

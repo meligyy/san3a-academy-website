@@ -471,13 +471,8 @@
      "html": "void setup Here we define the variables and buttons that we have as input. We read a value from them and based on them we do a specific action, which is to output a sound with the word denoting it."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "and also define the volume level as we can see myDFPlayer.volume(20); Also, we can define mySoftwareSerial by typing mySoftwareSerial.begin(9600);"
-    },
-    {
      "t": "p",
-     "html": "And tell him that you can not read it out that there is a problem as we see"
+     "html": "and also define the volume level as we can see myDFPlayer.volume(20); Also, we can define mySoftwareSerial by typing mySoftwareSerial.begin(9600); And tell him that you can not read it out that there is a problem as we see"
     },
     {
      "t": "p",
@@ -492,31 +487,16 @@
      "html": "After that, I started displaying each of the letters in the location in which it should be in order for the useful sentence to be formed through a good function"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd. createChar(1, b);"
+     "t": "p",
+     "html": "<code>lcd. createChar(1, b);</code> And here I am creating a variable that will be written to a specific location"
     },
     {
      "t": "p",
-     "html": "And here I am creating a variable that will be written to a specific location"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.setCursor(10, 0);"
+     "html": "<code>lcd.setCursor(10, 0);</code> Here I set the character's location"
     },
     {
      "t": "p",
-     "html": "Here I set the character's location"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd. write(1);"
-    },
-    {
-     "t": "p",
-     "html": "And now I say to him, Go to write the letter in the site that has been indicated"
+     "html": "<code>lcd. write(1);</code> And now I say to him, Go to write the letter in the site that has been indicated"
     },
     {
      "t": "p",

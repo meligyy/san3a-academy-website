@@ -1007,13 +1007,8 @@
      "text": "4. Setup function"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "Serial.begin(9600);"
-    },
-    {
      "t": "li",
-     "html": "Starts the serial monitor for debugging and testing joystick movements."
+     "html": "<code>Serial.begin(9600);</code> Starts the serial monitor for debugging and testing joystick movements."
     },
     {
      "t": "code",
@@ -1025,97 +1020,48 @@
      "html": "They both set joystick buttons as input with pull-up resistors."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pinMode(BUZZER, OUTPUT);"
+     "t": "li",
+     "html": "<code>pinMode(BUZZER, OUTPUT);</code> declaring the buzzer as output for sound alerts."
     },
     {
      "t": "li",
-     "html": "declaring the buzzer as output for sound alerts."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pixels.begin();"
+     "html": "<code>pixels.begin();</code> Initializes the NeoPixel LED matrix for displaying the game board."
     },
     {
      "t": "li",
-     "html": "Initializes the NeoPixel LED matrix for displaying the game board."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pixels.setBrightness(BRIGHTNESS);"
+     "html": "<code>pixels.setBrightness(BRIGHTNESS);</code> Sets the LED brightness for a better user interface and power consumption."
     },
     {
      "t": "li",
-     "html": "Sets the LED brightness for a better user interface and power consumption."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "drawGrid();"
+     "html": "<code>drawGrid();</code> Calls a function to draw the initial game grid on the NeoPixel."
     },
     {
      "t": "li",
-     "html": "Calls a function to draw the initial game grid on the NeoPixel."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "updateDisplay();"
+     "html": "<code>updateDisplay();</code> Updates the NeoPixel to show any initial game elements."
     },
     {
      "t": "li",
-     "html": "Updates the NeoPixel to show any initial game elements."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.begin(SSD1306_SWITCHCAPVCC, 0x3C);"
+     "html": "<code>display.begin(SSD1306_SWITCHCAPVCC, 0x3C);</code> Initializes the OLED screen with the correct address (0x3C)."
     },
     {
      "t": "li",
-     "html": "Initializes the OLED screen with the correct address (0x3C)."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "display.clearDisplay();"
+     "html": "<code>display.clearDisplay();</code> Clears any previous content on the screen."
     },
     {
      "t": "li",
-     "html": "Clears any previous content on the screen."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "turnStartTime = millis();"
-    },
-    {
-     "t": "li",
-     "html": "Records the starting time for tracking player turns."
+     "html": "<code>turnStartTime = millis();</code> Records the starting time for tracking player turns."
     },
     {
      "t": "h",
      "text": "5. Grid Formation"
     },
     {
-     "t": "p",
-     "html": "drawGrid()"
+     "t": "li",
+     "html": "<code>drawGrid()</code> function creates the Tic-Tac-Toe game grid on an 8×8 NeoPixel matrix."
     },
     {
      "t": "li",
-     "html": "function creates the Tic-Tac-Toe game grid on an 8×8 NeoPixel matrix."
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pixels.clear();"
-    },
-    {
-     "t": "li",
-     "html": "resets all LEDs."
+     "html": "<code>pixels.clear();</code> resets all LEDs."
     },
     {
      "t": "li",
@@ -1126,13 +1072,8 @@
      "html": "The second for loop sets green pixels at y-positions (every 3rd row)."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "pixels.show();"
-    },
-    {
      "t": "li",
-     "html": "applies the changes to the LED matrix."
+     "html": "<code>pixels.show();</code> applies the changes to the LED matrix."
     },
     {
      "t": "h",

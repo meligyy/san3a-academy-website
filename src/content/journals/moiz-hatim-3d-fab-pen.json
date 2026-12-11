@@ -828,9 +828,8 @@
      "html": "For the second segment this <a href=\"https://learn.adafruit.com/thermistor/using-a-thermistor\" rel=\"nofollow ugc noopener\" target=\"_blank\">codes</a> were very helpful to understand the calculations of the thermistor and give output in degree Celsius. And tested it by using 10K resistor but did not work, after more research I found out that in my project 100K thermistor was being used so, instead of 10Kohms 100Kohms resistor was used and it worked properly."
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "Then added all the calculations under a function called “void sensor” and tested with heater to run it very minimal around 100 degress. For accessing these calculations simply use function calling feature sensor(temp); and then Serial.println(temp);"
+     "t": "p",
+     "html": "Then added all the calculations under a function called “void sensor” and tested with heater to run it very minimal around 100 degress. For accessing these calculations simply use function calling feature sensor(temp); and then Serial.println(temp);"
     },
     {
      "t": "p",

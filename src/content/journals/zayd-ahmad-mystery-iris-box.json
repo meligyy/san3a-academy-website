@@ -546,16 +546,7 @@
     {
      "t": "code",
      "lang": "arduino",
-     "text": "void openmechanism(){\nif ((data == '1') && (opencount == 1)) {"
-    },
-    {
-     "t": "p",
-     "html": "a"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "for (int pos = 125; pos >= 0; pos = pos - 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount=2;\n}\n} else {\nif ((data == '1') && (opencount == 2)) {\nfor (int pos = 0; pos <= 125; pos = pos + 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount = 1;\n}"
+     "text": "void openmechanism(){\nif ((data == '1') && (opencount == 1)) {\na\nfor (int pos = 125; pos >= 0; pos = pos - 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount=2;\n}\n} else {\nif ((data == '1') && (opencount == 2)) {\nfor (int pos = 0; pos <= 125; pos = pos + 1)\n{\nopenservo.write(pos);\ndelay(50);\nopencount = 1;\n}"
     }
    ]
   },

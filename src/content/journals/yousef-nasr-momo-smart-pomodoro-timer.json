@@ -814,38 +814,22 @@
      "html": "NOTE_F, NOTE_J, NOTE_K define frequencies for simple tones we’ll use in our sound patterns"
     },
     {
-     "t": "p",
-     "html": "beep(note, duration)"
+     "t": "li",
+     "html": "<code>beep(note, duration)</code> plays a single tone:"
     },
     {
      "t": "li",
-     "html": "plays a single tone:"
-    },
-    {
-     "t": "p",
-     "html": "tone()"
-    },
-    {
-     "t": "li",
-     "html": "starts the buzzer at the given frequency.",
+     "html": "<code>tone()</code> starts the buzzer at the given frequency.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "delay(duration * 1.3)"
-    },
-    {
      "t": "li",
-     "html": "keeps it on slightly longer.",
+     "html": "<code>delay(duration * 1.3)</code> keeps it on slightly longer.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "noTone()"
-    },
-    {
      "t": "li",
-     "html": "stops the sound.",
+     "html": "<code>noTone()</code> stops the sound.",
      "lvl": 1
     },
     {
@@ -997,21 +981,13 @@
      "html": "Serial &amp; I²C setup:"
     },
     {
-     "t": "p",
-     "html": "Serial.begin(9600)"
-    },
-    {
      "t": "li",
-     "html": "opens a serial connection for debugging.",
+     "html": "<code>Serial.begin(9600)</code> opens a serial connection for debugging.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "Wire.begin()"
-    },
-    {
      "t": "li",
-     "html": "starts I²C communication for the OLED and MPU6050.",
+     "html": "<code>Wire.begin()</code> starts I²C communication for the OLED and MPU6050.",
      "lvl": 1
     },
     {
@@ -1019,12 +995,8 @@
      "html": "OLED setup:"
     },
     {
-     "t": "p",
-     "html": "display.begin(...)"
-    },
-    {
      "t": "li",
-     "html": "initializes the screen at address 0x3C.",
+     "html": "<code>display.begin(...)</code> initializes the screen at address 0x3C.",
      "lvl": 1
     },
     {
@@ -1042,21 +1014,13 @@
      "html": "MPU6050 setup:"
     },
     {
-     "t": "p",
-     "html": "mpu.initialize()"
-    },
-    {
      "t": "li",
-     "html": "configures the gyrosensor.",
+     "html": "<code>mpu.initialize()</code> configures the gyrosensor.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "mpu.testConnection()"
-    },
-    {
      "t": "li",
-     "html": "checks communication, if it fails, it also stops with an error message.",
+     "html": "<code>mpu.testConnection()</code> checks communication, if it fails, it also stops with an error message.",
      "lvl": 1
     },
     {
@@ -1069,12 +1033,8 @@
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "setColor(false, false, false)"
-    },
-    {
      "t": "li",
-     "html": "ensures the LED starts off.",
+     "html": "<code>setColor(false, false, false)</code> ensures the LED starts off.",
      "lvl": 1
     },
     {

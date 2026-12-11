@@ -568,24 +568,7 @@
     {
      "t": "code",
      "lang": "arduino",
-     "text": "#include<Keypad.h>\nconst int ROW_NUM = 4; //four rows\nconst int COLUMN_NUM = 3; //three columns\nchar keys[ROW_NUM][COLUMN_NUM] = {"
-    },
-    {
-     "t": "p",
-     "html": "{'1','2','3'},"
-    },
-    {
-     "t": "p",
-     "html": "{'4','5','6'},"
-    },
-    {
-     "t": "p",
-     "html": "{'7','8','9'},"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "{'*','0','#'}\n};\nbyte pin_rows[ROW_NUM] = {8, 7, 6, 5};\nbyte pin_column[COLUMN_NUM] = {4, 3, 2};\nKeypad keypad = Keypad( makeKeymap(keys), pin_rows, pin_column, ROW_NUM, COLUMN_NUM );"
+     "text": "#include<Keypad.h>\nconst int ROW_NUM = 4; //four rows\nconst int COLUMN_NUM = 3; //three columns\nchar keys[ROW_NUM][COLUMN_NUM] = {\n{'1','2','3'},\n{'4','5','6'},\n{'7','8','9'},\n{'*','0','#'}\n};\nbyte pin_rows[ROW_NUM] = {8, 7, 6, 5};\nbyte pin_column[COLUMN_NUM] = {4, 3, 2};\nKeypad keypad = Keypad( makeKeymap(keys), pin_rows, pin_column, ROW_NUM, COLUMN_NUM );"
     },
     {
      "t": "p",

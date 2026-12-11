@@ -654,26 +654,18 @@
      "html": "3- select the pin which you connected the rx and tx in speaker, and to make sure it's working, make a Fbserial"
     },
     {
-     "t": "p",
-     "html": "#if (defined(ARDUINO_AVR_UNO) || defined(ESP8266)) // Using a soft serial port"
-    },
-    {
      "t": "code",
      "lang": "arduino",
-     "text": "#include <SoftwareSerial.h>\nSoftwareSerial softSerial(/*rx =*/10, /*tx =*/11);\n#define FPSerial softSerial\n#else\n#define FPSerial Serial1\n#endif"
+     "text": "#if (defined(ARDUINO_AVR_UNO) || defined(ESP8266)) // Using a soft serial port\n#include <SoftwareSerial.h>\nSoftwareSerial softSerial(/*rx =*/10, /*tx =*/11);\n#define FPSerial softSerial\n#else\n#define FPSerial Serial1\n#endif"
     },
     {
      "t": "p",
      "html": "3- in void setup, selsct the serial,begin and serial print to check if it's work or not"
     },
     {
-     "t": "p",
-     "html": "#if (defined ESP32)"
-    },
-    {
      "t": "code",
      "lang": "arduino",
-     "text": "FPSerial.begin(9600, SERIAL_8N1, /*rx =*/D3, /*tx =*/D2);\n#else\nFPSerial.begin(9600);\n#endif\nSerial.println();\nSerial.println(F(\"DFRobot DFPlayer Mini Demo\"));\nSerial.println(F(\"Initializing DFPlayer ... (May take 3~5 seconds)\"));"
+     "text": "#if (defined ESP32)\nFPSerial.begin(9600, SERIAL_8N1, /*rx =*/D3, /*tx =*/D2);\n#else\nFPSerial.begin(9600);\n#endif\nSerial.println();\nSerial.println(F(\"DFRobot DFPlayer Mini Demo\"));\nSerial.println(F(\"Initializing DFPlayer ... (May take 3~5 seconds)\"));"
     },
     {
      "t": "p",
@@ -702,22 +694,12 @@
      "html": "to turn on the backlight of LCD"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.setCursor(0, 0);"
+     "t": "p",
+     "html": "<code>lcd.setCursor(0, 0);</code> to choose the area in LCD"
     },
     {
      "t": "p",
-     "html": "to choose the area in LCD"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.print(\"start \");"
-    },
-    {
-     "t": "p",
-     "html": "write ' start the journey'"
+     "html": "<code>lcd.print(\"start \");</code> write ' start the journey'"
     },
     {
      "t": "code",
@@ -742,40 +724,20 @@
      "html": "if I touch the left atrium"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "Serial.println(\"The sensor is being touched\");"
+     "t": "p",
+     "html": "<code>Serial.println(\"The sensor is being touched\");</code> the serial will print that the sensor is being touched"
     },
     {
      "t": "p",
-     "html": "the serial will print that the sensor is being touched"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.clear();"
+     "html": "<code>lcd.clear();</code> clear the screen after the phrase of ' start the journey'"
     },
     {
      "t": "p",
-     "html": "clear the screen after the phrase of ' start the journey'"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.setCursor(0, 0);"
+     "html": "<code>lcd.setCursor(0, 0);</code> select the new area"
     },
     {
      "t": "p",
-     "html": "select the new area"
-    },
-    {
-     "t": "code",
-     "lang": "arduino",
-     "text": "lcd.print(\"the left atrium\");"
-    },
-    {
-     "t": "p",
-     "html": "and LCD appears the name of touched part 'the left atrium'"
+     "html": "<code>lcd.print(\"the left atrium\");</code> and LCD appears the name of touched part 'the left atrium'"
     },
     {
      "t": "code",

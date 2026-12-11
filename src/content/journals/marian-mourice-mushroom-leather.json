@@ -265,11 +265,11 @@
     {
      "t": "code",
      "lang": "arduino",
-     "text": "int humidityValue = analogRead(humidityPin);\nint temperatureValue = analogRead(temperaturePin);\nfloat humidity = map(humidityValue, 0, 1023, 0, 100);\nfloat temperature = map(temperatureValue, 0, 1023, -50, 100);\nanalogRead(humidityPin)"
+     "text": "int humidityValue = analogRead(humidityPin);\nint temperatureValue = analogRead(temperaturePin);\nfloat humidity = map(humidityValue, 0, 1023, 0, 100);\nfloat temperature = map(temperatureValue, 0, 1023, -50, 100);"
     },
     {
      "t": "li",
-     "html": "and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.",
+     "html": "<code>analogRead(humidityPin)</code> and analogRead(temperaturePin): Read the analog values from the humidity and temperature sensors. These values range from 0 to 1023.",
      "lvl": 1
     },
     {

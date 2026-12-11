@@ -998,21 +998,13 @@
      "html": "LCD Initialization:"
     },
     {
-     "t": "p",
-     "html": "lcd.init()"
-    },
-    {
      "t": "li",
-     "html": "initializes the LCD.",
+     "html": "<code>lcd.init()</code> initializes the LCD.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "lcd.backlight()"
-    },
-    {
      "t": "li",
-     "html": "turns on the LCD backlight.",
+     "html": "<code>lcd.backlight()</code> turns on the LCD backlight.",
      "lvl": 1
     },
     {
@@ -1020,12 +1012,8 @@
      "html": "Serial Communication:"
     },
     {
-     "t": "p",
-     "html": "Serial.begin(9600)"
-    },
-    {
      "t": "li",
-     "html": "initializes serial communication for debugging.",
+     "html": "<code>Serial.begin(9600)</code> initializes serial communication for debugging.",
      "lvl": 1
     },
     {
@@ -1051,21 +1039,13 @@
      "html": "Opening Message:"
     },
     {
-     "t": "p",
-     "html": "displayOpeningMessage()"
-    },
-    {
      "t": "li",
-     "html": "displays a welcome message on the LCD.",
+     "html": "<code>displayOpeningMessage()</code> displays a welcome message on the LCD.",
      "lvl": 1
     },
     {
-     "t": "p",
-     "html": "playStartSound()"
-    },
-    {
      "t": "li",
-     "html": "plays a start sound on the buzzer.",
+     "html": "<code>playStartSound()</code> plays a start sound on the buzzer.",
      "lvl": 1
     },
     {

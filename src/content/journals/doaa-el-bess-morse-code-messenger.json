@@ -482,9 +482,20 @@
      "html": "this will be executed when we are in screenNo 2 or 3 or 4\nwhen we push the left button it will add \"-\" to input and the led and buzzer will be on for 400 milliseconds which will be mentioned later in the actions voids"
     },
     {
-     "t": "code",
-     "lang": "arduino",
-     "text": "void action1 () --> learn letters\nvoid action2 () --> practice letters\nvoid action3 () --> practice words\nvoid action4 () --> write sentences"
+     "t": "p",
+     "html": "<code>void action1 ()</code> → learn letters"
+    },
+    {
+     "t": "p",
+     "html": "<code>void action2 ()</code> → practice letters"
+    },
+    {
+     "t": "p",
+     "html": "<code>void action3 ()</code> → practice words"
+    },
+    {
+     "t": "p",
+     "html": "<code>void action4 ()</code> → write sentences"
     }
    ]
   },
