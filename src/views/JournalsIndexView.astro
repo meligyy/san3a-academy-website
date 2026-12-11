@@ -19,7 +19,7 @@ const T = ar
       title: 'يوميات الميكرز', seo: 'يوميات الميكرز: مشاريع تخرج دبلومة الميكر', eyebrow: 'دبلومة الميكر',
       desc: `${n(journals.length)} مشروع تخرج من دبلومة الميكر موثّقين بإيد أصحابها: الفكرة والتصميم والإلكترونيات والكود والاختبار لكل مشروع.`,
       lead: `كل متعلم في دبلومة الميكر بيوثّق مشروعه في «جورنال الميكر» بتاعه: الفكرة، والتصميم والتصنيع، والإلكترونيات، والكود، والاختبار. هنا ${n(journals.length)} مشروع تخرج من ${arCount(ROUND_COUNT, ['', 'دفعة واحدة', 'دفعتين', 'دفعات', 'دفعة'])}، بكلام أصحابها.`,
-      projects: 'مشروع تخرج', rounds: ROUND_COUNT >= 3 && ROUND_COUNT <= 10 ? 'دفعات' : 'دفعة', themes: THEMES.length >= 3 && THEMES.length <= 10 ? 'مجالات' : 'مجال', search: 'دوّر باسم الميكر أو المشروع', round: 'الدفعة', allRounds: 'كل الدفعات', theme: 'المجال', allThemes: 'كل المجالات',
+      projects: 'مشروع تخرج', rounds: ROUND_COUNT >= 3 && ROUND_COUNT <= 10 ? 'دفعات' : 'دفعة', themes: THEMES.length >= 3 && THEMES.length <= 10 ? 'مجالات' : 'مجال', search: 'دوّر باسم الميكر (بالإنجليزي) أو المشروع', round: 'الدفعة', allRounds: 'كل الدفعات', theme: 'المجال', allThemes: 'كل المجالات',
       all: 'كل اليوميات', count: (x) => arCount(x, AR_PROJECTS), none: 'مفيش مشاريع مطابقة. جرّب اسم أو مجال تاني.', more: 'اعرض أكتر', video: 'فيديو',
       ctaK: 'دبلومة الميكر', ctaT: 'ابني مشروعك وابدأ «جورنال الميكر» بتاعك', ctaP: 'دبلومة الميكر بتاخدك من الفكرة لنموذج شغّال في ١١ أسبوع، بالتصميم والتصنيع الرقمي والإلكترونيات والبرمجة.', ctaB: 'اعرف أكتر عن دبلومة الميكر',
       untitled: 'مشروع التخرج',
@@ -33,7 +33,10 @@ const T = ar
       ctaK: 'Maker Diploma', ctaT: 'Build your own project and start your Maker Journal', ctaP: 'The Maker Diploma takes you from an idea to a working prototype in 11 weeks, with design, digital fabrication, electronics and code.', ctaB: 'About the Maker Diploma',
       untitled: 'Final project',
     };
-const q = (j) => `${j.name} ${j.project} ${j.type} ${j.tech} ${j.theme} ${label(j.type, 'ar')} ${label(j.theme, 'ar')}`.toLowerCase();
+// search text: both languages' labels, lower case, Arabic letters folded the way people type them (the script folds the query alike)
+const fold = (s) => String(s).toLowerCase().replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
+const q = (j) => fold(`${j.name} ${j.project} ${j.type} ${j.tech} ${j.theme} ${label(j.type, 'ar')} ${label(j.tech, 'ar')} ${label(j.theme, 'ar')}`);
+const thumb = (j) => (j.cover.thumb ? { src: url(j.cover.thumb.src), srcset: `${url(j.cover.thumb.src)} ${j.cover.thumb.w}w, ${url(j.cover.src)} ${j.cover.w}w` } : { src: url(j.cover.src) });
 const S = seo(Astro.site);
 const pageUrl = S.page(lang, '/blog/journals/');
 const schema = {
@@ -95,7 +98,7 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
           <li data-jx data-round={j.round} data-theme={j.theme} data-q={q(j)}>
             <a class="jx-card" href={lp(lang, `/blog/journals/${j.slug}/`)}>
               <span class="jx-img">
-                {j.cover ? <img src={url(j.cover.src)} width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" /> : <span class="jx-ph" aria-hidden="true"><Icon name="journal" /></span>}
+                {j.cover ? <img {...thumb(j)} sizes="(max-width: 860px) 46vw, (max-width: 1080px) 31vw, 280px" width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" /> : <span class="jx-ph" aria-hidden="true"><Icon name="journal" /></span>}
                 {j.videos.length > 0 && <span class="jx-vid"><Icon name="play" />{T.video}</span>}
               </span>
               <span class="jx-body">
@@ -138,26 +141,39 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
         if (x === 0) return 'مفيش مشاريع'; if (x === 1) return 'مشروع واحد'; if (x === 2) return 'مشروعين';
         var m = x % 100; return num(x) + ' ' + (m >= 3 && m <= 10 ? 'مشاريع' : 'مشروع');
       };
-      var norm = function (s) { return (s || '').toLowerCase().trim(); };
+      // every word must match, in any order; Arabic letters folded the way people type them
+      var fold = function (s) { return (s || '').toLowerCase().replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').trim(); };
       var p = new URLSearchParams(location.search);
+      // a round or theme that matches no option (or another case) falls back to "all"
+      var pickOpt = function (sel, v) {
+        if (!v) return;
+        var o = [].slice.call(sel.options).filter(function (x) { return x.value.toLowerCase() === v.toLowerCase(); })[0];
+        sel.value = o ? o.value : '';
+      };
       if (p.get('q')) qIn.value = p.get('q');
-      if (p.get('round')) rSel.value = p.get('round');
-      if (p.get('theme')) tSel.value = p.get('theme');
+      pickOpt(rSel, p.get('round'));
+      pickOpt(tSel, p.get('theme'));
+      // the list kept open by "Show more" comes back with Back / reload (?n=)
+      var nParam = parseInt(p.get('n'), 10);
+      if (nParam > STEP) shown = Math.ceil(nParam / STEP) * STEP;
       function apply(keep) {
-        var q = norm(qIn.value), r = rSel.value, t = tSel.value, hits = 0;
+        var words = fold(qIn.value).split(/\s+/).filter(Boolean), r = rSel.value, t = tSel.value, hits = 0;
         if (!keep) shown = STEP;
         items.forEach(function (li) {
-          var ok = (!r || li.getAttribute('data-round') === r) && (!t || li.getAttribute('data-theme') === t) && (!q || li.getAttribute('data-q').indexOf(q) > -1);
+          var dq = li.getAttribute('data-q');
+          var ok = (!r || li.getAttribute('data-round') === r) && (!t || li.getAttribute('data-theme') === t) && words.every(function (w) { return dq.indexOf(w) > -1; });
           if (ok) hits++;
           li.hidden = !ok || hits > shown;
         });
         none.hidden = hits > 0;
         more.hidden = hits <= shown;
         count.textContent = label(hits);
-        var u = new URLSearchParams();
-        if (qIn.value.trim()) u.set('q', qIn.value.trim());
-        if (r) u.set('round', r);
-        if (t) u.set('theme', t);
+        // only our own parameters change: campaign tags and anything else stay in the address
+        var u = new URLSearchParams(location.search);
+        if (qIn.value.trim()) u.set('q', qIn.value.trim()); else u.delete('q');
+        if (r) u.set('round', r); else u.delete('round');
+        if (t) u.set('theme', t); else u.delete('theme');
+        if (shown > STEP && hits > STEP) u.set('n', String(Math.min(shown, hits))); else u.delete('n');
         var next = location.pathname + (u.toString() ? '?' + u : '') + location.hash;
         try { if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next); } catch (e) {}
       }
@@ -165,11 +181,14 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
       rSel.addEventListener('change', function () { apply(false); });
       tSel.addEventListener('change', function () { apply(false); });
       more.addEventListener('click', function () {
-        var first = items.filter(function (li) { return li.hidden; })[0];
+        var before = items.filter(function (li) { return !li.hidden; }).length;
         shown += STEP; apply(true);
-        var link = first && !first.hidden && first.querySelector('a'); if (link) link.focus({ preventScroll: false });
+        // focus the first card just shown (never the button, which may have hidden itself)
+        var vis = items.filter(function (li) { return !li.hidden; });
+        var target = (vis[before] || vis[vis.length - 1]);
+        var link = target && target.querySelector('a'); if (link) link.focus();
       });
-      apply(false);
+      apply(true);
     })();
   </script>
 </Base>
@@ -203,8 +222,10 @@ const cover = journals.find((j) => j.cover)?.cover?.src;
   .jx-card { height: 100%; display: flex; flex-direction: column; background: #fff; border-radius: var(--radius-sm); overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(36,13,24,.08), 0 8px 24px -12px rgba(36,13,24,.18); transition: box-shadow .25s, transform .25s var(--ease); }
   .jx-card:hover { box-shadow: 0 2px 4px rgba(36,13,24,.08), 0 18px 40px -14px rgba(36,13,24,.28); transform: translateY(-3px); }
   .jx-card:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-  .jx-img { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--paper-alt); }
-  .jx-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .jx-img { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-alt); }
+  .jx-img img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  /* Arabic pages: the makers' English titles and names line up with the Arabic labels */
+  :global(html[dir="rtl"]) .jx-t, :global(html[dir="rtl"]) .jx-by { text-align: right; }
   .jx-ph { display: grid; place-items: center; width: 100%; height: 100%; color: var(--ink-3); }
   .jx-ph :global(svg) { width: 40px; height: 40px; }
   .jx-vid { position: absolute; inset-inline-start: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 6px; border-radius: 999px; background: rgba(36,13,24,.82); color: #fff; font-size: .78rem; font-weight: 700; }

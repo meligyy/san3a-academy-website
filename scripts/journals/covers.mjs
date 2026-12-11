@@ -41,6 +41,21 @@ for (const f of fs.readdirSync(`${SP}/showcase`)) {
 }
 console.log('showcase covers kept out (not a photo of the build):', skipped);
 console.log('covers replaced', n);
+// card thumbnails (hub, blog row, related): 480 px WebP next to each cover
+let t = 0;
+for (const f of fs.readdirSync(`${REPO}/src/content/journals`)) {
+  const cf = `${REPO}/src/content/journals/${f}`;
+  const j = JSON.parse(fs.readFileSync(cf, 'utf8'));
+  if (!j.cover) continue;
+  const thumb = `/journals/${j.slug}/thumb.webp`;
+  const buf = await sharp(`${REPO}/public${j.cover.src}`).resize({ width: 480, withoutEnlargement: true }).webp({ quality: 60, effort: 5 }).toBuffer();
+  fs.writeFileSync(`${REPO}/public${thumb}`, buf);
+  const m = await sharp(buf).metadata();
+  j.cover.thumb = { src: thumb, w: m.width, h: m.height };
+  fs.writeFileSync(cf, JSON.stringify(j, null, 1) + '\n');
+  t++;
+}
+console.log('thumbnails', t);
 // contact sheet of all covers (for a visual check)
 const files = fs.readdirSync(`${REPO}/src/content/journals`).map((f) => JSON.parse(fs.readFileSync(`${REPO}/src/content/journals/${f}`, 'utf8'))).filter((j) => j.cover);
 const W = 160, H = 120, cols = 16;

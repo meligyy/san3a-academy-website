@@ -45,6 +45,8 @@ const groups = (blocks) => {
 };
 // a paragraph written in Arabic reads right to left inside the English journal
 const rtl = (h) => { const t = String(h).replace(/<[^>]+>/g, ''); if (/[;{}]|\/\/|\w\(/.test(t)) return false; return (t.match(/[؀-ۿ]/g) || []).length > (t.match(/[A-Za-z]/g) || []).length; };
+const body = (h) => h.replace(/\n/g, '<br>').replace(/<\/a>/g, `<span class="sr-only" lang="${lang}"> (${L.new_tab})</span></a>`);
+let vidN = 0;
 const yt = j.videos.find((v) => v.yt);
 const firstVideoHref = yt ? `https://www.youtube.com/watch?v=${yt.yt}` : j.videos[0]?.drive ? `https://drive.google.com/file/d/${j.videos[0].drive}/view` : null;
 // neighbours in the list (newest round first) and journals on the same theme
@@ -74,7 +76,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
 <Base lang={lang} title={seoTitle} description={desc} path={`/blog/journals/${j.slug}/`} image={j.cover?.src} imageAlt={j.cover ? T.photo(title) : undefined} schema={schema} noindex={j.thin} type="article">
   <article class="jr">
     <header class="jr-hero">
-      <div class="container jr-hero-in">
+      <div class:list={['container', 'jr-hero-in', !j.cover && 'jr-hero-in--one']}>
         <div class="jr-hero-txt">
           <Breadcrumb lang={lang} light items={[{ label: L.home, href: '/' }, { label: L.nav_blog, href: '/blog/' }, { label: T.journals, href: '/blog/journals/' }, { label: title }]} />
           <span class="eyebrow"><span class="diamond"></span>{T.kicker} · {round}</span>
@@ -105,15 +107,15 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
         {j.parts.map((p) => (
           <section class="jr-part" id={p.key} aria-labelledby={`h-${p.key}`}>
             <h2 class="jr-part-h" id={`h-${p.key}`}>{partTitle(p.key, lang)}</h2>
-            <div class="jr-text" lang="en" dir="ltr">
+            <div class="jr-text" dir="ltr">
               {groups(p.blocks).map((b) => (
-                b.t === 'h' ? <h3 dir={rtl(b.text) ? 'rtl' : 'auto'} lang={rtl(b.text) ? 'ar' : undefined}>{b.text}</h3>
-                : b.t === 'p' ? <p dir={rtl(b.html) ? 'rtl' : undefined} lang={rtl(b.html) ? 'ar' : undefined} set:html={b.html.replace(/\n/g, '<br>')} />
-                : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} dir={rtl(li.html) ? 'rtl' : undefined} lang={rtl(li.html) ? 'ar' : undefined} set:html={li.html.replace(/\n/g, '<br>')} />)}</ul>
+                b.t === 'h' ? <h3 dir="auto" lang={rtl(b.text) ? 'ar' : 'en'}>{b.text}</h3>
+                : b.t === 'p' ? <p dir="auto" lang={rtl(b.html) ? 'ar' : 'en'} set:html={body(b.html)} />
+                : b.t === 'ul' ? <ul>{b.items.map((li) => <li class:list={[li.lvl && 'jr-sub']} dir="auto" lang={rtl(li.html) ? 'ar' : 'en'} set:html={body(li.html)} />)}</ul>
                 : b.t === 'img' ? <figure class="jr-fig"><img src={url(b.src)} width={b.w} height={b.h} alt={T.photo(partTitle(p.key, lang))} loading="lazy" decoding="async" /></figure>
                 : b.t === 'video' && b.yt ? (
-                  <a class="jr-video" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt}>
-                    <span class="jr-video-play"><Icon name="play" /></span><span>{T.video}</span><span class="sr-only"> (YouTube, {L.new_tab})</span>
+                  <a class="jr-video" href={`https://www.youtube.com/watch?v=${b.yt}`} target="_blank" rel="noopener" data-yt={b.yt} data-yt-title={`${title}: ${ar ? 'فيديو' : 'video'} ${++vidN} (YouTube)`}>
+                    <span class="jr-video-play"><Icon name="play" /></span><span>{T.video}</span><span class="sr-only" data-newtab> (YouTube, {L.new_tab})</span>
                   </a>
                 )
                 : b.t === 'video' && b.drive ? <a class="jr-video jr-video--link" href={`https://drive.google.com/file/d/${b.drive}/view`} target="_blank" rel="noopener"><span class="jr-video-play"><Icon name="play" /></span><span>{T.videoDrive}</span><span class="sr-only"> ({L.new_tab})</span></a>
@@ -126,7 +128,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
         {j.pages.length > 0 && (
           <div class="jr-pages">
             <h2 class="jr-pages-h">{T.more}</h2>
-            <ul lang="en">{j.pages.map((x) => <li><a href={x.url} target="_blank" rel="noopener" dir="auto">{x.title}<span class="sr-only"> ({L.new_tab})</span></a></li>)}</ul>
+            <ul>{j.pages.map((x) => <li><a href={x.url} target="_blank" rel="noopener"><bdi lang="en">{x.title}</bdi><span class="sr-only"> ({L.new_tab})</span></a></li>)}</ul>
           </div>
         )}
         <nav class="jr-pn" aria-label={T.journals}>
@@ -147,7 +149,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
           {related.map((x) => (
             <li>
               <a class="jr-rel-card" href={lp(lang, `/blog/journals/${x.slug}/`)}>
-                <img src={url(x.cover.src)} width={x.cover.w} height={x.cover.h} alt="" loading="lazy" decoding="async" />
+                <img src={url((x.cover.thumb || x.cover).src)} srcset={x.cover.thumb ? `${url(x.cover.thumb.src)} ${x.cover.thumb.w}w, ${url(x.cover.src)} ${x.cover.w}w` : undefined} sizes="(max-width: 560px) 92vw, (max-width: 960px) 46vw, 380px" width={x.cover.w} height={x.cover.h} alt="" loading="lazy" decoding="async" />
                 <span><small>{roundLabel(x.round, lang)}</small><b lang="en" dir="auto">{x.project || x.name}</b><span lang="en" dir="auto">{x.name}</span></span>
               </a>
             </li>
@@ -171,11 +173,15 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
   {/* the video plays in place (youtube-nocookie) after a click; without JavaScript the link opens YouTube */}
   <script is:inline>
     document.querySelectorAll('a[data-yt]').forEach(function (a) {
+      // with JavaScript the link plays the video here, so it is a button and doesn't announce a new tab
+      a.setAttribute('role', 'button');
+      var nt = a.querySelector('[data-newtab]'); if (nt) nt.remove();
+      a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); a.click(); } });
       a.addEventListener('click', function (e) {
         e.preventDefault();
         var f = document.createElement('iframe');
         f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
-        f.title = a.textContent.trim();
+        f.title = a.getAttribute('data-yt-title');
         f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
         f.allowFullscreen = true;
         f.className = 'jr-iframe';
@@ -189,6 +195,7 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
 <style>
   .jr-hero { padding-block: clamp(20px, 3vw, 40px) clamp(24px, 3.4vw, 44px); background: #fff; border-bottom: 1px solid var(--line-2); }
   .jr-hero-in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(20px, 4vw, 56px); align-items: center; }
+  .jr-hero-in--one { grid-template-columns: minmax(0, 760px); }
   .jr-title { margin: 8px 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(2rem, 3.8vw, 3.1rem); line-height: 1.08; color: var(--ink); text-wrap: balance; overflow-wrap: anywhere; }
   .jr-by { margin: 0; font-size: 1.02rem; color: var(--ink-2); }
   .jr-by b { color: var(--ink); }
@@ -208,12 +215,11 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
   .jr-toc a { display: block; padding: 7px 14px; margin-inline-start: -2px; border-inline-start: 2px solid transparent; font-size: .92rem; color: var(--ink-2); text-decoration: none; }
   .jr-toc a:hover { color: var(--red); border-inline-start-color: var(--red); }
   .jr-part + .jr-part { margin-top: clamp(28px, 3.6vw, 44px); padding-top: clamp(24px, 3vw, 36px); border-top: 1px solid var(--line); }
-  .jr-part { scroll-margin-top: calc(var(--header-h, 72px) + 16px); }
   .jr-part-h { margin: 0 0 14px; font-family: var(--f-sub); font-weight: 700; font-size: clamp(1.35rem, 2vw, 1.6rem); color: var(--ink); }
   .jr-text { font-size: 1.04rem; line-height: 1.7; color: var(--ink-2); overflow-wrap: anywhere; }
   .jr-text :global(p) { margin: 0 0 12px; }
   .jr-text :global(h3) { margin: 22px 0 8px; font-family: var(--f-sub); font-size: 1.08rem; font-weight: 700; color: var(--ink); }
-  .jr-text :global(ul) { margin: 0 0 14px; padding-inline-start: 1.3em; }
+  .jr-text :global(ul) { margin: 0 0 14px; padding-inline: 1.3em; }
   .jr-text :global(li) { margin-bottom: 4px; }
   .jr-text :global(li.jr-sub) { margin-inline-start: 1.4em; list-style-type: circle; }
   .jr-text :global(a) { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
@@ -236,6 +242,9 @@ const seoTitle = ar ? `${title}: يوميات ${j.name}` : `${title}: ${j.name}�
   .jr-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(28px, 3.6vw, 40px); }
   .jr-pn-a { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: inherit; text-decoration: none; }
   .jr-pn-a--next { text-align: end; }
+  /* Arabic pages: English titles line up with their Arabic labels */
+  :global(html[dir="rtl"]) .jr-pn-a b, :global(html[dir="rtl"]) .jr-rel-card b, :global(html[dir="rtl"]) .jr-rel-card > span > span { text-align: right; }
+  :global(html[dir="rtl"]) .jr-pn-a--next, :global(html[dir="rtl"]) .jr-pn-a--next b { text-align: left; }
   .jr-pn-a span { font-size: .8rem; color: var(--ink-3); }
   .jr-pn-a b { font-family: var(--f-sub); color: var(--ink); }
   .jr-pn-a:hover { border-color: var(--red); }
