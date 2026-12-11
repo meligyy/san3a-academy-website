@@ -41,6 +41,12 @@ You need Python 3 with `beautifulsoup4`, `curl`, and the repo's `npm install` (f
 
 A photo's fingerprint is in `$JOURNALS_WORK/manifest.json` (written by `convert.mjs`: slug → photo file → fingerprint).
 
+The makers' code goes in code boxes. Google Sites keeps pasted code as one paragraph per line, so `code.mjs` (run by
+`convert.mjs`) finds runs of code lines and makes each run one code block; a line with code then an explanation
+("pinMode(BUZZER, OUTPUT); declaring the buzzer as output") is split, and "code: what it does" lines stay text with
+the code set as code. The page colours the code at build time (`src/lib/codehl.js`). After changing `code.mjs`,
+`node scripts/journals/code.mjs` re-runs it on the content files already written (running it twice changes nothing).
+
 "Watch the demo" opens a video from the journal's Integration & testing part made by the maker: a video they uploaded
 to Drive, or one on a YouTube channel with their name. Other videos (inspiration, tutorials) stay in the text as
 "Play the video". Drive and Docs files embedded in a journal become links when they open without sign-in.
