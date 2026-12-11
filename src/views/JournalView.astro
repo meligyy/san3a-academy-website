@@ -464,14 +464,18 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
   .jr-pages a { display: inline-block; padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; font-size: .88rem; color: var(--ink-2); text-decoration: none; transition: border-color .2s, color .2s, background-color .2s; }
   .jr-pages a:hover { border-color: var(--red); color: var(--red); background: var(--tint-blush); }
   .jr-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(28px, 3.6vw, 40px); margin-inline-start: var(--tl); }
-  .jr-pn-a { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 16px; padding-inline-end: 48px; border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; background: #fff; transition: border-color .25s, box-shadow .25s, transform .25s var(--ease); }
-  .jr-pn-a--next { text-align: end; padding-inline: 48px 18px; }
+  /* the arrow sits in its own column (start side pointing back for Previous, end side for Next) */
+  .jr-pn-a { display: grid; grid-template-columns: minmax(0, 1fr) 22px; align-items: center; gap: 4px 14px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; background: #fff; transition: border-color .25s, box-shadow .25s, transform .25s var(--ease); }
+  .jr-pn-a > span, .jr-pn-a > b { grid-column: 1; }
+  .jr-pn-a :global(.jr-pn-i) { grid-column: 2; grid-row: 1 / span 2; width: 22px; height: 22px; color: var(--red); transition: transform .3s var(--ease); }
+  .jr-pn-a:not(.jr-pn-a--next) { grid-template-columns: 22px minmax(0, 1fr); }
+  .jr-pn-a:not(.jr-pn-a--next) > span, .jr-pn-a:not(.jr-pn-a--next) > b { grid-column: 2; }
+  .jr-pn-a:not(.jr-pn-a--next) :global(.jr-pn-i) { grid-column: 1; grid-row: 1 / span 2; transform: scaleX(-1); }
+  .jr-pn-a--next { text-align: end; }
   .jr-pn-a span { font-size: .8rem; color: var(--ink-3); }
   .jr-pn-a b { font-family: var(--f-sub); color: var(--ink); }
-  .jr-pn-a :global(.jr-pn-i) { position: absolute; inset-block-start: 50%; inset-inline-end: 16px; width: 22px; height: 22px; color: var(--red); transform: translateY(-50%) scaleX(-1); transition: transform .3s var(--ease); }
-  .jr-pn-a--next :global(.jr-pn-i) { inset-inline: 16px auto; transform: translateY(-50%); }
-  :global(html[dir="rtl"]) .jr-pn-a :global(.jr-pn-i) { transform: translateY(-50%); }
-  :global(html[dir="rtl"]) .jr-pn-a--next :global(.jr-pn-i) { transform: translateY(-50%) scaleX(-1); }
+  :global(html[dir="rtl"]) .jr-pn-a:not(.jr-pn-a--next) :global(.jr-pn-i) { transform: none; }
+  :global(html[dir="rtl"]) .jr-pn-a--next :global(.jr-pn-i) { transform: scaleX(-1); }
   .jr-pn-a:hover { border-color: var(--red); box-shadow: var(--shadow); transform: translateY(-2px); }
   .jr-pn-a:hover b { color: var(--red); }
   /* Arabic pages: English titles line up with their Arabic labels */
@@ -557,8 +561,7 @@ const chapters = j.parts.map((p, k) => ({ key: p.key, n: k + 1, title: partTitle
     .jr-lb-prev, .jr-lb-next { top: auto; bottom: 10px; margin: 0; }
     .jr-rel-grid { grid-template-columns: minmax(0, 1fr); }
     .jr-pn { grid-template-columns: minmax(0, 1fr); }
-    .jr-pn-a--next { text-align: start; padding-inline: 18px 48px; }
-    .jr-pn-a--next :global(.jr-pn-i) { inset-inline: auto 16px; }
+    .jr-pn-a--next { text-align: start; }
   }
   /* the reading bar: journal.js puts it at the foot of the site header */
   :global(.jr-progress) { position: absolute; inset-inline: 0; bottom: -1px; height: 3px; pointer-events: none; }
