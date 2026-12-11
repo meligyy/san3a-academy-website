@@ -233,10 +233,18 @@
   }
 
   // ---- language switch: when it opens the same page in the other language, keep the reader's place
-  // (catalog/blog filters in ?query, the section in #hash) ----
-  d.querySelectorAll('a[data-keep-state]').forEach(function (a) {
+  // (catalog/blog filters and the online view in ?query, the section in #hash). The href is kept in step with
+  // the address, so opening it in a new tab or copying it carries the same state; the click is a fallback ----
+  var keepLinks = d.querySelectorAll('a[data-keep-state]');
+  var syncKeep = function () {
+    keepLinks.forEach(function (a) { a.href = a.href.split(/[?#]/)[0] + location.search + location.hash; });
+  };
+  keepLinks.forEach(function (a) {
     a.addEventListener('click', function () { a.href = a.href.split(/[?#]/)[0] + location.search + location.hash; });
   });
+  syncKeep();
+  window.addEventListener('hashchange', syncKeep);
+  window.addEventListener('popstate', syncKeep);
 
   // ---- reveal on scroll ----
   if ('IntersectionObserver' in window) {
@@ -594,9 +602,11 @@
     var setMode = function (m, user) {
       if (m === 'online') d.documentElement.setAttribute('data-delivery', 'online'); else d.documentElement.removeAttribute('data-delivery');
       modeInputs.forEach(function (r) { r.checked = r.value === m; });
-      if (!user) return;
-      if (modeStatus) modeStatus.textContent = modeStatus.getAttribute(m === 'online' ? 'data-online' : 'data-inperson') || '';
-      try { var u = new URL(location.href); if (m === 'online') u.searchParams.set('mode', 'online'); else u.searchParams.delete('mode'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
+      if (user) {
+        if (modeStatus) modeStatus.textContent = modeStatus.getAttribute(m === 'online' ? 'data-online' : 'data-inperson') || '';
+        try { var u = new URL(location.href); if (m === 'online') u.searchParams.set('mode', 'online'); else u.searchParams.delete('mode'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
+      }
+      syncKeep();
     };
     modeInputs.forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setMode(r.value, true); }); });
     window.addEventListener('popstate', function () { setMode(urlMode(), false); });
@@ -815,7 +825,7 @@
       if (state.q) p.set('q', state.q); else p.delete('q');
       var qs = p.toString();
       var next = location.pathname + (qs ? '?' + qs : '') + location.hash;
-      if (next !== location.pathname + location.search + location.hash) history.replaceState(null, '', next);
+      if (next !== location.pathname + location.search + location.hash) { history.replaceState(null, '', next); syncKeep(); }
     }
     // phones: after a choice, bring the result line into view if it has scrolled out of sight
     var phone = window.matchMedia ? window.matchMedia('(max-width: 680px)') : null;
@@ -879,6 +889,7 @@
         if (cat === 'all') bp.delete('topic'); else bp.set('topic', cat);
         var bqs = bp.toString();
         history.replaceState(null, '', location.pathname + (bqs ? '?' + bqs : '') + location.hash);
+        syncKeep();
       });
     });
     renderBlog();

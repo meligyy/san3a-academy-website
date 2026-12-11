@@ -15,8 +15,8 @@ export const site = {
   name: { en: 'San3a Academy', ar: 'صنعة أكاديمي' },
   // one line about the academy for search engines and link previews (structured data)
   description: {
-    en: 'San3a Academy is a maker-centred learning academy in Maadi, Cairo: hands-on programs in digital fabrication, electronics and code for learners of every age, educators and organisations.',
-    ar: 'صنعة أكاديمي أكاديمية تعلّم بالتصنيع في المعادي بالقاهرة: برامج عملية في التصنيع الرقمي والإلكترونيات والبرمجة للمتعلمين من كل الأعمار والمدرسين والمؤسسات.',
+    en: 'San3a Academy is a maker-centred learning academy in Maadi, Cairo: hands-on programs in digital fabrication, electronics and code for students, professionals, teachers and organisations.',
+    ar: 'صنعة أكاديمي أكاديمية تعلّم بالتصنيع في المعادي بالقاهرة: برامج عملية في التصنيع الرقمي والإلكترونيات والبرمجة للطلاب والمهنيين والمدرسين والمؤسسات.',
   },
   domain: 'san3aacademy.com',
   email: 'academy@san3atech.com',

@@ -128,4 +128,4 @@ Want a smaller first step? [CAD & Digital Fabrication](../../programs/cad-digita
 
 A career change into hands-on tech in Egypt is realistic if you choose the right target, keep the strengths you already have and build proof instead of collecting promises. Pick one problem from your own field, build something that solves it, document it and show it to people. Then build the next one.
 
-**Ready to start building?** The Summer 2027 Maker Diploma cohort runs from late June to September 2027, and applications open in spring. [Apply to the Maker Diploma](../../programs/maker-diploma/) and ask for an early Summer 2027 seat in the application form.
+**Ready to start building?** The Summer 2027 Maker Diploma cohort runs from late June to September 2027. Early-bird applications are open now, and the main call runs from 28 March to 12 May 2027. [Apply to the Maker Diploma](../../programs/maker-diploma/) and choose the Summer round in the application form.

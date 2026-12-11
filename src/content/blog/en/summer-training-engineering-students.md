@@ -20,7 +20,7 @@ faq:
   - q: "What if I can't find an engineering internship this summer?"
     a: "Build your own summer project. Pick a real problem, scope it to eight or ten weeks, build a working prototype, document every step and publish it. A finished, documented project is strong evidence of practical skill."
   - q: "Can I join San3a Academy's Maker Diploma in the summer as an engineering student?"
-    a: "Yes, if you are 20 or older. The Summer 2027 cohort runs from late June to September 2027, and applications open in spring. You can already ask for an early Summer 2027 seat in the application form. No prior technical experience is needed."
+    a: "Yes, if you are 20 or older. The Summer 2027 cohort runs from late June to September 2027. Early-bird applications are open now (choose the Summer round in the application form), and the main call runs from 28 March to 12 May 2027. No prior technical experience is needed."
 ---
 
 Every June, the same question fills engineering group chats: *"Did anyone find a training?"* Some students land a company internship. Many collect a certificate from a week of factory visits where they mostly watched. Others give up and wait for September. Choosing **summer training for engineering students in Egypt** is less about finding *any* placement and more about finding one that leaves you with real skills and something you can show.
@@ -125,7 +125,7 @@ San3a Academy is the education arm of San3a Tech, a social enterprise founded in
 
 The modules cover CAD, laser cutting and 3D printing, electricity and circuits, microcontroller programming on the ESP32 and device communication over Bluetooth. No prior technical experience is needed; sessions are in Arabic, and materials and documentation are in English. Applicants must be 20 or older, so the diploma fits students in the later years of their degree and fresh graduates.
 
-**The Summer 2027 cohort runs from late June to September 2027.** Applications open in spring, and you can already ask for an early Summer 2027 seat in the application form. There's a students' seat option, and installment and early-booking options exist.
+**The Summer 2027 cohort runs from late June to September 2027.** Early-bird applications are open now: choose the Summer round in the application form. The main call runs from 28 March to 12 May 2027. There's a students' seat option, and instalment and early-booking options exist.
 
 In San3a's graduate survey, the Maker Diploma counts 509 graduates out of 628 participants since 2015, 44% of them women; 91% said they gained new technical skills and 42% found a better job.
 

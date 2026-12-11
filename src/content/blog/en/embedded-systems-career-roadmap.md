@@ -20,7 +20,7 @@ faq:
   - q: "Do I need to master C before I start with microcontrollers?"
     a: "No. Learn the basics alongside your first board projects, then go deeper into pointers, bitwise operations, memory and modular code once you have real hardware to test on. Embedded C makes much more sense when you can see its effect on a circuit."
   - q: "Do I need an electronics degree to follow this roadmap?"
-    a: "A degree helps, but employers mainly look for evidence that you can build and debug real devices. San3a Academy's ESP32 for Beginners, for example, is a hybrid program that takes beginners to their own working smart device in 10 weeks."
+    a: "A degree helps, but employers mainly look for evidence that you can build and debug real devices. San3a Academy's ESP32 for Beginners, for example, is a hybrid, 13-session course that takes beginners to their own working smart device."
 ---
 
 You finished your degree in electronics, communications, mechatronics or computer engineering. You passed the microprocessors course. Then you open the job ads, and they all ask for the same things: "embedded C, RTOS, I2C/SPI, hands-on experience required." Your transcript says you studied these topics. Your GitHub says nothing. That gap is exactly what this **embedded systems roadmap** is designed to close. It breaks the journey into six stages with month-by-month suggestions, so instead of hopping between random tutorials, you build skills in the order they actually depend on each other.
@@ -117,7 +117,7 @@ Start applying while you build. Search for junior embedded software engineer, fi
 
 San3a Academy is the education arm of San3a Tech, a social enterprise founded in 2012, and Employability & Upskilling is one of its five pillars. Its programs are 100% practical and project-based.
 
-If you're at Stages 1 and 2, [ESP32 for Beginners](../../programs/esp32-for-beginners/) is the natural starting point: a hybrid, 10-week program designed for beginners, where you learn the ESP32 board and build your own smart device.
+If you're at Stages 1 and 2, [ESP32 for Beginners](../../programs/esp32-for-beginners/) is the natural starting point: a hybrid, 13-session course (about 44 hours) designed for beginners, where you learn the ESP32 board and build your own smart device.
 
 For a broader foundation, the flagship [Maker Diploma](../../programs/maker-diploma/) runs about 11 weeks (20–25 hours a week), combining in-person Saturday sessions at San3a HQ / Fab Lab Egypt in Maadi with online lectures and weekly assignments. Its modules, including Electricity & Circuits, Microcontroller Programming, Device Communication, and CAD, Laser & 3D Printing, line up closely with Stages 1, 2, 4 and 6 of this roadmap, and it ends with a capstone that takes your idea to a working prototype. No prior technical experience is needed, and applications are open for the Summer 2027 cohort. In the Maker Diploma graduate survey, 91% of graduates said they gained new technical skills and 42% said they found a better job.
 

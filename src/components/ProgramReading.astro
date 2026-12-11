@@ -26,10 +26,11 @@ const guides = posts(lang).filter((p) => p.program === slug).slice(0, 3 - progNe
         </div>
         <a class="link-arrow" href={lp(lang, '/blog/')}>{L.nav_blog} <Icon name="arrow" class="arrow" /></a>
       </div>
-      <div class="grid grid-3">
+      <div class="grid grid-3 m-rail">
         {progNews.map((n) => <div><NewsCard item={n} lang={lang} /></div>)}
         {guides.map((p) => <div><PostCard post={p} lang={lang} /></div>)}
       </div>
+      <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
     </div>
   </section>
 )}

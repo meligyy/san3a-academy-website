@@ -145,6 +145,7 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
 // Opening the online round needs its own apply form and copy first, so any other status stops the build.
 if (p.online && (p.online.status || 'soon') !== 'soon') throw new Error(`${p.slug}: online.status "${p.online.status}" isn't supported yet (only "soon"); add the online apply form and open-state copy first`);
 const onl = p.online ? (p.online[lang] || p.online.en) : null;
+const onlSyl = !!onl?.syllabusTitle; // the online view has its own syllabus heading and lead
 const onlSoon = !!onl;
 const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
 const onlHref = waitForm ? `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${p.slug}` : interestHref;
@@ -305,10 +306,11 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
       <div class="container">
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{L.syllabus}</span>
-          <h2 class="h-xl" {...(onl?.journey ? IN : {})}>{c.syllabusTitle || (lang === 'ar' ? `${c.modules.length} وحدات من الفكرة للنموذج` : `${c.modules.length} modules, idea to working prototype`)}</h2>
-          {onl?.journey && <h2 class="h-xl" {...ON}>{onl.syllabusTitle}</h2>}
-          {c.syllabusLead && <p class="lead" {...(onl?.journey ? IN : {})}>{c.syllabusLead}</p>}
-          {onl?.journey && onl.syllabusLead && <p class="lead" {...ON}>{onl.syllabusLead}</p>}
+          {/* the online view has its own heading and lead when it has a journey or its own syllabus title */}
+          <h2 class="h-xl" {...(onlSyl ? IN : {})}>{c.syllabusTitle || (lang === 'ar' ? `${c.modules.length} وحدات من الفكرة للنموذج` : `${c.modules.length} modules, idea to working prototype`)}</h2>
+          {onlSyl && <h2 class="h-xl" {...ON}>{onl.syllabusTitle}</h2>}
+          {c.syllabusLead && <p class="lead" {...(onlSyl ? IN : {})}>{c.syllabusLead}</p>}
+          {onlSyl && onl.syllabusLead && <p class="lead" {...ON}>{onl.syllabusLead}</p>}
           {onl?.syllabusNote && <p class="ol-note" {...ON}>{onl.syllabusNote}</p>}
         </div></div>
         {onl?.journey && (
@@ -438,10 +440,10 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
       <div class="container">
         <div class="section-head"><div>
           <span class="eyebrow"><span class="diamond"></span>{L.who_for}</span>
-          <h2 class="h-xl">{c.whoTitle || L.who_for}</h2>
+          <h2 class="h-xl">{c.whoTitle || L.who_title}</h2>
         </div></div>
         <div class="who">
-          {has(c.whoFor) && <div class="who-box"><h3 class="h-sm">{L.who_for}</h3><ul>{c.whoFor.map((x) => <li>{x}</li>)}</ul></div>}
+          {has(c.whoFor) && <div class="who-box"><h3 class="h-sm">{L.ideal_for}</h3><ul>{c.whoFor.map((x) => <li>{x}</li>)}</ul></div>}
           {has(c.requirements) && <div class="who-box" {...(has(onl?.requirements) ? IN : {})}><h3 class="h-sm">{L.requirements}</h3><ul>{c.requirements.map((x) => <li>{x}</li>)}</ul></div>}
           {has(onl?.requirements) && <div class="who-box" {...ON}><h3 class="h-sm">{L.requirements}</h3><ul>{onl.requirements.map((x) => <li>{x}</li>)}</ul></div>}
         </div>
@@ -597,7 +599,9 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
         <div class="section-head"><div><h2 class="h-xl">{L.related}</h2></div>
           <a class="link-arrow" href={lp(lang, '/programs/')}>{L.view_all_programs} <Icon name="arrow" class="arrow" /></a>
         </div>
-        <div class="grid grid-3">{related.map((r) => <div><ProgramCard program={r} lang={lang} /></div>)}</div>
+        {/* phones: one swipeable row, like the other card rows (a shorter page; feedback audit, 2026-12) */}
+        <div class="grid grid-3 m-rail">{related.map((r) => <div><ProgramCard program={r} lang={lang} /></div>)}</div>
+        <div class="rail-dots" data-rail-dots aria-hidden="true"></div>
       </div>
     </section>
   )}

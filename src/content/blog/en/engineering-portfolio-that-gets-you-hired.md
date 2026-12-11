@@ -116,7 +116,7 @@ San3a Academy is the education arm of San3a Tech, and Employability & Upskilling
 
 The flagship [Maker Diploma](../../programs/maker-diploma/) takes you from an idea to a working prototype in about 11 weeks, combining in-person practical sessions on Saturdays at San3a HQ and Fab Lab Egypt in Maadi with online lectures and weekly assignments. Its modules map neatly onto a strong hardware portfolio: CAD, Laser & 3D Printing; Electricity & Circuits; Microcontroller Programming; Device Communication; and a **Capstone Project** that becomes your natural anchor. Materials and documentation are in English, so you practise writing up work the way engineering teams do. No prior technical experience is needed, and you graduate with a certificate that can be verified online.
 
-In San3a's graduate survey, 91% of Maker Diploma graduates said they gained new technical skills and 42% found a better job. Prefer a more focused first step? [ESP32 for Beginners](../../programs/esp32-for-beginners/) helps you build your own smart device in 10 weeks, which makes an excellent first portfolio project.
+In San3a's graduate survey, 91% of Maker Diploma graduates said they gained new technical skills and 42% found a better job. Prefer a more focused first step? [ESP32 for Beginners](../../programs/esp32-for-beginners/) helps you build your own smart device in 13 sessions, which makes an excellent first portfolio project.
 
 To choose which skills to showcase, read our guide to the [hands-on tech skills employers in Egypt are looking for](../tech-skills-employers-want-egypt/) and our [embedded systems career roadmap](../embedded-systems-career-roadmap/).
 

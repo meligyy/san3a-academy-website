@@ -201,6 +201,7 @@ p { margin: 0 0 1em; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: clamp(28px, 4vw, 44px); flex-wrap: wrap; }
 .section-head > div { max-width: 720px; }
 .section-head .lead { margin-bottom: 0; }
+.section-head .seg-proof { margin: 12px 0 0; } /* a short proof line under a lead, linking to the case study */
 .grid { display: grid; gap: clamp(16px, 2.2vw, 28px); }
 .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1005,6 +1006,7 @@ html[data-delivery="online"] .mode-toggle .mt-on .mt-face { background: #fff; co
 .mode-toggle .soon-pill { margin-inline-start: 2px; }
 .no-js .mode-toggle { display: none; } /* without JavaScript the page stays in person */
 @media (prefers-reduced-motion: reduce) { .mode-toggle .mt-face { transition: none; } }
+@media (max-width: 340px) { .mode-toggle .mt-face { gap: 6px; padding: 0 14px; } } /* one row on 320px phones */
 @media (forced-colors: active) {
   .mode-toggle .mt-face { border: 1px solid transparent; }
   html:not([data-delivery="online"]) .mode-toggle .mt-in .mt-face,
@@ -1090,6 +1092,11 @@ html[data-delivery="online"] .mode-toggle .mt-on .mt-face { background: #fff; co
 @media (max-width: 960px) {
   .apply-wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "form" "steps"; grid-template-rows: none; row-gap: 24px; }
   .apply-steps .steps { margin-top: 8px; }
+}
+/* desktop: the steps stay in view beside the long form while it is filled in (feedback audit, 2026-12), on
+   screens tall enough to show them whole under the sticky header and sub-nav */
+@media (min-width: 1024px) and (min-height: 900px) {
+  .apply-steps { position: sticky; top: calc(var(--header-h) + var(--subnav-h, 0px) + 24px); }
 }
 /* "Apply" lands on the form itself, clear of the sticky header + sub-nav (html pads by both on program
    pages, see .subnav); phones tuck the header away while scrolling down, so the form lands just under the sub-nav */
@@ -1688,6 +1695,7 @@ html[lang="ar"] .home-stories .story-quote { font-size: 1rem; line-height: 1.8; 
   .m-rail.case-grid { grid-template-columns: none; gap: var(--gutter); }
   .m-rail.case-grid > .case-card--featured { grid-column: auto; }
   .m-rail--narrow { grid-auto-columns: 62%; }
+  .m-rail:has(> :only-child) { grid-auto-columns: 100%; } /* a row of one card spans the row */
   .m-rail:focus-visible { outline-offset: -3px; border-radius: 12px; } /* the row bleeds to the screen edges */
   .rail-dots { display: flex; justify-content: center; gap: 0; margin-top: -8px; margin-bottom: -12px; min-height: 8px; }
   .rail-dots > span { width: 24px; height: 44px; display: grid; place-items: center; cursor: pointer; }

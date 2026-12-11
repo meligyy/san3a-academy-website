@@ -98,6 +98,7 @@ const tabs = [
           <span class="eyebrow"><span class="diamond"></span>{t(sg.label, lang)}</span>
           <h2 class="h-xl" id={`${sg.id}-h`}>{t(sg.title, lang)}</h2>
           {sg.lead && <p class="lead">{t(sg.lead, lang)}</p>}
+          {sg.proof && <p class="seg-proof"><a class="link-arrow" href={lp(lang, sg.proof.href)}><span set:html={bidiHtml(t(sg.proof.label, lang), lang)} /> <Icon name="arrow" class="arrow" /></a></p>}
         </div></div>
         <div class:list={['grid', sg.offers.length % 3 === 0 ? 'grid-3' : 'grid-2', 'org-offers', 'm-rail']}>
           {sg.offers.map((o) => {

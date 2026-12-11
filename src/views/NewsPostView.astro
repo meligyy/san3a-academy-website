@@ -27,12 +27,13 @@ const prog = progSlug ? getProgram(progSlug) : null;
 const toForm = !!(n.apply && prog && prog.tally);
 const href = n.link ? (n.link.startsWith('/') ? lp(lang, n.link) + (toForm ? '#apply' : '') : n.link) : null;
 const ctaLabel = t(n.linkLabel, lang) || L.learn_more;
-const ctaTrack = toForm ? 'apply_click' : undefined;
+const ctaTrack = toForm || /#apply$/.test(String(n.link || '')) ? 'apply_click' : undefined;
 const showJoin = href && toForm && state !== 'past';
 
-// Three more items: upcoming events first, then the newest.
+// Three more items: pinned items (an open call) first, then upcoming events, then the newest.
 const others = news.filter((x) => x.slug !== n.slug);
 const more = [
+  ...others.filter((x) => x.pinned),
   ...others.filter((x) => x.kind === 'event' && ['upcoming', 'today'].includes(eventState(x.eventDate))),
   ...others,
 ].filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);

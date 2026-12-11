@@ -32,7 +32,10 @@ const more = [
   { key: 'type', label: L.filter_type, values: uniq(list.map((p) => p.type)), text: (v) => L[`type_${v}`] || v },
   { key: 'format', label: L.filter_format, values: uniq(list.map((p) => p.format)), text: (v) => L[`format_${v}`] || v },
   { key: 'cost', label: L.filter_cost, values: ['paid', 'funded'], text: (v) => L[`cost_${v}`] },
-];
+]
+  // a chip that matches no listed program is left out, and so is a group left with a single choice
+  .map((g) => ({ ...g, values: g.values.filter((v) => count(g.key, v) > 0) }))
+  .filter((g) => g.values.length > 1);
 const forms = Object.fromEntries(['zero', 'one', 'two', 'few', 'many', 'other'].map((k) => [k, L[`results_${k}`] || L.results_other]));
 // "10 programs": the number in bold (site.js re-renders the same way after each filter change)
 const total = countText(list.length, lang, L);

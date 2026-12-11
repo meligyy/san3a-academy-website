@@ -20,7 +20,7 @@ faq:
   - q: "Should I buy an Arduino Uno or an ESP32 as my first board?"
     a: "Pick an Uno for the gentlest start with classic 5 V modules. Pick an ESP32 if your goal is connected or smart-home projects, so you don't outgrow your board after a month."
   - q: "Do I need electronics experience to join San3a Academy's ESP32 for Beginners?"
-    a: "No. ESP32 for Beginners is designed for beginners and takes you step by step from the basics of the board to building your own smart device in 10 weeks."
+    a: "No. ESP32 for Beginners is designed for beginners and takes you step by step from the basics of the board to building your own smart device in 13 sessions."
 ---
 
 You've watched the tutorials, you have an idea, and you're ready to buy your first board. Then comes the question every beginner asks: **ESP32 vs Arduino — which one should I start with?** One friend says "Arduino, it's made for beginners." A Facebook group says "Arduino is old news, get an ESP32." Both are half right, and the wrong pick can cost you weeks.
@@ -131,7 +131,7 @@ The fastest way to learn is to wire, upload, fail, fix and finally watch your ow
 
 If you're looking for an ESP32 course in Egypt, there are two ways in:
 
-- **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: a hybrid program for beginners where you learn the ESP32 board and build your own smart device in 10 weeks.
+- **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: a hybrid program for beginners where you learn the ESP32 board and build your own smart device in 13 sessions.
 - **[Maker Diploma](../../programs/maker-diploma/)**: our flagship hybrid program (about 11 weeks) that takes you from idea to working prototype, with modules including Electricity & Circuits, Microcontroller Programming and Device Communication. No prior technical experience is needed, and applications are open for the Summer 2027 cohort.
 
 Signing up for ESP32 for Beginners starts with a short form, and our team follows up on WhatsApp with dates, fees and details; the Maker Diploma has its own application and interview. Thinking further ahead? Our [embedded systems career roadmap](../embedded-systems-career-roadmap/) shows where these skills lead.

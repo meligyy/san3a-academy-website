@@ -8,12 +8,14 @@ import { eventState } from '../lib/dates.js';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const L = s(lang);
-// Upcoming events first (soonest first), then everything else, newest first by event or news date.
-const upcoming = news.filter((n) => n.kind === 'event' && ['upcoming', 'today'].includes(eventState(n.eventDate)))
+// Pinned items first (an open call, e.g. early-bird applications), then upcoming events (soonest first),
+// then everything else, newest first by event or news date.
+const pinned = news.filter((n) => n.pinned);
+const upcoming = news.filter((n) => !n.pinned && n.kind === 'event' && ['upcoming', 'today'].includes(eventState(n.eventDate)))
   .sort((a, b) => String(a.eventDate).localeCompare(String(b.eventDate)));
 const sortDate = (n) => String(n.kind === 'event' && n.eventDate ? n.eventDate : n.date);
-const rest = news.filter((n) => !upcoming.includes(n)).sort((a, b) => sortDate(b).localeCompare(sortDate(a)));
-const items = [...upcoming, ...rest];
+const rest = news.filter((n) => !pinned.includes(n) && !upcoming.includes(n)).sort((a, b) => sortDate(b).localeCompare(sortDate(a)));
+const items = [...pinned, ...upcoming, ...rest];
 ---
 <Base lang={lang} title={L.news_seo_title} description={L.news_desc_meta} path="/news/">
   <section class="section" style="padding-bottom:24px">

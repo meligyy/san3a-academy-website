@@ -116,7 +116,7 @@ The modules mirror what employers look for: Smart Device Fundamentals; CAD, Lase
 
 In San3a's graduate survey, 91% of Maker Diploma graduates said they gained new technical skills, 87% developed a maker mindset, 42% found a better job and 32% earned extra income or a promotion. Across its programs, San3a Academy counts 1,000+ alumni and 100+ job opportunities created for learners and alumni.
 
-Prefer to start smaller? [ESP32 for Beginners](../../programs/esp32-for-beginners/) is a focused, 10-week path to building your own smart device. Then read our guides to building an [engineering portfolio that gets you hired](../engineering-portfolio-that-gets-you-hired/) and the [embedded systems career roadmap](../embedded-systems-career-roadmap/).
+Prefer to start smaller? [ESP32 for Beginners](../../programs/esp32-for-beginners/) is a focused, 13-session path to building your own smart device. Then read our guides to building an [engineering portfolio that gets you hired](../engineering-portfolio-that-gets-you-hired/) and the [embedded systems career roadmap](../embedded-systems-career-roadmap/).
 
 ## Conclusion: build the proof, not just the CV
 

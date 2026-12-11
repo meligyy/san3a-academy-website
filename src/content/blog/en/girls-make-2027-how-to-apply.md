@@ -27,7 +27,7 @@ faq:
 
 Maybe the message reached you through a school WhatsApp group: a free summer program where girls learn 3D printing, laser cutting and Arduino, close to home. Then come the questions. Is my grade allowed? Does my school count? What is this deposit? If you are a girl planning to **apply to Girls Make in Egypt** for 2027, or a parent or teacher helping one, this guide explains who is eligible, how selection works and what families should check before saying yes.
 
-One honest note: this guide explains selection; it cannot promise a place. In 2026, Girls Make received 927 applications. What it can do is help you apply correctly and show the team who you really are.
+One honest note: this guide explains selection; it cannot promise a place. In 2026, Girls Make received more than 1,200 applications, 927 of them valid. What it can do is help you apply correctly and show the team who you really are.
 
 ## Girls Make in one minute
 

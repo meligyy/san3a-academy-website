@@ -83,13 +83,13 @@ The results so far:
 
 | Girls Make indicator | Result |
 |---|---|
-| Graduates | 289 out of 300 participants, in seven cities |
+| Graduates | 372 of 384 participants across five cycles (2022–2026), in seven governorates |
 | More confident with CAD and 3D printing | 89% |
 | Stronger teamwork and communication skills | 90% |
 | More interested in STEM careers | 70% |
-| Applications in 2026 | 927 |
+| Applications in 2026 | 927 valid applications (of 1,200+ received) |
 
-Almost every girl who started finished. The 927 applications in 2026 show something just as important: when girls and families are offered a trusted, hands-on opportunity, they show up.
+Almost every girl who started finished. The 927 valid applications in 2026 show something just as important: when girls and families are offered a trusted, hands-on opportunity, they show up.
 
 ## Tips for parents: supporting your daughter in STEM
 

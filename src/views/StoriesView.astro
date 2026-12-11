@@ -10,6 +10,7 @@ import { fillDeep } from '../lib/figures.js';
 import { s } from '../i18n/ui.js';
 import { site } from '../data/site.js';
 import { stories, getProgram } from '../lib/content.js';
+import { arDigits } from '../lib/catalog.js';
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
@@ -60,9 +61,9 @@ const seoTitle = ar ? 'قصص الخريجين: دبلومة الميكر وGirl
 
       <h2 class="sr-only" id="all-stories">{ar ? 'كل القصص' : 'All stories'}</h2>
       <div class="story-filters" role="group" aria-label={ar ? 'فلتر القصص حسب البرنامج' : 'Filter stories by program'}>
-        <button type="button" class="chip" data-story-filter="all" aria-pressed="true">{ar ? 'كل القصص' : 'All stories'} <span class="ltr">{rest.length}</span></button>
+        <button type="button" class="chip" data-story-filter="all" aria-pressed="true">{ar ? 'كل القصص' : 'All stories'} <span class="ltr">{ar ? arDigits(rest.length) : rest.length}</span></button>
         {filters.map((f) => (
-          <button type="button" class="chip" data-story-filter={f.slug} aria-pressed="false">{f.title} <span class="ltr">{f.count}</span></button>
+          <button type="button" class="chip" data-story-filter={f.slug} aria-pressed="false">{f.title} <span class="ltr">{ar ? arDigits(f.count) : f.count}</span></button>
         ))}
       </div>
 
