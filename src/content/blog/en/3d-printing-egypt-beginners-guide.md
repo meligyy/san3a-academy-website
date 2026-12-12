@@ -20,7 +20,7 @@ faq:
   - q: "Should I buy a 3D printer before taking a course?"
     a: "Not necessarily. Learning on well-maintained machines first shows you which features actually matter to you, such as build size, automatic bed levelling or power-loss recovery, so you buy with clear requirements instead of guessing."
   - q: "Do I need experience to join San3a Academy's CAD & Digital Fabrication course?"
-    a: "No. The course is built for adult beginners. You learn to design in Autodesk Fusion 360, slice 3D models for the 3D printer and prepare files for the laser cutter, with in-person sessions at Fab Lab Egypt in Maadi and the rest online."
+    a: "No. The course is built for adult beginners. You learn to design in Autodesk Fusion 360, slice 3D models for the 3D printer and prepare files for the laser cutter, with all sessions in person at Fab Lab Egypt in Maadi."
 ---
 
 You found the perfect model, or spent an evening designing a phone holder, and you are ready to hit "print". Two hours later you have a bird's nest of plastic spaghetti stuck to the nozzle. Almost everyone who gets into **3D printing in Egypt** has a first print like that, and much of the help you find online is either theory or online-only courses that never touch a real machine.
@@ -129,7 +129,7 @@ Everything above is easier to learn with a working printer and an instructor nex
 
 If you are looking for a 3D printing course in Egypt that starts from zero, **[CAD & Digital Fabrication](../../programs/cad-digital-fabrication/)** is built for you:
 
-- **Beginner-friendly and hybrid:** about 7 weeks and 12–13 sessions, online and in person at San3a HQ / Fab Lab Egypt, Villa 35, 100 St., Maadi. No prior CAD or fabrication experience is needed.
+- **Beginner-friendly and in person:** about 7 weeks and 12–13 sessions, all at San3a HQ / Fab Lab Egypt, Villa 35, 100 St., Maadi. No prior CAD or fabrication experience is needed.
 - **Design and print your own parts:** you learn Autodesk Fusion 360 for 2D and 3D design and how to slice 3D models for the 3D printer. One of the course projects is a bookmark modelled in Fusion 360, sliced and printed on the 3D printer.
 - **Small groups:** one instructor for every six learners, so everyone gets time on the machines.
 - **A real capstone:** you finish with a mixed-media gadget in wood and plastic that you design and make yourself, plus a San3a Academy certificate of completion.

@@ -161,7 +161,7 @@ Learning alone is slower with nobody to spot the wire in the wrong row. San3a Ac
 - **It starts at level zero:** how circuits work, building on a breadboard and your first ESP32 program with block coding in MicroBlocks, then step by step to Arduino C.
 - **Multimeter troubleshooting is built in:** you build breadboard circuits and troubleshoot them by measuring voltage and current.
 - **You finish with a smart device you built,** presented on demo day and documented so someone else could rebuild it.
-- **It's hybrid:** 13 sessions (about 44 hours), online and in the lab at Fab Lab Egypt in Maadi, Cairo.
+- **It's in person:** 13 sessions (about 44 hours), in the lab at Fab Lab Egypt in Maadi, Cairo.
 - **No kit to buy:** we lend you an ESP32 kit for the whole course. Bring a laptop and the will to build.
 
 You get a San3a Academy certificate of completion, and can go on to the [IoT Explorers Bootcamp](../../programs/iot-explorers-bootcamp/) or the [Physical AI Bootcamp](../../programs/physical-ai-bootcamp/). See all our programs for students and young professionals on the [learners page](../../learners/?stage=university).

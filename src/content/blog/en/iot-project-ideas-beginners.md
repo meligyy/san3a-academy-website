@@ -154,7 +154,7 @@ Lists like this help you choose. Building with guidance, real tools and other ma
 If you're searching for an IoT course in Cairo, start here:
 
 - **[IoT Explorers Bootcamp](../../programs/iot-explorers-bootcamp/)**: our hands-on Internet of Things bootcamp, built around making connected devices that work.
-- **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: learn the ESP32 board and build your own smart device in 13 sessions, in a hybrid format designed for beginners.
+- **[ESP32 for Beginners](../../programs/esp32-for-beginners/)**: learn the ESP32 board and build your own smart device in 13 in-person sessions designed for beginners.
 
 Registration takes a short form, and our team follows up on WhatsApp with dates, fees and details.
 

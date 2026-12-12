@@ -129,7 +129,7 @@ The modules cover CAD, laser cutting and 3D printing, electricity and circuits, 
 
 In San3a's graduate survey, the Maker Diploma counts 509 graduates out of 628 participants since 2015, 44% of them women; 91% said they gained new technical skills and 42% found a better job.
 
-Want something shorter first? [ESP32 for Beginners](../../programs/esp32-for-beginners/) is a hybrid beginners' course of 13 sessions in which you build your own smart device.
+Want something shorter first? [ESP32 for Beginners](../../programs/esp32-for-beginners/) is an in-person beginners' course of 13 sessions in which you build your own smart device.
 
 ## Conclusion: choose the summer that leaves evidence
 

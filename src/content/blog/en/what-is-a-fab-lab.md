@@ -104,7 +104,7 @@ The best way into a fab lab is with a guide and a project. At Fab Lab Egypt, the
 
 ### 1. Take a beginner course
 
-The [CAD & Digital Fabrication](../../programs/cad-digital-fabrication/) course is built for adult beginners with no CAD or fabrication experience. Over about 7 weeks, you move from cardboard prototypes to designing in Autodesk Fusion 360 and making your parts on the laser cutters and 3D printers at Fab Lab Egypt, and you finish with a gadget in wood and plastic that you design and fabricate yourself. It is hybrid, with online sessions and in-person sessions on the machines in Maadi, and groups are small: we plan one instructor for every six learners.
+The [CAD & Digital Fabrication](../../programs/cad-digital-fabrication/) course is built for adult beginners with no CAD or fabrication experience. Over about 7 weeks, you move from cardboard prototypes to designing in Autodesk Fusion 360 and making your parts on the laser cutters and 3D printers at Fab Lab Egypt, and you finish with a gadget in wood and plastic that you design and fabricate yourself. It runs in person, with sessions on the machines in Maadi, and groups are small: we plan one instructor for every six learners.
 
 ### 2. Build a bigger project
 

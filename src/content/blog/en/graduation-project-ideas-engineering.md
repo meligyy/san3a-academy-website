@@ -20,7 +20,7 @@ faq:
   - q: "How many features should my graduation project have?"
     a: "Start with the three must-have features your demo cannot work without, and park everything else as nice-to-have. Add extras only after the must-haves work together reliably."
   - q: "Can San3a Academy help me prepare for my graduation project?"
-    a: "San3a Academy's ESP32 for Beginners is a hybrid course of 13 sessions built for beginners, including final-year engineering and computer-science students getting ready for their graduation project. It needs no prior experience and ends with a smart device you plan, build, document and present on demo day. Register through the short form and an advisor calls you within 24 hours."
+    a: "San3a Academy's ESP32 for Beginners is an in-person course of 13 sessions built for beginners, including final-year engineering and computer-science students getting ready for their graduation project. It needs no prior experience and ends with a smart device you plan, build, document and present on demo day. Register through the short form and an advisor calls you within 24 hours."
 ---
 
 Final year has started, the committee wants a proposal, and your group chat keeps circling the same three suggestions: a smart home, a line follower, a weather station. Choosing from **graduation project ideas for engineering** students is harder than it looks: the right project must be ambitious enough to impress a committee and small enough to work on demo day.
@@ -137,7 +137,7 @@ Keep a build log from week one: photos, wiring diagrams, code in a repository, t
 
 ## Get hands-on help before your final year
 
-Want to start final year comfortable with circuits and firmware? San3a Academy's [ESP32 for Beginners](../../programs/esp32-for-beginners/) is built for beginners, including final-year engineering and computer-science students getting ready for their graduation project: a hybrid course of 13 sessions (about 44 hours), online and in the lab at Fab Lab Egypt in Maadi.
+Want to start final year comfortable with circuits and firmware? San3a Academy's [ESP32 for Beginners](../../programs/esp32-for-beginners/) is built for beginners, including final-year engineering and computer-science students getting ready for their graduation project: an in-person course of 13 sessions (about 44 hours), in the lab at Fab Lab Egypt in Maadi.
 
 - Breadboard circuits and multimeter troubleshooting, then programming the ESP32 in MicroBlocks and Arduino C.
 - Sensors, actuators, libraries, Serial Monitor debugging, and devices that talk over wires and Bluetooth.
