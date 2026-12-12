@@ -9,7 +9,8 @@ import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import PartnerLogo from '../components/PartnerLogo.astro';
-import { lp, t, statLabel } from '../lib/url.js';
+import { lp, t, statLabel, url, num } from '../lib/url.js';
+import { journals as allJournals, getJournal } from '../lib/journals.js';
 import { s } from '../i18n/ui.js';
 import { navTitle, programMeta } from '../lib/nav.js';
 import { AUDIENCES, featuredPrograms, programsFor, getProgram, isListed, posts, news, stories, altFor } from '../lib/content.js';
@@ -37,11 +38,10 @@ const [qo, qc] = lang === 'ar' ? ['«', '»'] : ['“', '”'];
 // TinkerCAD simulation, the weekly Maker Journal portfolio, 100+ job opportunities (profile, Jul 2026), 12 partners.
 const TE = H.teach;
 const faces = stories.filter((x) => x.image && x.imageKind === 'person').slice(0, 8);
-const HJ = {
-  box: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M32 8 56 20v24L32 56 8 44V20z" fill="#F7DADB"/><path d="M8 20l24 12 24-12M32 32v24"/><circle cx="33" cy="20" r="4" stroke="#CF2027"/><path d="M13 31h6v4h5M39 45h5v-4h6" stroke="#CF2027"/></svg>',
-  node: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="18" y="24" width="28" height="26" rx="4"/><rect x="26" y="31" width="12" height="12" rx="1.5" fill="currentColor"/><path d="M22 50v6M28 50v6M36 50v6M42 50v6"/><path d="M24 17a12 12 0 0 1 16 0M19 11a19 19 0 0 1 26 0" stroke="#CF2027"/></svg>',
-  print: '<svg viewBox="0 0 64 64" fill="none" stroke-width="3" stroke-linecap="round"><path d="M32 5v14M26 14l6 6 6-6" stroke="currentColor"/><path d="M20 27h24M18 33h28M18 39h28M18 45h28M20 51h24" stroke="#CF2027"/><path d="M12 57h40" stroke="currentColor"/></svg>',
-};
+// Portfolio slide: real Maker Journals from this site (home.json lists them by slug), each with its own cover,
+// project and maker, opening its journal page; with the count of all journals and a link to them
+const teachJournals = (slugs) => (slugs || []).map((x) => getJournal(x)).filter((j) => j && j.cover);
+const jThumb = (c) => (c.thumb ? { src: url(c.thumb.src), srcset: `${url(c.thumb.src)} ${c.thumb.w}w, ${url(c.src)} ${c.w}w` } : { src: url(c.src) });
 const homeStories = (H.proof.stories || [])
   .map((e) => { const x = stories.find((st) => st.slug === e.slug); return x ? { x, pull: t(e.pull, lang) || t(x.quoteShort || x.quote, lang), role: t(e.role || x.role, lang) } : null; }) // no photo: a letter avatar
   .filter(Boolean);
@@ -241,7 +241,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
         </div></div>
         <div class="hwt-bar">
           <div class="hwt-tabs" data-rail-tabs="hwt" role="group" aria-label={t(TE.eyebrow, lang)}>
-            {TE.slides.map((sl, i) => <button type="button" data-rail-go={i} aria-controls="hwt-track" aria-current={i === 0 ? 'true' : undefined}><b class="ltr">{`0${i + 1}`}</b> {t(sl.label, lang)}</button>)}
+            {TE.slides.map((sl, i) => <button type="button" data-rail-go={i} aria-controls="hwt-track" aria-current={i === 0 ? 'true' : undefined}><b class="ltr">{`0${i + 1}`}</b> <span class="hwt-tl">{t(sl.label, lang)}</span>{sl.short && <span class="hwt-ts" aria-hidden="true">{t(sl.short, lang)}</span>}</button>)}
           </div>
           <div class="ts-ctrl" data-rail-ctrl="hwt">
             <button class="ts-btn ts-prev" type="button" data-rail-nav="-1" aria-controls="hwt-track" aria-label={ar ? 'اللي قبلها' : 'Previous'}><Icon name="arrow" class="arrow" /></button>
@@ -256,6 +256,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
                 <p class="hwt-k"><span class="ltr">{`0${i + 1}`}</span> · {t(sl.label, lang)}</p>
                 <h3 class="hwt-t">{t(sl.title, lang)}</h3>
                 <p class="hwt-p">{t(sl.text, lang)}</p>
+                {sl.journals && sl.all && <a class="link-arrow hwt-cta" href={lp(lang, '/blog/journals/')}>{t(sl.all, lang).replace('{n}', num(allJournals.length, lang, true))} <Icon name="arrow" class="arrow" /></a>}
                 {sl.chips && (
                   <>
                     <p class="hwt-more">{t(sl.more, lang)}</p>
@@ -263,46 +264,30 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
                   </>
                 )}
               </div>
-              {sl.image && (
+              {sl.image && !sl.stats && (
                 <div class="hwt-vis hwt-photo">
                   <Img src={sl.image} alt={altFor(sl.image, lang)} sizes="(max-width: 760px) 86vw, 460px" loading="lazy" decoding="async" style={sl.focus ? `object-position:${sl.focus}` : undefined} />
                   {sl.badge && <span class="hwt-badge"><Icon name="tool" />{t(sl.badge, lang)}</span>}
                 </div>
               )}
-              {/* real Maker Journals (feedback, 2026-12), each opening that graduate's journal page in the blog (Maker Journals) */}
+              {/* real Maker Journals from this site (feedback, 2026-12): each opens its journal page */}
               {sl.journals && (
-                <div class="hwt-vis hwt-journal">
-                  <div class="hj-bar" aria-hidden="true"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
-                  <ul class="hj-real">
-                    {sl.journals.map((j) => (
+                <div class="hwt-vis hwt-jr">
+                  <ul class="hjr-grid">
+                    {teachJournals(sl.journals).map((j) => (
                       <li>
-                        <a class="hj-shot" href={j.journal ? lp(lang, `/blog/journals/${j.journal}/`) : j.url} {...(j.journal ? {} : { target: '_blank', rel: 'noopener' })}>
-                          <Img src={j.image} alt="" sizes="(max-width: 760px) 42vw, 220px" loading="lazy" decoding="async" />
-                          <span class="hj-cap"><b>{t(j.name, lang)}</b><span>{t(j.project, lang)}</span></span>
-                          {!j.journal && <span class="sr-only"> ({L.new_tab})</span>}
+                        <a class="hjr-card" href={lp(lang, `/blog/journals/${j.slug}/`)}>
+                          <span class="hjr-img"><img {...jThumb(j.cover)} sizes="(max-width: 640px) 44vw, (max-width: 1100px) 22vw, 260px" width={j.cover.w} height={j.cover.h} alt="" loading="lazy" decoding="async" /></span>
+                          <span class="hjr-txt"><b lang="en" dir="auto">{j.project || j.name}</b><span lang="en" dir="auto">{j.name}</span></span>
                         </a>
                       </li>
                     ))}
                   </ul>
                 </div>
               )}
-              {sl.projects && !sl.journals && (
-                <div class="hwt-vis hwt-journal" aria-hidden="true">
-                  <div class="hj-bar"><i></i><i></i><i></i><span>{t(sl.journal, lang)}</span></div>
-                  <div class="hj-grid">
-                    {sl.projects.map((pr) => (
-                      <div class="hj-item">
-                        <span class="hj-ic" set:html={HJ[pr.icon]} />
-                        <b>{pr[lang] || pr.en}</b>
-                        <span class="hj-tag">{t(pr.tag, lang)}</span>
-                        <em><Icon name="check" />{t(sl.done, lang)}</em>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
               {sl.stats && (
                 <div class="hwt-vis hwt-comm">
+                  {sl.image && <div class="hc-photo"><Img src={sl.image} alt={altFor(sl.image, lang)} sizes="(max-width: 640px) 90vw, (max-width: 1100px) 44vw, 520px" loading="lazy" decoding="async" style={sl.focus ? `object-position:${sl.focus}` : undefined} /></div>}
                   {/* each face opens that member's story (owner, 2026-12: "clickable for members"); the people icon opens them all */}
                   <ul class="hc-faces">
                     {faces.map((f) => (

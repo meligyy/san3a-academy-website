@@ -574,6 +574,10 @@
         "badge": {
           "en": "Kit-based learning",
           "ar": "تعلّم بالكيت"
+        },
+        "short": {
+          "en": "Practical",
+          "ar": "عملي"
         }
       },
       {
@@ -590,69 +594,20 @@
           "en": "Maker Diploma learners document every project weekly in a public Maker Journal, ready to show employers and clients.",
           "ar": "متعلمين دبلومة الميكر بيوثّقوا مشاريعهم كل أسبوع في «جورنال الميكر» مفتوح، جاهز يعرضوه على أصحاب الشغل والعملاء."
         },
-        "journal": {
-          "en": "My Maker Journal",
-          "ar": "جورنال الميكر بتاعي"
-        },
-        "done": {
-          "en": "Documented",
-          "ar": "متوثّق"
-        },
-        "projects": [
-          {
-            "icon": "box",
-            "en": "Laser-cut enclosure",
-            "ar": "علبة مقصوصة بالليزر",
-            "tag": {
-              "en": "Digital fabrication",
-              "ar": "تصنيع رقمي"
-            }
-          },
-          {
-            "icon": "node",
-            "en": "Connected sensor node",
-            "ar": "حساس متوصّل بالنت",
-            "tag": {
-              "en": "Electronics & IoT",
-              "ar": "إلكترونيات وإنترنت الأشياء"
-            }
-          },
-          {
-            "icon": "print",
-            "en": "3D-printed part",
-            "ar": "قطعة مطبوعة 3D",
-            "tag": {
-              "en": "3D printing",
-              "ar": "طباعة ثلاثية الأبعاد"
-            }
-          }
-        ],
         "journals": [
-          {
-            "image": "/images/photos/journal-alaa-elboushy.jpg",
-            "journal": "alaa-elboushy-bringing-nature-home",
-            "name": {
-              "en": "Alaa Elboushy",
-              "ar": "آلاء البوشي"
-            },
-            "project": {
-              "en": "Bringing Nature Home, a smart planter",
-              "ar": "Bringing Nature Home، أصيص ذكي"
-            }
-          },
-          {
-            "image": "/images/photos/journal-toka-osama.jpg",
-            "journal": "toka-osama-touch-sensitive-led-table",
-            "name": {
-              "en": "Toka Osama",
-              "ar": "تقى أسامة"
-            },
-            "project": {
-              "en": "Touch-Sensitive LED Table",
-              "ar": "Touch-Sensitive LED Table، ترابيزة LED بتحس باللمس"
-            }
-          }
-        ]
+          "alaa-elboushy-bringing-nature-home",
+          "ahmed-abdellah-ludus",
+          "rabab-salah-custom-radio",
+          "yousef-mahmoud-follow-the-eye"
+        ],
+        "short": {
+          "en": "Portfolio",
+          "ar": "بورتفوليو"
+        },
+        "all": {
+          "en": "See all {n} Maker Journals",
+          "ar": "شوف كل يوميات الميكرز ({n})"
+        }
       },
       {
         "key": "community",
@@ -679,7 +634,13 @@
             "en": "partners",
             "ar": "شريك"
           }
-        ]
+        ],
+        "short": {
+          "en": "Community",
+          "ar": "مجتمع"
+        },
+        "image": "/images/photos/showcase-day.jpg",
+        "focus": "38% 30%"
       }
     ]
   }
