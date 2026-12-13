@@ -1,139 +1,37 @@
-name: Build & deploy (GitHub Pages)
+name: Forward to the new site (GitHub Pages)
+
+# The site moved to Cloudflare Workers, built from github.com/san3atech/san3a-academy-website on every push
+# to its main branch. This repository's GitHub Pages address (meligyy.github.io/san3a-academy-website/) now
+# only forwards visitors there: it publishes moved/, a page that sends every address to the same page path on
+# the new site. No site build and no hourly run any more. The full build workflow is in the git history and in
+# the San3a Tech repository.
 
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: '17 * * * *' # hourly: refresh the live-stats snapshot and redeploy
   workflow_dispatch:
 
 permissions:
-  contents: write # only used to publish the build log to the ci-logs branch when a build fails
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
-  # The hourly run only matters once a live source exists (the TALLY_API_KEY secret, or the LIVE_API_URL
-  # variable); otherwise it would redeploy an unchanged snapshot. Secrets can't be read in a job's `if`,
-  # so this tiny job checks and the build job reads its answer.
-  gate:
-    runs-on: ubuntu-latest
-    outputs:
-      live: ${{ steps.check.outputs.live }}
-    steps:
-      - id: check
-        env:
-          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
-          LIVE_API_URL: ${{ vars.LIVE_API_URL }}
-        run: |
-          if [ -n "$TALLY_API_KEY" ] || [ -n "$LIVE_API_URL" ]; then echo "live=true" >> "$GITHUB_OUTPUT"; else echo "live=false" >> "$GITHUB_OUTPUT"; fi
-
-  build:
-    needs: gate
-    if: ${{ github.event_name != 'schedule' || needs.gate.outputs.live == 'true' }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          # full history (commits and trees only, file contents on demand): sitemap.xml dates each page by
-          # the last commit to its content file; a shallow clone would give every page the same date
-          fetch-depth: 0
-          filter: blob:none
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Configure GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
-
-      - name: Install
-        run: npm ci --no-audit --no-fund
-
-      - name: Refresh live counts from Tally (aggregate counts only, nothing is committed)
-        # needs the repository secret TALLY_API_KEY; without it this step does nothing
-        env:
-          TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
-        run: |
-          if [ -z "$TALLY_API_KEY" ]; then echo "No TALLY_API_KEY secret: keeping the committed snapshot."; exit 0; fi
-          node scripts/live-tally.mjs || echo "::warning::Tally unavailable — keeping the committed snapshot."
-
-      - name: Refresh live snapshot (aggregate counts only)
-        if: ${{ vars.LIVE_API_URL != '' }}
-        env:
-          LIVE_API_URL: ${{ vars.LIVE_API_URL }}
-        run: |
-          if curl -fsSL --max-time 60 "$LIVE_API_URL" -o /tmp/live.json \
-             && node -e "const j=require('/tmp/live.json'); const need=['bootcamps-all']; if(!j.ok||!j.products||!j.generatedAt||need.some(k=>!(k in j.products))) process.exit(1)"; then
-            cp /tmp/live.json public/live/snapshot.json
-            echo "Live snapshot refreshed."
-          else
-            echo "::warning::Live API unavailable — keeping the committed snapshot."
-          fi
-
-      - name: Restore responsive image cache (WebP copies made by scripts/images.mjs)
-        uses: actions/cache@v4
-        with:
-          path: public/images/_w
-          key: images-${{ hashFiles('scripts/images.mjs', 'public/images/**/*.jpg', 'public/images/**/*.jpeg', 'public/images/**/*.png') }}
-          restore-keys: images-
-
-      - name: Build
-        shell: bash # -eo pipefail: a failed build must fail this step even though it is piped through tee
-        env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
-        run: npm run build 2>&1 | tee build.log
-
-      - name: Check links and SEO
-        # a broken internal link, a page missing from the sitemap, a wrong canonical/hreflang or invalid
-        # JSON-LD stops the deploy (the live site stays as it was); see scripts/check-seo.mjs
-        shell: bash
-        env:
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
-        run: |
-          npm run check:links 2>&1 | tee -a build.log
-          npm run check:seo 2>&1 | tee -a build.log
-
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-      - name: Publish build log to the ci-logs branch (on failure)
-        if: failure()
-        env:
-          TOKEN: ${{ github.token }}
-        run: |
-          mkdir -p /tmp/ci-log
-          {
-            echo "run: ${{ github.run_id }}  sha: ${{ github.sha }}  event: ${{ github.event_name }}"
-            echo "configure-pages: ${{ steps.pages.outcome }}"
-            if [ "${{ steps.pages.outcome }}" = "failure" ]; then
-              echo "HINT: enable GitHub Pages — repo Settings > Pages > Build and deployment > Source: GitHub Actions (the repo must be public on the free plan)."
-            fi
-            echo "----- build.log -----"
-            cat build.log 2>/dev/null || echo "(no build.log)"
-          } > /tmp/ci-log/build.log
-          cd /tmp/ci-log
-          git init -q && git checkout -q -b ci-logs && git add build.log
-          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -qm "CI log for run ${{ github.run_id }}"
-          git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" ci-logs || true
-
   deploy:
-    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: moved
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
