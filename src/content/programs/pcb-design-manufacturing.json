@@ -190,7 +190,36 @@
         "q": "How much does it cost?",
         "a": "Fees are announced when the first round opens. Register your interest and we’ll send them to you as soon as they’re set."
       }
-    ]
+    ],
+    "careers": {
+      "roles": [
+        {
+          "title": "Junior PCB Designer",
+          "body": "Uses your KiCad schematic, footprint and DRC-clean layout skills to turn circuits into boards ready to make."
+        },
+        {
+          "title": "Hardware Prototyping Technician",
+          "body": "Uses your CNC milling and through-hole and SMD soldering skills to build and improve prototype boards fast."
+        },
+        {
+          "title": "Embedded Hardware Intern",
+          "body": "Uses your ESP32 board design, power regulation and antenna clearance skills to help build custom microcontroller boards."
+        },
+        {
+          "title": "Electronics Test Technician",
+          "body": "Uses your bench power supply, oscilloscope and multimeter skills to bring up, test and debug boards."
+        }
+      ],
+      "industries": [
+        "Electronics manufacturing",
+        "Hardware & IoT startups",
+        "Consumer electronics",
+        "Industrial automation",
+        "Automotive electronics",
+        "Fab labs & makerspaces",
+        "Universities & research labs"
+      ]
+    }
   },
   "ar": {
     "title": "تصميم وتصنيع لوحات الدوائر الإلكترونية (PCB)",
@@ -363,6 +392,35 @@
         "q": "الكورس بكام؟",
         "a": "الرسوم بتتعلن لما أول دفعة تفتح. سجّل اهتمامك وهنبعتهالك أول ما تتحدد."
       }
-    ]
+    ],
+    "careers": {
+      "roles": [
+        {
+          "title": "مصمم PCB مبتدئ",
+          "body": "بتستخدم مهاراتك في رسم الـSchematic واختيار الـFootprints وعمل Layout من غير أخطاء DRC علشان تحوّل الدوائر للوحات جاهزة للتصنيع."
+        },
+        {
+          "title": "فني نماذج أولية للهاردوير",
+          "body": "بتستخدم مهاراتك في التصنيع بالـCNC ولحام مكونات Through‑Hole وSMD علشان تبني لوحات النماذج الأولية وتطوّرها بسرعة."
+        },
+        {
+          "title": "متدرب Embedded Hardware",
+          "body": "بتستخدم مهاراتك في تصميم لوحات ESP32 وتنظيم الطاقة والمساحة الخاصة بالهوائي علشان تساعد في بناء لوحات ميكروكنترولر مخصصة."
+        },
+        {
+          "title": "فني اختبار إلكترونيات",
+          "body": "بتستخدم مهاراتك في الـBench Power Supply والـOscilloscope والـMultimeter علشان تشغّل اللوحات وتختبرها وتكتشف أعطالها."
+        }
+      ],
+      "industries": [
+        "تصنيع الإلكترونيات",
+        "الشركات الناشئة في الهاردوير وIoT",
+        "الإلكترونيات الاستهلاكية",
+        "الأتمتة الصناعية",
+        "إلكترونيات السيارات",
+        "الفاب لابز ومساحات الميكرز",
+        "الجامعات ومعامل الأبحاث"
+      ]
+    }
   }
 }
