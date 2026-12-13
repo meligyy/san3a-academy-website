@@ -37,8 +37,11 @@ const product = rawProduct && typeof rawProduct === 'object' ? (rawProduct[formL
 // Without a form (e.g. a round still being scheduled) the page collects interest by email instead.
 const interestHref = `mailto:${site.email}?subject=${encodeURIComponent(L.interest_subject + c.title)}&body=${encodeURIComponent(L.interest_body)}`;
 const applyHref = '#apply-form';
-const applyLabel = formId ? (c.ctaLabel || L.apply_now) : (c.applyTitle || L.register_interest);
-const applyTrack = formId ? 'apply_click' : 'interest_click';
+// A course still in development (status 'soon', owner 13 Dec 2026) can take leads through its form, but its
+// buttons and headings say "Register your interest", not "Apply": nobody is applying to a round yet.
+const applying = !!formId && p.status !== 'soon';
+const applyLabel = applying ? (c.ctaLabel || L.apply_now) : (c.applyTitle || L.register_interest);
+const applyTrack = applying ? 'apply_click' : 'interest_click';
 
 // "You may also like": the editor's curated list first, in their order, then same-audience programs.
 // Scholarships have their own eligibility rules, so they only appear when an editor curates them.
@@ -128,13 +131,16 @@ const courseSchema = {
   ...(p.funded ? { isAccessibleForFree: true, offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'EGP', url: `${pageUrl}#apply` } } : {}),
   ...(paidPrice ? { offers: { '@type': 'Offer', category: 'Paid', price: paidPrice, priceCurrency: 'EGP', url: `${pageUrl}#apply` } } : {}),
   ...(has(p.funders) ? { funder: p.funders.map((name) => ({ '@type': 'Organization', name })) } : {}),
-  hasCourseInstance: {
+  hasCourseInstance: [{
     '@type': 'CourseInstance',
     courseMode: p.format === 'online' ? 'online' : p.format === 'hybrid' ? 'blended' : 'onsite',
     location: c.location || 'Cairo, Egypt',
     ...(roundStart && !roundPast ? { startDate: roundStart } : {}),
     ...(p.teachingLanguage ? { inLanguage: p.teachingLanguage } : {}),
   },
+  // the online round, once it takes registrations (online.status 'open')
+  ...(p.online?.status === 'open' ? [{ '@type': 'CourseInstance', courseMode: 'online', ...(p.teachingLanguage ? { inLanguage: p.teachingLanguage } : {}) }] : []),
+  ],
 };
 const progCase = cases.find((x) => x.program === p.slug);
 // Careers (feedback, 2026-12): roles and industries from the program file, and where named graduates work now
@@ -149,30 +155,40 @@ const heroSrc = heroOwn || p.image || '/images/photos/instructor-demo.jpg';
 const heroFocus = byLang(p.heroFocus) || p.imageFocus;
 // In person / Online (owner, 2026-12): a program with an `online` block gets a toggle in the hero. The online view
 // swaps the status, facts, call to action, requirements, fees and apply block (html[data-delivery="online"]).
-// Only status 'soon' exists so far: every online call to action is the waitlist and the copy says it opens soon.
-// Opening the online round needs its own apply form and copy first, so any other status stops the build.
-if (p.online && (p.online.status || 'soon') !== 'soon') throw new Error(`${p.slug}: online.status "${p.online.status}" isn't supported yet (only "soon"); add the online apply form and open-state copy first`);
+// online.status 'soon': every online call to action opens the waitlist (site.tally.virtual), and the copy says it opens soon.
+// online.status 'open' (owner, 13 Dec 2026): they open the online registration form (site.tally.online) as a popup, with
+// online.product (the exact option text in that form) pre-selecting the program; the labels match the in-person "Apply now".
+const onlStatus = p.online ? (p.online.status || 'soon') : null;
+if (onlStatus && onlStatus !== 'soon' && onlStatus !== 'open') throw new Error(`${p.slug}: online.status "${onlStatus}" isn't supported (only "soon" or "open")`);
+if (onlStatus === 'open' && !(site.tally?.online && p.online.product)) throw new Error(`${p.slug}: online.status "open" needs site.tally.online and online.product (the exact option text in that form)`);
 const onl = p.online ? (p.online[lang] || p.online.en) : null;
 const onlSyl = !!onl?.syllabusTitle; // the online view has its own syllabus heading and lead
-const onlSoon = !!onl;
+const onlOpen = onlStatus === 'open';
+const onlSoon = !!onl && !onlOpen;
 const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
-const onlHref = waitForm ? `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${p.slug}` : interestHref;
-const onlAttrs = waitForm ? { target: '_blank', rel: 'noopener', 'data-tally-popup': waitForm, 'data-source': `online_${p.slug}` } : {};
+const onlForm = onlOpen ? site.tally.online : waitForm;
+const onlHref = !onlForm ? interestHref
+  : onlOpen ? `https://tally.so/r/${onlForm}?product=${encodeURIComponent(p.online.product)}&originPage=${encodeURIComponent(lp(lang, path))}`
+  : `https://tally.so/r/${onlForm}?lang=${lang}&source=online_${p.slug}`;
+const onlAttrs = onlForm ? { target: '_blank', rel: 'noopener', 'data-tally-popup': onlForm, 'data-source': `online_${p.slug}`, ...(onlOpen ? { 'data-product': p.online.product } : {}) } : {};
+const onlLabel = onlOpen ? L.apply_now : L.online_notify;
+const onlTrack = onlOpen ? 'online_apply_click' : 'online_waitlist';
+const onlTbd = onlOpen ? L.online_tbd_open : L.online_fee_fallback; // a date or fee the page doesn't give yet
 const onlFacts = onl ? [
   ['clock', L.duration, onl.duration],
   ['laptop', L.format, onl.formatLabel || L.delivery_online],
   ['level', L.level, c.level],
-  ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
+  ['calendar', L.next_start, onl.nextStart || onlTbd],
   ['pin', L.location, onl.location],
-  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : L.online_fee_fallback],
+  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : onlTbd],
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
 const onlHeroFacts = onl ? [
   ['clock', L.duration, cut(onl.duration)],
   ['laptop', L.format, cut(onl.formatLabel || L.delivery_online)],
   ['level', L.level, cut(c.level)],
   ['globe', L.language, cut(c.language)],
-  ['calendar', L.next_start, onl.nextStart || L.online_fee_fallback],
-  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : L.online_fee_fallback],
+  ['calendar', L.next_start, onl.nextStart || onlTbd],
+  ['money', L.fees, onl.price ? [onl.price, onl.priceTag].filter(Boolean).join(' · ') : onlTbd],
 ].filter((f) => f[2]).map(([ic, k, v]) => ({ ic, k, v })) : [];
 // what each view shows: on a page without an online version, nothing is marked
 const IN = onl ? { 'data-mode': 'inperson' } : {};
@@ -208,7 +224,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
             <a class="badge badge--audience" href={lp(lang, `/${pathOf(p.audience)}/`)}>{L[`audience_${pathOf(p.audience)}`]}</a>
             <span class="badge">{L[`type_${p.type}`] || p.type}</span>
             <span class:list={['badge', statusClass]} {...IN}>{c.statusLabel || L[statusKey] || L.status_open}</span>
-            {onl && <span class="badge badge--soon" {...ON}>{onl.statusLabel || L.delivery_online}</span>}
+            {onl && <span class:list={['badge', onlOpen ? 'badge--open' : 'badge--soon']} {...ON}>{onl.statusLabel || L.delivery_online}</span>}
             {p.funded && <span class="badge">{c.deliveredWith || L.funded_badge}</span>}
           </div>
           <h1>{c.title}{c.h1Desc && <span class="h1-desc" {...(onl?.h1Desc ? IN : {})}><span class="sr-only"> — </span>{c.h1Desc}</span>}{onl?.h1Desc && <span class="h1-desc" {...ON}><span class="sr-only"> — </span>{onl.h1Desc}</span>}</h1>
@@ -217,7 +233,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
           {onl?.lead && <p class="summary" {...ON}>{onl.lead}</p>}
           <div class="ph-cta">
             <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} {...IN}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
-            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
+            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
@@ -517,10 +533,10 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
         {onl && (
           <div class="fees" {...ON}>
             <div class="card card-pad">
-              <div class="price">{onl.price || L.online_fee_fallback}</div>
+              <div class="price">{onl.price || onlTbd}</div>
               {onl.priceNote && <p class="muted">{onl.priceNote}</p>}
-              <p class="muted">{onl.price ? L.online_fees_body_priced : L.online_fees_body}</p>
-              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>
+              <p class="muted">{onlOpen ? L.online_fees_body_open : onl.price ? L.online_fees_body_priced : L.online_fees_body}</p>
+              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>}</a>
             </div>
           </div>
         )}
@@ -559,12 +575,12 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
   <section id="apply" class="section">
     <div class="container apply-wrap">
       <div class="apply-head" {...IN}>
-        <span class="eyebrow"><span class="diamond"></span>{formId ? L.apply : L.register_interest}</span>
-        <h2 class="h-xl">{c.applyTitle || (formId ? L.apply_title : L.register_interest)}</h2>
-        <p class="lead mb-0">{c.applyLead || (formId ? L.apply_lead : L.interest_lead)}</p>
+        <span class="eyebrow"><span class="diamond"></span>{applying ? L.apply : L.register_interest}</span>
+        <h2 class="h-xl">{c.applyTitle || (applying ? L.apply_title : L.register_interest)}</h2>
+        <p class="lead mb-0">{c.applyLead || (applying ? L.apply_lead : L.interest_lead)}</p>
       </div>
       {formId ? (
-        <TallyEmbed id="apply-form" formId={formId} formLang={formLang} lang={lang} product={product} background={p.tally?.background} title={`${L.apply} — ${c.title}`} />
+        <TallyEmbed id="apply-form" formId={formId} formLang={formLang} lang={lang} product={product} background={p.tally?.background} title={`${applying ? L.apply : L.register_interest} — ${c.title}`} />
       ) : (
         <div id="apply-form" class="interest-card">
           <p class="h-sm mb-0">{L.interest_card_title}</p>
@@ -577,13 +593,13 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
         <>
           <div class="apply-head" {...ON}>
             <span class="eyebrow"><span class="diamond"></span>{L.delivery_online}</span>
-            <h2 class="h-xl">{L.online_apply_title}</h2>
-            <p class="lead mb-0">{onl.price ? L.online_apply_lead_priced : L.online_apply_lead}</p>
+            <h2 class="h-xl">{onlOpen ? L.online_apply_title_open : L.online_apply_title}</h2>
+            <p class="lead mb-0">{onlOpen ? L.online_apply_lead_open : onl.price ? L.online_apply_lead_priced : L.online_apply_lead}</p>
           </div>
           <div class="interest-card ol-apply" {...ON}>
             <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
             {onl.lead && <p class="muted">{onl.lead}</p>}
-            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track="online_waitlist">{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>
+            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>
           </div>
         </>
       )}
@@ -620,8 +636,8 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
 
   <div class="mobile-apply" data-mobile-apply>
     <span class="m-facts" {...IN}>{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
-    <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{formId ? L.apply_now : L.register_interest}</a>
+    <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{applying ? L.apply_now : L.register_interest}</a>
     {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{(onl.price || onl.duration) && <span class="m-f">{onl.price || cut(onl.duration)}</span>}</span>}
-    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track="online_waitlist" {...ON}>{L.online_notify}{waitForm && <span class="sr-only"> ({L.opens_form})</span>}</a>}
+    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>}</a>}
   </div>
 </Base>

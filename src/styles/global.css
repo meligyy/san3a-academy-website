@@ -765,6 +765,8 @@ html[lang="ar"] .page-hero--compact h1 { font-size: clamp(1.65rem, 3vw, 2.5rem);
 @media (max-width: 680px) { .pcard-media { aspect-ratio: 2 / 1; } } /* one column: a shorter photo keeps more cards per screen */
 /* wide card: an audience page with a single program — photo beside the facts and an apply button */
 .pcard--wide { flex-direction: row; height: auto; }
+/* home: a featured course still in development sits under the featured row as one wide "Coming soon" card */
+.home-soon { margin-top: clamp(20px, 3vw, 32px); }
 .pcard--wide:hover { transform: none; }
 .pcard--wide .pcard-media { flex: 0 0 48%; aspect-ratio: auto; min-height: 360px; }
 .pcard--wide .pcard-media img { position: absolute; inset: 0; } /* the facts set the height, not the photo */

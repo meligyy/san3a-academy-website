@@ -35,9 +35,8 @@ interface Props {
 }
 const { lang, title, description, path, image, audience, noindex = false, type = 'website', schema, altPath, program, imageAlt, published, modified, delivery = false, fontLatin = false } = Astro.props;
 const L = s(lang);
-// the virtual-learning waitlist form (Tally), opened as a popup by site.js; the link opens it in a new tab without JS
-const virtualForm = site.tally.virtual?.[lang] || site.tally.virtual?.en;
-const virtualHref = (src) => `https://tally.so/r/${virtualForm}?lang=${lang}&source=virtual_${src}`;
+// the online courses' registration form (Tally, owner 13 Dec 2026), opened as a popup by site.js; the link opens it in a new tab without JS
+const onlineForm = site.tally.online;
 const S = seo(Astro.site);
 const fullTitle = pageTitle(title, lang); // brand suffix only when it fits (see src/lib/seo.js)
 const desc = description || L.footer_tag;
@@ -148,14 +147,16 @@ const liveConfig = {
   </head>
   <body data-audience={audience} data-program={program}>
     <a class="skip-link" href="#main">{L.skip}</a>
-    {/* announcement: virtual learning is coming (owner's news); "Get notified" opens the virtual-learning waitlist form as a popup */}
-    <aside class="announce" aria-label={lang === 'ar' ? 'إعلان' : 'Announcement'}>
-      <div class="container announce-inner">
-        <span class="announce-k">{lang === 'ar' ? 'قريبًا' : 'Coming soon'}</span>
-        <span class="announce-t"><span class="announce-long">{L.announce_virtual}</span><span class="announce-short">{L.announce_short}</span></span>
-        <a class="announce-a" href={virtualHref('announce')} target="_blank" rel="noopener" data-tally-popup={virtualForm} data-tally-lazy data-source="virtual_announce" data-track="virtual_notify">{L.announce_cta}<span class="sr-only">: {L.announce_virtual}</span> <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></a>
-      </div>
-    </aside>
+    {/* announcement: online courses are open (owner, 13 Dec 2026); "Register now" opens the online registration form as a popup */}
+    {onlineForm && (
+      <aside class="announce" aria-label={lang === 'ar' ? 'إعلان' : 'Announcement'}>
+        <div class="container announce-inner">
+          <span class="announce-k">{L.announce_kicker}</span>
+          <span class="announce-t"><span class="announce-long">{L.announce_virtual}</span><span class="announce-short">{L.announce_short}</span></span>
+          <a class="announce-a" href={`https://tally.so/r/${onlineForm}`} target="_blank" rel="noopener" data-tally-popup={onlineForm} data-tally-lazy data-source="online_announce" data-track="online_announce">{L.announce_cta}<span class="sr-only">: {L.announce_virtual}</span> <span aria-hidden="true">{lang === 'ar' ? '←' : '→'}</span></a>
+        </div>
+      </aside>
+    )}
     <Header lang={lang} path={path} altPath={altPath} program={program} audience={audience} />
     <main id="main">
       <slot />

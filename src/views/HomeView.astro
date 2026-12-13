@@ -26,7 +26,11 @@ const ar = lang === 'ar';
 // Featured programs: one per audience (kids, youth, educators), so every visitor sees an offer for them.
 // Featured programs: the first three featured (listed) programs in their order: the commercial products
 // (owner, 2026-12: no teachers' bootcamp here)
-const featured = featuredPrograms().filter((p) => p.status !== 'closed' && p.audience !== 'educators').slice(0, 3);
+const featuredAll = featuredPrograms().filter((p) => p.status !== 'closed' && p.audience !== 'educators');
+const featured = featuredAll.filter((p) => p.status !== 'soon').slice(0, 3);
+// a featured course still in development (status 'soon', owner 13 Dec 2026): one wide "Coming soon" card under
+// the row, so it never takes a place from a course people can apply to now
+const featuredSoon = featuredAll.filter((p) => p.status === 'soon').slice(0, 1);
 const latestPosts = posts(lang).slice(0, 3);
 const latestNews = news.slice(0, 1);
 // Home stories: a small sliding row of graduates (owner's request, 2026-12): their own portrait in a circle,
@@ -230,6 +234,7 @@ const HERO_SIZES = '(max-width: 900px) 100vw, (max-width: 1100px) and (orientati
       <div class="grid grid-3 home-rail">
         {featured.map((p) => <div class="reveal"><ProgramCard program={p} lang={lang} /></div>)}
       </div>
+      {featuredSoon.map((p) => <div class="home-soon reveal"><ProgramCard program={p} lang={lang} variant="wide" /></div>)}
     </div>
   </section>
 

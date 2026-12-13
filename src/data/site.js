@@ -78,7 +78,9 @@ export const site = {
     eduMakers: '7XqaE2',      // EduMakers diploma application (teachers)
     studios: 'WObLzk',        // Learning Studios (kids, parents register)
     partner: { en: '9NQPkQ', ar: 'BE7qyQ' }, // Partner enquiry (organisations): opens as a popup from /partners/#enquire
-    virtual: { en: 'bZxLd2', ar: 'zEDZY8' }, // Virtual learning waitlist ("Get notified" in the announcement bar and hero), one form per language
+    online: 'xVdl4v',         // Online bootcamps registration (owner, 13 Dec 2026; Arabic): the announcement bar and the online view of
+                              // Physical AI and IoT Explorers. A program's online.product (exact option text) pre-selects it.
+    virtual: { en: 'bZxLd2', ar: 'zEDZY8' }, // Virtual learning waitlist, one form per language: now only the sign-in page's "notify me when accounts open"
     newsletter: { en: 'OQGVe7', ar: 'peOZXb' }, // Newsletter sign-up (footer), one form per language; the footer email pre-fills it via the `email` hidden field
   },
 

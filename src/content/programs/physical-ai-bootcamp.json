@@ -205,7 +205,7 @@
       },
       {
         "q": "How long is it, and when are the sessions?",
-        "a": "17 live sessions of 2 hours each on Google Meet: 5 in Part A, in your browser, and 12 in Part B, with the ESP32-S3 kit. Days and times are announced when the online round opens.",
+        "a": "17 live sessions of 2 hours each on Google Meet: 5 in Part A, in your browser, and 12 in Part B, with the ESP32-S3 kit. A new round starts every month, and our team confirms its days and times when they call you.",
         "mode": "online"
       },
       {
@@ -239,12 +239,12 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens.",
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. You can also take it online, from home: switch to Online at the top of this page and apply there.",
         "mode": "inperson"
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "Yes. The online version will run live on Google Meet, so you can join from home. How you get the ESP32-S3 kit for Part B is shared when you register.",
+        "a": "Yes. The online version runs live on Google Meet, so you can join from home. How you get the ESP32-S3 kit for Part B is shared when you register.",
         "mode": "online"
       },
       {
@@ -254,7 +254,7 @@
       },
       {
         "q": "How do I register and pay?",
-        "a": "The online round isn’t open yet. It costs 7,500 EGP, with the ESP32-S3 kit included. Tap “Get notified” on this page and leave your details: we’ll tell you first when it opens, with its dates and how to pay.",
+        "a": "Tap “Apply now” on this page and fill in the short form. Our team calls you within one working day with the next round’s dates and the ways to pay. It costs 7,500 EGP, with the ESP32-S3 kit included.",
         "mode": "online"
       }
     ],
@@ -474,7 +474,7 @@
       },
       {
         "q": "المعسكر مدته قد إيه والسيشنز امتى؟",
-        "a": "١٧ سيشن لايف على Google Meet، كل سيشن ساعتين: ٥ في الجزء الأول على المتصفح، و١٢ في الجزء التاني بكيت ESP32-S3. الأيام والمواعيد بتتعلن أول ما الدفعة الأونلاين تفتح.",
+        "a": "١٧ سيشن لايف على Google Meet، كل سيشن ساعتين: ٥ في الجزء الأول على المتصفح، و١٢ في الجزء التاني بكيت ESP32-S3. وفيه دفعة جديدة كل شهر، وفريقنا بيأكدلك أيامها ومواعيدها لما يكلمك.",
         "mode": "online"
       },
       {
@@ -508,12 +508,12 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح.",
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وتقدر كمان تحضره أونلاين من البيت: اختار «أونلاين» في أول الصفحة وقدّم من هناك.",
         "mode": "inperson"
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "أيوه. النسخة الأونلاين هتبقى لايف على Google Meet، فتقدر تحضر من البيت. وبنقولك إزاي تاخد كيت ESP32-S3 للجزء التاني لما تسجّل.",
+        "a": "أيوه. النسخة الأونلاين لايف على Google Meet، فتقدر تحضر من البيت. وبنقولك إزاي تاخد كيت ESP32-S3 للجزء التاني لما تسجّل.",
         "mode": "online"
       },
       {
@@ -523,7 +523,7 @@
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
-        "a": "الدفعة الأونلاين لسه مفتحتش. رسومها ٧٬٥٠٠ جنيه شامل كيت ESP32-S3. دوس على «بلّغني أول ما يفتح» في الصفحة دي وسيب بياناتك، وهنبلّغك أول ما تفتح بمواعيدها وطرق الدفع.",
+        "a": "دوس على «قدّم الآن» في الصفحة دي واملأ الاستمارة القصيرة، وفريقنا هيكلمك خلال يوم عمل واحد بمواعيد الدفعة الجاية وطرق الدفع. رسومها ٧٬٥٠٠ جنيه شامل كيت ESP32-S3.",
         "mode": "online"
       }
     ],
@@ -559,17 +559,18 @@
   },
   "imageFocus": "42% 45%",
   "online": {
-    "status": "soon",
+    "status": "open",
+    "product": "الذكاء الاصطناعي التطبيقي: استكشف تطبيقات الذكاء الاصطناعي الملموسة خلف الشاشات (Physical AI Bootcamp)",
     "en": {
-      "statusLabel": "Online · coming soon",
+      "statusLabel": "Online · applications open",
       "duration": "17 live sessions · 2 hours each",
       "formatLabel": "Online · live on Google Meet",
       "location": "Online, from home",
-      "nextStart": "Opening soon",
+      "nextStart": "A new round every month",
       "price": "7,500 EGP",
       "priceTag": "kit included",
       "priceNote": "Kit included: the price covers the ESP32-S3 kit for Part B.",
-      "lead": "The online version will run live on Google Meet. You start in San3a Bench, a circuit simulator in your browser, then build with an ESP32-S3 kit at home and finish with an AI project of your own.",
+      "lead": "The online version runs live on Google Meet. You start in San3a Bench, a circuit simulator in your browser, then build with an ESP32-S3 kit at home and finish with an AI project of your own.",
       "points": [
         "Live 2-hour sessions for up to 12 learners, with two instructors",
         "Part A: 5 foundation sessions in San3a Bench, in your browser, with no kit needed yet",
@@ -635,15 +636,15 @@
       ]
     },
     "ar": {
-      "statusLabel": "أونلاين · قريبًا",
+      "statusLabel": "أونلاين · التقديم مفتوح",
       "duration": "١٧ سيشن لايف · ساعتين للسيشن",
       "formatLabel": "أونلاين · لايف على Google Meet",
       "location": "أونلاين، من البيت",
-      "nextStart": "بيفتح قريبًا",
+      "nextStart": "دفعة جديدة كل شهر",
       "price": "٧٬٥٠٠ جنيه",
       "priceTag": "شامل الكيت",
       "priceNote": "شامل الكيت: السعر بيغطي كيت ESP32-S3 للجزء التاني.",
-      "lead": "النسخة الأونلاين هتبقى لايف على Google Meet. بتبدأ على San3a Bench، محاكي دوائر بيشتغل في المتصفح، وبعدها بتبني بكيت ESP32-S3 في البيت، وبتختم بمشروع ذكاء اصطناعي من فكرتك.",
+      "lead": "النسخة الأونلاين لايف على Google Meet. بتبدأ على San3a Bench، محاكي دوائر بيشتغل في المتصفح، وبعدها بتبني بكيت ESP32-S3 في البيت، وبتختم بمشروع ذكاء اصطناعي من فكرتك.",
       "points": [
         "سيشنز لايف مدتها ساعتين، لحد ١٢ متعلم مع اتنين مدربين",
         "الجزء الأول: ٥ سيشنز أساسيات على San3a Bench في المتصفح، من غير ما تحتاج كيت",

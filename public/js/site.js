@@ -1157,6 +1157,8 @@
     var ready = function () { return window.Tally && typeof window.Tally.openPopup === 'function'; };
     var open = function () {
       var q = new URLSearchParams(location.search), hf = { lang: d.documentElement.lang || 'en', source: a.getAttribute('data-source') || 'site', originPage: location.pathname };
+      // data-product: pre-selects the program in the form (its product question defaults to the `product` hidden field)
+      if (a.getAttribute('data-product')) hf.product = a.getAttribute('data-product');
       ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { if (q.get(k)) hf[k] = q.get(k); });
       window.Tally.openPopup(fid, {
         layout: 'modal', width: 680, overlay: true, hiddenFields: hf,

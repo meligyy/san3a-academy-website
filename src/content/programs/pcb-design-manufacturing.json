@@ -1,0 +1,368 @@
+{
+  "slug": "pcb-design-manufacturing",
+  "order": 8,
+  "published": true,
+  "featured": true,
+  "audience": "youth",
+  "type": "course",
+  "format": "inperson",
+  "status": "soon",
+  "commercial": true,
+  "image": "/images/photos/pcb-learners-wiring-board.jpg",
+  "tally": {
+    "form": "bootcamps",
+    "product": "تصميم وتصنيع لوحات الدوائر الإلكترونية - PCB Design & Manufacturing"
+  },
+  "related": [
+    "esp32-for-beginners",
+    "iot-explorers-bootcamp",
+    "physical-ai-bootcamp"
+  ],
+  "imageFocus": "50% 40%",
+  "en": {
+    "title": "PCB Design & Manufacturing",
+    "h1Desc": "Hands-on PCB design course with KiCad, CNC milling and ESP32 in Cairo",
+    "short": "Design circuit boards in KiCad, mill them on a CNC machine and solder them yourself, all the way to your own ESP32 board.",
+    "seoTitle": "PCB Design & Manufacturing Course in Cairo | San3a Academy",
+    "seoDescription": "Hands-on PCB course in Cairo: design boards in KiCad, mill them on a CNC machine, solder SMD parts and build your own ESP32 board. Register your interest.",
+    "tagline": "Turn your ideas into real electronic products.",
+    "summary": "An in-person course for engineers and makers who already build with the ESP32. In 12 practical sessions you take your own boards from schematic to milled, soldered and tested, including a custom ESP32 board, and finish with a multi-board project of your own.",
+    "imageAlt": "Two learners wire a microcontroller board on a breadboard, with laser-cut wooden parts on the table.",
+    "statusLabel": "Coming soon",
+    "nextStart": "First round being scheduled — register your interest",
+    "duration": "12 practical sessions",
+    "level": "Intermediate — ESP32 basics needed",
+    "location": "Fab Lab Egypt, Maadi, Cairo",
+    "priceNote": "Fees are announced when the first round opens.",
+    "overviewTitle": "From a schematic to a board you made",
+    "overview": "<p>Learn the complete process of making your own printed circuit boards (PCBs): designing the circuit, choosing the components, milling the board on a CNC machine, then soldering and testing it. You start with a simple through-hole board, build your own ESP32-based board with surface-mount (SMD) parts, and finish with a multi-board final project.</p><p>The course follows the engineering design process inside project-based learning: each phase brings a new board to design, build and test. Errors are part of the curriculum. A DRC error, a short circuit or a milled track that’s too thin is how you build real debugging habits, with professional tools: KiCad, a bench power supply, an oscilloscope and a multimeter.</p>",
+    "learn": [
+      "Capture a complete multi-component schematic in KiCad",
+      "Assign the right through-hole and surface-mount footprints",
+      "Produce a DRC-clean double-layer PCB layout: power distribution, signal routing, ground planes and ESP32 WROOM antenna clearance",
+      "Generate Gerber and G-code files and run a CNC milling machine to make your own board",
+      "Solder through-hole and SMD parts",
+      "Bring up and debug a freshly milled board with a bench power supply, an oscilloscope and a multimeter",
+      "Choose connectors and sockets to extend your board with sensors, displays and actuators",
+      "Apply it all in a final project with a function you choose"
+    ],
+    "skills": [
+      "PCB design",
+      "KiCad",
+      "Schematic capture",
+      "PCB layout",
+      "Gerber & G-code",
+      "CNC milling",
+      "Through-hole & SMD soldering",
+      "ESP32",
+      "Debugging"
+    ],
+    "syllabusTitle": "4 modules, from your first board to your own ESP32 board",
+    "syllabusLead": "12 practical sessions: 11 in the lab and one online support session for your final project, with home practice between sessions and Fab Lab time to mill your boards.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "Getting started with PCB design and manufacturing",
+        "meta": "Sessions 1–2 · your first through-hole board",
+        "summary": "Design a single-layer through-hole input/output board in KiCad, mill it on the CNC machine, then solder, test and debug it.",
+        "topics": [
+          "Session 1 · Introduction to PCB design and KiCad: a tour of the CNC milling machine, then the KiCad workspace, through-hole parts, single-layer layout, track routing, DRC and Gerber export, as you design a push-button, LED and power-socket board",
+          "Session 2 · Fabrication and soldering: prepare the files for CNC milling with Gerbv, GIMP and fab modules, then mill and solder your board"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Design and build your first breakout board",
+        "meta": "Sessions 3–5 · an ESP32 dev-board breakout",
+        "summary": "Custom libraries and footprints, power management and BOM selection, to build your first breakout board for an ESP32 dev board that does a specific job.",
+        "topics": [
+          "Session 3 · Start your breakout board: finish the schematic and prepare its libraries and footprints, with BOM selection, ESP32 dev-board footprints, decoupling capacitors, power regulation, connectors and a single-layer routing strategy",
+          "Home practice: finish your board layout",
+          "Session 4 · Review the layout, export the fabrication files and mill a sample board together; then mill yours at the Fab Lab, with help from a specialist",
+          "Session 5 · Assemble, solder and test your breakout board, and fix any hardware or software problem"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "SMD and ESP32-based boards",
+        "meta": "Sessions 6–8 · your own ESP32 board",
+        "summary": "Datasheets, surface-mount parts, power regulation and antenna clearance, to design, mill and bring up your own ESP32 WROOM board.",
+        "topics": [
+          "Session 6 · SMD ESP32 board design: SMD package sizes, BOM selection, the ESP32 WROOM footprint, decoupling capacitors, power regulation, antenna clearance, connectors and routing",
+          "Home practice: finish your board layout",
+          "Session 7 · Prepare the files and mill your SMD board at the Fab Lab",
+          "Session 8 · Assemble, solder and test your board, and debug it with a bench power supply, an oscilloscope and a multimeter"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Double-layer boards and multi-board communication",
+        "meta": "Sessions 9–12 · your final project",
+        "summary": "Design a double-layer sensor/actuator board that talks to your microcontroller board over wires, then bring it all together in a final project of your own.",
+        "topics": [
+          "Session 9 · Final project kick-off: your idea and its function, the second board, connectors, BOM and GPIO pins",
+          "Home practice: finish your board layout",
+          "Session 10 · Online support for your final project’s design and files",
+          "Session 11 · Mill, program and test your final project",
+          "Session 12 · Showcase: 15 minutes each to present your project"
+        ]
+      }
+    ],
+    "projectsTitle": "What you’ll build",
+    "projects": [
+      {
+        "title": "Project 1 · A through-hole input/output board",
+        "body": "A simple single-layer board: your first full cycle of PCB design and manufacturing."
+      },
+      {
+        "title": "Project 2 · Your own ESP32 board",
+        "body": "A single-layer board with surface-mount parts: your first custom microcontroller board."
+      },
+      {
+        "title": "Project 3 · A double-layer sensor/actuator board",
+        "body": "A board that talks to your microcontroller board over wires."
+      },
+      {
+        "title": "Final project · Your idea, your function",
+        "body": "Apply everything you learned to a project with a function you choose, then present it at the showcase."
+      }
+    ],
+    "whoFor": [
+      "Mechanical, electrical and mechatronics engineers who want to design and make their own boards",
+      "Electronics hobbyists ready to move from the breadboard to real PCBs",
+      "ESP32 for Beginners graduates ready for their next step"
+    ],
+    "requirements": [
+      "Basic knowledge of ESP32 boards and physical computing",
+      "Basic electronic circuit design on a breadboard",
+      "Arduino C programming",
+      "Connecting inputs and outputs in complete, working projects",
+      "Able to attend the sessions at Fab Lab Egypt in Maadi"
+    ],
+    "fees": {
+      "title": "Fees & what’s included",
+      "body": "Fees are announced when the first round opens. Register your interest and we’ll send them to you as soon as they’re set.",
+      "items": [
+        "12 practical sessions: 11 in the lab and one online support session for your final project",
+        "Fab Lab time to mill your boards, with help from a Fab Lab specialist",
+        "Home practice between sessions to finish your board designs",
+        "A 15-minute slot to present your final project at the showcase"
+      ]
+    },
+    "applyTitle": "Register your interest",
+    "applyLead": "The first round is being scheduled. Register your interest in two minutes: our team calls you to walk you through the course outline, then sends you the dates and fees as soon as they’re set.",
+    "applySteps": [
+      {
+        "title": "Register your interest",
+        "body": "Your name, WhatsApp number and field of study or work. PCB Design & Manufacturing is already picked in the form."
+      },
+      {
+        "title": "Talk to our team",
+        "body": "We call you to walk you through the course outline and check that it fits your experience."
+      },
+      {
+        "title": "Hear when it opens",
+        "body": "We send you the first round’s dates and fees as soon as they’re set."
+      }
+    ],
+    "faq": [
+      {
+        "q": "When does it start?",
+        "a": "The first round is being scheduled. Register your interest on this page: our team calls you with the course outline, then sends you the dates and fees as soon as they’re set."
+      },
+      {
+        "q": "What should I know before I join?",
+        "a": "The basics of physical computing with ESP32 dev boards, circuit design on a breadboard, Arduino C programming, and connecting inputs and outputs into a working project. New to these? Start with <a href=\"../esp32-for-beginners/\">ESP32 for Beginners</a>."
+      },
+      {
+        "q": "Which software and tools will I use?",
+        "a": "KiCad to design your schematics and boards; Gerbv, GIMP and fab modules to prepare the milling files; a CNC milling machine to make the boards; and through-hole and SMD soldering, a bench power supply, an oscilloscope and a multimeter to bring them to life and debug them."
+      },
+      {
+        "q": "How do the sessions work?",
+        "a": "11 of the 12 sessions are in person at Fab Lab Egypt in Maadi, Cairo, where you also mill your boards with help from a Fab Lab specialist. Between sessions you finish your board designs at home, and session 10 is an online support session for your final project."
+      },
+      {
+        "q": "What will I make?",
+        "a": "Three boards and a final project: a through-hole input/output board, your own ESP32-based SMD board, and a double-layer sensor/actuator board that talks to it over wires. Then you apply it all in a final project with a function you choose, and present it in a 15-minute slot at the showcase."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "Fees are announced when the first round opens. Register your interest and we’ll send them to you as soon as they’re set."
+      }
+    ]
+  },
+  "ar": {
+    "title": "تصميم وتصنيع لوحات الدوائر الإلكترونية (PCB)",
+    "h1Desc": "كورس عملي في تصميم وتصنيع الـPCB بـKiCad والـCNC وESP32 في القاهرة",
+    "short": "صمّم لوحات الدوائر الإلكترونية على KiCad، وصنّعها على ماكينة CNC ولحّمها بنفسك، لحد ما تعمل لوحة ESP32 مخصصة ليك.",
+    "seoTitle": "كورس تصميم وتصنيع الـPCB في القاهرة | صنعة أكاديمي",
+    "seoDescription": "كورس عملي في القاهرة: صمّم لوحات PCB على KiCad، وصنّعها على ماكينة CNC، ولحّم مكونات SMD، واعمل لوحة ESP32 مخصصة ليك. سجّل اهتمامك.",
+    "tagline": "حوّل أفكارك لمنتجات إلكترونية حقيقية.",
+    "summary": "كورس عملي حضوري للمهندسين والمهتمين بالإلكترونيات اللي بيشتغلوا على ESP32. في ١٢ سيشن عملي هتصمم وتصنّع وتلحم وتختبر أكتر من PCB بنفسك، من ضمنهم لوحة مخصصة مبنية على ESP32، وهتختم بمشروع نهائي متكامل بإيدك.",
+    "imageAlt": "اتنين متعلمين بيوصّلوا بوردة ميكروكنترولر على بريدبورد، وعلى الترابيزة قطع خشب مقطوعة بالليزر.",
+    "statusLabel": "قريبًا",
+    "nextStart": "بنحدد مواعيد أول دفعة — سجّل اهتمامك",
+    "duration": "١٢ سيشن عملي",
+    "level": "متوسط — محتاج أساسيات ESP32",
+    "location": "فاب لاب إيچيبت، المعادي، القاهرة",
+    "priceNote": "الرسوم بتتعلن أول ما أول دفعة تفتح.",
+    "overviewTitle": "من الـSchematic للوحة صنعتها بإيدك",
+    "overview": "<p>مع كورس تصميم وتصنيع الـPCB من صنعة أكاديمي، هتتعلم كل خطوات تصميم وتصنيع لوحات الدوائر الإلكترونية بنفسك، بدايةً من تصميم الدوائر واختيار المكونات، لحد التصنيع على ماكينة CNC واللحام والاختبار. هتبدأ بلوحة Through-Hole بسيطة، وبعدها تعمل لوحة مخصصة مبنية على ESP32 بمكونات SMD، وتختم بمشروع نهائي فيه أكتر من لوحة.</p><p>مش هتتعلم بس إزاي تصمم PCB على الكمبيوتر، لكن هتصنّع تصميماتك بنفسك وتحولها للوحات إلكترونية حقيقية. كل مرحلة فيها لوحة جديدة تصممها وتبنيها وتختبرها، والأخطاء جزء من المنهج: خطأ في الـDRC أو قفلة في الدائرة أو مسار اتحفر رفيع زيادة، هي اللي بتبنيلك عادات الـDebugging الحقيقية، بأدوات احترافية زي KiCad والـBench Power Supply والـOscilloscope والـMultimeter.</p>",
+    "learn": [
+      "ترسم Schematic كامل فيه مكونات كتير على KiCad",
+      "تختار الـFootprints المناسبة لمكونات الـThrough-Hole والـSMD",
+      "تعمل Layout لـPCB بطبقتين من غير أخطاء DRC: توزيع الطاقة وتوصيل الإشارات والـGround Planes والمساحة الخاصة بهوائي الـESP32 WROOM",
+      "تطلّع ملفات Gerber وG-code وتشغّل ماكينة CNC Milling تصنّع بيها لوحتك",
+      "تلحم مكونات TH وSMD",
+      "تستخدم الـBench Power Supply والـOscilloscope والـMultimeter علشان تشغّل لوحة لسه متصنّعة وتكتشف مشاكلها وتحلها",
+      "تختار الـConnectors والـSockets المناسبة علشان توسّع لوحتك بحساسات وشاشات ومشغّلات",
+      "تطبّق كل ده في مشروع نهائي بوظيفة إنت اللي تختارها"
+    ],
+    "skills": [
+      "تصميم الـPCB",
+      "KiCad",
+      "رسم الـSchematic",
+      "الـPCB Layout",
+      "ملفات Gerber وG-code",
+      "التصنيع بالـCNC",
+      "لحام TH وSMD",
+      "ESP32",
+      "الـDebugging"
+    ],
+    "syllabusTitle": "٤ مراحل، من أول لوحة للوحة ESP32 بتاعتك",
+    "syllabusLead": "١٢ سيشن عملي: ١١ في المعمل وسيشن أونلاين للدعم في مشروعك النهائي، مع تدريبات في البيت بين السيشنز ووقت في الـFab Lab تصنّع فيه لوحاتك.",
+    "modules": [
+      {
+        "n": 1,
+        "title": "مقدمة في تصميم وتصنيع الـPCB",
+        "meta": "سيشن ١–٢ · أول لوحة Through-Hole ليك",
+        "summary": "تصمم لوحة مداخل ومخارج بطبقة واحدة بمكونات Through-Hole على KiCad، وتصنّعها على ماكينة الـCNC، وبعدها تلحمها وتختبرها وتحل مشاكلها.",
+        "topics": [
+          "سيشن ١ · مقدمة في تصميم الـPCB وKiCad: جولة على ماكينة الـCNC Milling، وبعدها مساحة شغل KiCad ومكونات الـThrough-Hole والـLayout بطبقة واحدة وتوصيل المسارات والـDRC وتصدير ملفات Gerber، وإنت بتصمم لوحة فيها Push-button وLED ومدخل باور",
+          "سيشن ٢ · التصنيع واللحام: تجهّز الملفات للتصنيع بالـCNC بـGerbv وGIMP وfab modules، وبعدها تصنّع لوحتك وتلحمها"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "صمّم أول Breakout Board ليك",
+        "meta": "سيشن ٣–٥ · Breakout Board لبوردة تطوير ESP32",
+        "summary": "مكتبات وFootprints مخصصة وإدارة الطاقة واختيار المكونات، علشان تعمل أول Breakout Board ليك مبنية على بوردة تطوير ESP32 وبتعمل وظيفة محددة.",
+        "topics": [
+          "سيشن ٣ · ابدأ الـBreakout Board بتاعتك: تخلّص الـSchematic وتجهّز المكتبات والـFootprints، وتتعلم اختيار المكونات وFootprints بوردة ESP32 ومكثفات الـDecoupling وتنظيم الطاقة والـConnectors وطريقة توصيل المسارات على طبقة واحدة",
+          "تدريب في البيت: تخلّص الـLayout بتاع لوحتك",
+          "سيشن ٤ · نراجع الـLayout ونطلّع ملفات التصنيع ونصنّع لوحة تجريبية مع بعض، وبعدها تصنّع لوحتك في الـFab Lab بمساعدة متخصص",
+          "سيشن ٥ · تجمّع لوحتك وتلحمها وتختبرها، وتحل أي مشكلة في الهاردوير أو السوفتوير"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "تصميم لوحات SMD وتطوير لوحات ESP32",
+        "meta": "سيشن ٦–٨ · لوحة ESP32 مخصصة ليك",
+        "summary": "الـDatasheets ومكونات الـSMD وتنظيم الطاقة والمساحة الخاصة بالهوائي، علشان تصمم وتصنّع وتشغّل لوحة ESP32 WROOM بتاعتك.",
+        "topics": [
+          "سيشن ٦ · تصميم لوحة ESP32 بمكونات SMD: مقاسات الـSMD واختيار المكونات وFootprint الـESP32 WROOM ومكثفات الـDecoupling وتنظيم الطاقة والمساحة الخاصة بالهوائي والـConnectors وتوصيل المسارات",
+          "تدريب في البيت: تخلّص الـLayout بتاع لوحتك",
+          "سيشن ٧ · تجهّز الملفات وتصنّع لوحة الـSMD بتاعتك في الـFab Lab",
+          "سيشن ٨ · تجمّع لوحتك وتلحمها وتختبرها، وتكتشف مشاكلها وتحلها بالـBench Power Supply والـOscilloscope والـMultimeter"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "تصميم Double-Layer PCB والتواصل بين أكتر من لوحة",
+        "meta": "سيشن ٩–١٢ · مشروعك النهائي",
+        "summary": "تصمم لوحة بطبقتين بتتعامل مع Sensors وActuators وبتتواصل مع لوحة الميكروكنترولر بتاعتك بالأسلاك، وتجمع كل ده في مشروع نهائي متكامل.",
+        "topics": [
+          "سيشن ٩ · بداية المشروع النهائي: فكرتك ووظيفتها، واللوحة التانية، والـConnectors، والمكونات، والـGPIO pins",
+          "تدريب في البيت: تخلّص الـLayout بتاع لوحتك",
+          "سيشن ١٠ · سيشن أونلاين للدعم والتوجيه في تصميم مشروعك النهائي وملفاته",
+          "سيشن ١١ · تصنّع مشروعك النهائي وتبرمجه وتختبره",
+          "سيشن ١٢ · عرض المشاريع: ١٥ دقيقة لكل متدرب يعرض فيها مشروعه"
+        ]
+      }
+    ],
+    "projectsTitle": "هتبني إيه",
+    "projects": [
+      {
+        "title": "مشروع ١ · لوحة مداخل ومخارج Through-Hole",
+        "body": "لوحة بسيطة بطبقة واحدة: أول دورة كاملة ليك في تصميم وتصنيع الـPCB."
+      },
+      {
+        "title": "مشروع ٢ · لوحة ESP32 بتاعتك",
+        "body": "لوحة بطبقة واحدة بمكونات SMD: أول لوحة ميكروكنترولر مخصصة ليك."
+      },
+      {
+        "title": "مشروع ٣ · لوحة حساسات ومشغّلات بطبقتين",
+        "body": "لوحة بتتواصل مع لوحة الميكروكنترولر بتاعتك بالأسلاك."
+      },
+      {
+        "title": "المشروع النهائي · فكرتك ووظيفتك",
+        "body": "تطبّق كل اللي اتعلمته في مشروع بوظيفة إنت اللي تختارها، وتعرضه في يوم العرض."
+      }
+    ],
+    "whoFor": [
+      "مهندسين ميكانيكا وكهرباء وميكاترونكس عايزين يصمموا ويصنّعوا لوحاتهم بنفسهم",
+      "المهتمين بالإلكترونيات والـTech Hobbyists اللي جاهزين ينقلوا من البريدبورد لـPCB حقيقية",
+      "خريجين كورس أساسيات ESP32 اللي جاهزين للخطوة الجاية"
+    ],
+    "requirements": [
+      "معرفة أساسية بلوحات ESP32 ومبادئ الـPhysical Computing",
+      "تصميم الدوائر الإلكترونية على البريدبورد",
+      "البرمجة بلغة Arduino C",
+      "توصيل ودمج المداخل والمخارج (Inputs & Outputs) في مشاريع عملية متكاملة",
+      "تقدر تحضر السيشنز في فاب لاب إيچيبت بالمعادي"
+    ],
+    "fees": {
+      "title": "الرسوم وبتاخد إيه",
+      "body": "الرسوم بتتعلن أول ما أول دفعة تفتح. سجّل اهتمامك وهنبعتهالك أول ما تتحدد.",
+      "items": [
+        "١٢ سيشن عملي: ١١ في المعمل وسيشن أونلاين للدعم في مشروعك النهائي",
+        "وقت في الـFab Lab تصنّع فيه لوحاتك بمساعدة متخصص",
+        "تدريبات عملية في البيت بين السيشنز تكمّل فيها تصميماتك",
+        "١٥ دقيقة تعرض فيها مشروعك النهائي في يوم العرض"
+      ]
+    },
+    "applyTitle": "سجّل اهتمامك",
+    "applyLead": "بنحدد مواعيد أول دفعة. سجّل اهتمامك في دقيقتين: فريقنا هيكلمك يشرحلك محتوى الكورس، وبعدها يبعتلك المواعيد والرسوم أول ما تتحدد.",
+    "applySteps": [
+      {
+        "title": "سجّل اهتمامك",
+        "body": "اسمك ورقم الواتساب ومجال دراستك أو شغلك. كورس تصميم وتصنيع الـPCB متحدد في الاستمارة على طول."
+      },
+      {
+        "title": "اتكلم مع فريقنا",
+        "body": "هنكلمك نشرحلك محتوى الكورس ونتأكد إنه مناسب لخبرتك."
+      },
+      {
+        "title": "اعرف أول ما يفتح",
+        "body": "هنبعتلك مواعيد أول دفعة ورسومها أول ما تتحدد."
+      }
+    ],
+    "faq": [
+      {
+        "q": "الكورس هيبدأ امتى؟",
+        "a": "بنحدد مواعيد أول دفعة دلوقتي. سجّل اهتمامك في الصفحة دي، وفريقنا هيكلمك يشرحلك محتوى الكورس، وبعدها يبعتلك المواعيد والرسوم أول ما تتحدد."
+      },
+      {
+        "q": "محتاج أعرف إيه قبل ما أشترك؟",
+        "a": "يُفضّل يكون عندك معرفة أساسية بلوحات ESP32 ومبادئ الـPhysical Computing، وتصميم الدوائر على البريدبورد، والبرمجة بلغة Arduino C، وتوصيل المداخل والمخارج في مشاريع عملية. لسه جديد على الحاجات دي؟ ابدأ بكورس <a href=\"../esp32-for-beginners/\">أساسيات ESP32</a>."
+      },
+      {
+        "q": "هستخدم برامج وأدوات إيه؟",
+        "a": "KiCad لتصميم الـSchematic واللوحات، وGerbv وGIMP وfab modules لتجهيز ملفات التصنيع، وماكينة CNC Milling لتصنيع اللوحات، ولحام مكونات TH وSMD، والـBench Power Supply والـOscilloscope والـMultimeter لتشغيل اللوحات واكتشاف مشاكلها."
+      },
+      {
+        "q": "السيشنز بتمشي إزاي؟",
+        "a": "١١ سيشن من الـ١٢ حضوري في فاب لاب إيچيبت بالمعادي، القاهرة، وهناك كمان بتصنّع لوحاتك بمساعدة متخصص في الـFab Lab. بين السيشنز بتكمّل تصميماتك في البيت، والسيشن العاشرة أونلاين للدعم والتوجيه في مشروعك النهائي."
+      },
+      {
+        "q": "هعمل إيه في الكورس؟",
+        "a": "تلات لوحات ومشروع نهائي: لوحة مداخل ومخارج Through-Hole، ولوحة مخصصة مبنية على ESP32 بمكونات SMD، ولوحة حساسات ومشغّلات بطبقتين بتتواصل معاها بالأسلاك. وبعدها تطبّق كل ده في مشروع نهائي بوظيفة إنت اللي تختارها، وتعرضه في ١٥ دقيقة في يوم العرض."
+      },
+      {
+        "q": "الكورس بكام؟",
+        "a": "الرسوم بتتعلن أول ما أول دفعة تفتح. سجّل اهتمامك وهنبعتهالك أول ما تتحدد."
+      }
+    ]
+  }
+}

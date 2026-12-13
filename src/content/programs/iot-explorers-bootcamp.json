@@ -166,7 +166,7 @@
       },
       {
         "q": "When and where does it happen?",
-        "a": "Online, for 7,000 EGP with the kit included. Its format, schedule and what’s in the kit are announced when it opens; tap “Get notified” on this page and we’ll tell you first.",
+        "a": "Online, from home, for 7,000 EGP with the kit included. A new round starts every month: tap “Apply now” on this page and our team calls you with its schedule and what’s in the kit.",
         "mode": "online"
       },
       {
@@ -195,7 +195,7 @@
       },
       {
         "q": "I don’t live in Cairo — can I join?",
-        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. An online version is on the way: switch to Online at the top of this page and leave your details to hear first when it opens.",
+        "a": "In-person rounds are held at Fab Lab Egypt in Maadi, Cairo. You can also take it online, from home: switch to Online at the top of this page and apply there.",
         "mode": "inperson"
       },
       {
@@ -205,7 +205,7 @@
       },
       {
         "q": "How do I register and pay?",
-        "a": "The online version isn’t open yet. It costs 7,000 EGP, with the kit included. Tap “Get notified” on this page and leave your details: we’ll tell you first when it opens, with its dates and how to pay.",
+        "a": "Tap “Apply now” on this page and fill in the short form. Our team calls you within one working day with the next round’s dates and the ways to pay. It costs 7,000 EGP, with the kit included.",
         "mode": "online"
       }
     ],
@@ -385,7 +385,7 @@
       },
       {
         "q": "المعسكر امتى وفين؟",
-        "a": "أونلاين، بـ٧٬٠٠٠ جنيه شامل الكيت. نظامه ومواعيده واللي في الكيت بيتعلنوا أول ما يفتح؛ دوس على «بلّغني أول ما يفتح» في الصفحة دي وهنبلّغك أول واحد.",
+        "a": "أونلاين من البيت، بـ٧٬٠٠٠ جنيه شامل الكيت. فيه دفعة جديدة كل شهر: دوس على «قدّم الآن» في الصفحة دي وفريقنا هيكلمك بمواعيدها واللي في الكيت.",
         "mode": "online"
       },
       {
@@ -414,7 +414,7 @@
       },
       {
         "q": "أنا مش ساكن في القاهرة، ينفع أشترك؟",
-        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وفيه نسخة أونلاين جاية في السكة: اختار «أونلاين» في أول الصفحة وسيب بياناتك علشان تعرف أول ما تفتح.",
+        "a": "الدفعات الحضورية بتتعمل في فاب لاب إيچيبت بالمعادي، القاهرة. وتقدر كمان تحضره أونلاين من البيت: اختار «أونلاين» في أول الصفحة وقدّم من هناك.",
         "mode": "inperson"
       },
       {
@@ -424,7 +424,7 @@
       },
       {
         "q": "أسجّل وأدفع إزاي؟",
-        "a": "النسخة الأونلاين لسه مفتحتش. رسومها ٧٬٠٠٠ جنيه شامل الكيت. دوس على «بلّغني أول ما يفتح» في الصفحة دي وسيب بياناتك، وهنبلّغك أول ما تفتح بمواعيدها وطرق الدفع.",
+        "a": "دوس على «قدّم الآن» في الصفحة دي واملأ الاستمارة القصيرة، وفريقنا هيكلمك خلال يوم عمل واحد بمواعيد الدفعة الجاية وطرق الدفع. رسومها ٧٬٠٠٠ جنيه شامل الكيت.",
         "mode": "online"
       }
     ],
@@ -459,26 +459,27 @@
   },
   "imageFocus": "45% 50%",
   "online": {
-    "status": "soon",
+    "status": "open",
+    "product": "Iot Explorers Bootcamp - معسكر انترنت الأشياء",
     "en": {
-      "statusLabel": "Online · coming soon",
+      "statusLabel": "Online · applications open",
       "formatLabel": "Online",
       "location": "Online",
-      "nextStart": "Opening soon",
+      "nextStart": "A new round every month",
       "price": "7,000 EGP",
       "priceTag": "kit included",
       "priceNote": "Kit included: the price covers the ESP32 kit with sensors.",
-      "lead": "An online version of IoT Explorers is on the way. Leave your details and we’ll tell you first when it opens, with its schedule.",
+      "lead": "IoT Explorers now runs online too, from home, with a new round every month. Apply and our team calls you within one working day with the next round’s schedule.",
       "requirements": [
         "Adults 20+",
         "No prior programming, electronics or IoT experience",
         "A laptop and a stable internet connection",
-        "An ESP32 kit with sensors, included in the price: what’s in it and how you get it is shared when it opens"
+        "An ESP32 kit with sensors, included in the price: what’s in it and how you get it is shared when you apply"
       ],
       "syllabusTitle": "The in-person syllabus, for reference",
-      "syllabusLead": "These are the in-person bootcamp’s sessions. The online version’s sessions are shared when it opens.",
+      "syllabusLead": "These are the in-person bootcamp’s sessions. The online version’s sessions are shared when you apply.",
       "h1Desc": "Hands-on Internet of Things course with ESP32, online",
-      "overview": "<p>IoT Explorers is an introduction to the Internet of Things with the ESP32: sensors, a microcontroller, Wi-Fi and the cloud. You learn it hands-on, by wiring sensors, writing the code and sending their data to a live dashboard.</p><p>The online version is on the way: its sessions, projects and what’s in the kit are shared when it opens. The in-person bootcamp runs in small rounds at Fab Lab Egypt in Cairo.</p>",
+      "overview": "<p>IoT Explorers is an introduction to the Internet of Things with the ESP32: sensors, a microcontroller, Wi-Fi and the cloud. You learn it hands-on, by wiring sensors, writing the code and sending their data to a live dashboard.</p><p>The online version runs from home, with a new round every month: its sessions, projects and what’s in the kit are shared when you apply. The in-person bootcamp runs in small rounds at Fab Lab Egypt in Cairo.</p>",
       "learn": [
         "How IoT systems fit together: sensors, a microcontroller, Wi-Fi and the cloud",
         "Wire sensors to an ESP32 and send their data to a cloud dashboard"
@@ -493,27 +494,27 @@
         "Live dashboards",
         "Problem solving"
       ],
-      "projectsNote": "These are the in-person projects. The online version’s projects are shared when it opens."
+      "projectsNote": "These are the in-person projects. The online version’s projects are shared when you apply."
     },
     "ar": {
-      "statusLabel": "أونلاين · قريبًا",
+      "statusLabel": "أونلاين · التقديم مفتوح",
       "formatLabel": "أونلاين",
       "location": "أونلاين",
-      "nextStart": "بيفتح قريبًا",
+      "nextStart": "دفعة جديدة كل شهر",
       "price": "٧٬٠٠٠ جنيه",
       "priceTag": "شامل الكيت",
       "priceNote": "شامل الكيت: السعر بيغطي كيت ESP32 بالحساسات.",
-      "lead": "نسخة أونلاين من IoT Explorers جاية في السكة. سيب بياناتك وهنبلّغك أول ما تفتح، بمواعيدها.",
+      "lead": "IoT Explorers بقى أونلاين كمان، من البيت، وفيه دفعة جديدة كل شهر. قدّم وفريقنا هيكلمك خلال يوم عمل واحد بمواعيد الدفعة الجاية.",
       "requirements": [
         "سن ٢٠ سنة فأكتر",
         "مش محتاج خبرة سابقة في البرمجة أو الإلكترونيات أو إنترنت الأشياء",
         "لابتوب وإنترنت مستقر",
-        "كيت ESP32 بالحساسات، وسعره داخل في الرسوم: بنقولك فيه إيه وإزاي تاخده أول ما تفتح"
+        "كيت ESP32 بالحساسات، وسعره داخل في الرسوم: بنقولك فيه إيه وإزاي تاخده لما تقدّم"
       ],
       "syllabusTitle": "منهج النسخة الحضورية، للاطلاع",
-      "syllabusLead": "دي سيشنز المعسكر الحضوري. سيشنز النسخة الأونلاين بتتعلن أول ما تفتح.",
+      "syllabusLead": "دي سيشنز المعسكر الحضوري. وسيشنز النسخة الأونلاين بنبعتهالك لما تقدّم.",
       "h1Desc": "كورس عملي في إنترنت الأشياء بـESP32، أونلاين",
-      "overview": "<p>IoT Explorers مقدمة لإنترنت الأشياء باستخدام ESP32: حساسات وميكروكنترولر وواي فاي وسحابة. بتتعلمه بإيدك: بتوصّل الحساسات وتكتب الكود وتبعت بياناتها للوحة متابعة لايف.</p><p>النسخة الأونلاين جاية في السكة: سيشنزها ومشاريعها واللي في الكيت بيتعلنوا أول ما تفتح. والمعسكر الحضوري بيتعمل في دفعات صغيرة في فاب لاب إيچيبت بالقاهرة.</p>",
+      "overview": "<p>IoT Explorers مقدمة لإنترنت الأشياء باستخدام ESP32: حساسات وميكروكنترولر وواي فاي وسحابة. بتتعلمه بإيدك: بتوصّل الحساسات وتكتب الكود وتبعت بياناتها للوحة متابعة لايف.</p><p>النسخة الأونلاين من البيت، وفيه دفعة جديدة كل شهر: سيشنزها ومشاريعها واللي في الكيت بنبعتهملك لما تقدّم. والمعسكر الحضوري بيتعمل في دفعات صغيرة في فاب لاب إيچيبت بالقاهرة.</p>",
       "learn": [
         "أنظمة إنترنت الأشياء بتتركّب إزاي: حساسات وميكروكنترولر وواي فاي وسحابة",
         "توصّل حساسات بـESP32 وتبعت بياناتها للوحة متابعة على السحابة"
@@ -528,7 +529,7 @@
         "لوحات المتابعة اللايف",
         "حل المشكلات"
       ],
-      "projectsNote": "دي مشاريع النسخة الحضورية. مشاريع النسخة الأونلاين بتتعلن أول ما تفتح."
+      "projectsNote": "دي مشاريع النسخة الحضورية. ومشاريع النسخة الأونلاين بنبعتهالك لما تقدّم."
     }
   }
 }
