@@ -156,8 +156,9 @@ const heroFocus = byLang(p.heroFocus) || p.imageFocus;
 // In person / Online (owner, 2026-12): a program with an `online` block gets a toggle in the hero. The online view
 // swaps the status, facts, call to action, requirements, fees and apply block (html[data-delivery="online"]).
 // online.status 'soon': every online call to action opens the waitlist (site.tally.virtual), and the copy says it opens soon.
-// online.status 'open' (owner, 13 Dec 2026): they open the online registration form (site.tally.online) as a popup, with
-// online.product (the exact option text in that form) pre-selecting the program; the labels match the in-person "Apply now".
+// online.status 'open' (owner, 13 Dec 2026): the online registration form (site.tally.online) is embedded in the apply
+// section like the in-person form (owner: "embed it as the in-person setup"), with online.product (the exact option text
+// in that form) pre-selecting the program; every online call to action jumps to it and says "Apply now" like in person.
 const onlStatus = p.online ? (p.online.status || 'soon') : null;
 if (onlStatus && onlStatus !== 'soon' && onlStatus !== 'open') throw new Error(`${p.slug}: online.status "${onlStatus}" isn't supported (only "soon" or "open")`);
 if (onlStatus === 'open' && !(site.tally?.online && p.online.product)) throw new Error(`${p.slug}: online.status "open" needs site.tally.online and online.product (the exact option text in that form)`);
@@ -166,11 +167,10 @@ const onlSyl = !!onl?.syllabusTitle; // the online view has its own syllabus hea
 const onlOpen = onlStatus === 'open';
 const onlSoon = !!onl && !onlOpen;
 const waitForm = site.tally?.virtual?.[lang] || site.tally?.virtual?.en;
-const onlForm = onlOpen ? site.tally.online : waitForm;
-const onlHref = !onlForm ? interestHref
-  : onlOpen ? `https://tally.so/r/${onlForm}?product=${encodeURIComponent(p.online.product)}&originPage=${encodeURIComponent(lp(lang, path))}`
-  : `https://tally.so/r/${onlForm}?lang=${lang}&source=online_${p.slug}`;
-const onlAttrs = onlForm ? { target: '_blank', rel: 'noopener', 'data-tally-popup': onlForm, 'data-source': `online_${p.slug}`, ...(onlOpen ? { 'data-product': p.online.product } : {}) } : {};
+const onlPopup = !onlOpen && !!waitForm; // the waitlist opens as a popup; the open round's form is on the page
+const onlHref = onlOpen ? '#apply-form-online'
+  : waitForm ? `https://tally.so/r/${waitForm}?lang=${lang}&source=online_${p.slug}` : interestHref;
+const onlAttrs = onlPopup ? { target: '_blank', rel: 'noopener', 'data-tally-popup': waitForm, 'data-source': `online_${p.slug}` } : {};
 const onlLabel = onlOpen ? L.apply_now : L.online_notify;
 const onlTrack = onlOpen ? 'online_apply_click' : 'online_waitlist';
 const onlTbd = onlOpen ? L.online_tbd_open : L.online_fee_fallback; // a date or fee the page doesn't give yet
@@ -233,7 +233,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
           {onl?.lead && <p class="summary" {...ON}>{onl.lead}</p>}
           <div class="ph-cta">
             <a class="btn btn-primary btn-lg" href={applyHref} data-track={applyTrack} {...IN}>{applyLabel} <Icon name="arrow" class="arrow" /></a>
-            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
+            {onl && <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlPopup && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>}
             {wa && <a class="btn btn-outline btn-lg" href={wa} target="_blank" rel="noopener"><Icon name="whatsapp" style="width:20px;height:20px" />{L.talk_whatsapp}<span class="sr-only"> ({L.new_tab})</span></a>}
             {!wa && has(c.modules) && <a class="btn btn-outline btn-lg ph-cta-alt" href="#syllabus">{L.syllabus}</a>}
           </div>
@@ -536,7 +536,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
               <div class="price">{onl.price || onlTbd}</div>
               {onl.priceNote && <p class="muted">{onl.priceNote}</p>}
               <p class="muted">{onlOpen ? L.online_fees_body_open : onl.price ? L.online_fees_body_priced : L.online_fees_body}</p>
-              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>}</a>
+              <a class="btn btn-primary mt-2" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlPopup && <span class="sr-only"> ({L.opens_form})</span>}</a>
             </div>
           </div>
         )}
@@ -596,11 +596,15 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
             <h2 class="h-xl">{onlOpen ? L.online_apply_title_open : L.online_apply_title}</h2>
             <p class="lead mb-0">{onlOpen ? L.online_apply_lead_open : onl.price ? L.online_apply_lead_priced : L.online_apply_lead}</p>
           </div>
-          <div class="interest-card ol-apply" {...ON}>
-            <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
-            {onl.lead && <p class="muted">{onl.lead}</p>}
-            <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>
-          </div>
+          {onlOpen ? (
+            <TallyEmbed id="apply-form-online" mode="online" class="ol-apply" formId={site.tally.online} lang={lang} product={p.online.product} title={`${L.apply} — ${c.title} · ${L.delivery_online}`} />
+          ) : (
+            <div class="interest-card ol-apply" {...ON}>
+              <p class="h-sm mb-0">{onl.statusLabel || L.delivery_online}</p>
+              {onl.lead && <p class="muted">{onl.lead}</p>}
+              <a class="btn btn-primary btn-lg" href={onlHref} {...onlAttrs} data-track={onlTrack}>{onlLabel}{onlPopup && <span class="sr-only"> ({L.opens_form})</span>} <Icon name="arrow" class="arrow" /></a>
+            </div>
+          )}
         </>
       )}
       <div class="apply-steps" {...IN}>
@@ -638,6 +642,6 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
     <span class="m-facts" {...IN}>{barFacts.map((x, i) => <span class:list={['m-f', i === 0 && 'm-f1']}>{x}</span>)}</span>
     <a class="btn btn-primary" href={applyHref} data-track={applyTrack} {...IN}>{applying ? L.apply_now : L.register_interest}</a>
     {onl && <span class="m-facts" {...ON}><span class="m-f m-f1">{onl.statusLabel || L.delivery_online}</span>{(onl.price || onl.duration) && <span class="m-f">{onl.price || cut(onl.duration)}</span>}</span>}
-    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlForm && <span class="sr-only"> ({L.opens_form})</span>}</a>}
+    {onl && <a class="btn btn-primary" href={onlHref} {...onlAttrs} data-track={onlTrack} {...ON}>{onlLabel}{onlPopup && <span class="sr-only"> ({L.opens_form})</span>}</a>}
   </div>
 </Base>

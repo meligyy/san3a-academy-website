@@ -1005,9 +1005,9 @@
       }, { rootMargin: '1800px 0px' });
       tallyFrames.forEach(function (f) { pio.observe(f); });
     } else { showEmbeds(); }
-    // an "Apply" tap starts loading the form right away, before the scroll gets there
+    // an "Apply" tap starts loading the form right away, before the scroll gets there (in person or online)
     d.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href="#apply-form"]');
+      var a = e.target.closest && e.target.closest('a[href="#apply-form"], a[href="#apply-form-online"]');
       if (a) showEmbeds();
     });
   }

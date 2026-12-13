@@ -63,7 +63,7 @@ export const ui = {
     online_tbd_open: 'Confirmed when we call you',
     online_fees_body_open: 'Apply and our team calls you within one working day with the next round’s dates and the ways to pay.',
     online_apply_title_open: 'Apply for the online version',
-    online_apply_lead_open: 'Fill in the short form (it’s in Arabic) and our team calls you within one working day with the next round’s dates and the ways to pay.',
+    online_apply_lead_open: 'Fill in the short form and our team calls you within one working day with the next round’s dates and the ways to pay.',
     opens_form: 'opens a form',
     careers_tab: 'Careers',
     careers_title: 'Where these skills can take you',

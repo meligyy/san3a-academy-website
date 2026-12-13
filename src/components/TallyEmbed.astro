@@ -8,10 +8,11 @@ import { site } from '../data/site.js';
 // background; a transparent embed would put white text on the white page.
 // `formLang`: the language the form is written in. When it differs from the page, a short note says so
 // above the form (with an email for help) and the iframe carries the right `lang`.
-interface Props { formId: string; lang: 'en' | 'ar'; product?: string; title: string; height?: number; background?: string; formLang?: 'en' | 'ar'; id?: string }
-const { formId, lang, product, title, height = 640, background, formLang, id } = Astro.props;
+// `mode` ('online' | 'inperson'): on a program page with an online version, the form shows only in that view.
+interface Props { formId: string; lang: 'en' | 'ar'; product?: string; title: string; height?: number; background?: string; formLang?: 'en' | 'ar'; id?: string; mode?: 'online' | 'inperson'; class?: string }
+const { formId, lang, product, title, height = 640, background, formLang, id, mode, class: cls } = Astro.props;
 // Language of each single-language form in site.tally (update when a form gets an English/Arabic version).
-const FORM_LANG: Record<string, 'en' | 'ar'> = { jaQ1O4: 'ar', WObLzk: 'ar', VL2xLJ: 'ar', '7XqaE2': 'ar', obyQ8e: 'en' };
+const FORM_LANG: Record<string, 'en' | 'ar'> = { jaQ1O4: 'ar', xVdl4v: 'ar', WObLzk: 'ar', VL2xLJ: 'ar', '7XqaE2': 'ar', obyQ8e: 'en' };
 const fl = formLang || FORM_LANG[formId];
 const otherLang = !!fl && fl !== lang;
 const L = s(lang);
@@ -21,7 +22,7 @@ if (product) params.set('product', product);
 const src = `https://tally.so/embed/${formId}?${params.toString()}`;
 const direct = `https://tally.so/r/${formId}${product ? `?product=${encodeURIComponent(product)}` : ''}`;
 ---
-<div id={id} class:list={['tally-card', background && 'tally-card--solid']} style={background ? `--form-bg:${background}` : undefined}>
+<div id={id} class:list={['tally-card', background && 'tally-card--solid', cls]} data-mode={mode} style={background ? `--form-bg:${background}` : undefined}>
   {otherLang && (
     <p class="tally-lang"><b>{L.form_other_lang}</b> {L.form_help} <a href={`mailto:${site.email}`}><bdi>{site.email}</bdi></a>.</p>
   )}
