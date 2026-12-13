@@ -575,7 +575,7 @@ const projNo = (i) => { const v = projs[i].mode === 'online' ? 'inperson' : 'onl
   <section id="apply" class="section">
     <div class="container apply-wrap">
       <div class="apply-head" {...IN}>
-        <span class="eyebrow"><span class="diamond"></span>{applying ? L.apply : L.register_interest}</span>
+        <span class="eyebrow"><span class="diamond"></span>{applying ? L.apply : p.status === 'soon' ? (c.statusLabel || L.status_soon) : L.register_interest}</span>
         <h2 class="h-xl">{c.applyTitle || (applying ? L.apply_title : L.register_interest)}</h2>
         <p class="lead mb-0">{c.applyLead || (applying ? L.apply_lead : L.interest_lead)}</p>
       </div>

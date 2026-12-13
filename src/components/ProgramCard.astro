@@ -22,6 +22,9 @@ const statusKey = `status_${p.status || 'open'}`;
 const badgeClass = { open: 'badge--open', rolling: 'badge--open', soon: 'badge--soon', closed: 'badge--closed', waitlist: 'badge--waitlist' }[p.status || 'open'] || '';
 const search = searchable ? searchIndex(p, lang, L, s(lang === 'ar' ? 'en' : 'ar')) : undefined; // the catalog's filter index
 const f = cardFacts(p, lang, L);
+// a program whose online round is open (owner, 13 Dec 2026): the card's price and format are the in-person ones,
+// so it says so, and the online version gets a line of its own with its own price (review, 13 Dec 2026)
+const onlCard = p.online?.status === 'open' ? (p.online[lang] || p.online.en) : null;
 // grid cards: one column on phones, two on tablets, three (≈ 380px) on desktop
 const imgSizes = sizes || (wide ? '(max-width: 860px) calc(100vw - 32px), 560px' : '(max-width: 680px) calc(100vw - 32px), (max-width: 1024px) 50vw, 380px');
 const Tag = wide ? 'article' : 'a';
@@ -46,19 +49,20 @@ const attrs = wide ? {} : { href, 'aria-labelledby': [`${id}-t`, `${id}-s`, p.fu
     {(f.start || f.price) && (
       <div class="pcard-when">
         {f.start && <span><Icon name="calendar" />{f.start}</span>}
-        {f.price && <span><Icon name="money" />{f.price}</span>}
+        {f.price && <span><Icon name="money" />{f.price}{onlCard && ` · ${L.delivery_inperson}`}</span>}
         {f.price && <span class="pcard-inst">{L.instalments}</span>}
       </div>
     )}
     <div class="pcard-meta">
       {c.duration && <span><Icon name="clock" />{c.duration}</span>}
-      {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}{p.online && (p.online.status === 'open' ? ` ${L.online_or}` : ` · ${L.online_soon}`)}</span>}
+      {p.format && <span><Icon name="laptop" />{L[`format_${p.format}`]}{p.online && !onlCard && ` · ${L.online_soon}`}</span>}
+      {onlCard && <span><Icon name="laptop" />{L.delivery_online}{onlCard.price && ` · ${onlCard.price}`}</span>}
       {f.who && <span><Icon name={p.audience === 'kids' ? 'users' : 'level'} />{f.who}</span>}
       {wide && c.location && <span><Icon name="pin" />{c.location}</span>}
     </div>
     {wide && (
       <div class="pcard-actions">
-        <a class="btn btn-primary" href={`${href}#apply-form`}>{c.ctaLabel || c.applyTitle || L.apply_now} <Icon name="arrow" class="arrow" /></a>
+        <a class="btn btn-primary" href={`${href}#apply-form`}>{p.status === 'soon' ? (c.applyTitle || L.register_interest) : (c.ctaLabel || c.applyTitle || L.apply_now)} <Icon name="arrow" class="arrow" /></a>
         <a class="link-arrow" href={href}>{L.program_details} <Icon name="arrow" class="arrow" /></a>
       </div>
     )}
