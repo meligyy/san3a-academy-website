@@ -1,10 +1,11 @@
 # San3a Academy website · صنعة أكاديمي
 
-> **The site moved (13 Dec 2026).** It is now built and hosted on Cloudflare Workers from
-> [san3atech/san3a-academy-website](https://github.com/san3atech/san3a-academy-website): every push to that
-> repository's `main` builds, checks and publishes https://san3a-academy-website.san3atech.workers.dev/.
-> This repository's GitHub Pages address only forwards visitors there (`moved/`, published by
-> `.github/workflows/deploy.yml`); make site changes in the San3a Tech repository. The rest of this README
+> **The site moved (13 Dec 2026).** It is now live at **https://san3aacademy.com**, built and published with
+> GitHub Pages from [san3atech/san3a-academy-website](https://github.com/san3atech/san3a-academy-website):
+> every push to that repository's `main` builds, checks and publishes it (a Cloudflare Workers copy at
+> san3a-academy-website.san3atech.workers.dev is built from the same branch and points search engines to
+> san3aacademy.com). This repository's GitHub Pages address only forwards visitors there (`moved/`, published
+> by `.github/workflows/deploy.yml`); make site changes in the San3a Tech repository. The rest of this README
 > describes the setup as it was here, which still applies to the code.
 
 The public website of **San3a Academy**: a multi-page, bilingual (English default, Arabic under `/ar/`) site in the direction of Udacity (program catalog, rich program pages, audience "schools", partners/enterprise, blog), built on the **San3a Academy Brand Manual v1.2**.
